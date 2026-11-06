@@ -66,7 +66,6 @@ button { cursor: pointer; }
 
 .mode { margin-top: 14px; border-radius: 8px; padding: 10px 14px; font-size: .9rem; border: 1px solid var(--line); background: var(--surface); }
 .mode strong { font-weight: 600; }
-.mode.server { border-color: var(--ok); background: var(--ok-soft); }
 .mode.local { border-color: var(--flag); background: var(--flag-soft); }
 .saved { font-size: .82rem; color: var(--muted); }
 
@@ -217,11 +216,10 @@ details.guide summary { cursor: pointer; font-weight: 600; }
   var HAN_GLOSS = CFG.gloss_script === "han";
   var WORDS_ON = CFG.word_tier !== "none";
 
-  // unsynced: record id -> updatedAt of an edit the server has not yet confirmed.
+  // unsynced: kept only so that work saved by earlier versions of this page still loads.
   var state = { edits: {}, unsynced: {}, filter: "all", file: "", query: "", page: 0, lastDownloadCount: null };
-  var mode = "starting";            // "server" | "local"
-  var db = null, downloads = null;
-  var timers = {}, inflight = {}, pending = {};
+  var mode = "starting";            // "local" once set up: this page never writes to a server
+  var downloads = null;
   var focus = null;                 // {rid, row, idx}
   var changeCounter = 0;
 
@@ -259,7 +257,7 @@ details.guide summary { cursor: pointer; font-weight: 600; }
     return { base: r.hash, sentence: r.sentence, words: r.words.slice(), glosses: r.glosses.slice(),
              translations: r.translations.map(function (t) { return t.text; }), note: "", reviewed: false, updatedAt: 0 };
   }
-  // An edit that came from the server or a file may lack a field; fill it from the baseline.
+  // An edit loaded from this browser or a file may lack a field; fill it from the baseline.
   function normalize(e, r) {
     var f = fresh(r);
     return { base: e.base, sentence: typeof e.sentence === "string" ? e.sentence : f.sentence,
@@ -299,7 +297,7 @@ details.guide summary { cursor: pointer; font-weight: 600; }
   function saveLocal() {
     try {
       localStorage.setItem(LS_KEY, JSON.stringify({ edits: state.edits, unsynced: state.unsynced, lastDownloadCount: state.lastDownloadCount, changeCounter: changeCounter }));
-    } catch (e) { /* storage blocked: the server or a downloaded file is the only copy */ }
+    } catch (e) { /* storage blocked: a downloaded file is the only copy */ }
   }
   function loadLocal() {
     try {
@@ -324,58 +322,29 @@ details.guide summary { cursor: pointer; font-weight: 600; }
 
   function scheduleSave(rid) {
     saveLocal();
-    setSaved("Saving…");
-    clearTimeout(timers[rid]);
-    timers[rid] = setTimeout(function () { writeServer(rid); }, 700);
+    setSaved("Kept in this browser");
     updateLocalNudge();
   }
+  // One card's edit as it goes into the downloaded file.
   function plain(e) {
     return { base: e.base, sentence: e.sentence, words: e.words.slice(), glosses: e.glosses.slice(), translations: e.translations.slice(),
              note: e.note || "", reviewed: !!e.reviewed, updatedAt: e.updatedAt || 0 };
   }
-  function writeServer(rid, retried) {
-    if (mode !== "server" || !db) { setSaved(mode === "local" ? "Saved in this browser" : ""); return; }
-    if (inflight[rid]) { pending[rid] = true; return; }
-    inflight[rid] = true;
-    var stamp = state.edits[rid].updatedAt;
-    db.doc("edits/" + rid).set(plain(state.edits[rid])).then(function () {
-      if (state.unsynced[rid] === stamp) { delete state.unsynced[rid]; saveLocal(); }
-      setSaved("Saved to server " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }));
-    }).catch(function (err) {
-      var code = err && err.code;
-      if (code === "invalid_argument" || code === "not_granted" || code === "revoked" || code === "capability_disabled" || code === "capability_removed") {
-        setMode("local", "The server did not accept your changes, so they are kept in this browser instead.");
-      } else if (!retried && (code === "unavailable" || code === "resource_exhausted")) {
-        pending[rid] = false;
-        setTimeout(function () { inflight[rid] = false; writeServer(rid, true); }, 1500 + Math.random() * 1500);
-        return "retrying";
-      } else {
-        setSaved("Could not reach the server; kept in this browser");
-      }
-    }).then(function (r) {
-      if (r === "retrying") return;
-      inflight[rid] = false;
-      if (pending[rid]) { pending[rid] = false; writeServer(rid); }
-    });
-  }
   function setSaved(t) { document.getElementById("saved-state").textContent = t; }
 
-  function setMode(m, why) {
-    mode = m;
+  // The page keeps work only in this browser and in files the student downloads. It never writes
+  // to a server: a student cannot be given edit permission on the artifact, so a server copy would
+  // work for the owner alone and mislead everyone else (maintainer, 2026-11-06).
+  function setMode() {
+    mode = "local";
     var box = document.getElementById("mode");
-    box.className = "mode " + m;
+    box.className = "mode local";
     box.textContent = "";
-    if (m === "server") {
-      box.appendChild(el("strong", { text: "Your work saves automatically to the shared server." }));
-      box.appendChild(document.createTextNode(" You can close this page at any time and pick up where you left off, on any computer. The maintainer can see your corrections as you go."));
-      setSaved("");
-    } else {
-      box.appendChild(el("strong", { text: "Your work saves in this browser only." }));
-      box.appendChild(document.createTextNode(" " + (why ? why + " " : "") + "Reopening this page in the same browser brings your work back, but clearing browsing data or switching computers loses it. At the end of each session, click Download corrections and keep the file. To continue on another computer, use Load saved file. When you finish, email the file to the maintainer."));
-      box.appendChild(el("div", { id: "nudge", className: "sub" }));
-      setSaved("Saved in this browser");
-      updateLocalNudge();
-    }
+    box.appendChild(el("strong", { text: "Your work is kept in this browser, and nowhere else until you download it." }));
+    box.appendChild(document.createTextNode(" Reopening this page in the same browser brings your work back, but clearing browsing data or switching computers loses it. At the end of each session, click Download corrections and keep the file. To continue on another computer, use Load saved file. When you finish, email the downloaded file to the maintainer: nobody sees your corrections until you do."));
+    box.appendChild(el("div", { id: "nudge", className: "sub" }));
+    setSaved("Kept in this browser");
+    updateLocalNudge();
   }
   function updateLocalNudge() {
     var n = document.getElementById("nudge");
@@ -387,60 +356,11 @@ details.guide summary { cursor: pointer; font-weight: 600; }
     }
   }
 
-  // ---------- server connection ----------
+  // ---------- the viewer's file-saving capability (Download corrections) ----------
   function connect() {
+    setMode();
     var api = window.claude && window.claude.use ? window.claude : null;
-    if (!api) { setMode("local"); return; }
-    api.use("downloads").then(function (d) { downloads = d; }).catch(function () {});
-    Promise.all([api.use("db").catch(function () { return null; }), api.use("user").catch(function () { return null; })])
-      .then(function (res) {
-        db = res[0];
-        var user = res[1];
-        if (!db) { setMode("local"); return; }
-        var canP = user ? user.can("data.write").catch(function () { return null; }) : Promise.resolve(null);
-        return canP.then(function (can) {
-          if (can === false) { db = null; setMode("local", "This page is open to you for viewing, not for saving to the server."); return; }
-          setMode("server");
-          subscribe();
-        });
-      }).catch(function () { setMode("local"); });
-  }
-  function subscribe() {
-    var first = true;
-    db.collection("edits").onSnapshot(function (snap) {
-      var seen = {};
-      snap.docs.forEach(function (d) {
-        if (!d.exists || !BY_ID[d.id]) return;
-        var remote = d.data();
-        // A document made against a different baseline is not this page's to show.
-        if (remote.base !== BY_ID[d.id].hash) return;
-        seen[d.id] = true;
-        var local = state.edits[d.id];
-        if (!local || (remote.updatedAt || 0) > (local.updatedAt || 0)) {
-          state.edits[d.id] = normalize(remote, BY_ID[d.id]);
-          if (state.unsynced[d.id] && state.unsynced[d.id] <= (remote.updatedAt || 0)) delete state.unsynced[d.id];
-          if (!(focus && focus.rid === d.id)) rerenderCard(d.id);
-        }
-      });
-      // The server is the record: a card it no longer holds, with no unconfirmed
-      // edit here, goes back to the original text in this browser too.
-      Object.keys(state.edits).forEach(function (rid) {
-        if (!seen[rid] && !state.unsynced[rid]) {
-          delete state.edits[rid];
-          if (!(focus && focus.rid === rid)) rerenderCard(rid);
-        }
-      });
-      if (first) {
-        first = false;
-        // Only edits made here that the server never confirmed go up.
-        Object.keys(state.unsynced).forEach(function (rid) {
-          if (BY_ID[rid] && state.edits[rid] && state.edits[rid].base === BY_ID[rid].hash) writeServer(rid);
-          else delete state.unsynced[rid];
-        });
-      }
-      saveLocal();
-      updateCounts();
-    }, function () { setMode("local", "The connection to the server was lost."); });
+    if (api) api.use("downloads").then(function (d) { downloads = d; }).catch(function () {});
   }
 
   // ---------- filtering ----------

@@ -1,6 +1,6 @@
 ---
 name: student-proofreading-page
-description: Build a proofreading artifact on which a student checks a scraped corpus against its source book, card by card (sentence, word-by-word line with glosses, free translations), saving to the page's store or a downloaded file; and later turn the returned file into corrections for the dev repo's build. Use when asked for a review/proofreading/checking page for a Formosan-<Corpus> dev repo, or when a student's review file (or "they've finished") comes back.
+description: Build a proofreading artifact on which a student checks a scraped corpus against its source book, card by card (sentence, word-by-word line with glosses, free translations), keeping the work in the student's browser and in a file the student downloads and emails; and later turn the returned file into corrections for the dev repo's build. Use when asked for a review/proofreading/checking page for a Formosan-<Corpus> dev repo, or when a student's review file (or "they've finished") comes back.
 ---
 
 # student-proofreading-page
@@ -15,7 +15,7 @@ Files in this folder:
 |---|---|
 | `export_review.py` | dev repo XML + `review/review_config.json` → `review/review_baseline.json` + `review/review_page.html`, plus one image per cited PDF page in `--images-out` |
 | `review_page.template.html` | the page; the exporter fills in title, guide and data |
-| `apply_review.py` | the student's file (or a dump of the page's store) → `review/review_corrections.tsv` + `review/review_log.tsv` |
+| `apply_review.py` | the student's downloaded file → `review/review_corrections.tsv` + `review/review_log.tsv` |
 
 Run them with FormosanBank's `.venv/bin/python` (it has lxml and PyMuPDF). Everything they
 write goes in the dev repo's `review/` folder, except the page images. Dev repos commit straight to main.
@@ -135,13 +135,17 @@ corpus-wide, so it belongs in the guide, not on every card.
 ```
 
 Extract the inline `<script>` and run `node --check` on it. Publish
-`review/review_page.html` with `capabilities: {"db": {}, "user": {}, "downloads": true}`
-and `icon: "checklist"`, and the images as `files` from `<images-out>/files.json`
+`review/review_page.html` with `capabilities: {"downloads": true}` (the Download corrections
+button) and `icon: "checklist"`, and the images as `files` from `<images-out>/files.json`
 (`{"pages/p0053.jpg": "<path>"}`). One publish takes at most 255 files and 64 MB, so split a
 larger set over several publishes to the same `url` (each adds to the files already there; a
-version holds at most 511). Then run one ArtifactData `list` of `edits` (expect
-empty). **Never write a test document to a live store**: in 2026-09 a deleted test
-document came back from a browser that had cached it.
+version holds at most 511).
+
+**The page has no server copy.** Maintainer, 2026-11-06: *"I think that's only true if I've given
+them edit permission, right? Which I can't. That's the whole reason we have the download system."*
+A shared store saves only for the owner and email-invited Editors, and a student can't be one, so
+the page keeps work in the student's browser and in the files the student downloads. Don't add
+`db` back, and don't tell anyone their work "saves" anywhere else.
 
 Adding or changing pictures does not change a card's hash (it covers only what the student
 edits), so re-exporting for pictures alone is safe while a student is working; check that the
@@ -151,8 +155,8 @@ new baseline's hashes equal the old ones before publishing.
 
 Commit `review/` in the dev repo. Tell the maintainer:
 - the page is private until shared from its Share menu;
-- on a personal plan only email-invited Editors can save to the server copy, so
-  everyone else works in their browser and must download a file;
+- the student's work stays in their browser until they click *Download corrections*; they
+  email that file, and nobody sees their corrections until they do;
 - **don't re-export while a student is working**: a new baseline changes the
   card hashes, and `apply_review.py` refuses every edit made against the old
   ones. If you must re-export, bump `format` and tell the student to start fresh.
@@ -161,10 +165,9 @@ Record the page URL in memory and in the decision log.
 
 ## Part 2: incorporate a returned review
 
-1. **Collect.** Save the emailed file under `review/`. If the page has a server
-   copy, also run ArtifactData `list` `edits` with `out_dir`; compare the two and
-   use the newer edit per card. Look for anything that isn't the student's (a note
-   like "test", a foreign `base`).
+1. **Collect.** Save the emailed file under `review/`. Look for anything that isn't the
+   student's (a note like "test", a foreign `base`). If they sent several files, use the
+   newest edit per card (`updatedAt`).
 2. **Apply.** `apply_review.py --repo ../Formosan-<Name> review/<file>.json`. Read
    every problem it lists (stale hash, count mismatch, unknown record); exit 1
    means at least one.
