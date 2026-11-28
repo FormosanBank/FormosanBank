@@ -239,8 +239,12 @@ one. Corpus-local steps run after `add_phonology.py`: for Sentences
 `mark_unclear.py` and `strip_word_punctuation.py`, which must come after the
 shared tools because those read only `FORM.text` and would not see
 `<UNCLEAR/>` (see the pipeline README). `QC/cleaning/apply_manual_edits.py`
-would run after the build rather than first; the corpus has no
-`manual_edits.xml`, so it is a no-op. No validator runs inside the build.
+runs after the build rather than first, and before the standard gloss tier is
+written. `CodeAndDocs/manual_edits.xml` holds one correction: 7 Tsou nominative
+markers (*'o* ×5, *i'o*, *na*) that NTU glosses NOM in English but 主焦 'actor
+focus' in Chinese get the standard Chinese gloss NOM (the original tier keeps
+主焦). It records the 7 whole sentences, so if NTU's source for one of them
+changes, that sentence must be re-checked by hand. No validator runs inside the build.
 
 * The corpus is regenerable from NTU's public source data. [`CodeAndDocs/source_release.tsv`](CodeAndDocs/source_release.tsv) names the source: NTU's release of 2026-01-10 (the `gh-pages` branch of [github.com/liao961120/glossParser](https://github.com/liao961120/glossParser)), one row per source file. Three Saisiyat stories are taken from NTU's 2024-04-08 release instead, because the later releases shift their glosses by one word. Five upstream files are deliberately not used; the table gives the reason for each. `CodeAndDocs/refresh_source.sh` fetches the pinned release (`--check` compares the committed files with it). `CodeAndDocs/pipeline/build_subcorpora.sh` takes the 378 source JSONs (52 grammar, 139 sentence, 187 story) to the published XML: a builder per subcorpus, then repair steps and tier construction (alternate readings, morpheme pruning, id alignment, and the standard and phonemic tiers against Ortho94). Each subcorpus is built in a temporary directory and installed only on success. `CodeAndDocs/generate_xml.sh` wraps that build with the re-application of recorded hand edits and the standard gloss tier; `CodeAndDocs/validate.sh` runs the source-coverage audit, validation and a regression check against the recorded QA baseline. Every correction to NTU's data is stored as reviewed data rather than code, so it survives regeneration, and each one checks that the source still holds what it expects: if NTU's data changes, the build stops instead of silently repairing the wrong thing. Step-by-step documentation is in [CodeAndDocs/pipeline/README.md](CodeAndDocs/pipeline/README.md) and the corpus [README](#what-each-step-does).
 
@@ -287,8 +291,10 @@ repair chain.
    `python3`. Stops if `QC/cleaning/clean_xml.py` is missing.
 2. Runs `pipeline/build_subcorpora.sh all` (step 2).
 3. Runs `QC/cleaning/apply_manual_edits.py --corpus <corpus>` only if
-   `CodeAndDocs/manual_edits.xml` exists. It does not, so this prints "no
-   manual_edits.xml; nothing to re-apply".
+   `CodeAndDocs/manual_edits.xml` exists. It does: it re-applies the 7 Tsou
+   sentences whose nominative markers get the standard Chinese gloss NOM (see
+   above). Because this runs before step 4, which never overwrites a standard
+   gloss that is already there, the correction survives regeneration.
 4. Runs `QC/glossing/apply_gloss_standard.py` on `XML/` with
    `Glossing/ConversionTables/NTUFormosanCorpus.tsv` and its `.rules.tsv`, which
    writes the standard gloss tier (`TRANSL kindOf="standard"`) beside NTU's own
