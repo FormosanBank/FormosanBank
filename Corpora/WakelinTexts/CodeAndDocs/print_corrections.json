@@ -3,7 +3,16 @@
     "Corrections to the hand-typed POL-035 snapshot where the snapshot does not match the printed article.",
     "Applied by generate_xml.py after the slash decisions. Each entry names the node, the snapshot text it",
     "expects (the build stops if the snapshot differs), and the text to publish. drop_variants removes any",
-    "alternate FORM the snapshot gives the node."
+    "alternate FORM the snapshot gives the node. header_corrections fix a TEXT attribute in every file the",
+    "same way: the build stops unless the snapshot has the expected value."
+  ],
+  "header_corrections": [
+    {
+      "attribute": "BibTeX_citation",
+      "reason": "The snapshot's BibTeX entry has no closing brace, so it does not parse. Only that brace is added.",
+      "expect": "@article{indosan1958yami, title={Yami texts}, year={1958}, author={Indosan, Samen and Wakelin, Grace and Dararyaw, Sinan and Kalaku, Saman}, journal={Work Papers of the Summer Institute of Linguistics, University of North Dakota Session}, volume={2}, number={7}, doi={10.31356/silwp.vol02.07}",
+      "value": "@article{indosan1958yami, title={Yami texts}, year={1958}, author={Indosan, Samen and Wakelin, Grace and Dararyaw, Sinan and Kalaku, Saman}, journal={Work Papers of the Summer Institute of Linguistics, University of North Dakota Session}, volume={2}, number={7}, doi={10.31356/silwp.vol02.07}}"
+    }
   ],
   "corrections": [
     {
