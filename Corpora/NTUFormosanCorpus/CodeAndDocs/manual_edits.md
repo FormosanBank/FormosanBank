@@ -35,3 +35,31 @@
 ### TsouNr-pear-wang-3_S_141 — changed
 - before: micu sipeohʉ 'o hahocngʉ. / [zho] 那個男人 下來。 / [eng] Then the man climbed down.
 - after:  micu sipeohʉ 'o hahocngʉ. / [zho] 那個男人 下來。 / [eng] Then the man climbed down.
+
+## Sentences/Kanakanavu/Kanakanavu.xml
+
+### 3_S_117 — changed
+- before: sua 'ʉʉna iisi ia 'una vanai mataa Pani. / [zho] 這個故事跟Pani有關係 / [eng] This story has something to do with Pani.
+- after:  sua 'ʉʉna iisi ia 'una vanai mataa Pani. / [zho] 這個故事跟Pani有關係 / [eng] This story has something to do with Pani.
+
+### 5_S_24 — changed
+- before: cina sua nipu'a tanasa isi. / [zho] 這房子是媽媽買的。 / [eng] The one who bought the house is the mother.
+- after:  cina sua nipu'a tanasa isi. / [zho] 這房子是媽媽買的。 / [eng] The one who bought the house is the mother.
+
+## Stories/Rukai/Rukai_RukaiNr-frog_Kainguane.xml
+
+### RukaiNr-frog_Kainguane_S_19 — changed
+- before: kay vavalake kudra yaie, la pacuru si, / [zho] 小孩就起來了。 / [eng] The child got up.
+- after:  kay vavalake kudra yaie, la pacuru si, / [zho] 小孩就起來了。 / [eng] The child got up.
+
+## Stories/Rukai/Rukai_RukaiNr-frog_Legeai.xml
+
+### RukaiNr-frog_Legeai_S_142 — changed
+- before: si kamani kuini, napapapalraini kuini, e takarauru kudra, masangililuku kuini yakay kuini ki valru kuini ki. / [zho] 他們之前的同伴，就是在溪流領導的青蛙。 / [eng] It is exactly that their partner before is the frog who leads in the river.
+- after:  si kamani kuini, napapapalraini kuini, e takarauru kudra, masangililuku kuini yakay kuini ki valru kuini ki. / [zho] 他們之前的同伴，就是在溪流領導的青蛙。 / [eng] It is exactly that their partner before is the frog who leads in the river.
+
+## Stories/Sakizaya/Sakizaya_skzyNr-palamal_kaniw.xml
+
+### skzyNr-palamal_kaniw_S_158 — changed
+- before: nuyni Sakizaya uyni ci Kumud Pazik sananay. / [zho] 我就是Sakizaya的Kumud Pazik。 / [eng] It is Kumud Pazik from Sakizaya.
+- after:  nuyni Sakizaya uyni ci Kumud Pazik sananay. / [zho] 我就是Sakizaya的Kumud Pazik。 / [eng] It is Kumud Pazik from Sakizaya.

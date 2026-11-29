@@ -6,6 +6,13 @@ the bottom with their ruling.
 
 ## Open
 
+- **Leftover Chinese 格 codes, still open** (2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug, round 2). Of the
+  98 found on main 16a50abeb, these are not yet converted: Amis *tu* 受格 ×1 and 協格 ×1, Tsou *no* 協格 ×3, Kavalan *tu*
+  受格 ×1 (with the Kavalan tu ACC-or-OBL item), Tsou *-he* 3PL.受格 ×1, Truku Nowbucyang -an 受格 ×2, Sakizaya-Affixes
+  *tu* 受格 ×1, Rukai *ki* 賓格 ×1, Rukai =aku 第一人稱單數主格.附著屬格 ×1, Kanakanavu *iku* 1SG.中性格 ×1, Bunun
+  *mas*/*tu* 斜格處格/補語詞處格 ×2, the slips 那格 煮格 謝格 SGyg格 數格 主性格 F主格 SG主格 2SG.格 (one each), and from the
+  approved person-plus-case card four held for a question: Seediq 1IPL屬格 (NTU's 1IPL row is UNDECIDED), Saisiyat
+  第一人稱複數排除予格 and Rukai 附著式主格 ×3 / 附著斜格 ×1 (NTU's Chinese 第一人稱/第二人稱 person words are UNDECIDED).
 - **Pronouns left as words** (2026-11-27, pronoun glosses page NSfDfqWnj1j6R3vhD2ei3x; the conversion to person-number
   labels is in Resolved). Kept as the source wrote them, undecided:
   - bare *you*, number not stated (HPS, Wakelin 41, NTU, …): "you (number not stated) -> undecided, goes on todo";
@@ -281,6 +288,14 @@ the bottom with their ruling.
   'this sweet potato (topic)' with *a icu* as two words, unglossed.
 
 ## Resolved
+
+- **Leftover Chinese 格 codes, round 1** (maintainer 2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug; his choice
+  on each card is quoted in the row's basis). NTU: 呼格 → VOC (Kanakanavu, Saisiyat, Sakizaya), 工具格/工格 → INS (Atayal),
+  處所格 → LOC (Atayal, Rukai), 主格/處所格 → NOM/LOC and 處所格/主格 → LOC/NOM (Kanakanavu), rules 受格@Bunun&un$ → PV (×7)
+  and 受格@Bunun&tu → ACC (×1), and person/case blocks 3SG屬格 3SG主格 2SG主格 3PL主格 1PL主格 2SG,主格 1SG,主格 1PL屬格 遠距斜格
+  1SG所有格; RauDong: 處_格 → LOC, 我屬格 → 1SG.GEN, 他們主格 → 3PL.NOM; each scoped by language_overrides. Hand-made
+  standards in NTU manual_edits.xml: 這格 → 這個 ×3, 和/處所格 → 和/LOC, 這個屬格 → GEN.這個. 109 standard Chinese
+  glosses changed (W and M level).
 
 - **Glosses that are only the source's "?" had no standard twin** (maintainer 2026-11-27, Paiwan plan page
   4ianLHbinfCpaEQEsZG96b, card r7b: "Yes, fix it, tests first"). apply_gloss_standard skipped a gloss with no text of its
