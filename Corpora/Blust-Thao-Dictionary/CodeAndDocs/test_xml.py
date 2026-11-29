@@ -153,8 +153,9 @@ class XMLTests(unittest.TestCase):
         morphemes = [morpheme for root in self.roots for morpheme in root.findall(".//M")]
         self.assertEqual(len(self.roots), 13)
         self.assertEqual(len(self.sentences), 8797)
-        # 2,554 interlinear words plus 53,136 dictionary-example words.
-        self.assertEqual(len(words), 55690)
+        # 2,540 interlinear W (2,554 printed words; manual_edits.xml joins 14 into
+        # multi-word W) plus 53,136 dictionary-example words.
+        self.assertEqual(len(words), 55676)
         # Only the dictionary examples are morphologically segmented in print,
         # so only they carry an M tier (POL-023, per sentence).
         self.assertEqual(len(morphemes), 74221)
@@ -164,7 +165,7 @@ class XMLTests(unittest.TestCase):
             if root.get("id", "").startswith("blust_2003_thao_text_")
             for word in root.findall(".//W")
         ]
-        self.assertEqual(len(text_words), 2554)
+        self.assertEqual(len(text_words), 2540)
         self.assertEqual(
             sum(len(word.findall("M")) for word in text_words), 0
         )
@@ -174,9 +175,9 @@ class XMLTests(unittest.TestCase):
         )
         # Counted over the interlinear words: the dictionary examples are
         # glossed as wholes, so none of their W or M carries a TRANSL at all.
-        # 21 includes izaháy in text 2, sentence 26, left unglossed by the hand
-        # edit in manual_edits.xml.
-        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 21)
+        # 7: izaháy in text 2, sentence 26 (left unglossed by a hand edit in
+        # manual_edits.xml) and six words Blust prints no gloss under.
+        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 7)
         self.assertEqual(
             sum(1 for word in words if word.find("TRANSL") is not None), 2533
         )
@@ -273,6 +274,7 @@ class XMLTests(unittest.TestCase):
 
     def test_every_expanded_text_word_is_preserved(self) -> None:
         expected_word_count = 0
+        published_word_count = 0
         for text in self.data["texts"]:
             for record in text["sentences"]:
                 suffix = (
@@ -290,15 +292,21 @@ class XMLTests(unittest.TestCase):
                     canonical_original(record["form"], self.attested),
                 )
                 words = sentence.findall("W")
-                self.assertEqual(len(words), len(record["words"]))
-                expected_word_count += len(words)
+                expected_word_count += len(record["words"])
+                published_word_count += len(words)
                 normalized_words = canonical_original(
                     " ".join(source_word["form"] for source_word in record["words"]),
                     self.attested,
-                ).split(" ")
-                for expected, word in zip(normalized_words, words, strict=True):
-                    self.assertEqual(word.find('FORM[@kindOf="original"]').text, expected)
+                )
+                # Every printed word, in order. A W may hold several printed
+                # words (a hand edit in manual_edits.xml joins words Blust
+                # glosses as one, e.g. kman tup "follow").
+                self.assertEqual(
+                    " ".join(word.find('FORM[@kindOf="original"]').text for word in words),
+                    normalized_words,
+                )
         self.assertEqual(expected_word_count, 2554)
+        self.assertEqual(published_word_count, 2540)
 
     def test_literal_notes_and_translation_alternatives(self) -> None:
         literal = self.sentence_by_id["blust-dict-p0431-e003"]

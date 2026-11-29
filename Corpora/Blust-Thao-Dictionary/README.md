@@ -268,6 +268,13 @@ folder, in this order:
    - text 5, sentence 85: Blust prints "gather-*tuktuku*, -*tunaway*, -shrimp,"
      and ", be-cooked"; *kintunaway* is glossed "gather-tunaway", *kigkucun*
      "gather-shrimp", *pimpania'anin* "be-cooked".
+   - words Blust glosses with one gloss become one W (the S-level FORM keeps
+     every printed word): *kay pacayin* "be-killed" (text 2 s18); *kman tup*
+     "follow" (text 2 s19 and s22; Blust prints "following" in s22);
+     *kman tutup* / *kman tutúp* "follow" (text 5 s13, s14); *Kagi a pruq.*
+     "Chia-yi." (text 5 s1, both readings); *lhqaribush a qnuan,* "deer"
+     (text 5 s12); *iza muqca* "again" (s19); *munsáy puzi* "White-Mountain"
+     (s26); *munay kmay* "attack" (s92).
 4. **`QC/cleaning/clean_xml.py --corpora_path <tmp>/XML --reference_dir
    QC/validation/reference`.** The shared cleaner, run once over all 21 files.
 5. **`QC/utilities/standardize.py --tsv_path

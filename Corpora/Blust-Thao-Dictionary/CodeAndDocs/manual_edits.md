@@ -12,8 +12,52 @@
 - before: Numa riqazan izaháy latusha wa minlhafut, zain "Numa sa izaháy kuntumbuz?" / [eng] When the brothers saw it they exclaimed "What is that pile?".
 - after:  Numa riqazan izaháy latusha wa minlhafut, zain "Numa sa izaháy kuntumbuz?" / [eng] When the brothers saw it they exclaimed "What is that pile?".
 
+### blust-text-t02-s018 — changed
+- before: Numa tu tanlhuan iza latusha wa minlhafut pagqa iza lhmiklhik a musha iza mutaun, numa sa rucun apapan caycuy a kay pacayin caycuy ya mutaun iza. / [eng] That evening the brothers took a break from sawing to go home, carrying the monkey there to kill it.
+- after:  Numa tu tanlhuan iza latusha wa minlhafut pagqa iza lhmiklhik a musha iza mutaun, numa sa rucun apapan caycuy a kay pacayin caycuy ya mutaun iza. / [eng] That evening the brothers took a break from sawing to go home, carrying the monkey there to kill it.
+
+### blust-text-t02-s019 — changed
+- before: Numa tu musha iza caycuy mu-lhckiz izaháy suma wa rucun yanan sa huqi uan a rucun kman tup izaháy latusha wa minlhafut, mashtay izaháy rucun mapatincanit kman tup. / [eng] But all of the monkeys, even the babies, followed them weeping.
+- after:  Numa tu musha iza caycuy mu-lhckiz izaháy suma wa rucun yanan sa huqi uan a rucun kman tup izaháy latusha wa minlhafut, mashtay izaháy rucun mapatincanit kman tup. / [eng] But all of the monkeys, even the babies, followed them weeping.
+
+### blust-text-t02-s022 — changed
+- before: Numa sa izaháy shashuazi madaidaiz izaháy rucun, maqa dai kman tup caycuy mapatincanit. / [eng] But the younger brother felt compassion for the monkeys because they were following them and all weeping together.
+- after:  Numa sa izaháy shashuazi madaidaiz izaháy rucun, maqa dai kman tup caycuy mapatincanit. / [eng] But the younger brother felt compassion for the monkeys because they were following them and all weeping together.
+
 ## Thao/blust_2003_thao_text_05.xml
 
 ### blust-text-t05-s085 — changed
 - before: Numa sa binanau'az manshashirshir sa wazaqan kintuktuku, kintunaway, kigkucun, kmilhim sa pakalhuri, pimpania'anin caycuy aqtalha sa afu, macuaw pakazima sa afu. / [eng] Then the women combed the edge of the lake looking for snails and shrimps, searching for big snails to be cooked with pork and rice, a very delicious dish.
 - after:  Numa sa binanau'az manshashirshir sa wazaqan kintuktuku, kintunaway, kigkucun, kmilhim sa pakalhuri, pimpania'anin caycuy aqtalha sa afu, macuaw pakazima sa afu. / [eng] Then the women combed the edge of the lake looking for snails and shrimps, searching for big snails to be cooked with pork and rice, a very delicious dish.
+
+### blust-text-t05-s001-opt01out — changed
+- before: Yamin igkahiwan nam a tanatuqash initusi zain cuini Kagi a pruq. / [eng] Long ago our ancestors lived in the place that is now called Chia-yi.
+- after:  Yamin igkahiwan nam a tanatuqash initusi zain cuini Kagi a pruq. / [eng] Long ago our ancestors lived in the place that is now called Chia-yi.
+
+### blust-text-t05-s001-opt01in — changed
+- before: Yamin tu igkahiwan nam a tanatuqash initusi zain cuini Kagi a pruq. / [eng] Long ago our ancestors lived in the place that is now called Chia-yi.
+- after:  Yamin tu igkahiwan nam a tanatuqash initusi zain cuini Kagi a pruq. / [eng] Long ago our ancestors lived in the place that is now called Chia-yi.
+
+### blust-text-t05-s012 — changed
+- before: Numa sa suma shmushul sa atu a muribush, numa tu musay iza hudun pusha sa atu muhiaw, ugqtuan lhqaribush a qnuan, numa sa izahay atu qmaqutilh lh.a.q. / [eng] Some took their dogs to go hunting, and they went to the mountains urging the dogs on to discover game, and then the dogs began to pursue a deer.
+- after:  Numa sa suma shmushul sa atu a muribush, numa tu musay iza hudun pusha sa atu muhiaw, ugqtuan lhqaribush a qnuan, numa sa izahay atu qmaqutilh lh.a.q. / [eng] Some took their dogs to go hunting, and they went to the mountains urging the dogs on to discover game, and then the dogs began to pursue a deer.
+
+### blust-text-t05-s013 — changed
+- before: Numa tu qmaqutilh iza lh.a.q. miaqay sa parhaway kman tutup sa atu. / [eng] And so the young people followed their dogs relentlessly in pursuit of the deer.
+- after:  Numa tu qmaqutilh iza lh.a.q. miaqay sa parhaway kman tutup sa atu. / [eng] And so the young people followed their dogs relentlessly in pursuit of the deer.
+
+### blust-text-t05-s014 — changed
+- before: Antu mimpanu sa parhaway miaqay kman tutúp sa atu. / [eng] The young people didn't grow tired, but kept following their dogs.
+- after:  Antu mimpanu sa parhaway miaqay kman tutúp sa atu. / [eng] The young people didn't grow tired, but kept following their dogs.
+
+### blust-text-t05-s019 — changed
+- before: Numa tu malhias iza muqca sa atu puribush, minu miazazáy maní tilha wa lh.a.q. qaqutilhin sa atu, numa tu qmaqutilh iza, makunanáy tanadu. / [eng] When daylight came the dogs returned to the forest to pursue the deer they had been chasing the previous day, and then they veered to the right.
+- after:  Numa tu malhias iza muqca sa atu puribush, minu miazazáy maní tilha wa lh.a.q. qaqutilhin sa atu, numa tu qmaqutilh iza, makunanáy tanadu. / [eng] When daylight came the dogs returned to the forest to pursue the deer they had been chasing the previous day, and then they veered to the right.
+
+### blust-text-t05-s026 — changed
+- before: Numa tu tanlhuan iza muapaw iza lh.a.q. munsáy waqrac mialundunduz makunanáy zain tu Tumpú dai a pruq, numa makunanáy zain dai Aksa wa pruq, numa shaunanáy puzi dai a hudun, numa sa lh.a.q. munsáy puzi mrauz makunatusi magkaci. / [eng] When evening came the deer appeared following the river straight to the place called Tumpú, then here to the place called Aksa before arriving at White Mountain, from where it swam to the other side.
+- after:  Numa tu tanlhuan iza muapaw iza lh.a.q. munsáy waqrac mialundunduz makunanáy zain tu Tumpú dai a pruq, numa makunanáy zain dai Aksa wa pruq, numa shaunanáy puzi dai a hudun, numa sa lh.a.q. munsáy puzi mrauz makunatusi magkaci. / [eng] When evening came the deer appeared following the river straight to the place called Tumpú, then here to the place called Aksa before arriving at White Mountain, from where it swam to the other side.
+
+### blust-text-t05-s092 — changed
+- before: Numa tu migqaray iza itia sa suma wa caw antu tatál a caw munay kmay na taun. / [eng] Then after awhile some non-Thao people came to attack the villages.
+- after:  Numa tu migqaray iza itia sa suma wa caw antu tatál a caw munay kmay na taun. / [eng] Then after awhile some non-Thao people came to attack the villages.
