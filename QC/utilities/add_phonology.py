@@ -390,7 +390,20 @@ def _write_phonology(
         if phon is None:
             phon = ET.Element("PHON", {"kindOf": form_kind})
             parent.insert(list(parent).index(form) + 1, phon)
-        phon.text = phonologize(_form_text(form), profile)
+        for child in list(phon):
+            phon.remove(child)
+        unclear = [child for child in form if child.tag == "UNCLEAR"]
+        if parent.tag == "S" and unclear and _form_text(form).strip():
+            # POL-021: <UNCLEAR/> inside a sentence stays in place in the S-level
+            # PHON (maintainer 2026-11-29: "leave <UNCLEAR/> in place at the S PHON
+            # level"); without this the text around the gap was joined, closing it.
+            # Each text piece is phonologized on its own; a FORM that is only
+            # <UNCLEAR/> keeps its empty PHON.
+            phon.text = phonologize(form.text or "", profile)
+            for marker in unclear:
+                ET.SubElement(phon, "UNCLEAR").tail = phonologize(marker.tail or "", profile)
+        else:
+            phon.text = phonologize(_form_text(form), profile)
         changed += 1
     return changed
 
