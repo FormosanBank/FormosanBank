@@ -320,4 +320,4 @@ Print the path to the summary and a tight 5-line preview.
 
 ## Data files change only via code (POL-038)
 
-Never modify XML or raw scrape files by hand or ad hoc — only via committed code (pipeline scripts, `manual_edits.xml` via the capture/apply tooling, or a one-off script committed to `CodeAndDocs/`). This includes POL-035 snapshots: fix snapshot defects with a committed script, never a direct edit. A non-code edit is unreproducible and is destroyed on regeneration.
+Never modify XML or raw scrape files by hand or ad hoc — only via committed code (pipeline scripts, correction tables the build reads, or a one-off script committed to `CodeAndDocs/`). A ruling from a review page applies as data the build reads: a conversion-table row, a rules-file line or a correction table. `QC/utilities/capture_manual_edits.py` is only for keeping an edit a person made to the XML by hand; it is never a step in applying a ruling. This includes POL-035 snapshots: fix snapshot defects with a committed script, never a direct edit. A non-code edit is unreproducible and is destroyed on regeneration.
