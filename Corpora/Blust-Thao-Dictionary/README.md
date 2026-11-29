@@ -276,7 +276,9 @@ folder, in this order:
      *kman tutup* / *kman tutúp* "follow" (text 5 s13, s14); *Kagi a pruq.*
      "Chia-yi." (text 5 s1, both readings); *Alisan a pruq.* "Mt.-Ali." (s6); *lhqaribush a qnuan* "deer"
      (text 5 s12; "deer." in s27, "deer'." in s87); *iza muqca* "again" (s19); *munsáy puzi* "White-Mountain"
-     (s26); *munay kmay* "attack" (s92).
+     (s26);
+   - text 5, sentence 92: Blust prints "attack" under *munay* and nothing under
+     *kmay*; *munay* is glossed "come.MV" and *kmay* "attack.AV".
 4. **`QC/cleaning/clean_xml.py --corpora_path <tmp>/XML --reference_dir
    QC/validation/reference`.** The shared cleaner, run once over all 21 files.
 5. **`QC/utilities/standardize.py --tsv_path

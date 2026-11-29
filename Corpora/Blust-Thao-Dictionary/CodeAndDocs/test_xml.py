@@ -164,9 +164,9 @@ class XMLTests(unittest.TestCase):
         morphemes = [morpheme for root in self.roots for morpheme in root.findall(".//M")]
         self.assertEqual(len(self.roots), 13)
         self.assertEqual(len(self.sentences), 8797)
-        # 2,534 interlinear W (2,554 printed words; manual_edits.xml joins 20 into
+        # 2,535 interlinear W (2,554 printed words; manual_edits.xml joins 19 into
         # multi-word W) plus 53,137 dictionary-example words (tuali,numa is two).
-        self.assertEqual(len(words), 55671)
+        self.assertEqual(len(words), 55672)
         # Only the dictionary examples are morphologically segmented in print,
         # so only they carry an M tier (POL-023, per sentence).
         self.assertEqual(len(morphemes), 74222)
@@ -176,7 +176,7 @@ class XMLTests(unittest.TestCase):
             if root.get("id", "").startswith("blust_2003_thao_text_")
             for word in root.findall(".//W")
         ]
-        self.assertEqual(len(text_words), 2534)
+        self.assertEqual(len(text_words), 2535)
         self.assertEqual(
             sum(len(word.findall("M")) for word in text_words), 0
         )
@@ -190,7 +190,7 @@ class XMLTests(unittest.TestCase):
         # joined to the word whose gloss covers them (manual_edits.xml).
         self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 0)
         self.assertEqual(
-            sum(1 for word in words if word.find("TRANSL") is not None), 2534
+            sum(1 for word in words if word.find("TRANSL") is not None), 2535
         )
 
 
@@ -319,7 +319,7 @@ class XMLTests(unittest.TestCase):
                     " ".join(w for w in (w_form(t) for t in normalized_words.split(" ")) if w),
                 )
         self.assertEqual(expected_word_count, 2554)
-        self.assertEqual(published_word_count, 2534)
+        self.assertEqual(published_word_count, 2535)
 
     def test_literal_notes_and_translation_alternatives(self) -> None:
         literal = self.sentence_by_id["blust-dict-p0431-e003"]
