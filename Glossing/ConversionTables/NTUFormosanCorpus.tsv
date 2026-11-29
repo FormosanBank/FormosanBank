@@ -32,7 +32,7 @@ CONJ	1828	KEEP	CONJ	maintainer vocabulary ruling v9 2026-11-11 (supplementary_co
 CAU	1751	CONVERT	CAUS	NTU point F.i departure; back to Leipzig CAUS per maintainer 2026-11-11	zho twin: 使役×1379; 使動×171 | row-approved 2026-11-11	
 FUT	1692	KEEP	FUT	Leipzig: listed; standard tier keeps it	zho twin: 未來×1359; 未來式×187 | row-approved 2026-11-11	
 2SG	1685	KEEP	2SG	Leipzig: legal composition; kept	zho twin: 第二人稱單數×10; 3SG×4 | row-approved 2026-11-11	
-1IPL	1632	UNDECIDED		undocumented; definition needed	zho twin: 1PL×11; 1EPL×4 | row-approved 2026-11-11	
+1IPL	1632	CONVERT	1PL.INCL	undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-ipl-3: chose "Convert all NTU 1IPL → 1PL.INCL and 1EPL → 1PL.EXCL (English 1,221, Chinese 1,212; Seediq =ta 1IPL.GEN then becomes 1PL.INCL.GEN with the rest)"	zho twin: 1PL×11; 1EPL×4 | row-approved 2026-11-11	
 COS	1613	KEEP	COS	"maintainer row-review 2026-11-11: ""approved as marker for change of state"""	zho twin: 改變狀態×583; 狀態改變×330	
 REL	1530	KEEP	REL	Leipzig: listed; standard tier keeps it	zho twin: 關係詞×1461; 關係×12 | row-approved 2026-11-11	
 CN	1524	KEEP	CN	maintainer vocabulary ruling v4 2026-11-11 (supplementary_codes.tsv)	zho twin: 量詞×5; 籃子×2 | row-approved 2026-11-11	
@@ -54,7 +54,7 @@ COND	850	KEEP	COND	Leipzig: listed; standard tier keeps it	zho twin: 條件詞×
 1S	840	CONVERT	1SG	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p1: chose "Apply"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)	zho twin: 第一人稱單數×765; 第一人稱單數主格×2	
 Q	839	KEEP	Q	Leipzig: listed; standard tier keeps it	zho twin: 疑問×710; 疑問詞×41	
 受事焦點	819	CONVERT	PV	full form of 受焦 (same code); voice standard PV	"maintainer 2026-11-15 (unvoiced-verbs audit, card unv_conversion_r2): ""go ahead and update and make a PR""; full form missed by the 2026-11-11 inventory; NTU Grammar section (+ Stories, Sentences)"	
-1EPL	811	UNDECIDED		undocumented; definition needed	zho twin: 1IPL×2	
+1EPL	811	CONVERT	1PL.EXCL	undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-ipl-3: chose "Convert all NTU 1IPL → 1PL.INCL and 1EPL → 1PL.EXCL (English 1,221, Chinese 1,212; Seediq =ta 1IPL.GEN then becomes 1PL.INCL.GEN with the rest)"	zho twin: 1IPL×2	
 IMP	806	KEEP	IMP	Leipzig: listed; standard tier keeps it	zho twin: 祈使×573; 命令式×92	
 INT	790	UNDECIDED		undocumented; definition needed	zho twin: 感嘆×626; 感嘆詞×102	
 EVI	738	UNDECIDED		undocumented; definition needed	zho twin: 知識詞×717; 之事詞×2	
@@ -605,7 +605,7 @@ AFCA	1	UNDECIDED		undocumented; definition needed	zho twin: 主焦CA×1
 非主焦	934	UNDECIDED		zho-tier code; non-actor-focus cover label (Tsou NAV twin); no cross-language ruling	eng twin: NAF×911; NAV×14 | Kavalan ×32 = suffix -a with GEN agent (tungaw-a-kita), NOT the -an voice — the 2026-11-11 Kavalan UV→PV ruling does not cover it; needs own ruling (voice audit page) | Atayal ×4: see the NAF row per-token outcomes (confirmed 2026-11-12)	"Tsou→NAF (maintainer 2026-11-12: ""Sounds like NAF->NAF…""; NAV folds to NAF as the same auxiliary class — flag if unwanted)"
 好	905	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: OK×6	
 否定詞	864	CONVERT	NEG	"approved on the derivational decision page 2026-11-15 (card M1) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: NEG×168	
-第一人稱單數	862	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: 1S×765; 1SG×21	
+第一人稱單數	862	CONVERT	1SG	zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose "All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)" (his note: "Throughout NTU, though, 第一人稱單數 -> 1SG")	eng twin: 1S×765; 1SG×21	
 條件詞	840	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: COND×840	
 附著屬格	840	CONVERT	GEN	maintainer 2026-11-17 (case page Rukai note #3/#4): "BN->NOM" / "BG, 附著屬格 -> GEN; FO, 自由斜格 -> OBL. Please point this out in notes and caveats for this corpus." All tokens are Rukai (dru)	eng twin: BG×779; BN×10	
 我	790	CONVERT	1SG	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p6: chose "Apply, with the map shown"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)	eng twin: I×8	
@@ -626,9 +626,9 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 使動	498	CONVERT	CAUS	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: CAU×171	
 填補詞	478	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: FIL×478	
 人名標記	476	CONVERT	PN	maintainer 2026-11-17: "Yes, go ahead and add those conversions." (the proposed seven composite-member rows)	eng twin: NCM×42	
-第三人稱單數	427	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: 3S×408	
+第三人稱單數	427	CONVERT	3SG	zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose "All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)" (his note: "Throughout NTU, though, 第一人稱單數 -> 1SG")	eng twin: 3S×408	
 反身	406	CONVERT	REFL	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: REFL×369	
-第二人稱單數	399	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: 2S×354; 2SG×10	
+第二人稱單數	399	CONVERT	2SG	zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose "All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)" (his note: "Throughout NTU, though, 第一人稱單數 -> 1SG")	eng twin: 2S×354; 2SG×10	
 複數	386	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: P×286; PL×72	
 工焦	366	CONVERT	OV	pairs IF×291; 4th voice; maintainer 2026-11-11: OV	eng twin: IF×291; IV×50	
 非人	359	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: NHUM×274; NH×8	
@@ -658,7 +658,7 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 遠指	122	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: DIST×122	
 表過去	118	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PAST×54	
 感嘆詞	108	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: INT×102	
-第三人稱複數	100	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: 3P×98	
+第三人稱複數	100	CONVERT	3PL	zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose "All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)" (his note: "Throughout NTU, though, 第一人稱單數 -> 1SG")	eng twin: 3P×98	
 地方	97	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PLACE×24	
 命令式	96	CONVERT	IMP	"approved on the derivational decision page 2026-11-15 (card M3) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: IMP×92	
 動貌	94	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: ASP×90	
@@ -674,7 +674,7 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 工具焦	66	CONVERT	OV	variant of 工焦	eng twin: IF×65	
 重現	65	CONVERT		"card B 2026-11-15: ""Let's do REC->ITER, 重現->ITER except for when they gloss 'arup, which gets glossed RECP."" Grammar: ma-...-n = tens circumfix (十倍數), PDF 63 — Kanakanavu-only code, mapped via override"	eng twin: REC×65	"Kanakanavu→MULT (card B 2026-11-15: ""Let's do REC->ITER, 重現->ITER except for when they gloss 'arup, which gets glossed RECP."" Grammar: ma-...-n = tens circumfix (十倍數), PDF 63) | switched ITER->MULT per maintainer 2026-11-15: ""I would have chosen MULT."""
 未完成	62	CONVERT	IPFV	approved on the derivational decision page 2026-11-15 (card M8)	eng twin: IMPFV×61	
-第二人稱複數	58	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: 2P×52	
+第二人稱複數	58	CONVERT	2PL	zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose "All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)" (his note: "Throughout NTU, though, 第一人稱單數 -> 1SG")	eng twin: 2P×52	
 疑問詞	56	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: Q×41	
 命令	56	CONVERT	IMP	"approved on the derivational decision page 2026-11-15 (card M3) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: IMP×49	
 沒有	52	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: NEG×42 | NOT swept into M1: mixed twins (NEG x23 but NEG.EXIST/not.exist/EXIST.NEG/is.there) — existential negation, own decision needed	
@@ -700,7 +700,7 @@ K主焦A	21	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng t
 役使	20	CONVERT	CAUS	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: CAU×14	
 問題	20	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: Q×14	
 參考焦	20	CONVERT	OV	variant of 指焦/RF	eng twin: RF×18	
-第一人稱複數	20	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: 1P×13	
+第一人稱複數	20	CONVERT	1PL	zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose "All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)" (his note: "Throughout NTU, though, 第一人稱單數 -> 1SG")	eng twin: 1P×13	
 介詞	20	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PREP×18	
 類別詞	20	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: NCM×20	
 使	18	CONVERT	CAUS	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: CAUS×6	
@@ -762,3 +762,4 @@ F主格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoV
 SG主格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-7: chose "Use the proposal: PN.SG.NOM"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Amis→SG.NOM
 格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-8: chose "Use the proposal: 2SG.GEN"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Tsou→GEN
 第一人稱複數排除予格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-sai-epl-2: chose "1PL.EXCL.DAT"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Saisiyat→1PL.EXCL.DAT
+1IPL屬格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-ipl-3 (as above); round 2 card ge-1ipl-2 had chosen "1IPL.GEN (separator only, like NTU's other 1IPL)", which the round-3 choice carries to 1PL.INCL.GEN	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Seediq→1PL.INCL.GEN
