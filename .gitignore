@@ -53,3 +53,7 @@ QC/utilities/OCR Audit/macos dist/
 
 # Wikipedias cleaning logs: kept by the maintainer, not distributed (2026-11-11)
 Corpora/Wikipedias/CodeAndDocs/*.log
+
+# Working notes, plans and the decision log are local to each machine, never tracked
+# (maintainer 2026-11-29, option B).
+claudeplans/
