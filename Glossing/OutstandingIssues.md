@@ -12,16 +12,14 @@ the bottom with their ruling.
   glosses *-an* LF 32 times), Sakizaya-Affixes *tu* 受格 ×1 (ge-sakizaya-tu-2, "Leave as is (copied verbatim, on the todo
   list)"; the corpus glosses *tu* 斜格 76 of 99 times), Rukai 附著式主格 ×3 / 附著斜格 ×1 (ge-rukai-bound-2, "Leave as is",
   note "Goes on todo list."; NTU Rukai keeps its Chinese person words), Seediq 受格 ×3 (ruling 2026-11-12) and Tsou 予格 ×1
-  (ruling 2026-11-18). Kanakanavu (Song) 主格 ×5 sit inside full-width parentheses (the parentheses item). Still a
-  question on the page: Rukai =aku 第一人稱單數主格.附著屬格 ×1.
-- **NTU's Chinese person words** (第一人稱單數 'first person singular' etc.; rows UNDECIDED "Latin target per g4 pending
-  decision"): 1,095 in the standard Chinese tier, 1,089 of them Rukai. Maintainer's note 2026-11-29 on the leftover 格
-  page: "Throughout NTU, though, 第一人稱單數 -> 1SG". Scope (only 第一人稱單數, or every person word) is a question on the
-  page, round 3.
-- **NTU morphemes with an English gloss but no Chinese gloss**: 145 (51 codes, 94 English words). Maintainer's note
-  2026-11-29 (card ge-bunun-two-2): "Where the Mandarin gloss for the morpheme is missing but is present in English, copy in
-  the English one (or use Mandarin equivalent if it isn't a Leipzig code)." Applied to the two Bunun =sia; the rest is a
-  question on the page, round 3.
+  (ruling 2026-11-18), and Rukai =aku 第一人稱單數主格.附著屬格 ×1 (round 3 card ge-rukai-aku-3, "Leave as is", note
+  "the issue is that it claims to be nominative and genetive simultaneously": its English is 1S.BN, bound nominative).
+  Kanakanavu (Song) 主格 ×5 sit inside full-width parentheses (the parentheses item).
+- **NTU morphemes with an English gloss but no Chinese gloss**: 145 (51 codes, 94 English words); in 72 the word's
+  Chinese gloss does not line up with its morphemes. Maintainer 2026-11-29 (round 3 card ge-zho-missing-3, "Only the two
+  Bunun =sia (done); the rest on the todo list"): "let's raise a github issue with evidence that the the english and
+  chiense glosses are sometimes out of sync, that this should be investigated systematically." Issue text drafted
+  2026-11-29, opened by the maintainer.
 - **Pronouns left as words** (2026-11-27, pronoun glosses page NSfDfqWnj1j6R3vhD2ei3x; the conversion to person-number
   labels is in Resolved). Kept as the source wrote them, undecided:
   - bare *you*, number not stated (HPS, Wakelin 41, NTU, …): "you (number not stated) -> undecided, goes on todo";
@@ -313,6 +311,12 @@ the bottom with their ruling.
   1EPLNOM → 1PL.EXCL.NOM. Hand-made standards in NTU manual_edits.xml: 那格 → 那個 (Amis), Tsou *-he* → 3PL.GEN ×3, Bunun
   *mas=sia*/*tu=sia* → OBL/COMP + =sia LOC, Seediq 1IPL屬格 → 1IPL.GEN, Saisiyat English 1.EPL.DAT → 1PL.EXCL.DAT.
   62 standard glosses by conversion, 18 by hand (W and M level).
+- **NTU person words and 1IPL/1EPL, round 3** (maintainer 2026-11-29, leftover 格 page, round 3). Card ge-person-3,
+  "All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)" (his note "Throughout NTU, though, 第一人稱單數
+  -> 1SG"); card ge-ipl-3, "Convert all NTU 1IPL → 1PL.INCL and 1EPL → 1PL.EXCL". Rows CONVERT; Seediq 1IPL屬格 →
+  1PL.INCL.GEN by a row. 6,725 standard glosses changed (W and M level). Still left: 第一人稱複數(INCL) etc. become
+  1PL(INCL), the parentheses item; 9 odd person words (bare 第三人稱 ×2, 第一人稱 ×1, 第二人稱 ×1, 第一人稱包含式複數 ×1,
+  and 3 fused with another label, one of them the =aku above) stay Chinese.
 
 - **Glosses that are only the source's "?" had no standard twin** (maintainer 2026-11-27, Paiwan plan page
   4ianLHbinfCpaEQEsZG96b, card r7b: "Yes, fix it, tests first"). apply_gloss_standard skipped a gloss with no text of its
