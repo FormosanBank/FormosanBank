@@ -820,3 +820,78 @@ def test_a_variant_form_gets_no_phon_of_its_own(tmp_path):
     _run(corpus)
     root = ET.parse(xml_path).getroot()
     assert [p.get("ver") for p in root.findall(".//PHON")] == [None]
+
+
+# --- POL-021: <UNCLEAR/> inside a sentence FORM stays in place in the S-level PHON ---
+# Maintainer 2026-11-29: "if this is happening at the S level, then we should adjust
+# add_phonology.py to leave <UNCLEAR/> in place at the S PHON level."
+
+_UNCLEAR_XML = """<?xml version='1.0' encoding='utf-8'?>
+<TEXT id="t" xml:lang="trv" dialect="Truku" source="x" copyright="CC BY-NC 4.0" citation="x" BibTeX_citation="x">
+  <S id="inline"><FORM kindOf="original">Ma wada ungat<UNCLEAR/> qpatur ta da.</FORM></S>
+  <S id="lead"><FORM kindOf="original"><UNCLEAR/> ka lungaw da.</FORM></S>
+  <S id="only"><FORM kindOf="original"><UNCLEAR/></FORM></S>
+  <S id="plain"><FORM kindOf="original">Ma wada qpatur.</FORM>
+    <W id="plain_w1"><FORM kindOf="original">ma</FORM></W></S>
+</TEXT>
+"""
+
+
+def _phon_of(path: Path, sid: str, kind: str = "original") -> ET.Element:
+    root = ET.parse(path).getroot()
+    s = root.find(f".//S[@id='{sid}']")
+    return s.find(f"PHON[@kindOf='{kind}']")
+
+
+def test_inline_unclear_kept_at_its_position_in_sentence_phon(tmp_path):
+    xml_path = _write_corpus(tmp_path, "Truku", "t.xml", _UNCLEAR_XML)
+    result = _run(tmp_path, orthography="Ortho94", target_column="Truku")
+    assert result.returncode == 0, result.stderr
+    phon = _phon_of(xml_path, "inline")
+    # text before the gap, the marker, then the text after it
+    assert phon.text == "ma wada uŋat"
+    kids = list(phon)
+    assert [k.tag for k in kids] == ["UNCLEAR"]
+    assert kids[0].tail == " qpatuɾ ta da"
+    lead = _phon_of(xml_path, "lead")
+    assert (lead.text or "") == "" and [k.tag for k in lead] == ["UNCLEAR"]
+    assert lead[0].tail == " ka luŋaw da"
+
+
+def test_sentence_that_is_only_unclear_keeps_empty_phon(tmp_path):
+    xml_path = _write_corpus(tmp_path, "Truku", "t.xml", _UNCLEAR_XML)
+    assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
+    phon = _phon_of(xml_path, "only")
+    assert (phon.text or "") == "" and len(phon) == 0
+
+
+def test_sentence_without_unclear_unchanged(tmp_path):
+    xml_path = _write_corpus(tmp_path, "Truku", "t.xml", _UNCLEAR_XML)
+    assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
+    phon = _phon_of(xml_path, "plain")
+    assert phon.text == "ma wada qpatuɾ" and len(phon) == 0
+
+
+def test_inline_unclear_rerun_is_stable(tmp_path):
+    # Only the sentences this change touches; a FORM that is only <UNCLEAR/> has a
+    # separate, pre-existing rerun difference (pretty-printer whitespace) on main.
+    xml = _UNCLEAR_XML.replace(
+        '  <S id="only"><FORM kindOf="original"><UNCLEAR/></FORM></S>\n', "")
+    assert 'id="only"' not in xml
+    xml_path = _write_corpus(tmp_path, "Truku", "t.xml", xml)
+    assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
+    first = xml_path.read_text(encoding="utf-8")
+    assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
+    assert xml_path.read_text(encoding="utf-8") == first
+
+
+def test_unclear_only_sentence_rerun_is_stable(tmp_path):
+    # Audit card a4-rerun (maintainer 2026-11-29: "Yes, fix it (same branch)"): a second
+    # run must not write the pretty-printer's whitespace into an empty PHON.
+    xml_path = _write_corpus(tmp_path, "Truku", "t.xml", _UNCLEAR_XML)
+    assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
+    first = xml_path.read_text(encoding="utf-8")
+    assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
+    assert xml_path.read_text(encoding="utf-8") == first
+    phon = _phon_of(xml_path, "only")
+    assert (phon.text or "") == "" and len(phon) == 0
