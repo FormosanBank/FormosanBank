@@ -30,10 +30,11 @@ def load():
 
 def w_tokens(text: str) -> list[str]:
     """The W FORMs a sentence FORM yields (build_xml.add_word_tier): whitespace
-    tokens with a letter or digit, split at a comma between letters, commas
-    dropped (no commas in a W FORM, maintainer 2026-11-29)."""
+    tokens with a letter or digit, split at a comma between letters, then
+    build_xml.w_form (no commas or edge punctuation in a W FORM)."""
+    from build_xml import w_form
     tokens = [t for t in text.split() if re.search(r"\w", t)]
-    pieces = [p.replace(",", "") for t in tokens for p in re.split(r"(?<=\w),(?=\w)", t)]
+    pieces = [w_form(p) for t in tokens for p in re.split(r"(?<=\w),(?=\w)", t)]
     return [p for p in pieces if re.search(r"\w", p)]
 
 class TestEntryXML(unittest.TestCase):

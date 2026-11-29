@@ -222,7 +222,11 @@ folder, in this order:
    quotation glyphs normalized), English TRANSLs with editorial parentheticals
    moved to `TRANSL/@notes` by `QC/utilities/parentheticals.py`, and a W tier
    whose words carry their printed glosses (a printed footnote becomes
-   `Source footnote:` in the gloss's `@notes`). Every `<TEXT>` gets the
+   `Source footnote:` in the gloss's `@notes`). A W FORM, here and in the
+   examples, carries no comma and no sentence punctuation, quotation mark or
+   bracket at its edges; the sentence FORM keeps them as printed. The
+   apostrophe stays (it is the glottal-stop letter), and so does the final dot
+   of Blust's abbreviation *lh.a.q.* "deer". Every `<TEXT>` gets the
    citation, BibTeX citation, `copyright="CC BY-NC 4.0"`, `xml:lang="ssf"`,
    `glottocode="thao1240"` and `dialect="Thao"`. It replaces its output folder
    wholesale, which is why it runs first.
