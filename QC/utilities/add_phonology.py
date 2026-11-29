@@ -403,7 +403,12 @@ def _write_phonology(
             for marker in unclear:
                 ET.SubElement(phon, "UNCLEAR").tail = phonologize(marker.tail or "", profile)
         else:
-            phon.text = phonologize(_form_text(form), profile)
+            text = _form_text(form)
+            # A FORM that is only <UNCLEAR/> is written by the pretty-printer over
+            # several lines, so its "text" on a rerun is whitespace; that must give
+            # the same empty PHON as the first run (maintainer 2026-11-29, audit card
+            # a4-rerun: "Yes, fix it (same branch)").
+            phon.text = phonologize(text, profile) if text.strip() else None
         changed += 1
     return changed
 

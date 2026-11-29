@@ -883,3 +883,15 @@ def test_inline_unclear_rerun_is_stable(tmp_path):
     first = xml_path.read_text(encoding="utf-8")
     assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
     assert xml_path.read_text(encoding="utf-8") == first
+
+
+def test_unclear_only_sentence_rerun_is_stable(tmp_path):
+    # Audit card a4-rerun (maintainer 2026-11-29: "Yes, fix it (same branch)"): a second
+    # run must not write the pretty-printer's whitespace into an empty PHON.
+    xml_path = _write_corpus(tmp_path, "Truku", "t.xml", _UNCLEAR_XML)
+    assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
+    first = xml_path.read_text(encoding="utf-8")
+    assert _run(tmp_path, orthography="Ortho94", target_column="Truku").returncode == 0
+    assert xml_path.read_text(encoding="utf-8") == first
+    phon = _phon_of(xml_path, "only")
+    assert (phon.text or "") == "" and len(phon) == 0
