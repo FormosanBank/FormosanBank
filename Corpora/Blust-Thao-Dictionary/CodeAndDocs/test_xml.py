@@ -172,12 +172,13 @@ class XMLTests(unittest.TestCase):
             sum(len(root.findall('.//TRANSL[@ver="alt"]')) for root in self.roots),
             2,
         )
-        # 25 after the T10 italic gloss face was admitted (was 29). Counted
-        # over the interlinear words: the dictionary examples are glossed as
-        # wholes, so none of their W or M carries a TRANSL at all.
-        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 25)
+        # Counted over the interlinear words: the dictionary examples are
+        # glossed as wholes, so none of their W or M carries a TRANSL at all.
+        # 26 includes izaháy in text 2, sentence 26, left unglossed by the hand
+        # edit in manual_edits.xml.
+        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 26)
         self.assertEqual(
-            sum(1 for word in words if word.find("TRANSL") is not None), 2517
+            sum(1 for word in words if word.find("TRANSL") is not None), 2516
         )
 
     def test_metadata_and_canonical_routing(self) -> None:

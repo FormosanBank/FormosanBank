@@ -126,7 +126,7 @@ def shared_pipeline(formosanbank: Path, python: Path, temporary: Path,
             "--corpora_path",
             str(xml_root),
             "--manual_file",
-            str(temporary / "no-manual-edits.xml"),
+            str(Path(__file__).resolve().parent / "manual_edits.xml"),
         ]
     )
     run(

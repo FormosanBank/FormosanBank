@@ -254,8 +254,12 @@ folder, in this order:
      The label is the example's own where Blust prints one after the example
      (six on p. 376), otherwise its sense's. No other W, and no M, has a gloss.
 3. **`QC/cleaning/apply_manual_edits.py --corpora_path <tmp>/XML --manual_file
-   <tmp>/no-manual-edits.xml`.** That file does not exist, so nothing is
-   applied: this corpus records no hand edits.
+   CodeAndDocs/manual_edits.xml`.** Re-applies the hand edits recorded there
+   (by `QC/utilities/capture_manual_edits.py`). There is one: in text 2,
+   sentence 26 (printed p. 252), Blust prints "(when)" under *riqazan* and
+   "was-seen" under *izaháy*; "(when)" is an alternative translation of *Numa*,
+   so *Numa* is glossed "Then (when)", *riqazan* "was-seen", and *izaháy* has
+   no gloss.
 4. **`QC/cleaning/clean_xml.py --corpora_path <tmp>/XML --reference_dir
    QC/validation/reference`.** The shared cleaner, run once over all 21 files.
 5. **`QC/utilities/standardize.py --tsv_path

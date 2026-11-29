@@ -7,7 +7,7 @@
 #   1b. build_entry_xml.py                corpus-local; the headword entries and
 #                                         the example sentences, from the schema
 #                                         parse. Additive, so it goes second.
-#   2. QC/cleaning/apply_manual_edits.py  no-op (this corpus records none)
+#   2. QC/cleaning/apply_manual_edits.py  CodeAndDocs/manual_edits.xml (hand edits)
 #   3. QC/cleaning/clean_xml.py
 #   4. QC/utilities/standardize.py        --tsv_path Thao_Blust2003_113.tsv
 #   5. QC/utilities/add_phonology.py      --orthography Blust2003
