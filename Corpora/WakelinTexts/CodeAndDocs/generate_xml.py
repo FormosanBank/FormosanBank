@@ -527,6 +527,16 @@ def apply_print_corrections(root, name, corrections):
     return applied
 
 
+def apply_header_corrections(root, name, corrections):
+    """Fix TEXT attributes the way apply_print_corrections fixes nodes."""
+    for entry in corrections:
+        attribute = entry["attribute"]
+        if root.get(attribute) != entry["expect"]:
+            raise SystemExit(f"{name} TEXT/@{attribute}: snapshot reads "
+                             f"{root.get(attribute)!r}, correction expects {entry['expect']!r}")
+        root.set(attribute, entry["value"])
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--snapshot", default=str(CODE_ROOT / "pre_correction_snapshot"))
@@ -544,8 +554,10 @@ def main() -> int:
     for d in table:
         by_sentence.setdefault(d["file"], {})[d["sentence"]] = d
 
-    corrections = json.loads(
-        Path(args.print_corrections).read_text(encoding="utf-8"))["corrections"]
+    correction_data = json.loads(
+        Path(args.print_corrections).read_text(encoding="utf-8"))
+    corrections = correction_data["corrections"]
+    header_corrections = correction_data["header_corrections"]
     snapshot = Path(args.snapshot)
     out_root = Path(args.xml_dir)
     total = {"S": 0, "variant": 0, "split": 0, "keep_primary": 0, "corrected": 0}
@@ -557,6 +569,7 @@ def main() -> int:
         root = tree.getroot()
         if root.findall(".//FORM[@kindOf='standard']") or root.findall(".//PHON"):
             raise SystemExit(f"{src}: snapshot must carry no derived tiers")
+        apply_header_corrections(root, name, header_corrections)
         total["corrected"] += apply_print_corrections(root, name, corrections)
         decisions = by_sentence.get(name, {})
         rebuilt = []
