@@ -83,7 +83,7 @@ FAC	316	UNDECIDED		undocumented; definition needed	zho twin: 表事實×147; 事
 NI	312	UNDECIDED		undocumented; definition needed		
 FO	308	CONVERT	OBL	maintainer 2026-11-17 (case page Rukai note #3/#4): "BN->NOM" / "BG, 附著屬格 -> GEN; FO, 自由斜格 -> OBL. Please point this out in notes and caveats for this corpus." All tokens are Rukai (dru)	zho twin: 自由斜格×302; 自由主題格×4 — free oblique	
 PI	302	UNDECIDED		undocumented; definition needed		
-NEU	285	UNDECIDED		registered 2026-11-18 per the approved vocabulary line (NEU (Atayal)) + maintainer 2026-11-18: "Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline." (case page mapping tables, v36)	zho twin: 中性格×273; 屬格×2	Atayal→NEU
+NEU	285	UNDECIDED		registered 2026-11-18 per the approved vocabulary line (NEU (Atayal)) + maintainer 2026-11-18: "Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline." (case page mapping tables, v36) | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-kkv-neu-2: chose "1SG.NOM (the Kanakanavu grammar: iku is the free nominative)" + note "Convert English to 1SG.NOM as well."	zho twin: 中性格×273; 屬格×2	Atayal→NEU Kanakanavu→NOM
 PASS	278	KEEP	PASS	Leipzig: listed; standard tier keeps it	zho twin: 被動×264; 被動式×2	
 RF	275	CONVERT	OV	voice: NTU point D referential focus = 4th voice; maintainer 2026-11-11: OV	zho twin: 指焦×176; 參焦×61	
 CLF	264	KEEP	CLF	Leipzig: listed; standard tier keeps it	zho twin: 量詞×26	
@@ -223,7 +223,7 @@ UNGWA	10	UNDECIDED		undocumented; definition needed
 ME	10	UNDECIDED		undocumented; definition needed		
 TO	10	UNDECIDED		undocumented; definition needed		
 KAVA	9	UNDECIDED		undocumented; definition needed	zho twin: K主焦A×9	
-3SGGEN	8	UNDECIDED		undocumented; definition needed	zho twin: 3SG屬格×2	
+3SGGEN	8	UNDECIDED		undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose "Insert the separators (one row per block)"	zho twin: 3SG屬格×2	Kavalan→3SG.GEN Saisiyat→3SG.GEN Sakizaya→3SG.GEN Seediq→3SG.GEN
 MK	8	UNDECIDED		undocumented; definition needed		
 EXSIT	8	UNDECIDED		undocumented; definition needed	zho twin: 存在×6; 存在詞×2	
 KN	8	UNDECIDED		undocumented; definition needed		
@@ -274,7 +274,7 @@ GEM	4	UNDECIDED		undocumented; definition needed	zho twin: 屬格×4
 K	4	UNDECIDED		undocumented; definition needed		
 2EPL	4	UNDECIDED		undocumented; definition needed		
 MN	4	UNDECIDED		undocumented; definition needed		
-1IPLNOM	4	UNDECIDED		undocumented; definition needed		
+1IPLNOM	4	UNDECIDED		undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose "Insert the separators (one row per block)" + note "1IPLNOM->1PL.INCL.NOM"		Seediq→1PL.INCL.NOM Kanakanavu→1PL.INCL.NOM
 MP	4	UNDECIDED		undocumented; definition needed		
 EXIXT	4	UNDECIDED		undocumented; definition needed	zho twin: 存在×4	
 EMPH	4	UNDECIDED		undocumented; definition needed	zho twin: 強調×4	
@@ -292,7 +292,7 @@ NP	4	UNDECIDED			zho twin: 人名×4 | seeded KEEP in error: not in the Leipzig 
 TALA	4	UNDECIDED		undocumented; definition needed		
 BANG	4	UNDECIDED		undocumented; definition needed		
 AW	4	UNDECIDED		undocumented; definition needed		
-3SGNOM	4	UNDECIDED		undocumented; definition needed		
+3SGNOM	4	UNDECIDED		undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose "Insert the separators (one row per block)"		Saisiyat→3SG.NOM Sakizaya→3SG.NOM
 LI	4	UNDECIDED		undocumented; definition needed		
 MEI	4	UNDECIDED		undocumented; definition needed		
 ISAW	4	UNDECIDED		undocumented; definition needed		
@@ -304,7 +304,7 @@ VIST	4	UNDECIDED		undocumented; definition needed	zho twin: 可見×4
 O	4	UNDECIDED		undocumented; definition needed		
 NU	4	UNDECIDED		undocumented; definition needed		
 NAW	4	UNDECIDED		undocumented; definition needed		
-1IPLGEN	4	UNDECIDED		undocumented; definition needed		
+1IPLGEN	4	UNDECIDED		undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose "Insert the separators (one row per block)" + note "1IPLGEN>1PL.INCL.GEN"		Kavalan→1PL.INCL.GEN
 NYA	4	UNDECIDED		undocumented; definition needed		
 QAY	4	UNDECIDED		undocumented; definition needed		
 AI	4	UNDECIDED		undocumented; definition needed		
@@ -343,7 +343,7 @@ TNG	2	UNDECIDED		undocumented; definition needed
 PG	2	UNDECIDED		undocumented; definition needed		
 KOM	2	UNDECIDED		undocumented; definition needed	zho twin: 主格×2	
 1EPF	2	UNDECIDED		undocumented; definition needed	zho twin: 1EPL×2	
-1EPLNOM	2	UNDECIDED		undocumented; definition needed		
+1EPLNOM	2	UNDECIDED		undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose "Insert the separators (one row per block)" + note "1EPLNOM->1PL.EXCL.NOM"		Seediq→1PL.EXCL.NOM
 SO	2	UNDECIDED		undocumented; definition needed		
 3EPL	2	UNDECIDED		undocumented; definition needed		
 PIRI	2	UNDECIDED		undocumented; definition needed		
@@ -359,7 +359,7 @@ PERF	2	CONVERT	PFV	maintainer 2026-11-28 (chat): "Yes, I want PERF->PFV. (Obviou
 PAR	2	UNDECIDED		undocumented; definition needed	zho twin: 助詞×2	
 PFP	2	UNDECIDED		undocumented; definition needed	zho twin: 介紹P×2	
 FUF	2	CONVERT	FUT	"approved on the derivational decision page 2026-11-15 (card M5) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	zho twin: 未來×2	
-2SGGEN	2	UNDECIDED		undocumented; definition needed		
+2SGGEN	2	UNDECIDED		undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose "Insert the separators (one row per block)"		Tsou→2SG.GEN
 NOA	2	UNDECIDED		undocumented; definition needed		
 RT	2	UNDECIDED		undocumented; definition needed		
 PFC	2	UNDECIDED		undocumented; definition needed	zho twin: 完成×2	
@@ -543,7 +543,7 @@ TAN	2	UNDECIDED		undocumented; definition needed
 MASI	2	UNDECIDED		undocumented; definition needed		
 COP	2	KEEP	COP	Leipzig: listed; standard tier keeps it	zho twin: 是×2	
 SAVA	2	UNDECIDED		undocumented; definition needed	zho twin: S主焦A×1; S主焦×1	
-1SGGEN	2	UNDECIDED		undocumented; definition needed		
+1SGGEN	2	UNDECIDED		undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose "Insert the separators (one row per block)"		Kanakanavu→1SG.GEN
 IPM	2	UNDECIDED		undocumented; definition needed	zho twin: 使役×2	
 RV	2	UNDECIDED		undocumented; definition needed	zho twin: 原因焦點×2	
 未完成貌	2	CONVERT	IPFV	approved on the derivational decision page 2026-11-15 (card M8) — variant spelling of 未完成		
@@ -595,7 +595,7 @@ AFCA	1	UNDECIDED		undocumented; definition needed	zho twin: 主焦CA×1
 狀態	1474	CONVERT	STAT	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: STAT×1134	"Bunun→DUR (card A2 choice ""dur"" 2026-11-15: 布農語語法概論 PDF 146, al- is 持續貌2 durative, like Mandarin 著; fn.26 names -al)"
 未來	1452	CONVERT	FUT	"approved on the derivational decision page 2026-11-15 (card M5) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: FUT×1359	
 所有格	1259	CONVERT	POSS	maintainer 2026-11-17: "Yes, go ahead and add those conversions." (the proposed seven composite-member rows)	eng twin: POSS×1217; GEN×10	"Rukai→GEN (case page Rukai note 2026-11-17: ""所有格->GEN""; Rukai 所有格 ×5 all pair with eng GEN, unlike the POSS pairing elsewhere)" Kanakanavu→GEN
-受格	1233	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: ACC×1166; PF×28 | maintainer 2026-11-18: "Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline." (case page mapping tables, v36) — Bunun via mas/pronoun-series context rules (the -un/tu voice slips drop, i.e. stay verbatim); Tsou via the voice rules + i-he verbatim; Seediq ×3 and Amis ×1 strays stay verbatim	Atayal→ACC Saisiyat→ACC Rukai→OBL Kanakanavu→OBL
+受格	1233	UNDECIDED		zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-amis-tu-2: chose "Use the proposal: OBL (add Amis→OBL to the 受格 row)" | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-kavalan-tu-2: chose "OBL (NTU's English, NTU's other 581)"	eng twin: ACC×1166; PF×28 | maintainer 2026-11-18: "Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline." (case page mapping tables, v36) — Bunun via mas/pronoun-series context rules (the -un/tu voice slips drop, i.e. stay verbatim); Tsou via the voice rules, i-he 3PL.受格 by hand edit (manual_edits.xml, 2026-11-29); Seediq ×3 strays stay verbatim; Amis ×1 and Kavalan ×1 → OBL (2026-11-29)	Atayal→ACC Saisiyat→ACC Rukai→OBL Kanakanavu→OBL Amis→OBL Kavalan→OBL
 介系詞	1233	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PREP×963	
 處所	1188	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: LOC×1169 | maintainer 2026-11-18: "Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline." (case page mapping tables, v36) — other languages' 處所 (ckv ×19, xsy ×7) not in the approved tables, left verbatim	Rukai→LOC Kanakanavu→LOC
 不可見	1122	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: INV×916; INVIS×200	
@@ -639,7 +639,7 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 近距	306	CONVERT	PROX	maintainer 2026-11-17: "Yes, go ahead and add those conversions." (the proposed seven composite-member rows)	eng twin: PROX×230	
 自由斜格	306	CONVERT	OBL	maintainer 2026-11-17 (case page Rukai note #3/#4): "BN->NOM" / "BG, 附著屬格 -> GEN; FO, 自由斜格 -> OBL. Please point this out in notes and caveats for this corpus." All tokens are Rukai (dru)	eng twin: FO×302	
 排除	287	CONVERT	EXCL	maintainer 2026-11-16 (unvoiced-verbs audit round 8, ntu_in_ex_r8): "Approved EXCEPT for the -in/=en suffix in Kanakanavu, which should be glossed as #IN."	eng twin: EXCL×209	
-中性格	273	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: NEU×273 | maintainer 2026-11-18: "Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline." (case page mapping tables, v36) — NEU registered (approved vocabulary: NEU (Atayal))	Atayal→NEU
+中性格	273	UNDECIDED		zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-kkv-neu-2: chose "1SG.NOM (the Kanakanavu grammar: iku is the free nominative)"	eng twin: NEU×273 | maintainer 2026-11-18: "Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline." (case page mapping tables, v36) — NEU registered (approved vocabulary: NEU (Atayal))	Atayal→NEU Kanakanavu→NOM
 被動	272	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PASS×264	
 情態	236	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: MOD×229	
 有	216	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: EXIST×16	
@@ -751,3 +751,14 @@ EX	118	CONVERT	EXCL	maintainer 2026-11-16 (unvoiced-verbs audit round 8, ntu_in_
 1PL屬格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), card ge-fused: chose "Use the proposal: the column “proposed Chinese standard”, one conversion row per block"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Seediq→1PL.GEN
 遠距斜格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), card ge-fused: chose "Use the proposal: the column “proposed Chinese standard”, one conversion row per block"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Bunun→DIST.OBL
 1SG所有格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), card ge-fused: chose "Use the proposal: the column “proposed Chinese standard”, one conversion row per block"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Sakizaya→1SG.POSS
+協格	4	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-com-2: chose "OBL (the English twin and the other 斜格 glosses)"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Amis→OBL Tsou→OBL
+賓格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-rukai-ki-2: chose "Use the proposal: OBL (a 賓格 row with Rukai→OBL)"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Rukai→OBL
+煮格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-1: chose "Use the proposal: NOM"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Atayal→NOM
+謝格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-2: chose "Use the proposal: DIST.OBL"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Bunun→OBL
+SGyg格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-3: chose "Use the proposal: 3SG.NOM"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Bunun→NOM
+數格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-4: chose "Use the proposal: 3SG.GEN"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Rukai→GEN
+主性格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-5: chose "A different code (note)" + note "1SG.NOM For now, anyway, pending Li-May's response."	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Atayal→NOM
+F主格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-6: chose "Use the proposal: NOM"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Seediq→NOM
+SG主格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-7: chose "Use the proposal: PN.SG.NOM"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Amis→SG.NOM
+格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-typo-8: chose "Use the proposal: 2SG.GEN"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Tsou→GEN
+第一人稱複數排除予格	1	UNDECIDED		maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-sai-epl-2: chose "1PL.EXCL.DAT"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Saisiyat→1PL.EXCL.DAT
