@@ -8,13 +8,15 @@ FROM mcr.microsoft.com/devcontainers/python:1-3.12-bookworm
 # Tooling the QC + audio pipelines need beyond Python:
 #   git-lfs : audio assets pulled via LFS
 #   jq      : used by download_audio_data.sh scripts
+#   poppler-utils, mupdf-tools : pdftotext and mutool, which dev-repo builds and
+#             tests use to re-extract a corpus from its source PDF
 # (git, build tools, and a non-root `vscode` user already ship in the base image.)
 # Drop the bundled yarn apt source first: its GPG key is expired in the base
 # image and breaks `apt-get update`. We don't need yarn here.
 RUN rm -f /etc/apt/sources.list.d/yarn.list \
     && apt-get update \
     && apt-get install -y --no-install-recommends \
-        git-lfs jq \
+        git-lfs jq poppler-utils mupdf-tools \
         iptables ipset dnsutils aggregate \
     && rm -rf /var/lib/apt/lists/* \
     && git lfs install --system
