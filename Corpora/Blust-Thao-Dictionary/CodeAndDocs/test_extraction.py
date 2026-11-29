@@ -49,7 +49,7 @@ class ExtractionTests(unittest.TestCase):
             {
                 "dictionary_examples": 8368,
                 "discarded_runs": 0,
-                "interlinear_words": 2531,
+                "interlinear_words": 2543,
                 "text_sentences": 166,
                 "texts": 5,
                 "total_sentences": 8534,
@@ -152,9 +152,11 @@ class ExtractionTests(unittest.TestCase):
             for word in sentence["words"]
             if word["gloss"] is None
         ]
-        # 23 after the T10 italic gloss face was admitted; four of the
-        # original 27 were `funfun` glossed as itself in italics.
-        self.assertEqual(len(missing), 23)
+        # Words Blust prints no gloss under (one gloss over two words, as in
+        # kman tup "follow"). Reading the T10 italic face keeps `funfun` glossed
+        # as itself; splitting at visible gaps gives each of two glosses set
+        # close together its own word (Shlilitun "little-people", miku "want").
+        self.assertEqual(len(missing), 18)
 
     def test_printed_footnotes_reach_the_word_they_mark(self) -> None:
         notes = {

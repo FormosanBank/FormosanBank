@@ -183,11 +183,15 @@ them; it reads their committed output.
 - `CodeAndDocs/parse_entries.py` parses the dictionary against a declared
   schema and writes `CodeAndDocs/entry-records.json`.
 
-The deterministic extraction contains five texts with 166 sentences and 2,531
+The deterministic extraction contains five texts with 166 sentences and 2,543
 raw aligned word positions, plus 8,368 dictionary examples. Explicitly optional
 material and slash alternatives are expanded mechanically into complete
-records, producing 167 text sentences with 2,542 aligned word positions and
-8,630 dictionary sentences. Custom PDF glyphs, line-break hyphenation,
+records, producing 167 text sentences with 2,554 aligned word positions and
+8,630 dictionary sentences. In the texts, a visible gap (over 0.6 pt) inside what
+the PDF sets as one run of letters is a word boundary, in the Thao line and,
+where the later piece starts under a Thao word, in the gloss line (*makiara sa*,
+*Shlilitun* "little-people" + *miku* "want"); the small-capitals Thao word *A*
+is read as a word. Custom PDF glyphs, line-break hyphenation,
 dictionary column order, and inline italic terms are handled explicitly in
 `CodeAndDocs/pdf_text.py` and `CodeAndDocs/extract_source.py`. The recorded
 visual review is in `CodeAndDocs/source-fidelity-review.json`.

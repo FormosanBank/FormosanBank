@@ -70,7 +70,7 @@ class TestEntryXML(unittest.TestCase):
     # -- ids (POL-037) ---------------------------------------------------
     def test_the_five_interlinear_texts_are_published(self):
         """They come from build_xml.py; without them the corpus loses
-        Blust's only running prose - 167 sentences and 2,542 interlinear
+        Blust's only running prose - 167 sentences and 2,554 interlinear
         word forms."""
         self.assertEqual(len(self.texts), 5, sorted(self.texts))
         text_s = [s for r in self.texts.values() for s in r.findall('S')]

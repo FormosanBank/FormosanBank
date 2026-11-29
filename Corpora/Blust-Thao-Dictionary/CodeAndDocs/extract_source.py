@@ -73,14 +73,11 @@ NOTE_INDENT = 18.0
 # Slack on the body indent, absorbing the sub-point of jitter between rows.
 BODY_TOLERANCE = 2.0
 
-# Type3 extraction drops the printed A immediately after an opening quotation
-# mark at these three positions. The aligned gloss and rendered page both show
-# the missing source word as A. Indices are zero-based within the sentence.
-TEXT_WORD_REPAIRS = {
-    (5, 66, 4): ("`", "`FUT", "`A"),
-    (5, 69, 3): ("`", "`FUT", "`A"),
-    (5, 95, 15): ("`", "`A", "`A"),
-}
+# Word-form repairs, keyed (text, sentence, zero-based word index) -> (expected
+# form, expected gloss, replacement form). Empty: the three it held restored the
+# small-capitals A after an opening quotation mark, which _tokenize_source_row
+# now reads (TEXT_SOURCE_FONTS).
+TEXT_WORD_REPAIRS: dict[tuple[int, int, int], tuple[str, str, str]] = {}
 
 
 # Printed p. 291 (PDF p. 301) is the one page of the dictionary typeset in a
@@ -186,15 +183,40 @@ def _numeric_markers(row: Row) -> list[Span]:
     ]
 
 
+# A visible gap inside a joined group is a word boundary. Pieces of one printed
+# word sit at most 0.1 pt apart in the Thao line (0.4 pt in the gloss line);
+# the gaps between two printed words that the 2.2 pt rule joins measure 1.7 to
+# 3.2 pt (makiara sa, mzai A, man\u00ed qali, ...). 0.6 pt separates the two.
+WORD_GAP = 0.6
+# The small-capitals Thao word A (T3) is a word of the interlinear source line
+# (text 5, sentences 59, 66, 69 and 95).
+TEXT_SOURCE_FONTS = {"T11", "T3"}
+
+
+def _split_at_gaps(group: list[Span]) -> list[list[Span]]:
+    pieces = [[group[0]]]
+    for previous, span in zip(group, group[1:]):
+        if span.x0 - previous.x1 > WORD_GAP:
+            pieces.append([span])
+        else:
+            pieces[-1].append(span)
+    return pieces
+
+
 def _tokenize_source_row(row: Row) -> tuple[list[dict[str, Any]], list[Span]]:
     markers = _numeric_markers(row)
-    content = [span for span in row.spans if span.font == "T11"]
-    groups: list[list[Span]] = []
+    content = [
+        span
+        for span in row.spans
+        if span.font in TEXT_SOURCE_FONTS and (span.font == "T11" or span.text.strip())
+    ]
+    joined: list[list[Span]] = []
     for span in sorted(content, key=lambda item: item.x0):
-        if groups and span.x0 - max(item.x1 for item in groups[-1]) <= 2.2:
-            groups[-1].append(span)
+        if joined and span.x0 - max(item.x1 for item in joined[-1]) <= 2.2:
+            joined[-1].append(span)
         else:
-            groups.append([span])
+            joined.append([span])
+    groups = [piece for group in joined for piece in _split_at_gaps(group)]
     tokens = [
         {
             "x0": min(span.x0 for span in group),
@@ -244,12 +266,27 @@ def _aligned_glosses(
         (span for span in gloss_row.spans if span.font in GLOSS_FONTS),
         key=lambda item: item.x0,
     )
-    groups: list[list[Span]] = []
+    joined: list[list[Span]] = []
     for span in spans:
-        if groups and span.x0 - max(item.x1 for item in groups[-1]) <= 2.2:
-            groups[-1].append(span)
+        if joined and span.x0 - max(item.x1 for item in joined[-1]) <= 2.2:
+            joined[-1].append(span)
         else:
-            groups.append([span])
+            joined.append([span])
+    # Split a joined gloss at a visible gap where the later piece starts under a
+    # Thao word (within 2.5 pt of its left edge): two printed glosses set close
+    # together ("little-people" + "want"), not a gloss and its punctuation.
+    groups: list[list[Span]] = []
+    for group in joined:
+        piece = [group[0]]
+        for previous, span in zip(group, group[1:]):
+            if span.x0 - previous.x1 > WORD_GAP and any(
+                abs(span.x0 - token["x0"]) <= 2.5 for token in tokens
+            ):
+                groups.append(piece)
+                piece = [span]
+            else:
+                piece.append(span)
+        groups.append(piece)
 
     assigned: list[list[list[Span]]] = [[] for _ in tokens]
     for group in groups:

@@ -153,8 +153,8 @@ class XMLTests(unittest.TestCase):
         morphemes = [morpheme for root in self.roots for morpheme in root.findall(".//M")]
         self.assertEqual(len(self.roots), 13)
         self.assertEqual(len(self.sentences), 8797)
-        # 2,542 interlinear words plus 53,124 dictionary-example words.
-        self.assertEqual(len(words), 55678)
+        # 2,554 interlinear words plus 53,136 dictionary-example words.
+        self.assertEqual(len(words), 55690)
         # Only the dictionary examples are morphologically segmented in print,
         # so only they carry an M tier (POL-023, per sentence).
         self.assertEqual(len(morphemes), 74221)
@@ -164,7 +164,7 @@ class XMLTests(unittest.TestCase):
             if root.get("id", "").startswith("blust_2003_thao_text_")
             for word in root.findall(".//W")
         ]
-        self.assertEqual(len(text_words), 2542)
+        self.assertEqual(len(text_words), 2554)
         self.assertEqual(
             sum(len(word.findall("M")) for word in text_words), 0
         )
@@ -174,11 +174,11 @@ class XMLTests(unittest.TestCase):
         )
         # Counted over the interlinear words: the dictionary examples are
         # glossed as wholes, so none of their W or M carries a TRANSL at all.
-        # 26 includes izaháy in text 2, sentence 26, left unglossed by the hand
+        # 21 includes izaháy in text 2, sentence 26, left unglossed by the hand
         # edit in manual_edits.xml.
-        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 26)
+        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 21)
         self.assertEqual(
-            sum(1 for word in words if word.find("TRANSL") is not None), 2516
+            sum(1 for word in words if word.find("TRANSL") is not None), 2533
         )
 
     def test_metadata_and_canonical_routing(self) -> None:
@@ -298,7 +298,7 @@ class XMLTests(unittest.TestCase):
                 ).split(" ")
                 for expected, word in zip(normalized_words, words, strict=True):
                     self.assertEqual(word.find('FORM[@kindOf="original"]').text, expected)
-        self.assertEqual(expected_word_count, 2542)
+        self.assertEqual(expected_word_count, 2554)
 
     def test_literal_notes_and_translation_alternatives(self) -> None:
         literal = self.sentence_by_id["blust-dict-p0431-e003"]
