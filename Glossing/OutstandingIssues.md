@@ -61,9 +61,6 @@ the bottom with their ruling.
   itself) per the maintainer; to ask the NTU maintainer what it stands for.
 - **NTU Rukai =nay/nayane glossed (IN) ×3** (2026-11-16): the same forms are (EX) 排除 ×56; all 3 are in
   20200530-FW-Ludwig S1–S3, both tiers agreeing. Converted as written (INCL); to ask the NTU maintainer.
-- **NTU's generate_xml.sh runs apply_gloss_standard only when manual_edits.xml exists** (2026-11-16): the call sits
-  inside the `if [[ -f manual_edits.xml ]]` branch, and NTU has no manual_edits.xml, so a full rebuild would not
-  write the standard gloss tier. Not changed; awaiting the maintainer.
 - **NTU full-form voice labels without rows** (from PR #351): 參考焦點 ×66, 受惠焦點 ×34; labels fused to a
   lexical gloss with no separator (主事焦點吃 etc., ~25); 受事/處所焦點 with a half-width slash ×2.
 
@@ -317,6 +314,17 @@ the bottom with their ruling.
   1PL.INCL.GEN by a row. 6,725 standard glosses changed (W and M level). Still left: 第一人稱複數(INCL) etc. become
   1PL(INCL), the parentheses item; 9 odd person words (bare 第三人稱 ×2, 第一人稱 ×1, 第二人稱 ×1, 第一人稱包含式複數 ×1,
   and 3 fused with another label, one of them the =aku above) stay Chinese.
+- **NTU's generate_xml.sh ran apply_gloss_standard only when manual_edits.xml existed** (2026-11-16): fixed the same
+  day by 8ffc3b4c7 ("NTU generate_xml.sh: always write the standard gloss tier"); the open entry was stale until
+  2026-11-29.
+- **NTU hand-made standard glosses moved out of manual_edits.xml** (maintainer 2026-11-29: "Yes, do C; show me the table
+  first."; and "capture_manual_edits.py was meant to be used in a very specific circumstance, where somebody had edited
+  the XML by hand ... I don't see why this should ever be run as part of our artifact process!"). The 7 Tsou 主焦 → NOM
+  are three rules (主焦@Tsou&'o/i'o/na&+free); the other 25 glosses are rows of
+  Corpora/NTUFormosanCorpus/CodeAndDocs/gloss_fixes.tsv, applied after the standard tier by pipeline/apply_gloss_fixes.py;
+  manual_edits.xml/.md deleted. Atayal kuing 1SG.主性格 → 1SG.NEU (round 4, card ge-kuing-4). A rebuild of NTU's
+  standard tier from the published XML reproduces all 193 files byte for byte. The same check found 9 round-3 glosses
+  containing an inline <UNCLEAR/> that had not been converted (Kavalan 1IPL/1EPL ×8, Rukai 第一人稱單數 ×1); fixed.
 
 - **Glosses that are only the source's "?" had no standard twin** (maintainer 2026-11-27, Paiwan plan page
   4ianLHbinfCpaEQEsZG96b, card r7b: "Yes, fix it, tests first"). apply_gloss_standard skipped a gloss with no text of its
