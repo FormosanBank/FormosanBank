@@ -12,7 +12,7 @@ source ../../../../.venv/bin/activate
 ```
 
 `../generate_xml.sh` runs `build_subcorpora.sh all` (and would re-apply a
-`../manual_edits.xml`; there is none). `build_subcorpora.sh` writes `../../XML/{Grammar,Sentences,Stories}` from scratch
+`../manual_edits.xml`; there is none, then writes the standard gloss tier and applies `../gloss_fixes.tsv` with `apply_gloss_fixes.py`). `build_subcorpora.sh` writes `../../XML/{Grammar,Sentences,Stories}` from scratch
 (each subcorpus is built in a temp dir and installed only on success), and
 is idempotent — rerunning it is safe and should produce byte-identical XML.
 

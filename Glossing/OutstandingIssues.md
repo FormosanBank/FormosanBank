@@ -6,6 +6,20 @@ the bottom with their ruling.
 
 ## Open
 
+- **Leftover Chinese 格 codes, still open** (2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug, round 3). Of the
+  98 found on main 16a50abeb, 17 are not converted. Left verbatim by the maintainer's choice, to be resolved later: Truku
+  Nowbucyang *-an* 受格 ×2 (card ge-truku-an-2, "Follow the Seediq ruling: leave verbatim, on the todo list"; the thesis
+  glosses *-an* LF 32 times), Sakizaya-Affixes *tu* 受格 ×1 (ge-sakizaya-tu-2, "Leave as is (copied verbatim, on the todo
+  list)"; the corpus glosses *tu* 斜格 76 of 99 times), Rukai 附著式主格 ×3 / 附著斜格 ×1 (ge-rukai-bound-2, "Leave as is",
+  note "Goes on todo list."; NTU Rukai keeps its Chinese person words), Seediq 受格 ×3 (ruling 2026-11-12) and Tsou 予格 ×1
+  (ruling 2026-11-18), and Rukai =aku 第一人稱單數主格.附著屬格 ×1 (round 3 card ge-rukai-aku-3, "Leave as is", note
+  "the issue is that it claims to be nominative and genetive simultaneously": its English is 1S.BN, bound nominative).
+  Kanakanavu (Song) 主格 ×5 sit inside full-width parentheses (the parentheses item).
+- **NTU morphemes with an English gloss but no Chinese gloss**: 145 (51 codes, 94 English words); in 72 the word's
+  Chinese gloss does not line up with its morphemes. Maintainer 2026-11-29 (round 3 card ge-zho-missing-3, "Only the two
+  Bunun =sia (done); the rest on the todo list"): "let's raise a github issue with evidence that the the english and
+  chiense glosses are sometimes out of sync, that this should be investigated systematically." Issue text drafted
+  2026-11-29, opened by the maintainer.
 - **Pronouns left as words** (2026-11-27, pronoun glosses page NSfDfqWnj1j6R3vhD2ei3x; the conversion to person-number
   labels is in Resolved). Kept as the source wrote them, undecided:
   - bare *you*, number not stated (HPS, Wakelin 41, NTU, …): "you (number not stated) -> undecided, goes on todo";
@@ -47,9 +61,6 @@ the bottom with their ruling.
   itself) per the maintainer; to ask the NTU maintainer what it stands for.
 - **NTU Rukai =nay/nayane glossed (IN) ×3** (2026-11-16): the same forms are (EX) 排除 ×56; all 3 are in
   20200530-FW-Ludwig S1–S3, both tiers agreeing. Converted as written (INCL); to ask the NTU maintainer.
-- **NTU's generate_xml.sh runs apply_gloss_standard only when manual_edits.xml exists** (2026-11-16): the call sits
-  inside the `if [[ -f manual_edits.xml ]]` branch, and NTU has no manual_edits.xml, so a full rebuild would not
-  write the standard gloss tier. Not changed; awaiting the maintainer.
 - **NTU full-form voice labels without rows** (from PR #351): 參考焦點 ×66, 受惠焦點 ×34; labels fused to a
   lexical gloss with no separator (主事焦點吃 etc., ~25); 受事/處所焦點 with a half-width slash ×2.
 
@@ -281,6 +292,39 @@ the bottom with their ruling.
   'this sweet potato (topic)' with *a icu* as two words, unglossed.
 
 ## Resolved
+
+- **Leftover Chinese 格 codes, round 1** (maintainer 2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug; his choice
+  on each card is quoted in the row's basis). NTU: 呼格 → VOC (Kanakanavu, Saisiyat, Sakizaya), 工具格/工格 → INS (Atayal),
+  處所格 → LOC (Atayal, Rukai), 主格/處所格 → NOM/LOC and 處所格/主格 → LOC/NOM (Kanakanavu), rules 受格@Bunun&un$ → PV (×7)
+  and 受格@Bunun&tu → ACC (×1), and person/case blocks 3SG屬格 3SG主格 2SG主格 3PL主格 1PL主格 2SG,主格 1SG,主格 1PL屬格 遠距斜格
+  1SG所有格; RauDong: 處_格 → LOC, 我屬格 → 1SG.GEN, 他們主格 → 3PL.NOM; each scoped by language_overrides. Hand-made
+  standards in NTU manual_edits.xml: 這格 → 這個 ×3, 和/處所格 → 和/LOC, 這個屬格 → GEN.這個. 113 standard Chinese
+  glosses changed (W and M level).
+- **Leftover Chinese 格 codes, round 2** (maintainer 2026-11-29, same page, round 2; each choice quoted in the row's basis).
+  NTU rows: 受格 Amis→OBL and Kavalan→OBL; 協格 → OBL (Amis, Tsou); 賓格 → OBL (Rukai); 中性格 and NEU → NOM (Kanakanavu,
+  "Convert English to 1SG.NOM as well."); the slips 煮格 謝格 SGyg格 數格 主性格 F主格 SG主格 格 (one row each, one language
+  each; 主性格 → NOM "For now, anyway, pending Li-May's response."); 第一人稱複數排除予格 → 1PL.EXCL.DAT (Saisiyat); English
+  blocks 3SGGEN 3SGNOM 2SGGEN 1SGGEN with separators, and per his note 1IPLGEN → 1PL.INCL.GEN, 1IPLNOM → 1PL.INCL.NOM,
+  1EPLNOM → 1PL.EXCL.NOM. Hand-made standards in NTU manual_edits.xml: 那格 → 那個 (Amis), Tsou *-he* → 3PL.GEN ×3, Bunun
+  *mas=sia*/*tu=sia* → OBL/COMP + =sia LOC, Seediq 1IPL屬格 → 1IPL.GEN, Saisiyat English 1.EPL.DAT → 1PL.EXCL.DAT.
+  62 standard glosses by conversion, 18 by hand (W and M level).
+- **NTU person words and 1IPL/1EPL, round 3** (maintainer 2026-11-29, leftover 格 page, round 3). Card ge-person-3,
+  "All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)" (his note "Throughout NTU, though, 第一人稱單數
+  -> 1SG"); card ge-ipl-3, "Convert all NTU 1IPL → 1PL.INCL and 1EPL → 1PL.EXCL". Rows CONVERT; Seediq 1IPL屬格 →
+  1PL.INCL.GEN by a row. 6,725 standard glosses changed (W and M level). Still left: 第一人稱複數(INCL) etc. become
+  1PL(INCL), the parentheses item; 9 odd person words (bare 第三人稱 ×2, 第一人稱 ×1, 第二人稱 ×1, 第一人稱包含式複數 ×1,
+  and 3 fused with another label, one of them the =aku above) stay Chinese.
+- **NTU's generate_xml.sh ran apply_gloss_standard only when manual_edits.xml existed** (2026-11-16): fixed the same
+  day by 8ffc3b4c7 ("NTU generate_xml.sh: always write the standard gloss tier"); the open entry was stale until
+  2026-11-29.
+- **NTU hand-made standard glosses moved out of manual_edits.xml** (maintainer 2026-11-29: "Yes, do C; show me the table
+  first."; and "capture_manual_edits.py was meant to be used in a very specific circumstance, where somebody had edited
+  the XML by hand ... I don't see why this should ever be run as part of our artifact process!"). The 7 Tsou 主焦 → NOM
+  are three rules (主焦@Tsou&'o/i'o/na&+free); the other 25 glosses are rows of
+  Corpora/NTUFormosanCorpus/CodeAndDocs/gloss_fixes.tsv, applied after the standard tier by pipeline/apply_gloss_fixes.py;
+  manual_edits.xml/.md deleted. Atayal kuing 1SG.主性格 → 1SG.NEU (round 4, card ge-kuing-4). A rebuild of NTU's
+  standard tier from the published XML reproduces all 193 files byte for byte. The same check found 9 round-3 glosses
+  containing an inline <UNCLEAR/> that had not been converted (Kavalan 1IPL/1EPL ×8, Rukai 第一人稱單數 ×1); fixed.
 
 - **Glosses that are only the source's "?" had no standard twin** (maintainer 2026-11-27, Paiwan plan page
   4ianLHbinfCpaEQEsZG96b, card r7b: "Yes, fix it, tests first"). apply_gloss_standard skipped a gloss with no text of its

@@ -456,7 +456,7 @@
             <FORM kindOf="standard">tu</FORM>
             <PHON kindOf="standard">tu</PHON>
             <TRANSL xml:lang="zho" kindOf="original">受格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">受格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACC</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACC</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACC</TRANSL>
             <M id="bnNr-pear_Laniahu_S_7_W4M0">
@@ -465,7 +465,7 @@
                 <FORM kindOf="standard">tu</FORM>
                 <PHON kindOf="standard">tu</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">受格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">受格</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">ACC</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">ACC</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACC</TRANSL>
             </M>
@@ -1975,18 +1975,18 @@
             <PHON kindOf="standard">ta</PHON>
             <FORM kindOf="standard" ver="alt">kata</FORM>
             <TRANSL xml:lang="zho" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL</TRANSL>
             <M id="bnNr-pear_Laniahu_S_25_W2M0">
                 <FORM kindOf="original">ta</FORM>
                 <PHON kindOf="original">ta</PHON>
                 <FORM kindOf="standard">ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1IPL</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1IPL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Laniahu_S_25_W3">
@@ -2233,18 +2233,18 @@
             <FORM kindOf="standard">mita</FORM>
             <PHON kindOf="standard">mita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">1IPL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">1IPL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">1IPL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
             <M id="bnNr-pear_Laniahu_S_29_W2M0">
                 <FORM kindOf="original">mita</FORM>
                 <PHON kindOf="original">mita</PHON>
                 <FORM kindOf="standard">mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1IPL.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1IPL.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.GEN</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1IPL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
             </M>
         </W>
     </S>
@@ -3193,9 +3193,9 @@
             <FORM kindOf="standard">iliskin-un=ta</FORM>
             <PHON kindOf="standard">i[l|ɬ]iskinunta</PHON>
             <TRANSL xml:lang="zho" kindOf="original">想-受格=1IPL</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">想-受格=1IPL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">想-PV=1PL.INCL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">think-PV=1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">think-PV=1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">think-PV=1PL.INCL</TRANSL>
             <M id="bnNr-pear_Laniahu_S_41_W5M0">
                 <FORM kindOf="original">iliskin</FORM>
                 <PHON kindOf="original">i[l|ɬ]iskin</PHON>
@@ -3212,7 +3212,7 @@
                 <FORM kindOf="standard">un</FORM>
                 <PHON kindOf="standard">un</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">受格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">受格</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
             </M>
@@ -3222,9 +3222,9 @@
                 <FORM kindOf="standard">=ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1IPL</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1IPL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Laniahu_S_41_W6">
@@ -3302,9 +3302,9 @@
             <FORM kindOf="standard">i=mita</FORM>
             <PHON kindOf="standard">imita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">在=1IPL</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">在=1IPL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">在=1PL.INCL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">be.at=1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">be.at=1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">be.at=1PL.INCL</TRANSL>
             <M id="bnNr-pear_Laniahu_S_43_W2M0">
                 <FORM kindOf="original">i</FORM>
                 <PHON kindOf="original">i</PHON>
@@ -3321,9 +3321,9 @@
                 <FORM kindOf="standard">=mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1IPL</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1IPL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Laniahu_S_43_W3">
@@ -3382,18 +3382,18 @@
             <FORM kindOf="standard">mita</FORM>
             <PHON kindOf="standard">mita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL</TRANSL>
             <M id="bnNr-pear_Laniahu_S_43_W5M0">
                 <FORM kindOf="original">mita</FORM>
                 <PHON kindOf="original">mita</PHON>
                 <FORM kindOf="standard">mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1IPL</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1IPL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Laniahu_S_43_W6">
@@ -4180,18 +4180,18 @@
             <FORM kindOf="standard">kata</FORM>
             <PHON kindOf="standard">kata</PHON>
             <TRANSL xml:lang="zho" kindOf="original">1IPL.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">1IPL.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">1IPL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.NOM</TRANSL>
             <M id="bnNr-pear_Laniahu_S_60_W1M0">
                 <FORM kindOf="original">kata</FORM>
                 <PHON kindOf="original">kata</PHON>
                 <FORM kindOf="standard">kata</FORM>
                 <PHON kindOf="standard">kata</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1IPL.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1IPL.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1IPL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.NOM</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Laniahu_S_60_W2">
@@ -4469,7 +4469,7 @@
             <FORM kindOf="standard">haiap-un</FORM>
             <PHON kindOf="standard">[x|χ]aiapun</PHON>
             <TRANSL xml:lang="zho" kindOf="original">知道-受格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">知道-受格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">知道-PV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">know-PF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">know-PV</TRANSL>
             <M id="bnNr-pear_Laniahu_S_62_W3M0">
@@ -4488,7 +4488,7 @@
                 <FORM kindOf="standard">un</FORM>
                 <PHON kindOf="standard">un</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">受格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">受格</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
             </M>
@@ -12558,9 +12558,9 @@
             <FORM kindOf="standard">sadu-an=ta</FORM>
             <PHON kindOf="standard">saduanta</PHON>
             <TRANSL xml:lang="zho" kindOf="original">見-處焦=1IPL</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">見-LV=1IPL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">見-LV=1PL.INCL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">see-LF=1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">see-LV=1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">see-LV=1PL.INCL</TRANSL>
             <M id="bnNr-pear_Laniahu_S_143_W1M0">
                 <FORM kindOf="original">sadu</FORM>
                 <PHON kindOf="original">sadu</PHON>
@@ -12587,9 +12587,9 @@
                 <FORM kindOf="standard">=ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1IPL</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1IPL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1IPL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1IPL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Laniahu_S_143_W2">

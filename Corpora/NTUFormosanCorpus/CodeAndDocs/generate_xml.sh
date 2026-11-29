@@ -50,6 +50,9 @@ step "Standard gloss tier (POL-036, additive): Glossing/ConversionTables/NTUForm
     --table "$BANK/Glossing/ConversionTables/NTUFormosanCorpus.tsv" \
     --rules "$BANK/Glossing/ConversionTables/NTUFormosanCorpus.rules.tsv" --write
 
+step "Per-gloss fixes to the standard tier the tables cannot make (gloss_fixes.tsv)"
+"$PY" "$CODEDOCS/pipeline/apply_gloss_fixes.py" --xml "$CORPUS/XML" --table "$CODEDOCS/gloss_fixes.tsv"
+
 # POL-052: record the tools commit. A note, never a gate.
 commit="$(git -C "$BANK" rev-parse HEAD 2>/dev/null || true)"
 if [[ -z "$commit" ]]; then
