@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="blust_2003_thao_text_02" citation="Blust, Robert. 2003. Thao Dictionary. Language and Linguistics Monograph Series A5. Taipei: Institute of Linguistics (Preparatory Office), Academia Sinica." BibTeX_citation="@book{blust2003thao, author={Blust, Robert}, year={2003}, title={Thao Dictionary}, series={Language and Linguistics Monograph Series A5}, publisher={Institute of Linguistics (Preparatory Office), Academia Sinica}, address={Taipei}}" copyright="CC BY-NC 4.0" xml:lang="ssf" source="Blust 2003, The Monkeys Who Were Sawing Wood; source printed pp. 248-252 (PDF pp. 258-262); English printed pp. 252-254 (PDF pp. 262-264); https://www.ling.sinica.edu.tw/item/en?act=publish_book&amp;article_id=446&amp;code=download&amp;type=article; Basecamp card 7012450955" glottocode="thao1240" dialect="Thao">
     <S id="blust-text-t02-s001" source="text 2, sentence 1; source printed pp. 248 (PDF pp. 258); English printed pp. 252 (PDF pp. 262)">
         <FORM kindOf="original">Kahiwan tata wa taun a caw latusha sa parhaway, numa sa ama ina miaqawan itia.</FORM>
@@ -3805,7 +3805,8 @@
             <PHON kindOf="original">iðahaj</PHON>
             <FORM kindOf="standard">izahay</FORM>
             <PHON kindOf="standard">iðahaj</PHON>
-            <TRANSL xml:lang="eng">was-seen</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">was-seen</TRANSL>
+        <TRANSL xml:lang="eng" kindOf="standard">those</TRANSL>
         </W>
         <W id="blust-text-t02-s025-w033">
             <FORM kindOf="original">latusha</FORM>
@@ -3868,20 +3869,23 @@
             <PHON kindOf="original">numa</PHON>
             <FORM kindOf="standard">Numa</FORM>
             <PHON kindOf="standard">numa</PHON>
-            <TRANSL xml:lang="eng">Then (when)</TRANSL>
+            <TRANSL xml:lang="eng">Then</TRANSL>
         </W>
         <W id="blust-text-t02-s026-w002">
             <FORM kindOf="original">riqazan</FORM>
             <PHON kindOf="original">riqaðan</PHON>
             <FORM kindOf="standard">riqazan</FORM>
             <PHON kindOf="standard">riqaðan</PHON>
-            <TRANSL xml:lang="eng">was-seen</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">(when)</TRANSL>
+        <TRANSL xml:lang="eng" kindOf="standard">was-seen</TRANSL>
         </W>
         <W id="blust-text-t02-s026-w003">
             <FORM kindOf="original">izaháy</FORM>
             <PHON kindOf="original">iðahaj</PHON>
             <FORM kindOf="standard">izahay</FORM>
             <PHON kindOf="standard">iðahaj</PHON>
+            <TRANSL xml:lang="eng" kindOf="original">was-seen</TRANSL>
+        <TRANSL xml:lang="eng" kindOf="standard">those</TRANSL>
         </W>
         <W id="blust-text-t02-s026-w004">
             <FORM kindOf="original">latusha</FORM>

@@ -19,6 +19,10 @@
 #   6c. apply_same_form_rulings.py        corpus-local; the maintainer's
 #                                         verdicts on the groups 6b cannot
 #                                         touch - same FORM, different gloss
+#   7. QC/glossing/apply_gloss_standard.py  standard gloss tier, examples only
+#   8. correct_text_glosses.py           corpus-local; standard-tier glosses
+#                                         for izahay "was-seen" (x2) and
+#                                         riqazan "(when)" in text 2
 #
 # Build only: no validator runs here. See CodeAndDocs/validate.sh.
 #

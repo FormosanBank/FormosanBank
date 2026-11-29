@@ -8,10 +8,6 @@
 
 ## Thao/blust_2003_thao_text_02.xml
 
-### blust-text-t02-s026 — changed
-- before: Numa riqazan izaháy latusha wa minlhafut, zain "Numa sa izaháy kuntumbuz?" / [eng] When the brothers saw it they exclaimed "What is that pile?".
-- after:  Numa riqazan izaháy latusha wa minlhafut, zain "Numa sa izaháy kuntumbuz?" / [eng] When the brothers saw it they exclaimed "What is that pile?".
-
 ### blust-text-t02-s018 — changed
 - before: Numa tu tanlhuan iza latusha wa minlhafut pagqa iza lhmiklhik a musha iza mutaun, numa sa rucun apapan caycuy a kay pacayin caycuy ya mutaun iza. / [eng] That evening the brothers took a break from sawing to go home, carrying the monkey there to kill it.
 - after:  Numa tu tanlhuan iza latusha wa minlhafut pagqa iza lhmiklhik a musha iza mutaun, numa sa rucun apapan caycuy a kay pacayin caycuy ya mutaun iza. / [eng] That evening the brothers took a break from sawing to go home, carrying the monkey there to kill it.

@@ -86,6 +86,8 @@ value alone — the permission behind it is documented here and nowhere else.
 
 **Morpheme boundaries are part of the text.** Blust prints morpheme boundaries in the dictionary examples but not in the interlinear texts, and those hyphens are carried through into the standardized tier. This corpus therefore tokenizes differently from the other Thao material in FormosanBank, and word counts are not directly comparable. The sentences are also segmented into word and morpheme tiers.
 
+**Two of Blust's glosses are corrected on the standard tier.** In text 2, Blust glosses *izaháy* as "was-seen" twice (sentences 25 and 26), which seems very unlikely given its structure and how it is glossed elsewhere ("that", "those", "there"). In context it is almost certainly "those", and it is corrected to "those" on the standard gloss tier. One of those "was-seen"s (sentence 26) appears to belong to the preceding word *riqazan*, which Blust glosses "(when)"; that seems unlikely given the word's construction and that it is glossed "seen" elsewhere, so on the standard tier *riqazan* is glossed "was-seen". The original tier keeps Blust's glosses as printed.
+
 FormosanBank's standard tier also drops Blust's stress accents. These sometimes distinguish homographs with different meanings. They remain on the original tier.
 
 ## Reproduction and processing
@@ -260,10 +262,6 @@ folder, in this order:
 3. **`QC/cleaning/apply_manual_edits.py --corpora_path <tmp>/XML --manual_file
    CodeAndDocs/manual_edits.xml`.** Re-applies the hand edits recorded there
    (by `QC/utilities/capture_manual_edits.py`), all word glosses in the texts:
-   - text 2, sentence 26 (printed p. 252): Blust prints "(when)" under
-     *riqazan* and "was-seen" under *izaháy*; "(when)" is an alternative
-     translation of *Numa*, so *Numa* is glossed "Then (when)", *riqazan*
-     "was-seen", and *izaháy* has no gloss;
    - text 1, sentence 6: *palhaushin'* "make swing'" is glossed "make.swing";
    - text 5, sentence 85: Blust prints "gather-*tuktuku*, -*tunaway*, -shrimp,"
      and ", be-cooked"; *kintunaway* is glossed "gather-tunaway", *kigkucun*
@@ -306,8 +304,15 @@ folder, in this order:
     Glossing/ConversionTables/Blust-Thao-Dictionary.rules.tsv --write`.** Adds
     the standard gloss tier to the label glosses (`PF.1s.c` → `PV.1SG.COMPL`;
     a bare `F` on a *ma-* form → `FUT.AV`). Only the examples files: the five
-    texts keep exactly the interlinear glosses Blust printed.
-11. **Finish.** Deletes `cleaner_warnings.csv` and `standardize_warnings.csv`
+    texts keep the interlinear glosses Blust printed, apart from the hand edits
+    in step 3 and the three corrections in step 11.
+11. **`correct_text_glosses.py --path <tmp>/XML/Thao`** (corpus-local, after
+    standardization). Adds a standard-tier gloss to three words of text 2, which
+    keep Blust's gloss as `kindOf="original"`: *izaháy* "was-seen" → "those"
+    (sentences 25 and 26) and *riqazan* "(when)" → "was-seen" (sentence 26). See
+    Notes and caveats. A word whose form or printed gloss differs from what the
+    script lists is refused, not corrected.
+12. **Finish.** Deletes `cleaner_warnings.csv` and `standardize_warnings.csv`
     from the temporary tree. With `--check`, compares every XML file byte for
     byte with `XML/Thao/` and exits 1 on any difference; otherwise copies the
     tree to `XML/.Thao-canonical-build` and swaps it in as `XML/Thao/`.

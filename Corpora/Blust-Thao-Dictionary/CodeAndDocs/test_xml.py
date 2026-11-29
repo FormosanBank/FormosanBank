@@ -175,12 +175,12 @@ class XMLTests(unittest.TestCase):
         )
         # Counted over the interlinear words: the dictionary examples are
         # glossed as wholes, so none of their W or M carries a TRANSL at all.
-        # 7: izaháy in text 2, sentence 26 (left unglossed by a hand edit in
-        # manual_edits.xml) and six words Blust prints no gloss under.
-        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 7)
+        # Six words Blust prints no gloss under (a pruq, a qnuan).
+        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 6)
         self.assertEqual(
-            sum(1 for word in words if word.find("TRANSL") is not None), 2533
+            sum(1 for word in words if word.find("TRANSL") is not None), 2534
         )
+
 
     def test_metadata_and_canonical_routing(self) -> None:
         for root in self.roots:

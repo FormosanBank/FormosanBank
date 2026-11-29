@@ -247,6 +247,13 @@ def canonical_build(
              "--rules", str(formosanbank / "Glossing" / "ConversionTables"
                             / "Blust-Thao-Dictionary.rules.tsv"),
              "--write"])
+    # 8. After standardization, the one exception to "the texts keep exactly
+    # the glosses Blust printed": three standard-tier glosses in text 2
+    # (maintainer, 2026-11-29: "The two cases when izahay is glossed as
+    # "was-seen" should be reglossed on the standard tier as "those". The
+    # riqazan that is glossed as "(when)" should be reglossed as "was-seen".").
+    run([str(python), str(ROOT / "CodeAndDocs" / "correct_text_glosses.py"),
+         "--path", str(output_dir)])
     for warning in (
         xml_root / "cleaner_warnings.csv",
         xml_root / "standardize_warnings.csv",
