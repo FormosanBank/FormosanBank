@@ -57,3 +57,15 @@
 ### blust-text-t05-s092 — changed
 - before: Numa tu migqaray iza itia sa suma wa caw antu tatál a caw munay kmay na taun. / [eng] Then after awhile some non-Thao people came to attack the villages.
 - after:  Numa tu migqaray iza itia sa suma wa caw antu tatál a caw munay kmay na taun. / [eng] Then after awhile some non-Thao people came to attack the villages.
+
+### blust-text-t05-s006 — changed
+- before: Kmay na taun, numa tu migqaray iza ani yamin tu matunaw, numa yamin antu matunaw, numa sa caw shugkash, tunatusi zain cuini Alisan a pruq. / [eng] They destroyed our homes, and eventually we lost, so the people were afraid, and fled to the place now called Mt. Ali.
+- after:  Kmay na taun, numa tu migqaray iza ani yamin tu matunaw, numa yamin antu matunaw, numa sa caw shugkash, tunatusi zain cuini Alisan a pruq. / [eng] They destroyed our homes, and eventually we lost, so the people were afraid, and fled to the place now called Mt. Ali.
+
+### blust-text-t05-s027 — changed
+- before: Numa sa parhaway muqay iza mriqariqaz mufarit sa lh.a.q, miaqay sa parhaway ananaikin sa lhqaribush a qnuan. / [eng] Then the young people watched the deer cross, and they greatly regretted losing it.
+- after:  Numa sa parhaway muqay iza mriqariqaz mufarit sa lh.a.q, miaqay sa parhaway ananaikin sa lhqaribush a qnuan. / [eng] Then the young people watched the deer cross, and they greatly regretted losing it.
+
+### blust-text-t05-s087 — changed
+- before: Numa sa izáy dadú pusunin cicu sa caw, zain cicu mzai "maqa minunay mapuzipuzi a lh.a.q.", mzai sa dadú "Yanan ita wa hudun, tulhanazan cicu, zain cicu Puzi, maqa sinararan lhqaribush a qnuan". / [eng] Then the chief gathered the people together and he said "Because the white deer came here this place is our mountain, called White because it was walked upon by the white deer".
+- after:  Numa sa izáy dadú pusunin cicu sa caw, zain cicu mzai "maqa minunay mapuzipuzi a lh.a.q.", mzai sa dadú "Yanan ita wa hudun, tulhanazan cicu, zain cicu Puzi, maqa sinararan lhqaribush a qnuan". / [eng] Then the chief gathered the people together and he said "Because the white deer came here this place is our mountain, called White because it was walked upon by the white deer".

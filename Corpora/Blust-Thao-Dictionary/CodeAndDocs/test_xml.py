@@ -163,9 +163,9 @@ class XMLTests(unittest.TestCase):
         morphemes = [morpheme for root in self.roots for morpheme in root.findall(".//M")]
         self.assertEqual(len(self.roots), 13)
         self.assertEqual(len(self.sentences), 8797)
-        # 2,540 interlinear W (2,554 printed words; manual_edits.xml joins 14 into
+        # 2,534 interlinear W (2,554 printed words; manual_edits.xml joins 20 into
         # multi-word W) plus 53,137 dictionary-example words (tuali,numa is two).
-        self.assertEqual(len(words), 55677)
+        self.assertEqual(len(words), 55671)
         # Only the dictionary examples are morphologically segmented in print,
         # so only they carry an M tier (POL-023, per sentence).
         self.assertEqual(len(morphemes), 74222)
@@ -175,7 +175,7 @@ class XMLTests(unittest.TestCase):
             if root.get("id", "").startswith("blust_2003_thao_text_")
             for word in root.findall(".//W")
         ]
-        self.assertEqual(len(text_words), 2540)
+        self.assertEqual(len(text_words), 2534)
         self.assertEqual(
             sum(len(word.findall("M")) for word in text_words), 0
         )
@@ -185,8 +185,9 @@ class XMLTests(unittest.TestCase):
         )
         # Counted over the interlinear words: the dictionary examples are
         # glossed as wholes, so none of their W or M carries a TRANSL at all.
-        # Six words Blust prints no gloss under (a pruq, a qnuan).
-        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 6)
+        # Every text W has a gloss: the words Blust prints no gloss under are
+        # joined to the word whose gloss covers them (manual_edits.xml).
+        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 0)
         self.assertEqual(
             sum(1 for word in words if word.find("TRANSL") is not None), 2534
         )
@@ -316,7 +317,7 @@ class XMLTests(unittest.TestCase):
                     normalized_words.replace(",", ""),
                 )
         self.assertEqual(expected_word_count, 2554)
-        self.assertEqual(published_word_count, 2540)
+        self.assertEqual(published_word_count, 2534)
 
     def test_literal_notes_and_translation_alternatives(self) -> None:
         literal = self.sentence_by_id["blust-dict-p0431-e003"]
