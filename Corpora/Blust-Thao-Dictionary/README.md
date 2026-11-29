@@ -259,11 +259,15 @@ folder, in this order:
      (six on p. 376), otherwise its sense's. No other W, and no M, has a gloss.
 3. **`QC/cleaning/apply_manual_edits.py --corpora_path <tmp>/XML --manual_file
    CodeAndDocs/manual_edits.xml`.** Re-applies the hand edits recorded there
-   (by `QC/utilities/capture_manual_edits.py`). There is one: in text 2,
-   sentence 26 (printed p. 252), Blust prints "(when)" under *riqazan* and
-   "was-seen" under *izaháy*; "(when)" is an alternative translation of *Numa*,
-   so *Numa* is glossed "Then (when)", *riqazan* "was-seen", and *izaháy* has
-   no gloss.
+   (by `QC/utilities/capture_manual_edits.py`), all word glosses in the texts:
+   - text 2, sentence 26 (printed p. 252): Blust prints "(when)" under
+     *riqazan* and "was-seen" under *izaháy*; "(when)" is an alternative
+     translation of *Numa*, so *Numa* is glossed "Then (when)", *riqazan*
+     "was-seen", and *izaháy* has no gloss;
+   - text 1, sentence 6: *palhaushin'* "make swing'" is glossed "make.swing";
+   - text 5, sentence 85: Blust prints "gather-*tuktuku*, -*tunaway*, -shrimp,"
+     and ", be-cooked"; *kintunaway* is glossed "gather-tunaway", *kigkucun*
+     "gather-shrimp", *pimpania'anin* "be-cooked".
 4. **`QC/cleaning/clean_xml.py --corpora_path <tmp>/XML --reference_dir
    QC/validation/reference`.** The shared cleaner, run once over all 21 files.
 5. **`QC/utilities/standardize.py --tsv_path
