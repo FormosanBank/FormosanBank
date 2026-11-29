@@ -323,7 +323,9 @@ def build_text(
                 {"id": f"{sentence_id}-w{word_number:03d}"},
             )
             word_form = ET.SubElement(word_element, "FORM", {"kindOf": "original"})
-            word_form.text = normalized_word
+            # No commas in a W FORM (maintainer, 2026-11-29: "There should not be
+            # commas in W FORMs"); the sentence FORM keeps them as printed.
+            word_form.text = normalized_word.replace(",", "")
             if word["gloss"] is not None:
                 add_translation(
                     word_element,
@@ -434,6 +436,16 @@ def add_word_tier(sentence: ET.Element, sentence_id: str, form_text: str) -> Non
     parsed = any(SEGMENTATION.search(token) for token in tokens)
     # A token with no letter or digit (Blust's em dash, written with spaces) is
     # punctuation, not a word: no W for it.
+    tokens = [token for token in tokens if re.search(r"\w", token)]
+    # No commas in a W FORM (maintainer, 2026-11-29: "There should not be commas
+    # in W FORMs"). A comma between letters is a word break Blust printed with no
+    # space (tuali,numa, p. 808); any other comma is dropped. The sentence FORM
+    # keeps them as printed.
+    tokens = [
+        piece.replace(",", "")
+        for token in tokens
+        for piece in re.split(r"(?<=\w),(?=\w)", token)
+    ]
     tokens = [token for token in tokens if re.search(r"\w", token)]
     for number, token in enumerate(tokens, start=1):
         word = ET.SubElement(

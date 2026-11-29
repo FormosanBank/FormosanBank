@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import os
 from pathlib import Path
 import sys
@@ -102,6 +103,15 @@ def expected_standard(value: str) -> str:
     )
 
 
+
+def w_tokens(text: str) -> list[str]:
+    """The W FORMs a sentence FORM yields (build_xml.add_word_tier): whitespace
+    tokens with a letter or digit, split at a comma between letters, commas
+    dropped (no commas in a W FORM, maintainer 2026-11-29)."""
+    tokens = [t for t in text.split() if re.search(r"\w", t)]
+    pieces = [p.replace(",", "") for t in tokens for p in re.split(r"(?<=\w),(?=\w)", t)]
+    return [p for p in pieces if re.search(r"\w", p)]
+
 class XMLTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
@@ -154,11 +164,11 @@ class XMLTests(unittest.TestCase):
         self.assertEqual(len(self.roots), 13)
         self.assertEqual(len(self.sentences), 8797)
         # 2,540 interlinear W (2,554 printed words; manual_edits.xml joins 14 into
-        # multi-word W) plus 53,136 dictionary-example words.
-        self.assertEqual(len(words), 55676)
+        # multi-word W) plus 53,137 dictionary-example words (tuali,numa is two).
+        self.assertEqual(len(words), 55677)
         # Only the dictionary examples are morphologically segmented in print,
         # so only they carry an M tier (POL-023, per sentence).
-        self.assertEqual(len(morphemes), 74221)
+        self.assertEqual(len(morphemes), 74222)
         text_words = [
             word
             for root in self.roots
@@ -258,7 +268,7 @@ class XMLTests(unittest.TestCase):
                 words = sentence.findall("W")
                 self.assertEqual(
                     [w.find('FORM[@kindOf="original"]').text for w in words],
-                    original.text.split(),
+                    w_tokens(original.text),
                 )
                 for word in words:
                     morphemes = word.findall("M")
@@ -303,7 +313,7 @@ class XMLTests(unittest.TestCase):
                 # glosses as one, e.g. kman tup "follow").
                 self.assertEqual(
                     " ".join(word.find('FORM[@kindOf="original"]').text for word in words),
-                    normalized_words,
+                    normalized_words.replace(",", ""),
                 )
         self.assertEqual(expected_word_count, 2554)
         self.assertEqual(published_word_count, 2540)
