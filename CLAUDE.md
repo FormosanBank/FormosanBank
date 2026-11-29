@@ -112,6 +112,14 @@ While developing, run only the test files for what you changed: its own tests, a
 
 `QC/corpus_metrics.py --history-extend` is the incremental path (resume from the cached CSV, sample only commits since its last row, seeded by a one-time snapshot of the corpus at that commit). `QC/corpus_metrics.py --history-rebuild` (XML mode, no `--stats-dir`) instead restates the entire history CSV from git blobs under the current rules — a full first-parent walk that takes a long time. History rows written before 2026-06 used different counting rules (first FORM, all whitespace chunks); the discontinuity is accepted.
 
+## Never pin FormosanBank (binding)
+
+Maintainer, 2026-11-29: *"The builds should ALWAYS use the most recent FormosanBank checkout. The should NEVER EVER EVER EVER EVER EVER run on an old version. Why on Earth is still still coming up? We only record what was used to build. That's it. Nothing else. We do not pin. Ever ever ever ever ever. Write that anywhere and everywhere you can so it never happens again."*
+
+- Every build (dev repo or `Corpora/<name>/CodeAndDocs/generate_xml.sh`) uses the **current** FormosanBank checkout: `FORMOSANBANK_PATH`/`FORMOSANBANK_ROOT`, default the sibling checkout, `git pull`ed first.
+- It only **records** the commit it used, in `CodeAndDocs/provenance.json` (POL-052). It never pins, checks or enforces a commit: no `pinned_commit`, no "HEAD must equal …", no "refusing to build" on a commit, a dirty checkout or a dependency that changed during the run.
+- A pin or gate found in any script is **deleted**, never "re-pinned" to a newer commit. Never put a pin into a brief, a plan, an audit remediation or a template.
+
 ## Changes that need the maintainer's approval
 
 Binding for every Claude session and every agent it launches (maintainer ruling, 2026-10-16: "CHANGING A SHARED TOOL

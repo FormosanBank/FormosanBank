@@ -39,6 +39,7 @@ Move a QC'd corpus from a development repo into FormosanBank with the standard p
      — POL-048), and runs no validator (build only);
    - `CodeAndDocs/provenance.json` is written by the build and holds a 40-character
      `formosanbank_commit` (POL-052);
+   - it has no FormosanBank pin. **Never pin FormosanBank** (maintainer, 2026-11-29: *"The builds should ALWAYS use the most recent FormosanBank checkout. The should NEVER EVER EVER EVER EVER EVER run on an old version. ... We only record what was used to build. That's it. Nothing else. We do not pin. Ever ever ever ever ever."*). A build uses the current checkout and only records the commit in `provenance.json`; it never checks, enforces or refuses on a FormosanBank commit. A pin found in a script is deleted, never moved to a newer commit.
    - `CodeAndDocs/tests/` holds the source-accounting test (every source unit is
      either emitted or in the rejected list with a reason; skips when the source
      is absent) — the `setup-new-dev-repo` scaffold ships it as

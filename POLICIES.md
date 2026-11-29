@@ -1062,6 +1062,8 @@ remembered.
 ### POL-052 · RULED · 2026-10-18 · tool provenance
 **Record which tools built the published XML; rebuild with the current ones.**
 
+**Never pin.** A build always uses the current FormosanBank checkout and only *records* the commit; it never checks, enforces or refuses on a FormosanBank commit or on the checkout's state. A pin found anywhere is deleted, not moved to a newer commit. Maintainer, 2026-11-29: *"The builds should ALWAYS use the most recent FormosanBank checkout. The should NEVER EVER EVER EVER EVER EVER run on an old version. Why on Earth is still still coming up? We only record what was used to build. That's it. Nothing else. We do not pin. Ever ever ever ever ever. Write that anywhere and everywhere you can so it never happens again."*
+
 Each corpus records the FormosanBank commit its published `XML/` was last built
 against, in **`CodeAndDocs/provenance.json`** — one fixed path, one fixed shape,
 so the record is machine-readable and can be checked:

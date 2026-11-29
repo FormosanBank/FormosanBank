@@ -12,7 +12,7 @@ Run the full QC sequence on a corpus development repo, pausing for human judgmen
 - `corpus_path` — default current working directory. Should be a `Formosan-<CORPUS>/` dev repo root.
 - `output_dir` — default `<corpus_path>/qc-output/<UTC-timestamp>/`.
 - `xml_subdir` — auto-detect from common patterns (`XML/`, `Final_XML/`, `xml/`, root-level `*.xml`). If ambiguous, ask.
-- `formosanbank_path` — default sibling `../FormosanBank/`. Required because the QC scripts live there.
+- `formosanbank_path` — default sibling `../FormosanBank/`. Required because the QC scripts live there. Use it as it is now (`git pull` it first). **Never pin FormosanBank** (maintainer, 2026-11-29: *"The builds should ALWAYS use the most recent FormosanBank checkout. The should NEVER EVER EVER EVER EVER EVER run on an old version. ... We only record what was used to build. That's it. Nothing else. We do not pin. Ever ever ever ever ever."*). A build uses the current checkout and only records the commit in `provenance.json`; it never checks, enforces or refuses on a FormosanBank commit. A pin found in a script is deleted, never moved to a newer commit.
 
 ## Pre-checks
 
