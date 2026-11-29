@@ -86,6 +86,8 @@ value alone — the permission behind it is documented here and nowhere else.
 
 **Morpheme boundaries are part of the text.** Blust prints morpheme boundaries in the dictionary examples but not in the interlinear texts, and those hyphens are carried through into the standardized tier. This corpus therefore tokenizes differently from the other Thao material in FormosanBank, and word counts are not directly comparable. The sentences are also segmented into word and morpheme tiers.
 
+**Two of Blust's glosses are corrected on the standard tier.** In text 2, Blust glosses *izaháy* as "was-seen" twice (sentences 25 and 26), which seems very unlikely given its structure and how it is glossed elsewhere ("that", "those", "there"). In context it is almost certainly "those", and it is corrected to "those" on the standard gloss tier. One of those "was-seen"s (sentence 26) appears to belong to the preceding word *riqazan*, which Blust glosses "(when)"; that seems unlikely given the word's construction and that it is glossed "seen" elsewhere, so on the standard tier *riqazan* is glossed "was-seen". The original tier keeps Blust's glosses as printed.
+
 FormosanBank's standard tier also drops Blust's stress accents. These sometimes distinguish homographs with different meanings. They remain on the original tier.
 
 ## Reproduction and processing
@@ -183,11 +185,15 @@ them; it reads their committed output.
 - `CodeAndDocs/parse_entries.py` parses the dictionary against a declared
   schema and writes `CodeAndDocs/entry-records.json`.
 
-The deterministic extraction contains five texts with 166 sentences and 2,531
+The deterministic extraction contains five texts with 166 sentences and 2,543
 raw aligned word positions, plus 8,368 dictionary examples. Explicitly optional
 material and slash alternatives are expanded mechanically into complete
-records, producing 167 text sentences with 2,542 aligned word positions and
-8,630 dictionary sentences. Custom PDF glyphs, line-break hyphenation,
+records, producing 167 text sentences with 2,554 aligned word positions and
+8,630 dictionary sentences. In the texts, a visible gap (over 0.6 pt) inside what
+the PDF sets as one run of letters is a word boundary, in the Thao line and,
+where the later piece starts under a Thao word, in the gloss line (*makiara sa*,
+*Shlilitun* "little-people" + *miku* "want"); the small-capitals Thao word *A*
+is read as a word. Custom PDF glyphs, line-break hyphenation,
 dictionary column order, and inline italic terms are handled explicitly in
 `CodeAndDocs/pdf_text.py` and `CodeAndDocs/extract_source.py`. The recorded
 visual review is in `CodeAndDocs/source-fidelity-review.json`.
@@ -216,7 +222,11 @@ folder, in this order:
    quotation glyphs normalized), English TRANSLs with editorial parentheticals
    moved to `TRANSL/@notes` by `QC/utilities/parentheticals.py`, and a W tier
    whose words carry their printed glosses (a printed footnote becomes
-   `Source footnote:` in the gloss's `@notes`). Every `<TEXT>` gets the
+   `Source footnote:` in the gloss's `@notes`). A W FORM, here and in the
+   examples, carries no comma and no sentence punctuation, quotation mark or
+   bracket at its edges; the sentence FORM keeps them as printed. The
+   apostrophe stays (it is the glottal-stop letter), and so does the final dot
+   of Blust's abbreviation *lh.a.q.* "deer". Every `<TEXT>` gets the
    citation, BibTeX citation, `copyright="CC BY-NC 4.0"`, `xml:lang="ssf"`,
    `glottocode="thao1240"` and `dialect="Thao"`. It replaces its output folder
    wholesale, which is why it runs first.
@@ -254,8 +264,21 @@ folder, in this order:
      The label is the example's own where Blust prints one after the example
      (six on p. 376), otherwise its sense's. No other W, and no M, has a gloss.
 3. **`QC/cleaning/apply_manual_edits.py --corpora_path <tmp>/XML --manual_file
-   <tmp>/no-manual-edits.xml`.** That file does not exist, so nothing is
-   applied: this corpus records no hand edits.
+   CodeAndDocs/manual_edits.xml`.** Re-applies the hand edits recorded there
+   (by `QC/utilities/capture_manual_edits.py`), all word glosses in the texts:
+   - text 1, sentence 6: *palhaushin'* "make swing'" is glossed "make.swing";
+   - text 5, sentence 85: Blust prints "gather-*tuktuku*, -*tunaway*, -shrimp,"
+     and ", be-cooked"; *kintunaway* is glossed "gather-tunaway", *kigkucun*
+     "gather-shrimp", *pimpania'anin* "be-cooked".
+   - words Blust glosses with one gloss become one W (the S-level FORM keeps
+     every printed word): *kay pacayin* "be-killed" (text 2 s18); *kman tup*
+     "follow" (text 2 s19 and s22; Blust prints "following" in s22);
+     *kman tutup* / *kman tutúp* "follow" (text 5 s13, s14); *Kagi a pruq.*
+     "Chia-yi." (text 5 s1, both readings); *Alisan a pruq.* "Mt.-Ali." (s6); *lhqaribush a qnuan* "deer"
+     (text 5 s12; "deer." in s27, "deer'." in s87); *iza muqca* "again" (s19); *munsáy puzi* "White-Mountain"
+     (s26);
+   - text 5, sentence 92: Blust prints "attack" under *munay* and nothing under
+     *kmay*; *munay* is glossed "come.MV" and *kmay* "attack.AV".
 4. **`QC/cleaning/clean_xml.py --corpora_path <tmp>/XML --reference_dir
    QC/validation/reference`.** The shared cleaner, run once over all 21 files.
 5. **`QC/utilities/standardize.py --tsv_path
@@ -287,8 +310,15 @@ folder, in this order:
     Glossing/ConversionTables/Blust-Thao-Dictionary.rules.tsv --write`.** Adds
     the standard gloss tier to the label glosses (`PF.1s.c` → `PV.1SG.COMPL`;
     a bare `F` on a *ma-* form → `FUT.AV`). Only the examples files: the five
-    texts keep exactly the interlinear glosses Blust printed.
-11. **Finish.** Deletes `cleaner_warnings.csv` and `standardize_warnings.csv`
+    texts keep the interlinear glosses Blust printed, apart from the hand edits
+    in step 3 and the three corrections in step 11.
+11. **`correct_text_glosses.py --path <tmp>/XML/Thao`** (corpus-local, after
+    standardization). Adds a standard-tier gloss to three words of text 2, which
+    keep Blust's gloss as `kindOf="original"`: *izaháy* "was-seen" → "those"
+    (sentences 25 and 26) and *riqazan* "(when)" → "was-seen" (sentence 26). See
+    Notes and caveats. A word whose form or printed gloss differs from what the
+    script lists is refused, not corrected.
+12. **Finish.** Deletes `cleaner_warnings.csv` and `standardize_warnings.csv`
     from the temporary tree. With `--check`, compares every XML file byte for
     byte with `XML/Thao/` and exits 1 on any difference; otherwise copies the
     tree to `XML/.Thao-canonical-build` and swaps it in as `XML/Thao/`.

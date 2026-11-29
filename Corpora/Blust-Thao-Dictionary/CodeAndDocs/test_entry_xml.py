@@ -27,6 +27,16 @@ def load():
     return trees
 
 
+
+def w_tokens(text: str) -> list[str]:
+    """The W FORMs a sentence FORM yields (build_xml.add_word_tier): whitespace
+    tokens with a letter or digit, split at a comma between letters, then
+    build_xml.w_form (no commas or edge punctuation in a W FORM)."""
+    from build_xml import w_form
+    tokens = [t for t in text.split() if re.search(r"\w", t)]
+    pieces = [w_form(p) for t in tokens for p in re.split(r"(?<=\w),(?=\w)", t)]
+    return [p for p in pieces if re.search(r"\w", p)]
+
 class TestEntryXML(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -70,7 +80,7 @@ class TestEntryXML(unittest.TestCase):
     # -- ids (POL-037) ---------------------------------------------------
     def test_the_five_interlinear_texts_are_published(self):
         """They come from build_xml.py; without them the corpus loses
-        Blust's only running prose - 167 sentences and 2,542 interlinear
+        Blust's only running prose - 167 sentences and 2,554 interlinear
         word forms."""
         self.assertEqual(len(self.texts), 5, sorted(self.texts))
         text_s = [s for r in self.texts.values() for s in r.findall('S')]
@@ -179,7 +189,7 @@ class TestEntryXML(unittest.TestCase):
             # written with spaces), not a word.
             self.assertEqual(
                 len(sentence.findall("W")),
-                len([t for t in form.text.split() if re.search(r"\w", t)]),
+                len(w_tokens(form.text)),
                 sentence.get("id"),
             )
 

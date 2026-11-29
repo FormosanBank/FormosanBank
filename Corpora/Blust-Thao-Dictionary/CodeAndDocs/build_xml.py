@@ -80,6 +80,22 @@ LETTER_RUN = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)*'?", re.UNICODE)
 EXPECTED_SENTENCES = 8797
 
 
+
+# Punctuation a W FORM does not keep (maintainer, 2026-11-29: "There should not
+# be commas in W FORMs"; "stray punctuation that shouldn't be in W tier"): every
+# comma, and sentence punctuation, quotation marks and brackets at either edge.
+# The apostrophe is never stripped: it is the Thao glottal-stop letter
+# (q-un-riu'). A word with a dot inside (Blust's abbreviation lh.a.q. "deer")
+# keeps its final dot. The sentence FORM keeps all punctuation as printed.
+W_EDGE_PUNCTUATION = '.?!;:"\u201c\u201d`()[]'
+
+
+def w_form(token: str) -> str:
+    core = token.replace(",", "").strip(W_EDGE_PUNCTUATION)
+    if "." in core and token.replace(",", "").rstrip(W_EDGE_PUNCTUATION.replace(".", "")).endswith("."):
+        core += "."
+    return core
+
 def page_list(pages: list[int]) -> str:
     """Render sorted pages as stable comma-separated ranges."""
     ordered = sorted(set(pages))
@@ -323,7 +339,7 @@ def build_text(
                 {"id": f"{sentence_id}-w{word_number:03d}"},
             )
             word_form = ET.SubElement(word_element, "FORM", {"kindOf": "original"})
-            word_form.text = normalized_word
+            word_form.text = w_form(normalized_word)
             if word["gloss"] is not None:
                 add_translation(
                     word_element,
@@ -434,6 +450,14 @@ def add_word_tier(sentence: ET.Element, sentence_id: str, form_text: str) -> Non
     parsed = any(SEGMENTATION.search(token) for token in tokens)
     # A token with no letter or digit (Blust's em dash, written with spaces) is
     # punctuation, not a word: no W for it.
+    tokens = [token for token in tokens if re.search(r"\w", token)]
+    # A comma between letters is a word break Blust printed with no space
+    # (tuali,numa, p. 808); w_form drops the rest of the W's punctuation.
+    tokens = [
+        w_form(piece)
+        for token in tokens
+        for piece in re.split(r"(?<=\w),(?=\w)", token)
+    ]
     tokens = [token for token in tokens if re.search(r"\w", token)]
     for number, token in enumerate(tokens, start=1):
         word = ET.SubElement(

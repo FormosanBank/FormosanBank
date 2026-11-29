@@ -61,7 +61,7 @@ class ExpansionTests(unittest.TestCase):
             self.data["statistics"],
             {
                 "expanded_dictionary_sentences": 8630,
-                "expanded_interlinear_words": 2542,
+                "expanded_interlinear_words": 2554,
                 "expanded_text_sentences": 167,
                 "optional_dictionary_source_records": 179,
                 "raw_dictionary_examples": 8368,

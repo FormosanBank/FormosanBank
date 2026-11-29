@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import os
 from pathlib import Path
 import sys
@@ -102,6 +103,16 @@ def expected_standard(value: str) -> str:
     )
 
 
+
+def w_tokens(text: str) -> list[str]:
+    """The W FORMs a sentence FORM yields (build_xml.add_word_tier): whitespace
+    tokens with a letter or digit, split at a comma between letters, then
+    build_xml.w_form (no commas or edge punctuation in a W FORM)."""
+    from build_xml import w_form
+    tokens = [t for t in text.split() if re.search(r"\w", t)]
+    pieces = [w_form(p) for t in tokens for p in re.split(r"(?<=\w),(?=\w)", t)]
+    return [p for p in pieces if re.search(r"\w", p)]
+
 class XMLTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
@@ -153,18 +164,19 @@ class XMLTests(unittest.TestCase):
         morphemes = [morpheme for root in self.roots for morpheme in root.findall(".//M")]
         self.assertEqual(len(self.roots), 13)
         self.assertEqual(len(self.sentences), 8797)
-        # 2,542 interlinear words plus 53,124 dictionary-example words.
-        self.assertEqual(len(words), 55678)
+        # 2,535 interlinear W (2,554 printed words; manual_edits.xml joins 19 into
+        # multi-word W) plus 53,137 dictionary-example words (tuali,numa is two).
+        self.assertEqual(len(words), 55672)
         # Only the dictionary examples are morphologically segmented in print,
         # so only they carry an M tier (POL-023, per sentence).
-        self.assertEqual(len(morphemes), 74221)
+        self.assertEqual(len(morphemes), 74222)
         text_words = [
             word
             for root in self.roots
             if root.get("id", "").startswith("blust_2003_thao_text_")
             for word in root.findall(".//W")
         ]
-        self.assertEqual(len(text_words), 2542)
+        self.assertEqual(len(text_words), 2535)
         self.assertEqual(
             sum(len(word.findall("M")) for word in text_words), 0
         )
@@ -172,13 +184,15 @@ class XMLTests(unittest.TestCase):
             sum(len(root.findall('.//TRANSL[@ver="alt"]')) for root in self.roots),
             2,
         )
-        # 25 after the T10 italic gloss face was admitted (was 29). Counted
-        # over the interlinear words: the dictionary examples are glossed as
-        # wholes, so none of their W or M carries a TRANSL at all.
-        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 25)
+        # Counted over the interlinear words: the dictionary examples are
+        # glossed as wholes, so none of their W or M carries a TRANSL at all.
+        # Every text W has a gloss: the words Blust prints no gloss under are
+        # joined to the word whose gloss covers them (manual_edits.xml).
+        self.assertEqual(sum(word.find("TRANSL") is None for word in text_words), 0)
         self.assertEqual(
-            sum(1 for word in words if word.find("TRANSL") is not None), 2517
+            sum(1 for word in words if word.find("TRANSL") is not None), 2535
         )
+
 
     def test_metadata_and_canonical_routing(self) -> None:
         for root in self.roots:
@@ -256,7 +270,7 @@ class XMLTests(unittest.TestCase):
                 words = sentence.findall("W")
                 self.assertEqual(
                     [w.find('FORM[@kindOf="original"]').text for w in words],
-                    original.text.split(),
+                    w_tokens(original.text),
                 )
                 for word in words:
                     morphemes = word.findall("M")
@@ -271,7 +285,9 @@ class XMLTests(unittest.TestCase):
                     )
 
     def test_every_expanded_text_word_is_preserved(self) -> None:
+        from build_xml import w_form
         expected_word_count = 0
+        published_word_count = 0
         for text in self.data["texts"]:
             for record in text["sentences"]:
                 suffix = (
@@ -289,15 +305,21 @@ class XMLTests(unittest.TestCase):
                     canonical_original(record["form"], self.attested),
                 )
                 words = sentence.findall("W")
-                self.assertEqual(len(words), len(record["words"]))
-                expected_word_count += len(words)
+                expected_word_count += len(record["words"])
+                published_word_count += len(words)
                 normalized_words = canonical_original(
                     " ".join(source_word["form"] for source_word in record["words"]),
                     self.attested,
-                ).split(" ")
-                for expected, word in zip(normalized_words, words, strict=True):
-                    self.assertEqual(word.find('FORM[@kindOf="original"]').text, expected)
-        self.assertEqual(expected_word_count, 2542)
+                )
+                # Every printed word, in order. A W may hold several printed
+                # words (a hand edit in manual_edits.xml joins words Blust
+                # glosses as one, e.g. kman tup "follow").
+                self.assertEqual(
+                    " ".join(word.find('FORM[@kindOf="original"]').text for word in words),
+                    " ".join(w for w in (w_form(t) for t in normalized_words.split(" ")) if w),
+                )
+        self.assertEqual(expected_word_count, 2554)
+        self.assertEqual(published_word_count, 2535)
 
     def test_literal_notes_and_translation_alternatives(self) -> None:
         literal = self.sentence_by_id["blust-dict-p0431-e003"]
