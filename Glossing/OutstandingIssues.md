@@ -6,13 +6,22 @@ the bottom with their ruling.
 
 ## Open
 
-- **Leftover Chinese 格 codes, still open** (2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug, round 2). Of the
-  98 found on main 16a50abeb, these are not yet converted: Amis *tu* 受格 ×1 and 協格 ×1, Tsou *no* 協格 ×3, Kavalan *tu*
-  受格 ×1 (with the Kavalan tu ACC-or-OBL item), Tsou *-he* 3PL.受格 ×1, Truku Nowbucyang -an 受格 ×2, Sakizaya-Affixes
-  *tu* 受格 ×1, Rukai *ki* 賓格 ×1, Rukai =aku 第一人稱單數主格.附著屬格 ×1, Kanakanavu *iku* 1SG.中性格 ×1, Bunun
-  *mas*/*tu* 斜格處格/補語詞處格 ×2, the slips 那格 煮格 謝格 SGyg格 數格 主性格 F主格 SG主格 2SG.格 (one each), and from the
-  approved person-plus-case card four held for a question: Seediq 1IPL屬格 (NTU's 1IPL row is UNDECIDED), Saisiyat
-  第一人稱複數排除予格 and Rukai 附著式主格 ×3 / 附著斜格 ×1 (NTU's Chinese 第一人稱/第二人稱 person words are UNDECIDED).
+- **Leftover Chinese 格 codes, still open** (2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug, round 3). Of the
+  98 found on main 16a50abeb, 17 are not converted. Left verbatim by the maintainer's choice, to be resolved later: Truku
+  Nowbucyang *-an* 受格 ×2 (card ge-truku-an-2, "Follow the Seediq ruling: leave verbatim, on the todo list"; the thesis
+  glosses *-an* LF 32 times), Sakizaya-Affixes *tu* 受格 ×1 (ge-sakizaya-tu-2, "Leave as is (copied verbatim, on the todo
+  list)"; the corpus glosses *tu* 斜格 76 of 99 times), Rukai 附著式主格 ×3 / 附著斜格 ×1 (ge-rukai-bound-2, "Leave as is",
+  note "Goes on todo list."; NTU Rukai keeps its Chinese person words), Seediq 受格 ×3 (ruling 2026-11-12) and Tsou 予格 ×1
+  (ruling 2026-11-18). Kanakanavu (Song) 主格 ×5 sit inside full-width parentheses (the parentheses item). Still a
+  question on the page: Rukai =aku 第一人稱單數主格.附著屬格 ×1.
+- **NTU's Chinese person words** (第一人稱單數 'first person singular' etc.; rows UNDECIDED "Latin target per g4 pending
+  decision"): 1,095 in the standard Chinese tier, 1,089 of them Rukai. Maintainer's note 2026-11-29 on the leftover 格
+  page: "Throughout NTU, though, 第一人稱單數 -> 1SG". Scope (only 第一人稱單數, or every person word) is a question on the
+  page, round 3.
+- **NTU morphemes with an English gloss but no Chinese gloss**: 145 (51 codes, 94 English words). Maintainer's note
+  2026-11-29 (card ge-bunun-two-2): "Where the Mandarin gloss for the morpheme is missing but is present in English, copy in
+  the English one (or use Mandarin equivalent if it isn't a Leipzig code)." Applied to the two Bunun =sia; the rest is a
+  question on the page, round 3.
 - **Pronouns left as words** (2026-11-27, pronoun glosses page NSfDfqWnj1j6R3vhD2ei3x; the conversion to person-number
   labels is in Resolved). Kept as the source wrote them, undecided:
   - bare *you*, number not stated (HPS, Wakelin 41, NTU, …): "you (number not stated) -> undecided, goes on todo";
@@ -294,8 +303,16 @@ the bottom with their ruling.
   處所格 → LOC (Atayal, Rukai), 主格/處所格 → NOM/LOC and 處所格/主格 → LOC/NOM (Kanakanavu), rules 受格@Bunun&un$ → PV (×7)
   and 受格@Bunun&tu → ACC (×1), and person/case blocks 3SG屬格 3SG主格 2SG主格 3PL主格 1PL主格 2SG,主格 1SG,主格 1PL屬格 遠距斜格
   1SG所有格; RauDong: 處_格 → LOC, 我屬格 → 1SG.GEN, 他們主格 → 3PL.NOM; each scoped by language_overrides. Hand-made
-  standards in NTU manual_edits.xml: 這格 → 這個 ×3, 和/處所格 → 和/LOC, 這個屬格 → GEN.這個. 109 standard Chinese
+  standards in NTU manual_edits.xml: 這格 → 這個 ×3, 和/處所格 → 和/LOC, 這個屬格 → GEN.這個. 113 standard Chinese
   glosses changed (W and M level).
+- **Leftover Chinese 格 codes, round 2** (maintainer 2026-11-29, same page, round 2; each choice quoted in the row's basis).
+  NTU rows: 受格 Amis→OBL and Kavalan→OBL; 協格 → OBL (Amis, Tsou); 賓格 → OBL (Rukai); 中性格 and NEU → NOM (Kanakanavu,
+  "Convert English to 1SG.NOM as well."); the slips 煮格 謝格 SGyg格 數格 主性格 F主格 SG主格 格 (one row each, one language
+  each; 主性格 → NOM "For now, anyway, pending Li-May's response."); 第一人稱複數排除予格 → 1PL.EXCL.DAT (Saisiyat); English
+  blocks 3SGGEN 3SGNOM 2SGGEN 1SGGEN with separators, and per his note 1IPLGEN → 1PL.INCL.GEN, 1IPLNOM → 1PL.INCL.NOM,
+  1EPLNOM → 1PL.EXCL.NOM. Hand-made standards in NTU manual_edits.xml: 那格 → 那個 (Amis), Tsou *-he* → 3PL.GEN ×3, Bunun
+  *mas=sia*/*tu=sia* → OBL/COMP + =sia LOC, Seediq 1IPL屬格 → 1IPL.GEN, Saisiyat English 1.EPL.DAT → 1PL.EXCL.DAT.
+  62 standard glosses by conversion, 18 by hand (W and M level).
 
 - **Glosses that are only the source's "?" had no standard twin** (maintainer 2026-11-27, Paiwan plan page
   4ianLHbinfCpaEQEsZG96b, card r7b: "Yes, fix it, tests first"). apply_gloss_standard skipped a gloss with no text of its

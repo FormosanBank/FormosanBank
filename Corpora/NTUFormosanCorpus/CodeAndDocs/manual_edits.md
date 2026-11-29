@@ -63,3 +63,49 @@
 ### skzyNr-palamal_kaniw_S_158 — changed
 - before: nuyni Sakizaya uyni ci Kumud Pazik sananay. / [zho] 我就是Sakizaya的Kumud Pazik。 / [eng] It is Kumud Pazik from Sakizaya.
 - after:  nuyni Sakizaya uyni ci Kumud Pazik sananay. / [zho] 我就是Sakizaya的Kumud Pazik。 / [eng] It is Kumud Pazik from Sakizaya.
+
+## Stories/Amis/Amis_Amis_Conv-talking_tamih_panay.xml
+
+### Amis_Conv-talking_tamih_panay_S_48 — changed
+- before: ya ci, aciang a ci namuh, kura citudungay, mi'aca tuya fafuy. / [zho] Aciang跟Namuh負責買那頭豬。 / [eng] Aciang and Namuh bought the pig.
+- after:  ya ci, aciang a ci namuh, kura citudungay, mi'aca tuya fafuy. / [zho] Aciang跟Namuh負責買那頭豬。 / [eng] Aciang and Namuh bought the pig.
+
+## Stories/Bunun/Bunun_bnNr-frog_Talum.xml
+
+### bnNr-frog_Talum_S_54 — changed
+- before: ungat 'uvaaza hai kudadaza sia lukiscia, mahalhal massia ungtu bahusazcia. / [zho] 然後那個孩子爬上樹去了，弄掉那個虎頭蜂窩。 / [eng] Then the kid climbed up the tree and shed the hornets' nest.
+- after:  ungat 'uvaaza hai kudadaza sia lukiscia, mahalhal massia ungtu bahusazcia. / [zho] 然後那個孩子爬上樹去了，弄掉那個虎頭蜂窩。 / [eng] Then the kid climbed up the tree and shed the hornets' nest.
+
+### bnNr-frog_Talum_S_57 — changed
+- before: a, cinghuza adii uv, ungtu 'uvaazan ii aupa, ida idadaza saia sia lukiscia hai, mun'apav a tupaun tusia ungtu, ana tupaun tu kukuav. a kukuav hai, cinghuza saia at muhalhal. / [zho] 孩子嚇了一跳，因為在樹上老鷹突然跑出來，所以他嚇了一跳就掉下來。 / [eng] The kid shocked. He was shocked and fell down because the eagle showed up all of a sudden.
+- after:  a, cinghuza adii uv, ungtu 'uvaazan ii aupa, ida idadaza saia sia lukiscia hai, mun'apav a tupaun tusia ungtu, ana tupaun tu kukuav. a kukuav hai, cinghuza saia at muhalhal. / [zho] 孩子嚇了一跳，因為在樹上老鷹突然跑出來，所以他嚇了一跳就掉下來。 / [eng] The kid shocked. He was shocked and fell down because the eagle showed up all of a sudden.
+
+## Stories/Saisiyat/Saisiyat_SaiNr-frog5__awi_ a basi_.xml
+
+### SaiNr-frog5__awi_ a basi__S_193 — changed
+- before: 'aehoe' ma' hinghae' sowaw 'oyae', mwai' ila ray, iniya, a ka'siyap. / [zho] 狗也跟著追到懸崖。 / [eng] The dog also chased along and came to a cliff.
+- after:  'aehoe' ma' hinghae' sowaw 'oyae', mwai' ila ray, iniya, a ka'siyap. / [zho] 狗也跟著追到懸崖。 / [eng] The dog also chased along and came to a cliff.
+
+## Stories/Seediq/Seediq_sdqNr-tradition_dakis 2021s.xml
+
+### sdqNr-tradition_dakis 2021s_S_215 — changed
+- before: ni nii ge, ini pntena kesun kari ta hndure haan ta mbahang kyokay ha, / [zho] 這個和我們近期去做禮拜所聽到的不一樣。 / [eng] This is different from what we hear in the church recently.
+- after:  ni nii ge, ini pntena kesun kari ta hndure haan ta mbahang kyokay ha, / [zho] 這個和我們近期去做禮拜所聽到的不一樣。 / [eng] This is different from what we hear in the church recently.
+
+## Stories/Tsou/Tsou_None-1.xml
+
+### None-1_S_33 — changed
+- before: ohe / [zho] 過去一直都是這樣講是稱為sngʉsngʉyo。 / [eng] used to say sngʉsngʉyo.
+- after:  ohe / [zho] 過去一直都是這樣講是稱為sngʉsngʉyo。 / [eng] used to say sngʉsngʉyo.
+
+## Stories/Tsou/Tsou_Tsou-frog-story-wang-1.xml
+
+### Tsou-frog-story-wang-1_S_25 — changed
+- before: ihe ta'unano mo nooyo. / [zho] 他們以為青蛙在那些容器裡面。 / [eng] He thought was inside .
+- after:  ihe ta'unano mo nooyo. / [zho] 他們以為青蛙在那些容器裡面。 / [eng] He thought was inside .
+
+## Stories/Tsou/Tsou_TsouConv-informants.xml
+
+### TsouConv-informants_S_191 — changed
+- before: mhm. ah nenusi no tehe, peelʉi / [zho] 我不知道他們能不能... 對那些想要研究鄒語的人而言，有很多是他們能夠選擇想要知道的。 / [eng] don't know whether they can.... want to practice our Tsou language, there are many which they can select what they want to know .
+- after:  mhm. ah nenusi no tehe, peelʉi / [zho] 我不知道他們能不能... 對那些想要研究鄒語的人而言，有很多是他們能夠選擇想要知道的。 / [eng] don't know whether they can.... want to practice our Tsou language, there are many which they can select what they want to know .
