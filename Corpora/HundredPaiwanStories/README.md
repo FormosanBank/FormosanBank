@@ -10,9 +10,9 @@ records one of four Paiwan dialects, or `unknown`:
 | `dialect` | files | texts (`PaiwanCh2_NNN.xml`) |
 | --- | --- | --- |
 | `Southern` | 41 | 001–041 |
-| `Central` | 12 | 042–051, 058–059 |
+| `Central` | 17 | 042–051, 058–062, 095, 098 |
 | `Eastern` | 6 | 052–057 |
-| `Northern` | 37 | 060–089, 092–096, 098, 100 |
+| `Northern` | 32 | 063–089, 092–094, 096, 100 |
 | `unknown` | 4 | 090, 091, 097, 099 |
 
 The dialect values are not in the Word document the corpus is built from; the
