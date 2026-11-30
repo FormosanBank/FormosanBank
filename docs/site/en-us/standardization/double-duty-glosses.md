@@ -8,8 +8,7 @@ icon: arrows-split-up-and-left
 automatically; the counts below were measured on that date and may be stale. The
 conversion rules themselves (in
 [`Glossing/ConversionTables/`](https://github.com/FormosanBank/FormosanBank/tree/main/Glossing/ConversionTables),
-`*.rules.tsv`) are the source of truth and carry the maintainer's ruling verbatim in
-their `description` column.
+`*.rules.tsv`) are the source of truth and record the basis for each decision.
 
 Some morphemes do **double duty**: besides their primary category (perfective aspect,
 causative, stative), they also mark **voice**, even though the original source glossed
@@ -22,8 +21,8 @@ words. Original glosses are never altered; only the standard tier is expanded.
 ## The bare-only rule
 
 Every expansion below applies **only to words where no other morpheme supplies the
-voice**. Maintainer, 2026-11-30: *"if another affix provides voice, the causal affix
-doesn't."* So Kanakanavu *apa-kʉnʉ* "CAUS + eat" (no voice elsewhere) becomes
+voice**: when another affix provides the voice, the double-duty morpheme does not.
+So Kanakanavu *apa-kʉnʉ* "CAUS + eat" (no voice elsewhere in the word) becomes
 `CAUS.AV + eat`, but *pa-kan-**en*** keeps plain `CAUS` because the *-en* already
 carries `PV`. The conversion engine enforces this mechanically: these rules carry the
 `+novoice` condition, which passes only when the word bears no voice code in any of
@@ -37,11 +36,9 @@ XML on the date above.
 
 ### Perfectives → `PFV.PV`
 
-In these languages, the bare perfective infix/prefix (⟨in⟩ family) is patient voice
-with the voice suffix covert — e.g. for Kavalan the maintainer's ruling records:
-*"Count as PV (both grammars: bare ni-/⟨n⟩ = PV with the suffix covert). In fact,
-gloss with `.PV`."* Each was decided separately, per language, on grammar plus corpus
-evidence (2026-11-25 – 2026-11-30).
+In these languages, the bare perfective infix/prefix (the ⟨in⟩ family) is patient
+voice with the voice suffix covert, per the reference grammars — so a word whose only
+voice-relevant morphology is the perfective is a patient-voice verb.
 
 | Language | Morphemes | Source glosses | Corpora | Words |
 | --- | --- | --- | --- | --- |
@@ -52,15 +49,14 @@ evidence (2026-11-25 – 2026-11-30).
 | Atayal | ⟨in⟩ | PFV, 完成 | NTUFormosanCorpus | **20** |
 
 Scope notes: in Paiwan, ⟨in⟩ inside the *sini-* complex or inside an *in-…-an*
-nominalization stays plain `PFV` (ruling of 2026-11-28). In Kavalan, the completive
-clitic *=ti* shares the source gloss and is **excluded** — it stays plain `PFV`.
+nominalization stays plain `PFV`. In Kavalan, the completive clitic *=ti* shares the
+source gloss and is **excluded** — it stays plain `PFV`.
 
 ### Bare causatives → `CAUS.AV`
 
-A causative prefix with no other voice marking heads an actor-voice verb (ruling per
-language, 2026-11-30, e.g. Kanakanavu: *"For the ap-family tokens, CAUS→CAUS.AV in
-gloss standardization."*). Voice-marked causatives — *pa-…-en*, *pa-…-an*, *Si-pa-* —
-keep plain `CAUS`, per the bare-only rule above.
+A causative prefix with no other voice marking heads an actor-voice verb.
+Voice-marked causatives — *pa-…-en*, *pa-…-an*, *Si-pa-* — keep plain `CAUS`, per the
+bare-only rule above.
 
 | Language | Morphemes | Source glosses | Corpora | Words |
 | --- | --- | --- | --- | --- |
@@ -70,34 +66,34 @@ keep plain `CAUS`, per the bare-only rule above.
 | Saisiyat | *pa-*, *pak-* | CAUS, 使役 | NTUFormosanCorpus | **39** |
 | Atayal | *p(a)-* | CAUS, 使役, 致使 | NTUFormosanCorpus | **4** |
 
-Two deliberate exclusions, pending expert confirmation: the six Sakizaya causatives in
-*-en* stay plain `CAUS` (ambiguous between PV imperative and a causative suffix), and
-the one Atayal *si-* causative token stays voiceless.
+Two deliberate exclusions: the six Sakizaya causatives in *-en* stay plain `CAUS`
+(the form is ambiguous between a patient-voice imperative and a causative suffix), as
+does the one Atayal *si-* causative token.
 
 ### Statives → `STAT.AV` / `STAT.PV`
 
 | Language | Rule | Corpus | Words |
 | --- | --- | --- | --- |
-| Kanakanavu | *ma-* glossed STA → `STAT.AV` (ruling 2026-11-26: *"`ma-`/STAT in ILCAA → STAT.AV"*) | ILCAA-Kanakanavu-Texts | **108** |
-| Yami | *ma-* statives glossed SV/靜態, split by ruled word list: perception/experiencer verbs whose agent is a genitive clitic (*cita*, *sita*, *hap* roots) → `STAT.PV`; plain statives (*teneng*, *rahet*, *viay*, …) → `STAT.AV` | RauDong | **17** PV + **16** AV |
+| Kanakanavu | *ma-* glossed STA → `STAT.AV` | ILCAA-Kanakanavu-Texts | **108** |
+| Yami | *ma-* statives glossed SV/靜態, split by verb: perception/experiencer verbs whose agent appears as a genitive clitic (*cita*, *sita*, *hap* roots) → `STAT.PV`; plain statives (*teneng*, *rahet*, *viay*, …) → `STAT.AV` | RauDong | **17** PV + **16** AV |
 
-The Yami split follows the genitive-agent test run on the decision page: the PV set
-takes a genitive clitic adjacent to the verb (the patient-voice pattern), the AV set
-does not.
+The Yami split follows the genitive-agent pattern: the `STAT.PV` verbs take a
+genitive clitic adjacent to the verb (the patient-voice pattern), the `STAT.AV`
+verbs do not.
 
 ### Future → `FUT.AV`
 
 | Language | Rule | Corpus | Words |
 | --- | --- | --- | --- |
-| Thao | *ma-* glossed bare `F` (future) → `FUT.AV` (ruling 2026-11-26: *"standardize the gloss to FUT.AV. Only for Blust, and only for `ma-` when glossed as bare `F`"*), plus the lexicalized futures *malhinuna*, *mataqaz* | Blust-Thao-Dictionary | **118**† |
+| Thao | *ma-* glossed bare `F` (future) → `FUT.AV`, plus the lexicalized futures *malhinuna*, *mataqaz*. Applies only to this corpus's glossing. | Blust-Thao-Dictionary | **118**† |
 
 ## What is deliberately *not* expanded
 
 - **Stacked perfectives**: a perfective on a word that already carries a voice affix
   stays plain `PFV` — the voice affix wins (bare-only rule).
 - **Nominalizations**: voice-expanded perfectives inside nominalized words are excluded
-  where the ruling says so (Paiwan *sini-*/*in-…-an* above); and `NMLZ`-marked words are
-  excluded from voice analyses regardless of gloss.
+  where the decision says so (Paiwan *sini-*/*in-…-an* above); and `NMLZ`-marked words
+  are excluded from voice analyses regardless of gloss.
 - **Rukai**: Rukai has no Philippine-type voice system; its 主動/被動 are standardized
   to `ACT`/`PASS` (a relabeling, not an expansion), and no voice is added.
 

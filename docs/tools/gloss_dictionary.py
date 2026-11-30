@@ -12,6 +12,7 @@ every site build and never committed.
 from __future__ import annotations
 
 import csv
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -30,6 +31,20 @@ def load_dictionaries(root: Path = GLOSS_DICTIONARIES) -> dict[str, dict[str, st
             rows = [row for row in csv.DictReader(handle, delimiter="\t") if row.get("gloss")]
         dictionaries[path.stem] = {row["gloss"]: row["definition"] for row in rows}
     return dictionaries
+
+
+def public_definition(definition: str) -> str:
+    """The definition with internal decision provenance stripped.
+
+    The TSVs record who decided what and when; the public page states only
+    what the code means. Removes parentheticals and clauses that cite the
+    maintainer or a ruling date, and the per-row restatement of the # marker
+    convention (the page's marker section explains it once).
+    """
+    definition = re.sub(r"\s*\((?:maintainer|convention ruled|registry, ruled)\b[^)]*\)", "", definition)
+    definition = re.sub(r";\s*(?:registry, )?ruled \d{4}-\d{2}-\d{2}[^)]*?(?=\))", "", definition)
+    definition = re.sub(r"\s*—\s*# marks a not-understood \w+ glossed as itself", "", definition)
+    return definition.strip()
 
 
 def combined_rows(dictionaries: dict[str, dict[str, str]]) -> list[tuple[str, str, list[str]]]:
@@ -51,8 +66,19 @@ def combined_rows(dictionaries: dict[str, dict[str, str]]) -> list[tuple[str, st
 
 def render_page(dictionaries: dict[str, dict[str, str]]) -> str:
     rows = combined_rows(dictionaries)
-    code_counts = Counter(code for code, _definition, _languages in rows)
+    main_rows = [r for r in rows if not r[0].startswith("#")]
+    marker_rows = [r for r in rows if r[0].startswith("#")]
+    code_counts = Counter(code for code, _definition, _languages in main_rows)
     clashes = sorted(code for code, count in code_counts.items() if count > 1)
+    all_languages = set(dictionaries)
+
+    def table(selected_rows: list[tuple[str, str, list[str]]], header: str) -> list[str]:
+        lines = [f"| {header} | Meaning | Languages |", "| --- | --- | --- |"]
+        for code, definition, languages in selected_rows:
+            shown = "all languages" if set(languages) == all_languages else ", ".join(languages)
+            lines.append(f"| `{code}` | {public_definition(definition)} | {shown} |")
+        return lines
+
     lines = [
         "---",
         "icon: book",
@@ -60,15 +86,18 @@ def render_page(dictionaries: dict[str, dict[str, str]]) -> str:
         "",
         "# Gloss dictionary",
         "",
-        "Every gloss code registered for at least one language, what it stands for, and "
-        "which languages currently use it. A code is *registered* for a language when it "
-        "appears in that language's ruled vocabulary in "
-        "[`Glossing/GlossDictionaries/`](https://github.com/FormosanBank/FormosanBank/tree/main/Glossing/GlossDictionaries) "
-        "— the codes the standard gloss tier maps onto, each backed by a maintainer "
-        "ruling recorded in the per-corpus conversion documents. This page is generated "
-        "from those files at every site build, so it is always current.",
+        "Every gloss code in use in FormosanBank's standard gloss tier, what it stands "
+        "for, and which languages currently use it. These are the codes the "
+        "per-corpus standardization lists map onto — a mix of "
+        "[Leipzig Glossing Rules](https://www.eva.mpg.de/lingua/resources/glossing-rules.php) "
+        "codes and project-registered ones; Leipzig codes no source needs are not "
+        "listed, and source codes whose standardization is still undecided are not "
+        "here either (they stay as-is in the standard tier until decided). The "
+        "per-language source files are in "
+        "[`Glossing/GlossDictionaries/`](https://github.com/FormosanBank/FormosanBank/tree/main/Glossing/GlossDictionaries); "
+        "this page is generated from them at every site build, so it is always current.",
         "",
-        f"**{len(rows)} code–meaning pairs across {len(dictionaries)} languages.**",
+        f"**{len(main_rows)} code–meaning pairs across {len(dictionaries)} languages.**",
     ]
     if clashes:
         lines += [
@@ -81,15 +110,18 @@ def render_page(dictionaries: dict[str, dict[str, str]]) -> str:
             "",
             "Every code currently means the same thing in every language that uses it.",
         ]
-    lines += [
-        "",
-        "| Gloss | Meaning | Languages |",
-        "| --- | --- | --- |",
-    ]
-    all_languages = set(dictionaries)
-    for code, definition, languages in rows:
-        shown = "all languages" if set(languages) == all_languages else ", ".join(languages)
-        lines.append(f"| `{code}` | {definition} | {shown} |")
+    lines += ["", *table(main_rows, "Gloss")]
+    if marker_rows:
+        lines += [
+            "",
+            "## Markers for not-yet-understood items",
+            "",
+            "A few source glosses could not yet be given an established meaning. The "
+            "standard tier keeps each one as the source wrote it, prefixed with `#` so "
+            "it cannot be mistaken for a standard code.",
+            "",
+            *table(marker_rows, "Marker"),
+        ]
     lines += [
         "",
         "## Related",
