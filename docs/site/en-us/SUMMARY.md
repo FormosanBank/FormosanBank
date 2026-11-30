@@ -109,6 +109,7 @@
 
 * [Orthography](standardization/orthography.md)
 * [Glossing](standardization/glossing.md)
+* [Dialects](standardization/dialects.md)
 
 ## Additional Resources
 

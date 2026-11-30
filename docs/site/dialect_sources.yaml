@@ -1,0 +1,787 @@
+# Dialect names, villages and assignment decisions: the single source of truth.
+#
+# The site page "Standardization > Dialects" is built from this file by
+# docs/tools/dialect_page.py every time the site is published. Edit this file,
+# never the page. Check it with:  python docs/tools/dialect_page.py --check
+#
+# What is NOT here: the list of registered dialects and their official names,
+# Chinese names and glottocodes. That stays in dialects.csv (repo root). Every
+# `language` and dialect `name` below must match a dialects.csv row.
+#
+# Covered: languages with two or more dialects in dialects.csv.
+#
+# Schema
+# ------
+# languages:
+#   - language: <dialects.csv Language>
+#     notes: <optional Markdown shown under the language heading>
+#     dialects:
+#       - name: <dialects.csv Official>
+#         other_names:              # names for this dialect that are NOT taken from one of our corpora
+#           - name: <the name>
+#             from: <where we got it>
+#         villages:                 # places we have tied to this dialect
+#           - name: <the spelling we list it under>
+#             spellings: [<every other attested spelling, including Chinese>]
+#             location: <township / county, if recorded>
+#             basis: <why this place is tied to this dialect; say so if uncertain>
+#         sources:                  # one record per corpus (or part of a corpus) given this dialect
+#           - corpus: <folder name under Corpora/>
+#             scope: <which files, when not the whole corpus>
+#             names: [<what the source itself calls the variety>]   # these become synonyms on the page
+#             villages: [<village names or spellings listed above that this source cites>]
+#             basis: <how we decided this source documents this dialect>
+#             evidence: <where that is documented>
+#     unassigned:                   # corpora in this language published with dialect="unknown"
+#       - corpus: ...
+#         scope: ...
+#         places: [<places the source names, which did not settle the dialect>]
+#         basis: <why no dialect was assigned>
+#         evidence: ...
+#
+# Rules for editing
+# -----------------
+# * Record only what a source, a corpus README or a maintainer decision says.
+#   If the basis for a label is not documented anywhere, write exactly that.
+# * A village goes under a dialect only with a `basis`. A spelling goes in
+#   `spellings` only if it is attested (in a source, or in our own records).
+# * Every name in a source's `villages` must match a village `name` or
+#   `spelling` under the same dialect (the check enforces this).
+
+# The opening of the page. `intro` is the maintainer's text.
+intro: |
+  Dialects do not have strict definitions or firm boundaries. FormosanBank is
+  organized around the officially-recognized dialects of Taiwan. However,
+  determining what dialect a particular source documents is not always
+  straightforward, in part because people move around and geographical
+  boundaries shift. This document serves as a record of how we decided that a
+  particular data source documented a particular dialect. While we promise
+  that we devoted a great deal of effort to the task, we do not promise we are
+  correct (if you spot a possible issue, email
+  [joshua.hartshorne@sydney.edu.au](mailto:joshua.hartshorne@sydney.edu.au)).
+  In the meantime, at least you will know exactly what we did and can
+  (re)interpret the data accordingly.
+
+how_to_read: |
+  The page covers the languages that have more than one registered dialect.
+  For each dialect it gives the name FormosanBank uses (the value of the
+  `dialect` attribute in the XML), the other names we have met for it, the
+  villages we have tied to it, and, corpus by corpus, how we decided that the
+  corpus documents that dialect. Where the reason for a label was never
+  written down, the page says so. Corpora whose dialect we could not
+  determine are listed at the end of each language. The registered dialect
+  names themselves are described on the
+  [Formosan Dialects](../the-bank-architecture/formosan-dialects.md) page.
+
+languages:
+
+  # ------------------------------------------------------------------ Amis
+  - language: Amis
+    notes: |
+      Two names are traps. FormosanBank's **Southern** is 南勢, which is the
+      *northern* Amis dialect, so a source's "southern Amis" is not
+      necessarily this dialect. And **Central Amis** has been applied by
+      different authors both to what we call Xiuguluan and to what we call
+      Coastal (see the two entries below); Xiuguluan and Coastal also share
+      one glottocode, `cent2104`.
+    dialects:
+      - name: Southern
+        other_names:
+          - name: Northern
+            from: dialects.csv (the alternative-names column this file replaces)
+          - name: 南勢
+            from: dialects.csv (it is also the dialect's Chinese name)
+          - name: Northern Amis
+            from: the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74), as recorded in QC/utilities/dialect_detector/hints.py
+          - name: 北部阿美
+            from: the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74), as recorded in QC/utilities/dialect_detector/hints.py
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 01 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: Cuerq-Pourrias-Poinsot-Amis-Dictionary
+            scope: entries the book marks {N} or {S}
+            names: ["北方話 ({N})", "南方話 ({S})"]
+            basis: >-
+              The book labels entries by variety: {N} 北方話 ("northern speech") and {S} 南方話 ("southern speech").
+              Maintainer decision, 2026-10-17: "For now, N and S will both be marked as Southern dialect."
+              Note that {S}, the book's *southern* speech, is therefore filed under Southern (南勢), the northern dialect; this is provisional.
+            evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects"
+
+      - name: Xiuguluan
+        other_names:
+          - name: Central
+            from: dialects.csv (the alternative-names column this file replaces)
+          - name: 中部阿美
+            from: the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74), as recorded in QC/utilities/dialect_detector/hints.py
+        villages:
+          - name: 鳳林
+            basis: The Cuerq & Pourrias dictionary labels entries {F} 鳳林話 ("Fenglin speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+          - name: 富田
+            basis: The Cuerq & Pourrias dictionary labels entries {T} 富田語 ("Futian speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+          - name: Fuyuan to Fuli
+            basis: Fey's dictionary (introduction, printed p. 13) gives this as part of the range of its "Standard Central Dialect".
+          - name: Fengbin to Iwan
+            basis: >-
+              Fey's dictionary (introduction, printed p. 13) gives this as the other part of the range of its "Standard Central Dialect".
+              This stretch is on the coast, which elsewhere we call Coastal (豐濱 is listed there for the Cuerq & Pourrias dictionary); the whole Fey dictionary is nonetheless labelled Xiuguluan.
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 02 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: ILRDF_Dicts
+            basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
+            evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
+          - corpus: Presidential_Apologies
+            basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
+            evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+          - corpus: Virginia_Fey_Dictionary
+            names: ["Central Amis", "Standard Central Dialect"]
+            villages: ["Fuyuan to Fuli", "Fengbin to Iwan"]
+            basis: >-
+              The dictionary's introduction (printed p. 13) identifies the main text as the "Standard Central Dialect, Fuyuan to Fuli and Fengbin to Iwan".
+              Central was read as Xiuguluan. A handful of senses that the dictionary marks for another dialect ("(south)", "(Hualien dialect)") have not been separated out.
+            evidence: Corpora/Virginia_Fey_Dictionary/README.md, "Languages and dialects"; Corpora/Virginia_Fey_Dictionary/CodeAndDocs/source_decisions.json
+          - corpus: Cuerq-Pourrias-Poinsot-Amis-Dictionary
+            scope: entries the book marks {F} or {T}, and all unmarked entries
+            names: ["鳳林話 ({F})", "富田語 ({T})"]
+            villages: ["鳳林", "富田"]
+            basis: >-
+              Maintainer decision, 2026-10-17: "T and F will both be marked Xiuguluan", and the unmarked entries are
+              "Xiuguluan (which is everything that isn't marked S, N, F, Z, or T)".
+            evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects"
+
+      - name: Coastal
+        villages:
+          - name: Changpin
+            location: Taitung County
+            basis: Two sources that describe their own data as Coastal ("Haian") or Central Amis say it is spoken in Changpin.
+          - name: Madawdaw
+            spellings: ["麻荖漏部落"]
+            location: Chenggong Township
+            basis: The Council of Indigenous Peoples' community index lists Madawdaw under Coastal Amis (海岸阿美語), and the Taiwan Indigenous Peoples Encyclopedia says the same.
+          - name: 豐濱
+            basis: A place on the coast that the Cuerq & Pourrias dictionary uses as a label on a reading.
+          - name: Tingalaw
+            basis: A place on the coast that the Cuerq & Pourrias dictionary uses as a label on a reading.
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 03 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: NTUFormosanCorpus
+            names: ["Ciwkangan"]
+            basis: NTU's source folder is named `Amis_Ciwkangan`. Ciwkangan was already registered as another name of Coastal.
+            evidence: Corpora/NTUFormosanCorpus/README.md, "Languages and dialects"
+          - corpus: Amis-Pa-Verbs
+            names: ["Haian", "Coastal"]
+            villages: ["Changpin"]
+            basis: Page 1 of the source identifies its data as Haian/Coastal Amis from Changpin, Taitung.
+            evidence: Corpora/Amis-Pa-Verbs/README.md, "Languages and dialects"
+          - corpus: Amis-Kavalan-Lin-Interrogative-Verbs
+            names: ["Central Amis"]
+            villages: ["Changpin"]
+            basis: >-
+              The chapter describes its Amis as "Central Amis, which is spoken in Changpin village, Taitung County".
+              It is labelled Coastal (the village), not Xiuguluan (the usual reading of "Central").
+            evidence: Corpora/Amis-Kavalan-Lin-Interrogative-Verbs/README.md, "Languages and dialects"
+          - corpus: Safolu-Amis-Dictionary
+            villages: ["Madawdaw"]
+            basis: >-
+              The label records where the author worked, not a classification of each example: an interview with the author,
+              Safolu Kacaw (蔡中涵), describes his dictionary work in the Madawdaw community in Chenggong.
+              The dictionary is large and may contain other Amis material.
+            evidence: Corpora/Safolu-Amis-Dictionary/docs/dialect_evidence.md
+          - corpus: Cuerq-Pourrias-Poinsot-Amis-Dictionary
+            scope: two readings the book labels with a place name ({豐濱}, {Tingalaw})
+            villages: ["豐濱", "Tingalaw"]
+            basis: The two readings are labelled with places on the coast.
+            evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects"
+
+      - name: Malan
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 04 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+
+      - name: Hengchun
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 05 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+
+    unassigned:
+      - corpus: Glosbe
+        basis: Glosbe entries do not identify a dialect, and a single file probably mixes dialects.
+        evidence: Corpora/Glosbe/README.md, "Languages and dialects"
+      - corpus: MontgomeryTexts
+        basis: >-
+          The article does not say. The spelling rules out only one dialect: the texts are full of `f` and `o`,
+          which the 2024 official orthography marks as unused in Southern (南勢).
+        evidence: Corpora/MontgomeryTexts/README.md, "Languages and dialects"
+      - corpus: Whitehorn_Collection
+        scope: the one Amis recording
+        basis: No dialect is recorded for it.
+        evidence: Corpora/Whitehorn_Collection/README.md, "Languages and dialects"
+      - corpus: Wikipedias
+        basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
+        evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
+
+  # ---------------------------------------------------------------- Atayal
+  - language: Atayal
+    dialects:
+      - name: Sekolik
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 06 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: ILRDF_Dicts
+            basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
+            evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
+          - corpus: Presidential_Apologies
+            basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
+            evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+          - corpus: WilangYutasVideos
+            basis: Not documented. Neither the earlier README nor the earlier documentation page says how the Sekolik label was determined.
+            evidence: Corpora/WilangYutasVideos/README.md, "Languages and dialects"
+      - name: Zeaol
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 07 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Wenshui
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 08 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: NTUFormosanCorpus
+            names: ["Mayrinax"]
+            basis: NTU's source folder is named `Atayal_Mayrinax`. Mayrinax was already registered as another name of Wenshui.
+            evidence: Corpora/NTUFormosanCorpus/README.md, "Languages and dialects"
+      - name: Wanda
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 09 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: FourSeasons
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 10 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: YilanZeaol
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 11 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+    unassigned:
+      - corpus: Glosbe
+        basis: Glosbe entries do not identify a dialect, and a single file probably mixes dialects.
+        evidence: Corpora/Glosbe/README.md, "Languages and dialects"
+      - corpus: Whitehorn_Collection
+        scope: the three Atayal recordings
+        basis: No dialect is recorded for them.
+        evidence: Corpora/Whitehorn_Collection/README.md, "Languages and dialects"
+      - corpus: Wikipedias
+        basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
+        evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
+
+  # ---------------------------------------------------------------- Seediq
+  - language: Seediq
+    notes: |
+      Seediq and Truku share the language code `trv`. Truku is a separate
+      language in FormosanBank (a single dialect, also called Truku) and is
+      not listed here. Following the official classification, the Seediq
+      dialect DeluValley (德路固) and the language Truku are separate entries;
+      one of our sources calls DeluValley "Teruku".
+    dialects:
+      - name: Duda
+        other_names:
+          - name: Toda
+            from: dialects.csv (the alternative-names column this file replaces)
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 15 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Tegudaya
+        other_names:
+          - name: Paran
+            from: 'maintainer decision, 2026-10-16: "please add "Paran" and "霧社" as dditional [sic] possible names of Tegudaya in dialects.csv"'
+        villages:
+          - name: 互助
+            spellings: ["互助村"]
+            basis: Chang (2000) says the 霧社 (Wushe) dialect it describes is spoken in 南豐 and 互助 villages; its consultants were from 互助村 (printed p. 37).
+          - name: 南豐
+            basis: Chang (2000) says the 霧社 (Wushe) dialect it describes is spoken in 南豐 and 互助 villages (printed p. 37).
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 16 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: ILRDF_Dicts
+            basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
+            evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
+          - corpus: NTUFormosanCorpus
+            names: ["Tgdaya"]
+            basis: NTU's source folders are named `Seediq_Tgdaya`. Tgdaya was already registered as another name of Tegudaya.
+            evidence: Corpora/NTUFormosanCorpus/README.md, "Languages and dialects"
+          - corpus: Presidential_Apologies
+            basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
+            evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+          - corpus: Seediq-Chang-Reference-Grammar
+            names: ["霧社方言", "霧社", "Wushe dialect"]
+            villages: ["互助", "南豐"]
+            basis: >-
+              The book says it describes the 霧社方言 (Wushe dialect), spoken in 南豐 and 互助 villages, with consultants from 互助村
+              (printed p. 37: 本文研究的是霧社方言). It never says Tegudaya. Maintainer decision, 2026-10-16: "For dialect, let's use Tegudaya."
+              FormosanBank's dialect detector agrees (Tegudaya, p = 0.96 and 0.94 for the two files).
+              The book also thanks a speaker of the 春陽 dialect for comments (p. 38).
+            evidence: Corpora/Seediq-Chang-Reference-Grammar/README.md, "Languages and dialects"
+      - name: DeluValley
+        other_names:
+          - name: 德鹿谷
+            from: dialects.csv (the alternative-names column this file replaces)
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 17 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: Naomi-Tsukida-Correlative-Clauses-Seediq
+            names: ["Teruku"]
+            basis: The chapter names its dialect Teruku. The corpus README does not record more than that.
+            evidence: Corpora/Naomi-Tsukida-Correlative-Clauses-Seediq/README.md, "Languages and dialects"
+    unassigned:
+      - corpus: SEALS33
+        basis: The source does not identify a dialect.
+        evidence: Corpora/SEALS33/README.md, "Languages and dialects"
+      - corpus: Whitehorn_Collection
+        scope: the one Seediq recording
+        basis: No dialect is recorded for it.
+        evidence: Corpora/Whitehorn_Collection/README.md, "Languages and dialects"
+      - corpus: Wikipedias
+        basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
+        evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
+
+  # ----------------------------------------------------------------- Bunun
+  - language: Bunun
+    dialects:
+      - name: Zhuoqun
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 18 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Kaqun
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 19 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Tanqun
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 20 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Luanqun
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 21 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Junqun
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 22 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: ILRDF_Dicts
+            basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
+            evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
+          - corpus: NTUFormosanCorpus
+            names: ["Isbukun"]
+            basis: NTU's source folders are named `Bunun_Isbukun`. Isbukun was already registered as another name of Junqun; the corpus README records the sentence file's label as a maintainer determination.
+            evidence: Corpora/NTUFormosanCorpus/README.md, "Languages and dialects" and the note on the normalization pass
+          - corpus: Presidential_Apologies
+            basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
+            evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+
+  # ---------------------------------------------------------------- Paiwan
+  - language: Paiwan
+    notes: |
+      The four official Paiwan labels (Northern, Central, Southern, Eastern)
+      are used in the Indigenous Language Proficiency Examination. They follow
+      administrative geography, not linguistic subgrouping, and we have **not
+      found an official list** saying which township belongs to which label.
+      When a source names a village, we label it by the township the village
+      is in, using the three secondary sources below. They disagree about two
+      townships:
+
+      | Township | klokah lesson (ILRDF) | Chang, 排灣語語法概論 | 臺灣原住民族事典 |
+      |---|---|---|---|
+      | 三地門, 瑪家 | Northern | Northern | Northern |
+      | 泰武 | **Northern** | **Northern** (footnote: some say Central) | **Central** |
+      | 來義 | Central | Central | Central |
+      | 春日 | **Central** | **Southern** | **Southern** |
+      | 獅子, 牡丹 | Southern | Southern | Southern |
+      | 達仁, 金峰, 太麻里, 大武 | Eastern | Eastern | Eastern |
+
+      How the two disputed townships have been handled so far (maintainer
+      decisions of 2026-11-30, on One Hundred Paiwan Texts): the texts from
+      佳平 and 萬安 (泰武鄉) were labelled **Northern**, and the texts from
+      Ɫaleklek (春日鄉) were kept **Southern**.
+
+      Linguists have criticised the four-way split: the Taitung ("Eastern")
+      communities came from the north, centre and south of the western side,
+      so a village's official label can differ from the origin of its speech.
+      The full research notes, with sources, are in the development
+      repository for the Ferrell Paiwan dictionary
+      (`Formosan-Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md`),
+      which is not yet published in FormosanBank.
+    dialects:
+      - name: Northern
+        other_names:
+          - name: 北排灣
+            from: Chang, 排灣語語法概論, §1.1
+          - name: seviri
+            from: 'the Paiwan-language lesson "kai nua se paiwan" on ILRDF''s klokah site (https://web.klokah.tw/text/read.php?tid=25644)'
+        villages:
+          - name: Tjimur
+            spellings: ["Cimor", "三地"]
+            location: 三地門鄉, 屏東
+            basis: 三地門鄉 is Northern in all three sources. Whitehorn's "Cimor" is identified as Tjimur/三地 in the Whitehorn Collection README.
+          - name: Vaɫulu
+            spellings: ["Valoro", "馬兒"]
+            location: 三地門鄉, 屏東
+            basis: 三地門鄉 is Northern in all three sources. That Whitehorn's "Valoro" is Vaɫulu/馬兒 rests on the spelling alone.
+          - name: Tjukuvuɫ
+            spellings: ["德文"]
+            location: 三地門鄉, 屏東
+            basis: 三地門鄉 is Northern in all three sources.
+          - name: Makazayazaya
+            spellings: ["瑪家"]
+            location: 瑪家鄉, 屏東
+            basis: 瑪家鄉 is Northern in all three sources.
+          - name: Kapaiwanan
+            spellings: ["Su-Paiwan", "筏灣"]
+            location: 瑪家鄉, 屏東 (moved to 新排灣村)
+            basis: 瑪家鄉 is Northern in all three sources. This is a village in Ferrell's dialect table; no published corpus cites it under this spelling.
+          - name: Kaviangan
+            spellings: ["佳平", "佳平村"]
+            location: 泰武鄉, 屏東
+            basis: 泰武鄉 is disputed (Northern in two sources, Central in one); its texts in One Hundred Paiwan Texts were labelled Northern (maintainer decision, 2026-11-30).
+          - name: Kazazaɫan
+            spellings: ["萬安"]
+            location: 泰武鄉, 屏東
+            basis: 泰武鄉 is disputed (Northern in two sources, Central in one); its texts in One Hundred Paiwan Texts were labelled Northern (maintainer decision, 2026-11-30).
+          - name: Kapayuanan
+            basis: >-
+              Not matched to a present-day place in our records. The label Northern is carried over from the earlier published version of
+              One Hundred Paiwan Texts. (Ferrell's table has a Kapaiwanan, 筏灣; whether this is the same village has not been checked.)
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 24 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: ILRDF_Dicts
+            basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
+            evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
+          - corpus: HundredPaiwanStories
+            scope: texts 060–089, 092–096, 098 and 100 (37 texts)
+            names: ["Vaɫulu dialect", "Makazayazaya dialect", "Kazazaɫan dialect"]
+            villages: ["Kaviangan", "Kapayuanan", "Tjukuvuɫ", "Vaɫulu", "Makazayazaya", "Kazazaɫan"]
+            basis: >-
+              The book heads each text with a village (or, for the later texts, a "dialect" named after a village); we keep that heading in each file's `source` attribute.
+              Texts by village: Kaviangan 060–062; Kapayuanan 063–069; Tjukuvuɫ 070–074; Vaɫulu 075–089, 092–094, 096, 100; Makazayazaya 095; Kazazaɫan 098.
+              The dialect labels themselves are not in the book: they are carried over from the earlier published version of the corpus,
+              except that 060–062, 095 and 098 were changed from Central to Northern on 2026-11-30 because their villages are in 泰武鄉 and 瑪家鄉.
+            evidence: Corpora/HundredPaiwanStories/README.md, "Languages and dialects"; Corpora/HundredPaiwanStories/CodeAndDocs/data/baseline_text_metadata.tsv
+          - corpus: NTU_Paiwan_ASR
+            scope: six speakers (115 files)
+            basis: >-
+              Each speaker's files carry one dialect. For the first-year speakers the value was passed to a script by hand and is not otherwise recorded;
+              for the later speakers it comes from a private speaker list. No village is published.
+            evidence: Corpora/NTU_Paiwan_ASR/README.md, "Languages and dialects"
+          - corpus: Whitehorn_Collection
+            scope: 9 recordings (7 by Kerker "from Cimor village", 2 by Pari "from Valoro village")
+            villages: ["Cimor", "Valoro"]
+            basis: >-
+              Maintainer decisions of 2026-11-30. Cimor is taken to be Tjimur/三地 and Valoro to be Vaɫulu/馬兒, both in 三地門鄉, a Northern township.
+              The Valoro identification rests on the spelling.
+            evidence: Corpora/Whitehorn_Collection/README.md, "Languages and dialects"
+
+      - name: Central
+        other_names:
+          - name: 中排灣
+            from: Chang, 排灣語語法概論, §1.1
+          - name: sekaledep
+            from: 'the Paiwan-language lesson "kai nua se paiwan" on ILRDF''s klokah site (https://web.klokah.tw/text/read.php?tid=25644)'
+        villages:
+          - name: Kuɫaɫau
+            spellings: ["Kulalao", "Kuljaljau", "古樓", "古樓村"]
+            location: 來義鄉, 屏東 (old site 舊古樓)
+            basis: 來義鄉 is Central in all three sources.
+          - name: Tjaɫakavus
+            spellings: ["Tjaljakavus", "來義村"]
+            location: 來義鄉, 屏東
+            basis: 來義鄉 is Central in all three sources.
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 25 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: Presidential_Apologies
+            basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
+            evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+          - corpus: HundredPaiwanStories
+            scope: texts 042–051 and 058–059 (12 texts)
+            villages: ["Kuɫaɫau", "Tjaɫakavus"]
+            basis: >-
+              Texts by village, from the book's headings: Kuɫaɫau 042–051; Tjaɫakavus 058–059.
+              The dialect labels are not in the book: they are carried over from the earlier published version of the corpus. Both villages are in 來義鄉.
+            evidence: Corpora/HundredPaiwanStories/README.md, "Languages and dialects"; Corpora/HundredPaiwanStories/CodeAndDocs/data/baseline_text_metadata.tsv
+          - corpus: NTU_Paiwan_ASR
+            scope: two speakers (16 files)
+            basis: >-
+              Each speaker's files carry one dialect. For the first-year speakers the value was passed to a script by hand and is not otherwise recorded;
+              for the later speakers it comes from a private speaker list. No village is published.
+            evidence: Corpora/NTU_Paiwan_ASR/README.md, "Languages and dialects"
+
+      - name: Southern
+        other_names:
+          - name: 南排灣
+            from: Chang, 排灣語語法概論, §1.1
+          - name: senavalj
+            from: 'the Paiwan-language lesson "kai nua se paiwan" on ILRDF''s klokah site (https://web.klokah.tw/text/read.php?tid=25644)'
+        villages:
+          - name: Tjuaqatsiɫay
+            spellings: ["Kachirai", "石門", "石門村", "Sekimon"]
+            location: 牡丹鄉, 屏東
+            basis: 牡丹鄉 is Southern in all three sources. Whitehorn's "Sekimon" is taken to be 石門.
+          - name: Tjakuvukuvuɫ
+            spellings: ["舊內文社"]
+            location: 獅子鄉, 屏東
+            basis: 獅子鄉 is Southern in all three sources.
+          - name: Ɫaleklek
+            spellings: ["Ɫarəkrək", "力里", "力里村"]
+            location: 春日鄉, 屏東
+            basis: 春日鄉 is disputed (Southern in two sources, Central in one); its texts in One Hundred Paiwan Texts were kept Southern (maintainer decision, 2026-11-30).
+          - name: Qatsiɫay
+            basis: >-
+              Not matched to a present-day place in our records. The label Southern is carried over from the earlier published version of
+              One Hundred Paiwan Texts. (Ferrell's Tjuaqatsiɫay is 石門村; whether this is the same village has not been checked.)
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 26 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: HundredPaiwanStories
+            scope: texts 001–041 (41 texts)
+            villages: ["Qatsiɫay", "Tjakuvukuvuɫ", "Ɫaleklek"]
+            basis: >-
+              Texts by village, from the book's headings: Qatsiɫay 001–017; Tjakuvukuvuɫ 018–034; Ɫaleklek 035–041.
+              The dialect labels are not in the book: they are carried over from the earlier published version of the corpus.
+              The Ɫaleklek texts were reviewed on 2026-11-30 and stay Southern.
+            evidence: Corpora/HundredPaiwanStories/README.md, "Languages and dialects"; Corpora/HundredPaiwanStories/CodeAndDocs/data/baseline_text_metadata.tsv
+          - corpus: NTU_Paiwan_ASR
+            scope: two speakers (31 files)
+            basis: >-
+              Each speaker's files carry one dialect. For the first-year speakers the value was passed to a script by hand and is not otherwise recorded;
+              for the later speakers it comes from a private speaker list. No village is published.
+            evidence: Corpora/NTU_Paiwan_ASR/README.md, "Languages and dialects"
+          - corpus: Whitehorn_Collection
+            scope: 5 recordings (2 by Rapi; 3 recorded "in Sekimon")
+            names: ["Paiwan (southern dialect)", "Paiwan (south)"]
+            villages: ["Sekimon"]
+            basis: >-
+              Maintainer decisions of 2026-11-30. For the two Rapi recordings, Whitehorn's accession forms say "Paiwan (southern dialect)" and "Paiwan (south)".
+              For the other three, Sekimon is taken to be 石門, in 牡丹鄉, a Southern township; the source names only where they were recorded,
+              not where the speaker was from.
+            evidence: Corpora/Whitehorn_Collection/README.md, "Languages and dialects"
+          - corpus: YeddaPalemeqBlog
+            names: ["Southern Paiwan"]
+            basis: The corpus README describes the blog's examples as Southern Paiwan. It does not record where that description comes from.
+            evidence: Corpora/YeddaPalemeqBlog/README.md, "Languages and dialects" and "Source"
+
+      - name: Eastern
+        other_names:
+          - name: 東排灣
+            from: Chang, 排灣語語法概論, §1.1
+          - name: sekacedas
+            from: 'the Paiwan-language lesson "kai nua se paiwan" on ILRDF''s klokah site (https://web.klokah.tw/text/read.php?tid=25644)'
+        villages:
+          - name: Patjavaɫ
+            spellings: ["大鳥村"]
+            location: 大武鄉, 臺東
+            basis: 大武鄉 is Eastern in all three sources.
+          - name: Tjavuaɫi
+            spellings: ["Tjauvaɫi", "大王村"]
+            location: 太麻里鄉, 臺東
+            basis: 太麻里鄉 is Eastern in all three sources. One Hundred Paiwan Texts prints the name as "Tjauvaɫi [or Tjavuaɫi]".
+          - name: Tjuabar
+            spellings: ["土坂", "土坂村", "T'u-pan", "Tuban"]
+            location: 達仁鄉, 臺東
+            basis: >-
+              達仁鄉 is Eastern in all three sources. Caution: several groups live here. Ferrell's Kulalao (Central) data were collected in Tjuabar
+              from families who moved there from Kuɫaɫau; only his entries marked T are the original Tjuabar dialect. No published corpus cites this village yet.
+          - name: Tjariḍik
+            spellings: ["大谷", "森永村"]
+            location: 達仁鄉, 臺東 (moved from 大谷 to 森永村 in 1953)
+            basis: 達仁鄉 is Eastern in all three sources. This is a village in Ferrell's dialect table; no published corpus cites it.
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 23 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: FormosanBankGitBook
+            basis: The source was supplied by Xuan; Eastern Paiwan was confirmed on 2025-02-24.
+            evidence: Corpora/FormosanBankGitBook/README.md, "Languages and dialects"
+          - corpus: HundredPaiwanStories
+            scope: texts 052–057 (6 texts)
+            villages: ["Patjavaɫ", "Tjauvaɫi"]
+            basis: >-
+              Texts by village, from the book's headings: Patjavaɫ 052–054; Tjauvaɫi [or Tjavuaɫi] 055–057.
+              The dialect labels are not in the book: they are carried over from the earlier published version of the corpus. Both villages are in Eastern townships.
+            evidence: Corpora/HundredPaiwanStories/README.md, "Languages and dialects"; Corpora/HundredPaiwanStories/CodeAndDocs/data/baseline_text_metadata.tsv
+          - corpus: NTU_Paiwan_ASR
+            scope: six speakers (98 files)
+            basis: >-
+              Each speaker's files carry one dialect. For the first-year speakers the value was passed to a script by hand and is not otherwise recorded;
+              for the later speakers it comes from a private speaker list. No village is published.
+            evidence: Corpora/NTU_Paiwan_ASR/README.md, "Languages and dialects"
+          - corpus: Paiwan_Stories
+            basis: The corpus README describes the three stories as Eastern Paiwan. It does not record where that description comes from.
+            evidence: Corpora/Paiwan_Stories/README.md, "Languages and dialects"
+
+    unassigned:
+      - corpus: HundredPaiwanStories
+        scope: texts 090, 091, 097 and 099
+        basis: The book gives no village or dialect for these four ("conversation piece", a bare title, and "Dialect not noted" twice).
+        evidence: Corpora/HundredPaiwanStories/README.md, "Dialect coverage"
+      - corpus: Whitehorn_Collection
+        scope: 68 recordings
+        places: ["Dinlepan", "Masilid", "Pingtung"]
+        basis: >-
+          Nothing in the source settles the dialect. This includes the Dinlepan choir hymn and the "Masilid village" recordings.
+          The 1954 Pingtung recordings were made in Pingtung town with speakers "from various dialect areas" (Early & Whitehorn 2003, ch. 1),
+          so "Pingtung" says nothing about dialect.
+        evidence: Corpora/Whitehorn_Collection/README.md, "Languages and dialects"
+      - corpus: Wikipedias
+        basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
+        evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
+
+  # ----------------------------------------------------------------- Rukai
+  - language: Rukai
+    dialects:
+      - name: Eastern
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 27 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Wutai
+        other_names:
+          - name: Budai
+            from: dialects.csv (the alternative-names column this file replaces)
+          - name: Vedrai
+            from: dialects.csv (the alternative-names column this file replaces)
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 28 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: ILRDF_Dicts
+            basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
+            evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
+          - corpus: NTUFormosanCorpus
+            names: ["Vedai"]
+            basis: NTU's source folders are named `Rukai_Vedai`. Vedai was already registered as another name of Wutai.
+            evidence: Corpora/NTUFormosanCorpus/README.md, "Languages and dialects"
+          - corpus: Presidential_Apologies
+            basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
+            evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+      - name: Dawu
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 29 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Dona
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 30 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: Huteson-Rukai-Survey
+            scope: the Tona imitation test (15 sentences)
+            names: ["Tona"]
+            basis: The source's label is Tona, which was already registered as another name of Dona.
+            evidence: Corpora/Huteson-Rukai-Survey/README.md, "Languages and dialects"
+      - name: Maolin
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 31 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: Huteson-Rukai-Survey
+            scope: the Maga imitation test (14 sentences)
+            names: ["Maga"]
+            basis: The source's label is Maga, which was already registered as another name of Maolin.
+            evidence: Corpora/Huteson-Rukai-Survey/README.md, "Languages and dialects"
+      - name: Wanshan
+        other_names:
+          - name: Mantauran
+            from: dialects.csv (the alternative-names column this file replaces)
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 32 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+
+  # ---------------------------------------------------------------- Puyuma
+  - language: Puyuma
+    dialects:
+      - name: Nanwang
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 38 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+          - corpus: ILRDF_Dicts
+            basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
+            evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
+          - corpus: Presidential_Apologies
+            basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
+            evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+      - name: Zhiben
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 39 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Xiqun
+        other_names:
+          - name: Chulu
+            from: dialects.csv (the alternative-names column this file replaces); also the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74)
+          - name: 初鹿
+            from: dialects.csv (the alternative-names column this file replaces); also the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74)
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 40 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+      - name: Jianhe
+        sources:
+          - corpus: ePark
+            basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 41 is this dialect.
+            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+
+  # ----------------------------------------------------------------- Pazeh
+  - language: Pazeh
+    dialects:
+      - name: Pazeh
+      - name: Kaxabu
+        other_names:
+          - name: Kahabu
+            from: dialects.csv (the alternative-names column this file replaces)
+    unassigned:
+      - corpus: Sato-Pazeh-Songs
+        places: ["Taisha-shō", "大社庄"]
+        basis: >-
+          The source does not record the dialect. The songs were recorded at Taisha-shō (大社庄), the historic Pazeh village in what is now Taichung;
+          we have not used that to assign either dialect.
+        evidence: Corpora/Sato-Pazeh-Songs/README.md, "Languages and dialects"
+
+  # ------------------------------------------------------ Babuza-Favorlang
+  - language: Babuza-Favorlang
+    dialects:
+      - name: Babuza
+      - name: Favorlang
+        sources:
+          - corpus: Campbell-Favorlang
+            names: ["Favorlang"]
+            basis: The source text is Favorlang; the label matches the treatment of Latham 1862.
+            evidence: Corpora/Campbell-Favorlang/README.md, "Languages and dialects"
+          - corpus: Latham-1862
+            scope: the Favorlang file (29 records)
+            names: ["Favorlang"]
+            basis: The source variety is labelled Favorlang.
+            evidence: Corpora/Latham-1862/README.md, "Languages and dialects"

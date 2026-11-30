@@ -24,21 +24,23 @@ The registry also carries historical languages (Siraya, Babuza-Favorlang) and la
 
 ***
 
-### CSV Mapping File
+### Dialect Registry: dialects.csv
 
-To help manage the complexity of multiple naming conventions, the main repository includes a [CSV file](https://github.com/FormosanBank/FormosanBank/blob/main/dialects.csv). This file serves as a “key” or reference point, enabling conversion between different dialect names that users may encounter. The CSV includes the following columns:
+The main repository's [dialects.csv](https://github.com/FormosanBank/FormosanBank/blob/main/dialects.csv) is the registry of dialects: every value of the `dialect` attribute in the XML must be one of its names (or `unknown`). Its columns:
 
-* **language**:\
-  The name of the officially recognized Formosan language to which the dialect belongs. Since some languages encompass multiple dialects, this column helps group related dialects. An example would be 'Amis'
-* **official**:\
-  The official dialect name used by the FormosanBank repository. This is the name that will appear in the XML and other primary data files. An example would be 'Southern,' a dialect of the Amis language.
+* **Language**:\
+  The name of the officially recognized Formosan language to which the dialect belongs, e.g. 'Amis'.
+* **Official**:\
+  The dialect name used by FormosanBank. This is the name that appears in the XML and other primary data files, e.g. 'Southern', a dialect of Amis.
+* **Chinese**:\
+  The dialect's Chinese name, e.g. '南勢'.
 * **glottocode**:\
-  The standardized [Glottocode identifier](https://glottolog.org/) corresponding to the dialect, if available. Glottocodes are unique identifiers used within the Glottolog database to reference languages and dialects, making it easier to connect data across different linguistic resources. An example would be 'cent2104,' referring to Coastal Amis
+  The [Glottocode identifier](https://glottolog.org/) corresponding to the dialect, if available, e.g. 'cent2104' for Coastal Amis.
 * **OtherNames**:\
-  Any alternative dialect names that map onto the official dialect name. Because there may be multiple such names for a single dialect, the CSV may contain multiple rows for the same “official” dialect. Over time, as new names and variants become known, these entries will be updated or expanded.
+  Alternative names for the dialect. This column is no longer where alternative names are maintained (it is still read by some corpus build scripts); see the next section.
 
 ***
 
-### Ongoing Updates
+### Other names, villages, and how each corpus got its label
 
-This CSV file is a living document. We anticipate that ongoing research, consultation with linguists and native speakers, and the addition of new sources will lead to periodic updates. By maintaining a centralized and authoritative mapping of dialect names, we hope to make it easier for corpus users, researchers, and community members to identify, compare, and discuss Formosan dialects consistently and accurately.
+Sources call the same dialect by different names, and often identify their data only by a village. The [Dialects](../standardization/dialects.md) page records, for every language with more than one dialect, the other names we have met for each dialect, the villages we have tied to it, and how we decided that each corpus documents the dialect it is labelled with. That page is built from a single data file, [`docs/site/dialect_sources.yaml`](https://github.com/FormosanBank/FormosanBank/blob/main/docs/site/dialect_sources.yaml), which is the place to record a new name, village or decision.
