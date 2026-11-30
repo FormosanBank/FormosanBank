@@ -79,8 +79,10 @@ languages:
   - language: Amis
     notes: |
       Two names are traps. FormosanBank's **Southern** is 南勢, which is the
-      *northern* Amis dialect, so a source's "southern Amis" is not
-      necessarily this dialect. And **Central Amis** has been applied by
+      *northern* Amis dialect (the official list calls it 南勢阿美語, formerly
+      北部阿美語, "Northern Amis"), so a source's "southern Amis" is not
+      necessarily this dialect: the Cuerq & Pourrias dictionary's "southern
+      speech" is filed as `unknown`, not as Southern (see below). And **Central Amis** has been applied by
       different authors both to what we call Xiuguluan and to what we call
       Coastal (see the two entries below); Xiuguluan and Coastal also share
       one glottocode, `cent2104`.
@@ -100,13 +102,14 @@ languages:
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 01 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
           - corpus: Cuerq-Pourrias-Poinsot-Amis-Dictionary
-            scope: entries the book marks {N} or {S}
-            names: ["北方話 ({N})", "南方話 ({S})"]
+            scope: entries the book marks {N}
+            names: ["北方話 ({N})"]
             basis: >-
-              The book labels entries by variety: {N} 北方話 ("northern speech") and {S} 南方話 ("southern speech").
-              Maintainer decision, 2026-10-17: "For now, N and S will both be marked as Southern dialect."
-              Note that {S}, the book's *southern* speech, is therefore filed under Southern (南勢), the northern dialect; this is provisional.
-            evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects"
+              The book labels some readings {N} 北方話 ("northern speech"), without saying where they were recorded. Its compilers worked in
+              Yuli and Fuli, so "north" is relative to that area. Maintainer decision, 2026-10-17: "For now, N and S will both be marked as
+              Southern dialect." This still holds for {N}; for {S} it was replaced on 2026-12-01 (see "not assigned to a dialect" below).
+              Checked against the official word lists for each Amis variety, {N} prefers 南勢 forms in every pairing.
+            evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects" and "Notes and caveats"
 
       - name: Xiuguluan
         other_names:
@@ -210,6 +213,14 @@ languages:
             evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
 
     unassigned:
+      - corpus: Cuerq-Pourrias-Poinsot-Amis-Dictionary
+        scope: entries the book marks {S} 南方話 ("southern speech")
+        basis: >-
+          Maintainer decision, 2026-12-01: "We're going to treat his "Southern" as "unknown"". The book does not say where its
+          "southern speech" was recorded. Checked against the official word lists for each Amis variety, {S} avoids 南勢 forms in every pairing
+          (for example, 57 Hengchun-only forms against 19 南勢-only) and contains words found only in Malan Amis and words found only in
+          Hengchun Amis, so it probably mixes the two southern varieties. Until 2026-12-01 these entries were labelled Southern (南勢).
+        evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Notes and caveats"
       - corpus: Glosbe
         basis: Glosbe entries do not identify a dialect, and a single file probably mixes dialects.
         evidence: Corpora/Glosbe/README.md, "Languages and dialects"

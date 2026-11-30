@@ -34,6 +34,7 @@ CORPORA_PAGE_DIR = PurePosixPath("the-bank-architecture/corpora")
 REPO_URL = "https://github.com/FormosanBank/FormosanBank"
 UNKNOWN = {"", "unknown"}
 NO_RECORD = "*No record yet of how this label was decided.*"
+PENDING = "*This label is not in the published statistics yet: it takes effect when the corpus change is merged.*"
 
 
 # --------------------------------------------------------------------------
@@ -143,8 +144,6 @@ def check(data: dict, repository_root: Path, stats: list[dict]) -> list[str]:
             carrying = published.get((language, name), set())
             for corpus in sorted(carrying - recorded):
                 problems.append(f"{where}: {corpus} is published with this label but has no record")
-            for corpus in sorted(recorded - carrying):
-                problems.append(f"{where}: {corpus} has a record but is not published with this label")
             # Until the alternative-names column leaves dialects.csv, nothing in it may be missing here.
             known = _all_names(dialect)
             for alias in (registry[language][name].get("OtherNames") or "").split("/"):
@@ -154,9 +153,33 @@ def check(data: dict, repository_root: Path, stats: list[dict]) -> list[str]:
         carrying = published.get((language, "unknown"), set())
         for corpus in sorted(carrying - unassigned):
             problems.append(f"{language}: {corpus} is published with dialect unknown but has no record")
-        for corpus in sorted(unassigned - carrying):
-            problems.append(f"{language}: {corpus} is recorded as unassigned but is not published with dialect unknown")
     return problems
+
+
+def not_yet_published(data: dict, stats: list[dict]) -> list[str]:
+    """Records for a label the published statistics do not show for that corpus.
+
+    Not a problem: the statistics are regenerated only after a merge, so a pull
+    request that relabels a corpus and records why in the same change is in this
+    state until then. The page marks these records (PENDING). A line that stays
+    here after the statistics have caught up is a stale record.
+    """
+    published = published_labels(stats)
+    notes: list[str] = []
+    for entry in data["languages"]:
+        language = entry["language"]
+        for dialect in entry["dialects"]:
+            carrying = published.get((language, dialect["name"]), set())
+            for source in dialect.get("sources") or []:
+                if source["corpus"] not in carrying:
+                    notes.append(f"{language} / {dialect['name']}: {source['corpus']} has a record, "
+                                 "but the published statistics do not show this label for it")
+        carrying = published.get((language, "unknown"), set())
+        for item in entry.get("unassigned") or []:
+            if item["corpus"] not in carrying:
+                notes.append(f"{language}: {item['corpus']} is recorded as unassigned, "
+                             "but the published statistics do not show dialect unknown for it")
+    return notes
 
 
 # --------------------------------------------------------------------------
@@ -180,10 +203,12 @@ def _corpus(corpus: str, links: dict[str, tuple[str, str]]) -> str:
     return corpus
 
 
-def _decision(record: dict) -> str:
+def _decision(record: dict, carrying: set[str]) -> str:
     text = record.get("basis") or NO_RECORD
     if record.get("evidence"):
         text += f" *Documented in:* {record['evidence']}."
+    if record["corpus"] not in carrying:
+        text += " " + PENDING
     return text
 
 
@@ -230,7 +255,7 @@ def _render_dialect(language: str, dialect: dict, row: dict, carrying: set[str],
         out += _table(["Village", "Other attested spellings", "Where", "Why it is tied to this dialect",
                        "Corpora that cite it"], rows)
 
-    rows = [[_corpus(s["corpus"], links), s.get("scope") or "all of it", _decision(s)] for s in sources]
+    rows = [[_corpus(s["corpus"], links), s.get("scope") or "all of it", _decision(s, carrying)] for s in sources]
     recorded = {s["corpus"] for s in sources}
     rows += [[_corpus(c, links), "—", NO_RECORD] for c in sorted(carrying - recorded)]
     if rows:
@@ -265,12 +290,13 @@ def render_page(repository_root: Path, stats: list[dict]) -> str:
             out += _render_dialect(language, dialect, row,
                                    published.get((language, dialect["name"]), set()), links)
         unassigned = entry.get("unassigned") or []
-        missing = published.get((language, "unknown"), set()) - {u["corpus"] for u in unassigned}
+        unknown = published.get((language, "unknown"), set())
+        missing = unknown - {u["corpus"] for u in unassigned}
         if unassigned or missing:
             out += [f"### {language}: not assigned to a dialect", "",
                     'These are published with `dialect="unknown"`.', ""]
             rows = [[_corpus(u["corpus"], links), u.get("scope") or "all of it",
-                     ", ".join(u.get("places") or []) or "—", _decision(u)] for u in unassigned]
+                     ", ".join(u.get("places") or []) or "—", _decision(u, unknown)] for u in unassigned]
             rows += [[_corpus(c, links), "—", "—", NO_RECORD] for c in sorted(missing)]
             out += _table(["Corpus", "Which part", "Places the source names", "Why no dialect was assigned"], rows)
     return "\n".join(out).rstrip() + "\n"
@@ -288,10 +314,17 @@ def main() -> None:
     if args.print:
         print(render_page(args.root, stats), end="")
     if args.check or not args.print:
-        problems = check(load_sources(args.root), args.root, stats)
+        data = load_sources(args.root)
+        problems = check(data, args.root, stats)
         for problem in problems:
             print(problem)
         print(f"{len(problems)} problem(s) in {SOURCE}")
+        notes = not_yet_published(data, stats)
+        if notes:
+            print(f"{len(notes)} record(s) ahead of the published statistics (not a problem "
+                  "while the corpus change is unmerged; a stale record if it stays):")
+            for note in notes:
+                print("  " + note)
         raise SystemExit(1 if problems else 0)
 
 
