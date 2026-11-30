@@ -5,12 +5,23 @@ Hunter's build_xml.py publishes the example sentences only: it reads the
 dictionary as a stream of Thao/English pairs and never sees the entry they sit
 in. This one reads the schema parse - 6,519 entries, their headwords, sense
 numbers, grammatical labels, definitions, etymologies, notes and
-cross-references - and emits two families of TEXT:
+cross-references - and emits three families of TEXT:
 
-    blust_2003_thao_entries_XXXX_YYYY.xml    one S per SENSE
-        FORM  the Thao headword or derived form
-        TRANSL the English definition, notes lifted out by the shared
-               parenthetical classifier
+    blust_2003_thao_entries_XXXX_YYYY.xml    one S per SENSE whose form is one
+                                             word; TEXT dictionary="yes" (POL-065)
+        S     original_root: the root Blust files the form under (see
+              RootIndex); standardize.py derives standard_root from it
+        FORM  the Thao headword or derived form; on its word, voice="AF|PF|LF"
+              where Blust's label names one focus (POL-066)
+        TRANSL the English definition as printed, parentheses included
+               (POL-024, dictionaries)
+
+    blust_2003_thao_entry_phrases.xml        one S per SENSE whose form is more
+                                             than one word (`kay tunu-an`,
+                                             `m-in-acay a buqan`). Not a
+                                             dictionary="yes" file, so no root
+                                             attributes (V165); the root is
+                                             named in S/@source instead.
 
     blust_2003_thao_examples_XXXX_YYYY.xml   one S per EXAMPLE
         FORM  the Thao example sentence, with its W and M tiers
@@ -53,6 +64,7 @@ from expand_source import (  # noqa: E402
     word_internal_variants,
 )
 from QC.utilities.parentheticals import split_in_step, take_notes  # noqa: E402
+from QC.cleaning.clean_xml import clean_text  # noqa: E402
 from QC.utilities.slash_alternatives import resolve_scope  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -443,7 +455,209 @@ def locator(entry: dict, sense: dict, page: int | None = None) -> str:
     return where
 
 
-def build_entries_part(start, end, entries, counter) -> tuple[str, ET.ElementTree]:
+#: Blust's cross-reference: a root headword, an optional homograph number
+#: (printed as a subscript; `ara1`, `rium 1`), a colon, the sense number.
+CROSS_REFERENCE = re.compile(r"^(?P<root>.*?)\s*(?P<homograph>\d)?:(?P<sense>\d+)(?P<sub>[a-z]?)$")
+
+
+class RootIndex:
+    """The root Blust files each sense under (POL-065, S/@original_root).
+
+    The dictionary is organised by root, and it says so twice:
+
+    * a ROOT ENTRY is headed by the root (a word, or a bound root printed in
+      bars or before a colon) and lists the forms derived from it as numbered
+      senses. Every sense of it is filed under its headword.
+    * an INDEX ENTRY lists one derived form at its own place in the alphabet
+      and points back with a cross-reference, `kakalay:2` = "sense 2 of the
+      entry kakalay". 4,375 senses carry one. The root of such a sense is the
+      headword the cross-reference names, not the entry's own headword.
+
+    Nothing here is inferred from the shape of a word. A sense with no
+    cross-reference is filed under its own entry's headword, because that is
+    where the book puts it; `lahu-lahu`, `ta-rima` and `tiqun-tiqun` head
+    entries of their own and are their own roots.
+
+    `problems` lists every cross-reference that does not lead to exactly one
+    entry holding this form at the sense it names. The root is still taken
+    from the cross-reference - it is what the page prints - and the case is
+    reported for a reader.
+    """
+
+    def __init__(self, entries):
+        self.by_headword: dict[str, list[dict]] = {}
+        for entry in entries:
+            self.by_headword.setdefault(entry["headword"], []).append(entry)
+        self.problems: list[dict] = []
+        self.counts = {"root entry": 0, "index entry": 0}
+        self._reported: set[tuple] = set()
+
+    def root_of(self, entry: dict, sense: dict) -> tuple[str, int | None]:
+        """(root headword as printed, homograph number or None)."""
+        references = sense.get("cross_references") or []
+        if not references:
+            self.counts["root entry"] += 1
+            return entry["headword"], entry.get("homograph")
+        self.counts["index entry"] += 1
+        reference = references[0]
+        match = CROSS_REFERENCE.match(reference)
+        if match is None or len(references) != 1:
+            self._problem(entry, sense, reference, "cross-reference not understood")
+            return entry["headword"], entry.get("homograph")
+        root = match["root"].strip()
+        homograph = int(match["homograph"]) if match["homograph"] else None
+        targets = [
+            e for e in self.by_headword.get(root, [])
+            if homograph is None or e.get("homograph") == homograph
+        ]
+        if not targets:
+            self._problem(entry, sense, reference, "no entry with this headword")
+        elif len(targets) > 1:
+            self._problem(entry, sense, reference,
+                          f"{len(targets)} entries have this headword and the "
+                          "cross-reference carries no homograph number")
+        else:
+            wanted = (int(match["sense"]), match["sub"] or None)
+            at_sense = [
+                s for s in targets[0]["senses"]
+                if (s.get("number"), s.get("subsense") or None) == wanted
+            ]
+            form = sense.get("form") or entry["headword"]
+            if not at_sense:
+                self._problem(entry, sense, reference,
+                              "the root entry has no sense with this number")
+            elif not any((s.get("form") or targets[0]["headword"]) == form for s in at_sense):
+                self._problem(
+                    entry, sense, reference,
+                    "the root entry's sense has another form: "
+                    + " | ".join(s.get("form") or "" for s in at_sense))
+        return root, homograph
+
+    def _problem(self, entry, sense, reference, what) -> None:
+        key = (entry["headword"], entry["printed_page"], reference)
+        if key in self._reported:
+            return
+        self._reported.add(key)
+        self.problems.append({
+            "printed_page": sense.get("printed_page") or entry["printed_page"],
+            "entry": entry["headword"],
+            "form": sense.get("form") or entry["headword"],
+            "cross_reference": reference,
+            "problem": what,
+        })
+
+
+def root_text(root: str) -> str:
+    """A root in the spelling of the original FORM tier (POL-065).
+
+    The same two steps a FORM goes through before it is published: Blust's
+    quote convention, then the shared cleaner (en dash -> hyphen, typographic
+    apostrophes). clean_xml.py does not touch attributes, so the root is
+    cleaned here with the cleaner's own function.
+
+    Five roots are printed with an optional final letter, `bizu(h)`. Their own
+    entry is published as FORM `bizu` with a ver="alt" FORM `bizuh` (POL-028),
+    and the root is the first of the two, so that it is the spelling of a FORM.
+    """
+    base, _alternate = word_internal_variants(root)
+    return clean_text(normalize_blust_quotes(base, set()), "ssf")
+
+
+#: Blust's three focus codes, legend 9.6 (printed p. 276).
+FOCUS_CODES = ("AF", "PF", "LF")
+
+
+def label_voice(label: str | None) -> str | None:
+    """The one focus Blust's label gives the word, or None (POL-066).
+
+    "Only explicitly add focus when the entry has focus glossed by author.
+    Don't infer" (maintainer, 2026-11-30). So the value is read off the label
+    and nothing else, and only when the label is unambiguous: every reading of
+    it (his semicolon separates readings) names a focus, and they all name the
+    same one. `[PF1s/c]` -> PF, `[C/PF]` -> PF, `[AFcAF]` -> AF.
+
+    No voice is written for `[AF; F]` (one reading has no focus), `[AFc; PFc]`
+    and `[AF/LF]` (two focuses), or `[AF?]` and `[LF2c]` (not legend codes as
+    printed). The entries builder lists those senses in VOICE_UNCLEAR.
+    """
+    if not label:
+        return None
+    gloss = label_gloss(label)
+    readings_ = [reading.split(".") for reading in gloss.split("/")] if gloss else []
+    focuses = [{atom for atom in reading if atom in FOCUS_CODES} for reading in readings_]
+    named = set().union(*focuses) if focuses else set()
+    if focuses and all(focuses) and len(named) == 1:
+        return next(iter(named))
+    return None
+
+
+def label_mentions_focus(label: str | None) -> bool:
+    return bool(label) and any(code in label for code in FOCUS_CODES)
+
+
+#: Senses whose label mentions a focus code and gives no single focus:
+#: (printed page, form, label).
+VOICE_UNCLEAR: list[tuple[int, str, str]] = []
+VOICE_STATS = {
+    "entries with voice": 0,
+    "phrase entries with a focus label (no voice: the label is on a phrase)": 0,
+    "example words with voice": 0,
+}
+
+
+def set_voice_on_the_word(sentence: ET.Element, voice: str) -> bool:
+    """Write voice on the FORM of the entry's one word (POL-066, V166).
+
+    A single-word entry with a W tier carries it on that W's FORM; one whose
+    printed form kept some notation, and so has no W tier, carries it on the
+    S's own FORM. An entry of more than one word carries none: the label is on
+    the phrase, not on one of its words.
+    """
+    form = sentence.find("FORM")
+    if form is None or len((form.text or "").split()) != 1:
+        return False
+    words = sentence.findall("W")
+    if len(words) == 1:
+        words[0].find("FORM").set("voice", voice)
+        return True
+    if not words:
+        form.set("voice", voice)
+        return True
+    return False
+
+
+def dictionary_translations(gloss: str) -> list[str]:
+    """A dictionary definition as printed, one string per `==` alternative.
+
+    POL-024: "for dictionaries and word lists, moving translation notes to a
+    notes attribute is NOT preferred. This is different from sentences and
+    texts" (maintainer, 2026-11-30). So nothing is lifted out of a definition
+    in a dictionary="yes" file: `said in begging for something` stays in the
+    parentheses Blust printed it in.
+    """
+    value = normalize_blust_quotes(gloss, set())
+    parts = [part.strip() for part in value.split("==")]
+    if not parts or any(not part for part in parts):
+        raise ValueError(f"empty same-language translation alternative: {gloss!r}")
+    return parts
+
+
+PHRASES_ID = "blust_2003_thao_entry_phrases"
+ENTRY_STATS = {"dictionary": 0, "phrases": 0, "definitions keeping a parenthesis that used to be a note": 0}
+
+
+def phrases_root() -> ET.Element:
+    start, end = DICTIONARY_PARTS[0][0], DICTIONARY_PARTS[-1][1]
+    return text_root(
+        PHRASES_ID,
+        f"Blust 2003 Thao-English dictionary, entries of more than one word "
+        f"(phrases Blust lists as entries, with their definitions), printed pp. "
+        f"{start}-{end} (PDF pp. {start + 10}-{end + 10}); {CATALOG_URL}; "
+        f"{PDF_URL}; Basecamp card {BASECAMP_CARD}",
+    )
+
+
+def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[str, ET.ElementTree]:
     text_id = f"blust_2003_thao_entries_{start:04d}_{end:04d}"
     root = text_root(
         text_id,
@@ -451,6 +665,8 @@ def build_entries_part(start, end, entries, counter) -> tuple[str, ET.ElementTre
         f"(PDF pp. {start + 10}-{end + 10}); {CATALOG_URL}; {PDF_URL}; "
         f"Basecamp card {BASECAMP_CARD}",
     )
+    # POL-065: a word list. Its S are entries, each naming its root.
+    root.set("dictionary", "yes")
     for entry in entries:
         for index, sense in enumerate(entry["senses"]):
             # A bound root is not a word, so its own gloss is not a dictionary
@@ -508,31 +724,55 @@ def build_entries_part(start, end, entries, counter) -> tuple[str, ET.ElementTre
                 extra = [definition] + extra
                 definition = form_text
             every = readings(form_text, definition)
+            root_headword, root_homograph = roots.root_of(entry, sense)
+            filed_under = root_text(root_headword)
+            voice = label_voice(sense.get("label"))
+            if voice is None and label_mentions_focus(sense.get("label")):
+                VOICE_UNCLEAR.append((page, form_text, sense["label"]))
             for number, (reading, gloss, alternate) in enumerate(every, start=1):
                 counter[page] = counter.get(page, 0) + 1
                 where = locator(entry, sense, page)
                 if len(every) > 1:
                     where += f"; reading {number} of {len(every)} of {form_text!r}"
-                sentence = ET.SubElement(
-                    root,
-                    "S",
-                    {
-                        "id": f"blust-entry-p{page:04d}-s{counter[page]:03d}",
-                        "source": where,
-                    },
-                )
+                form_value = normalize_blust_quotes(reading, set())
+                # An entry of more than one word is a phrase, and goes with the
+                # phrases, not with the word list (maintainer, 2026-11-30, on
+                # the multi-word entries of Ferrell's Paiwan dictionary: "Move
+                # to a sentences file"). The root attributes belong to
+                # dictionary="yes" files only (V165), so a phrase names its
+                # root in its source note instead.
+                is_phrase = len(form_value.split()) > 1
+                attributes_s = {"id": f"blust-entry-p{page:04d}-s{counter[page]:03d}"}
+                if is_phrase:
+                    where += f"; root {filed_under!r}"
+                    if root_homograph is not None:
+                        where += f" (homograph {root_homograph})"
+                attributes_s["source"] = where
+                if not is_phrase:
+                    attributes_s["original_root"] = filed_under
+                sentence = ET.SubElement(phrases if is_phrase else root, "S", attributes_s)
+                ENTRY_STATS["phrases" if is_phrase else "dictionary"] += 1
                 attributes = {"kindOf": "original"}
                 notes = form_notes(entry, sense, index == 0)
+                if root_homograph is not None and (
+                    entry.get("homograph") != root_homograph
+                    or entry["headword"] != root_headword
+                ):
+                    # An index entry whose root is one of several numbered
+                    # homographs: say which, in the words a root entry's own
+                    # senses already use.
+                    note = f"Homograph {root_homograph} of {root_headword}"
+                    notes = f"{notes} | {note}" if notes else note
                 if notes:
                     attributes["notes"] = notes
                 form = ET.SubElement(sentence, "FORM", attributes)
-                form.text = normalize_blust_quotes(reading, set())
+                form.text = form_value
                 if alternate:
                     variant = ET.SubElement(
                         sentence, "FORM", {"kindOf": "original", "ver": "alt"}
                     )
                     variant.text = normalize_blust_quotes(alternate, set())
-                if gloss:
+                if gloss and is_phrase:
                     for position, (value, lifted) in enumerate(
                         translation_tiers(gloss, reading)
                     ):
@@ -543,7 +783,21 @@ def build_entries_part(start, end, entries, counter) -> tuple[str, ET.ElementTre
                             alternate=position > 0,
                             notes=" | ".join(combined) or None,
                         )
+                elif gloss:
+                    if any(lifted for _value, lifted in translation_tiers(gloss, reading)):
+                        ENTRY_STATS["definitions keeping a parenthesis that used to be a note"] += 1
+                    for position, value in enumerate(dictionary_translations(gloss)):
+                        add_translation(
+                            sentence,
+                            value,
+                            alternate=position > 0,
+                            notes=" | ".join(extra) or None,
+                        )
                 add_word_tier_if_segmentable(sentence, sentence.get("id"), form.text)
+                if voice and is_phrase:
+                    VOICE_STATS["phrase entries with a focus label (no voice: the label is on a phrase)"] += 1
+                elif voice and set_voice_on_the_word(sentence, voice):
+                    VOICE_STATS["entries with voice"] += 1
     ET.indent(root, space="    ")
     return f"{text_id}.xml", ET.ElementTree(root)
 
@@ -662,16 +916,30 @@ def build_all() -> list[tuple[str, ET.ElementTree]]:
     # printed on p.380 numbers against p.380 - and a per-file counter would
     # restart there and collide with the 0380-0479 file's own p.380 ids.
     sense_counter, example_counter = {}, {}
+    roots = RootIndex(entries)
+    phrases = phrases_root()
+    VOICE_UNCLEAR.clear()
+    for key in VOICE_STATS:
+        VOICE_STATS[key] = 0
+    for key in ENTRY_STATS:
+        ENTRY_STATS[key] = 0
     for start, end in DICTIONARY_PARTS:
         part = [e for e in entries if start <= e["printed_page"] <= end]
         assigned += len(part)
-        out.append(build_entries_part(start, end, part, sense_counter))
+        out.append(build_entries_part(start, end, part, sense_counter, roots, phrases))
         out.append(build_examples_part(start, end, part, example_counter))
     if assigned != len(entries):
         raise ValueError(
             f"{len(entries) - assigned} entries fall outside the published page ranges"
         )
+    ET.indent(phrases, space="    ")
+    out.append((f"{PHRASES_ID}.xml", ET.ElementTree(phrases)))
+    LAST_ROOTS["index"] = roots
     return out
+
+
+#: The RootIndex of the last build_all(), for the report and the tests.
+LAST_ROOTS: dict[str, RootIndex] = {}
 
 
 # Lexicographic notation: an optional element "(kay) p-acay", an alternation
@@ -744,6 +1012,11 @@ def gloss_illustrated_word(sentence, exemplifies: str, label: str) -> int:
         )
         translation.text = label_gloss(label)
         word.insert(list(word).index(form) + 1, translation)
+        # POL-066: the focus the label names is also the word's voice.
+        voice = label_voice(label)
+        if voice:
+            form.set("voice", voice)
+            VOICE_STATS["example words with voice"] += 1
         glossed += 1
     return glossed
 
@@ -783,13 +1056,54 @@ def write_all(output_dir: Path) -> None:
         "the illustrated form is not the labelled form".format(**GLOSS_STATS),
         file=sys.stderr,
     )
+    roots = LAST_ROOTS["index"]
+    print(
+        f"Entries: {ENTRY_STATS['dictionary']} one-word senses in the dictionary "
+        f"files, {ENTRY_STATS['phrases']} of more than one word in "
+        f"{PHRASES_ID}.xml; "
+        f"{ENTRY_STATS['definitions keeping a parenthesis that used to be a note']} "
+        "definitions keep a parenthesis the sentence rule would lift into a note",
+        file=sys.stderr,
+    )
+    print(
+        f"Roots: {roots.counts['root entry']} senses filed under their own "
+        f"entry's headword, {roots.counts['index entry']} under the root their "
+        f"cross-reference names; {len(roots.problems)} cross-references need a "
+        "reader (root-report)",
+        file=sys.stderr,
+    )
+    print(
+        "Voice (POL-066): {0} entries, {2} illustrated words in examples; {1} "
+        "phrase entries with a focus label carry none; ".format(*VOICE_STATS.values())
+        + f"{len(VOICE_UNCLEAR)} labels name no single focus",
+        file=sys.stderr,
+    )
+
+
+def write_report(path: Path) -> None:
+    """What a reader should look at, as JSON (not part of the published corpus)."""
+    roots = LAST_ROOTS["index"]
+    path.write_text(json.dumps({
+        "entries": dict(ENTRY_STATS),
+        "roots": dict(roots.counts),
+        "cross_reference_problems": roots.problems,
+        "voice": dict(VOICE_STATS),
+        "labels_naming_no_single_focus": [
+            {"printed_page": page, "form": form, "label": label}
+            for page, form, label in VOICE_UNCLEAR
+        ],
+    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--report", type=Path, default=None,
+                        help="also write the root/voice report (JSON) here")
     args = parser.parse_args()
     write_all(args.output_dir)
+    if args.report:
+        write_report(args.report)
     trees = build_all()
     sentences = sum(len(tree.getroot()) for _, tree in trees)
     print(f"wrote {len(trees)} files, {sentences} S elements to {args.output_dir}")

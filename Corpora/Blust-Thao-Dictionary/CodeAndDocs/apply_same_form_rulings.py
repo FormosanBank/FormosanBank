@@ -26,6 +26,15 @@ rulings. Each is one of:
 A ruling records the S ids and the glosses it was given on. If the build no
 longer matches - a parse fix closed the group, or changed a gloss - the ruling
 is REFUSED and reported rather than applied to sentences nobody looked at.
+
+One difference is not a mismatch. The verdicts were given in 2026-09, when a
+definition's editorial parentheses were lifted into TRANSL/@notes. Since
+POL-024's dictionary paragraph (2026-11-30) a dictionary="yes" file keeps them
+in the definition, so `leader; head of the people` is now published as
+`leader (in a meeting, etc.); head of the people`. A group whose glosses equal
+the ruled ones once those same parentheses are set aside - by the function the
+build lifted them with - is the group that was ruled on, and its verdict is
+carried over and counted separately.
 """
 from __future__ import annotations
 
@@ -37,11 +46,24 @@ from pathlib import Path
 
 from lxml import etree
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_xml import THAO_PARTICLES, take_notes  # noqa: E402
+
 RULINGS = Path(__file__).resolve().parent / "same-form-rulings.json"
 
 
 def _gloss(s) -> list[str]:
     return [" ".join((t.text or "").split()) for t in s.findall("TRANSL")]
+
+
+def _gloss_without_notes(s) -> list[str]:
+    """The glosses as the 2026-09 build published them: notes lifted out."""
+    form = _form(s)
+    out = []
+    for text in _gloss(s):
+        kept, _notes = take_notes(form, text, never_pairs=THAO_PARTICLES)
+        out.append(" ".join((kept or text).split()))
+    return out
 
 
 def _form(s) -> str:
@@ -146,12 +168,16 @@ def main() -> int:
     applied = collections.Counter()
     refused = []
     already = 0
+    carried = []
     changed: set = set()
     for ruling in payload["rulings"]:
         members = groups.get(ruling["form"], [])
         ids = [s.get("id") for _p, s in members]
         glosses = [_gloss(s) for _p, s in members]
-        if glosses != ruling["glosses"]:
+        if (glosses != ruling["glosses"]
+                and [_gloss_without_notes(s) for _p, s in members] == ruling["glosses"]):
+            carried.append(ruling["form"])
+        elif glosses != ruling["glosses"]:
             # The GLOSSES are the identity, not the ids. An S id carries its
             # sense number within the page, so removing any sense renumbers
             # every later one on that page - and a verdict must not stop
@@ -187,7 +213,9 @@ def main() -> int:
     total = sum(applied.values())
     print(f"apply_same_form_rulings: {total} of {len(payload['rulings'])} applied "
           f"{dict(applied)}"
-          + (f"; {already} already settled" if already else ""))
+          + (f"; {already} already settled" if already else "")
+          + (f"; {len(carried)} carried over to definitions that now keep "
+             f"their parentheses: {', '.join(carried)}" if carried else ""))
     if refused:
         print(f"  REFUSED {len(refused)} - the build no longer matches the "
               f"state these were ruled on:", file=sys.stderr)
