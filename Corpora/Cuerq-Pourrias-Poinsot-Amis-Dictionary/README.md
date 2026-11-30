@@ -14,14 +14,15 @@ and the French build was retired.
 **Languages:** Amis (`ami`, glottocode `amis1246`); Sakizaya (`szy`, glottocode `saki1247`) for the entries the book marks {Z}
 
 Entries marked {Z} are Sakizaya (698) and are published as Sakizaya. The others are Amis, filed by the book's labels: {N}
-and {S} as Southern, {F}, {T} and unmarked entries as Xiuguluan, and two readings labelled with places on the coast
+as Southern (FormosanBank's label for 南勢 Amis), {S} as unknown (see "Notes and caveats"), {F}, {T} and unmarked
+entries as Xiuguluan, and two readings labelled with places on the coast
 (豐濱, Tingalaw) as Coastal.
 
 13 files under `XML/`, one head-word file and one example file per source label:
 
 | Label in the book | Meaning (book's own key) | Files | `xml:lang` | `dialect` |
 |---|---|---|---|---|
-| {S} | 南方話 | `XML/Amis/poinsot_chinese_S_*.xml` | ami | Southern |
+| {S} | 南方話 | `XML/Amis/poinsot_chinese_S_*.xml` | ami | unknown |
 | {N} | 北方話 | `XML/Amis/poinsot_chinese_N_*.xml` | ami | Southern |
 | {F} | 鳳林話 | `XML/Amis/poinsot_chinese_F_*.xml` | ami | Xiuguluan |
 | {T} | 富田語 | `XML/Amis/poinsot_chinese_T_*.xml` | ami | Xiuguluan |
@@ -123,6 +124,20 @@ from them.
 **Dialect labels are the book's.** Where the book labels a reading with a variety, that reading appears only in that
 variety's file. Words with no label of their own inherit the label of the head word they are listed under.
 
+**The book's "southern speech" is filed as `unknown`.** The book marks some readings 南方話
+"southern speech" {S} and others 北方話 "northern speech" {N}, without saying where either
+was recorded. Its compilers worked in Yuli and Fuli, and its unmarked, {F} 鳳林 and
+{T} 富田 entries are Xiuguluan Amis, so "north" and "south" are relative to that area.
+Checked against the official word lists for each Amis variety, {N} prefers 南勢 forms in
+every pairing, and is filed as `Southern`, which is FormosanBank's label for 南勢 (officially
+once called 北部阿美語, "Northern Amis"). {S} avoids 南勢 forms in every pairing (for
+example, 57 Hengchun-only forms against 19 南勢-only). It contains words found only in Malan
+Amis, such as *safitay* and *tadasay*, and words found only in Hengchun Amis, such as
+*'axnan* and *'udax*. The nearest southern Amis to the compilers' parishes are Hengchun-group
+villages around Chishang and Malan-group villages around Taitung. We think {S} mixes the two
+southern varieties, so it is labelled `unknown`, and its standard tier does not apply the
+南勢 conversions `o`→`u` and `f`→`v`.
+
 **Known gaps.** 54 printed lines were marked blank by mistake in the 2020 release and are not yet in the corpus. Ten entries that could not be read with confidence were left out. About 25 entries mix a dialect label with several Amis forms in a way the book does not make unambiguous, and some Amis phrases quoted inside Chinese definitions are kept in notes rather than as examples.
 
 ## Reproduction and processing
@@ -179,10 +194,13 @@ no validator. `refresh_source.sh` needs GitHub access; it is never called by `ge
    repeated punctuation. In Chinese `TRANSL` it keeps the full-width punctuation, unifies double-quote variants and
    reports single quotes. Its warning reports go to the reports folder (POL-033).
 4. `QC/utilities/standardize.py`, with `Amis_Church_113.tsv` for Amis and `Sakizaya_Church_113.tsv` for Sakizaya.
-   It runs twice: `--tsv_path Orthographies/ConversionTables/Amis_Church_113.tsv --corpora_path <staging>/XML/Amis`
-   and `--tsv_path Orthographies/ConversionTables/Sakizaya_Church_113.tsv --corpora_path <staging>/XML/Sakizaya`. It
+   It runs three times: `--tsv_path Orthographies/ConversionTables/Amis_Church_113.tsv --corpora_path <staging>/XML/Amis`
+   for every Amis file except the two {S} files; the same table with `--target_column Malan` for the two {S} files,
+   which are moved to `<staging>/S/Amis` for that call and back afterwards; and
+   `--tsv_path Orthographies/ConversionTables/Sakizaya_Church_113.tsv --corpora_path <staging>/XML/Sakizaya`. It
    writes the `kindOf="standard"` `FORM`. For Amis the file's `dialect` attribute picks the table's column
-   (Southern, Xiuguluan or Coastal); the Sakizaya table has one `standard` column. The rules are under "Orthography and
+   (Southern, Xiuguluan or Coastal). The {S} files are `dialect="unknown"`, which the table has no column for, so
+   their column is named on the command line; the Sakizaya table has one `standard` column. The rules are under "Orthography and
    standardization" below.
 5. `QC/utilities/add_phonology.py`. Flag: `--corpora_path <staging>/XML`. It writes a `kindOf="standard"` `PHON` from
    each standard `FORM`. No `--orthography` is given, so no original-tier `PHON` is written. Letters with no mapping
@@ -230,12 +248,13 @@ All the rules below were set by the maintainer, card by card, on the decision pa
 #### Orthography and standardization (QC, 2026-10-17)
 
 - **Original spelling.** The book's spelling is Church-style. The orthography detector ranks Church first in every Amis
-  file it can score (93.3% Xiuguluan, 93.2% Southern). The letters agree: `g` 6,516 times against `ng` 19 (Church `g` =
+  file it can score (93.3% for the Xiuguluan files, 93.2% for the {N} and {S} files together). The letters agree: `g` 6,516 times against `ng` 19 (Church `g` =
   ŋ), `o` 26,070 against `u` 8, and no `^`. The maintainer ruled Amis = Church.
 - **Amis standard tier.** `Amis_Church_113.tsv` with the file's dialect column: `g`→`ng` everywhere; `o`→`u` and `f`→`v`
-  in the Southern files (N, S) only. The Southern `f`→`v` rule was added for this corpus (approved 2026-10-17, decision
-  page card m1; FormosanBank PR #298): of 370 Southern standard words with `f`, 0 are in the Southern reference as
-  written and 46 with `f`→`v`. It took Southern PHON with an unmapped `*` from 407 entries to 1.
+  in the Southern files ({N}) only. The {S} files (`unknown`) use the table's Malan column, which keeps `o` and `f`.
+  The Southern `f`→`v` rule was added for this corpus (approved 2026-10-17, decision page card m1; FormosanBank
+  PR #298), when {N} and {S} were both filed as Southern: of their 370 standard words with `f`, 0 were in the Southern
+  reference as written and 46 with `f`→`v`. It took their PHON with an unmapped `*` from 407 entries to 1.
 - **Sakizaya standard tier.** The compiler wrote Sakizaya in the same Church-style spelling, and no table existed for it.
   The new `Sakizaya_Church_113.tsv` (ruled: *"Let's go with option 2."*) has `g`→`ng`, `o`→`u`, `f`→`b`, `r`→`l`.
   Against FormosanBank's Sakizaya reference vocabulary (10,484 words), 247 of the book's 728 distinct Sakizaya words are
@@ -262,9 +281,11 @@ Validators run on `XML/` on 2026-10-18 (full logs under `qc-output/`, not commit
     letter. It now uses the spelling the corpus declares in `CodeAndDocs/generate_xml.sh` (Church).
 - **Orthography vs reference** (standard tier, character overlap coefficient / cosine):
   - Xiuguluan: 0.90 / 0.991.
-  - Southern: 0.96 / 0.986.
+  - Southern ({N}): 1.00 / 0.980.
+  - unknown ({S}): 1.00 / 0.989 (against `reference/Amis/default`).
   - Sakizaya: 1.00 / 0.974 (against `reference/Sakizaya/default`).
-- **Vocabulary vs reference (top-100 words, overlap coefficient):** Xiuguluan 0.55, Southern 0.31, Sakizaya 0.18. Low
+- **Vocabulary vs reference (top-100 words, overlap coefficient):** Xiuguluan 0.55, Southern 0.19, unknown 0.31,
+  Sakizaya 0.18. Low
   is expected for a dictionary against references made from running text: their top words are function words
   (Sakizaya `u atu ayza kiya …`), and a dictionary lists each word once.
 - **Coastal** (2 entries, `alomdas podok`) is too small to profile and is skipped with a warning.
@@ -298,7 +319,7 @@ independent of the build. It covers the pinned source files (hashes), the file l
 is lost (every source line, Amis word and Chinese run appears somewhere), the rulings, and reproducibility.
 `CodeAndDocs/tests/test_source_accounting.py` checks that every one of the source's 17,930 lines is in `XML/` (17,877)
 or rejected with a reason (53: 10 ruled exclusions in `exclusions.tsv`, 43 printed continuations joined to the line
-above in `line_wraps.tsv`). Current result: **61 of 63 pass**. The 2 failing tests
+above in `line_wraps.tsv`). Current result: **64 of 66 pass**. The 2 failing tests
 (`test_mixed_marker_pieces_are_accounted_for`, `test_every_item_in_a_dialect_file_was_marked_with_that_dialect`) are the
 25 unruled mixed-marker lines listed under “Known gaps” in Notes and caveats. They are expected to fail until those lines are decided.
 
