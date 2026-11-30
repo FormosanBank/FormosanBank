@@ -43,9 +43,9 @@ The XML schema is defined by [QC/validation/xml_template.xsd](QC/validation/xml_
 ```
 TEXT (id, citation, BibTeX_citation, copyright, xml:lang, [source, audio, glottocode, dialect, dictionary])
 └── S (id, [original_root, standard_root])                ← sentence tier; usually at least "original" and "standard" FORMs
-    ├── FORM* (kindOf="original"|"standard"|"alternate", [notes])
+    ├── FORM* (kindOf="original"|"standard"|"alternate", [notes, subdialect])   ← subdialect: POL-067, any tier
     ├── PHON* (kindOf="original"|"standard")
-    ├── TRANSL* (xml:lang, [kindOf, ver, notes])
+    ├── TRANSL* (xml:lang, [kindOf, ver, notes, subdialect])
     ├── AUDIO? (start, end, file, url)
     └── W* (id, [class, sclass])                          ← word tier (only when corpus is word-segmented)
         ├── FORM* (kindOf, [voice])                       ← voice only where the source glosses it (POL-066)

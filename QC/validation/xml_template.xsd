@@ -133,6 +133,17 @@
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
+    <xs:attribute name="subdialect" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          The variety, within the file's dialect, that this FORM is
+          from (POL-067): a village's speech or one of the source's
+          named sources. The value is the source's own name or mark for
+          it. Optional; where a corpus uses it, it is on every FORM and
+          TRANSL. `TEXT/@dialect` still names the file's dialect.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
     <xs:attribute name="notes" type="xs:string">
       <xs:annotation>
         <xs:documentation>
@@ -179,6 +190,17 @@
           allowed values are owned by V084's allowlist — currently
           `{"alt"}` — deliberately not duplicated as an XSD enumeration,
           so there is one place to update.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+    <xs:attribute name="subdialect" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          The variety, within the file's dialect, that this translation
+          belongs to (POL-067): a village's speech or one of the source's
+          named sources. The value is the source's own name or mark for
+          it. Optional; where a corpus uses it, it is on every FORM and
+          TRANSL. `TEXT/@dialect` still names the file's dialect.
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>

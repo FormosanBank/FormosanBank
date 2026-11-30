@@ -649,6 +649,32 @@ has no `kindOf`: *"Agreed, put it on FORM."* And, when a W inside each
 single-word dictionary entry made its file look partly word-segmented (V148):
 *"Let's have the attribute on the S's FORM instead."*
 
+### POL-067 · RULED · 2026-11-30 · subdialect on FORM and TRANSL
+**A FORM or TRANSL may carry an optional `subdialect` attribute**: the variety,
+within the file's dialect, that the form or translation is from.
+
+- `TEXT/@dialect` still names the file's FormosanBank dialect. `subdialect`
+  names something narrower inside it: a village's speech, or one of the named
+  sources a dictionary draws on.
+- The value is the source's own name or mark for that variety. There is no
+  controlled list.
+- A dictionary that draws on several dialects is published as **one file per
+  FormosanBank dialect**. Alternative forms and translations inside one record
+  are all from that file's dialect; `subdialect` says which variety each is from.
+- The attribute is optional. A corpus that uses it writes it on **every** FORM
+  and TRANSL. The Ferrell Paiwan dictionary must carry it.
+
+Maintainer (2026-11-30): *"We can add an optional 'subdialect' attribute that
+specifies what subdialect a particular alternative is from (optional in general,
+required for the Ferrell dictionary)."* And, choosing one file per dialect
+label: *"Alternatives within a single file should be from the same FormosanBank
+dialect. So only Central subdialects within Central. And we label the subdialect
+on every FORM and TRANSL."*
+
+The attribute is declared in `QC/validation/xml_template.xsd` (POL-053). No
+validator rule checks it, and the shared tools do not copy it to the FORMs they
+create: a corpus's own build writes it.
+
 ---
 
 ## 4. Process

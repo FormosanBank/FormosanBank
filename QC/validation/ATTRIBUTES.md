@@ -57,6 +57,7 @@ regenerated catalogue, and a policy entry (POL-053).
 | --- | --- | --- | --- |
 | `kindOf` | required | `original \| standard \| alternate` | Which tier this FORM belongs to. `original` is the text as the actual source prints it, preserving the source's orthographic choices. `standard` is that content transliterated into FormosanBank's common standard orthography. A variant reading within a tier is that tier's value plus ver="alt" (POL-028). `alternate` is the deprecated pre-2026-09-09 spelling of a variant, kept valid only until the published FORMs using it are migrated (V157); it carries no tier, which is why it is going. |
 | `notes` | optional | `xs:string` | Human-readable qualification of this FORM — a transcription note, a review status, or what the source actually printed where the tier departs from it. |
+| `subdialect` | optional | `xs:string` | The variety, within the file's dialect, that this FORM is from (POL-067): a village's speech or one of the source's named sources. The value is the source's own name or mark for it. Optional; where a corpus uses it, it is on every FORM and TRANSL. `TEXT/@dialect` still names the file's dialect. |
 | `ver` | optional | `xs:string` | Marks this FORM as a variant reading within its tier (POL-028). The tier is named by kindOf; ver="alt" says "one of several readings of that tier", exactly as it does for TRANSL (POL-025). A tier carrying any ver FORM must carry exactly one FORM of the same kindOf without ver — the reading the variants vary from (V149) — and each variant must look like a spelling variant of it (V150). Several variants may share one base. Allowed values are owned by V156's allowlist, currently {"alt"}, deliberately not an XSD enumeration so there is one place to update; this mirrors TRANSL/@ver and V084. |
 | `voice` | optional | `xs:string` | The FORM of a word only (POL-066): a W's FORM, or the FORM of an S that is a single word and has no W tier (a dictionary entry). The voice (focus) of the word, where the source itself glosses or labels it. On a `kindOf="original"` FORM it is the source's own code (`AF`, `pf`, …); on a `kindOf="standard"` FORM it is one of `AV`, `PV`, `LV`, `OV` (V166), written by the gloss standardiser from the corpus's conversion table. Never inferred from the word's shape. |
 
@@ -72,6 +73,7 @@ regenerated catalogue, and a policy entry (POL-053).
 | --- | --- | --- | --- |
 | `kindOf` | optional | `original \| standard` | Only meaningful at W and M level, where a TRANSL carries a gloss: `original` is the source's own gloss, `standard` a standardized one. Forbidden on an S-level TRANSL, which is a free translation with no such axis (V151). |
 | `notes` | optional | `xs:string` | Human-readable qualification of this translation — translator, review status, or a literal reading kept out of the translation text itself (POL-024). |
+| `subdialect` | optional | `xs:string` | The variety, within the file's dialect, that this translation belongs to (POL-067): a village's speech or one of the source's named sources. The value is the source's own name or mark for it. Optional; where a corpus uses it, it is on every FORM and TRANSL. `TEXT/@dialect` still names the file's dialect. |
 | `ver` | optional | `xs:string` | Discriminates multiple translations into the same language on one parent (POL-025). When a parent has two or more same-language TRANSLs, all but one must carry this (V085). The allowed values are owned by V084's allowlist — currently `{"alt"}` — deliberately not duplicated as an XSD enumeration, so there is one place to update. |
 | `xml:lang` | optional | — | ISO 639-3 code for the language this translation is *into* — not the language of the text (V023, V035). |
 
@@ -85,4 +87,4 @@ regenerated catalogue, and a policy entry (POL-053).
 | `start` | optional | `xs:double` | Start offset in seconds within the referenced audio file. Typed `xs:double`, so non-numeric values fail at schema time. |
 | `url` | optional | `xs:string` | URL the audio can be fetched from, where it is addressed remotely rather than by filename. |
 
-35 attributes across 8 elements.
+37 attributes across 8 elements.

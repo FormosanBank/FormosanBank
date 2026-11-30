@@ -36,6 +36,7 @@
 <!ATTLIST FORM
     kindOf CDATA #REQUIRED
     notes CDATA #IMPLIED
+    subdialect CDATA #IMPLIED
     voice CDATA #IMPLIED>
 
 <!ELEMENT TRANSL (#PCDATA | UNCLEAR)*>
@@ -43,7 +44,8 @@
     xml:lang CDATA #REQUIRED
     kindOf CDATA #IMPLIED
     ver CDATA #IMPLIED
-    notes CDATA #IMPLIED>
+    notes CDATA #IMPLIED
+    subdialect CDATA #IMPLIED>
 
 <!ELEMENT PHON (#PCDATA | UNCLEAR)*>
 <!ATTLIST PHON
