@@ -7,3 +7,4 @@ x(CODE)	RULE7-PARENS	maintainer 2026-11-15 (unvoiced-verbs audit, unv_notation_r
 [()\[\]（）]	INVESTIGATE	maintainer rules-review 2026-11-11: parens/brackets shouldn't be in glosses; flag occurrences
 …	RESIDUE	anything unsegmentable is copied verbatim and listed in the residue report
 take&=mi-ala-an	CONTEXT-ADD→PV	maintainer 2026-11-15 (unvoiced-verbs audit, unv_same_stem_r3): "Only when the stem is voice-glossed at least 3 times AND at least twice as often as it is not voice-glossed."
+PFV&ni&+novoice	CONTEXT-CONVERT→PFV.PV	"maintainer 2026-11-26 (double-duty B3r): ""Count as PV (both grammars: bare ni-/⟨n⟩ = PV with the suffix covert). In fact, gloss with `.PV`."" maintainer 2026-11-30 (N4d amendment): ""if another affix provides voice, the causal affix doesn't"" — +novoice approved 2026-11-30: ""Approved — add +novoice and run stage 2."""

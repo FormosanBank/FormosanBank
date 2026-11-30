@@ -482,7 +482,7 @@
             <FORM kindOf="standard">kia-matikai</FORM>
             <PHON kindOf="standard">kiamatikai</PHON>
             <TRANSL xml:lang="zho" kindOf="original">被動-談</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">被動-談</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PASS-談</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">pass-talk</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">pass-talk</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_4_W6M0">
@@ -491,7 +491,7 @@
                 <FORM kindOf="standard">kia</FORM>
                 <PHON kindOf="standard">kia</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">被動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">被動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PASS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">pass</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">pass</TRANSL>
             </M>
@@ -601,7 +601,7 @@
             <FORM kindOf="standard">ki-a-matikai</FORM>
             <PHON kindOf="standard">kiamatikai</PHON>
             <TRANSL xml:lang="zho" kindOf="original">被動-實現-談</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">被動-RLS-談</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PASS-RLS-談</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">PASS-RLS-talk</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PASS-RLS-talk</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_6_W3M0">
@@ -610,7 +610,7 @@
                 <FORM kindOf="standard">ki</FORM>
                 <PHON kindOf="standard">ki</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">被動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">被動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PASS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PASS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PASS</TRANSL>
             </M>
@@ -4996,7 +4996,7 @@
             <FORM kindOf="standard">w-a-mua</FORM>
             <PHON kindOf="standard">wamua</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主動-實現-去</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主動-RLS-去</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACT-RLS-去</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACT-RLS-go</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT-RLS-go</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_48_W11M0">
@@ -5005,7 +5005,7 @@
                 <FORM kindOf="standard">w</FORM>
                 <PHON kindOf="standard">w</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">ACT</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">ACT</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT</TRANSL>
             </M>
@@ -8256,7 +8256,7 @@
             <FORM kindOf="standard">kaw-a-rarubu</FORM>
             <PHON kindOf="standard">kawararubu</PHON>
             <TRANSL xml:lang="zho" kindOf="original">KA-主動-實現-幫忙</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">KA-主動-RLS-幫忙</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">KA-ACT-RLS-幫忙</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">KA-ACT.RLS-help</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">KA-ACT.RLS-help</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_85_W5M0">
@@ -9181,7 +9181,7 @@
             <FORM kindOf="standard">w-a-drele=su</FORM>
             <PHON kindOf="standard">waɖələsu</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主動-實現-看=第二人稱單數.附著主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主動-RLS-看=2SG.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACT-RLS-看=2SG.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACT-RLS-see=2S.BN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT-RLS-see=2SG.NOM</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_96_W11M0">
@@ -9190,7 +9190,7 @@
                 <FORM kindOf="standard">w</FORM>
                 <PHON kindOf="standard">w</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">ACT</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">ACT</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT</TRANSL>
             </M>
@@ -9838,7 +9838,7 @@
             <FORM kindOf="standard">w-a-thingale</FORM>
             <PHON kindOf="standard">waθiŋalə</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主動-實現-知道</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主動-RLS-知道</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACT-RLS-知道</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACT-RLS-know</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT-RLS-know</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_103_W6M0">
@@ -9847,7 +9847,7 @@
                 <FORM kindOf="standard">w</FORM>
                 <PHON kindOf="standard">w</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">ACT</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">ACT</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT</TRANSL>
             </M>
@@ -9928,7 +9928,7 @@
             <FORM kindOf="standard">wa-thingale</FORM>
             <PHON kindOf="standard">waθiŋalə</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主動-實現-知道</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主動-RLS-知道</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACT-RLS-知道</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACT.RLS-know</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT.RLS-know</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_103_W9M0">
@@ -10030,7 +10030,7 @@
             <FORM kindOf="standard">wa-thingale</FORM>
             <PHON kindOf="standard">waθiŋalə</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主動-實現-知道</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主動-RLS-知道</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACT-RLS-知道</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACT.RLS-know</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT.RLS-know</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_103_W13M0">
@@ -16707,7 +16707,7 @@
             <FORM kindOf="standard">w-a-kela</FORM>
             <PHON kindOf="standard">wakəla</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主動-實現-來</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主動-RLS-來</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACT-RLS-來</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACT-RLS-come</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT-RLS-come</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_169_W15M0">
@@ -16716,7 +16716,7 @@
                 <FORM kindOf="standard">w</FORM>
                 <PHON kindOf="standard">w</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">ACT</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">ACT</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT</TRANSL>
             </M>
@@ -20094,7 +20094,7 @@
             <FORM kindOf="standard">w-a-dulru</FORM>
             <PHON kindOf="standard">waduɭu</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主動-實現-有能力</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主動-RLS-有能力</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACT-RLS-有能力</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACT-RLS-capable</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT-RLS-capable</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_202_W6M0">
@@ -20103,7 +20103,7 @@
                 <FORM kindOf="standard">w</FORM>
                 <PHON kindOf="standard">w</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">ACT</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">ACT</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT</TRANSL>
             </M>
@@ -20583,7 +20583,7 @@
             <FORM kindOf="standard">w-a-il-il-iluku</FORM>
             <PHON kindOf="standard">wailililuku</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主動-實現-重疊-重疊-帶</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主動-RLS-重疊-重疊-帶</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">ACT-RLS-重疊-重疊-帶</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">ACT-RLS-RED-RED-carry</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT-RLS-RED-RED-carry</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_204_W16M0">
@@ -20592,7 +20592,7 @@
                 <FORM kindOf="standard">w</FORM>
                 <PHON kindOf="standard">w</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">ACT</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">ACT</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">ACT</TRANSL>
             </M>
@@ -20991,7 +20991,7 @@
             <FORM kindOf="standard">sa-ki-ligu-ligu</FORM>
             <PHON kindOf="standard">sakiliguligu</PHON>
             <TRANSL xml:lang="zho" kindOf="original">當-被動-重疊-稱讚</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">當-被動-重疊-稱讚</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">當-PASS-重疊-稱讚</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">when-PASS-RED-praise</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">when-PASS-RED-praise</TRANSL>
             <M id="RukaiNr-swing_taugadhu_S_209_W6M0">
@@ -21010,7 +21010,7 @@
                 <FORM kindOf="standard">ki</FORM>
                 <PHON kindOf="standard">ki</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">被動</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">被動</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PASS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PASS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PASS</TRANSL>
             </M>
