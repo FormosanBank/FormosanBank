@@ -57,6 +57,7 @@ the validator names on its `Details:` line, never to the terminal.
 | V161 | `copyright_in_vocabulary` | HARD | file | TEXT/@copyright must equal a rights_vocabulary.csv value exactly. |
 | V162 | `shared_clip_under_different_sentences` | HARD | file | Two S in one file whose AUDIO names the same clip (same url/file, start and end) must carry the same original FORM; one clip cannot be two sentences. |
 | V163 | `audio_on_sentence_with_printed_alternative` | SOFT | file | An S carrying AUDIO whose original FORM still prints an alternative (a slash between words, or an optional part in parentheses) should not carry that audio: the clip read one option, and the sentence states two. |
+| V165 | `root_attributes_need_a_dictionary_file` | HARD | file | S/@original_root and S/@standard_root belong to dictionary="yes" files, and standard_root needs original_root (POL-065). |
 
 ## `validate_text.py` — text and typography
 
@@ -139,4 +140,4 @@ the validator names on its `Details:` line, never to the terminal.
 | G018 | `latin_gloss_on_chinese_tier` | SOFT | file | W/M glosses declared Chinese (xml:lang="zho") that are Latin letters only — an English word or a Leipzig code in the Chinese column. |
 | G019 | `han_or_kana_in_form` | SOFT | file | S original FORMs that carry kana (Japanese) or three or more Han characters (Chinese or Japanese), one finding per file and script. |
 
-104 rules.
+105 rules.

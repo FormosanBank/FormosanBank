@@ -596,7 +596,10 @@ list, rather than example sentences. (This also means that example sentences and
 word / dictionary lists should go in separate XMLs)."*
 
 The three attributes are declared in `QC/validation/xml_template.xsd`
-(POL-053).
+(POL-053). `standardize.py` derives `standard_root` from `original_root` on every
+run, by the same steps as the entry's standard FORM. V165 (HARD) refuses a root
+attribute outside a `dictionary="yes"` file and a `standard_root` with no
+`original_root`.
 
 Not followed yet by the dictionaries already published: none carries
 `dictionary="yes"` or a root attribute. Extending the rule to them is a to-do

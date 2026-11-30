@@ -1036,3 +1036,51 @@ def test_legacy_alternate_kindOf_is_left_alone(tmp_path):
     proc = _run_standardize(["--remove_accents", "--corpora_path", str(corpus)])
     assert proc.returncode == 0, proc.stderr
     assert ("alternate", None, "aku") in _forms(work)
+
+
+# --- POL-065: standard_root is derived from original_root ---------------------
+
+def _roots(xml_path: Path) -> list[tuple[str | None, str | None]]:
+    return [(s.get("original_root"), s.get("standard_root"))
+            for s in ET.parse(xml_path).getroot().iter("S")]
+
+
+_ROOT_XML = (
+    '<TEXT xml:lang="pwn" dialect="Central" dictionary="yes">'
+    '<S id="1" original_root="qaɫa"><FORM kindOf="original">ta-qaɫá-n</FORM></S>'
+    '<S id="2" original_root="tjakeḍus" standard_root="STALE"><FORM kindOf="original">se-tjakeḍus</FORM></S>'
+    '<S id="3" standard_root="ORPHAN"><FORM kindOf="original">qaɫa</FORM></S>'
+    '</TEXT>'
+)
+
+
+def test_standard_root_is_converted_like_the_form(tmp_path):
+    """The root goes through the same table, accent cleanup and C012 as the FORM;
+    a stale standard_root is overwritten; one with no original_root is removed."""
+    corpus = tmp_path / "corpus"
+    work = _write_corpus_xml(corpus, "d.xml", _ROOT_XML)
+    tsv = tmp_path / "t.tsv"
+    tsv.write_text("original\tstandard\nɫ\tlj\nḍ\tdr\n", encoding="utf-8")
+    proc = _run_standardize(["--tsv_path", str(tsv), "--corpora_path", str(corpus),
+                             "--segmented-without-m-tier"])
+    assert proc.returncode == 0, f"stderr: {proc.stderr}"
+    assert _standard_forms(work) == ["taqaljan", "setjakedrus", "qalja"]
+    assert _roots(work) == [("qaɫa", "qalja"), ("tjakeḍus", "tjakedrus"), (None, None)]
+
+
+def test_standard_root_in_copy_mode_is_a_copy(tmp_path):
+    corpus = tmp_path / "corpus"
+    work = _write_corpus_xml(corpus, "d.xml", _ROOT_XML)
+    proc = _run_standardize(["--copy", "--corpora_path", str(corpus)])
+    assert proc.returncode == 0, f"stderr: {proc.stderr}"
+    assert _roots(work) == [("qaɫa", "qaɫa"), ("tjakeḍus", "tjakeḍus"), (None, None)]
+
+
+def test_no_root_attribute_is_invented(tmp_path):
+    corpus = tmp_path / "corpus"
+    work = _write_corpus_xml(
+        corpus, "p.xml",
+        '<TEXT xml:lang="pwn" dialect="Central"><S id="1"><FORM kindOf="original">qaɫa</FORM></S></TEXT>')
+    proc = _run_standardize(["--copy", "--corpora_path", str(corpus)])
+    assert proc.returncode == 0
+    assert _roots(work) == [(None, None)]

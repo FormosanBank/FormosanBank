@@ -1290,6 +1290,36 @@ def v161_copyright_in_vocabulary(
     )]
 
 
+def v165_root_attributes_need_a_dictionary_file(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """S/@original_root and S/@standard_root belong to dictionary="yes" files, and standard_root needs original_root (POL-065)."""
+    root = tree.getroot()
+    is_dictionary = root.get("dictionary") == "yes"
+    findings: list[Finding] = []
+    for s in root.iter("S"):
+        has_original = s.get("original_root") is not None
+        has_standard = s.get("standard_root") is not None
+        if not (has_original or has_standard):
+            continue
+        if not is_dictionary:
+            problem = 'a root attribute on an S whose TEXT is not dictionary="yes"'
+        elif has_standard and not has_original:
+            problem = "standard_root without original_root (the standard root is derived from the original)"
+        else:
+            continue
+        findings.append(Finding(
+            rule_id="V165",
+            severity=Severity.HARD,
+            message=f"{problem} (POL-065)",
+            path=path,
+            location=f"S[@id={s.get('id')!r}]",
+        ))
+    return findings
+
+
 RULES: list = [
     v145_degenerate_all_single_M_tier,  # POL-023/POL-057, HARD since 2026-10-17
     v000_schema_validation,
@@ -1323,5 +1353,6 @@ RULES: list = [
     # POL-042 rights vocabulary (2026-09, PR #236)
     v160_copyright_present,
     v161_copyright_in_vocabulary,
+    v165_root_attributes_need_a_dictionary_file,
 ]
 CROSS_FILE_RULES: list = [v081_text_id_unique_across_published_corpora]
