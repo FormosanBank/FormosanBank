@@ -1084,3 +1084,66 @@ def test_novoice_converts_only_the_bare_word(tmp_path):
     # voice fused into the root's lexical gloss (eat(AF) -> eat(AV)): no form
     # condition can see it, +novoice must
     assert g["m31"][("standard",)] == "CAUS"
+
+
+# --- POL-066: FORM/@voice is standardised from the conversion table ----------
+
+VOICE_XML = """<TEXT xml:lang="{lang}" id="t1">
+<S id="s1">
+  <FORM kindOf="original">a b c d</FORM>
+  <W id="w1"><FORM kindOf="original" voice="AF">a</FORM><FORM kindOf="standard">a</FORM>
+    <TRANSL xml:lang="eng">eat-AF</TRANSL></W>
+  <W id="w2"><FORM kindOf="original" voice="LF">b</FORM><FORM kindOf="standard" voice="OV">b</FORM></W>
+  <W id="w3"><FORM kindOf="original" voice="FIL">c</FORM><FORM kindOf="standard">c</FORM></W>
+  <W id="w4"><FORM kindOf="original">d</FORM><FORM kindOf="standard" voice="AV">d</FORM></W>
+</S>
+</TEXT>"""
+
+
+def _voices(xml_dir):
+    root = ET.parse(xml_dir / "a.xml").getroot()
+    return {w.get("id"): w.find("FORM[@kindOf='standard']").get("voice") for w in root.iter("W")}
+
+
+def _run_voice(d, t, r, *extra):
+    cmd = [sys.executable, str(TOOL), "--path", str(d), "--table", str(t), "--rules", str(r), "--write", *extra]
+    p = subprocess.run(cmd, capture_output=True, text=True)
+    assert p.returncode == 0, p.stderr
+    return p.stdout
+
+
+def _voice_corpus(tmp_path, lang="tay"):
+    d, t, r = make_corpus(tmp_path, lang=lang)
+    (d / "a.xml").write_text(VOICE_XML.format(lang=lang), encoding="utf-8")
+    return d, t, r
+
+
+def test_voice_attribute_is_converted_through_the_table(tmp_path):
+    """AF→AV written; a wrong standard value is corrected (LF→LV); an unmapped code (FIL, UNDECIDED)
+    leaves no standard voice; a standard voice with no original is removed."""
+    d, t, r = _voice_corpus(tmp_path)
+    out = _run_voice(d, t, r)
+    assert _voices(d) == {"w1": "AV", "w2": "LV", "w3": None, "w4": None}
+    assert "voice_attribute_standardized=2" in out and "voice_attribute_unmapped=1" in out
+
+
+def test_voice_attribute_honours_language_overrides(tmp_path):
+    d, t, r = _voice_corpus(tmp_path, lang="ckv")      # Kavalan: LF→PV
+    _run_voice(d, t, r)
+    assert _voices(d)["w2"] == "PV"
+
+
+def test_voice_attribute_only_leaves_glosses_alone(tmp_path):
+    d, t, r = _voice_corpus(tmp_path)
+    _run_voice(d, t, r, "--voice-attribute-only")
+    root = ET.parse(d / "a.xml").getroot()
+    assert _voices(d)["w1"] == "AV"
+    transl = root.find(".//W[@id='w1']").findall("TRANSL")
+    assert len(transl) == 1 and transl[0].get("kindOf") is None       # not stamped, no standard twin
+
+
+def test_original_voice_is_never_changed(tmp_path):
+    d, t, r = _voice_corpus(tmp_path)
+    _run_voice(d, t, r)
+    root = ET.parse(d / "a.xml").getroot()
+    assert [w.find("FORM[@kindOf='original']").get("voice") for w in root.iter("W")] == ["AF", "LF", "FIL", None]

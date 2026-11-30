@@ -1320,6 +1320,39 @@ def v165_root_attributes_need_a_dictionary_file(
     return findings
 
 
+STANDARD_VOICES = ("AV", "PV", "LV", "OV")
+
+
+def v166_voice_attribute(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """FORM/@voice only on a word-level FORM; on a standard FORM only AV, PV, LV or OV (POL-066)."""
+    findings: list[Finding] = []
+    for form in tree.getroot().iter("FORM"):
+        voice = form.get("voice")
+        if voice is None:
+            continue
+        parent = form.getparent()
+        if parent is None or parent.tag != "W":
+            problem = f"voice on a FORM whose parent is {parent.tag if parent is not None else 'missing'}, not W"
+        elif form.get("kindOf") == "standard" and voice not in STANDARD_VOICES:
+            problem = f"standard FORM voice {voice!r} is not one of {', '.join(STANDARD_VOICES)}"
+        elif not voice.strip():
+            problem = "empty voice attribute"
+        else:
+            continue
+        findings.append(Finding(
+            rule_id="V166",
+            severity=Severity.HARD,
+            message=f"{problem} (POL-066)",
+            path=path,
+            location=f"{parent.tag if parent is not None else '?'}[@id={parent.get('id')!r}]" if parent is not None else "FORM",
+        ))
+    return findings
+
+
 RULES: list = [
     v145_degenerate_all_single_M_tier,  # POL-023/POL-057, HARD since 2026-10-17
     v000_schema_validation,
@@ -1354,5 +1387,6 @@ RULES: list = [
     v160_copyright_present,
     v161_copyright_in_vocabulary,
     v165_root_attributes_need_a_dictionary_file,
+    v166_voice_attribute,
 ]
 CROSS_FILE_RULES: list = [v081_text_id_unique_across_published_corpora]

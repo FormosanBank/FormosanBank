@@ -606,6 +606,35 @@ Not followed yet by the dictionaries already published: none carries
 (maintainer, 2026-11-30: *"a todo is extend this to other dictionaries in our
 corpus"*).
 
+### POL-066 · RULED · 2026-11-30 · voice on a word
+**A word's FORM may carry an optional `voice` attribute.** On the
+`kindOf="original"` FORM it is the voice (focus) code the source itself gives
+the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
+`AV`, `PV`, `LV`, `OV`.
+
+- It is set **only where the source glosses or labels the word's voice**. It is
+  never inferred from an affix or from the word's shape. Maintainer
+  (2026-11-30): *"Only explicitly add focus when the entry has focus glossed by
+  author. Don't infer."*
+- The standard value is derived, not written by hand: `apply_gloss_standard.py`
+  looks the original code up in the corpus's gloss conversion table (the same
+  rows that convert the code inside a gloss) and writes the result on the
+  standard FORM. A code the table does not convert to one of the four leaves the
+  standard FORM without the attribute.
+- The mapping is per source. The same letters mean different things in
+  different sources (`RF` is the `-an` voice, LV, in Ferrell's Paiwan and the
+  fourth voice, OV, in the NTU corpus), so a code is never mapped by its name
+  alone.
+- V166 (HARD): `voice` only on a FORM that is the child of a `W`; on a standard
+  FORM only `AV`, `PV`, `LV` or `OV`.
+
+Maintainer (2026-11-30): *"Ws have an optional `voice` attribute that can be set
+to the voice code as in the original (if kindOf="original") or to one of AV, PV,
+LV, or OV (if kindOf="standard"). Standardization of glossing will need to
+standardize that attribute, too. XML documentation and tests and shared tooling
+will need to be updated accordingly."* Asked where the attribute sits, since a W
+has no `kindOf`: *"Agreed, put it on FORM."*
+
 ---
 
 ## 4. Process

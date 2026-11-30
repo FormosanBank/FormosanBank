@@ -48,7 +48,7 @@ TEXT (id, citation, BibTeX_citation, copyright, xml:lang, [source, audio, glotto
     ├── TRANSL* (xml:lang, [kindOf, ver, notes])
     ├── AUDIO? (start, end, file, url)
     └── W* (id, [class, sclass])                          ← word tier (only when corpus is word-segmented)
-        ├── FORM* (kindOf)
+        ├── FORM* (kindOf, [voice])                       ← voice only where the source glosses it (POL-066)
         ├── PHON* (kindOf)
         ├── TRANSL* (xml:lang, [kindOf, ver, notes])
         ├── AUDIO?

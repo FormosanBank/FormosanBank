@@ -118,6 +118,19 @@
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
+    <xs:attribute name="voice" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          Word-level FORMs only (POL-066): the voice (focus) of the
+          word, where the source itself glosses or labels it. On a
+          `kindOf="original"` FORM it is the source's own code
+          (`AF`, `pf`, …); on a `kindOf="standard"` FORM it is one of
+          `AV`, `PV`, `LV`, `OV` (V166), written by the gloss
+          standardiser from the corpus's conversion table. Never
+          inferred from the word's shape.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
     <xs:attribute name="notes" type="xs:string">
       <xs:annotation>
         <xs:documentation>
