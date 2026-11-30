@@ -712,6 +712,85 @@ def clean_punctuation(text):
     return cleaned_text.strip()
 
 
+_PSEUDO_SPLIT = re.compile(r"[-=](?![^<>]*>)")
+_PSEUDO_FORM = re.compile(r"([^\s<>=-]+)<([^<>]+)>([^\s<>=-]+)")
+_PSEUDO_GLOSS = re.compile(r"([^<>]+)<([^<>]+)>([^<>]+)")
+_LATIN_CODE = re.compile(r"[0-9]*[A-Z][A-Z0-9]*(?:\.[0-9A-Za-z]+)*")
+_CJK_CODES = {
+    "主焦", "受焦", "處焦", "工焦", "參焦", "非主焦",
+    "主事焦點", "受事焦點", "處所焦點", "工具焦點", "參考焦點",
+    "完成", "完成貌", "過去", "未來", "使役", "使動", "靜態", "重疊",
+    "名物化", "改變狀態", "狀態改變", "祈使", "否定", "主格", "屬格", "斜格",
+}
+
+
+def _is_gloss_code(piece):
+    return bool(_LATIN_CODE.fullmatch(piece)) or piece in _CJK_CODES
+
+
+def linearize_pseudo_infixes(w_form, eng, zho):
+    """Rewrite pseudo-infix notation X<Y>Z / A<B>C as X-Y-Z / A-B-C.
+
+    Maintainer ruling 2026-11-30 (double-duty page, card N3): "we rewrite
+    X<Y>Z/A<B>C as X-Y-Z/A-B-C. Put a note in the W about what the original
+    was, and that this is being treated as a typo because a morpheme that
+    occurs between two other morphemes is not an infix in the normal sense.
+    This needs to happen before standardization."
+
+    Scope (the maintainer's population, 2026-11-29): a piece whose form is
+    X<Y>Z with letters on BOTH sides of one bracket, whose gloss pieces are
+    A<B>C with A and C both present, and where A and C "look like distinct
+    glosses, one of which is lexical and one of which is a gloss code".
+    Everything else keeps the bracket: a word-initial/final bracket or an
+    empty A is a real infix edge-glossed the Leipzig way (q<m>ita,
+    k<n>malu); a form-copy or both-lexical A/C (K<AV>A-eat, do<PFV>song)
+    is not two distinct glosses; multi-bracket pieces are left alone.
+
+    Returns (w_form, eng, zho, note): note is None when nothing matched,
+    else one sentence per rewritten piece recording the original.
+    """
+    fparts = [p for p in _PSEUDO_SPLIT.split(w_form) if p]
+    eparts = [p for p in _PSEUDO_SPLIT.split(eng) if p]
+    zparts = [p for p in _PSEUDO_SPLIT.split(zho) if p]
+    notes = []
+    for j, piece in enumerate(fparts):
+        fm = _PSEUDO_FORM.fullmatch(piece)
+        if not fm:
+            continue
+        ge = eparts[j] if j < len(eparts) else ""
+        gz = zparts[j] if j < len(zparts) else ""
+        if not ge.strip() and not gz.strip():
+            continue
+        parsed = {}
+        ok = True
+        for name, g in (("eng", ge), ("zho", gz)):
+            if not g.strip():
+                continue
+            gm = _PSEUDO_GLOSS.fullmatch(g)
+            if not gm or not gm.group(1).strip() or not gm.group(3).strip():
+                ok = False
+                break
+            parsed[name] = gm
+        if not ok or not parsed:
+            continue
+        mixed = any(_is_gloss_code(gm.group(1)) != _is_gloss_code(gm.group(3))
+                    for gm in parsed.values())
+        if not mixed:
+            continue
+        new_piece = "-".join(fm.groups())
+        w_form = w_form.replace(piece, new_piece, 1)
+        if "eng" in parsed:
+            eng = eng.replace(ge, "-".join(parsed["eng"].groups()), 1)
+        if "zho" in parsed:
+            zho = zho.replace(gz, "-".join(parsed["zho"].groups()), 1)
+        shown = " / ".join(g for g in (ge, gz) if g.strip())
+        notes.append(
+            f"source wrote {piece} '{shown}'; re-parsed as {new_piece} - the "
+            "medial bracket is treated as a typo (a morpheme that occurs "
+            "between two other morphemes is not an infix in the normal sense)")
+    return w_form, eng, zho, ("; ".join(notes) or None)
+
+
 def expand_infixes(form, en_gloss, zh_gloss):
     """Expand a morpheme that carries infix notation into sub-morpheme tuples.
 

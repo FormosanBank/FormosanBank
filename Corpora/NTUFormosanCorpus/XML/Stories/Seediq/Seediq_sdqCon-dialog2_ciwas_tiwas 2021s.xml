@@ -7157,33 +7157,43 @@
         <TRANSL xml:lang="eng" notes="Kuwa was beaten (by our relatives of Mhebu) somehow.">Kuwa was beaten somehow.</TRANSL>
         <AUDIO url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/sdqCon-dialog2_ciwas_tiwas.mp3" start="111.65" end="117.07" file="sdqCon-dialog2_ciwas_tiwas 2021s_S52.mp3" />
         <W id="sdqCon-dialog2_ciwas_tiwas 2021s_S_72_W0">
-            <FORM kindOf="original">m&lt;n&gt;enaq</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;enaq 'AF&lt;PFV&gt;stay / 主焦&lt;完成&gt;留在'; re-parsed as m-n-enaq - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-enaq</FORM>
             <PHON kindOf="original">mnenaq</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;enaq</FORM>
+            <FORM kindOf="standard">m-n-enaq</FORM>
             <PHON kindOf="standard">mnenaq</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦&lt;完成&gt;留在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;留在</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF&lt;PFV&gt;stay</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV&lt;PFV&gt;stay</TRANSL>
-            <M id="sdqCon-dialog2_ciwas_tiwas 2021s_S_72_W0M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-完成-留在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-留在</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-PFV-stay</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-PFV-stay</TRANSL>
+            <M id="sdqCon-dialog2_ciwas_tiwas 2021s_S_72_W0M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="sdqCon-dialog2_ciwas_tiwas 2021s_S_72_W0M0_1">
-                <FORM kindOf="original">m-enaq</FORM>
-                <PHON kindOf="original">menaq</PHON>
-                <FORM kindOf="standard">m-enaq</FORM>
-                <PHON kindOf="standard">menaq</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦留在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主焦留在</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AFstay</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AFstay</TRANSL>
+            <M id="sdqCon-dialog2_ciwas_tiwas 2021s_S_72_W0M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="sdqCon-dialog2_ciwas_tiwas 2021s_S_72_W0M2">
+                <FORM kindOf="original">enaq</FORM>
+                <PHON kindOf="original">enaq</PHON>
+                <FORM kindOf="standard">enaq</FORM>
+                <PHON kindOf="standard">enaq</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">留在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">留在</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">stay</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">stay</TRANSL>
             </M>
         </W>
         <W id="sdqCon-dialog2_ciwas_tiwas 2021s_S_72_W1">

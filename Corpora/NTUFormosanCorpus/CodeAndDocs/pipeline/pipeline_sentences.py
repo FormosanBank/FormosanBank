@@ -127,7 +127,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 # The gloss/word test helpers live in qa/, which is their single home;
 # the builders reuse them rather than carrying a second copy.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "qa"))
-from utils import (code_switch_gloss, expand_infixes, l2_letter, strip_l2m,  # noqa: E402
+from utils import (code_switch_gloss, expand_infixes, linearize_pseudo_infixes, l2_letter, strip_l2m,  # noqa: E402
                    strip_prosodic_markers, resolve_ungrammatical_parens)
 from gloss_shift import apply_to_records as apply_shift_repairs  # noqa: E402
 import pol028  # noqa: E402
@@ -884,6 +884,9 @@ def emit_sentence(root, text_id, sid, body, rows, ori, steps, stats,
                     stats["14   whole-word optional left for POL-026"] = stats.get(
                         "14   whole-word optional left for POL-026", 0) + 1
 
+            _reparse_note = None
+            if 3 in steps:
+                w_form, eng, zho, _reparse_note = linearize_pseudo_infixes(w_form, eng, zho)
             wf = ET.SubElement(w, "FORM")
             wf.set("kindOf", "original")
             wf.text = clean_text(w_form)
@@ -894,6 +897,9 @@ def emit_sentence(root, text_id, sid, body, rows, ori, steps, stats,
                 wa.text = w_alt
             if w_form in (code_switch or {}):
                 wf.set("notes", "code-switch")
+            if _reparse_note:
+                _prev = wf.get("notes")
+                wf.set("notes", f"{_prev}; {_reparse_note}" if _prev else _reparse_note)
             zho, eng = code_switch_gloss(w_form, (code_switch or {}).get(w_form), zho, eng)
             add_transl(w, "zho", zho)
             add_transl(w, "eng", eng)

@@ -2260,31 +2260,37 @@
             </M>
         </W>
         <W id="04_S_18_W4">
-            <FORM kindOf="original">p&lt;n&gt;heyu-an=mu</FORM>
+            <FORM kindOf="original" notes="source wrote p&lt;n&gt;heyu '使動&lt;完成貌&gt;站立'; re-parsed as p-n-heyu - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">p-n-heyu-an=mu</FORM>
             <PHON kindOf="original">pnħejuanmu</PHON>
-            <FORM kindOf="standard">p&lt;n&gt;heyu-an=mu</FORM>
+            <FORM kindOf="standard">p-n-heyu-an=mu</FORM>
             <PHON kindOf="standard">pnħejuanmu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使動&lt;完成貌&gt;站立-處所焦點=我.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;PFV&gt;站立-LV=1SG.GEN</TRANSL>
-            <M id="04_S_18_W4M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="04_S_18_W4M0_1">
-                <FORM kindOf="original">p-heyu</FORM>
-                <PHON kindOf="original">pħeju</PHON>
-                <FORM kindOf="standard">p-heyu</FORM>
-                <PHON kindOf="standard">pħeju</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使動站立</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">使動站立</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使動-完成貌-站立-處所焦點=我.屬格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-PFV-站立-LV=1SG.GEN</TRANSL>
+            <M id="04_S_18_W4M0">
+                <FORM kindOf="original">p</FORM>
+                <PHON kindOf="original">p</PHON>
+                <FORM kindOf="standard">p</FORM>
+                <PHON kindOf="standard">p</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使動</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
             </M>
             <M id="04_S_18_W4M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="04_S_18_W4M2">
+                <FORM kindOf="original">heyu</FORM>
+                <PHON kindOf="original">ħeju</PHON>
+                <FORM kindOf="standard">heyu</FORM>
+                <PHON kindOf="standard">ħeju</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">站立</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">站立</TRANSL>
+            </M>
+            <M id="04_S_18_W4M3">
                 <FORM kindOf="original">an</FORM>
                 <PHON kindOf="original">an</PHON>
                 <FORM kindOf="standard">an</FORM>
@@ -2292,7 +2298,7 @@
                 <TRANSL xml:lang="zho" kindOf="original">處所焦點</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
             </M>
-            <M id="04_S_18_W4M2">
+            <M id="04_S_18_W4M4">
                 <FORM kindOf="original">=mu</FORM>
                 <PHON kindOf="original">mu</PHON>
                 <FORM kindOf="standard">=mu</FORM>
@@ -3128,29 +3134,35 @@
             </M>
         </W>
         <W id="04_S_27_W1">
-            <FORM kindOf="original">p&lt;n&gt;eyah</FORM>
+            <FORM kindOf="original" notes="source wrote p&lt;n&gt;eyah '使動&lt;完成貌&gt;來'; re-parsed as p-n-eyah - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">p-n-eyah</FORM>
             <PHON kindOf="original">pnejaħ</PHON>
-            <FORM kindOf="standard">p&lt;n&gt;eyah</FORM>
+            <FORM kindOf="standard">p-n-eyah</FORM>
             <PHON kindOf="standard">pnejaħ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使動&lt;完成貌&gt;來</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;PFV&gt;來</TRANSL>
-            <M id="04_S_27_W1M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使動-完成貌-來</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-PFV-來</TRANSL>
+            <M id="04_S_27_W1M0">
+                <FORM kindOf="original">p</FORM>
+                <PHON kindOf="original">p</PHON>
+                <FORM kindOf="standard">p</FORM>
+                <PHON kindOf="standard">p</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使動</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
             </M>
-            <M id="04_S_27_W1M0_1">
-                <FORM kindOf="original">p-eyah</FORM>
-                <PHON kindOf="original">pejaħ</PHON>
-                <FORM kindOf="standard">p-eyah</FORM>
-                <PHON kindOf="standard">pejaħ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使動來</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">使動來</TRANSL>
+            <M id="04_S_27_W1M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="04_S_27_W1M2">
+                <FORM kindOf="original">eyah</FORM>
+                <PHON kindOf="original">ejaħ</PHON>
+                <FORM kindOf="standard">eyah</FORM>
+                <PHON kindOf="standard">ejaħ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">來</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">來</TRANSL>
             </M>
         </W>
         <W id="04_S_27_W2">
@@ -5914,29 +5926,35 @@
             </M>
         </W>
         <W id="05_S_13_W1">
-            <FORM kindOf="original">m&lt;n&gt;eyah</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;eyah '主事焦點&lt;完成貌&gt;來'; re-parsed as m-n-eyah - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-eyah</FORM>
             <PHON kindOf="original">mnejaħ</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;eyah</FORM>
+            <FORM kindOf="standard">m-n-eyah</FORM>
             <PHON kindOf="standard">mnejaħ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;來</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;來</TRANSL>
-            <M id="05_S_13_W1M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-來</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-來</TRANSL>
+            <M id="05_S_13_W1M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="05_S_13_W1M0_1">
-                <FORM kindOf="original">m-eyah</FORM>
-                <PHON kindOf="original">mejaħ</PHON>
-                <FORM kindOf="standard">m-eyah</FORM>
-                <PHON kindOf="standard">mejaħ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點來</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點來</TRANSL>
+            <M id="05_S_13_W1M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="05_S_13_W1M2">
+                <FORM kindOf="original">eyah</FORM>
+                <PHON kindOf="original">ejaħ</PHON>
+                <FORM kindOf="standard">eyah</FORM>
+                <PHON kindOf="standard">ejaħ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">來</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">來</TRANSL>
             </M>
         </W>
         <W id="05_S_13_W2">
@@ -13094,29 +13112,35 @@
             </M>
         </W>
         <W id="06_S_43_W5">
-            <FORM kindOf="original">k&lt;n&gt;bbiyan</FORM>
+            <FORM kindOf="original" notes="source wrote k&lt;n&gt;bbiyan '靜態&lt;完成貌&gt;傍晚'; re-parsed as k-n-bbiyan - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">k-n-bbiyan</FORM>
             <PHON kindOf="original">knbbijan</PHON>
-            <FORM kindOf="standard">k&lt;n&gt;bbiyan</FORM>
+            <FORM kindOf="standard">k-n-bbiyan</FORM>
             <PHON kindOf="standard">knbbijan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">靜態&lt;完成貌&gt;傍晚</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">STAT&lt;PFV&gt;傍晚</TRANSL>
-            <M id="06_S_43_W5M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">靜態-完成貌-傍晚</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">STAT-PFV-傍晚</TRANSL>
+            <M id="06_S_43_W5M0">
+                <FORM kindOf="original">k</FORM>
+                <PHON kindOf="original">k</PHON>
+                <FORM kindOf="standard">k</FORM>
+                <PHON kindOf="standard">k</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">靜態</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">STAT</TRANSL>
             </M>
-            <M id="06_S_43_W5M0_1">
-                <FORM kindOf="original">k-bbiyan</FORM>
-                <PHON kindOf="original">kbbijan</PHON>
-                <FORM kindOf="standard">k-bbiyan</FORM>
-                <PHON kindOf="standard">kbbijan</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">靜態傍晚</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">靜態傍晚</TRANSL>
+            <M id="06_S_43_W5M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="06_S_43_W5M2">
+                <FORM kindOf="original">bbiyan</FORM>
+                <PHON kindOf="original">bbijan</PHON>
+                <FORM kindOf="standard">bbiyan</FORM>
+                <PHON kindOf="standard">bbijan</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">傍晚</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">傍晚</TRANSL>
             </M>
         </W>
         <W id="06_S_43_W6">
@@ -13480,31 +13504,37 @@
             </M>
         </W>
         <W id="06_S_46_W6">
-            <FORM kindOf="original">k&lt;n&gt;paru=na</FORM>
+            <FORM kindOf="original" notes="source wrote k&lt;n&gt;paru '靜態&lt;完成貌&gt;大'; re-parsed as k-n-paru - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">k-n-paru=na</FORM>
             <PHON kindOf="original">knpaɾuna</PHON>
-            <FORM kindOf="standard">k&lt;n&gt;paru=na</FORM>
+            <FORM kindOf="standard">k-n-paru=na</FORM>
             <PHON kindOf="standard">knpaɾuna</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">靜態&lt;完成貌&gt;大=他.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">STAT&lt;PFV&gt;大=3SG.GEN</TRANSL>
-            <M id="06_S_46_W6M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="06_S_46_W6M0_1">
-                <FORM kindOf="original">k-paru</FORM>
-                <PHON kindOf="original">kpaɾu</PHON>
-                <FORM kindOf="standard">k-paru</FORM>
-                <PHON kindOf="standard">kpaɾu</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">靜態大</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">靜態大</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">靜態-完成貌-大=他.屬格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">STAT-PFV-大=3SG.GEN</TRANSL>
+            <M id="06_S_46_W6M0">
+                <FORM kindOf="original">k</FORM>
+                <PHON kindOf="original">k</PHON>
+                <FORM kindOf="standard">k</FORM>
+                <PHON kindOf="standard">k</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">靜態</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">STAT</TRANSL>
             </M>
             <M id="06_S_46_W6M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="06_S_46_W6M2">
+                <FORM kindOf="original">paru</FORM>
+                <PHON kindOf="original">paɾu</PHON>
+                <FORM kindOf="standard">paru</FORM>
+                <PHON kindOf="standard">paɾu</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">大</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">大</TRANSL>
+            </M>
+            <M id="06_S_46_W6M3">
                 <FORM kindOf="original">=na</FORM>
                 <PHON kindOf="original">na</PHON>
                 <FORM kindOf="standard">=na</FORM>
@@ -14662,29 +14692,35 @@
             </M>
         </W>
         <W id="07_S_8_W2">
-            <FORM kindOf="original">k&lt;n&gt;kingal</FORM>
+            <FORM kindOf="original" notes="source wrote k&lt;n&gt;kingal '重疊&lt;完成貌&gt;一'; re-parsed as k-n-kingal - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">k-n-kingal</FORM>
             <PHON kindOf="original">knkiŋal</PHON>
-            <FORM kindOf="standard">k&lt;n&gt;kingal</FORM>
+            <FORM kindOf="standard">k-n-kingal</FORM>
             <PHON kindOf="standard">knkiŋal</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">重疊&lt;完成貌&gt;一</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊&lt;PFV&gt;一</TRANSL>
-            <M id="07_S_8_W2M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">重疊-完成貌-一</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊-PFV-一</TRANSL>
+            <M id="07_S_8_W2M0">
+                <FORM kindOf="original">k</FORM>
+                <PHON kindOf="original">k</PHON>
+                <FORM kindOf="standard">k</FORM>
+                <PHON kindOf="standard">k</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
             </M>
-            <M id="07_S_8_W2M0_1">
-                <FORM kindOf="original">k-kingal</FORM>
-                <PHON kindOf="original">kkiŋal</PHON>
-                <FORM kindOf="standard">k-kingal</FORM>
-                <PHON kindOf="standard">kkiŋal</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">重疊一</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊一</TRANSL>
+            <M id="07_S_8_W2M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="07_S_8_W2M2">
+                <FORM kindOf="original">kingal</FORM>
+                <PHON kindOf="original">kiŋal</PHON>
+                <FORM kindOf="standard">kingal</FORM>
+                <PHON kindOf="standard">kiŋal</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">一</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">一</TRANSL>
             </M>
         </W>
         <W id="07_S_8_W3">
@@ -22145,29 +22181,35 @@
             </M>
         </W>
         <W id="10_S_15_W4">
-            <FORM kindOf="original">m&lt;n&gt;ekan</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;ekan, '主事焦點&lt;完成貌&gt;吃'; re-parsed as m-n-ekan, - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-ekan</FORM>
             <PHON kindOf="original">mnekan</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;ekan</FORM>
+            <FORM kindOf="standard">m-n-ekan</FORM>
             <PHON kindOf="standard">mnekan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;吃</TRANSL>
-            <M id="10_S_15_W4M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-吃</TRANSL>
+            <M id="10_S_15_W4M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="10_S_15_W4M0_1">
-                <FORM kindOf="original">m-ekan</FORM>
-                <PHON kindOf="original">mekan</PHON>
-                <FORM kindOf="standard">m-ekan</FORM>
-                <PHON kindOf="standard">mekan</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點吃</TRANSL>
+            <M id="10_S_15_W4M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="10_S_15_W4M2">
+                <FORM kindOf="original">ekan</FORM>
+                <PHON kindOf="original">ekan</PHON>
+                <FORM kindOf="standard">ekan</FORM>
+                <PHON kindOf="standard">ekan</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃</TRANSL>
             </M>
         </W>
         <W id="10_S_15_W5">
@@ -24483,29 +24525,35 @@
         <AUDIO file="Seediq_11-2-1.mp3" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Seediq_11-2-1.mp3" />
         <TRANSL xml:lang="zho">Watan 吃橘子了嗎？</TRANSL>
         <W id="11_S_4_W0">
-            <FORM kindOf="original">m&lt;n&gt;ekan</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;ekan '主事焦點&lt;完成貌&gt;吃'; re-parsed as m-n-ekan - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-ekan</FORM>
             <PHON kindOf="original">mnekan</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;ekan</FORM>
+            <FORM kindOf="standard">m-n-ekan</FORM>
             <PHON kindOf="standard">mnekan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;吃</TRANSL>
-            <M id="11_S_4_W0M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-吃</TRANSL>
+            <M id="11_S_4_W0M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="11_S_4_W0M0_1">
-                <FORM kindOf="original">m-ekan</FORM>
-                <PHON kindOf="original">mekan</PHON>
-                <FORM kindOf="standard">m-ekan</FORM>
-                <PHON kindOf="standard">mekan</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點吃</TRANSL>
+            <M id="11_S_4_W0M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="11_S_4_W0M2">
+                <FORM kindOf="original">ekan</FORM>
+                <PHON kindOf="original">ekan</PHON>
+                <FORM kindOf="standard">ekan</FORM>
+                <PHON kindOf="standard">ekan</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃</TRANSL>
             </M>
         </W>
         <W id="11_S_4_W1">
@@ -24911,29 +24959,35 @@
             </M>
         </W>
         <W id="11_S_8_W1">
-            <FORM kindOf="original">m&lt;n&gt;ekan</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;ekan '主事焦點&lt;完成貌&gt;吃'; re-parsed as m-n-ekan - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-ekan</FORM>
             <PHON kindOf="original">mnekan</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;ekan</FORM>
+            <FORM kindOf="standard">m-n-ekan</FORM>
             <PHON kindOf="standard">mnekan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;吃</TRANSL>
-            <M id="11_S_8_W1M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-吃</TRANSL>
+            <M id="11_S_8_W1M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="11_S_8_W1M0_1">
-                <FORM kindOf="original">m-ekan</FORM>
-                <PHON kindOf="original">mekan</PHON>
-                <FORM kindOf="standard">m-ekan</FORM>
-                <PHON kindOf="standard">mekan</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點吃</TRANSL>
+            <M id="11_S_8_W1M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="11_S_8_W1M2">
+                <FORM kindOf="original">ekan</FORM>
+                <PHON kindOf="original">ekan</PHON>
+                <FORM kindOf="standard">ekan</FORM>
+                <PHON kindOf="standard">ekan</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃</TRANSL>
             </M>
         </W>
         <W id="11_S_8_W2">
@@ -28596,31 +28650,37 @@
         <AUDIO file="Seediq_11-11-1.mp3" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Seediq_11-11-1.mp3" />
         <TRANSL xml:lang="zho">你從哪裡來？</TRANSL>
         <W id="11_S_45_W0">
-            <FORM kindOf="original">p&lt;n&gt;eyah=su</FORM>
+            <FORM kindOf="original" notes="source wrote p&lt;n&gt;eyah '使動&lt;完成貌&gt;來自'; re-parsed as p-n-eyah - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">p-n-eyah=su</FORM>
             <PHON kindOf="original">pnejaħsu</PHON>
-            <FORM kindOf="standard">p&lt;n&gt;eyah=su</FORM>
+            <FORM kindOf="standard">p-n-eyah=su</FORM>
             <PHON kindOf="standard">pnejaħsu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使動&lt;完成貌&gt;來自=你.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;PFV&gt;來自=2SG.NOM</TRANSL>
-            <M id="11_S_45_W0M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="11_S_45_W0M0_1">
-                <FORM kindOf="original">p-eyah</FORM>
-                <PHON kindOf="original">pejaħ</PHON>
-                <FORM kindOf="standard">p-eyah</FORM>
-                <PHON kindOf="standard">pejaħ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使動來自</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">使動來自</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使動-完成貌-來自=你.主格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-PFV-來自=2SG.NOM</TRANSL>
+            <M id="11_S_45_W0M0">
+                <FORM kindOf="original">p</FORM>
+                <PHON kindOf="original">p</PHON>
+                <FORM kindOf="standard">p</FORM>
+                <PHON kindOf="standard">p</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使動</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
             </M>
             <M id="11_S_45_W0M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="11_S_45_W0M2">
+                <FORM kindOf="original">eyah</FORM>
+                <PHON kindOf="original">ejaħ</PHON>
+                <FORM kindOf="standard">eyah</FORM>
+                <PHON kindOf="standard">ejaħ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">來自</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">來自</TRANSL>
+            </M>
+            <M id="11_S_45_W0M3">
                 <FORM kindOf="original">=su</FORM>
                 <PHON kindOf="original">su</PHON>
                 <FORM kindOf="standard">=su</FORM>
@@ -29905,31 +29965,37 @@
         <AUDIO file="Seediq_11-14-3.mp3" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Seediq_11-14-3.mp3" />
         <TRANSL xml:lang="zho" notes="你去台北做什麼（事）？">你去台北做什麼 ？</TRANSL>
         <W id="11_S_58_W0">
-            <FORM kindOf="original">m&lt;n&gt;osa=su</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;osa '主事焦點&lt;完成貌&gt;去'; re-parsed as m-n-osa - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-osa=su</FORM>
             <PHON kindOf="original">mnosasu</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;osa=su</FORM>
+            <FORM kindOf="standard">m-n-osa=su</FORM>
             <PHON kindOf="standard">mnosasu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;去=你.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;去=2SG.NOM</TRANSL>
-            <M id="11_S_58_W0M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="11_S_58_W0M0_1">
-                <FORM kindOf="original">m-osa</FORM>
-                <PHON kindOf="original">mosa</PHON>
-                <FORM kindOf="standard">m-osa</FORM>
-                <PHON kindOf="standard">mosa</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點去</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點去</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-去=你.主格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-去=2SG.NOM</TRANSL>
+            <M id="11_S_58_W0M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
             <M id="11_S_58_W0M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="11_S_58_W0M2">
+                <FORM kindOf="original">osa</FORM>
+                <PHON kindOf="original">osa</PHON>
+                <FORM kindOf="standard">osa</FORM>
+                <PHON kindOf="standard">osa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">去</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">去</TRANSL>
+            </M>
+            <M id="11_S_58_W0M3">
                 <FORM kindOf="original">=su</FORM>
                 <PHON kindOf="original">su</PHON>
                 <FORM kindOf="standard">=su</FORM>
@@ -31129,29 +31195,35 @@
         <AUDIO file="Seediq_12-3-1.mp3" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Seediq_12-3-1.mp3" />
         <TRANSL xml:lang="zho">他昨天去狗獵了。</TRANSL>
         <W id="12_S_5_W0">
-            <FORM kindOf="original">m&lt;n&gt;osa</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;osa '主事焦點&lt;完成貌&gt;去'; re-parsed as m-n-osa - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-osa</FORM>
             <PHON kindOf="original">mnosa</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;osa</FORM>
+            <FORM kindOf="standard">m-n-osa</FORM>
             <PHON kindOf="standard">mnosa</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;去</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;去</TRANSL>
-            <M id="12_S_5_W0M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-去</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-去</TRANSL>
+            <M id="12_S_5_W0M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="12_S_5_W0M0_1">
-                <FORM kindOf="original">m-osa</FORM>
-                <PHON kindOf="original">mosa</PHON>
-                <FORM kindOf="standard">m-osa</FORM>
-                <PHON kindOf="standard">mosa</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點去</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點去</TRANSL>
+            <M id="12_S_5_W0M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="12_S_5_W0M2">
+                <FORM kindOf="original">osa</FORM>
+                <PHON kindOf="original">osa</PHON>
+                <FORM kindOf="standard">osa</FORM>
+                <PHON kindOf="standard">osa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">去</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">去</TRANSL>
             </M>
         </W>
         <W id="12_S_5_W1">
@@ -31951,31 +32023,37 @@
         <AUDIO file="Seediq_12-8-1.mp3" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Seediq_12-8-1.mp3" />
         <TRANSL xml:lang="zho">我已經擦這桌子擦了三次。</TRANSL>
         <W id="12_S_14_W0">
-            <FORM kindOf="original">m&lt;n&gt;teru=mu</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;teru '主事焦點&lt;完成貌&gt;三'; re-parsed as m-n-teru - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-teru=mu</FORM>
             <PHON kindOf="original">mnteɾumu</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;teru=mu</FORM>
+            <FORM kindOf="standard">m-n-teru=mu</FORM>
             <PHON kindOf="standard">mnteɾumu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;三=我.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;三=1SG.GEN</TRANSL>
-            <M id="12_S_14_W0M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="12_S_14_W0M0_1">
-                <FORM kindOf="original">m-teru</FORM>
-                <PHON kindOf="original">mteɾu</PHON>
-                <FORM kindOf="standard">m-teru</FORM>
-                <PHON kindOf="standard">mteɾu</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點三</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點三</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-三=我.屬格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-三=1SG.GEN</TRANSL>
+            <M id="12_S_14_W0M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
             <M id="12_S_14_W0M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="12_S_14_W0M2">
+                <FORM kindOf="original">teru</FORM>
+                <PHON kindOf="original">teɾu</PHON>
+                <FORM kindOf="standard">teru</FORM>
+                <PHON kindOf="standard">teɾu</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">三</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">三</TRANSL>
+            </M>
+            <M id="12_S_14_W0M3">
                 <FORM kindOf="original">=mu</FORM>
                 <PHON kindOf="original">mu</PHON>
                 <FORM kindOf="standard">=mu</FORM>
@@ -34777,29 +34855,35 @@
             </M>
         </W>
         <W id="13_S_18_W2">
-            <FORM kindOf="original">m&lt;n&gt;osa</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;osa '主事焦點&lt;完成貌&gt;去'; re-parsed as m-n-osa - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-osa</FORM>
             <PHON kindOf="original">mnosa</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;osa</FORM>
+            <FORM kindOf="standard">m-n-osa</FORM>
             <PHON kindOf="standard">mnosa</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;去</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;去</TRANSL>
-            <M id="13_S_18_W2M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-去</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-去</TRANSL>
+            <M id="13_S_18_W2M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="13_S_18_W2M0_1">
-                <FORM kindOf="original">m-osa</FORM>
-                <PHON kindOf="original">mosa</PHON>
-                <FORM kindOf="standard">m-osa</FORM>
-                <PHON kindOf="standard">mosa</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點去</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點去</TRANSL>
+            <M id="13_S_18_W2M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="13_S_18_W2M2">
+                <FORM kindOf="original">osa</FORM>
+                <PHON kindOf="original">osa</PHON>
+                <FORM kindOf="standard">osa</FORM>
+                <PHON kindOf="standard">osa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">去</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">去</TRANSL>
             </M>
         </W>
         <W id="13_S_18_W3">
@@ -34931,31 +35015,37 @@
             </M>
         </W>
         <W id="13_S_19_W2">
-            <FORM kindOf="original">m&lt;n&gt;eyah=su</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;eyah '主事焦點&lt;完成貌&gt;來'; re-parsed as m-n-eyah - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-eyah=su</FORM>
             <PHON kindOf="original">mnejaħsu</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;eyah=su</FORM>
+            <FORM kindOf="standard">m-n-eyah=su</FORM>
             <PHON kindOf="standard">mnejaħsu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;來=你.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;來=2SG.NOM</TRANSL>
-            <M id="13_S_19_W2M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="13_S_19_W2M0_1">
-                <FORM kindOf="original">m-eyah</FORM>
-                <PHON kindOf="original">mejaħ</PHON>
-                <FORM kindOf="standard">m-eyah</FORM>
-                <PHON kindOf="standard">mejaħ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點來</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點來</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-來=你.主格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-來=2SG.NOM</TRANSL>
+            <M id="13_S_19_W2M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
             <M id="13_S_19_W2M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="13_S_19_W2M2">
+                <FORM kindOf="original">eyah</FORM>
+                <PHON kindOf="original">ejaħ</PHON>
+                <FORM kindOf="standard">eyah</FORM>
+                <PHON kindOf="standard">ejaħ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">來</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">來</TRANSL>
+            </M>
+            <M id="13_S_19_W2M3">
                 <FORM kindOf="original">=su</FORM>
                 <PHON kindOf="original">su</PHON>
                 <FORM kindOf="standard">=su</FORM>
@@ -38110,31 +38200,37 @@
             </M>
         </W>
         <W id="13_S_37_W3">
-            <FORM kindOf="original">p&lt;n&gt;heyu-an</FORM>
+            <FORM kindOf="original" notes="source wrote p&lt;n&gt;heyu '使動&lt;完成貌&gt;站立'; re-parsed as p-n-heyu - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">p-n-heyu-an</FORM>
             <PHON kindOf="original">pnħejuan</PHON>
-            <FORM kindOf="standard">p&lt;n&gt;heyu-an</FORM>
+            <FORM kindOf="standard">p-n-heyu-an</FORM>
             <PHON kindOf="standard">pnħejuan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使動&lt;完成貌&gt;站立-處所焦點</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;PFV&gt;站立-LV</TRANSL>
-            <M id="13_S_37_W3M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="13_S_37_W3M0_1">
-                <FORM kindOf="original">p-heyu</FORM>
-                <PHON kindOf="original">pħeju</PHON>
-                <FORM kindOf="standard">p-heyu</FORM>
-                <PHON kindOf="standard">pħeju</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使動站立</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">使動站立</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使動-完成貌-站立-處所焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-PFV-站立-LV</TRANSL>
+            <M id="13_S_37_W3M0">
+                <FORM kindOf="original">p</FORM>
+                <PHON kindOf="original">p</PHON>
+                <FORM kindOf="standard">p</FORM>
+                <PHON kindOf="standard">p</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使動</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
             </M>
             <M id="13_S_37_W3M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="13_S_37_W3M2">
+                <FORM kindOf="original">heyu</FORM>
+                <PHON kindOf="original">ħeju</PHON>
+                <FORM kindOf="standard">heyu</FORM>
+                <PHON kindOf="standard">ħeju</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">站立</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">站立</TRANSL>
+            </M>
+            <M id="13_S_37_W3M3">
                 <FORM kindOf="original">an</FORM>
                 <PHON kindOf="original">an</PHON>
                 <FORM kindOf="standard">an</FORM>
@@ -39578,31 +39674,37 @@
             </M>
         </W>
         <W id="14_S_3_W4">
-            <FORM kindOf="original">p&lt;n&gt;heyu-an</FORM>
+            <FORM kindOf="original" notes="source wrote p&lt;n&gt;heyu '使動&lt;完成貌&gt;站立'; re-parsed as p-n-heyu - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">p-n-heyu-an</FORM>
             <PHON kindOf="original">pnħejuan</PHON>
-            <FORM kindOf="standard">p&lt;n&gt;heyu-an</FORM>
+            <FORM kindOf="standard">p-n-heyu-an</FORM>
             <PHON kindOf="standard">pnħejuan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使動&lt;完成貌&gt;站立-處所焦點</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;PFV&gt;站立-LV</TRANSL>
-            <M id="14_S_3_W4M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="14_S_3_W4M0_1">
-                <FORM kindOf="original">p-heyu</FORM>
-                <PHON kindOf="original">pħeju</PHON>
-                <FORM kindOf="standard">p-heyu</FORM>
-                <PHON kindOf="standard">pħeju</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使動站立</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">使動站立</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使動-完成貌-站立-處所焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-PFV-站立-LV</TRANSL>
+            <M id="14_S_3_W4M0">
+                <FORM kindOf="original">p</FORM>
+                <PHON kindOf="original">p</PHON>
+                <FORM kindOf="standard">p</FORM>
+                <PHON kindOf="standard">p</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使動</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
             </M>
             <M id="14_S_3_W4M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="14_S_3_W4M2">
+                <FORM kindOf="original">heyu</FORM>
+                <PHON kindOf="original">ħeju</PHON>
+                <FORM kindOf="standard">heyu</FORM>
+                <PHON kindOf="standard">ħeju</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">站立</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">站立</TRANSL>
+            </M>
+            <M id="14_S_3_W4M3">
                 <FORM kindOf="original">an</FORM>
                 <PHON kindOf="original">an</PHON>
                 <FORM kindOf="standard">an</FORM>
@@ -39700,31 +39802,37 @@
             </M>
         </W>
         <W id="14_S_4_W3">
-            <FORM kindOf="original">p&lt;n&gt;heyu-an=na</FORM>
+            <FORM kindOf="original" notes="source wrote p&lt;n&gt;heyu '使動&lt;完成貌&gt;站立'; re-parsed as p-n-heyu - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">p-n-heyu-an=na</FORM>
             <PHON kindOf="original">pnħejuanna</PHON>
-            <FORM kindOf="standard">p&lt;n&gt;heyu-an=na</FORM>
+            <FORM kindOf="standard">p-n-heyu-an=na</FORM>
             <PHON kindOf="standard">pnħejuanna</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使動&lt;完成貌&gt;站立-處所焦點=他.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;PFV&gt;站立-LV=3SG.GEN</TRANSL>
-            <M id="14_S_4_W3M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="14_S_4_W3M0_1">
-                <FORM kindOf="original">p-heyu</FORM>
-                <PHON kindOf="original">pħeju</PHON>
-                <FORM kindOf="standard">p-heyu</FORM>
-                <PHON kindOf="standard">pħeju</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使動站立</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">使動站立</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使動-完成貌-站立-處所焦點=他.屬格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-PFV-站立-LV=3SG.GEN</TRANSL>
+            <M id="14_S_4_W3M0">
+                <FORM kindOf="original">p</FORM>
+                <PHON kindOf="original">p</PHON>
+                <FORM kindOf="standard">p</FORM>
+                <PHON kindOf="standard">p</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使動</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
             </M>
             <M id="14_S_4_W3M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="14_S_4_W3M2">
+                <FORM kindOf="original">heyu</FORM>
+                <PHON kindOf="original">ħeju</PHON>
+                <FORM kindOf="standard">heyu</FORM>
+                <PHON kindOf="standard">ħeju</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">站立</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">站立</TRANSL>
+            </M>
+            <M id="14_S_4_W3M3">
                 <FORM kindOf="original">an</FORM>
                 <PHON kindOf="original">an</PHON>
                 <FORM kindOf="standard">an</FORM>
@@ -39732,7 +39840,7 @@
                 <TRANSL xml:lang="zho" kindOf="original">處所焦點</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
             </M>
-            <M id="14_S_4_W3M2">
+            <M id="14_S_4_W3M4">
                 <FORM kindOf="original">=na</FORM>
                 <PHON kindOf="original">na</PHON>
                 <FORM kindOf="standard">=na</FORM>
@@ -41830,29 +41938,35 @@
             </M>
         </W>
         <W id="14_S_15_W6">
-            <FORM kindOf="original">k&lt;n&gt;kana</FORM>
+            <FORM kindOf="original" notes="source wrote k&lt;n&gt;kana '重疊&lt;完成貌&gt;全部'; re-parsed as k-n-kana - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">k-n-kana</FORM>
             <PHON kindOf="original">knkana</PHON>
-            <FORM kindOf="standard">k&lt;n&gt;kana</FORM>
+            <FORM kindOf="standard">k-n-kana</FORM>
             <PHON kindOf="standard">knkana</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">重疊&lt;完成貌&gt;全部</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊&lt;PFV&gt;全部</TRANSL>
-            <M id="14_S_15_W6M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">重疊-完成貌-全部</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊-PFV-全部</TRANSL>
+            <M id="14_S_15_W6M0">
+                <FORM kindOf="original">k</FORM>
+                <PHON kindOf="original">k</PHON>
+                <FORM kindOf="standard">k</FORM>
+                <PHON kindOf="standard">k</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
             </M>
-            <M id="14_S_15_W6M0_1">
-                <FORM kindOf="original">k-kana</FORM>
-                <PHON kindOf="original">kkana</PHON>
-                <FORM kindOf="standard">k-kana</FORM>
-                <PHON kindOf="standard">kkana</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">重疊全部</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊全部</TRANSL>
+            <M id="14_S_15_W6M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="14_S_15_W6M2">
+                <FORM kindOf="original">kana</FORM>
+                <PHON kindOf="original">kana</PHON>
+                <FORM kindOf="standard">kana</FORM>
+                <PHON kindOf="standard">kana</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">全部</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">全部</TRANSL>
             </M>
         </W>
         <W id="14_S_15_W7">
@@ -51638,29 +51752,35 @@
         <AUDIO file="Seediq_A3-1-1.mp3" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Seediq_A3-1-1.mp3" />
         <TRANSL xml:lang="zho">據說很久很久以前大地曾發生大洪水，</TRANSL>
         <W id="ap1_S_1_W0">
-            <FORM kindOf="original">s&lt;n&gt;rnecux</FORM>
+            <FORM kindOf="original" notes="source wrote s&lt;n&gt;rnecux '參考焦點&lt;完成貌&gt;水災'; re-parsed as s-n-rnecux - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">s-n-rnecux</FORM>
             <PHON kindOf="original">snɾneʦux</PHON>
-            <FORM kindOf="standard">s&lt;n&gt;rnecux</FORM>
+            <FORM kindOf="standard">s-n-rnecux</FORM>
             <PHON kindOf="standard">snɾneʦux</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">參考焦點&lt;完成貌&gt;水災</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">參考焦點&lt;PFV&gt;水災</TRANSL>
-            <M id="ap1_S_1_W0M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">參考焦點-完成貌-水災</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">參考焦點-PFV-水災</TRANSL>
+            <M id="ap1_S_1_W0M0">
+                <FORM kindOf="original">s</FORM>
+                <PHON kindOf="original">s</PHON>
+                <FORM kindOf="standard">s</FORM>
+                <PHON kindOf="standard">s</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">參考焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">參考焦點</TRANSL>
             </M>
-            <M id="ap1_S_1_W0M0_1">
-                <FORM kindOf="original">s-rnecux</FORM>
-                <PHON kindOf="original">sɾneʦux</PHON>
-                <FORM kindOf="standard">s-rnecux</FORM>
-                <PHON kindOf="standard">sɾneʦux</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">參考焦點水災</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">參考焦點水災</TRANSL>
+            <M id="ap1_S_1_W0M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap1_S_1_W0M2">
+                <FORM kindOf="original">rnecux</FORM>
+                <PHON kindOf="original">ɾneʦux</PHON>
+                <FORM kindOf="standard">rnecux</FORM>
+                <PHON kindOf="standard">ɾneʦux</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">水災</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">水災</TRANSL>
             </M>
         </W>
         <W id="ap1_S_1_W1">
@@ -52838,29 +52958,35 @@
             </M>
         </W>
         <W id="ap1_S_8_W2">
-            <FORM kindOf="original">k&lt;n&gt;kana</FORM>
+            <FORM kindOf="original" notes="source wrote k&lt;n&gt;kana '重疊&lt;完成貌&gt;全部'; re-parsed as k-n-kana - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">k-n-kana</FORM>
             <PHON kindOf="original">knkana</PHON>
-            <FORM kindOf="standard">k&lt;n&gt;kana</FORM>
+            <FORM kindOf="standard">k-n-kana</FORM>
             <PHON kindOf="standard">knkana</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">重疊&lt;完成貌&gt;全部</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊&lt;PFV&gt;全部</TRANSL>
-            <M id="ap1_S_8_W2M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">重疊-完成貌-全部</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊-PFV-全部</TRANSL>
+            <M id="ap1_S_8_W2M0">
+                <FORM kindOf="original">k</FORM>
+                <PHON kindOf="original">k</PHON>
+                <FORM kindOf="standard">k</FORM>
+                <PHON kindOf="standard">k</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
             </M>
-            <M id="ap1_S_8_W2M0_1">
-                <FORM kindOf="original">k-kana</FORM>
-                <PHON kindOf="original">kkana</PHON>
-                <FORM kindOf="standard">k-kana</FORM>
-                <PHON kindOf="standard">kkana</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">重疊全部</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊全部</TRANSL>
+            <M id="ap1_S_8_W2M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap1_S_8_W2M2">
+                <FORM kindOf="original">kana</FORM>
+                <PHON kindOf="original">kana</PHON>
+                <FORM kindOf="standard">kana</FORM>
+                <PHON kindOf="standard">kana</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">全部</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">全部</TRANSL>
             </M>
         </W>
         <W id="ap1_S_8_W3">
@@ -55957,29 +56083,35 @@
             </M>
         </W>
         <W id="ap1_S_28_W2">
-            <FORM kindOf="original">t&lt;n&gt;tikuh</FORM>
+            <FORM kindOf="original" notes="source wrote t&lt;n&gt;tikuh '重疊&lt;完成貌&gt;一點'; re-parsed as t-n-tikuh - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">t-n-tikuh</FORM>
             <PHON kindOf="original">tntikuħ</PHON>
-            <FORM kindOf="standard">t&lt;n&gt;tikuh</FORM>
+            <FORM kindOf="standard">t-n-tikuh</FORM>
             <PHON kindOf="standard">tntikuħ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">重疊&lt;完成貌&gt;一點</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊&lt;PFV&gt;一點</TRANSL>
-            <M id="ap1_S_28_W2M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">重疊-完成貌-一點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊-PFV-一點</TRANSL>
+            <M id="ap1_S_28_W2M0">
+                <FORM kindOf="original">t</FORM>
+                <PHON kindOf="original">t</PHON>
+                <FORM kindOf="standard">t</FORM>
+                <PHON kindOf="standard">t</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
             </M>
-            <M id="ap1_S_28_W2M0_1">
-                <FORM kindOf="original">t-tikuh</FORM>
-                <PHON kindOf="original">ttikuħ</PHON>
-                <FORM kindOf="standard">t-tikuh</FORM>
-                <PHON kindOf="standard">ttikuħ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">重疊一點</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊一點</TRANSL>
+            <M id="ap1_S_28_W2M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap1_S_28_W2M2">
+                <FORM kindOf="original">tikuh</FORM>
+                <PHON kindOf="original">tikuħ</PHON>
+                <FORM kindOf="standard">tikuh</FORM>
+                <PHON kindOf="standard">tikuħ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">一點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">一點</TRANSL>
             </M>
         </W>
         <W id="ap1_S_28_W3">
@@ -56417,29 +56549,35 @@
             </M>
         </W>
         <W id="ap1_S_29_W8">
-            <FORM kindOf="original">m&lt;n&gt;eniq</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;eniq '主事焦點&lt;完成貌&gt;在'; re-parsed as m-n-eniq - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-eniq</FORM>
             <PHON kindOf="original">mneniq</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;eniq</FORM>
+            <FORM kindOf="standard">m-n-eniq</FORM>
             <PHON kindOf="standard">mneniq</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;在</TRANSL>
-            <M id="ap1_S_29_W8M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-在</TRANSL>
+            <M id="ap1_S_29_W8M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap1_S_29_W8M0_1">
-                <FORM kindOf="original">m-eniq</FORM>
-                <PHON kindOf="original">meniq</PHON>
-                <FORM kindOf="standard">m-eniq</FORM>
-                <PHON kindOf="standard">meniq</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點在</TRANSL>
+            <M id="ap1_S_29_W8M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap1_S_29_W8M2">
+                <FORM kindOf="original">eniq</FORM>
+                <PHON kindOf="original">eniq</PHON>
+                <FORM kindOf="standard">eniq</FORM>
+                <PHON kindOf="standard">eniq</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">在</TRANSL>
             </M>
         </W>
         <W id="ap1_S_29_W9">
@@ -56515,31 +56653,37 @@
             </M>
         </W>
         <W id="ap1_S_30_W2">
-            <FORM kindOf="original">p&lt;n&gt;rengo-an=daha</FORM>
+            <FORM kindOf="original" notes="source wrote p&lt;n&gt;rengo '使動&lt;完成貌&gt;講'; re-parsed as p-n-rengo - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">p-n-rengo-an=daha</FORM>
             <PHON kindOf="original">pnɾeŋoandaħa</PHON>
-            <FORM kindOf="standard">p&lt;n&gt;rengo-an=daha</FORM>
+            <FORM kindOf="standard">p-n-rengo-an=daha</FORM>
             <PHON kindOf="standard">pnɾeŋoandaħa</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使動&lt;完成貌&gt;講-處所焦點=他們.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;PFV&gt;講-LV=3PL.GEN</TRANSL>
-            <M id="ap1_S_30_W2M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="ap1_S_30_W2M0_1">
-                <FORM kindOf="original">p-rengo</FORM>
-                <PHON kindOf="original">pɾeŋo</PHON>
-                <FORM kindOf="standard">p-rengo</FORM>
-                <PHON kindOf="standard">pɾeŋo</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使動講</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">使動講</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使動-完成貌-講-處所焦點=他們.屬格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-PFV-講-LV=3PL.GEN</TRANSL>
+            <M id="ap1_S_30_W2M0">
+                <FORM kindOf="original">p</FORM>
+                <PHON kindOf="original">p</PHON>
+                <FORM kindOf="standard">p</FORM>
+                <PHON kindOf="standard">p</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使動</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
             </M>
             <M id="ap1_S_30_W2M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap1_S_30_W2M2">
+                <FORM kindOf="original">rengo</FORM>
+                <PHON kindOf="original">ɾeŋo</PHON>
+                <FORM kindOf="standard">rengo</FORM>
+                <PHON kindOf="standard">ɾeŋo</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">講</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">講</TRANSL>
+            </M>
+            <M id="ap1_S_30_W2M3">
                 <FORM kindOf="original">an</FORM>
                 <PHON kindOf="original">an</PHON>
                 <FORM kindOf="standard">an</FORM>
@@ -56547,7 +56691,7 @@
                 <TRANSL xml:lang="zho" kindOf="original">處所焦點</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
             </M>
-            <M id="ap1_S_30_W2M2">
+            <M id="ap1_S_30_W2M4">
                 <FORM kindOf="original">=daha</FORM>
                 <PHON kindOf="original">daħa</PHON>
                 <FORM kindOf="standard">=daha</FORM>
@@ -56653,29 +56797,35 @@
             </M>
         </W>
         <W id="ap1_S_31_W4">
-            <FORM kindOf="original">m&lt;n&gt;eniq</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;eniq '主事焦點&lt;完成貌&gt;在'; re-parsed as m-n-eniq - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-eniq</FORM>
             <PHON kindOf="original">mneniq</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;eniq</FORM>
+            <FORM kindOf="standard">m-n-eniq</FORM>
             <PHON kindOf="standard">mneniq</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;在</TRANSL>
-            <M id="ap1_S_31_W4M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-在</TRANSL>
+            <M id="ap1_S_31_W4M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap1_S_31_W4M0_1">
-                <FORM kindOf="original">m-eniq</FORM>
-                <PHON kindOf="original">meniq</PHON>
-                <FORM kindOf="standard">m-eniq</FORM>
-                <PHON kindOf="standard">meniq</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點在</TRANSL>
+            <M id="ap1_S_31_W4M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap1_S_31_W4M2">
+                <FORM kindOf="original">eniq</FORM>
+                <PHON kindOf="original">eniq</PHON>
+                <FORM kindOf="standard">eniq</FORM>
+                <PHON kindOf="standard">eniq</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">在</TRANSL>
             </M>
         </W>
         <W id="ap1_S_31_W5">
@@ -58331,29 +58481,35 @@
             </M>
         </W>
         <W id="ap1_S_39_W7">
-            <FORM kindOf="original">m&lt;n&gt;eniq</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;eniq '主事焦點&lt;完成貌&gt;在'; re-parsed as m-n-eniq - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-eniq</FORM>
             <PHON kindOf="original">mneniq</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;eniq</FORM>
+            <FORM kindOf="standard">m-n-eniq</FORM>
             <PHON kindOf="standard">mneniq</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;在</TRANSL>
-            <M id="ap1_S_39_W7M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-在</TRANSL>
+            <M id="ap1_S_39_W7M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap1_S_39_W7M0_1">
-                <FORM kindOf="original">m-eniq</FORM>
-                <PHON kindOf="original">meniq</PHON>
-                <FORM kindOf="standard">m-eniq</FORM>
-                <PHON kindOf="standard">meniq</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點在</TRANSL>
+            <M id="ap1_S_39_W7M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap1_S_39_W7M2">
+                <FORM kindOf="original">eniq</FORM>
+                <PHON kindOf="original">eniq</PHON>
+                <FORM kindOf="standard">eniq</FORM>
+                <PHON kindOf="standard">eniq</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">在</TRANSL>
             </M>
         </W>
         <W id="ap1_S_39_W8">
@@ -61013,29 +61169,35 @@
             </M>
         </W>
         <W id="ap2_S_1_W3">
-            <FORM kindOf="original">n&lt;n&gt;daha</FORM>
+            <FORM kindOf="original" notes="source wrote n&lt;n&gt;daha '重疊&lt;完成貌&gt;二'; re-parsed as n-n-daha - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">n-n-daha</FORM>
             <PHON kindOf="original">nndaħa</PHON>
-            <FORM kindOf="standard">n&lt;n&gt;daha</FORM>
+            <FORM kindOf="standard">n-n-daha</FORM>
             <PHON kindOf="standard">nndaħa</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">重疊&lt;完成貌&gt;二</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊&lt;PFV&gt;二</TRANSL>
-            <M id="ap2_S_1_W3M0_0">
-                <FORM kindOf="original">-n-</FORM>
+            <TRANSL xml:lang="zho" kindOf="original">重疊-完成貌-二</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊-PFV-二</TRANSL>
+            <M id="ap2_S_1_W3M0">
+                <FORM kindOf="original">n</FORM>
                 <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
+                <FORM kindOf="standard">n</FORM>
                 <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
             </M>
-            <M id="ap2_S_1_W3M0_1">
-                <FORM kindOf="original">n-daha</FORM>
-                <PHON kindOf="original">ndaħa</PHON>
-                <FORM kindOf="standard">n-daha</FORM>
-                <PHON kindOf="standard">ndaħa</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">重疊二</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊二</TRANSL>
+            <M id="ap2_S_1_W3M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_1_W3M2">
+                <FORM kindOf="original">daha</FORM>
+                <PHON kindOf="original">daħa</PHON>
+                <FORM kindOf="standard">daha</FORM>
+                <PHON kindOf="standard">daħa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">二</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">二</TRANSL>
             </M>
         </W>
         <W id="ap2_S_1_W4">
@@ -61215,29 +61377,35 @@
             </M>
         </W>
         <W id="ap2_S_2_W4">
-            <FORM kindOf="original">m&lt;n&gt;kala</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;kala '主事焦點&lt;完成貌&gt;爬(山)'; re-parsed as m-n-kala - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-kala</FORM>
             <PHON kindOf="original">mnkala</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;kala</FORM>
+            <FORM kindOf="standard">m-n-kala</FORM>
             <PHON kindOf="standard">mnkala</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;爬(山)</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點&lt;完成貌&gt;爬(山)</TRANSL>
-            <M id="ap2_S_2_W4M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-爬(山)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">主事焦點-完成貌-爬(山)</TRANSL>
+            <M id="ap2_S_2_W4M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap2_S_2_W4M0_1">
-                <FORM kindOf="original">m-kala</FORM>
-                <PHON kindOf="original">mkala</PHON>
-                <FORM kindOf="standard">m-kala</FORM>
-                <PHON kindOf="standard">mkala</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點爬(山)</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點爬(山)</TRANSL>
+            <M id="ap2_S_2_W4M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_2_W4M2">
+                <FORM kindOf="original">kala</FORM>
+                <PHON kindOf="original">kala</PHON>
+                <FORM kindOf="standard">kala</FORM>
+                <PHON kindOf="standard">kala</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">爬(山)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">爬(山)</TRANSL>
             </M>
         </W>
         <W id="ap2_S_2_W5">
@@ -62017,29 +62185,35 @@
             </M>
         </W>
         <W id="ap2_S_6_W7">
-            <FORM kindOf="original">k&lt;n&gt;baka</FORM>
+            <FORM kindOf="original" notes="source wrote k&lt;n&gt;baka '靜態&lt;完成貌&gt;足夠'; re-parsed as k-n-baka - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">k-n-baka</FORM>
             <PHON kindOf="original">knbaka</PHON>
-            <FORM kindOf="standard">k&lt;n&gt;baka</FORM>
+            <FORM kindOf="standard">k-n-baka</FORM>
             <PHON kindOf="standard">knbaka</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">靜態&lt;完成貌&gt;足夠</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">STAT&lt;PFV&gt;足夠</TRANSL>
-            <M id="ap2_S_6_W7M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">靜態-完成貌-足夠</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">STAT-PFV-足夠</TRANSL>
+            <M id="ap2_S_6_W7M0">
+                <FORM kindOf="original">k</FORM>
+                <PHON kindOf="original">k</PHON>
+                <FORM kindOf="standard">k</FORM>
+                <PHON kindOf="standard">k</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">靜態</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">STAT</TRANSL>
             </M>
-            <M id="ap2_S_6_W7M0_1">
-                <FORM kindOf="original">k-baka</FORM>
-                <PHON kindOf="original">kbaka</PHON>
-                <FORM kindOf="standard">k-baka</FORM>
-                <PHON kindOf="standard">kbaka</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">靜態足夠</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">靜態足夠</TRANSL>
+            <M id="ap2_S_6_W7M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_6_W7M2">
+                <FORM kindOf="original">baka</FORM>
+                <PHON kindOf="original">baka</PHON>
+                <FORM kindOf="standard">baka</FORM>
+                <PHON kindOf="standard">baka</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">足夠</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">足夠</TRANSL>
             </M>
         </W>
         <W id="ap2_S_6_W8">
@@ -62895,31 +63069,37 @@
             </M>
         </W>
         <W id="ap2_S_11_W2">
-            <FORM kindOf="original">p&lt;n&gt;rengo-an=daha</FORM>
+            <FORM kindOf="original" notes="source wrote p&lt;n&gt;rengo '使動&lt;完成貌&gt;講'; re-parsed as p-n-rengo - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">p-n-rengo-an=daha</FORM>
             <PHON kindOf="original">pnɾeŋoandaħa</PHON>
-            <FORM kindOf="standard">p&lt;n&gt;rengo-an=daha</FORM>
+            <FORM kindOf="standard">p-n-rengo-an=daha</FORM>
             <PHON kindOf="standard">pnɾeŋoandaħa</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使動&lt;完成貌&gt;講-處所焦點=他們.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;PFV&gt;講-LV=3PL.GEN</TRANSL>
-            <M id="ap2_S_11_W2M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
-            </M>
-            <M id="ap2_S_11_W2M0_1">
-                <FORM kindOf="original">p-rengo</FORM>
-                <PHON kindOf="original">pɾeŋo</PHON>
-                <FORM kindOf="standard">p-rengo</FORM>
-                <PHON kindOf="standard">pɾeŋo</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使動講</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">使動講</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使動-完成貌-講-處所焦點=他們.屬格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-PFV-講-LV=3PL.GEN</TRANSL>
+            <M id="ap2_S_11_W2M0">
+                <FORM kindOf="original">p</FORM>
+                <PHON kindOf="original">p</PHON>
+                <FORM kindOf="standard">p</FORM>
+                <PHON kindOf="standard">p</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使動</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
             </M>
             <M id="ap2_S_11_W2M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_11_W2M2">
+                <FORM kindOf="original">rengo</FORM>
+                <PHON kindOf="original">ɾeŋo</PHON>
+                <FORM kindOf="standard">rengo</FORM>
+                <PHON kindOf="standard">ɾeŋo</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">講</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">講</TRANSL>
+            </M>
+            <M id="ap2_S_11_W2M3">
                 <FORM kindOf="original">an</FORM>
                 <PHON kindOf="original">an</PHON>
                 <FORM kindOf="standard">an</FORM>
@@ -62927,7 +63107,7 @@
                 <TRANSL xml:lang="zho" kindOf="original">處所焦點</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
             </M>
-            <M id="ap2_S_11_W2M2">
+            <M id="ap2_S_11_W2M4">
                 <FORM kindOf="original">=daha</FORM>
                 <PHON kindOf="original">daħa</PHON>
                 <FORM kindOf="standard">=daha</FORM>
@@ -64709,29 +64889,35 @@
             </M>
         </W>
         <W id="ap2_S_21_W4">
-            <FORM kindOf="original">m&lt;n&gt;nanang</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;nanang '主事焦點&lt;完成貌&gt;強健'; re-parsed as m-n-nanang - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-nanang</FORM>
             <PHON kindOf="original">mnnanaŋ</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;nanang</FORM>
+            <FORM kindOf="standard">m-n-nanang</FORM>
             <PHON kindOf="standard">mnnanaŋ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;強健</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;強健</TRANSL>
-            <M id="ap2_S_21_W4M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-強健</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-強健</TRANSL>
+            <M id="ap2_S_21_W4M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap2_S_21_W4M0_1">
-                <FORM kindOf="original">m-nanang</FORM>
-                <PHON kindOf="original">mnanaŋ</PHON>
-                <FORM kindOf="standard">m-nanang</FORM>
-                <PHON kindOf="standard">mnanaŋ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點強健</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點強健</TRANSL>
+            <M id="ap2_S_21_W4M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_21_W4M2">
+                <FORM kindOf="original">nanang</FORM>
+                <PHON kindOf="original">nanaŋ</PHON>
+                <FORM kindOf="standard">nanang</FORM>
+                <PHON kindOf="standard">nanaŋ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">強健</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">強健</TRANSL>
             </M>
         </W>
         <W id="ap2_S_21_W5">
@@ -65031,29 +65217,35 @@
             </M>
         </W>
         <W id="ap2_S_22_W3">
-            <FORM kindOf="original">m&lt;n&gt;tena</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;tena '主事焦點&lt;完成貌&gt;一樣'; re-parsed as m-n-tena - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-tena</FORM>
             <PHON kindOf="original">mntena</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;tena</FORM>
+            <FORM kindOf="standard">m-n-tena</FORM>
             <PHON kindOf="standard">mntena</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;一樣</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;一樣</TRANSL>
-            <M id="ap2_S_22_W3M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-一樣</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-一樣</TRANSL>
+            <M id="ap2_S_22_W3M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap2_S_22_W3M0_1">
-                <FORM kindOf="original">m-tena</FORM>
-                <PHON kindOf="original">mtena</PHON>
-                <FORM kindOf="standard">m-tena</FORM>
-                <PHON kindOf="standard">mtena</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點一樣</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點一樣</TRANSL>
+            <M id="ap2_S_22_W3M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_22_W3M2">
+                <FORM kindOf="original">tena</FORM>
+                <PHON kindOf="original">tena</PHON>
+                <FORM kindOf="standard">tena</FORM>
+                <PHON kindOf="standard">tena</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">一樣</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">一樣</TRANSL>
             </M>
         </W>
         <W id="ap2_S_22_W4">
@@ -65249,29 +65441,35 @@
             </M>
         </W>
         <W id="ap2_S_23_W6">
-            <FORM kindOf="original">m&lt;n&gt;apa</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;apa '主事焦點&lt;完成貌&gt;揹'; re-parsed as m-n-apa - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-apa</FORM>
             <PHON kindOf="original">mnapa</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;apa</FORM>
+            <FORM kindOf="standard">m-n-apa</FORM>
             <PHON kindOf="standard">mnapa</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;揹</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;揹</TRANSL>
-            <M id="ap2_S_23_W6M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-揹</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-揹</TRANSL>
+            <M id="ap2_S_23_W6M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap2_S_23_W6M0_1">
-                <FORM kindOf="original">m-apa</FORM>
-                <PHON kindOf="original">mapa</PHON>
-                <FORM kindOf="standard">m-apa</FORM>
-                <PHON kindOf="standard">mapa</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點揹</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點揹</TRANSL>
+            <M id="ap2_S_23_W6M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_23_W6M2">
+                <FORM kindOf="original">apa</FORM>
+                <PHON kindOf="original">apa</PHON>
+                <FORM kindOf="standard">apa</FORM>
+                <PHON kindOf="standard">apa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">揹</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">揹</TRANSL>
             </M>
         </W>
         <W id="ap2_S_23_W7">
@@ -65961,29 +66159,35 @@
             </M>
         </W>
         <W id="ap2_S_27_W2">
-            <FORM kindOf="original">m&lt;n&gt;kala</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;kala '主事焦點&lt;完成貌&gt;爬(山)'; re-parsed as m-n-kala - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-kala</FORM>
             <PHON kindOf="original">mnkala</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;kala</FORM>
+            <FORM kindOf="standard">m-n-kala</FORM>
             <PHON kindOf="standard">mnkala</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;爬(山)</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點&lt;完成貌&gt;爬(山)</TRANSL>
-            <M id="ap2_S_27_W2M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-爬(山)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">主事焦點-完成貌-爬(山)</TRANSL>
+            <M id="ap2_S_27_W2M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap2_S_27_W2M0_1">
-                <FORM kindOf="original">m-kala</FORM>
-                <PHON kindOf="original">mkala</PHON>
-                <FORM kindOf="standard">m-kala</FORM>
-                <PHON kindOf="standard">mkala</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點爬(山)</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點爬(山)</TRANSL>
+            <M id="ap2_S_27_W2M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_27_W2M2">
+                <FORM kindOf="original">kala</FORM>
+                <PHON kindOf="original">kala</PHON>
+                <FORM kindOf="standard">kala</FORM>
+                <PHON kindOf="standard">kala</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">爬(山)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">爬(山)</TRANSL>
             </M>
         </W>
         <W id="ap2_S_27_W3">
@@ -66179,29 +66383,35 @@
             </M>
         </W>
         <W id="ap2_S_28_W3">
-            <FORM kindOf="original">m&lt;n&gt;kala</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;kala '主事焦點&lt;完成貌&gt;爬(山)'; re-parsed as m-n-kala - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-kala</FORM>
             <PHON kindOf="original">mnkala</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;kala</FORM>
+            <FORM kindOf="standard">m-n-kala</FORM>
             <PHON kindOf="standard">mnkala</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;爬(山)</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點&lt;完成貌&gt;爬(山)</TRANSL>
-            <M id="ap2_S_28_W3M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-爬(山)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">主事焦點-完成貌-爬(山)</TRANSL>
+            <M id="ap2_S_28_W3M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap2_S_28_W3M0_1">
-                <FORM kindOf="original">m-kala</FORM>
-                <PHON kindOf="original">mkala</PHON>
-                <FORM kindOf="standard">m-kala</FORM>
-                <PHON kindOf="standard">mkala</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點爬(山)</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點爬(山)</TRANSL>
+            <M id="ap2_S_28_W3M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_28_W3M2">
+                <FORM kindOf="original">kala</FORM>
+                <PHON kindOf="original">kala</PHON>
+                <FORM kindOf="standard">kala</FORM>
+                <PHON kindOf="standard">kala</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">爬(山)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">爬(山)</TRANSL>
             </M>
         </W>
         <W id="ap2_S_28_W4">
@@ -66985,29 +67195,35 @@
             </M>
         </W>
         <W id="ap2_S_33_W3">
-            <FORM kindOf="original">t&lt;n&gt;tikuh</FORM>
+            <FORM kindOf="original" notes="source wrote t&lt;n&gt;tikuh '重疊&lt;完成貌&gt;一點'; re-parsed as t-n-tikuh - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">t-n-tikuh</FORM>
             <PHON kindOf="original">tntikuħ</PHON>
-            <FORM kindOf="standard">t&lt;n&gt;tikuh</FORM>
+            <FORM kindOf="standard">t-n-tikuh</FORM>
             <PHON kindOf="standard">tntikuħ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">重疊&lt;完成貌&gt;一點</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊&lt;PFV&gt;一點</TRANSL>
-            <M id="ap2_S_33_W3M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">重疊-完成貌-一點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊-PFV-一點</TRANSL>
+            <M id="ap2_S_33_W3M0">
+                <FORM kindOf="original">t</FORM>
+                <PHON kindOf="original">t</PHON>
+                <FORM kindOf="standard">t</FORM>
+                <PHON kindOf="standard">t</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
             </M>
-            <M id="ap2_S_33_W3M0_1">
-                <FORM kindOf="original">t-tikuh</FORM>
-                <PHON kindOf="original">ttikuħ</PHON>
-                <FORM kindOf="standard">t-tikuh</FORM>
-                <PHON kindOf="standard">ttikuħ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">重疊一點</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊一點</TRANSL>
+            <M id="ap2_S_33_W3M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_33_W3M2">
+                <FORM kindOf="original">tikuh</FORM>
+                <PHON kindOf="original">tikuħ</PHON>
+                <FORM kindOf="standard">tikuh</FORM>
+                <PHON kindOf="standard">tikuħ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">一點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">一點</TRANSL>
             </M>
         </W>
         <W id="ap2_S_33_W4">
@@ -68289,29 +68505,35 @@
             </M>
         </W>
         <W id="ap2_S_41_W1">
-            <FORM kindOf="original">m&lt;n&gt;kuung</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;kuung '主事焦點&lt;完成貌&gt;暗'; re-parsed as m-n-kuung - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-kuung</FORM>
             <PHON kindOf="original">mnkuuŋ</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;kuung</FORM>
+            <FORM kindOf="standard">m-n-kuung</FORM>
             <PHON kindOf="standard">mnkuuŋ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;暗</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;暗</TRANSL>
-            <M id="ap2_S_41_W1M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-暗</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-暗</TRANSL>
+            <M id="ap2_S_41_W1M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap2_S_41_W1M0_1">
-                <FORM kindOf="original">m-kuung</FORM>
-                <PHON kindOf="original">mkuuŋ</PHON>
-                <FORM kindOf="standard">m-kuung</FORM>
-                <PHON kindOf="standard">mkuuŋ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點暗</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點暗</TRANSL>
+            <M id="ap2_S_41_W1M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_41_W1M2">
+                <FORM kindOf="original">kuung</FORM>
+                <PHON kindOf="original">kuuŋ</PHON>
+                <FORM kindOf="standard">kuung</FORM>
+                <PHON kindOf="standard">kuuŋ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">暗</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">暗</TRANSL>
             </M>
         </W>
         <W id="ap2_S_41_W2">
@@ -69735,29 +69957,35 @@
             </M>
         </W>
         <W id="ap2_S_47_W8">
-            <FORM kindOf="original">s&lt;n&gt;ciyuk</FORM>
+            <FORM kindOf="original" notes="source wrote s&lt;n&gt;ciyuk '參考焦點&lt;完成貌&gt;回應'; re-parsed as s-n-ciyuk - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">s-n-ciyuk</FORM>
             <PHON kindOf="original">snʦijuk</PHON>
-            <FORM kindOf="standard">s&lt;n&gt;ciyuk</FORM>
+            <FORM kindOf="standard">s-n-ciyuk</FORM>
             <PHON kindOf="standard">snʦijuk</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">參考焦點&lt;完成貌&gt;回應</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">參考焦點&lt;PFV&gt;回應</TRANSL>
-            <M id="ap2_S_47_W8M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">參考焦點-完成貌-回應</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">參考焦點-PFV-回應</TRANSL>
+            <M id="ap2_S_47_W8M0">
+                <FORM kindOf="original">s</FORM>
+                <PHON kindOf="original">s</PHON>
+                <FORM kindOf="standard">s</FORM>
+                <PHON kindOf="standard">s</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">參考焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">參考焦點</TRANSL>
             </M>
-            <M id="ap2_S_47_W8M0_1">
-                <FORM kindOf="original">s-ciyuk</FORM>
-                <PHON kindOf="original">sʦijuk</PHON>
-                <FORM kindOf="standard">s-ciyuk</FORM>
-                <PHON kindOf="standard">sʦijuk</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">參考焦點回應</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">參考焦點回應</TRANSL>
+            <M id="ap2_S_47_W8M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_47_W8M2">
+                <FORM kindOf="original">ciyuk</FORM>
+                <PHON kindOf="original">ʦijuk</PHON>
+                <FORM kindOf="standard">ciyuk</FORM>
+                <PHON kindOf="standard">ʦijuk</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">回應</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">回應</TRANSL>
             </M>
         </W>
         <W id="ap2_S_47_W9">
@@ -70479,29 +70707,35 @@
             </M>
         </W>
         <W id="ap2_S_51_W6">
-            <FORM kindOf="original">m&lt;n&gt;hada</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;n&gt;hada. '主事焦點&lt;完成貌&gt;熟的'; re-parsed as m-n-hada. - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-n-hada</FORM>
             <PHON kindOf="original">mnħada</PHON>
-            <FORM kindOf="standard">m&lt;n&gt;hada</FORM>
+            <FORM kindOf="standard">m-n-hada</FORM>
             <PHON kindOf="standard">mnħada</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主事焦點&lt;完成貌&gt;熟的</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;熟的</TRANSL>
-            <M id="ap2_S_51_W6M0_0">
-                <FORM kindOf="original">-n-</FORM>
-                <PHON kindOf="original">n</PHON>
-                <FORM kindOf="standard">-n-</FORM>
-                <PHON kindOf="standard">n</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;n&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;n&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主事焦點-完成貌-熟的</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-熟的</TRANSL>
+            <M id="ap2_S_51_W6M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主事焦點</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="ap2_S_51_W6M0_1">
-                <FORM kindOf="original">m-hada</FORM>
-                <PHON kindOf="original">mħada</PHON>
-                <FORM kindOf="standard">m-hada</FORM>
-                <PHON kindOf="standard">mħada</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主事焦點熟的</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">主事焦點熟的</TRANSL>
+            <M id="ap2_S_51_W6M1">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="ap2_S_51_W6M2">
+                <FORM kindOf="original">hada</FORM>
+                <PHON kindOf="original">ħada</PHON>
+                <FORM kindOf="standard">hada</FORM>
+                <PHON kindOf="standard">ħada</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">熟的</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">熟的</TRANSL>
             </M>
         </W>
     </S>

@@ -639,7 +639,7 @@ def test_bunun63_duplicates_are_published_once():
     root = etree.parse(str(CODEDOCS.parent / "XML" / "Sentences" / "Bunun" / "Bunun.xml")).getroot()
     ids = {s.get("id") for s in root.iter("S")}
     assert "01_S_1" in ids and "63_S_1" not in ids              # identical: 63.json copy dropped
-    assert "63_S_12" in ids and "01-1_S_4" not in ids           # analysis differs: revision kept
+    assert "01-1_S_4" in ids and "63_S_12" not in ids           # identical once the medial-bracket re-parse applies to both copies: 63.json copy dropped
     s = next(s for s in root.iter("S") if s.get("id") == "01-4_S_6")   # translations combined
     alts = [t.text for t in s.findall("TRANSL") if t.get("ver") == "alt"]
     assert "那是讓人快樂的地方。" in alts and "That's the place that makes people happy." in alts

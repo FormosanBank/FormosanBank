@@ -2127,27 +2127,33 @@
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_25_W13">
-            <FORM kindOf="original">s&lt;in&gt;kuzakuza=cin</FORM>
+            <FORM kindOf="original" notes="source wrote s&lt;in&gt;kuzakuza 'IF&lt;PFV&gt;work / 工焦&lt;完成貌&gt;工作'; re-parsed as s-in-kuzakuza - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">s-in-kuzakuza=cin</FORM>
             <PHON kindOf="original">sinkuðakuðaʨin</PHON>
-            <FORM kindOf="standard">s&lt;in&gt;kuzakuza=cin</FORM>
+            <FORM kindOf="standard">s-in-kuzakuza=cin</FORM>
             <PHON kindOf="standard">ɕinkuðakuðaʨin</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">工焦&lt;完成貌&gt;工作=近距.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">OV&lt;PFV&gt;工作=PROX.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">IF&lt;PFV&gt;work=PROX-OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">OV&lt;PFV&gt;work=PROX-OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">工焦-完成貌-工作=近距.斜格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">OV-PFV-工作=PROX.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">IF-PFV-work=PROX-OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV-PFV-work=PROX-OBL</TRANSL>
             <M id="bnNr-pear_Samingaz_S_25_W13M0">
-                <FORM kindOf="original">-in-</FORM>
-                <PHON kindOf="original">in</PHON>
-                <FORM kindOf="standard">-in-</FORM>
-                <PHON kindOf="standard">in</PHON>
+                <FORM kindOf="original">s</FORM>
+                <PHON kindOf="original">s</PHON>
+                <FORM kindOf="standard">s</FORM>
+                <PHON kindOf="standard">s</PHON>
             </M>
             <M id="bnNr-pear_Samingaz_S_25_W13M1">
-                <FORM kindOf="original">skuzakuza</FORM>
-                <PHON kindOf="original">skuðakuða</PHON>
-                <FORM kindOf="standard">skuzakuza</FORM>
-                <PHON kindOf="standard">skuðakuða</PHON>
+                <FORM kindOf="original">in</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">in</FORM>
+                <PHON kindOf="standard">in</PHON>
             </M>
             <M id="bnNr-pear_Samingaz_S_25_W13M2">
+                <FORM kindOf="original">kuzakuza</FORM>
+                <PHON kindOf="original">kuðakuða</PHON>
+                <FORM kindOf="standard">kuzakuza</FORM>
+                <PHON kindOf="standard">kuðakuða</PHON>
+            </M>
+            <M id="bnNr-pear_Samingaz_S_25_W13M3">
                 <FORM kindOf="original">=cin</FORM>
                 <PHON kindOf="original">ʨin</PHON>
                 <FORM kindOf="standard">=cin</FORM>
@@ -3649,33 +3655,43 @@
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_39_W6">
-            <FORM kindOf="original">ma&lt;ta&gt;tapul</FORM>
+            <FORM kindOf="original" notes="source wrote ma&lt;ta&gt;tapul 'AF&lt;RED&gt;pluck / 主焦&lt;重疊&gt;採摘'; re-parsed as ma-ta-tapul - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">ma-ta-tapul</FORM>
             <PHON kindOf="original">matatapu[l|ɬ]</PHON>
-            <FORM kindOf="standard">ma&lt;ta&gt;tapul</FORM>
+            <FORM kindOf="standard">ma-ta-tapul</FORM>
             <PHON kindOf="standard">matatapu[l|ɬ]</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦&lt;重疊&gt;採摘</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;重疊&gt;採摘</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF&lt;RED&gt;pluck</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV&lt;RED&gt;pluck</TRANSL>
-            <M id="bnNr-pear_Samingaz_S_39_W6M0_0">
-                <FORM kindOf="original">-ta-</FORM>
-                <PHON kindOf="original">ta</PHON>
-                <FORM kindOf="standard">-ta-</FORM>
-                <PHON kindOf="standard">ta</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-重疊-採摘</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-重疊-採摘</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-RED-pluck</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-RED-pluck</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_39_W6M0">
+                <FORM kindOf="original">ma</FORM>
+                <PHON kindOf="original">ma</PHON>
+                <FORM kindOf="standard">ma</FORM>
+                <PHON kindOf="standard">ma</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="bnNr-pear_Samingaz_S_39_W6M0_1">
-                <FORM kindOf="original">ma-tapul</FORM>
-                <PHON kindOf="original">matapu[l|ɬ]</PHON>
-                <FORM kindOf="standard">ma-tapul</FORM>
-                <PHON kindOf="standard">matapu[l|ɬ]</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦採摘</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主焦採摘</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AFpluck</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AFpluck</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_39_W6M1">
+                <FORM kindOf="original">ta</FORM>
+                <PHON kindOf="original">ta</PHON>
+                <FORM kindOf="standard">ta</FORM>
+                <PHON kindOf="standard">ta</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+            </M>
+            <M id="bnNr-pear_Samingaz_S_39_W6M2">
+                <FORM kindOf="original">tapul</FORM>
+                <PHON kindOf="original">tapu[l|ɬ]</PHON>
+                <FORM kindOf="standard">tapul</FORM>
+                <PHON kindOf="standard">tapu[l|ɬ]</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">採摘</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">採摘</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">pluck</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">pluck</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_39_W7">
@@ -4425,33 +4441,43 @@
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_44_W9">
-            <FORM kindOf="original">ma&lt;ta&gt;tapul</FORM>
+            <FORM kindOf="original" notes="source wrote ma&lt;ta&gt;tapul 'AF&lt;RED&gt;pluck / 主焦&lt;重疊&gt;採摘'; re-parsed as ma-ta-tapul - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">ma-ta-tapul</FORM>
             <PHON kindOf="original">matatapu[l|ɬ]</PHON>
-            <FORM kindOf="standard">ma&lt;ta&gt;tapul</FORM>
+            <FORM kindOf="standard">ma-ta-tapul</FORM>
             <PHON kindOf="standard">matatapu[l|ɬ]</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦&lt;重疊&gt;採摘</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;重疊&gt;採摘</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF&lt;RED&gt;pluck</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV&lt;RED&gt;pluck</TRANSL>
-            <M id="bnNr-pear_Samingaz_S_44_W9M0_0">
-                <FORM kindOf="original">-ta-</FORM>
-                <PHON kindOf="original">ta</PHON>
-                <FORM kindOf="standard">-ta-</FORM>
-                <PHON kindOf="standard">ta</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-重疊-採摘</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-重疊-採摘</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-RED-pluck</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-RED-pluck</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_44_W9M0">
+                <FORM kindOf="original">ma</FORM>
+                <PHON kindOf="original">ma</PHON>
+                <FORM kindOf="standard">ma</FORM>
+                <PHON kindOf="standard">ma</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="bnNr-pear_Samingaz_S_44_W9M0_1">
-                <FORM kindOf="original">ma-tapul</FORM>
-                <PHON kindOf="original">matapu[l|ɬ]</PHON>
-                <FORM kindOf="standard">ma-tapul</FORM>
-                <PHON kindOf="standard">matapu[l|ɬ]</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦採摘</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主焦採摘</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AFpluck</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AFpluck</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_44_W9M1">
+                <FORM kindOf="original">ta</FORM>
+                <PHON kindOf="original">ta</PHON>
+                <FORM kindOf="standard">ta</FORM>
+                <PHON kindOf="standard">ta</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+            </M>
+            <M id="bnNr-pear_Samingaz_S_44_W9M2">
+                <FORM kindOf="original">tapul</FORM>
+                <PHON kindOf="original">tapu[l|ɬ]</PHON>
+                <FORM kindOf="standard">tapul</FORM>
+                <PHON kindOf="standard">tapu[l|ɬ]</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">採摘</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">採摘</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">pluck</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">pluck</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_44_W10">
@@ -5541,33 +5567,43 @@
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_51_W6">
-            <FORM kindOf="original">ma&lt;ta&gt;tapul</FORM>
+            <FORM kindOf="original" notes="source wrote ma&lt;ta&gt;tapul. 'AF&lt;RED&gt;to.harvest / 主焦&lt;重疊&gt;採'; re-parsed as ma-ta-tapul. - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">ma-ta-tapul</FORM>
             <PHON kindOf="original">matatapu[l|ɬ]</PHON>
-            <FORM kindOf="standard">ma&lt;ta&gt;tapul</FORM>
+            <FORM kindOf="standard">ma-ta-tapul</FORM>
             <PHON kindOf="standard">matatapu[l|ɬ]</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦&lt;重疊&gt;採</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;重疊&gt;採</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF&lt;RED&gt;to.harvest</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV&lt;RED&gt;to.harvest</TRANSL>
-            <M id="bnNr-pear_Samingaz_S_51_W6M0_0">
-                <FORM kindOf="original">-ta-</FORM>
-                <PHON kindOf="original">ta</PHON>
-                <FORM kindOf="standard">-ta-</FORM>
-                <PHON kindOf="standard">ta</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-重疊-採</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-重疊-採</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-RED-to.harvest</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-RED-to.harvest</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_51_W6M0">
+                <FORM kindOf="original">ma</FORM>
+                <PHON kindOf="original">ma</PHON>
+                <FORM kindOf="standard">ma</FORM>
+                <PHON kindOf="standard">ma</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="bnNr-pear_Samingaz_S_51_W6M0_1">
-                <FORM kindOf="original">ma-tapul</FORM>
-                <PHON kindOf="original">matapu[l|ɬ]</PHON>
-                <FORM kindOf="standard">ma-tapul</FORM>
-                <PHON kindOf="standard">matapu[l|ɬ]</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦採</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主焦採</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AFto.harvest</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AFto.harvest</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_51_W6M1">
+                <FORM kindOf="original">ta</FORM>
+                <PHON kindOf="original">ta</PHON>
+                <FORM kindOf="standard">ta</FORM>
+                <PHON kindOf="standard">ta</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+            </M>
+            <M id="bnNr-pear_Samingaz_S_51_W6M2">
+                <FORM kindOf="original">tapul</FORM>
+                <PHON kindOf="original">tapu[l|ɬ]</PHON>
+                <FORM kindOf="standard">tapul</FORM>
+                <PHON kindOf="standard">tapu[l|ɬ]</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">採</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">採</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">to.harvest</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">to.harvest</TRANSL>
             </M>
         </W>
     </S>
@@ -7813,33 +7849,43 @@
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_69_W3">
-            <FORM kindOf="original">ma&lt;sa&gt;samsam</FORM>
+            <FORM kindOf="original" notes="source wrote ma&lt;sa&gt;samsam 'AF&lt;RED&gt;rub / 主焦&lt;重疊&gt;揉'; re-parsed as ma-sa-samsam - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">ma-sa-samsam</FORM>
             <PHON kindOf="original">masasamsam</PHON>
-            <FORM kindOf="standard">ma&lt;sa&gt;samsam</FORM>
+            <FORM kindOf="standard">ma-sa-samsam</FORM>
             <PHON kindOf="standard">masasamsam</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦&lt;重疊&gt;揉</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;重疊&gt;揉</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF&lt;RED&gt;rub</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV&lt;RED&gt;rub</TRANSL>
-            <M id="bnNr-pear_Samingaz_S_69_W3M0_0">
-                <FORM kindOf="original">-sa-</FORM>
-                <PHON kindOf="original">sa</PHON>
-                <FORM kindOf="standard">-sa-</FORM>
-                <PHON kindOf="standard">sa</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-重疊-揉</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-重疊-揉</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-RED-rub</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-RED-rub</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_69_W3M0">
+                <FORM kindOf="original">ma</FORM>
+                <PHON kindOf="original">ma</PHON>
+                <FORM kindOf="standard">ma</FORM>
+                <PHON kindOf="standard">ma</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="bnNr-pear_Samingaz_S_69_W3M0_1">
-                <FORM kindOf="original">ma-samsam</FORM>
-                <PHON kindOf="original">masamsam</PHON>
-                <FORM kindOf="standard">ma-samsam</FORM>
-                <PHON kindOf="standard">masamsam</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦揉</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主焦揉</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AFrub</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AFrub</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_69_W3M1">
+                <FORM kindOf="original">sa</FORM>
+                <PHON kindOf="original">sa</PHON>
+                <FORM kindOf="standard">sa</FORM>
+                <PHON kindOf="standard">sa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+            </M>
+            <M id="bnNr-pear_Samingaz_S_69_W3M2">
+                <FORM kindOf="original">samsam</FORM>
+                <PHON kindOf="original">samsam</PHON>
+                <FORM kindOf="standard">samsam</FORM>
+                <PHON kindOf="standard">samsam</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">揉</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">揉</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">rub</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">rub</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_69_W4">
@@ -11111,33 +11157,43 @@
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_97_W10">
-            <FORM kindOf="original">s&lt;in&gt;tanghaiu</FORM>
+            <FORM kindOf="original" notes="source wrote s&lt;in&gt;tanghaiu 'IF&lt;PFV&gt;steal / 工焦&lt;完成貌&gt;偷'; re-parsed as s-in-tanghaiu - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">s-in-tanghaiu</FORM>
             <PHON kindOf="original">sintaŋ[x|χ]aiu</PHON>
-            <FORM kindOf="standard">s&lt;in&gt;tanghaiu</FORM>
+            <FORM kindOf="standard">s-in-tanghaiu</FORM>
             <PHON kindOf="standard">ɕintaŋ[x|χ]aiu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">工焦&lt;完成貌&gt;偷</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">OV&lt;PFV&gt;偷</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">IF&lt;PFV&gt;steal</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">OV&lt;PFV&gt;steal</TRANSL>
-            <M id="bnNr-pear_Samingaz_S_97_W10M0_0">
-                <FORM kindOf="original">-in-</FORM>
-                <PHON kindOf="original">in</PHON>
-                <FORM kindOf="standard">-in-</FORM>
-                <PHON kindOf="standard">in</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">工焦-完成貌-偷</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">OV-PFV-偷</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">IF-PFV-steal</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV-PFV-steal</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_97_W10M0">
+                <FORM kindOf="original">s</FORM>
+                <PHON kindOf="original">s</PHON>
+                <FORM kindOf="standard">s</FORM>
+                <PHON kindOf="standard">s</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">工焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">OV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">IF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV</TRANSL>
             </M>
-            <M id="bnNr-pear_Samingaz_S_97_W10M0_1">
-                <FORM kindOf="original">s-tanghaiu</FORM>
-                <PHON kindOf="original">staŋ[x|χ]aiu</PHON>
-                <FORM kindOf="standard">s-tanghaiu</FORM>
-                <PHON kindOf="standard">staŋ[x|χ]aiu</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">工焦偷</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">工焦偷</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">IFsteal</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IFsteal</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_97_W10M1">
+                <FORM kindOf="original">in</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">in</FORM>
+                <PHON kindOf="standard">in</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="bnNr-pear_Samingaz_S_97_W10M2">
+                <FORM kindOf="original">tanghaiu</FORM>
+                <PHON kindOf="original">taŋ[x|χ]aiu</PHON>
+                <FORM kindOf="standard">tanghaiu</FORM>
+                <PHON kindOf="standard">taŋ[x|χ]aiu</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">偷</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">偷</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">steal</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">steal</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_97_W11">
@@ -13801,33 +13857,43 @@
             </M>
         </W>
         <W id="bnNr-pear_Samingaz_S_118_W16">
-            <FORM kindOf="original">m&lt;in&gt;aun</FORM>
+            <FORM kindOf="original" notes="source wrote m&lt;in&gt;aun. 'AF&lt;PFV&gt;eat / 主焦&lt;完成貌&gt;吃'; re-parsed as m-in-aun. - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">m-in-aun</FORM>
             <PHON kindOf="original">minaun</PHON>
-            <FORM kindOf="standard">m&lt;in&gt;aun</FORM>
+            <FORM kindOf="standard">m-in-aun</FORM>
             <PHON kindOf="standard">minaun</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦&lt;完成貌&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PFV&gt;吃</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF&lt;PFV&gt;eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV&lt;PFV&gt;eat</TRANSL>
-            <M id="bnNr-pear_Samingaz_S_118_W16M0_0">
-                <FORM kindOf="original">-in-</FORM>
-                <PHON kindOf="original">in</PHON>
-                <FORM kindOf="standard">-in-</FORM>
-                <PHON kindOf="standard">in</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-完成貌-吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-PFV-吃</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-PFV-eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-PFV-eat</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_118_W16M0">
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
-            <M id="bnNr-pear_Samingaz_S_118_W16M0_1">
-                <FORM kindOf="original">m-aun</FORM>
-                <PHON kindOf="original">maun</PHON>
-                <FORM kindOf="standard">m-aun</FORM>
-                <PHON kindOf="standard">maun</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦吃</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">主焦吃</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AFeat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AFeat</TRANSL>
+            <M id="bnNr-pear_Samingaz_S_118_W16M1">
+                <FORM kindOf="original">in</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">in</FORM>
+                <PHON kindOf="standard">in</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="bnNr-pear_Samingaz_S_118_W16M2">
+                <FORM kindOf="original">aun</FORM>
+                <PHON kindOf="original">aun</PHON>
+                <FORM kindOf="standard">aun</FORM>
+                <PHON kindOf="standard">aun</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">吃</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
             </M>
         </W>
     </S>
