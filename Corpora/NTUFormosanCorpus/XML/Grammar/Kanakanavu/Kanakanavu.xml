@@ -25975,25 +25975,31 @@
             </M>
         </W>
         <W id="13_S_2_W2">
-            <FORM kindOf="original">t&lt;in&gt;i-taini</FORM>
+            <FORM kindOf="original" notes="source wrote t&lt;in&gt;i '重疊&lt;完成貌&gt;丟'; re-parsed as t-in-i - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">t-in-i-taini</FORM>
             <PHON kindOf="original">tinitaini</PHON>
-            <FORM kindOf="standard">t&lt;in&gt;i-taini</FORM>
+            <FORM kindOf="standard">t-in-i-taini</FORM>
             <PHON kindOf="standard">tinitaini</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">重疊&lt;完成貌&gt;丟</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊&lt;PFV&gt;丟</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">重疊-完成貌-丟</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊-PFV-丟</TRANSL>
             <M id="13_S_2_W2M0">
-                <FORM kindOf="original">-in-</FORM>
-                <PHON kindOf="original">in</PHON>
-                <FORM kindOf="standard">-in-</FORM>
-                <PHON kindOf="standard">in</PHON>
+                <FORM kindOf="original">t</FORM>
+                <PHON kindOf="original">t</PHON>
+                <FORM kindOf="standard">t</FORM>
+                <PHON kindOf="standard">t</PHON>
             </M>
             <M id="13_S_2_W2M1">
-                <FORM kindOf="original">ti</FORM>
-                <PHON kindOf="original">ti</PHON>
-                <FORM kindOf="standard">ti</FORM>
-                <PHON kindOf="standard">ti</PHON>
+                <FORM kindOf="original">in</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">in</FORM>
+                <PHON kindOf="standard">in</PHON>
             </M>
             <M id="13_S_2_W2M2">
+                <FORM kindOf="original">i</FORM>
+                <PHON kindOf="original">i</PHON>
+                <FORM kindOf="standard">i</FORM>
+                <PHON kindOf="standard">i</PHON>
+            </M>
+            <M id="13_S_2_W2M3">
                 <FORM kindOf="original">taini</FORM>
                 <PHON kindOf="original">taini</PHON>
                 <FORM kindOf="standard">taini</FORM>
@@ -59608,29 +59614,35 @@
         <AUDIO file="Kanakanavu_A3-6-10.wav" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Kanakanavu_A3-6-10.wav" />
         <TRANSL xml:lang="zho">人類和所有的動物聚集起來祭拜。</TRANSL>
         <W id="ap1_S_91_W0">
-            <FORM kindOf="original">mata&lt;cuvu&gt;cuvungu</FORM>
+            <FORM kindOf="original" notes="source wrote mata&lt;cuvu&gt;cuvungu 'MATA&lt;重疊&gt;聚集'; re-parsed as mata-cuvu-cuvungu - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">mata-cuvu-cuvungu</FORM>
             <PHON kindOf="original">mataʦuvuʦuvuŋu</PHON>
-            <FORM kindOf="standard">mata&lt;cuvu&gt;cuvungu</FORM>
+            <FORM kindOf="standard">mata-cuvu-cuvungu</FORM>
             <PHON kindOf="standard">mataʦuvuʦuvuŋu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">MATA&lt;重疊&gt;聚集</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">MATA&lt;重疊&gt;聚集</TRANSL>
-            <M id="ap1_S_91_W0M0_0">
-                <FORM kindOf="original">-cuvu-</FORM>
-                <PHON kindOf="original">ʦuvu</PHON>
-                <FORM kindOf="standard">-cuvu-</FORM>
-                <PHON kindOf="standard">ʦuvu</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;cuvu&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;cuvu&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">MATA-重疊-聚集</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">MATA-重疊-聚集</TRANSL>
+            <M id="ap1_S_91_W0M0">
+                <FORM kindOf="original">mata</FORM>
+                <PHON kindOf="original">mata</PHON>
+                <FORM kindOf="standard">mata</FORM>
+                <PHON kindOf="standard">mata</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">MATA</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">MATA</TRANSL>
             </M>
-            <M id="ap1_S_91_W0M0_1">
-                <FORM kindOf="original">mata-cuvungu</FORM>
-                <PHON kindOf="original">mataʦuvuŋu</PHON>
-                <FORM kindOf="standard">mata-cuvungu</FORM>
-                <PHON kindOf="standard">mataʦuvuŋu</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">MATA聚集</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">MATA聚集</TRANSL>
+            <M id="ap1_S_91_W0M1">
+                <FORM kindOf="original">cuvu</FORM>
+                <PHON kindOf="original">ʦuvu</PHON>
+                <FORM kindOf="standard">cuvu</FORM>
+                <PHON kindOf="standard">ʦuvu</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+            </M>
+            <M id="ap1_S_91_W0M2">
+                <FORM kindOf="original">cuvungu</FORM>
+                <PHON kindOf="original">ʦuvuŋu</PHON>
+                <FORM kindOf="standard">cuvungu</FORM>
+                <PHON kindOf="standard">ʦuvuŋu</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">聚集</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">聚集</TRANSL>
             </M>
         </W>
         <W id="ap1_S_91_W1">
@@ -61818,29 +61830,35 @@
         <AUDIO file="Kanakanavu_A4-1-12.wav" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Kanakanavu_A4-1-12.wav" />
         <TRANSL xml:lang="zho">聚在一起討論誰可以去取火種。</TRANSL>
         <W id="ap2_S_12_W0">
-            <FORM kindOf="original">mata&lt;cuvu&gt;cuvungu</FORM>
+            <FORM kindOf="original" notes="source wrote mata&lt;cuvu&gt;cuvungu 'MATA&lt;重疊&gt;聚集'; re-parsed as mata-cuvu-cuvungu - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">mata-cuvu-cuvungu</FORM>
             <PHON kindOf="original">mataʦuvuʦuvuŋu</PHON>
-            <FORM kindOf="standard">mata&lt;cuvu&gt;cuvungu</FORM>
+            <FORM kindOf="standard">mata-cuvu-cuvungu</FORM>
             <PHON kindOf="standard">mataʦuvuʦuvuŋu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">MATA&lt;重疊&gt;聚集</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">MATA&lt;重疊&gt;聚集</TRANSL>
-            <M id="ap2_S_12_W0M0_0">
-                <FORM kindOf="original">-cuvu-</FORM>
-                <PHON kindOf="original">ʦuvu</PHON>
-                <FORM kindOf="standard">-cuvu-</FORM>
-                <PHON kindOf="standard">ʦuvu</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;cuvu&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;cuvu&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">MATA-重疊-聚集</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">MATA-重疊-聚集</TRANSL>
+            <M id="ap2_S_12_W0M0">
+                <FORM kindOf="original">mata</FORM>
+                <PHON kindOf="original">mata</PHON>
+                <FORM kindOf="standard">mata</FORM>
+                <PHON kindOf="standard">mata</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">MATA</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">MATA</TRANSL>
             </M>
-            <M id="ap2_S_12_W0M0_1">
-                <FORM kindOf="original">mata-cuvungu</FORM>
-                <PHON kindOf="original">mataʦuvuŋu</PHON>
-                <FORM kindOf="standard">mata-cuvungu</FORM>
-                <PHON kindOf="standard">mataʦuvuŋu</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">MATA聚集</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">MATA聚集</TRANSL>
+            <M id="ap2_S_12_W0M1">
+                <FORM kindOf="original">cuvu</FORM>
+                <PHON kindOf="original">ʦuvu</PHON>
+                <FORM kindOf="standard">cuvu</FORM>
+                <PHON kindOf="standard">ʦuvu</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+            </M>
+            <M id="ap2_S_12_W0M2">
+                <FORM kindOf="original">cuvungu</FORM>
+                <PHON kindOf="original">ʦuvuŋu</PHON>
+                <FORM kindOf="standard">cuvungu</FORM>
+                <PHON kindOf="standard">ʦuvuŋu</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">聚集</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">聚集</TRANSL>
             </M>
         </W>
         <W id="ap2_S_12_W1">
@@ -72452,29 +72470,35 @@
         <AUDIO file="Kanakanavu_A5-2-21.wav" url="https://formosanbank.linguistics.ntu.edu.tw/files/audio/Kanakanavu_A5-2-21.wav" />
         <TRANSL xml:lang="zho">卡那卡那富族族人懷念她。</TRANSL>
         <W id="ap3_S_33_W0">
-            <FORM kindOf="original">pa&lt;cʉpʉ&gt;cʉpʉngʉ</FORM>
+            <FORM kindOf="original" notes="source wrote pa&lt;cʉpʉ&gt;cʉpʉngʉ 'PA&lt;重疊&gt;心'; re-parsed as pa-cʉpʉ-cʉpʉngʉ - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">pa-cʉpʉ-cʉpʉngʉ</FORM>
             <PHON kindOf="original">paʦɨpɨʦɨpɨŋɨ</PHON>
-            <FORM kindOf="standard">pa&lt;cʉpʉ&gt;cʉpʉngʉ</FORM>
+            <FORM kindOf="standard">pa-cʉpʉ-cʉpʉngʉ</FORM>
             <PHON kindOf="standard">paʦɨpɨʦɨpɨŋɨ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">PA&lt;重疊&gt;心</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">PA&lt;重疊&gt;心</TRANSL>
-            <M id="ap3_S_33_W0M0_0">
-                <FORM kindOf="original">-cʉpʉ-</FORM>
-                <PHON kindOf="original">ʦɨpɨ</PHON>
-                <FORM kindOf="standard">-cʉpʉ-</FORM>
-                <PHON kindOf="standard">ʦɨpɨ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;cʉpʉ&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;cʉpʉ&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">PA-重疊-心</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PA-重疊-心</TRANSL>
+            <M id="ap3_S_33_W0M0">
+                <FORM kindOf="original">pa</FORM>
+                <PHON kindOf="original">pa</PHON>
+                <FORM kindOf="standard">pa</FORM>
+                <PHON kindOf="standard">pa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">PA</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PA</TRANSL>
             </M>
-            <M id="ap3_S_33_W0M0_1">
-                <FORM kindOf="original">pa-cʉpʉngʉ</FORM>
-                <PHON kindOf="original">paʦɨpɨŋɨ</PHON>
-                <FORM kindOf="standard">pa-cʉpʉngʉ</FORM>
-                <PHON kindOf="standard">paʦɨpɨŋɨ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">PA心</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">PA心</TRANSL>
+            <M id="ap3_S_33_W0M1">
+                <FORM kindOf="original">cʉpʉ</FORM>
+                <PHON kindOf="original">ʦɨpɨ</PHON>
+                <FORM kindOf="standard">cʉpʉ</FORM>
+                <PHON kindOf="standard">ʦɨpɨ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+            </M>
+            <M id="ap3_S_33_W0M2">
+                <FORM kindOf="original">cʉpʉngʉ</FORM>
+                <PHON kindOf="original">ʦɨpɨŋɨ</PHON>
+                <FORM kindOf="standard">cʉpʉngʉ</FORM>
+                <PHON kindOf="standard">ʦɨpɨŋɨ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">心</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">心</TRANSL>
             </M>
         </W>
         <W id="ap3_S_33_W1">

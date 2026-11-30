@@ -206,7 +206,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 # The gloss/word test helpers live in qa/, which is their single home;
 # the builders reuse them rather than carrying a second copy.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "qa"))
-from utils import (resolve_ungrammatical_parens, expand_infixes,
+from utils import (resolve_ungrammatical_parens, expand_infixes, linearize_pseudo_infixes,
                    strip_l2m, strip_prosodic_markers, extract_notes)
 from grammar_xml_tests import clitic_alignment, morpheme_count, MARKERS
 from sentence_xml_tests import split_joined_infixes
@@ -1669,6 +1669,9 @@ def build(records: list, text_id: str, steps: set[int], stats: dict,
                 stats["24 '_' English placeholders dropped"] = stats.get(
                     "24 '_' English placeholders dropped", 0) + 1
 
+            _reparse_note = None
+            if 17 in steps:
+                w_form, eng, zho, _reparse_note = linearize_pseudo_infixes(w_form, eng, zho)
             w = ET.SubElement(s, "W")
             w.set("id", f"{text_id}_S_{rid}_W{i}")
             wf = ET.SubElement(w, "FORM")
@@ -1676,6 +1679,9 @@ def build(records: list, text_id: str, steps: set[int], stats: dict,
             wf.text = w_form
             if code_switch:
                 wf.set("notes", "code-switch")
+            if _reparse_note:
+                _prev = wf.get("notes")
+                wf.set("notes", f"{_prev}; {_reparse_note}" if _prev else _reparse_note)
             add_transl(w, "zho", zho)
             add_transl(w, "eng", eng)
 

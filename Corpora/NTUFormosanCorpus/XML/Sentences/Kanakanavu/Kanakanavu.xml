@@ -120329,35 +120329,45 @@
         <TRANSL xml:lang="zho">你花幾天完成了你的工作?為什麼這麼快/慢?</TRANSL>
         <TRANSL xml:lang="eng">How many days did you spent to finish your works? Why so fast/slow?</TRANSL>
         <W id="3_S_477_W0">
-            <FORM kindOf="original">S&lt;in&gt;ipen-in=musu</FORM>
+            <FORM kindOf="original" notes="source wrote S&lt;in&gt;ipen 'SI&lt;PFV&gt;how.many / 花&lt;完成&gt;多少'; re-parsed as S-in-ipen - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">S-in-ipen-in=musu</FORM>
             <PHON kindOf="original">sinipeninmusu</PHON>
-            <FORM kindOf="standard">S&lt;in&gt;ipen-in=musu</FORM>
+            <FORM kindOf="standard">S-in-ipen-in=musu</FORM>
             <PHON kindOf="standard">sinipeninmusu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">花&lt;完成&gt;多少-受焦=2SG.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">花&lt;PFV&gt;多少-PV=2SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">SI&lt;PFV&gt;how.many-PV=2SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">#SI&lt;PFV&gt;how.many-PV=2SG.GEN</TRANSL>
-            <M id="3_S_477_W0M0_0">
-                <FORM kindOf="original">-in-</FORM>
-                <PHON kindOf="original">in</PHON>
-                <FORM kindOf="standard">-in-</FORM>
-                <PHON kindOf="standard">in</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;</TRANSL>
-            </M>
-            <M id="3_S_477_W0M0_1">
-                <FORM kindOf="original">S-ipen</FORM>
-                <PHON kindOf="original">sipen</PHON>
-                <FORM kindOf="standard">S-ipen</FORM>
-                <PHON kindOf="standard">sipen</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">花多少</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">花多少</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">SIhow.many</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">SIhow.many</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">花-完成-多少-受焦=2SG.屬格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">花-PFV-多少-PV=2SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">SI-PFV-how.many-PV=2SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">#SI-PFV-how.many-PV=2SG.GEN</TRANSL>
+            <M id="3_S_477_W0M0">
+                <FORM kindOf="original">S</FORM>
+                <PHON kindOf="original">s</PHON>
+                <FORM kindOf="standard">S</FORM>
+                <PHON kindOf="standard">s</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">花</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">花</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">SI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">#SI</TRANSL>
             </M>
             <M id="3_S_477_W0M1">
+                <FORM kindOf="original">in</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">in</FORM>
+                <PHON kindOf="standard">in</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="3_S_477_W0M2">
+                <FORM kindOf="original">ipen</FORM>
+                <PHON kindOf="original">ipen</PHON>
+                <FORM kindOf="standard">ipen</FORM>
+                <PHON kindOf="standard">ipen</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">多少</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">多少</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">how.many</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">how.many</TRANSL>
+            </M>
+            <M id="3_S_477_W0M3">
                 <FORM kindOf="original">in</FORM>
                 <PHON kindOf="original">in</PHON>
                 <FORM kindOf="standard">in</FORM>
@@ -120367,7 +120377,7 @@
                 <TRANSL xml:lang="eng" kindOf="original">PV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
             </M>
-            <M id="3_S_477_W0M2">
+            <M id="3_S_477_W0M4">
                 <FORM kindOf="original">=musu</FORM>
                 <PHON kindOf="original">musu</PHON>
                 <FORM kindOf="standard">=musu</FORM>
@@ -126396,33 +126406,43 @@
             </M>
         </W>
         <W id="4_S_8_W3">
-            <FORM kindOf="original">pa&lt;cʉpʉ&gt;cʉpʉngʉ</FORM>
+            <FORM kindOf="original" notes="source wrote pa&lt;cʉpʉ&gt;cʉpʉngʉ. 'CAUS&lt;RED&gt;heart.AF / 使役&lt;重疊&gt;心.主焦'; re-parsed as pa-cʉpʉ-cʉpʉngʉ. - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">pa-cʉpʉ-cʉpʉngʉ</FORM>
             <PHON kindOf="original">paʦɨpɨʦɨpɨŋɨ</PHON>
-            <FORM kindOf="standard">pa&lt;cʉpʉ&gt;cʉpʉngʉ</FORM>
+            <FORM kindOf="standard">pa-cʉpʉ-cʉpʉngʉ</FORM>
             <PHON kindOf="standard">paʦɨpɨʦɨpɨŋɨ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使役&lt;重疊&gt;心.主焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;重疊&gt;心(AV)</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">CAUS&lt;RED&gt;heart.AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">CAUS&lt;RED&gt;heart(AV)</TRANSL>
-            <M id="4_S_8_W3M0_0">
-                <FORM kindOf="original">-cʉpʉ-</FORM>
-                <PHON kindOf="original">ʦɨpɨ</PHON>
-                <FORM kindOf="standard">-cʉpʉ-</FORM>
-                <PHON kindOf="standard">ʦɨpɨ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使役-重疊-心.主焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-重疊-心(AV)</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">CAUS-RED-heart.AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CAUS-RED-heart(AV)</TRANSL>
+            <M id="4_S_8_W3M0">
+                <FORM kindOf="original">pa</FORM>
+                <PHON kindOf="original">pa</PHON>
+                <FORM kindOf="standard">pa</FORM>
+                <PHON kindOf="standard">pa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使役</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">CAUS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CAUS</TRANSL>
             </M>
-            <M id="4_S_8_W3M0_1">
-                <FORM kindOf="original">pa-cʉpʉngʉ</FORM>
-                <PHON kindOf="original">paʦɨpɨŋɨ</PHON>
-                <FORM kindOf="standard">pa-cʉpʉngʉ</FORM>
-                <PHON kindOf="standard">paʦɨpɨŋɨ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使役心.主焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">使役心(AV)</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">CAUSheart.AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">CAUSheart(AV)</TRANSL>
+            <M id="4_S_8_W3M1">
+                <FORM kindOf="original">cʉpʉ</FORM>
+                <PHON kindOf="original">ʦɨpɨ</PHON>
+                <FORM kindOf="standard">cʉpʉ</FORM>
+                <PHON kindOf="standard">ʦɨpɨ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+            </M>
+            <M id="4_S_8_W3M2">
+                <FORM kindOf="original">cʉpʉngʉ</FORM>
+                <PHON kindOf="original">ʦɨpɨŋɨ</PHON>
+                <FORM kindOf="standard">cʉpʉngʉ</FORM>
+                <PHON kindOf="standard">ʦɨpɨŋɨ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">心.主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">心(AV)</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">heart.AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">heart(AV)</TRANSL>
             </M>
         </W>
     </S>
@@ -126474,33 +126494,43 @@
             </M>
         </W>
         <W id="4_S_9_W1">
-            <FORM kindOf="original">pa&lt;cʉpʉ&gt;cʉpʉngʉ</FORM>
+            <FORM kindOf="original" notes="source wrote pa&lt;cʉpʉ&gt;cʉpʉngʉ. 'CAUS&lt;RED&gt;heart.AF / 使役&lt;重疊&gt;心.主焦'; re-parsed as pa-cʉpʉ-cʉpʉngʉ. - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">pa-cʉpʉ-cʉpʉngʉ</FORM>
             <PHON kindOf="original">paʦɨpɨʦɨpɨŋɨ</PHON>
-            <FORM kindOf="standard">pa&lt;cʉpʉ&gt;cʉpʉngʉ</FORM>
+            <FORM kindOf="standard">pa-cʉpʉ-cʉpʉngʉ</FORM>
             <PHON kindOf="standard">paʦɨpɨʦɨpɨŋɨ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使役&lt;重疊&gt;心.主焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;重疊&gt;心(AV)</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">CAUS&lt;RED&gt;heart.AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">CAUS&lt;RED&gt;heart(AV)</TRANSL>
-            <M id="4_S_9_W1M0_0">
-                <FORM kindOf="original">-cʉpʉ-</FORM>
-                <PHON kindOf="original">ʦɨpɨ</PHON>
-                <FORM kindOf="standard">-cʉpʉ-</FORM>
-                <PHON kindOf="standard">ʦɨpɨ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使役-重疊-心.主焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-重疊-心(AV)</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">CAUS-RED-heart.AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CAUS-RED-heart(AV)</TRANSL>
+            <M id="4_S_9_W1M0">
+                <FORM kindOf="original">pa</FORM>
+                <PHON kindOf="original">pa</PHON>
+                <FORM kindOf="standard">pa</FORM>
+                <PHON kindOf="standard">pa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使役</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">CAUS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CAUS</TRANSL>
             </M>
-            <M id="4_S_9_W1M0_1">
-                <FORM kindOf="original">pa-cʉpʉngʉ</FORM>
-                <PHON kindOf="original">paʦɨpɨŋɨ</PHON>
-                <FORM kindOf="standard">pa-cʉpʉngʉ</FORM>
-                <PHON kindOf="standard">paʦɨpɨŋɨ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使役心.主焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">使役心(AV)</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">CAUSheart.AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">CAUSheart(AV)</TRANSL>
+            <M id="4_S_9_W1M1">
+                <FORM kindOf="original">cʉpʉ</FORM>
+                <PHON kindOf="original">ʦɨpɨ</PHON>
+                <FORM kindOf="standard">cʉpʉ</FORM>
+                <PHON kindOf="standard">ʦɨpɨ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+            </M>
+            <M id="4_S_9_W1M2">
+                <FORM kindOf="original">cʉpʉngʉ</FORM>
+                <PHON kindOf="original">ʦɨpɨŋɨ</PHON>
+                <FORM kindOf="standard">cʉpʉngʉ</FORM>
+                <PHON kindOf="standard">ʦɨpɨŋɨ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">心.主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">心(AV)</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">heart.AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">heart(AV)</TRANSL>
             </M>
         </W>
     </S>
@@ -144672,33 +144702,43 @@
         <TRANSL xml:lang="zho">他想要你去偷Pani家的雞。</TRANSL>
         <TRANSL xml:lang="eng" notes="He is thinking that (he) makes you steal the chicken of Pani’s family.">He is thinking that makes you steal the chicken of Pani's family.</TRANSL>
         <W id="4_S_137_W0">
-            <FORM kindOf="original">pa&lt;cʉpʉ&gt;cʉpʉngʉ</FORM>
+            <FORM kindOf="original" notes="source wrote pa&lt;cʉpʉ&gt;cʉpʉngʉ 'CAUS&lt;RED&gt;think.AF / 使役&lt;重疊&gt;想.主焦'; re-parsed as pa-cʉpʉ-cʉpʉngʉ - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">pa-cʉpʉ-cʉpʉngʉ</FORM>
             <PHON kindOf="original">paʦɨpɨʦɨpɨŋɨ</PHON>
-            <FORM kindOf="standard">pa&lt;cʉpʉ&gt;cʉpʉngʉ</FORM>
+            <FORM kindOf="standard">pa-cʉpʉ-cʉpʉngʉ</FORM>
             <PHON kindOf="standard">paʦɨpɨʦɨpɨŋɨ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">使役&lt;重疊&gt;想.主焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS&lt;重疊&gt;想(AV)</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">CAUS&lt;RED&gt;think.AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">CAUS&lt;RED&gt;think(AV)</TRANSL>
-            <M id="4_S_137_W0M0_0">
-                <FORM kindOf="original">-cʉpʉ-</FORM>
-                <PHON kindOf="original">ʦɨpɨ</PHON>
-                <FORM kindOf="standard">-cʉpʉ-</FORM>
-                <PHON kindOf="standard">ʦɨpɨ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">使役-重疊-想.主焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS-重疊-想(AV)</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">CAUS-RED-think.AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CAUS-RED-think(AV)</TRANSL>
+            <M id="4_S_137_W0M0">
+                <FORM kindOf="original">pa</FORM>
+                <PHON kindOf="original">pa</PHON>
+                <FORM kindOf="standard">pa</FORM>
+                <PHON kindOf="standard">pa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">使役</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">CAUS</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">CAUS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CAUS</TRANSL>
             </M>
-            <M id="4_S_137_W0M0_1">
-                <FORM kindOf="original">pa-cʉpʉngʉ</FORM>
-                <PHON kindOf="original">paʦɨpɨŋɨ</PHON>
-                <FORM kindOf="standard">pa-cʉpʉngʉ</FORM>
-                <PHON kindOf="standard">paʦɨpɨŋɨ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">使役想.主焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">使役想(AV)</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">CAUSthink.AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">CAUSthink(AV)</TRANSL>
+            <M id="4_S_137_W0M1">
+                <FORM kindOf="original">cʉpʉ</FORM>
+                <PHON kindOf="original">ʦɨpɨ</PHON>
+                <FORM kindOf="standard">cʉpʉ</FORM>
+                <PHON kindOf="standard">ʦɨpɨ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+            </M>
+            <M id="4_S_137_W0M2">
+                <FORM kindOf="original">cʉpʉngʉ</FORM>
+                <PHON kindOf="original">ʦɨpɨŋɨ</PHON>
+                <FORM kindOf="standard">cʉpʉngʉ</FORM>
+                <PHON kindOf="standard">ʦɨpɨŋɨ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">想.主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">想(AV)</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">think.AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">think(AV)</TRANSL>
             </M>
         </W>
         <W id="4_S_137_W1">
