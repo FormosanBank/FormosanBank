@@ -10,13 +10,14 @@ FROM mcr.microsoft.com/devcontainers/python:1-3.12-bookworm
 #   jq      : used by download_audio_data.sh scripts
 #   poppler-utils, mupdf-tools : pdftotext and mutool, which dev-repo builds and
 #             tests use to re-extract a corpus from its source PDF
+#   libxml2-utils : xmllint, which dev-repo check scripts run on the built XML
 # (git, build tools, and a non-root `vscode` user already ship in the base image.)
 # Drop the bundled yarn apt source first: its GPG key is expired in the base
 # image and breaks `apt-get update`. We don't need yarn here.
 RUN rm -f /etc/apt/sources.list.d/yarn.list \
     && apt-get update \
     && apt-get install -y --no-install-recommends \
-        git-lfs jq poppler-utils mupdf-tools \
+        git-lfs jq poppler-utils mupdf-tools libxml2-utils \
         iptables ipset dnsutils aggregate \
     && rm -rf /var/lib/apt/lists/* \
     && git lfs install --system
