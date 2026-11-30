@@ -1,0 +1,425 @@
+{
+ "_about": "Examples the extractor does not reach, added on the maintainer's ruling (POL-039 ledger). form/segmented/gloss/translations are the reviewed values; 'printed' holds the lines as the PDF text layer prints them, checked against the source on every --from-source build (a record whose printed lines are no longer found is refused). pdf_lines is left empty: no pdftotext line numbers were taken.",
+ "records": [
+  {
+   "id": "ex029_c",
+   "after": "ex029_r2",
+   "source_kind": "numbered_example",
+   "example_number": "29",
+   "subexample": "c",
+   "speaker": "",
+   "pdf_page": 74,
+   "printed_page": "55",
+   "form": "Watan, iya adas nii! Uxay nnisu o!",
+   "alternate_forms": [],
+   "segmented": "watan, iya adas nii! uxay nnisu o!",
+   "gloss": "人名 否定詞 帶 這 否定詞 你.所有格 語助詞",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "Watan，你不要帶走這（東西）！不是你的喔！"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Watan, iya adas nii! Uxay nnisu o!",
+    "Watan，你不要帶走這（東西）！不是你的喔！"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (29c)"
+  },
+  {
+   "id": "ex033_a",
+   "before": "ex033_b",
+   "source_kind": "numbered_example",
+   "example_number": "33",
+   "subexample": "a",
+   "speaker": "",
+   "pdf_page": 77,
+   "printed_page": "58",
+   "form": "Nii hini ka patas su.",
+   "alternate_forms": [],
+   "segmented": "nii hini ka patas=su",
+   "gloss": "在 這裡 主格 書=你.屬格",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "你的書在這裡。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Nii hini / *hiya ka patas su.",
+    "你的書在這裡。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (33a); the starred *hiya is left out"
+  },
+  {
+   "id": "ex041_a",
+   "before": "ex041_turn01",
+   "source_kind": "numbered_example",
+   "example_number": "41",
+   "subexample": "a",
+   "speaker": "",
+   "pdf_page": 83,
+   "printed_page": "64",
+   "form": "Buut bkluy kacing ka gaga.",
+   "alternate_forms": [],
+   "segmented": "buut bkluy kacing ka gaga",
+   "gloss": "骨頭 下巴 牛 主格 那",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "那是牛下巴的骨頭。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Buut bkluy kacing ka gaga.",
+    "那是牛下巴的骨頭。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (41a)"
+  },
+  {
+   "id": "ex043_a",
+   "before": "ex043_r1",
+   "source_kind": "numbered_example",
+   "example_number": "43",
+   "subexample": "a",
+   "speaker": "",
+   "pdf_page": 85,
+   "printed_page": "66",
+   "form": "Ptxal mhuqil ka seejiq nbuan tdruy gaga.",
+   "alternate_forms": [],
+   "segmented": "p-txal m-huqil ka seejiq nbuan tdruy gaga",
+   "gloss": "使役-迅速 主事焦點-死 主格 人 被撞的 車 那",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "被車子撞的那個人即刻就死。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Ptxal mhuqil ka seejiq nbuan tdruy gaga.",
+    "被車子撞的那個人即刻就死。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (43a); the analysis brackets are left out"
+  },
+  {
+   "id": "ex044_b",
+   "after": "ex044_r1",
+   "source_kind": "numbered_example",
+   "example_number": "44",
+   "subexample": "b",
+   "speaker": "",
+   "pdf_page": 86,
+   "printed_page": "67",
+   "form": "Gaga hiya balung kdayu.",
+   "alternate_forms": [],
+   "segmented": "gaga hiya balung kdayu",
+   "gloss": "在 那裡 蛋 螳螂",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "那邊有螳螂的蛋。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Gaga hiya balung kdayu.",
+    "那邊有螳螂的蛋。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (44b)"
+  },
+  {
+   "id": "ex137_fn86_i",
+   "after": "ex137_turn01",
+   "source_kind": "footnote_example",
+   "example_number": "137 footnote 86",
+   "subexample": "i",
+   "speaker": "",
+   "pdf_page": 195,
+   "printed_page": "176",
+   "form": "Prajing ku mita patas nii.",
+   "alternate_forms": [],
+   "segmented": "prajing=ku q<m>ita patas nii",
+   "gloss": "開始=我.主格 <主事焦點>看 書 這",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "我剛開始看這本書。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Prajing ku mita (ka) patas nii.",
+    "我剛開始看這本書。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; footnote 86 (i); \"Without ka is the main S\"; mita vs q<m>ita kept as printed"
+  },
+  {
+   "id": "ex137_fn86_i_v2",
+   "after": "ex137_fn86_i",
+   "source_kind": "footnote_example",
+   "example_number": "137 footnote 86",
+   "subexample": "i",
+   "speaker": "",
+   "pdf_page": 195,
+   "printed_page": "176",
+   "form": "Prajing ku mita ka patas nii.",
+   "alternate_forms": [],
+   "segmented": "prajing=ku q<m>ita ka patas nii",
+   "gloss": "開始=我.主格 <主事焦點>看 KA 書 這",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "我剛開始看這本書。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Prajing ku mita (ka) patas nii.",
+    "我剛開始看這本書。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; footnote 86 (i), the reading with the optional (ka); \"Without ka is the main S\""
+  },
+  {
+   "id": "ex137_fn86_ii",
+   "after": "ex137_fn86_i_v2",
+   "source_kind": "footnote_example",
+   "example_number": "137 footnote 86",
+   "subexample": "ii",
+   "speaker": "",
+   "pdf_page": 195,
+   "printed_page": "176",
+   "form": "Watan nii o prajing mita patas nii uri da.",
+   "alternate_forms": [],
+   "segmented": "watan nii o prajing q<m>ita patas nii uri da",
+   "gloss": "人名 這 主題 開始 <主事焦點>看 書 這 也 助詞",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "Watan 也開始看這本書了。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Watan nii o prajing mita (ka) patas nii uri da.",
+    "Watan 也開始看這本書了。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; footnote 86 (ii); \"Without ka is the main S\"; mita vs q<m>ita kept as printed"
+  },
+  {
+   "id": "ex137_fn86_ii_v2",
+   "after": "ex137_fn86_ii",
+   "source_kind": "footnote_example",
+   "example_number": "137 footnote 86",
+   "subexample": "ii",
+   "speaker": "",
+   "pdf_page": 195,
+   "printed_page": "176",
+   "form": "Watan nii o prajing mita ka patas nii uri da.",
+   "alternate_forms": [],
+   "segmented": "watan nii o prajing q<m>ita ka patas nii uri da",
+   "gloss": "人名 這 主題 開始 <主事焦點>看 KA 書 這 也 助詞",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "Watan 也開始看這本書了。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Watan nii o prajing mita (ka) patas nii uri da.",
+    "Watan 也開始看這本書了。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; footnote 86 (ii), the reading with the optional (ka); \"Without ka is the main S\""
+  },
+  {
+   "id": "ex150_b_turn01",
+   "after": "ex150_turn02",
+   "source_kind": "numbered_dialogue",
+   "example_number": "150",
+   "subexample": "b_a",
+   "speaker": "A",
+   "pdf_page": 215,
+   "printed_page": "196",
+   "form": "Mnkan su nhapuy da, hiya?",
+   "alternate_forms": [],
+   "segmented": "m-n-kan=su nhapuy da, hiya",
+   "gloss": "主事焦點-完成貌-吃=你.主格 餐點 助詞 DM",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "你吃過飯了，對吧？（說話者預期聽話者應該吃過了）"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Mnkan su nhapuy da, hiya?",
+    "你吃過飯了，對吧？（說話者預期聽話者應該吃過了）"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (150b), turn A; \"both turns own S (dialogues not folded)\""
+  },
+  {
+   "id": "ex150_b_turn02",
+   "after": "ex150_b_turn01",
+   "source_kind": "numbered_dialogue",
+   "example_number": "150",
+   "subexample": "b_b",
+   "speaker": "B",
+   "pdf_page": 215,
+   "printed_page": "196",
+   "form": "Kiya o.",
+   "alternate_forms": [],
+   "segmented": "kiya o",
+   "gloss": "BC 助詞",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "對的。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Kiya o.    / * hiya o.",
+    "對的。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (150b), turn B; the starred * hiya o. is left out; \"both turns own S (dialogues not folded)\""
+  },
+  {
+   "id": "ex151_a",
+   "before": "ex151_turn01",
+   "source_kind": "numbered_example",
+   "example_number": "151",
+   "subexample": "a",
+   "speaker": "",
+   "pdf_page": 215,
+   "printed_page": "196",
+   "form": "Watan, mha su saman uri, kiya hiya.",
+   "alternate_forms": [],
+   "segmented": "watan, mha=su saman uri, kiya hiya.",
+   "gloss": "人名 將.去=你.主格 明天 也 那 DM",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "Watan，你明天也要去，對厚。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Watan, mha su saman uri, kiya hiya.",
+    "Watan，你明天也要去，對厚。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (151a)"
+  },
+  {
+   "id": "ex173_a",
+   "after": "ex172_r1",
+   "source_kind": "numbered_example",
+   "example_number": "173",
+   "subexample": "a",
+   "speaker": "",
+   "pdf_page": 241,
+   "printed_page": "222",
+   "form": "Lmamu ni psaan na ruwan rawa kana duri ka hiyi qhuni kiya.",
+   "alternate_forms": [],
+   "segmented": "l<m>amu ni powsa-an=na ruwan rawa kana duri ka hiyi qhuni kiya.",
+   "gloss": "<主事焦點>撿 和 放-處所焦點=他.屬格 裡面 籃子 全部 再 主格 肉 樹 那",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "（這個小孩）他把所有的水果都撿起來並放到籃子裡。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Lmamu ni psaan na ruwan rawa kana duri ka hiyi qhuni kiya.",
+    "（這個小孩）他把所有的水果都撿起來並放到籃子裡。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (173a); psaan na vs powsa-an=na kept as printed"
+  },
+  {
+   "id": "ex173_a_prime",
+   "after": "ex173_a",
+   "source_kind": "numbered_example",
+   "example_number": "173",
+   "subexample": "a_prime",
+   "speaker": "",
+   "pdf_page": 242,
+   "printed_page": "223",
+   "form": "Naqih hari ka lnglungan su kiya o.",
+   "alternate_forms": [],
+   "segmented": "naqih hari ka lnglung-an=su kiya o.",
+   "gloss": "不好 稍微 主格 想-名物化=你.屬格 那 助詞",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "你的那個想法不是很好喔。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Naqih hari ka lnglungan su kiya o.",
+    "你的那個想法不是很好喔。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (173a′); id ex173_a_prime"
+  },
+  {
+   "id": "ex179_c",
+   "after": "ex178_turn02",
+   "source_kind": "numbered_example",
+   "example_number": "179",
+   "subexample": "c",
+   "speaker": "",
+   "pdf_page": 259,
+   "printed_page": "240",
+   "form": "Gaga sapah ka hiya.",
+   "alternate_forms": [
+    "Ga sapah ka hiya."
+   ],
+   "segmented": "gaga/ga sapah ka hiya.",
+   "gloss": "在 家 主格 他.主格",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "他在家。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Gaga/ga sapah ka hiya.",
+    "他在家。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (179c); gaga/ga as alternative spellings of one S (round 13: \"Gaga/ga are alternative spellings of one S.\")"
+  },
+  {
+   "id": "ex179_d",
+   "after": "ex179_c",
+   "source_kind": "numbered_example",
+   "example_number": "179",
+   "subexample": "d",
+   "speaker": "",
+   "pdf_page": 259,
+   "printed_page": "240",
+   "form": "Gaga ku sapah.",
+   "alternate_forms": [
+    "Ga ku sapah."
+   ],
+   "segmented": "gaga/ga=ku sapah.",
+   "gloss": "在=我.主格 家",
+   "translations": [
+    {
+     "lang": "zho",
+     "text": "我在家。"
+    }
+   ],
+   "notes": [],
+   "printed": [
+    "Gaga/ga ku sapah.",
+    "我在家。"
+   ],
+   "reason": "maintainer 2026-11-29 (round 16), each \"Add as shown\"; (179d); gaga/ga as alternative spellings of one S (round 13: \"Gaga/ga are alternative spellings of one S.\")"
+  }
+ ]
+}
