@@ -9,13 +9,16 @@
     source CDATA #IMPLIED
     audio CDATA #IMPLIED
     glottocode CDATA #IMPLIED
-    dialect CDATA #IMPLIED>
+    dialect CDATA #IMPLIED
+    dictionary (yes) #IMPLIED>
 
 <!ELEMENT S (FORM, FORM?, TRANSL*, PHON*, AUDIO?, W*)>
 <!ATTLIST S
     id CDATA #REQUIRED
     audio_url CDATA #IMPLIED
-    source CDATA #IMPLIED>
+    source CDATA #IMPLIED
+    original_root CDATA #IMPLIED
+    standard_root CDATA #IMPLIED>
 
 <!ELEMENT W (FORM, AUDIO?, TRANSL*, PHON*, M*)>
 <!ATTLIST W

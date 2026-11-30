@@ -19,6 +19,7 @@ regenerated catalogue, and a policy entry (POL-053).
 | `citation` | required | `xs:string` | Human-readable bibliographic citation for the source. Required on every published TEXT (POL-042). |
 | `copyright` | required | `xs:string` | The rights statement under which this text is published. Required on every published TEXT; POL-042 through POL-045 govern what may go here. |
 | `dialect` | optional | `xs:string` | Dialect label, from the canonical list in `dialects.csv` (V036). Together with `xml:lang` this determines language identity and which reference materials apply. |
+| `dictionary` | optional | `yes` | `yes` when this file is a word list or dictionary list — its S elements are entries (headwords and derived forms with definitions), not example sentences (POL-065). Absent on every other file. A source's example sentences and its word list go in separate files. |
 | `glottocode` | optional | `xs:string` | Glottolog code for the variety, where one is useful alongside the ISO 639-3 code. |
 | `id` | required | `xs:string` | Stable public identifier for this text, unique across the published bank (V081). Renaming one breaks external references — see POL-037. |
 | `source` | optional | `xs:string` | Free-text provenance for the whole text — the publication, page, URL or collection it came from. |
@@ -30,7 +31,9 @@ regenerated catalogue, and a policy entry (POL-053).
 | --- | --- | --- | --- |
 | `audio_url` | optional | `xs:string` | Source URL for this sentence's audio, where the recording is addressed by URL rather than by file. |
 | `id` | required | `xs:string` | Sentence identifier, unique across all S, W and M within the file (V039). Part of the public identifier surface (POL-037). A sentence split from another for optional material takes the original's id plus `-opt` (POL-028). |
+| `original_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the root the source files this entry under, spelled as the source spells it (the same orthography as the `original` FORM). Absent where the source assigns the entry no root. Used only in a TEXT that carries `dictionary="yes"`. |
 | `source` | optional | `xs:string` | Sentence-specific provenance — page, column, or editorial note about where this particular sentence came from. |
+| `standard_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the same root as `original_root`, in FormosanBank's common standard orthography (the same orthography as the `standard` FORM). Derived from `original_root`, never written by hand. |
 
 ## `<W>`
 
@@ -81,4 +84,4 @@ regenerated catalogue, and a policy entry (POL-053).
 | `start` | optional | `xs:double` | Start offset in seconds within the referenced audio file. Typed `xs:double`, so non-numeric values fail at schema time. |
 | `url` | optional | `xs:string` | URL the audio can be fetched from, where it is addressed remotely rather than by filename. |
 
-31 attributes across 8 elements.
+34 attributes across 8 elements.

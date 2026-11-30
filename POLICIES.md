@@ -566,6 +566,43 @@ until the published FORMs using it are migrated, and V157 (SOFT) flags it.
 - ILRDF_Dicts: where the source prints an alternative in parentheses in both the
   sentence and its translation, the sentence MAY be kept as printed (maintainer ruling 2026-10-16).
 
+### POL-065 · RULED · 2026-11-30 · dictionaries and word lists
+**A file that is a word list or dictionary list carries `dictionary="yes"` on
+its `TEXT`, and each entry may name its root in two optional `S` attributes,
+`original_root` and `standard_root`.**
+
+- `TEXT/@dictionary` has one allowed value, `yes`. It is present when the file's
+  `S` elements are dictionary entries (headwords and derived forms with their
+  definitions) and absent on every other file.
+- `S/@original_root` is the root the source files the entry under, spelled as
+  the source spells it: the orthography of the `original` FORM (POL-001).
+- `S/@standard_root` is that same root in FormosanBank's common standard
+  orthography: the orthography of the `standard` FORM (POL-002). Like the
+  standard FORM it is derived from the original, never written by hand.
+- Both root attributes are optional. An entry the source assigns no root has
+  neither; they are not used outside a `dictionary="yes"` file.
+- **A source's example sentences and its word list go in separate files.** A
+  dictionary that also prints example sentences (in its entries or in an
+  accompanying grammar sketch) is published as one or more `dictionary="yes"`
+  files for the entries and separate files, without the attribute, for the
+  sentences.
+
+Maintainer (2026-11-30): *"for dictionary corpora (the word lists themselves),
+we are going to add a two new optional XML properties to the S, which are
+original_root and standard_root. It should be obvious what goes in here. We are
+also adding a new optional property to the XML root ("TEXT"), which is
+"dictionary" and has the value "yes" when the XML is a word list / dictionary
+list, rather than example sentences. (This also means that example sentences and
+word / dictionary lists should go in separate XMLs)."*
+
+The three attributes are declared in `QC/validation/xml_template.xsd`
+(POL-053).
+
+Not followed yet by the dictionaries already published: none carries
+`dictionary="yes"` or a root attribute. Extending the rule to them is a to-do
+(maintainer, 2026-11-30: *"a todo is extend this to other dictionaries in our
+corpus"*).
+
 ---
 
 ## 4. Process

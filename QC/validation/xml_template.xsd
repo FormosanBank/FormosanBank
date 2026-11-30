@@ -54,6 +54,12 @@
     </xs:restriction>
   </xs:simpleType>
 
+  <xs:simpleType name="TEXT_dictionary_Type">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="yes"/>
+    </xs:restriction>
+  </xs:simpleType>
+
   <xs:simpleType name="TRANSL_kindOf_Type">
     <xs:restriction base="xs:string">
       <xs:enumeration value="original"/>
@@ -366,6 +372,27 @@
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
+    <xs:attribute name="original_root" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          Dictionary and word-list entries only (POL-065): the root
+          the source files this entry under, spelled as the source
+          spells it (the same orthography as the `original` FORM).
+          Absent where the source assigns the entry no root. Used
+          only in a TEXT that carries `dictionary="yes"`.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+    <xs:attribute name="standard_root" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          Dictionary and word-list entries only (POL-065): the same
+          root as `original_root`, in FormosanBank's common standard
+          orthography (the same orthography as the `standard` FORM).
+          Derived from `original_root`, never written by hand.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
   </xs:complexType>
 
   <!-- TEXT element (root): AUDIO and S are both optional at the schema
@@ -470,6 +497,17 @@
             Dialect label, from the canonical list in `dialects.csv`
             (V036). Together with `xml:lang` this determines language
             identity and which reference materials apply.
+          </xs:documentation>
+        </xs:annotation>
+      </xs:attribute>
+      <xs:attribute name="dictionary" type="TEXT_dictionary_Type">
+        <xs:annotation>
+          <xs:documentation>
+            `yes` when this file is a word list or dictionary list —
+            its S elements are entries (headwords and derived forms
+            with definitions), not example sentences (POL-065).
+            Absent on every other file. A source's example sentences
+            and its word list go in separate files.
           </xs:documentation>
         </xs:annotation>
       </xs:attribute>

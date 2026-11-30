@@ -78,6 +78,7 @@ Optional attributes are:
 * `source`: A more specific source location, chapter, file, or other provenance note.
 * `audio`: The document-level audio filename, or `segmented` when separate clips are used.
 * `glottocode`: A Glottolog code when one is useful for the variety represented.
+* `dictionary`: `yes` when the file is a word list or dictionary list, whose `<S>` elements are entries (headwords and derived forms with definitions) and not example sentences. It is absent on every other file. See [Dictionaries and word lists](#dictionaries-and-word-lists).
 
 A text-only file normally contains one or more `<S>` elements. An audio-only file may instead contain document-level `<AUDIO>` elements and no sentences.
 
@@ -95,6 +96,7 @@ All three require an `id`. IDs for S, W, and M elements must be unique within th
 
 * `audio_url`: A source URL for sentence-level audio.
 * `source`: A sentence-specific provenance note.
+* `original_root` and `standard_root`: In a dictionary file only, the root the source files the entry under, in the source's spelling and in the standard orthography. See [Dictionaries and word lists](#dictionaries-and-word-lists).
 
 `<W>` and `<M>` may also have:
 
@@ -108,6 +110,34 @@ An `<S>` may be empty when an utterance has not yet been transcribed, although t
 **When does the `<W>` level exist?** Word segmentation is judged per *file*. A corpus that is not word-segmented has no `<W>` level at all — the normal state for most of the bank, and not a finding. But a file where some sentences carry a `<W>` tier and others do not is an incomplete segmentation pass, and the unsegmented sentences are reported (soft finding V148). An `<S>` with no `<FORM>` — an untranscribed-audio shell — never counts, because there is no text to segment. The scope here is deliberately the opposite of the `<M>` rule below: a parsed sentence announces itself, but a sentence with no `<W>` announces nothing, so only segmented siblings in the same file make the omission legible. (Policy POL-041.)
 
 **When does the `<M>` level exist?** An `<M>` records parsing that was actually done. A `<W>` with two or more `<M>`s was segmented. A `<W>` with exactly one `<M>` asserts that the word is monomorphemic, so a word gets a single `<M>` only if the source says it is monomorphemic or there is other good evidence (for example, data from the same dialect); an `<M>` is never created just so that a word has one. A `<W>` with no `<M>` means its segmentation is unknown. A corpus without any morpheme segmentation has no `<M>` level at all. Two checks remain: soft finding V144 reports `<M>`-less words inside a parsed sentence so a reviewer can confirm they are deliberate, and hard finding V145 rejects a file that has an `<M>` tier but no segmented word anywhere. (Policy POL-057, which withdraws POL-023's requirement that every `<W>` in a parsed sentence carry an `<M>`.)
+
+***
+
+### Dictionaries and word lists
+
+A file that is a word list or dictionary list is marked `dictionary="yes"` on `<TEXT>`. Each `<S>` is then one entry: the headword or derived form in `<FORM>`, its definition in `<TRANSL>`. Where the source files the entry under a root, the root is recorded on the `<S>`:
+
+* `original_root`: the root as the source spells it, in the same orthography as the `original` FORM.
+* `standard_root`: the same root in the standard orthography, like the `standard` FORM. It is derived from `original_root`, never written by hand.
+
+```xml
+<TEXT
+    id="sample_paiwan_dictionary"
+    citation="Example dictionary citation."
+    BibTeX_citation="@book{sample_paiwan_dictionary}"
+    copyright="CC BY-SA 4.0"
+    xml:lang="pwn"
+    dialect="Central"
+    dictionary="yes">
+    <S id="sample_paiwan_dictionary_S1" original_root="qaɫa" standard_root="qalja">
+        <FORM kindOf="original">ta-qaɫá-n</FORM>
+        <FORM kindOf="standard">taqaljan</FORM>
+        <TRANSL xml:lang="eng">(one) entire village; fellow villagers</TRANSL>
+    </S>
+</TEXT>
+```
+
+Both root attributes are optional: an entry the source assigns no root has neither, and they are not used outside a `dictionary="yes"` file. A source's example sentences and its word list go in **separate files**: the sentences in ordinary files without the attribute, the entries in `dictionary="yes"` files. See POL-065 in the [policies](policies.md).
 
 ***
 
@@ -317,6 +347,7 @@ This table is generated from `QC/validation/xml_template.xsd` in the FormosanBan
 | `citation` | required | `xs:string` | Human-readable bibliographic citation for the source. Required on every published TEXT (POL-042). |
 | `copyright` | required | `xs:string` | The rights statement under which this text is published. Required on every published TEXT; POL-042 through POL-045 govern what may go here. |
 | `dialect` | optional | `xs:string` | Dialect label, from the canonical list in `dialects.csv` (V036). Together with `xml:lang` this determines language identity and which reference materials apply. |
+| `dictionary` | optional | `yes` | `yes` when this file is a word list or dictionary list — its S elements are entries (headwords and derived forms with definitions), not example sentences (POL-065). Absent on every other file. A source's example sentences and its word list go in separate files. |
 | `glottocode` | optional | `xs:string` | Glottolog code for the variety, where one is useful alongside the ISO 639-3 code. |
 | `id` | required | `xs:string` | Stable public identifier for this text, unique across the published bank (V081). Renaming one breaks external references — see POL-037. |
 | `source` | optional | `xs:string` | Free-text provenance for the whole text — the publication, page, URL or collection it came from. |
@@ -328,7 +359,9 @@ This table is generated from `QC/validation/xml_template.xsd` in the FormosanBan
 | --- | --- | --- | --- |
 | `audio_url` | optional | `xs:string` | Source URL for this sentence's audio, where the recording is addressed by URL rather than by file. |
 | `id` | required | `xs:string` | Sentence identifier, unique across all S, W and M within the file (V039). Part of the public identifier surface (POL-037). A sentence split from another for optional material takes the original's id plus `-opt` (POL-028). |
+| `original_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the root the source files this entry under, spelled as the source spells it (the same orthography as the `original` FORM). Absent where the source assigns the entry no root. Used only in a TEXT that carries `dictionary="yes"`. |
 | `source` | optional | `xs:string` | Sentence-specific provenance — page, column, or editorial note about where this particular sentence came from. |
+| `standard_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the same root as `original_root`, in FormosanBank's common standard orthography (the same orthography as the `standard` FORM). Derived from `original_root`, never written by hand. |
 
 #### `<W>`
 
@@ -379,4 +412,4 @@ This table is generated from `QC/validation/xml_template.xsd` in the FormosanBan
 | `start` | optional | `xs:double` | Start offset in seconds within the referenced audio file. Typed `xs:double`, so non-numeric values fail at schema time. |
 | `url` | optional | `xs:string` | URL the audio can be fetched from, where it is addressed remotely rather than by filename. |
 
-30 attributes across 8 elements.
+34 attributes across 8 elements.
