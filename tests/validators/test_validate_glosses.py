@@ -1755,3 +1755,23 @@ def test_V153_cjk_placeholder_tilde_is_not_a_boundary(tmp_path):
             + _w("W1", "pa-alap", {"zho": "使動-把~抓住"}) + "</S>")
     proc = _run_validate_glosses(_write_xml(tmp_path, "a.xml", body).parent)
     assert "V153" not in proc.stdout + proc.stderr
+
+
+# The hyphen before an infix gloss is not written under the Leipzig rules, so V153 also
+# reads '動詞化<主事焦點>刷' as '動詞化-<主事焦點>刷' (maintainer, 2026-11-30).
+def test_V153_accepts_unwritten_hyphen_before_infix_gloss():
+    xml = _unclear_s(_w("W1", "emp-t-r&lt;m&gt;isuh", {"zho": "將要-動詞化&lt;主事焦點&gt;刷"})
+                     + _w("W2", "ne-h&lt;em&gt;ici", {"zho": "完成貌&lt;主事焦點&gt;留"}))
+    assert _findings_for(gloss_rules.v153_gloss_pieces_match_morphemes, xml) == []
+
+
+def test_V153_one_stem_glossed_around_its_infix_still_passes():
+    """'主事焦點<完成貌>吃' for m<n>ekan: the form has one stem plus the infix; the reading
+    as written still matches, so the alternative reading must not create a finding."""
+    xml = _unclear_s(_w("W1", "m&lt;n&gt;ekan", {"zho": "主事焦點&lt;完成貌&gt;吃"}))
+    assert _findings_for(gloss_rules.v153_gloss_pieces_match_morphemes, xml) == []
+
+
+def test_V153_infix_reading_does_not_hide_a_real_shortfall():
+    xml = _unclear_s(_w("W1", "a-b-c&lt;um&gt;d", {"zho": "甲&lt;主事焦點&gt;丁"}))
+    assert len(_findings_for(gloss_rules.v153_gloss_pieces_match_morphemes, xml)) == 1

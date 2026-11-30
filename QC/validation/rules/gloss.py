@@ -939,6 +939,20 @@ _CJK_PLACEHOLDER_TILDE = re.compile(r"(?<=[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufa
 _V153_GATE = r"[-=<~]"
 
 
+# Under the Leipzig Glossing Rules no hyphen is written before an infix gloss, so
+# '將要-動詞化<主事焦點>刷' (for emp-t-r<m>isuh) leaves the boundary between 動詞化 and
+# <主事焦點>刷 unwritten. V153 also accepts the reading with that hyphen in place
+# (maintainer, 2026-11-30: "For purposes of the check, they really should be interpreted as
+# if they were "將要-動詞化-<主事焦點>刷" and "完成貌-<主事焦點>留""). Only as an alternative:
+# other corpora write text<infix>text for one stem ('主事焦點<完成貌>吃' for m<n>ekan).
+_UNWRITTEN_INFIX_BOUNDARY = re.compile(r"(?<=[^\s\-=~<>])(?=<[^>/]+>[^\s\-=~<>])")
+
+
+def _gloss_piece_readings(gloss: str) -> set:
+    """The piece counts a gloss allows: as written, and with the unwritten hyphen before an infix."""
+    return {_gloss_pieces(gloss), _gloss_pieces(_UNWRITTEN_INFIX_BOUNDARY.sub("-", gloss or ""))}
+
+
 def _gloss_pieces(gloss: str) -> int:
     """Morphemes a gloss claims: [-=~] pieces plus one per angle-bracket infix ('~' = reduplication, 2026-11-27)."""
     gloss = _CJK_PLACEHOLDER_TILDE.sub("", gloss or "")
@@ -999,7 +1013,7 @@ def v153_gloss_pieces_match_morphemes(
             gloss = gloss_text(t)
             if not gloss:
                 continue
-            if _gloss_pieces(gloss) != n:
+            if n not in _gloss_piece_readings(gloss):
                 bad += 1
                 if not example:
                     example = f"{form!r} ({n}) vs {gloss!r} ({_gloss_pieces(gloss)})"
