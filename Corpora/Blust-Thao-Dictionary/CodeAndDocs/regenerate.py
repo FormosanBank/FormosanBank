@@ -234,6 +234,10 @@ def canonical_build(
     # a review page; same-form-rulings.json records the verdicts.
     run([str(python), str(ROOT / "CodeAndDocs" / "apply_same_form_rulings.py"),
          "--path", str(output_dir)])
+    # 6d. With the surviving S ids final, a form filed under a numbered
+    # homograph root says which one by the id of that root's own record.
+    run([str(python), str(ROOT / "CodeAndDocs" / "root_reference_notes.py"),
+         "--path", str(output_dir)])
     # 7. Standard gloss tier (POL-036, additive) for Blust's labels on the
     # illustrated words. Only the examples files: the five texts keep exactly
     # the interlinear glosses Blust printed (maintainer, 2026-11-26: "the texts
@@ -247,6 +251,20 @@ def canonical_build(
              "--rules", str(formosanbank / "Glossing" / "ConversionTables"
                             / "Blust-Thao-Dictionary.rules.tsv"),
              "--write"])
+    # 7b. POL-066: the dictionary entries carry Blust's focus code as
+    # voice="AF|PF|LF" on the word's original FORM (build_entry_xml.py). The
+    # same conversion table gives the standard FORM its AV/PV/LV. Voice only:
+    # an entry has no word gloss to standardize. (The examples files get the
+    # attribute from the full run above.)
+    for entries in sorted(output_dir.glob("blust_2003_thao_entries_*.xml")):
+        run([str(python),
+             str(formosanbank / "QC" / "glossing" / "apply_gloss_standard.py"),
+             "--path", str(entries),
+             "--table", str(formosanbank / "Glossing" / "ConversionTables"
+                            / "Blust-Thao-Dictionary.tsv"),
+             "--rules", str(formosanbank / "Glossing" / "ConversionTables"
+                            / "Blust-Thao-Dictionary.rules.tsv"),
+             "--voice-attribute-only", "--write"])
     # 8. After standardization, the one exception to "the texts keep exactly
     # the glosses Blust printed": three standard-tier glosses in text 2
     # (maintainer, 2026-11-29: "The two cases when izahay is glossed as
