@@ -13,14 +13,32 @@ file's `TEXT`):
 
 | Folder | `xml:lang` | `dialect` | Files |
 | --- | --- | --- | --- |
-| `XML/Paiwan/` | `pwn` (Paiwan) | `unknown` | 80 |
-| `XML/Paiwan/` | `pwn` (Paiwan) | `Southern` | 2 (`Whitehorn_Paiwan_01A_4.xml`, `Whitehorn_Paiwan_02A_2.xml`) |
+| `XML/Paiwan/` | `pwn` (Paiwan) | `unknown` | 68 |
+| `XML/Paiwan/` | `pwn` (Paiwan) | `Northern` | 9 (7 by Kerker of Cimor village, 2 by Pari of Valoro village; listed below) |
+| `XML/Paiwan/` | `pwn` (Paiwan) | `Southern` | 5 (`Whitehorn_Paiwan_01A_4.xml`, `Whitehorn_Paiwan_02A_2.xml`, and the 3 Sekimon recordings listed below) |
 | `XML/Atayal/` | `tay` (Atayal) | `unknown` | 3 |
 | `XML/Amis/` | `ami` (Amis) | `unknown` | 1 |
 | `XML/Seediq/` | `trv` (Seediq) | `unknown` | 1 |
 
-For all but the two Southern Paiwan recordings, the source does not record a
-dialect FormosanBank recognises.
+How the Paiwan labels were assigned (maintainer decisions of 2026-11-30):
+
+- `Southern`, `Whitehorn_Paiwan_01A_4` and `02A_2` (Rapi): Whitehorn's accession forms say
+  "Paiwan (southern dialect)" and "Paiwan (south)".
+- `Northern`, Kerker "from Cimor village": `Whitehorn_2010.5_02a`, `2010.7_01a_1`,
+  `2010.8_01a`, `2010.8_02a`, `2010.8_02b`, `2010.10_02a_1`, `2010.13_01c`. Cimor is Tjimur/三地,
+  in 三地門鄉, a Northern township.
+- `Northern`, Pari "from Valoro village": `Whitehorn_Paiwan_01A_1`, `01A_6`. Valoro is taken to be
+  Vaɫulu/馬兒, also in 三地門鄉. The identification rests on the spelling.
+- `Southern`, recorded "in Sekimon": `Whitehorn_2010.12_01a_1`, `_2`, `_3`. Sekimon is taken to be
+  石門, in 牡丹鄉, a Southern township. The source names only where these were recorded, not
+  where the speaker was from.
+- Everything else stays `unknown`, including the Dinlepan choir hymn (`2010.12_02a_3`) and the
+  "Masilid village" recordings. The 1954 Pingtung recordings were made in Pingtung town with
+  speakers "from various dialect areas" (Early & Whitehorn 2003, ch. 1), so "Pingtung" alone
+  says nothing about dialect.
+
+The evidence for these identifications is in
+`Formosan-Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md` (dev repository).
 The one `trv` file has `dialect="unknown"`, which FormosanBank reads as
 Seediq, not Truku.
 
