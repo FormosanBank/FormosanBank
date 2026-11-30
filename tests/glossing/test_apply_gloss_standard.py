@@ -1019,3 +1019,68 @@ def test_rules_without_atoms_lines_convert_exactly_as_before(tmp_path):
     p = run(d, t, r)
     assert p.returncode == 0, p.stderr
     assert m_standards(d) == {"w1m1": ["3.S.GEN"], "w2m1": ["AV-I.wonder"], "w3m1": ["eat(AV)"]}
+
+
+# ---- +novoice context condition (maintainer 2026-11-30, double-duty batch
+# stage-2 gate: "Approved — add +novoice and run stage 2."): a CONTEXT-CONVERT
+# fires only when the word carries no voice code at all — including voice
+# fused into a lexical gloss (eat(AV)), which no form condition can see ----
+
+NOVOICE_TABLE = [
+    ("CAUS", "10", "KEEP", "CAUS", "registry", "", ""),
+    ("AF", "10", "CONVERT", "AV", "voice ruling", "", ""),
+    ("PV", "5", "KEEP", "PV", "Leipzig", "", ""),
+]
+NOVOICE_RULES = RULES + [
+    ("RULE7-PARENS", "RULE7-PARENS", "parens hold codes"),
+    ("CAUS&pa&+novoice", "CONTEXT-CONVERT→CAUS.AV", "bare causative is the AV member"),
+]
+NOVOICE_XML = """<TEXT xml:lang="xnb" id="t9">
+<S id="s1">
+  <FORM kindOf="original">x</FORM>
+  <W id="w1"><FORM>pakan</FORM>
+    <TRANSL xml:lang="eng" kindOf="original">CAUS-eat</TRANSL>
+    <M id="m11"><FORM>pa</FORM><TRANSL xml:lang="eng" kindOf="original">CAUS</TRANSL></M>
+    <M id="m12"><FORM>kan</FORM><TRANSL xml:lang="eng" kindOf="original">eat</TRANSL></M>
+  </W>
+  <W id="w2"><FORM>pakanen</FORM>
+    <TRANSL xml:lang="eng" kindOf="original">CAUS-eat-PV</TRANSL>
+    <M id="m21"><FORM>pa</FORM><TRANSL xml:lang="eng" kindOf="original">CAUS</TRANSL></M>
+    <M id="m22"><FORM>kan</FORM><TRANSL xml:lang="eng" kindOf="original">eat</TRANSL></M>
+    <M id="m23"><FORM>-en</FORM><TRANSL xml:lang="eng" kindOf="original">PV</TRANSL></M>
+  </W>
+  <W id="w3"><FORM>pakun</FORM>
+    <TRANSL xml:lang="eng" kindOf="original">CAUS-eat(AF)</TRANSL>
+    <M id="m31"><FORM>pa</FORM><TRANSL xml:lang="eng" kindOf="original">CAUS</TRANSL></M>
+    <M id="m32"><FORM>kun</FORM><TRANSL xml:lang="eng" kindOf="original">eat(AF)</TRANSL></M>
+  </W>
+</S>
+</TEXT>"""
+
+
+def test_novoice_converts_only_the_bare_word(tmp_path):
+    d = tmp_path / "XML"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "a.xml").write_text(NOVOICE_XML, encoding="utf-8")
+    t = tmp_path / "table.tsv"
+    with open(t, "w", newline="") as h:
+        w = csv.writer(h, delimiter="\t", lineterminator="\n")
+        w.writerow(["source_code", "count", "status", "standard", "basis",
+                    "notes", "language_overrides"])
+        w.writerows(NOVOICE_TABLE)
+    r = tmp_path / "rules.tsv"
+    with open(r, "w", newline="") as h:
+        w = csv.writer(h, delimiter="\t", lineterminator="\n")
+        w.writerow(["pattern", "replacement", "description"])
+        w.writerows(NOVOICE_RULES)
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    _, g = glosses(d)
+    # bare causative: CAUS -> CAUS.AV (word and morpheme tiers)
+    assert g["m11"][("standard",)] == "CAUS.AV"
+    assert g["w1"][("standard",)] == "CAUS.AV-eat"
+    # voice on another morpheme (-en PV): the causal affix doesn't get .AV
+    assert g["m21"][("standard",)] == "CAUS"
+    # voice fused into the root's lexical gloss (eat(AF) -> eat(AV)): no form
+    # condition can see it, +novoice must
+    assert g["m31"][("standard",)] == "CAUS"

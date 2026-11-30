@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" ?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 1, Text 3, Erin Asai, printed pages 42-43, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001">
         <FORM kindOf="original">ni-kuli-sivatə cakəranə sua vərəŋa, i-vatu sua canumu tatia.</FORM>
@@ -12,14 +12,14 @@
             <FORM kindOf="standard">ni-kuri-sivate</FORM>
             <PHON kindOf="standard">niku[r|ɾ]isivate</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-block-sideways</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV-block-sideways</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-block-sideways</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W001_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W001_M02">
                 <FORM kindOf="original">kuli</FORM>
@@ -27,7 +27,7 @@
                 <FORM kindOf="standard">kuri</FORM>
                 <PHON kindOf="standard">ku[r|ɾ]i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">block</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">block</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">block</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W001_M03">
                 <FORM kindOf="original">sivatə</FORM>
@@ -35,7 +35,7 @@
                 <FORM kindOf="standard">sivate</FORM>
                 <PHON kindOf="standard">sivate</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">sideways</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">sideways</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">sideways</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W002">
@@ -51,7 +51,7 @@
                 <FORM kindOf="standard">cakerane</FORM>
                 <PHON kindOf="standard">ʦake[r|ɾ]ane</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">river</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">river</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">river</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W003">
@@ -67,7 +67,7 @@
                 <FORM kindOf="standard">sua</FORM>
                 <PHON kindOf="standard">sua</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W004">
@@ -83,7 +83,7 @@
                 <FORM kindOf="standard">verenga</FORM>
                 <PHON kindOf="standard">ve[r|ɾ]eŋa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">eel</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eel</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">eel</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W005">
@@ -99,7 +99,7 @@
                 <FORM kindOf="standard">i</FORM>
                 <PHON kindOf="standard">i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">I</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">I</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">I</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W005_M02">
                 <FORM kindOf="original">vatu</FORM>
@@ -107,7 +107,7 @@
                 <FORM kindOf="standard">vatu</FORM>
                 <PHON kindOf="standard">vatu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W006">
@@ -123,7 +123,7 @@
                 <FORM kindOf="standard">sua</FORM>
                 <PHON kindOf="standard">sua</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W007">
@@ -139,7 +139,7 @@
                 <FORM kindOf="standard">canumu</FORM>
                 <PHON kindOf="standard">ʦanumu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">water</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">water</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">water</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0001_W008">
@@ -155,7 +155,7 @@
                 <FORM kindOf="standard">tatia</FORM>
                 <PHON kindOf="standard">tatia</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">big</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">big</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">big</TRANSL>
             </M>
         </W>
     </S>
@@ -178,7 +178,7 @@
                 <FORM kindOf="standard">mata</FORM>
                 <PHON kindOf="standard">mata</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">AV.get</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">get(AV)</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">get(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0002_W001_M02">
                 <FORM kindOf="original">cuvu</FORM>
@@ -186,7 +186,7 @@
                 <FORM kindOf="standard">cuvu</FORM>
                 <PHON kindOf="standard">ʦuvu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0002_W001_M03">
                 <FORM kindOf="original">cuvuŋu</FORM>
@@ -194,7 +194,7 @@
                 <FORM kindOf="standard">cuvungu</FORM>
                 <PHON kindOf="standard">ʦuvuŋu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">gather</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">gather</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">gather</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0002_W002">
@@ -210,7 +210,7 @@
                 <FORM kindOf="standard">sua</FORM>
                 <PHON kindOf="standard">sua</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0002_W003">
@@ -226,7 +226,7 @@
                 <FORM kindOf="standard">cau</FORM>
                 <PHON kindOf="standard">ʦau</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">person</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">person</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">person</TRANSL>
             </M>
         </W>
     </S>
@@ -249,7 +249,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0003_W001_M02">
                 <FORM kindOf="original">mu</FORM>
@@ -257,7 +257,7 @@
                 <FORM kindOf="standard">mu</FORM>
                 <PHON kindOf="standard">mu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0003_W001_M03">
                 <FORM kindOf="original">ʔuna</FORM>
@@ -265,7 +265,7 @@
                 <FORM kindOf="standard">'una</FORM>
                 <PHON kindOf="standard">ʔuna</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">live</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">live</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">live</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0003_W002">
@@ -281,7 +281,7 @@
                 <FORM kindOf="standard">tanu'ung'incu</FORM>
                 <PHON kindOf="standard">tanuʔuŋʔinʦu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">place.name</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">place.name</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">place.name</TRANSL>
             </M>
         </W>
     </S>
@@ -304,7 +304,7 @@
                 <FORM kindOf="standard">karanana</FORM>
                 <PHON kindOf="standard">ka[r|ɾ]anana</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">others</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">others</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">others</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0004_W002">
@@ -320,7 +320,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0004_W002_M02">
                 <FORM kindOf="original">mu</FORM>
@@ -328,7 +328,7 @@
                 <FORM kindOf="standard">mu</FORM>
                 <PHON kindOf="standard">mu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0004_W002_M03">
                 <FORM kindOf="original">ʔuna</FORM>
@@ -336,7 +336,7 @@
                 <FORM kindOf="standard">'una</FORM>
                 <PHON kindOf="standard">ʔuna</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">live</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">live</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">live</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0004_W003">
@@ -352,7 +352,7 @@
                 <FORM kindOf="standard">nauserana</FORM>
                 <PHON kindOf="standard">nause[r|ɾ]ana</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">place.name</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">place.name</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">place.name</TRANSL>
             </M>
         </W>
     </S>
@@ -375,7 +375,7 @@
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0005_W001_M02">
                 <FORM kindOf="original">məməkə</FORM>
@@ -383,7 +383,7 @@
                 <FORM kindOf="standard">memeke</FORM>
                 <PHON kindOf="standard">memeke</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">worry</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">worry</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">worry</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0005_W002">
@@ -399,7 +399,7 @@
                 <FORM kindOf="standard">'akia</FORM>
                 <PHON kindOf="standard">ʔakia</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">not.have</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">not.have</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">not.have</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0005_W003">
@@ -415,7 +415,7 @@
                 <FORM kindOf="standard">apuru</FORM>
                 <PHON kindOf="standard">apu[r|ɾ]u</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">fire</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">fire</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">fire</TRANSL>
             </M>
         </W>
     </S>
@@ -438,7 +438,7 @@
                 <FORM kindOf="standard">pu</FORM>
                 <PHON kindOf="standard">pu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">say</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">say</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0006_W001_M02">
                 <FORM kindOf="original">kari</FORM>
@@ -446,7 +446,7 @@
                 <FORM kindOf="standard">kari</FORM>
                 <PHON kindOf="standard">ka[r|ɾ]i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0006_W001_M03">
                 <FORM kindOf="original">kari</FORM>
@@ -454,7 +454,7 @@
                 <FORM kindOf="standard">kari</FORM>
                 <PHON kindOf="standard">ka[r|ɾ]i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">word</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">word</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">word</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0006_W001_M04">
                 <FORM kindOf="original">=kani</FORM>
@@ -462,7 +462,7 @@
                 <FORM kindOf="standard">=kani</FORM>
                 <PHON kindOf="standard">kani</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">said</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">said</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">said</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0006_W002">
@@ -478,7 +478,7 @@
                 <FORM kindOf="standard">'una</FORM>
                 <PHON kindOf="standard">ʔuna</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">have</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">have</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">have</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0006_W002_M02">
                 <FORM kindOf="original">ʔincu</FORM>
@@ -486,7 +486,7 @@
                 <FORM kindOf="standard">'incu</FORM>
                 <PHON kindOf="standard">ʔinʦu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">good.luck.dream</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">good.luck.dream</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">good.luck.dream</TRANSL>
             </M>
         </W>
     </S>
@@ -509,7 +509,7 @@
                 <FORM kindOf="standard">i</FORM>
                 <PHON kindOf="standard">i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">I</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">I</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">I</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0007_W001_M02">
                 <FORM kindOf="original">vatu</FORM>
@@ -517,7 +517,7 @@
                 <FORM kindOf="standard">vatu</FORM>
                 <PHON kindOf="standard">vatu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0007_W002">
@@ -533,7 +533,7 @@
                 <FORM kindOf="standard">sua</FORM>
                 <PHON kindOf="standard">sua</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0007_W003">
@@ -549,7 +549,7 @@
                 <FORM kindOf="standard">ta'urungu</FORM>
                 <PHON kindOf="standard">taʔu[r|ɾ]uŋu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">muntjac</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">muntjac</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">muntjac</TRANSL>
             </M>
         </W>
     </S>
@@ -572,7 +572,7 @@
                 <FORM kindOf="standard">ka'ane</FORM>
                 <PHON kindOf="standard">kaʔane</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NEG</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NEG</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NEG</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0008_W002">
@@ -588,7 +588,7 @@
                 <FORM kindOf="standard">m</FORM>
                 <PHON kindOf="standard">m</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0008_W002_M02">
                 <FORM kindOf="original">ia</FORM>
@@ -596,7 +596,7 @@
                 <FORM kindOf="standard">ia</FORM>
                 <PHON kindOf="standard">ia</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">IA</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IA</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">IA</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0008_W002_M03">
                 <FORM kindOf="original">ʔicəpə</FORM>
@@ -604,7 +604,7 @@
                 <FORM kindOf="standard">'icepe</FORM>
                 <PHON kindOf="standard">ʔiʦepe</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">fear</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">fear</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">fear</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0008_W003">
@@ -620,7 +620,7 @@
                 <FORM kindOf="standard">canumu</FORM>
                 <PHON kindOf="standard">ʦanumu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">water</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">water</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">water</TRANSL>
             </M>
         </W>
     </S>
@@ -643,7 +643,7 @@
                 <FORM kindOf="standard">mu</FORM>
                 <PHON kindOf="standard">mu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0009_W001_M02">
                 <FORM kindOf="original">caanə</FORM>
@@ -651,7 +651,7 @@
                 <FORM kindOf="standard">caane</FORM>
                 <PHON kindOf="standard">ʦaane</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">leave</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">leave</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">leave</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0009_W002">
@@ -667,7 +667,7 @@
                 <FORM kindOf="standard">mu</FORM>
                 <PHON kindOf="standard">mu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0009_W002_M02">
                 <FORM kindOf="original">kusa</FORM>
@@ -675,7 +675,7 @@
                 <FORM kindOf="standard">kusa</FORM>
                 <PHON kindOf="standard">kusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">go.toward</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">go.toward</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">go.toward</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0009_W003">
@@ -691,7 +691,7 @@
                 <FORM kindOf="standard">nauserana</FORM>
                 <PHON kindOf="standard">nause[r|ɾ]ana</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">place.name</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">place.name</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">place.name</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0009_W004">
@@ -707,7 +707,7 @@
                 <FORM kindOf="standard">um</FORM>
                 <PHON kindOf="standard">um</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0009_W004_M02">
                 <FORM kindOf="original">avici</FORM>
@@ -715,7 +715,7 @@
                 <FORM kindOf="standard">avici</FORM>
                 <PHON kindOf="standard">aviʦi</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">bring</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">bring</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">bring</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0009_W005">
@@ -731,7 +731,7 @@
                 <FORM kindOf="standard">apuru</FORM>
                 <PHON kindOf="standard">apu[r|ɾ]u</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">fire</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">fire</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">fire</TRANSL>
             </M>
         </W>
     </S>
@@ -747,14 +747,14 @@
             <FORM kindOf="standard">ma-cang-cangare</FORM>
             <PHON kindOf="standard">maʦaŋʦaŋa[r|ɾ]e</PHON>
             <TRANSL xml:lang="eng" kindOf="original">STA-RED-happy</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">STAT-RED-happy</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">STAT.AV-RED-happy</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0010_W001_M01">
                 <FORM kindOf="original">ma</FORM>
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">STA</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">STAT</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">STAT.AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0010_W001_M02">
                 <FORM kindOf="original">caŋ</FORM>
@@ -762,7 +762,7 @@
                 <FORM kindOf="standard">cang</FORM>
                 <PHON kindOf="standard">ʦaŋ</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0010_W001_M03">
                 <FORM kindOf="original">caŋarə</FORM>
@@ -770,7 +770,7 @@
                 <FORM kindOf="standard">cangare</FORM>
                 <PHON kindOf="standard">ʦaŋa[r|ɾ]e</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">happy</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">happy</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">happy</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0010_W002">
@@ -786,7 +786,7 @@
                 <FORM kindOf="standard">cau</FORM>
                 <PHON kindOf="standard">ʦau</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">person</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">person</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">person</TRANSL>
             </M>
         </W>
     </S>
@@ -809,7 +809,7 @@
                 <FORM kindOf="standard">pu</FORM>
                 <PHON kindOf="standard">pu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">tell</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">tell</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">tell</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0011_W001_M02">
                 <FORM kindOf="original">kari</FORM>
@@ -817,7 +817,7 @@
                 <FORM kindOf="standard">kari</FORM>
                 <PHON kindOf="standard">ka[r|ɾ]i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0011_W001_M03">
                 <FORM kindOf="original">kari</FORM>
@@ -825,7 +825,7 @@
                 <FORM kindOf="standard">kari</FORM>
                 <PHON kindOf="standard">ka[r|ɾ]i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">word</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">word</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">word</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0011_W002">
@@ -841,7 +841,7 @@
                 <FORM kindOf="standard">'una</FORM>
                 <PHON kindOf="standard">ʔuna</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">have</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">have</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">have</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0011_W002_M02">
                 <FORM kindOf="original">ʔincu</FORM>
@@ -849,7 +849,7 @@
                 <FORM kindOf="standard">'incu</FORM>
                 <PHON kindOf="standard">ʔinʦu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">good.luck.dream</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">good.luck.dream</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">good.luck.dream</TRANSL>
             </M>
         </W>
     </S>
@@ -872,7 +872,7 @@
                 <FORM kindOf="standard">i</FORM>
                 <PHON kindOf="standard">i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">I</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">I</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">I</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0012_W001_M02">
                 <FORM kindOf="original">vatu</FORM>
@@ -880,7 +880,7 @@
                 <FORM kindOf="standard">vatu</FORM>
                 <PHON kindOf="standard">vatu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0012_W002">
@@ -896,7 +896,7 @@
                 <FORM kindOf="standard">sua</FORM>
                 <PHON kindOf="standard">sua</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0012_W003">
@@ -912,7 +912,7 @@
                 <FORM kindOf="standard">vavuru</FORM>
                 <PHON kindOf="standard">vavu[r|ɾ]u</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">wild.pig</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">wild.pig</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">wild.pig</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0012_W004">
@@ -928,7 +928,7 @@
                 <FORM kindOf="standard">k-aene</FORM>
                 <PHON kindOf="standard">kaene</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0012_W004_M02">
                 <FORM kindOf="original">-um-</FORM>
@@ -936,7 +936,7 @@
                 <FORM kindOf="standard">-um-</FORM>
                 <PHON kindOf="standard">um</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">&lt;AV&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0012_W005">
@@ -952,7 +952,7 @@
                 <FORM kindOf="standard">verenga</FORM>
                 <PHON kindOf="standard">ve[r|ɾ]eŋa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">eel</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eel</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">eel</TRANSL>
             </M>
         </W>
     </S>
@@ -975,7 +975,7 @@
                 <FORM kindOf="standard">'akia</FORM>
                 <PHON kindOf="standard">ʔakia</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">not.have</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">not.have</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">not.have</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0013_W001_M02">
                 <FORM kindOf="original">=cu</FORM>
@@ -983,7 +983,7 @@
                 <FORM kindOf="standard">=cu</FORM>
                 <PHON kindOf="standard">ʦu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">COS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">COS</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">COS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0013_W002">
@@ -999,7 +999,7 @@
                 <FORM kindOf="standard">canumu</FORM>
                 <PHON kindOf="standard">ʦanumu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">water</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">water</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">water</TRANSL>
             </M>
         </W>
     </S>
@@ -1022,7 +1022,7 @@
                 <FORM kindOf="standard">pu</FORM>
                 <PHON kindOf="standard">pu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">say</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">say</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W001_M02">
                 <FORM kindOf="original">kari</FORM>
@@ -1030,7 +1030,7 @@
                 <FORM kindOf="standard">kari</FORM>
                 <PHON kindOf="standard">ka[r|ɾ]i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W001_M03">
                 <FORM kindOf="original">kari</FORM>
@@ -1038,7 +1038,7 @@
                 <FORM kindOf="standard">kari</FORM>
                 <PHON kindOf="standard">ka[r|ɾ]i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">word</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">word</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">word</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W002">
@@ -1054,7 +1054,7 @@
                 <FORM kindOf="standard">sua</FORM>
                 <PHON kindOf="standard">sua</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W003">
@@ -1070,7 +1070,7 @@
                 <FORM kindOf="standard">vavuru</FORM>
                 <PHON kindOf="standard">vavu[r|ɾ]u</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">wild.pig</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">wild.pig</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">wild.pig</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W004">
@@ -1086,7 +1086,7 @@
                 <FORM kindOf="standard">vua</FORM>
                 <PHON kindOf="standard">vua</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">give</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">give</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">give</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W004_M02">
                 <FORM kindOf="original">u</FORM>
@@ -1094,7 +1094,7 @@
                 <FORM kindOf="standard">u</FORM>
                 <PHON kindOf="standard">u</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">UV.IMP</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PV.IMP</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PV.IMP</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W004_M03">
                 <FORM kindOf="original">=ku</FORM>
@@ -1102,7 +1102,7 @@
                 <FORM kindOf="standard">=ku</FORM>
                 <PHON kindOf="standard">ku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1SG.NOM</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.NOM</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W005">
@@ -1118,7 +1118,7 @@
                 <FORM kindOf="standard">kaen</FORM>
                 <PHON kindOf="standard">kaen</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0014_W005_M02">
                 <FORM kindOf="original">a</FORM>
@@ -1126,7 +1126,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NMLZ</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NMLZ</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NMLZ</TRANSL>
             </M>
         </W>
     </S>
@@ -1149,7 +1149,7 @@
                 <FORM kindOf="standard">vua</FORM>
                 <PHON kindOf="standard">vua</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">give</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">give</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">give</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0015_W001_M02">
                 <FORM kindOf="original">ən</FORM>
@@ -1157,7 +1157,7 @@
                 <FORM kindOf="standard">en</FORM>
                 <PHON kindOf="standard">en</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">UV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0015_W001_M03">
                 <FORM kindOf="original">ai</FORM>
@@ -1165,7 +1165,7 @@
                 <FORM kindOf="standard">ai</FORM>
                 <PHON kindOf="standard">ai</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NEUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NEUT</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">NEUT</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0015_W002">
@@ -1181,7 +1181,7 @@
                 <FORM kindOf="standard">'inia</FORM>
                 <PHON kindOf="standard">ʔinia</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3PL.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">3PL.OBL</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3PL.OBL</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0015_W003">
@@ -1197,7 +1197,7 @@
                 <FORM kindOf="standard">nakeve</FORM>
                 <PHON kindOf="standard">nakeve</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">thing</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">thing</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">thing</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0015_W004">
@@ -1213,7 +1213,7 @@
                 <FORM kindOf="standard">pira</FORM>
                 <PHON kindOf="standard">pi[r|ɾ]a</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">give</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">give</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">give</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0015_W005">
@@ -1229,7 +1229,7 @@
                 <FORM kindOf="standard">vangevange</FORM>
                 <PHON kindOf="standard">vaŋevaŋe</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">all</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">all</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">all</TRANSL>
             </M>
         </W>
     </S>
@@ -1252,7 +1252,7 @@
                 <FORM kindOf="standard">nuari</FORM>
                 <PHON kindOf="standard">nua[r|ɾ]i</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">from.now.on</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">from.now.on</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">from.now.on</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W002">
@@ -1268,7 +1268,7 @@
                 <FORM kindOf="standard">ia</FORM>
                 <PHON kindOf="standard">ia</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">TOP</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">TOP</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">TOP</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W003">
@@ -1284,7 +1284,7 @@
                 <FORM kindOf="standard">ka</FORM>
                 <PHON kindOf="standard">ka</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">have</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">have</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">have</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W003_M02">
                 <FORM kindOf="original">caalai</FORM>
@@ -1292,7 +1292,7 @@
                 <FORM kindOf="standard">caarai</FORM>
                 <PHON kindOf="standard">ʦaa[r|ɾ]ai</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">pity</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">pity</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">pity</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W003_M03">
                 <FORM kindOf="original">au</FORM>
@@ -1300,7 +1300,7 @@
                 <FORM kindOf="standard">au</FORM>
                 <PHON kindOf="standard">au</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">IMP</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IMP</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">IMP</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W003_M04">
                 <FORM kindOf="original">=ku</FORM>
@@ -1308,7 +1308,7 @@
                 <FORM kindOf="standard">=ku</FORM>
                 <PHON kindOf="standard">ku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1SG.NOM</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.NOM</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W003_M05">
                 <FORM kindOf="original">=ʔai</FORM>
@@ -1316,7 +1316,7 @@
                 <FORM kindOf="standard">='ai</FORM>
                 <PHON kindOf="standard">ʔai</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">perhaps</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">perhaps</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">perhaps</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W004">
@@ -1325,14 +1325,14 @@
             <FORM kindOf="standard">a-pa-kaene</FORM>
             <PHON kindOf="standard">apakaene</PHON>
             <TRANSL xml:lang="eng" kindOf="original">IRR-CAUS-eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IRR-CAUS-eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">IRR-CAUS.AV-eat</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W004_M01">
                 <FORM kindOf="original">a</FORM>
                 <PHON kindOf="original">a</PHON>
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">IRR</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IRR</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">IRR</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W004_M02">
                 <FORM kindOf="original">pa</FORM>
@@ -1340,7 +1340,7 @@
                 <FORM kindOf="standard">pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">CAUS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">CAUS</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">CAUS.AV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W004_M03">
                 <FORM kindOf="original">kaənə</FORM>
@@ -1348,7 +1348,7 @@
                 <FORM kindOf="standard">kaene</FORM>
                 <PHON kindOf="standard">kaene</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W005">
@@ -1364,7 +1364,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W005_M02">
                 <FORM kindOf="original">əməkə</FORM>
@@ -1372,7 +1372,7 @@
                 <FORM kindOf="standard">emeke</FORM>
                 <PHON kindOf="standard">emeke</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">plant</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">plant</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">plant</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W005_M03">
                 <FORM kindOf="original">an</FORM>
@@ -1380,7 +1380,7 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">LV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_003_THE_BIG_FLOOD_II_S0016_W005_M04">
                 <FORM kindOf="original">=mu</FORM>
@@ -1388,7 +1388,7 @@
                 <FORM kindOf="standard">=mu</FORM>
                 <PHON kindOf="standard">mu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">2PL.AGT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">2PL.AGT</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">2PL.AGT</TRANSL>
             </M>
         </W>
     </S>

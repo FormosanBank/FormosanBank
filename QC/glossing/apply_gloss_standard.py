@@ -58,7 +58,9 @@ language's standard is a voice code and nothing else (``<AV>``), the voice code 
 2026-11-17: "If a verb has an affix that is self-glossed in one language but glossed as a voice marker in the other
 language AND its form is one that often appears voice-glossed, replace the self-gloss with the voice gloss.").
 ``ATOM&<pattern>  CONTEXT-CONVERT→<CODE>`` patterns may join several conditions with ``&`` (all must hold). Besides a
-morpheme form, ``^X``/``X$`` and ``+bound``: ``+free`` = the word is a single morpheme; ``>A|B`` = the NEXT word in the
+morpheme form, ``^X``/``X$`` and ``+bound``: ``+free`` = the word is a single morpheme; ``+novoice`` = the word carries
+no voice code in any original gloss, voice fused into a lexical gloss included (maintainer 2026-11-30: "Approved — add
++novoice and run stage 2"); ``>A|B`` = the NEXT word in the
 same sentence has atom A or B in its original gloss; ``!>X|Y`` = it has none of them (maintainer, 2026-11-24, Paiwan a
 page q1: "NLK before a voice-marked word for sure."), e.g. HPS ``c&+free&>af|pf|lf|if&!>nom  CONTEXT-CONVERT→LNK``.
 ``--redo-changed`` re-derives EXISTING standard glosses: one is replaced only if it is exactly what this tool
@@ -196,6 +198,12 @@ def context_matches(pattern: str, context_forms) -> bool:
         # Reserved pattern: the word is morphologically complex (>= 2 M
         # children) — maintainer q_cmpr 2026-11-16 ("only when tja is bound")
         return "#multi" in context_forms
+    if pattern == "+novoice":
+        # Reserved: the word carries no voice code in any original gloss
+        # (computed with _word_has_voice, the same test CONTEXT-ADD uses) —
+        # maintainer 2026-11-30, double-duty batch stage-2 gate: "Approved —
+        # add +novoice and run stage 2."
+        return "#novoice" in context_forms
     # Opt-in positional patterns (maintainer 2026-11-17, Bunun 處格-on-an):
     # "X$" matches only a NON-INITIAL morpheme spelled X (a suffix position),
     # "^X" only an initial one — via the "#i0:"/"#i+:" marks process_file adds.
@@ -406,8 +414,11 @@ def convert_gloss(gloss: str, table: Table, rules: Rules, language: str,
     return text, False, note
 
 
-def _word_has_voice(elements, table, rules, language, context) -> bool:
-    """Does any original gloss of the word (W or its M) carry a voice code once converted (old rules)?"""
+def _word_has_voice(elements, table, rules, language, context, new=False) -> bool:
+    """Does any original gloss of the word (W or its M) carry a voice code once converted (old rules)?
+
+    ``new=True`` (the +novoice condition) also restyles Rule-7 parens, so voice fused into a
+    lexical gloss (``eat(AF)`` -> ``eat(AV)``) is detected too."""
     for el in elements:
         for t in el.findall("TRANSL"):
             if t.get("kindOf") == "standard" or t.get(XMLLANG) not in GLOSS_LANGS:
@@ -415,7 +426,7 @@ def _word_has_voice(elements, table, rules, language, context) -> bool:
             text = "".join(t.itertext()).strip()
             if not text:
                 continue
-            conv, _res, _note = convert_gloss(text, table, rules, language, context, new=False)
+            conv, _res, _note = convert_gloss(text, table, rules, language, context, new=new)
             if any(p in VOICES for p in re.split(r"[.\-=<>\s/()（）]+", conv)):
                 return True
     return False
@@ -458,6 +469,13 @@ def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
                 for t in nxt.findall("TRANSL"):
                     if t.get("kindOf") in (None, "original"):
                         cores |= {"#next:" + a for a in re.split(r"\W+", "".join(t.itertext())) if a}
+            if any("+novoice" in f for _a, f, _t, _l in rules.context_rules):
+                # +novoice: the voice test runs with the context built so far,
+                # so +novoice-conditioned rules do not fire inside it (a word
+                # is judged on the voice it carries BEFORE these conversions).
+                if not _word_has_voice([word] + morphs, table, rules, language,
+                                       frozenset(cores), new=True):
+                    cores.add("#novoice")
             context = frozenset(cores)
         else:
             context = frozenset()
