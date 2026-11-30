@@ -742,7 +742,7 @@ def test_V122_exempts_codes_in_parens_beside_other_gloss_text(gloss, level):
 @pytest.mark.parametrize("gloss, level, flagged", [
     ("(OBL)", "W", 2),            # NTUFormosanCorpus: the code is the whole gloss, no other content
     ("f.we(inc)", "W", 2),        # HundredPaiwanStories: 'inc' is not a registered code
-    ("um(FIL)", "W", 2),          # FIL is only PROPOSED in supplementary_codes.tsv, not registered
+    ("um(XYZ)", "W", 2),          # XYZ is not a registered code (FIL now is)
     ("see(AV) (name)", "W", 2),   # only the (name) parens are flagged; (AV) is exempt
     ("go (AV)", "S", 2),          # a sentence translation is not a word or morpheme gloss
 ])
