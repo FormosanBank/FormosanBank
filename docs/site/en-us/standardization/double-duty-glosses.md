@@ -5,8 +5,10 @@ icon: arrows-split-up-and-left
 # Expanded double-duty glosses
 
 **Last updated: 2026-11-30.** This page is written by hand, **not** kept up to date
-automatically; the counts below were measured on that date and may be stale. The
-conversion rules themselves (in
+automatically; the counts below were measured on that date and may be stale. (The
+site build does verify that every expansion rule in the conversion tables has an
+entry on this page, so a missing *family* fails the build — but nothing re-checks
+the *numbers*.) The conversion rules themselves (in
 [`Glossing/ConversionTables/`](https://github.com/FormosanBank/FormosanBank/tree/main/Glossing/ConversionTables),
 `*.rules.tsv`) are the source of truth and record the basis for each decision.
 

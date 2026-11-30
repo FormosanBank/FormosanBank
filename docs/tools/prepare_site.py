@@ -593,9 +593,12 @@ def copy_static_assets(static_root: Path, output_dir: Path) -> None:
 def assemble_english_sources(repository_root: Path, staging: Path) -> None:
     """Write the generated English pages into the staging source tree."""
     import dialect_page  # local modules in docs/tools
+    import double_duty_check
     import gloss_dictionary
     import language_pages
     import site_stats
+
+    double_duty_check.check_double_duty_page(repository_root)
 
     pages = load_corpus_pages(repository_root)
     site_pages = {

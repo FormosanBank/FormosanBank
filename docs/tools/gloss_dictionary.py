@@ -133,7 +133,31 @@ def render_page(dictionaries: dict[str, dict[str, str]]) -> str:
     return "\n".join(lines)
 
 
+INTERNAL_TERMS = ("maintainer", "ruled", "ruling")
+
+
+def assert_public(page: str) -> None:
+    """Fail the build if internal decision provenance leaked onto the public page.
+
+    public_definition() only knows the provenance phrasings the TSVs use today;
+    a definition written with a new phrasing would otherwise go live silently.
+    """
+    leaked = [
+        line
+        for line in page.splitlines()
+        if any(term in line.lower() for term in INTERNAL_TERMS)
+    ]
+    if leaked:
+        raise ValueError(
+            "Internal decision provenance leaked onto the public gloss dictionary page. "
+            "Extend public_definition() in docs/tools/gloss_dictionary.py to strip it:\n  "
+            + "\n  ".join(leaked)
+        )
+
+
 def write_gloss_dictionary(staging: Path) -> None:
+    page = render_page(load_dictionaries())
+    assert_public(page)
     target = staging / PAGE_PATH
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(render_page(load_dictionaries()), encoding="utf-8")
+    target.write_text(page, encoding="utf-8")
