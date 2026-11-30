@@ -43,5 +43,35 @@ def test_V166_fires_on_a_source_code_in_the_standard_tier(tmp_path):
     assert "V166" in _rules(tmp_path, "", 'voice="AF"', 'voice="AF"')
 
 
-def test_V166_fires_on_a_sentence_level_form(tmp_path):
+def test_V166_fires_on_a_sentence_level_form_of_a_segmented_sentence(tmp_path):
     assert "V166" in _rules(tmp_path, 'voice="AF"', "", "")
+
+
+def _entry_rules(tmp_path, form, extra=""):
+    xml_dir = tmp_path / "XML"
+    xml_dir.mkdir(parents=True, exist_ok=True)
+    (xml_dir / "t.xml").write_text(
+        '<TEXT id="t1" citation="c" BibTeX_citation="b" copyright="CC BY 4.0" xml:lang="pwn" '
+        'dialect="Central" dictionary="yes">'
+        f'<S id="s1"><FORM kindOf="original" voice="AF">{form}</FORM>'
+        f'<FORM kindOf="standard" voice="AV">{form}</FORM>{extra}</S></TEXT>',
+        encoding="utf-8",
+    )
+    csv_path = tmp_path / "findings.csv"
+    run_qc_script(SCRIPT, ["by_path", "--path", str(xml_dir),
+                           "--csv", str(csv_path), "--no-exit-on-hard"])
+    with open(csv_path, newline="", encoding="utf-8") as handle:
+        return {row["rule_id"] for row in csv.DictReader(handle)}
+
+
+def test_V166_silent_on_a_single_word_entry_with_no_W(tmp_path):
+    assert "V166" not in _entry_rules(tmp_path, "k&lt;m&gt;an")
+
+
+def test_V166_fires_on_a_multi_word_sentence_form(tmp_path):
+    assert "V166" in _entry_rules(tmp_path, "na k&lt;m&gt;an-aken")
+
+
+def test_V166_fires_on_a_sentence_form_when_the_sentence_has_words(tmp_path):
+    w = '<W id="s1w1"><FORM kindOf="original">kman</FORM></W>'
+    assert "V166" in _entry_rules(tmp_path, "kman", w)

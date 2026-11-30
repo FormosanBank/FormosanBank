@@ -420,6 +420,16 @@ Two different things, treated differently:
   Moving it to `notes` is permitted but optional — a judgment call, not a
   cleanup target. Auditors should not flag inline naturalistic
   parentheticals as defects.
+- **Dictionaries and word lists** (`dictionary="yes"`, POL-065): the source's
+  parenthesised notes stay in the TRANSL. Moving them to a `notes` attribute
+  is not preferred there, unlike in sentences and texts. V122 does not flag
+  parentheses in the TRANSLs of a dictionary file. Maintainer (2026-11-30):
+  *"for dictionaries and word lists, moving translation notes to a notes
+  attribute is NOT preferred. This is different from sentences and texts."*
+  One exception, per source: where the source's own notation uses the
+  parentheses for something other than a note (Ferrell's cross-listings put a
+  gloss in parentheses to say "more under the main entry"), the build may
+  drop them.
 
 ### POL-025 · RULED · 2026-11-07 · alternative translations
 When a source gives more than one translation of a sentence into the same
@@ -607,7 +617,9 @@ Not followed yet by the dictionaries already published: none carries
 corpus"*).
 
 ### POL-066 · RULED · 2026-11-30 · voice on a word
-**A word's FORM may carry an optional `voice` attribute.** On the
+**A word's FORM may carry an optional `voice` attribute**: the FORM of a `W`,
+or the FORM of an `S` that is a single word and has no `W` tier (a dictionary
+entry). On the
 `kindOf="original"` FORM it is the voice (focus) code the source itself gives
 the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
 `AV`, `PV`, `LV`, `OV`.
@@ -625,15 +637,17 @@ the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
   different sources (`RF` is the `-an` voice, LV, in Ferrell's Paiwan and the
   fourth voice, OV, in the NTU corpus), so a code is never mapped by its name
   alone.
-- V166 (HARD): `voice` only on a FORM that is the child of a `W`; on a standard
-  FORM only `AV`, `PV`, `LV` or `OV`.
+- V166 (HARD): `voice` only on the FORM of a `W` or of a single-word `S` with no
+  `W`; on a standard FORM only `AV`, `PV`, `LV` or `OV`.
 
 Maintainer (2026-11-30): *"Ws have an optional `voice` attribute that can be set
 to the voice code as in the original (if kindOf="original") or to one of AV, PV,
 LV, or OV (if kindOf="standard"). Standardization of glossing will need to
 standardize that attribute, too. XML documentation and tests and shared tooling
 will need to be updated accordingly."* Asked where the attribute sits, since a W
-has no `kindOf`: *"Agreed, put it on FORM."*
+has no `kindOf`: *"Agreed, put it on FORM."* And, when a W inside each
+single-word dictionary entry made its file look partly word-segmented (V148):
+*"Let's have the attribute on the S's FORM instead."*
 
 ---
 

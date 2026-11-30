@@ -121,8 +121,10 @@
     <xs:attribute name="voice" type="xs:string">
       <xs:annotation>
         <xs:documentation>
-          Word-level FORMs only (POL-066): the voice (focus) of the
-          word, where the source itself glosses or labels it. On a
+          The FORM of a word only (POL-066): a W's FORM, or the FORM
+          of an S that is a single word and has no W tier (a dictionary
+          entry). The voice (focus) of the word, where the source
+          itself glosses or labels it. On a
           `kindOf="original"` FORM it is the source's own code
           (`AF`, `pf`, …); on a `kindOf="standard"` FORM it is one of
           `AV`, `PV`, `LV`, `OV` (V166), written by the gloss

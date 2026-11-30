@@ -777,13 +777,22 @@ def v122_parens_slashes_anywhere(
     M-level TRANSL whose content is registered or Leipzig codes only
     (joined by '.'), when the gloss has text outside that group, e.g. the
     Leipzig Rule 7 see(AV). A gloss that is only '(OBL)' is still flagged.
+
+    Exempt (POL-024, maintainer 2026-11-30: "update the shared validators so
+    they ignore parentheses in the TRANSLs of dictionaries"): parentheses in
+    any TRANSL of a file whose TEXT is dictionary="yes". A dictionary's
+    definitions keep the source's parenthesised notes. A slash there, and
+    parens or slashes in its FORMs, are still flagged.
     """
     lang = _resolve_language(tree)
     findings: list[Finding] = []
+    is_dictionary = tree.getroot().get("dictionary") == "yes"
     for elem in tree.iter("FORM", "TRANSL"):
         text = _form_or_transl_text(elem)
         exempt = _v122_exempt_parens(elem, text)
         for i, ch in enumerate(text):
+            if is_dictionary and elem.tag == "TRANSL" and ch in "()":
+                continue
             if ch in "()/" and i not in exempt:
                 findings.append(_soft_finding(
                     rule_id="V122",

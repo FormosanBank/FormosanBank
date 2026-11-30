@@ -58,7 +58,7 @@ the validator names on its `Details:` line, never to the terminal.
 | V162 | `shared_clip_under_different_sentences` | HARD | file | Two S in one file whose AUDIO names the same clip (same url/file, start and end) must carry the same original FORM; one clip cannot be two sentences. |
 | V163 | `audio_on_sentence_with_printed_alternative` | SOFT | file | An S carrying AUDIO whose original FORM still prints an alternative (a slash between words, or an optional part in parentheses) should not carry that audio: the clip read one option, and the sentence states two. |
 | V165 | `root_attributes_need_a_dictionary_file` | HARD | file | S/@original_root and S/@standard_root belong to dictionary="yes" files, and standard_root needs original_root (POL-065). |
-| V166 | `voice_attribute` | HARD | file | FORM/@voice only on a word-level FORM; on a standard FORM only AV, PV, LV or OV (POL-066). |
+| V166 | `voice_attribute` | HARD | file | FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV (POL-066). |
 
 ## `validate_text.py` — text and typography
 

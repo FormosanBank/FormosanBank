@@ -7,6 +7,7 @@ Rules that do NOT consult `index` go in RULES; the runner calls them
 in pass 1. Rules that DO consult `index` go in CROSS_FILE_RULES; the
 runner calls them in pass 2 after the index is built.
 """
+import re
 from pathlib import Path
 
 from lxml import etree
@@ -1328,15 +1329,22 @@ def v166_voice_attribute(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """FORM/@voice only on a word-level FORM; on a standard FORM only AV, PV, LV or OV (POL-066)."""
+    """FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV (POL-066)."""
     findings: list[Finding] = []
     for form in tree.getroot().iter("FORM"):
         voice = form.get("voice")
         if voice is None:
             continue
         parent = form.getparent()
-        if parent is None or parent.tag != "W":
-            problem = f"voice on a FORM whose parent is {parent.tag if parent is not None else 'missing'}, not W"
+        text = "".join(form.itertext()).strip()
+        single_word_s = (parent is not None and parent.tag == "S"
+                         and parent.find("W") is None and not re.search(r"\s", text))
+        if parent is None or not (parent.tag == "W" or single_word_s):
+            if parent is not None and parent.tag == "S":
+                problem = ("voice on the FORM of an S that has W children or is more than one word; "
+                           "put it on the word's own FORM")
+            else:
+                problem = f"voice on a FORM whose parent is {parent.tag if parent is not None else 'missing'}"
         elif form.get("kindOf") == "standard" and voice not in STANDARD_VOICES:
             problem = f"standard FORM voice {voice!r} is not one of {', '.join(STANDARD_VOICES)}"
         elif not voice.strip():

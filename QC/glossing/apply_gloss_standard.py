@@ -67,7 +67,7 @@ page q1: "NLK before a voice-marked word for sure."), e.g. HPS ``c&+free&>af|pf|
 produced before these rules (so hand-made standards stay untouched) and the new rules change it.
 
 The ``voice`` attribute (POL-066; maintainer 2026-11-30: "Standardization of glossing will need to standardize that
-attribute, too"): a word whose original FORM carries ``voice="<source code>"`` gets ``voice`` on its standard FORM, set
+attribute, too"): a word (a W, or a single-word S that has no W tier) whose original FORM carries ``voice="<source code>"`` gets ``voice`` on its standard FORM, set
 to what the table converts that code to for the file's language, when that is one of AV/PV/LV/OV. A code the table does
 not convert to one of the four leaves the standard FORM without the attribute (counted ``voice_attribute_unmapped``),
 and a stale standard ``voice`` whose original is gone is removed. ``--voice-attribute-only`` does this and nothing
@@ -479,6 +479,10 @@ def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
         ws = parent.findall("W")
         for a, b in zip(ws, ws[1:]):
             next_word[id(a)] = b
+    for sentence in root.iter("S"):
+        # POL-066: a single-word entry with no W tier carries voice on its own FORM
+        if sentence.find("W") is None:
+            changed |= standardize_voice_attribute(sentence, table, language, stats)
     for word in root.iter("W"):
         changed |= standardize_voice_attribute(word, table, language, stats)
         if voice_only:

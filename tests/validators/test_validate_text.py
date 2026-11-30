@@ -3111,3 +3111,44 @@ def test_v159_fixture_runs_through_the_validator(tmp_path):
     target.write_text(fixture.read_text(encoding="utf-8"), encoding="utf-8")
     proc = _run_validate_text(tmp_path)
     assert _has_text_finding(proc, ("V159",)), combined_output(proc)
+
+
+# --- V122 and dictionaries (POL-024, 2026-11-30) ------------------------------
+
+def _dictionary_open() -> str:
+    assert "<TEXT " in _TEXT_OPEN
+    return _TEXT_OPEN.replace("<TEXT ", '<TEXT dictionary="yes" ', 1)
+
+
+def test_V122_parens_in_a_dictionary_TRANSL_are_not_flagged(tmp_path):
+    xml = (
+        _dictionary_open()
+        + '<S id="S1"><FORM kindOf="original">kasiw</FORM><FORM kindOf="standard">kasiw</FORM>'
+        + '<TRANSL xml:lang="eng">tree (sp.)</TRANSL></S>'
+        + _TEXT_CLOSE
+    )
+    _write_xml(tmp_path, xml)
+    proc = _run_validate_text(tmp_path)
+    assert not _has_text_finding(proc, ("v122",)), proc.stdout
+
+
+def test_V122_still_flags_a_slash_in_a_dictionary_TRANSL(tmp_path):
+    xml = (
+        _dictionary_open()
+        + '<S id="S1"><FORM kindOf="original">kasiw</FORM><FORM kindOf="standard">kasiw</FORM>'
+        + '<TRANSL xml:lang="eng">tree/wood</TRANSL></S>'
+        + _TEXT_CLOSE
+    )
+    _write_xml(tmp_path, xml)
+    assert _has_text_finding(_run_validate_text(tmp_path), ("v122",))
+
+
+def test_V122_still_flags_parens_in_a_dictionary_FORM(tmp_path):
+    xml = (
+        _dictionary_open()
+        + '<S id="S1"><FORM kindOf="original">ka(si)w</FORM><FORM kindOf="standard">ka(si)w</FORM>'
+        + '<TRANSL xml:lang="eng">tree</TRANSL></S>'
+        + _TEXT_CLOSE
+    )
+    _write_xml(tmp_path, xml)
+    assert _has_text_finding(_run_validate_text(tmp_path), ("v122",))

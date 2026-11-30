@@ -1147,3 +1147,15 @@ def test_original_voice_is_never_changed(tmp_path):
     _run_voice(d, t, r)
     root = ET.parse(d / "a.xml").getroot()
     assert [w.find("FORM[@kindOf='original']").get("voice") for w in root.iter("W")] == ["AF", "LF", "FIL", None]
+
+
+def test_voice_attribute_on_a_single_word_entry_without_W(tmp_path):
+    d, t, r = make_corpus(tmp_path)
+    (d / "a.xml").write_text(
+        '<TEXT xml:lang="tay" id="t1" dictionary="yes"><S id="s1">'
+        '<FORM kindOf="original" voice="AF">kman</FORM><FORM kindOf="standard">kman</FORM>'
+        '<TRANSL xml:lang="eng">to eat [AF]</TRANSL></S></TEXT>', encoding="utf-8")
+    _run_voice(d, t, r, "--voice-attribute-only")
+    s = ET.parse(d / "a.xml").getroot().find("S")
+    assert s.find("FORM[@kindOf='standard']").get("voice") == "AV"
+    assert s.find("TRANSL").get("kindOf") is None
