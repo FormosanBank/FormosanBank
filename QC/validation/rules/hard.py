@@ -1412,6 +1412,42 @@ def v167_root_exists(
     return findings
 
 
+def v171_homograph_as_root(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, or has another word as its root (POL-065)."""
+    root = tree.getroot()
+    if root.get("dictionary") != "yes":
+        return []
+    findings: list[Finding] = []
+    forms = None
+    for s in root.iter("S"):
+        ids = _split_roots(s.get("root_id"))
+        if not ids:
+            continue
+        own_id = s.get("id")
+        own_form = _base_original_form(s)
+        if not own_form:
+            continue
+        for root_id in ids:
+            if root_id == own_id:
+                continue
+            if forms is None:
+                forms = _corpus_entry_forms(str(_corpus_xml_root(path)))
+            if own_form in forms.get(root_id, ()):
+                findings.append(Finding(
+                    rule_id="V171",
+                    severity=Severity.HARD,
+                    message=(f"root_id {root_id!r} is another entry with the same form {own_form!r}; "
+                             f"homographs are their own root or have another word as root (POL-065)"),
+                    path=path,
+                    location=f"S[@id={own_id!r}]",
+                ))
+    return findings
+
+
 def looks_like_an_affix(form: str) -> bool:
     """`X-`, `-X`, `-X-`, or an infix alone (`<X>`): the markup of a bare affix."""
     text = form.strip()
@@ -1520,5 +1556,6 @@ RULES: list = [
     # POL-065 roots (2026-12-01)
     v167_root_exists,
     v170_dictionary_entry_looks_like_an_affix,
+    v171_homograph_as_root,
 ]
 CROSS_FILE_RULES: list = [v081_text_id_unique_across_published_corpora]

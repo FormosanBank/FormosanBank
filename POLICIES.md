@@ -598,6 +598,9 @@ its `TEXT`, and each entry names its root in three optional `S` attributes:
   are its own FORMs and its `root_id` is its own id.
 - **Several roots** for one word are listed in each attribute, separated by
   commas, in the same order.
+- **Homographs are not each other's root.** Entries with the same form
+  (including entries made by splitting out the senses of one form) each have
+  something else as their root or are their own root.
 - **Affixes do not get entries.**
 - **A source's example sentences and its word list go in separate files.** A
   dictionary that also prints example sentences (in its entries or in an
@@ -646,6 +649,13 @@ the same steps as the entry's standard FORM. The rules, all for
 - V169 (SOFT): an entry with several roots.
 - V170 (HARD): an entry that has the markup of an affix: an original FORM that
   begins or ends with a hyphen, or is wholly in angle brackets.
+- V171 (HARD): a homograph as root: an id in `root_id` that names a different
+  `S` with the same original FORM as the entry.
+
+Maintainer (2026-12-01), on homographs: *"homographs (which includes entries
+created by splitting out different senses of the same form) should either have
+something else as their root or themselves as the root. They should not have
+*each other* as a root. That's something to put in a validator"*.
 
 Maintainer (2026-12-01), on these rules: *"proposing this be new validators for
 dictionaries, with a) being hard, and b) being soft"*, where a) is *"does the

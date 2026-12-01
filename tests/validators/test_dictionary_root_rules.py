@@ -5,6 +5,7 @@ V167 (HARD): every root has an S of its own, found through root_id, in the same 
 V168 (SOFT): the root is not inside the form (notation removed).
 V169 (SOFT): an entry with several roots.
 V170 (HARD): an entry that has the markup of an affix.
+V171 (HARD): a homograph (another entry with the same form) as root.
 
 Subprocess-invoked through validate_xml.py, the suite-wide convention.
 """
@@ -186,4 +187,26 @@ def test_root_rules_do_not_run_outside_dictionary_files(tmp_path):
     with open(csv_path, newline="", encoding="utf-8") as handle:
         rules = {row["rule_id"] for row in csv.DictReader(handle)}
     assert not rules & {"V167", "V168", "V169", "V170"}
+
+
+def test_V171_fires_when_the_root_is_another_entry_with_the_same_form(tmp_path):
+    """kina "mother" and kina "bees": the second must not name the first as its root."""
+    found = _corpus_findings(tmp_path, central=_entry("c1", "kina", "kina", "c1") + _entry("c2", "kina", "kina", "c1"))
+    assert len(found["V171"]) == 1 and "'c2'" in found["V171"][0]
+    assert "V167" not in found
+
+
+def test_V171_fires_across_files_of_one_corpus(tmp_path):
+    found = _corpus_findings(tmp_path, central=_entry("c1", "ruvu", "ruvu", "c1"),
+                             unknown=_entry("u1", "ruvu", "ruvu", "c1"))
+    assert len(found["V171"]) == 1 and "'u1'" in found["V171"][0]
+
+
+def test_V171_silent_when_homographs_are_their_own_roots_or_share_another_root(tmp_path):
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "kina", "kina", "c1") + _entry("c2", "kina", "kina", "c2")
+                 + _entry("c3", "naw", "naw", "c3")
+                 + _entry("c4", "djanaw", "naw", "c3") + _entry("c5", "djanaw", "naw", "c3")))
+    assert "V171" not in found and "V167" not in found
 
