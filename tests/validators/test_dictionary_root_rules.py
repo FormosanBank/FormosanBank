@@ -1,4 +1,10 @@
-"""V165: root attributes only in dictionary="yes" files; standard_root needs original_root (POL-065).
+"""Dictionary root rules (POL-065).
+
+V165: root attributes only in dictionary="yes" files; standard_root and root_id need original_root.
+V167 (HARD): every root has an S of its own, found through root_id, in the same corpus.
+V168 (SOFT): the root is not inside the form (notation removed).
+V169 (SOFT): an entry with several roots.
+V170 (HARD): an entry that has the markup of an affix.
 
 Subprocess-invoked through validate_xml.py, the suite-wide convention.
 """
@@ -46,3 +52,138 @@ def test_V165_fires_on_a_root_outside_a_dictionary_file(tmp_path):
 
 def test_V165_fires_on_standard_root_without_original_root(tmp_path):
     assert "V165" in _rules(tmp_path, 'dictionary="yes"', 'standard_root="qalja"')
+
+
+def test_V165_fires_on_root_id_without_original_root(tmp_path):
+    assert "V165" in _rules(tmp_path, 'dictionary="yes"', 'root_id="s1"')
+
+
+# --- V167-V170: a small corpus of two dictionary files and one phrase file -------
+
+_HEAD = ('<TEXT id="{tid}" citation="c" BibTeX_citation="b" copyright="CC BY 4.0" '
+         'xml:lang="pwn" dialect="{dialect}" {attr}>')
+
+
+def _entry(sid: str, form: str, root: str = "", root_id: str = "", extra_form: str = "") -> str:
+    attrs = (f' original_root="{root}"' if root else "") + (f' root_id="{root_id}"' if root_id else "")
+    return (f'<S id="{sid}"{attrs}><FORM kindOf="original">{form}</FORM>{extra_form}'
+            f'<FORM kindOf="standard">{form}</FORM></S>')
+
+
+def _corpus_findings(tmp_path: Path, central: str, unknown: str = "", phrases: str = "") -> dict[str, list[str]]:
+    """Run validate_xml on <tmp>/Corpus/XML/Paiwan/ and return rule id -> messages."""
+    xml_dir = tmp_path / "Corpus" / "XML" / "Paiwan"
+    xml_dir.mkdir(parents=True, exist_ok=True)
+    (xml_dir / "central.xml").write_text(
+        _HEAD.format(tid="c", dialect="Central", attr='dictionary="yes"') + central + "</TEXT>", encoding="utf-8")
+    if unknown:
+        (xml_dir / "unknown.xml").write_text(
+            _HEAD.format(tid="u", dialect="unknown", attr='dictionary="yes"') + unknown + "</TEXT>", encoding="utf-8")
+    if phrases:
+        (xml_dir / "phrases.xml").write_text(
+            _HEAD.format(tid="p", dialect="Central", attr="") + phrases + "</TEXT>", encoding="utf-8")
+    csv_path = tmp_path / "findings.csv"
+    run_qc_script(SCRIPT, ["by_path", "--path", str(tmp_path / "Corpus" / "XML"),
+                           "--csv", str(csv_path), "--no-exit-on-hard"])
+    out: dict[str, list[str]] = {}
+    with open(csv_path, newline="", encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            out.setdefault(row["rule_id"], []).append(row["message"] + " @ " + row["location"])
+    return out
+
+
+def test_root_rules_silent_on_a_well_formed_dictionary(tmp_path):
+    """A self-rooted heading, a derived form, an infixed form, a root record with
+    no translation, and a root that lives in another file of the corpus."""
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "kan", "kan", "c1")
+                 + _entry("c2", "k&lt;m&gt;an", "kan", "c1")
+                 + _entry("c3", "ta-qaɫá-n", "qaɫa", "c4")
+                 + _entry("c4", "qaɫa", "qaɫa", "c4")),
+        unknown=_entry("u1", "tji-bungu", "bungu", "u2") + _entry("u2", "bungu", "bungu", "u2")
+                + _entry("u3", "pa-kan", "kan", "c1"))
+    for rule in ("V000", "V165", "V167", "V168", "V169", "V170"):
+        assert rule not in found, found.get(rule)
+
+
+def test_V167_fires_when_the_root_has_no_entry(tmp_path):
+    found = _corpus_findings(tmp_path, central=_entry("c1", "ma-kan", "kan", "nowhere"))
+    assert any("not the id of any S" in m for m in found["V167"])
+
+
+def test_V167_fires_when_root_id_names_an_entry_with_another_form(tmp_path):
+    found = _corpus_findings(tmp_path, central=_entry("c1", "kim", "kim", "c1") + _entry("c2", "ma-kan", "kan", "c1"))
+    assert any("not the root 'kan'" in m for m in found["V167"])
+
+
+def test_V167_fires_on_original_root_without_root_id(tmp_path):
+    found = _corpus_findings(tmp_path, central=_entry("c1", "kan", "kan"))
+    assert any("without root_id" in m for m in found["V167"])
+
+
+def test_V167_fires_when_the_two_lists_differ_in_length(tmp_path):
+    found = _corpus_findings(tmp_path, central=_entry("c1", "kup", "kup", "c1") + _entry("c2", "inekup", "kup, nekup", "c1"))
+    assert any("names 2 root(s) and root_id 1" in m for m in found["V167"])
+
+
+def test_V167_accepts_a_root_in_a_file_that_is_not_a_dictionary(tmp_path):
+    """A multi-word heading is in the phrase file; the lines under it still name it."""
+    found = _corpus_findings(
+        tmp_path, central=_entry("c1", "ɫ&lt;m&gt;aku-a", "ɫaku a", "p1"),
+        phrases='<S id="p1"><FORM kindOf="original">ɫaku a</FORM><FORM kindOf="standard">ljaku a</FORM></S>')
+    assert "V167" not in found
+
+
+def test_V167_accepts_a_root_spelled_as_a_variant_form(tmp_path):
+    found = _corpus_findings(
+        tmp_path,
+        central=_entry("c1", "kineḍi", "kineḍi", "c1", '<FORM kindOf="original" ver="alt">kinḍi</FORM>')
+                + _entry("c2", "kinḍi-an", "kinḍi", "c1"))
+    assert "V167" not in found
+
+
+def test_V168_reports_one_edit_and_more_than_one_edit(tmp_path):
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "djaɫaw", "djaɫaw", "c1")
+                 + _entry("c2", "djaɫav-u", "djaɫaw", "c1")          # w -> v before a suffix
+                 + _entry("c3", "sepátj", "sepátj", "c3")
+                 + _entry("c4", "ma-ka-si-m-atj-eɫ", "sepátj", "c3")))
+    messages = found["V168"]
+    assert len(messages) == 2
+    assert any("within one edit" in m and "c2" in m for m in messages)
+    assert any("not within one edit" in m and "c4" in m for m in messages)
+
+
+def test_V169_fires_on_an_entry_with_two_roots(tmp_path):
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "kup", "kup", "c1") + _entry("c2", "nekup", "nekup", "c2")
+                 + _entry("c3", "inekup", "kup, nekup", "c1, c2")))
+    assert len(found["V169"]) == 1 and "2 roots" in found["V169"][0]
+    assert "V167" not in found
+
+
+def test_V170_fires_on_affix_markup(tmp_path):
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "ka-") + _entry("c2", "-an") + _entry("c3", "&lt;m&gt;")
+                 + _entry("c4", "k&lt;m&gt;an") + _entry("c5", "ka-kan-an")))
+    flagged = " ".join(found["V170"])
+    assert len(found["V170"]) == 3
+    assert "'c1'" in flagged and "'c2'" in flagged and "'c3'" in flagged
+
+
+def test_root_rules_do_not_run_outside_dictionary_files(tmp_path):
+    xml_dir = tmp_path / "XML"
+    xml_dir.mkdir(parents=True, exist_ok=True)
+    (xml_dir / "t.xml").write_text(
+        _HEAD.format(tid="t", dialect="Central", attr="") + '<S id="s1"><FORM kindOf="original">ka-</FORM>'
+        '<FORM kindOf="standard">ka-</FORM></S></TEXT>', encoding="utf-8")
+    csv_path = tmp_path / "findings.csv"
+    run_qc_script(SCRIPT, ["by_path", "--path", str(xml_dir), "--csv", str(csv_path), "--no-exit-on-hard"])
+    with open(csv_path, newline="", encoding="utf-8") as handle:
+        rules = {row["rule_id"] for row in csv.DictReader(handle)}
+    assert not rules & {"V167", "V168", "V169", "V170"}
+

@@ -8,6 +8,8 @@ in pass 1. Rules that DO consult `index` go in CROSS_FILE_RULES; the
 runner calls them in pass 2 after the index is built.
 """
 import re
+import unicodedata
+from functools import lru_cache
 from pathlib import Path
 
 from lxml import etree
@@ -1296,19 +1298,22 @@ def v165_root_attributes_need_a_dictionary_file(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """S/@original_root and S/@standard_root belong to dictionary="yes" files, and standard_root needs original_root (POL-065)."""
+    """S/@original_root, S/@standard_root and S/@root_id belong to dictionary="yes" files, and standard_root and root_id need original_root (POL-065)."""
     root = tree.getroot()
     is_dictionary = root.get("dictionary") == "yes"
     findings: list[Finding] = []
     for s in root.iter("S"):
         has_original = s.get("original_root") is not None
         has_standard = s.get("standard_root") is not None
-        if not (has_original or has_standard):
+        has_id = s.get("root_id") is not None
+        if not (has_original or has_standard or has_id):
             continue
         if not is_dictionary:
             problem = 'a root attribute on an S whose TEXT is not dictionary="yes"'
         elif has_standard and not has_original:
             problem = "standard_root without original_root (the standard root is derived from the original)"
+        elif has_id and not has_original:
+            problem = "root_id without original_root"
         else:
             continue
         findings.append(Finding(
@@ -1318,6 +1323,122 @@ def v165_root_attributes_need_a_dictionary_file(
             path=path,
             location=f"S[@id={s.get('id')!r}]",
         ))
+    return findings
+
+
+def _base_original_form(elem: etree._Element) -> str:
+    """Text of the element's original FORM that is not a ver variant ("" if none)."""
+    for form in elem.findall("FORM"):
+        if form.get("kindOf") == "original" and form.get("ver") is None:
+            return unicodedata.normalize("NFC", "".join(form.itertext())).strip()
+    return ""
+
+
+@lru_cache(maxsize=8)
+def _corpus_entry_forms(xml_root: str) -> dict[str, frozenset[str]]:
+    """S id -> its original FORMs (base and variants), over every XML file of one corpus.
+
+    V167 needs the other files of the corpus: a dictionary published as one file
+    per dialect files a word of one dialect under a root that is in another
+    file. The corpus is the nearest ancestor folder named ``XML`` (POL-059), or
+    the file's own folder when there is none.
+    """
+    forms: dict[str, frozenset[str]] = {}
+    for xml_path in sorted(Path(xml_root).rglob("*.xml")):
+        try:
+            other = etree.parse(str(xml_path))
+        except (etree.XMLSyntaxError, OSError):
+            continue
+        for s in other.getroot().iter("S"):
+            sid = s.get("id")
+            if sid:
+                forms[sid] = frozenset(
+                    unicodedata.normalize("NFC", "".join(f.itertext())).strip()
+                    for f in s.findall("FORM") if f.get("kindOf") == "original")
+    return forms
+
+
+def _corpus_xml_root(path: Path) -> Path:
+    resolved = path.resolve()
+    for parent in resolved.parents:
+        if parent.name == "XML":
+            return parent
+    return resolved.parent
+
+
+def _split_roots(value: str | None) -> list[str]:
+    return [part.strip() for part in (value or "").split(",") if part.strip()]
+
+
+def v167_root_exists(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root (POL-065)."""
+    root = tree.getroot()
+    if root.get("dictionary") != "yes":
+        return []
+    findings: list[Finding] = []
+    forms = None
+    for s in root.iter("S"):
+        if s.get("original_root") is None:
+            continue
+        roots = _split_roots(unicodedata.normalize("NFC", s.get("original_root")))
+        ids = _split_roots(s.get("root_id"))
+        problems: list[str] = []
+        if not ids:
+            problems.append("original_root without root_id: every root has an S of its own")
+        elif len(ids) != len(roots):
+            problems.append(f"original_root names {len(roots)} root(s) and root_id {len(ids)}")
+        else:
+            if forms is None:
+                forms = _corpus_entry_forms(str(_corpus_xml_root(path)))
+            for root_form, root_id in zip(roots, ids):
+                if root_id not in forms:
+                    problems.append(f"root_id {root_id!r} is not the id of any S in this corpus")
+                elif root_form not in forms[root_id]:
+                    problems.append(
+                        f"root_id {root_id!r} is an S whose original FORM is "
+                        f"{', '.join(sorted(forms[root_id])) or '(none)'}, not the root {root_form!r}")
+        for problem in problems:
+            findings.append(Finding(
+                rule_id="V167",
+                severity=Severity.HARD,
+                message=f"{problem} (POL-065)",
+                path=path,
+                location=f"S[@id={s.get('id')!r}]",
+            ))
+    return findings
+
+
+def looks_like_an_affix(form: str) -> bool:
+    """`X-`, `-X`, `-X-`, or an infix alone (`<X>`): the markup of a bare affix."""
+    text = form.strip()
+    return bool(text) and (text.startswith("-") or text.endswith("-")
+                           or re.fullmatch(r"(<[^<>]+>)+", text) is not None)
+
+
+def v170_dictionary_entry_looks_like_an_affix(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """In a dictionary="yes" file, no entry is an affix: an S whose original FORM begins or ends with a hyphen, or is wholly in angle brackets (POL-065)."""
+    root = tree.getroot()
+    if root.get("dictionary") != "yes":
+        return []
+    findings: list[Finding] = []
+    for s in root.iter("S"):
+        form = _base_original_form(s)
+        if looks_like_an_affix(form):
+            findings.append(Finding(
+                rule_id="V170",
+                severity=Severity.HARD,
+                message=f"entry {form!r} has the markup of an affix; affixes do not get entries (POL-065)",
+                path=path,
+                location=f"S[@id={s.get('id')!r}]",
+            ))
     return findings
 
 
@@ -1396,5 +1517,8 @@ RULES: list = [
     v161_copyright_in_vocabulary,
     v165_root_attributes_need_a_dictionary_file,
     v166_voice_attribute,
+    # POL-065 roots (2026-12-01)
+    v167_root_exists,
+    v170_dictionary_entry_looks_like_an_affix,
 ]
 CROSS_FILE_RULES: list = [v081_text_id_unique_across_published_corpora]

@@ -630,14 +630,28 @@ for dictionaries, including this one: Affixes do not get entries."*
 
 The attributes are declared in `QC/validation/xml_template.xsd` (POL-053).
 `standardize.py` derives `standard_root` from `original_root` on every run, by
-the same steps as the entry's standard FORM. V165 (HARD) refuses a root
-attribute outside a `dictionary="yes"` file and a `standard_root` with no
-`original_root`.
+the same steps as the entry's standard FORM. The rules, all for
+`dictionary="yes"` files only:
 
-Not built yet: the validator rules the maintainer asked for with these rulings
-(a SOFT warning for an entry with several roots; a HARD rule for an entry that
-looks like an affix; a HARD rule that every root exists; a SOFT rule that the
-root is contained in the form). V165 does not check `root_id`.
+- V165 (HARD): a root attribute outside a `dictionary="yes"` file; a
+  `standard_root` or `root_id` with no `original_root`.
+- V167 (HARD): the root exists. Every id in `root_id` is the id of an `S` in
+  the same corpus (any file under the corpus's `XML/` folder), that `S`'s
+  original FORM is the matching root in `original_root`, and the two lists
+  have the same length.
+- V168 (SOFT): the root is not inside the form. Compared after removing
+  hyphens, stress accents and infixes in angle brackets; the message says
+  whether the root is within one letter (inserted, deleted or replaced) of a
+  substring of the form.
+- V169 (SOFT): an entry with several roots.
+- V170 (HARD): an entry that has the markup of an affix: an original FORM that
+  begins or ends with a hyphen, or is wholly in angle brackets.
+
+Maintainer (2026-12-01), on these rules: *"proposing this be new validators for
+dictionaries, with a) being hard, and b) being soft"*, where a) is *"does the
+root actually exist in the dictionary"* and b) is *"is the root a (not
+necesarily proper) substring of the form? If not, is it within one character
+edit of being a substring?"*
 
 Not followed yet by the dictionaries already published: none carries
 `dictionary="yes"` or a root attribute. Extending the rule to them is a to-do
@@ -684,24 +698,27 @@ within the file's dialect, that the form or translation is from.
 - `TEXT/@dialect` still names the file's FormosanBank dialect. `subdialect`
   names something narrower inside it: a village's speech, or one of the named
   sources a dictionary draws on.
-- The value is the source's own name or mark for that variety. There is no
-  controlled list.
+- **It is used only where the same dialect has several subdialects.** A file
+  whose dialect has a single source carries no `subdialect`.
+- The value is the source's own name or mark for that variety, defined in the
+  corpus's README. There is no controlled list.
 - A dictionary that draws on several dialects is published as **one file per
   FormosanBank dialect**. Alternative forms and translations inside one record
   are all from that file's dialect; `subdialect` says which variety each is from.
-- The attribute is optional. A corpus that uses it writes it on **every** FORM
-  and TRANSL. The Ferrell Paiwan dictionary must carry it.
+- A file that uses the attribute writes it on **every** FORM and TRANSL.
+  `standardize.py` gives each standard FORM the `subdialect` of the original FORM
+  it is derived from.
 
 Maintainer (2026-11-30): *"We can add an optional 'subdialect' attribute that
 specifies what subdialect a particular alternative is from (optional in general,
-required for the Ferrell dictionary)."* And, choosing one file per dialect
-label: *"Alternatives within a single file should be from the same FormosanBank
+required for the Ferrell dictionary)."* Choosing one file per dialect label:
+*"Alternatives within a single file should be from the same FormosanBank
 dialect. So only Central subdialects within Central. And we label the subdialect
-on every FORM and TRANSL."*
+on every FORM and TRANSL."* And on where it is used: *"Subdialects are only used
+when the same dialect has multiple subdialects."*
 
 The attribute is declared in `QC/validation/xml_template.xsd` (POL-053). No
-validator rule checks it, and the shared tools do not copy it to the FORMs they
-create: a corpus's own build writes it.
+validator rule checks it.
 
 ---
 

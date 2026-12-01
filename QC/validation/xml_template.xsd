@@ -139,8 +139,9 @@
           The variety, within the file's dialect, that this FORM is
           from (POL-067): a village's speech or one of the source's
           named sources. The value is the source's own name or mark for
-          it. Optional; where a corpus uses it, it is on every FORM and
-          TRANSL. `TEXT/@dialect` still names the file's dialect.
+          it. Used only in a file whose dialect has several
+          subdialects, and then on every FORM and TRANSL of that file.
+          `TEXT/@dialect` still names the file's dialect.
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
@@ -199,8 +200,9 @@
           The variety, within the file's dialect, that this translation
           belongs to (POL-067): a village's speech or one of the source's
           named sources. The value is the source's own name or mark for
-          it. Optional; where a corpus uses it, it is on every FORM and
-          TRANSL. `TEXT/@dialect` still names the file's dialect.
+          it. Used only in a file whose dialect has several
+          subdialects, and then on every FORM and TRANSL of that file.
+          `TEXT/@dialect` still names the file's dialect.
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>

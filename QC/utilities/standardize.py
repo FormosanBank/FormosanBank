@@ -410,6 +410,16 @@ def _copy_mixed_content(src, dst):
         dst.append(copy.deepcopy(child))
 
 
+def _copy_subdialect(src, dst):
+    """The standard FORM is from the same variety as the original it is derived
+    from (POL-067): mirror the original's `subdialect`, and drop a stale one."""
+    value = src.get("subdialect")
+    if value is None:
+        dst.attrib.pop("subdialect", None)
+    else:
+        dst.set("subdialect", value)
+
+
 def create_standard(element, file_path=None):
     # Bases lack ver; _sync_standard_variants handles the variant FORMs.
     original_form = next(
@@ -434,6 +444,7 @@ def create_standard(element, file_path=None):
     if standard_form is not None:
         # Standard form exists, replace its content with original's
         _copy_mixed_content(original_form, standard_form)
+        _copy_subdialect(original_form, standard_form)
     else:
         # No standard form exists, create one
         original_form.set("kindOf", "original")
@@ -441,6 +452,7 @@ def create_standard(element, file_path=None):
         new_form = ET.Element("FORM")
         new_form.set("kindOf", "standard")
         _copy_mixed_content(original_form, new_form)
+        _copy_subdialect(original_form, new_form)
         # Directly after the last original-tier FORM, so the tiers stay
         # grouped once variants exist (POL-028). For a node with a single
         # original FORM — every node in every corpus that has not migrated —
@@ -485,11 +497,13 @@ def _sync_standard_variants(element):
             target = standards[index]
             target.set("ver", source.get("ver"))
             _copy_mixed_content(source, target)
+            _copy_subdialect(source, target)
             continue
         target = ET.Element("FORM")
         target.set("kindOf", "standard")
         target.set("ver", source.get("ver"))
         _copy_mixed_content(source, target)
+        _copy_subdialect(source, target)
         # After the last standard-tier FORM, so the tier stays contiguous.
         anchor = element.findall("FORM[@kindOf='standard']")[-1]
         element.insert(list(element).index(anchor) + 1, target)
