@@ -26,9 +26,11 @@
 #   6c. apply_same_form_rulings.py        corpus-local; the maintainer's
 #                                         verdicts on the groups 6b cannot
 #                                         touch - same FORM, different gloss
-#   6d. root_reference_notes.py           corpus-local; a form filed under a
-#                                         numbered homograph root names that
-#                                         root's own record by S id
+#   6d. assign_root_ids.py                corpus-local; S/@root_id = the id of
+#                                         the root's own record (POL-065); the
+#                                         records made for roots with no entry
+#                                         of their own, held aside during
+#                                         6a-6c, join the entries files
 #   7. QC/glossing/apply_gloss_standard.py  standard gloss tier, examples only
 #   7b. QC/glossing/apply_gloss_standard.py --voice-attribute-only
 #                                         entries files: standard FORM voice

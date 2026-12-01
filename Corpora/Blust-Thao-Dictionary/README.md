@@ -23,7 +23,7 @@ All 22 XML files under `XML/Thao/` declare the same values on `<TEXT>`:
 
 Robert Blust's *Thao Dictionary* (2003) is the standard reference work for Thao, a Formosan language of central Taiwan spoken around Sun-Moon Lake. Published by the Institute of Linguistics (Preparatory Office), Academia Sinica, it runs to over a thousand pages and records the language in far more depth than any other source: headwords and the forms derived from them, grammatical labels, definitions, etymologies reaching back to Proto-Austronesian, and thousands of example sentences collected from speakers.
 
-This corpus is the whole of that linguistic material. It contains the dictionary itself — 7,249 entries and derived forms, each with its English definition and the root Blust files it under — alongside 8,591 example sentences, and the five interlinear texts printed on pages 244–274, which are narrative rather than lexical and carry word-by-word glosses. Every sentence records the printed page it came from, the entry it belongs to, and its sense number, so anything here can be traced back to the book.
+This corpus is the whole of that linguistic material. It contains the dictionary itself — 7,249 entries and derived forms, each with its English definition and the root Blust files it under, and a record for each of the 584 roots that have no entry of their own — alongside 8,591 example sentences, and the five interlinear texts printed on pages 244–274, which are narrative rather than lexical and carry word-by-word glosses. Every sentence records the printed page it came from, the entry it belongs to, and its sense number, so anything here can be traced back to the book.
 
 Thao is severely endangered, with very few remaining first-language speakers. Blust's dictionary is the most substantial record of it that exists, and this is the first time it has been available as structured, searchable data.
 
@@ -43,7 +43,7 @@ The published XML is 22 files, each dictionary family covering ranges of about
 
 | files | what they hold | sentences |
 |---|---|---|
-| 8 `blust_2003_thao_entries_*.xml` | the word list: one-word entries and derived forms, one per published sense. `dictionary="yes"` (see "The word list and its roots") | 6,911 |
+| 8 `blust_2003_thao_entries_*.xml` | the word list: one-word entries and derived forms, one per published sense (6,911), and a record for each root that has no entry of its own (584). `dictionary="yes"` (see "The word list and its roots") | 7,495 |
 | 1 `blust_2003_thao_entry_phrases.xml` | entries of more than one word (*kay tunu-an*, *m-in-acay a buqan*), with their definitions | 338 |
 | 8 `blust_2003_thao_examples_*.xml` | the example sentences, one per example reading | 8,591 |
 | 5 `blust_2003_thao_text_*.xml` | the five interlinear texts | 167 |
@@ -93,7 +93,7 @@ under:
 
 ```xml
 <S id="blust-entry-p0280-s011" source="printed p. 280; entry 'acay'; sense 6; bound root marked with bars"
-   original_root="acay" standard_root="athay">
+   original_root="acay" standard_root="athay" root_id="blust-entry-p0280-r001">
     <FORM kindOf="original" notes="Grammatical label: [LF1s]">ka-ma-p-acay-ak</FORM>
     <FORM kindOf="standard">ka-ma-p-athay-ak</FORM>
     <TRANSL xml:lang="eng">I killed</TRANSL>
@@ -104,8 +104,9 @@ under:
 ```
 
 - **`original_root`** is the root in Blust's spelling, **`standard_root`** the
-  same root in the standard orthography. The dictionary states the root of
-  every form, in one of two ways, and nothing is inferred from a word's shape:
+  same root in the standard orthography, and **`root_id`** the id of the
+  root's own `<S>`. The dictionary states the root of every form, in one of
+  two ways, and nothing is inferred from a word's shape:
   - a form listed as a numbered sense of a root's entry has that entry's
     headword as its root (*ka-ma-p-acay-ak*, sense 6 of *acay*);
   - a form listed at its own place in the alphabet carries Blust's
@@ -113,18 +114,24 @@ under:
     cross-reference names.
 
   A word that heads an entry of its own with no cross-reference is its own
-  root (*Abish*, *lahu-lahu*). 2,048 roots; 1,498 of them are also words with
-  an entry of their own. The other 550 appear only as the root of the forms
-  built on them: 522 are bound roots, which Blust prints between bars or
-  before a colon (a bound root is not a word, so it has no entry), and 28 are
-  roots whose own line is not published (27 are glossed only `(don't) ...`).
+  root (*Abish*, *lahu-lahu*): its `root_id` is its own id. Blust never files
+  a root under another root, so every root's own record is its own root.
+  One root's entry has a second sense spelt like the root itself (*ina*
+  "mother"; *ina* + a name, "aunt"): that sense is its own root too, because
+  two entries with the same spelling are never each other's root.
+- **Every root has an `<S>`.** 2,118 roots. 1,534 are words with an entry of
+  their own. The other 584 have none, and get a record with a FORM and no
+  translation, whose id ends `-rNNN` (`blust-entry-p0280-r001`, *acay*): 556
+  are bound roots, which Blust prints between bars or before a colon, and 28
+  are roots whose own line is not published (27 are glossed only
+  `(don't) ...`; *taku* is listed only inside *k-m-ay taku*).
 - **Homograph roots.** Blust prints 98 root spellings more than once, with a
-  number (*ara* 1, *ara* 2). The spelling in `original_root` is the same for
-  both, so `FORM/@notes` says which: the root's own entry carries
-  `Homograph 1 of ara`, and each form filed under it carries
-  `Under homograph 1 of ara: blust-entry-p0302-s009`, the id of that root's
-  own entry. When the numbered root is a bound root there is no entry to
-  point to and the note is `Under homograph 1 of ainuz`, without an id.
+  number (*ara* 1, *ara* 2). Their `original_root` is the same and their
+  `root_id` differs. The number itself is in `FORM/@notes`
+  (`Homograph 1 of ara`), on the root's record and on the forms listed in its
+  entry. Two numbered roots that are both bound (*utu* 1, *utu* 2) are two
+  records with the same FORM and no translation; the duplicate check reports
+  these (10 spellings, 22 records).
 - **`voice`** is on the word's FORM (the `<W>` inside the entry) where Blust's
   grammatical label names one focus: `AF`, `PF` or `LF` on the original FORM,
   `AV`, `PV` or `LV` on the standard FORM (2,328 entries). The same attribute
@@ -137,6 +144,7 @@ under:
   `Grammatical label: [...]`, as printed.
 - **Definitions keep their parentheses**: *aliwa-k* "I ask for something out of
   asserted need; I don't have enough (said in begging for something)".
+- **No affix has an entry.** The dictionary lists none.
 - **Entries of more than one word** are in `blust_2003_thao_entry_phrases.xml`,
   which is not a word list and so has no root attributes. Each of its `<S>`
   names its root at the end of `S/@source` instead: `...; root 'acay'`, or
@@ -315,6 +323,11 @@ folder, in this order:
      cross-references do not lead to exactly one entry holding the form at
      the sense they name; the root is still the one printed, and
      `--report <file>` lists them.
+   - Root records: for each root that some entry is filed under and that has
+     no line of its own among the entries, an S with the root as FORM and no
+     TRANSL, id `blust-entry-pPPPP-rNNN` (the page its entry opens on). These
+     go to a working file, `blust_2003_thao_root_records.xml`, which the
+     build holds aside after step 6 and merges in at step 9.
    - A reading of one word goes to an entries file, with `original_root` on
      its S and `dictionary="yes"` on the file; its definition is published as
      printed, parentheses included (POL-024, dictionaries). A reading of more
@@ -395,11 +408,13 @@ folder, in this order:
    those parentheses are set aside is the same group, and its verdict applies
    (5 groups). It also warns if any of the 4 groups listed as settled by a
    rule has come back.
-   Then **`root_reference_notes.py --path <tmp>/XML/Thao`** (corpus-local):
-   with the surviving S ids final, each form under a numbered homograph root
-   gets `Under homograph N of <root>: <S id of that root's own entry>` in
-   `FORM/@notes` (203 forms; 308 more are under a numbered root that has no
-   entry of its own and get the note without an id).
+   Then **`assign_root_ids.py --path <tmp>/XML/Thao --root-records <held
+   aside file>`** (corpus-local): moves the 584 root records into the entries
+   file for their page, ahead of that page's entries, and writes `root_id` on
+   every S of the word list: the first surviving own line of its root, or the
+   record made for it. The root records are kept out of steps 7-9 because two
+   numbered roots with no definition are the same FORM with the same absent
+   translation, and step 8 would keep one record for both.
 10. **`QC/glossing/apply_gloss_standard.py --path <each examples file>
     --table Glossing/ConversionTables/Blust-Thao-Dictionary.tsv --rules
     Glossing/ConversionTables/Blust-Thao-Dictionary.rules.tsv --write`.** Adds

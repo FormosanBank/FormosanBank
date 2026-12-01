@@ -10,7 +10,8 @@ cross-references - and emits three families of TEXT:
     blust_2003_thao_entries_XXXX_YYYY.xml    one S per SENSE whose form is one
                                              word; TEXT dictionary="yes" (POL-065)
         S     original_root: the root Blust files the form under (see
-              RootIndex); standardize.py derives standard_root from it
+              RootIndex); standardize.py derives standard_root from it;
+              assign_root_ids.py adds root_id, the id of the root's own S
         FORM  the Thao headword or derived form; on its word, voice="AF|PF|LF"
               where Blust's label names one focus (POL-066)
         TRANSL the English definition as printed, parentheses included
@@ -26,6 +27,15 @@ cross-references - and emits three families of TEXT:
     blust_2003_thao_examples_XXXX_YYYY.xml   one S per EXAMPLE
         FORM  the Thao example sentence, with its W and M tiers
         TRANSL the English translation
+
+and one working file that is not published as such:
+
+    blust_2003_thao_root_records.xml         one S (FORM, no TRANSL) for each
+                                             root that has no entry of its own
+                                             (POL-065: "Every root has an S").
+                                             assign_root_ids.py moves these
+                                             into the entries files once the
+                                             duplicates are settled.
 
 They are separate files on purpose. `source-lock.json` records the authorized
 scope as the example sentences; the definitions are the entry apparatus and
@@ -491,38 +501,56 @@ class RootIndex:
         self.problems: list[dict] = []
         self.counts = {"root entry": 0, "index entry": 0}
         self._reported: set[tuple] = set()
+        self._position = {id(entry): number for number, entry in enumerate(entries)}
 
     def root_of(self, entry: dict, sense: dict) -> tuple[str, int | None]:
         """(root headword as printed, homograph number or None)."""
+        return self.root_entry_of(entry, sense)[:2]
+
+    def root_entry_of(self, entry: dict, sense: dict) -> tuple[str, int | None, int | None]:
+        """(root headword, homograph number or None, position of the root's entry).
+
+        The position names the entry itself, which the spelling cannot: `ara 1`
+        and `ara 2` are both `ara`. It is None only when a cross-reference
+        names a headword the parse has no entry for.
+        """
         references = sense.get("cross_references") or []
         if not references:
             self.counts["root entry"] += 1
-            return entry["headword"], entry.get("homograph")
+            return entry["headword"], entry.get("homograph"), self._position[id(entry)]
         self.counts["index entry"] += 1
         reference = references[0]
         match = CROSS_REFERENCE.match(reference)
         if match is None or len(references) != 1:
             self._problem(entry, sense, reference, "cross-reference not understood")
-            return entry["headword"], entry.get("homograph")
+            return entry["headword"], entry.get("homograph"), self._position[id(entry)]
         root = match["root"].strip()
         homograph = int(match["homograph"]) if match["homograph"] else None
         targets = [
             e for e in self.by_headword.get(root, [])
             if homograph is None or e.get("homograph") == homograph
         ]
+        form = sense.get("form") or entry["headword"]
+        chosen = None
         if not targets:
             self._problem(entry, sense, reference, "no entry with this headword")
         elif len(targets) > 1:
             self._problem(entry, sense, reference,
                           f"{len(targets)} entries have this headword and the "
                           "cross-reference carries no homograph number")
+            # Of the entries it could mean, the one that lists this form.
+            holding = [
+                e for e in targets
+                if any((s.get("form") or e["headword"]) == form for s in e["senses"])
+            ]
+            chosen = (holding or targets)[0]
         else:
+            chosen = targets[0]
             wanted = (int(match["sense"]), match["sub"] or None)
             at_sense = [
                 s for s in targets[0]["senses"]
                 if (s.get("number"), s.get("subsense") or None) == wanted
             ]
-            form = sense.get("form") or entry["headword"]
             if not at_sense:
                 self._problem(entry, sense, reference,
                               "the root entry has no sense with this number")
@@ -531,7 +559,7 @@ class RootIndex:
                     entry, sense, reference,
                     "the root entry's sense has another form: "
                     + " | ".join(s.get("form") or "" for s in at_sense))
-        return root, homograph
+        return root, homograph, self._position[id(chosen)] if chosen is not None else None
 
     def _problem(self, entry, sense, reference, what) -> None:
         key = (entry["headword"], entry["printed_page"], reference)
@@ -657,6 +685,17 @@ def phrases_root() -> ET.Element:
     )
 
 
+ROOT_RECORDS_ID = "blust_2003_thao_root_records"
+#: Bookkeeping for assign_root_ids.py, rebuilt by every build_all():
+#: S id -> position (in entry-records.json) of the entry that is its root.
+ROOT_ENTRY: dict[str, int] = {}
+#: position of a root's entry -> ids of the S that are that root's own line.
+OWN_LINES: dict[int, list[str]] = {}
+#: position of a root's entry -> id of the record made for it because the
+#: book gives it no entry of its own.
+MADE_RECORDS: dict[int, str] = {}
+
+
 def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[str, ET.ElementTree]:
     text_id = f"blust_2003_thao_entries_{start:04d}_{end:04d}"
     root = text_root(
@@ -724,7 +763,7 @@ def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[st
                 extra = [definition] + extra
                 definition = form_text
             every = readings(form_text, definition)
-            root_headword, root_homograph = roots.root_of(entry, sense)
+            root_headword, root_homograph, root_position = roots.root_entry_of(entry, sense)
             filed_under = root_text(root_headword)
             voice = label_voice(sense.get("label"))
             if voice is None and label_mentions_focus(sense.get("label")):
@@ -752,17 +791,17 @@ def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[st
                     attributes_s["original_root"] = filed_under
                 sentence = ET.SubElement(phrases if is_phrase else root, "S", attributes_s)
                 ENTRY_STATS["phrases" if is_phrase else "dictionary"] += 1
+                if not is_phrase:
+                    if root_position is None:
+                        raise ValueError(
+                            f"{attributes_s['id']}: the cross-reference names a "
+                            f"root with no entry in the parse: {root_headword!r}")
+                    ROOT_ENTRY[attributes_s["id"]] = root_position
+                    if (not sense.get("cross_references")
+                            and root_text(form_value) == filed_under):
+                        OWN_LINES.setdefault(root_position, []).append(attributes_s["id"])
                 attributes = {"kindOf": "original"}
                 notes = form_notes(entry, sense, index == 0)
-                if root_homograph is not None and (
-                    entry.get("homograph") != root_homograph
-                    or entry["headword"] != root_headword
-                ):
-                    # An index entry whose root is one of several numbered
-                    # homographs: say which, in the words a root entry's own
-                    # senses already use.
-                    note = f"Homograph {root_homograph} of {root_headword}"
-                    notes = f"{notes} | {note}" if notes else note
                 if notes:
                     attributes["notes"] = notes
                 form = ET.SubElement(sentence, "FORM", attributes)
@@ -918,6 +957,9 @@ def build_all() -> list[tuple[str, ET.ElementTree]]:
     sense_counter, example_counter = {}, {}
     roots = RootIndex(entries)
     phrases = phrases_root()
+    ROOT_ENTRY.clear()
+    OWN_LINES.clear()
+    MADE_RECORDS.clear()
     VOICE_UNCLEAR.clear()
     for key in VOICE_STATS:
         VOICE_STATS[key] = 0
@@ -934,8 +976,57 @@ def build_all() -> list[tuple[str, ET.ElementTree]]:
         )
     ET.indent(phrases, space="    ")
     out.append((f"{PHRASES_ID}.xml", ET.ElementTree(phrases)))
+    out.append((f"{ROOT_RECORDS_ID}.xml", ET.ElementTree(build_root_records(entries))))
     LAST_ROOTS["index"] = roots
     return out
+
+
+def build_root_records(entries) -> ET.Element:
+    """An S for every root that has no entry of its own (POL-065).
+
+    "If there is no headword, there should still be an S, it just won't have a
+    TRANSL. Its root should be set to itself" (maintainer, 2026-12-01). That is
+    a bound root (printed between bars or before a colon, with no definition),
+    and a root whose own line is not published (its gloss is only `(don't)
+    ...`, or the entry opens with a phrase). One record for each such root
+    that some published entry is filed under.
+
+    The id is `blust-entry-pPPPP-rNNN`: the page the root's entry opens on and
+    a counter of its own, so that no existing id moves. The records are
+    written to a file of their own because two numbered homograph roots with
+    no definition (`utu 1`, `utu 2`) are the same FORM with the same (absent)
+    translation, and the duplicate removal would keep only one of them;
+    regenerate.py holds the file aside while the duplicates are settled.
+    """
+    root = text_root(
+        ROOT_RECORDS_ID,
+        "Blust 2003 Thao-English dictionary: roots with no entry of their own "
+        "(working file; its records are moved into the entries files)",
+    )
+    root.set("dictionary", "yes")
+    counter: dict[int, int] = {}
+    for position in sorted(set(ROOT_ENTRY.values())):
+        if OWN_LINES.get(position):
+            continue
+        entry = entries[position]
+        page = entry["printed_page"]
+        counter[page] = counter.get(page, 0) + 1
+        record_id = f"blust-entry-p{page:04d}-r{counter[page]:03d}"
+        MADE_RECORDS[position] = record_id
+        spelling = root_text(entry["headword"])
+        sentence = ET.SubElement(root, "S", {
+            "id": record_id,
+            "source": locator(entry, {}) + "; the root itself, which has no entry of its own",
+            "original_root": spelling,
+        })
+        attributes = {"kindOf": "original"}
+        if entry.get("homograph") is not None:
+            attributes["notes"] = f"Homograph {entry['homograph']} of {entry['headword']}"
+        form = ET.SubElement(sentence, "FORM", attributes)
+        form.text = spelling
+        add_word_tier_if_segmentable(sentence, record_id, form.text)
+    ET.indent(root, space="    ")
+    return root
 
 
 #: The RootIndex of the last build_all(), for the report and the tests.
@@ -1069,7 +1160,8 @@ def write_all(output_dir: Path) -> None:
         f"Roots: {roots.counts['root entry']} senses filed under their own "
         f"entry's headword, {roots.counts['index entry']} under the root their "
         f"cross-reference names; {len(roots.problems)} cross-references need a "
-        "reader (root-report)",
+        f"reader (root-report); {len(MADE_RECORDS)} roots with no entry of "
+        "their own get a record",
         file=sys.stderr,
     )
     print(
