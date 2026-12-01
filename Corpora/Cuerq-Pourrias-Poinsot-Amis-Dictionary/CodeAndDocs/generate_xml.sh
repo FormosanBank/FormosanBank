@@ -3,7 +3,8 @@
 #   1. build_amis_chinese_xml.py               corpus-local; builds the original tier
 #   2. QC/cleaning/apply_manual_edits.py       no-op unless CodeAndDocs/manual_edits.xml exists
 #   3. QC/cleaning/clean_xml.py
-#   4. QC/utilities/standardize.py             Amis: Amis_Church_113 (ruled 2026-10-17: "Church");
+#   4. QC/utilities/standardize.py             Amis: Amis_Church_113 (ruled 2026-10-17: "Church"); the two {S} files
+#                                              (dialect "unknown") use its Malan column, in a call of their own;
 #                                              Sakizaya: Sakizaya_Church_113 (ruled 2026-10-17: "Let's go with option 2.")
 #   5. QC/utilities/add_phonology.py
 #
@@ -41,7 +42,14 @@ mkdir -p "$REPORTS"
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path "$STAGE/XML" \
     --manual_file "$HERE/manual_edits.xml" --allow-missing
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$STAGE/XML" --warnings_dir "$REPORTS"
+# The {S} files are dialect "unknown" (the book's 南方話, ruled 2026-12-01). Amis_Church_113 has no column for
+# "unknown", so they are standardized apart from the other Amis files, with the Malan column named explicitly.
+mkdir -p "$STAGE/S/Amis"
+mv "$STAGE/XML/Amis/poinsot_chinese_S_headwords.xml" "$STAGE/XML/Amis/poinsot_chinese_S_examples.xml" "$STAGE/S/Amis/"
 "$PY" "$FB/QC/utilities/standardize.py" --tsv_path "$FB/Orthographies/ConversionTables/Amis_Church_113.tsv" --corpora_path "$STAGE/XML/Amis"
+"$PY" "$FB/QC/utilities/standardize.py" --tsv_path "$FB/Orthographies/ConversionTables/Amis_Church_113.tsv" --target_column Malan --corpora_path "$STAGE/S/Amis"
+find "$STAGE/S" -name '*.csv' -exec sh -c 'mv "$1" "$2/S_$(basename "$1")"' _ {} "$REPORTS" \;
+mv "$STAGE/S/Amis/poinsot_chinese_S_headwords.xml" "$STAGE/S/Amis/poinsot_chinese_S_examples.xml" "$STAGE/XML/Amis/"
 "$PY" "$FB/QC/utilities/standardize.py" --tsv_path "$FB/Orthographies/ConversionTables/Sakizaya_Church_113.tsv" --corpora_path "$STAGE/XML/Sakizaya"
 "$PY" "$FB/QC/utilities/add_phonology.py" --corpora_path "$STAGE/XML"
 
