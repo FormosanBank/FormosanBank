@@ -61,8 +61,10 @@ class TestEntryXML(unittest.TestCase):
 
     # -- the file is legal at all ---------------------------------------
     def test_both_families_are_present(self):
-        self.assertEqual(len(self.entries), 8)
-        self.assertEqual(len(self.examples), 8)
+        # One file each (maintainer, 2026-12-01: "Nobody is ever going to work
+        # with just a subset, so there's no value in breaking them up").
+        self.assertEqual(list(self.entries), ["blust_2003_thao_entries_0280_1068.xml"])
+        self.assertEqual(list(self.examples), ["blust_2003_thao_examples_0280_1068.xml"])
 
     def test_no_control_characters(self):
         for name, root in self.trees.items():

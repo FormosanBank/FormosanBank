@@ -7,7 +7,7 @@ in. This one reads the schema parse - 6,519 entries, their headwords, sense
 numbers, grammatical labels, definitions, etymologies, notes and
 cross-references - and emits three families of TEXT:
 
-    blust_2003_thao_entries_XXXX_YYYY.xml    one S per SENSE whose form is one
+    blust_2003_thao_entries_0280_1068.xml    one S per SENSE whose form is one
                                              word; TEXT dictionary="yes" (POL-065)
         S     original_root: the root Blust files the form under (see
               RootIndex); standardize.py derives standard_root from it;
@@ -24,7 +24,7 @@ cross-references - and emits three families of TEXT:
                                              attributes (V165); the root is
                                              named in S/@source instead.
 
-    blust_2003_thao_examples_XXXX_YYYY.xml   one S per EXAMPLE
+    blust_2003_thao_examples_0280_1068.xml   one S per EXAMPLE
         FORM  the Thao example sentence, with its W and M tiers
         TRANSL the English translation
 
@@ -34,7 +34,7 @@ and one working file that is not published as such:
                                              root that has no entry of its own
                                              (POL-065: "Every root has an S").
                                              assign_root_ids.py moves these
-                                             into the entries files once the
+                                             into the entries file once the
                                              duplicates are settled.
 
 They are separate files on purpose. `source-lock.json` records the authorized
@@ -950,10 +950,9 @@ def build_all() -> list[tuple[str, ET.ElementTree]]:
     entries = json.loads(DATA_PATH.read_text(encoding="utf-8"))["entries"]
     out = []
     assigned = 0
-    # One counter per family for the WHOLE build, not per file. An entry that
-    # opens on p.379 lands in the 0280-0379 file, but a sense or example of it
-    # printed on p.380 numbers against p.380 - and a per-file counter would
-    # restart there and collide with the 0380-0479 file's own p.380 ids.
+    # One counter per family for the whole build: a sense or example numbers
+    # against the page it is printed on, which can be the page after the one
+    # its entry opens on.
     sense_counter, example_counter = {}, {}
     roots = RootIndex(entries)
     phrases = phrases_root()
@@ -965,11 +964,14 @@ def build_all() -> list[tuple[str, ET.ElementTree]]:
         VOICE_STATS[key] = 0
     for key in ENTRY_STATS:
         ENTRY_STATS[key] = 0
-    for start, end in DICTIONARY_PARTS:
-        part = [e for e in entries if start <= e["printed_page"] <= end]
-        assigned += len(part)
-        out.append(build_entries_part(start, end, part, sense_counter, roots, phrases))
-        out.append(build_examples_part(start, end, part, example_counter))
+    # One file for the word list and one for the example sentences (maintainer,
+    # 2026-12-01: "Nobody is ever going to work with just a subset, so there's no
+    # value in breaking them up"). In one file every root_id resolves in the file.
+    start, end = DICTIONARY_PARTS[0][0], DICTIONARY_PARTS[-1][1]
+    part = [e for e in entries if start <= e["printed_page"] <= end]
+    assigned += len(part)
+    out.append(build_entries_part(start, end, part, sense_counter, roots, phrases))
+    out.append(build_examples_part(start, end, part, example_counter))
     if assigned != len(entries):
         raise ValueError(
             f"{len(entries) - assigned} entries fall outside the published page ranges"
@@ -1001,7 +1003,7 @@ def build_root_records(entries) -> ET.Element:
     root = text_root(
         ROOT_RECORDS_ID,
         "Blust 2003 Thao-English dictionary: roots with no entry of their own "
-        "(working file; its records are moved into the entries files)",
+        "(working file; its records are moved into the entries file)",
     )
     root.set("dictionary", "yes")
     counter: dict[int, int] = {}

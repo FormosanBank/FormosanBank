@@ -16,9 +16,9 @@ verdicts. So this runs after those, when the ids are final:
 
 1. the made records (roots with no entry of their own; held aside in
    blust_2003_thao_root_records.xml so the duplicate removal could not merge two
-   numbered homograph roots) go into the entries file for their page, ahead
-   of that page's other entries;
-2. every S in the entries files gets root_id: the first surviving own line of
+   numbered homograph roots) go into the entries file, ahead of their page's
+   other entries;
+2. every S in the entries file gets root_id: the first surviving own line of
    its root, or the record made for that root.
 
 A root's own record points at itself. Blust never files a root under another

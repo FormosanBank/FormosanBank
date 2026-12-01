@@ -38,14 +38,13 @@ cross-references, as well as its example sentences. Front matter, the
 expository chapters and the English-Thao index are not corpus source material
 and are excluded.
 
-The published XML is 22 files, each dictionary family covering ranges of about
-100 printed pages:
+The published XML is 8 files:
 
 | files | what they hold | sentences |
 |---|---|---|
-| 8 `blust_2003_thao_entries_*.xml` | the word list: one-word entries and derived forms, one per published sense (6,911), and a record for each root that has no entry of its own (584). `dictionary="yes"` (see "The word list and its roots") | 7,495 |
-| 1 `blust_2003_thao_entry_phrases.xml` | entries of more than one word (*kay tunu-an*, *m-in-acay a buqan*), with their definitions | 338 |
-| 8 `blust_2003_thao_examples_*.xml` | the example sentences, one per example reading | 8,591 |
+| `blust_2003_thao_entries_0280_1068.xml` | the word list: one-word entries and derived forms, one per published sense (6,911), and a record for each root that has no entry of its own (584). `dictionary="yes"` (see "The word list and its roots") | 7,495 |
+| `blust_2003_thao_entry_phrases.xml` | entries of more than one word (*kay tunu-an*, *m-in-acay a buqan*), with their definitions | 338 |
+| `blust_2003_thao_examples_0280_1068.xml` | the example sentences, one per example reading | 8,591 |
 | 5 `blust_2003_thao_text_*.xml` | the five interlinear texts | 167 |
 
 #### Audio
@@ -87,7 +86,7 @@ value alone — the permission behind it is documented here and nowhere else.
 
 ## The word list and its roots
 
-The eight `entries` files are a word list (`dictionary="yes"` on `<TEXT>`).
+The `entries` file is a word list (`dictionary="yes"` on `<TEXT>`).
 Each `<S>` is one word with its definition, and names the root Blust files it
 under:
 
@@ -222,7 +221,7 @@ The build emits the raw source tiers, applies the canonical cleaner once,
 creates standard FORM with the reviewed Blust-to-Ortho113 table, and creates
 original and standard PHON with the recorded orthography profiles. `--check`
 rebuilds in a temporary directory and requires byte-identical XML. The
-canonical output is 22 files under `XML/Thao`; no `Final_XML/` tree is used.
+canonical output is 8 files under `XML/Thao`; no `Final_XML/` tree is used.
 
 The FormosanBank commit the published XML was built against is recorded in
 [CodeAndDocs/provenance.json](CodeAndDocs/provenance.json) (POL-052). It is
@@ -275,9 +274,9 @@ The entry apparatus is parsed separately by `CodeAndDocs/parse_entries.py` into
 `entry-records.json` -- 6,505 entries and 12,062 senses -- and built into XML by
 `CodeAndDocs/build_entry_xml.py`. The two are kept in separate files because
 they are different kinds of text, not for any rights reason: one S per sense in
-`blust_2003_thao_entries_*.xml` (one-word forms) and
+`blust_2003_thao_entries_0280_1068.xml` (one-word forms) and
 `blust_2003_thao_entry_phrases.xml` (forms of more than one word), one S per
-example in `blust_2003_thao_examples_*.xml`.
+example in `blust_2003_thao_examples_0280_1068.xml`.
 
 #### The build, step by step
 
@@ -306,9 +305,9 @@ folder, in this order:
    wholesale, which is why it runs first.
 2. **`build_entry_xml.py --output-dir <tmp>/XML/Thao`** (corpus-local, adds
    files). Reads `entry-records.json`, `curated-readings.json` and
-   `slash-translations.json`, and writes 8 entries files and 8 examples files,
-   one pair per printed-page range (280-379, 380-479, ... 980-1068), and the
-   one phrases file.
+   `slash-translations.json`, and writes the entries file, the examples file
+   and the phrases file (the numbers in the first two names are the printed
+   pages the dictionary covers, 280-1068).
    - Entries (ids `blust-entry-pPPPP-sNNN`): one S per sense; FORM is the
      headword or derived form, TRANSL the English definition. The etymology
      (first sense only), grammatical label, homograph number and an inferred
@@ -379,7 +378,7 @@ folder, in this order:
    - text 5, sentence 92: Blust prints "attack" under *munay* and nothing under
      *kmay*; *munay* is glossed "come.MV" and *kmay* "attack.AV".
 4. **`QC/cleaning/clean_xml.py --corpora_path <tmp>/XML --reference_dir
-   QC/validation/reference`.** The shared cleaner, run once over all 22 files.
+   QC/validation/reference`.** The shared cleaner, run once over all 8 files.
 5. **`QC/utilities/standardize.py --tsv_path
    Orthographies/ConversionTables/Thao_Blust2003_113.tsv --corpora_path
    <tmp>/XML --ortho-path Orthographies/Ortho113`.** Writes the standard FORM
@@ -421,9 +420,9 @@ folder, in this order:
     the standard gloss tier to the label glosses (`PF.1s.c` → `PV.1SG.COMPL`;
     a bare `F` on a *ma-* form → `FUT.AV`), and `voice` to the standard FORM
     of a word whose original FORM has it (`AF` → `AV`, `PF` → `PV`, `LF` →
-    `LV`, from the same table). Only the examples files: the five
+    `LV`, from the same table). Only the examples file: the five
     texts keep the interlinear glosses Blust printed, apart from the hand edits
-    in step 3 and the three corrections in step 11. The entries files then get
+    in step 3 and the three corrections in step 11. The entries file then gets
     the same tool with `--voice-attribute-only`, which writes the standard
     `voice` and no gloss.
 11. **`correct_text_glosses.py --path <tmp>/XML/Thao`** (corpus-local, after

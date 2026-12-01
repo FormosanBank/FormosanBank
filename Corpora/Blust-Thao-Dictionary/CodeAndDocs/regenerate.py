@@ -214,7 +214,7 @@ def canonical_build(
     # They sit out the duplicate steps: two numbered homograph roots with no
     # definition are one FORM with one (absent) translation, and the remover
     # would keep a single record for both. assign_root_ids.py puts them into
-    # the entries files afterwards.
+    # the entries file afterwards.
     held_aside = temporary / "blust_2003_thao_root_records.xml"
     (output_dir / held_aside.name).replace(held_aside)
     # 6. dedup (POL-022: a reference resource runs one).
@@ -247,7 +247,7 @@ def canonical_build(
     run([str(python), str(ROOT / "CodeAndDocs" / "assign_root_ids.py"),
          "--path", str(output_dir), "--root-records", str(held_aside)])
     # 7. Standard gloss tier (POL-036, additive) for Blust's labels on the
-    # illustrated words. Only the examples files: the five texts keep exactly
+    # illustrated words. Only the examples file: the five texts keep exactly
     # the interlinear glosses Blust printed (maintainer, 2026-11-26: "the texts
     # come with their own glossing. Don't regloss them.").
     for examples in sorted(output_dir.glob("blust_2003_thao_examples_*.xml")):
@@ -262,7 +262,7 @@ def canonical_build(
     # 7b. POL-066: the dictionary entries carry Blust's focus code as
     # voice="AF|PF|LF" on the word's original FORM (build_entry_xml.py). The
     # same conversion table gives the standard FORM its AV/PV/LV. Voice only:
-    # an entry has no word gloss to standardize. (The examples files get the
+    # an entry has no word gloss to standardize. (The examples file gets the
     # attribute from the full run above.)
     for entries in sorted(output_dir.glob("blust_2003_thao_entries_*.xml")):
         run([str(python),

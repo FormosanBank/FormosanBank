@@ -30,10 +30,10 @@
 #                                         the root's own record (POL-065); the
 #                                         records made for roots with no entry
 #                                         of their own, held aside during
-#                                         6a-6c, join the entries files
+#                                         6a-6c, join the entries file
 #   7. QC/glossing/apply_gloss_standard.py  standard gloss tier, examples only
 #   7b. QC/glossing/apply_gloss_standard.py --voice-attribute-only
-#                                         entries files: standard FORM voice
+#                                         entries file: standard FORM voice
 #                                         (AV/PV/LV) from the original's
 #                                         (POL-066)
 #   8. correct_text_glosses.py           corpus-local; standard-tier glosses
