@@ -410,6 +410,16 @@ def _copy_mixed_content(src, dst):
         dst.append(copy.deepcopy(child))
 
 
+def _copy_subdialect(src, dst):
+    """The standard FORM is from the same variety as the original it is derived
+    from (POL-067): mirror the original's `subdialect`, and drop a stale one."""
+    value = src.get("subdialect")
+    if value is None:
+        dst.attrib.pop("subdialect", None)
+    else:
+        dst.set("subdialect", value)
+
+
 def create_standard(element, file_path=None):
     # Bases lack ver; _sync_standard_variants handles the variant FORMs.
     original_form = next(
@@ -434,6 +444,7 @@ def create_standard(element, file_path=None):
     if standard_form is not None:
         # Standard form exists, replace its content with original's
         _copy_mixed_content(original_form, standard_form)
+        _copy_subdialect(original_form, standard_form)
     else:
         # No standard form exists, create one
         original_form.set("kindOf", "original")
@@ -441,6 +452,7 @@ def create_standard(element, file_path=None):
         new_form = ET.Element("FORM")
         new_form.set("kindOf", "standard")
         _copy_mixed_content(original_form, new_form)
+        _copy_subdialect(original_form, new_form)
         # Directly after the last original-tier FORM, so the tiers stay
         # grouped once variants exist (POL-028). For a node with a single
         # original FORM — every node in every corpus that has not migrated —
@@ -485,14 +497,41 @@ def _sync_standard_variants(element):
             target = standards[index]
             target.set("ver", source.get("ver"))
             _copy_mixed_content(source, target)
+            _copy_subdialect(source, target)
             continue
         target = ET.Element("FORM")
         target.set("kindOf", "standard")
         target.set("ver", source.get("ver"))
         _copy_mixed_content(source, target)
+        _copy_subdialect(source, target)
         # After the last standard-tier FORM, so the tier stays contiguous.
         anchor = element.findall("FORM[@kindOf='standard']")[-1]
         element.insert(list(element).index(anchor) + 1, target)
+
+def derive_standard_root(element, process):
+    """Fill S/@standard_root from S/@original_root (POL-065).
+
+    The root of a dictionary entry is converted by exactly the steps the
+    entry's own FORM goes through: `process` is the caller's per-element
+    pipeline (create_standard, null-unit removal, apply_standard, C012), run
+    here on a scratch S whose only FORM is the root. So the root can never
+    drift from the forms it is the root of, and like the standard FORM it is
+    machine-owned: regenerated on every run, removed when the original root
+    is gone.
+    """
+    if element.tag != "S":
+        return
+    original_root = element.get("original_root")
+    if not original_root:
+        element.attrib.pop("standard_root", None)
+        return
+    scratch = ET.Element("S", {"id": element.get("id") or ""})
+    ET.SubElement(scratch, "FORM", {"kindOf": "original"}).text = original_root
+    # C012 keys on "is this sentence segmented?"; the root inherits its entry's answer.
+    process(scratch, element.find(".//M") is not None)
+    standard = scratch.find("FORM[@kindOf='standard']")
+    element.set("standard_root", (standard.text or "").strip() if standard is not None else "")
+
 
 def main(args):
     # Handle copy mode vs normal standardization mode
@@ -570,19 +609,25 @@ def main(args):
                         # conversion table exists" signals.
                         for element in root.findall('.//FORM/..'):
                             create_standard(element, file_path=file)
+                            derive_standard_root(
+                                element, lambda el, _seg: create_standard(el, file_path=file))
                     elif args.remove_accents:
                         # Copy original to standard, then delete accents only.
                         # apply_standard with an empty mapping strips accents and
                         # applies no letter conversion.
-                        for element in root.findall('.//FORM/..'):
-                            create_standard(element, file_path=file)
-                            if element.tag == "S":
-                                remove_null_units(element)
-                            apply_standard(element, [], keep=keep_accents)
+                        def process(el, segmented=False, mapping=()):
+                            create_standard(el, file_path=file)
+                            if el.tag == "S":
+                                remove_null_units(el)
+                            apply_standard(el, list(mapping), keep=keep_accents)
                             _apply_standard_hyphens(
-                                element, lang_code, args.ortho_path,
+                                el, lang_code, args.ortho_path,
                                 args.hard_remove_segmentation, warnings, file,
-                                args.segmented_without_m_tier)
+                                args.segmented_without_m_tier or segmented)
+
+                        for element in root.findall('.//FORM/..'):
+                            process(element)
+                            derive_standard_root(element, process)
                     else:
                         # Normal standardization mode
                         assert available_columns is not None  # loaded in non-copy branch above
@@ -661,15 +706,19 @@ def main(args):
                             standard = derive_case_variants(standard, profile_graphemes)
 
                         # Iterate over all <S> elements
-                        for element in root.findall('.//FORM/..'):
-                            create_standard(element, file_path=file)
-                            if element.tag == "S":
-                                remove_null_units(element)
-                            apply_standard(element, standard, keep=keep_accents)
+                        def process(el, segmented=False):
+                            create_standard(el, file_path=file)
+                            if el.tag == "S":
+                                remove_null_units(el)
+                            apply_standard(el, standard, keep=keep_accents)
                             _apply_standard_hyphens(
-                                element, lang_code, args.ortho_path,
+                                el, lang_code, args.ortho_path,
                                 args.hard_remove_segmentation, warnings, file,
-                                args.segmented_without_m_tier)
+                                args.segmented_without_m_tier or segmented)
+
+                        for element in root.findall('.//FORM/..'):
+                            process(element)
+                            derive_standard_root(element, process)
                         
                     try:
                         xml_string = prettify(root)

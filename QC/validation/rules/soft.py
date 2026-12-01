@@ -507,6 +507,89 @@ def v151_S_TRANSL_has_no_kindOf(
     )]
 
 
+def _letters_only(form: str) -> str:
+    """The form without notation that is not letters: infixes in angle
+    brackets, hyphens, spaces and stress accents (`k<m>an` -> `kan`)."""
+    text = re.sub(r"<[^>]*>", "", form)
+    text = unicodedata.normalize("NFD", text).replace("\u0301", "")
+    return unicodedata.normalize("NFC", re.sub(r"[-\s]", "", text))
+
+
+def _edits_to_nearest_substring(root: str, form: str) -> int:
+    """Fewest single-letter edits (insert, delete, replace) that turn `root`
+    into some substring of `form`; 0 when it already is one."""
+    previous = [0] * (len(form) + 1)
+    for i, root_char in enumerate(root, 1):
+        current = [i] + [0] * len(form)
+        for j, form_char in enumerate(form, 1):
+            current[j] = min(previous[j] + 1, current[j - 1] + 1,
+                             previous[j - 1] + (root_char != form_char))
+        previous = current
+    return min(previous)
+
+
+def _original_base_form(elem: etree._Element) -> str:
+    for form in elem.findall("FORM"):
+        if form.get("kindOf") == "original" and form.get("ver") is None:
+            return unicodedata.normalize("NFC", "".join(form.itertext())).strip()
+    return ""
+
+
+def v168_root_not_in_form(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """V168 SOFT (POL-065): in a dictionary="yes" file, a root in S/@original_root that is not a substring of the entry's original FORM once hyphens, stress accents and infixes in angle brackets are removed. The message says whether it is within one letter of a substring."""
+    root = tree.getroot()
+    if root.get("dictionary") != "yes":
+        return []
+    findings: list[Finding] = []
+    for s in root.iter("S"):
+        if s.get("original_root") is None:
+            continue
+        form = _original_base_form(s)
+        form_letters = _letters_only(form)
+        for root_form in unicodedata.normalize("NFC", s.get("original_root")).split(","):
+            root_form = root_form.strip()
+            root_letters = _letters_only(root_form)
+            if not root_letters or root_letters in form_letters:
+                continue
+            edits = _edits_to_nearest_substring(root_letters, form_letters)
+            how = "within one edit of a substring" if edits <= 1 else "not within one edit of a substring"
+            findings.append(Finding(
+                rule_id="V168",
+                severity=Severity.SOFT,
+                message=f"V168 SOFT: root {root_form!r} is not in the form {form!r}: {how} (POL-065)",
+                path=path,
+                location=f"S[@id={s.get('id')!r}]",
+            ))
+    return findings
+
+
+def v169_entry_with_several_roots(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """V169 SOFT (POL-065): in a dictionary="yes" file, an entry whose S/@original_root lists several roots, separated by commas. A few are expected; many are worth a look."""
+    root = tree.getroot()
+    if root.get("dictionary") != "yes":
+        return []
+    findings: list[Finding] = []
+    for s in root.iter("S"):
+        roots = [part for part in (s.get("original_root") or "").split(",") if part.strip()]
+        if len(roots) > 1:
+            findings.append(Finding(
+                rule_id="V169",
+                severity=Severity.SOFT,
+                message=f"V169 SOFT: {len(roots)} roots: {s.get('original_root')} (POL-065)",
+                path=path,
+                location=f"S[@id={s.get('id')!r}]",
+            ))
+    return findings
+
+
 RULES: list = [
     v010_count_s_without_form,
     v014_count_missing_standard_form,
@@ -522,5 +605,8 @@ RULES: list = [
     v151_S_TRANSL_has_no_kindOf,
     # V163: 2026-10-17 skills review D5 (audio consistency without audio files)
     v163_audio_on_sentence_with_printed_alternative,
+    # POL-065 roots (2026-12-01)
+    v168_root_not_in_form,
+    v169_entry_with_several_roots,
 ]
 CROSS_FILE_RULES: list = []

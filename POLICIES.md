@@ -420,6 +420,16 @@ Two different things, treated differently:
   Moving it to `notes` is permitted but optional — a judgment call, not a
   cleanup target. Auditors should not flag inline naturalistic
   parentheticals as defects.
+- **Dictionaries and word lists** (`dictionary="yes"`, POL-065): the source's
+  parenthesised notes stay in the TRANSL. Moving them to a `notes` attribute
+  is not preferred there, unlike in sentences and texts. V122 does not flag
+  parentheses in the TRANSLs of a dictionary file. Maintainer (2026-11-30):
+  *"for dictionaries and word lists, moving translation notes to a notes
+  attribute is NOT preferred. This is different from sentences and texts."*
+  One exception, per source: where the source's own notation uses the
+  parentheses for something other than a note (Ferrell's cross-listings put a
+  gloss in parentheses to say "more under the main entry"), the build may
+  drop them.
 
 ### POL-025 · RULED · 2026-11-07 · alternative translations
 When a source gives more than one translation of a sentence into the same
@@ -565,6 +575,160 @@ until the published FORMs using it are migrated, and V157 (SOFT) flags it.
   anything.
 - ILRDF_Dicts: where the source prints an alternative in parentheses in both the
   sentence and its translation, the sentence MAY be kept as printed (maintainer ruling 2026-10-16).
+
+### POL-065 · RULED · 2026-11-30 · dictionaries and word lists
+**A file that is a word list or dictionary list carries `dictionary="yes"` on
+its `TEXT`, and each entry names its root in three optional `S` attributes:
+`original_root`, `standard_root` and `root_id`.**
+
+- `TEXT/@dictionary` has one allowed value, `yes`. It is present when the file's
+  `S` elements are dictionary entries (headwords and derived forms with their
+  definitions) and absent on every other file.
+- `S/@original_root` is the root, as printed in the source: the orthography of
+  the `original` FORM (POL-001).
+- `S/@standard_root` is that same root in FormosanBank's common standard
+  orthography: the orthography of the `standard` FORM (POL-002). Like the
+  standard FORM it is derived from the original, never written by hand.
+- `S/@root_id` is the `id` of the `S` that is the root's own entry.
+- **Every root has an `S`.** If the root is a headword, `root_id` is that
+  headword's id. If the source prints the root with no entry of its own, the
+  root still gets an `S`, with a FORM and no TRANSL.
+- **A root's own entry may have a root that points elsewhere.** An entry the
+  source gives no root is its own root: its `original_root` and `standard_root`
+  are its own FORMs and its `root_id` is its own id.
+- **Several roots** for one word are listed in each attribute, separated by
+  commas, in the same order.
+- **Homographs are not each other's root.** Entries with the same form
+  (including entries made by splitting out the senses of one form) each have
+  something else as their root or are their own root.
+- **Affixes do not get entries.**
+- **A source's example sentences and its word list go in separate files.** A
+  dictionary that also prints example sentences (in its entries or in an
+  accompanying grammar sketch) is published as one or more `dictionary="yes"`
+  files for the entries and separate files, without the attribute, for the
+  sentences.
+
+Maintainer (2026-11-30): *"for dictionary corpora (the word lists themselves),
+we are going to add a two new optional XML properties to the S, which are
+original_root and standard_root. It should be obvious what goes in here. We are
+also adding a new optional property to the XML root ("TEXT"), which is
+"dictionary" and has the value "yes" when the XML is a word list / dictionary
+list, rather than example sentences. (This also means that example sentences and
+word / dictionary lists should go in separate XMLs)."*
+
+Maintainer (2026-12-01): *"We have optional attributes in dictionary XMLs:
+original_root: the root, as printed in the source; standard_root: the root,
+standardized; root_id: the S id for the root entry itself. If the root is a
+headword already, then it is straightforward to enter the root_id. Note that for
+that headword (the one that is the root), it may have its own root, pointing
+elsewhere. That's fine. However, if that headword was not given a root in the
+source, its root should be set to itself (it's own original and standard FORM
+text, and its own id). If there is no headword, there should still be an S, it
+just won't have a TRANSL. Its root should be set to itself. Where the dictionary
+provides multiple roots for the same word, these will be listed separated by
+commas within the attributes. That should elicit a soft validator warning so
+that we are aware. Having a few of these in a dictionary is just what it is.
+Having a lot of them would result in some concern."* And (2026-11-30): *"Ruled
+for dictionaries, including this one: Affixes do not get entries."*
+
+The attributes are declared in `QC/validation/xml_template.xsd` (POL-053).
+`standardize.py` derives `standard_root` from `original_root` on every run, by
+the same steps as the entry's standard FORM. The rules, all for
+`dictionary="yes"` files only:
+
+- V165 (HARD): a root attribute outside a `dictionary="yes"` file; a
+  `standard_root` or `root_id` with no `original_root`.
+- V167 (HARD): the root exists. Every id in `root_id` is the id of an `S` in
+  the same corpus (any file under the corpus's `XML/` folder), that `S`'s
+  original FORM is the matching root in `original_root`, and the two lists
+  have the same length.
+- V168 (SOFT): the root is not inside the form. Compared after removing
+  hyphens, stress accents and infixes in angle brackets; the message says
+  whether the root is within one letter (inserted, deleted or replaced) of a
+  substring of the form.
+- V169 (SOFT): an entry with several roots.
+- V170 (HARD): an entry that has the markup of an affix: an original FORM that
+  begins or ends with a hyphen, or is wholly in angle brackets.
+- V171 (HARD): a homograph as root: an id in `root_id` that names a different
+  `S` with the same original FORM as the entry.
+
+Maintainer (2026-12-01), on homographs: *"homographs (which includes entries
+created by splitting out different senses of the same form) should either have
+something else as their root or themselves as the root. They should not have
+*each other* as a root. That's something to put in a validator"*.
+
+Maintainer (2026-12-01), on these rules: *"proposing this be new validators for
+dictionaries, with a) being hard, and b) being soft"*, where a) is *"does the
+root actually exist in the dictionary"* and b) is *"is the root a (not
+necesarily proper) substring of the form? If not, is it within one character
+edit of being a substring?"*
+
+Not followed yet by the dictionaries already published: none carries
+`dictionary="yes"` or a root attribute. Extending the rule to them is a to-do
+(maintainer, 2026-11-30: *"a todo is extend this to other dictionaries in our
+corpus"*).
+
+### POL-066 · RULED · 2026-11-30 · voice on a word
+**A word's FORM may carry an optional `voice` attribute**: the FORM of a `W`,
+or the FORM of an `S` that is a single word and has no `W` tier (a dictionary
+entry). On the
+`kindOf="original"` FORM it is the voice (focus) code the source itself gives
+the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
+`AV`, `PV`, `LV`, `OV`.
+
+- It is set **only where the source glosses or labels the word's voice**. It is
+  never inferred from an affix or from the word's shape. Maintainer
+  (2026-11-30): *"Only explicitly add focus when the entry has focus glossed by
+  author. Don't infer."*
+- The standard value is derived, not written by hand: `apply_gloss_standard.py`
+  looks the original code up in the corpus's gloss conversion table (the same
+  rows that convert the code inside a gloss) and writes the result on the
+  standard FORM. A code the table does not convert to one of the four leaves the
+  standard FORM without the attribute.
+- The mapping is per source. The same letters mean different things in
+  different sources (`RF` is the `-an` voice, LV, in Ferrell's Paiwan and the
+  fourth voice, OV, in the NTU corpus), so a code is never mapped by its name
+  alone.
+- V166 (HARD): `voice` only on the FORM of a `W` or of a single-word `S` with no
+  `W`; on a standard FORM only `AV`, `PV`, `LV` or `OV`.
+
+Maintainer (2026-11-30): *"Ws have an optional `voice` attribute that can be set
+to the voice code as in the original (if kindOf="original") or to one of AV, PV,
+LV, or OV (if kindOf="standard"). Standardization of glossing will need to
+standardize that attribute, too. XML documentation and tests and shared tooling
+will need to be updated accordingly."* Asked where the attribute sits, since a W
+has no `kindOf`: *"Agreed, put it on FORM."* And, when a W inside each
+single-word dictionary entry made its file look partly word-segmented (V148):
+*"Let's have the attribute on the S's FORM instead."*
+
+### POL-067 · RULED · 2026-11-30 · subdialect on FORM and TRANSL
+**A FORM or TRANSL may carry an optional `subdialect` attribute**: the variety,
+within the file's dialect, that the form or translation is from.
+
+- `TEXT/@dialect` still names the file's FormosanBank dialect. `subdialect`
+  names something narrower inside it: a village's speech, or one of the named
+  sources a dictionary draws on.
+- **It is used only where the same dialect has several subdialects.** A file
+  whose dialect has a single source carries no `subdialect`.
+- The value is the source's own name or mark for that variety, defined in the
+  corpus's README. There is no controlled list.
+- A dictionary that draws on several dialects is published as **one file per
+  FormosanBank dialect**. Alternative forms and translations inside one record
+  are all from that file's dialect; `subdialect` says which variety each is from.
+- A file that uses the attribute writes it on **every** FORM and TRANSL.
+  `standardize.py` gives each standard FORM the `subdialect` of the original FORM
+  it is derived from.
+
+Maintainer (2026-11-30): *"We can add an optional 'subdialect' attribute that
+specifies what subdialect a particular alternative is from (optional in general,
+required for the Ferrell dictionary)."* Choosing one file per dialect label:
+*"Alternatives within a single file should be from the same FormosanBank
+dialect. So only Central subdialects within Central. And we label the subdialect
+on every FORM and TRANSL."* And on where it is used: *"Subdialects are only used
+when the same dialect has multiple subdialects."*
+
+The attribute is declared in `QC/validation/xml_template.xsd` (POL-053). No
+validator rule checks it.
 
 ---
 
