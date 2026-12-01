@@ -10,10 +10,16 @@ records one of four Paiwan dialects, or `unknown`:
 | `dialect` | files | texts (`PaiwanCh2_NNN.xml`) |
 | --- | --- | --- |
 | `Southern` | 41 | 001–041 |
-| `Central` | 17 | 042–051, 058–062, 095, 098 |
+| `Central` | 16 | 042–051, 058–062, 098 |
 | `Eastern` | 6 | 052–057 |
-| `Northern` | 32 | 063–089, 092–094, 096, 100 |
+| `Northern` | 33 | 063–089, 092–096, 100 |
 | `unknown` | 4 | 090, 091, 097, 099 |
+
+Labels are assigned by the township of the village the source names for each
+text. Two townships are placed differently by different sources: 泰武鄉
+(Kaviangan, texts 060–062; Kazazaɫan, 098) is `Central` here, following a Paiwan
+scholar's grouping of the book's villages and the 臺灣原住民族事典, and 春日鄉
+(035–041) is `Southern`. Text 095 (Makazayazaya, 瑪家鄉) is `Northern`.
 
 The dialect values are not in the Word document the corpus is built from; the
 build takes them from the previously published corpus (see "What the rebuild
