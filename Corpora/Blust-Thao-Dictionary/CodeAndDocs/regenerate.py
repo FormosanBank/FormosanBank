@@ -209,6 +209,14 @@ def canonical_build(
         ]
     )
     shared_pipeline(formosanbank, python, temporary, xml_root)
+    # The records made for roots that have no entry of their own (POL-065)
+    # have been cleaned, standardized and given PHON with everything else.
+    # They sit out the duplicate steps: two numbered homograph roots with no
+    # definition are one FORM with one (absent) translation, and the remover
+    # would keep a single record for both. assign_root_ids.py puts them into
+    # the entries files afterwards.
+    held_aside = temporary / "blust_2003_thao_root_records.xml"
+    (output_dir / held_aside.name).replace(held_aside)
     # 6. dedup (POL-022: a reference resource runs one).
     #
     # Blust lists every derived form twice - once as a numbered sub-entry under
@@ -234,10 +242,10 @@ def canonical_build(
     # a review page; same-form-rulings.json records the verdicts.
     run([str(python), str(ROOT / "CodeAndDocs" / "apply_same_form_rulings.py"),
          "--path", str(output_dir)])
-    # 6d. With the surviving S ids final, a form filed under a numbered
-    # homograph root says which one by the id of that root's own record.
-    run([str(python), str(ROOT / "CodeAndDocs" / "root_reference_notes.py"),
-         "--path", str(output_dir)])
+    # 6d. With the surviving S ids final, every entry gets root_id, the id of
+    # its root's own record, and the held-aside root records join the entries.
+    run([str(python), str(ROOT / "CodeAndDocs" / "assign_root_ids.py"),
+         "--path", str(output_dir), "--root-records", str(held_aside)])
     # 7. Standard gloss tier (POL-036, additive) for Blust's labels on the
     # illustrated words. Only the examples files: the five texts keep exactly
     # the interlinear glosses Blust printed (maintainer, 2026-11-26: "the texts

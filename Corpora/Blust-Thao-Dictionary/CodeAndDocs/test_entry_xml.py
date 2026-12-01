@@ -114,8 +114,9 @@ class TestEntryXML(unittest.TestCase):
         duplicated = [i for i, n in seen.items() if n > 1]
         self.assertEqual(duplicated, [], duplicated[:5])
         # -qNN is a Thao question quoted inside an "answer to ..."
-        # parenthetical, lifted out as a sentence of its own.
-        pattern = re.compile(r"^blust-(entry|ex)-p\d{4}-[se]\d{3}(-q\d{2})?$")
+        # parenthetical, lifted out as a sentence of its own. -rNNN is the
+        # record made for a root that has no entry of its own (POL-065).
+        pattern = re.compile(r"^blust-(entry-p\d{4}-[sr]|ex-p\d{4}-e)\d{3}(-q\d{2})?$")
         bad = [i for i in seen if not pattern.match(i)]
         self.assertEqual(bad, [], bad[:5])
 
@@ -557,25 +558,63 @@ class TestDictionaryFormat(unittest.TestCase):
             with self.subTest(form=form):
                 self.assertEqual(found.get(form, set()), {root} if root else set())
 
-    def test_a_homograph_note_names_a_record_of_that_root(self):
-        pattern = re.compile(r"Under homograph (\d) of (.+?): (blust-entry-\S+)")
-        cited = 0
-        for s in self.entry_s + self.phrases.findall("S"):
-            for note in (self.base(s, "original").get("notes") or "").split(" | "):
-                match = pattern.fullmatch(note)
-                if not match:
-                    continue
-                cited += 1
-                target = self.by_id.get(match.group(3))
+    def test_every_entry_has_a_root_id_that_is_its_roots_own_record(self):
+        """POL-065: root_id is the id of an S in the word list whose FORM is
+        the root, and that record is its own root."""
+        entries = {s.get("id"): s for s in self.entry_s}
+        for s in self.entry_s:
+            with self.subTest(sentence=s.get("id")):
+                target = entries.get(s.get("root_id"))
+                self.assertIsNotNone(target, s.get("root_id"))
+                self.assertEqual(self.base(target, "original").text, s.get("original_root"))
+                self.assertEqual(self.base(target, "standard").text, s.get("standard_root"))
+                self.assertEqual(target.get("root_id"), target.get("id"))
+
+    def test_no_entry_has_a_homograph_as_its_root(self):
+        """V171: an entry spelt like its root is its own root, never filed under
+        another record with the same spelling ('ina' mother; 'ina' + name, aunt)."""
+        entries = {s.get("id"): s for s in self.entry_s}
+        for s in self.entry_s:
+            target = entries[s.get("root_id")]
+            if target is not s:
                 with self.subTest(sentence=s.get("id")):
-                    self.assertIsNotNone(target)
-                    self.assertIn(
-                        f"Homograph {match.group(1)} of {match.group(2)}",
-                        self.base(target, "original").get("notes") or "",
-                    )
-                    self.assertEqual(target.get("original_root"),
-                                     self.base(target, "original").text)
-        self.assertGreater(cited, 150)
+                    self.assertNotEqual(
+                        self.base(target, "original").text, self.base(s, "original").text)
+        ina = [s for s in self.entry_s if self.base(s, "original").text == "ina"]
+        self.assertEqual(len(ina), 2)
+        for s in ina:
+            self.assertEqual(s.get("root_id"), s.get("id"))
+
+    def test_only_a_made_root_record_lacks_a_translation(self):
+        """A root with no entry of its own gets an S with a FORM and no TRANSL
+        (id ...-rNNN). The only other entries without a translation are the
+        eight the parse finds no definition for: seven headwords printed
+        without one (magkaci, pakinwail, pintamar, qinqin, sahay, shpiz,
+        shushqut) and lhupish-in (p. 350, whose definition the parse gives to the form
+        printed beside it)."""
+        without = {s.get("id") for s in self.entry_s if s.find("TRANSL") is None}
+        made = {s.get("id") for s in self.entry_s if re.search(r"-r\d{3}$", s.get("id"))}
+        self.assertEqual(
+            {self.base(self.by_id[i], "original").text for i in without - made},
+            {"lhupish-in", "magkaci", "pakinwail", "pintamar", "qinqin", "saháy",
+             "shpiz", "shushqut"},
+        )
+        self.assertEqual(made - without, set())
+        for s in self.entry_s:
+            if s.get("id") in made:
+                self.assertEqual(s.get("root_id"), s.get("id"))
+                self.assertEqual(self.base(s, "original").text, s.get("original_root"))
+
+    def test_numbered_homograph_roots_have_separate_records(self):
+        """ara 1 and ara 2 are one spelling and two roots: forms filed under
+        them carry different root_ids. utu 1 and utu 2 are both bound roots
+        with no definition, and still get a record each."""
+        ids = collections.defaultdict(set)
+        for s in self.entry_s:
+            ids[s.get("original_root")].add(s.get("root_id"))
+        self.assertGreaterEqual(len(ids["ara"]), 2)
+        self.assertEqual(len(ids["utu"]), 2)
+        self.assertEqual(len(ids["acay"]), 1)
 
     def test_voice_is_on_one_word_and_pairs_across_tiers(self):
         """POL-066 / V166: the word's own FORM; AF/PF/LF beside AV/PV/LV."""
@@ -607,6 +646,15 @@ class TestDictionaryFormat(unittest.TestCase):
             )
             with self.subTest(sentence=s.get("id")):
                 self.assertEqual(voice, label_voice(label.group(1)) if label else None)
+
+    def test_no_entry_is_an_affix(self):
+        """POL-065: "Affixes do not get entries." Blust's dictionary lists
+        none; this keeps it so."""
+        affixes = [
+            s.get("id") for s in self.entry_s
+            if re.search(r"^-|-$|^<.*>$", self.base(s, "original").text)
+        ]
+        self.assertEqual(affixes, [])
 
     def test_label_voice(self):
         from build_entry_xml import label_voice
