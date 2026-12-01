@@ -91,13 +91,6 @@ def _village_names(dialect: dict) -> set[str]:
     return names
 
 
-def _all_names(dialect: dict) -> set[str]:
-    """Every synonym recorded for a dialect, lower-cased, without ({X}) tags."""
-    names = {item["name"] for item in dialect.get("other_names") or []}
-    for source in dialect.get("sources") or []:
-        names.update(source.get("names") or [])
-    return {name.split(" (")[0].strip().casefold() for name in names}
-
 
 def check(data: dict, repository_root: Path, stats: list[dict]) -> list[str]:
     """Every problem with the data file, one line each (empty when clean)."""
@@ -144,11 +137,6 @@ def check(data: dict, repository_root: Path, stats: list[dict]) -> list[str]:
             carrying = published.get((language, name), set())
             for corpus in sorted(carrying - recorded):
                 problems.append(f"{where}: {corpus} is published with this label but has no record")
-            # Until the alternative-names column leaves dialects.csv, nothing in it may be missing here.
-            known = _all_names(dialect)
-            for alias in (registry[language][name].get("OtherNames") or "").split("/"):
-                if alias.strip() and alias.strip().casefold() not in known:
-                    problems.append(f"{where}: dialects.csv lists the other name {alias.strip()!r}, missing here")
         unassigned = {item["corpus"] for item in entry.get("unassigned") or []}
         carrying = published.get((language, "unknown"), set())
         for corpus in sorted(carrying - unassigned):

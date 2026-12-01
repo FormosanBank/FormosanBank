@@ -36,8 +36,6 @@ The main repository's [dialects.csv](https://github.com/FormosanBank/FormosanBan
   The dialect's Chinese name, e.g. '南勢'.
 * **glottocode**:\
   The [Glottocode identifier](https://glottolog.org/) corresponding to the dialect, if available, e.g. 'cent2104' for Coastal Amis.
-* **OtherNames**:\
-  Alternative names for the dialect. This column is no longer where alternative names are maintained (it is still read by some corpus build scripts); see the next section.
 
 ***
 

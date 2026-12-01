@@ -17,7 +17,9 @@
 #     notes: <optional Markdown shown under the language heading>
 #     dialects:
 #       - name: <dialects.csv Official>
-#         other_names:              # names for this dialect that are NOT taken from one of our corpora
+#         other_names:              # registered other names of this dialect, each unambiguous within the language.
+#                                   # Build scripts match a source's dialect name against these (the NTU corpus
+#                                   # pipeline does), so a name that could mean two dialects does not go here.
 #           - name: <the name>
 #             from: <where we got it>
 #         villages:                 # places we have tied to this dialect
@@ -28,7 +30,7 @@
 #         sources:                  # one record per corpus (or part of a corpus) given this dialect
 #           - corpus: <folder name under Corpora/>
 #             scope: <which files, when not the whole corpus>
-#             names: [<what the source itself calls the variety>]   # these become synonyms on the page
+#             names: [<what the source itself calls the variety>]   # shown as synonyms on the page; may be ambiguous
 #             villages: [<village names or spellings listed above that this source cites>]
 #             basis: <how we decided this source documents this dialect>
 #             evidence: <where that is documented>
@@ -82,17 +84,19 @@ languages:
       *northern* Amis dialect (the official list calls it 南勢阿美語, formerly
       北部阿美語, "Northern Amis"), so a source's "southern Amis" is not
       necessarily this dialect: the Cuerq & Pourrias dictionary's "southern
-      speech" is filed as `unknown`, not as Southern (see below). And **Central Amis** has been applied by
-      different authors both to what we call Xiuguluan and to what we call
-      Coastal (see the two entries below); Xiuguluan and Coastal also share
-      one glottocode, `cent2104`.
+      speech" is filed as `unknown`, not as Southern (see below). And **Central Amis**, as the term was used
+      historically, covers more than one of today's dialects. So it is not
+      unexpected for a source described as "Central" to be labelled either
+      Xiuguluan or Coastal here, depending on exactly where its data come
+      from (see the two entries below); Xiuguluan and Coastal also share one
+      glottocode, `cent2104`.
     dialects:
       - name: Southern
         other_names:
           - name: Northern
-            from: dialects.csv (the alternative-names column this file replaces)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
           - name: 南勢
-            from: dialects.csv (it is also the dialect's Chinese name)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it); it is also the dialect's Chinese name
           - name: Northern Amis
             from: the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74), as recorded in QC/utilities/dialect_detector/hints.py
           - name: 北部阿美
@@ -114,7 +118,7 @@ languages:
       - name: Xiuguluan
         other_names:
           - name: Central
-            from: dialects.csv (the alternative-names column this file replaces)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
           - name: 中部阿美
             from: the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74), as recorded in QC/utilities/dialect_detector/hints.py
         villages:
@@ -155,6 +159,9 @@ languages:
             evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects"
 
       - name: Coastal
+        other_names:
+          - name: Ciwkangan
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         villages:
           - name: Changpin
             location: Taitung County
@@ -260,6 +267,9 @@ languages:
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 07 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
       - name: Wenshui
+        other_names:
+          - name: Mayrinax
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 08 is this dialect.
@@ -307,13 +317,17 @@ languages:
       - name: Duda
         other_names:
           - name: Toda
-            from: dialects.csv (the alternative-names column this file replaces)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 15 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
       - name: Tegudaya
         other_names:
+          - name: Tgdaya
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
+          - name: 霧社
+            from: 'maintainer decision, 2026-10-16: "please add "Paran" and "霧社" as dditional [sic] possible names of Tegudaya in dialects.csv"'
           - name: Paran
             from: 'maintainer decision, 2026-10-16: "please add "Paran" and "霧社" as dditional [sic] possible names of Tegudaya in dialects.csv"'
         villages:
@@ -348,7 +362,7 @@ languages:
       - name: DeluValley
         other_names:
           - name: 德鹿谷
-            from: dialects.csv (the alternative-names column this file replaces)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 17 is this dialect.
@@ -393,6 +407,9 @@ languages:
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 21 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
       - name: Junqun
+        other_names:
+          - name: Isbukun
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 22 is this dialect.
@@ -706,10 +723,12 @@ languages:
             evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
       - name: Wutai
         other_names:
+          - name: Vedai
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
           - name: Budai
-            from: dialects.csv (the alternative-names column this file replaces)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
           - name: Vedrai
-            from: dialects.csv (the alternative-names column this file replaces)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 28 is this dialect.
@@ -730,6 +749,9 @@ languages:
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 29 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
       - name: Dona
+        other_names:
+          - name: Tona
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 30 is this dialect.
@@ -740,6 +762,9 @@ languages:
             basis: The source's label is Tona, which was already registered as another name of Dona.
             evidence: Corpora/Huteson-Rukai-Survey/README.md, "Languages and dialects"
       - name: Maolin
+        other_names:
+          - name: Maga
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 31 is this dialect.
@@ -752,7 +777,7 @@ languages:
       - name: Wanshan
         other_names:
           - name: Mantauran
-            from: dialects.csv (the alternative-names column this file replaces)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 32 is this dialect.
@@ -780,9 +805,9 @@ languages:
       - name: Xiqun
         other_names:
           - name: Chulu
-            from: dialects.csv (the alternative-names column this file replaces); also the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it); also the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74)
           - name: 初鹿
-            from: dialects.csv (the alternative-names column this file replaces); also the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it); also the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74)
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 40 is this dialect.
@@ -800,7 +825,7 @@ languages:
       - name: Kaxabu
         other_names:
           - name: Kahabu
-            from: dialects.csv (the alternative-names column this file replaces)
+            from: the alternative-names column formerly in dialects.csv (this file replaces it)
     unassigned:
       - corpus: Sato-Pazeh-Songs
         places: ["Taisha-shō", "大社庄"]

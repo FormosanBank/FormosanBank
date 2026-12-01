@@ -344,7 +344,7 @@ QA score is not evidence of better glossing.
 |---|---|---|
 | `PYTHON` | `<bank>/.venv/bin/python` | building from a git worktree, which has no `.venv` |
 | `CTABLES` | `<bank>/Orthographies/ConversionTables` | testing an unmerged conversion table |
-| `FB_DIALECTS` | `<bank>/dialects.csv` | testing an unmerged dialect/alias row |
+| `FB_DIALECTS` | `<bank>/dialects.csv` | testing an unmerged dialect row (other names of a dialect are read from `docs/site/dialect_sources.yaml` in the same checkout) |
 | `NTU_BUILD_OUT` | `../../XML` | installing a trial build somewhere else (XML/ untouched) |
 | `NTU_BUILD_CHECKPOINT` | unset | `pre-cleanup` skips prune and empty-translation removal, for trialling a fix; never publish it |
 | `NTU_GLOSS_SHIFT_STATUSES` | `accepted` | `accepted,proposed` trials proposed gloss-shift rows |
