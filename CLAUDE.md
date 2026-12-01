@@ -42,14 +42,14 @@ Each corpus *should* contain (this is the standard, not always followed in older
 The XML schema is defined by [QC/validation/xml_template.xsd](QC/validation/xml_template.xsd) (migrated from DTD in Phase 4.5; [QC/validation/xml_template.dtd](QC/validation/xml_template.dtd) is retained on disk as a fallback only). The structure is:
 
 ```
-TEXT (id, citation, BibTeX_citation, copyright, xml:lang, [source, audio, glottocode, dialect])
-└── S (id)                                                ← sentence tier; usually at least "original" and "standard" FORMs
-    ├── FORM* (kindOf="original"|"standard"|"alternate", [notes])
+TEXT (id, citation, BibTeX_citation, copyright, xml:lang, [source, audio, glottocode, dialect, dictionary])
+└── S (id, [original_root, standard_root, root_id])              ← sentence tier; usually at least "original" and "standard" FORMs
+    ├── FORM* (kindOf="original"|"standard"|"alternate", [notes, subdialect])   ← subdialect: POL-067, any tier
     ├── PHON* (kindOf="original"|"standard")
-    ├── TRANSL* (xml:lang, [kindOf, ver, notes])
+    ├── TRANSL* (xml:lang, [kindOf, ver, notes, subdialect])
     ├── AUDIO? (start, end, file, url)
     └── W* (id, [class, sclass])                          ← word tier (only when corpus is word-segmented)
-        ├── FORM* (kindOf)
+        ├── FORM* (kindOf, [voice])                       ← voice only where the source glosses it (POL-066)
         ├── PHON* (kindOf)
         ├── TRANSL* (xml:lang, [kindOf, ver, notes])
         ├── AUDIO?
@@ -59,6 +59,8 @@ TEXT (id, citation, BibTeX_citation, copyright, xml:lang, [source, audio, glotto
             ├── TRANSL*
             └── AUDIO?
 ```
+
+**Dictionaries and word lists (POL-065).** A file whose S elements are dictionary entries (headwords and derived forms with definitions), not example sentences, carries `dictionary="yes"` on TEXT; each S names its root in `original_root` (source spelling), `standard_root` (standard orthography, derived) and `root_id` (the id of the root's own S; a root with no definition still gets an S, an entry with no other root is its own root, several roots are comma-separated). Affixes get no entry. A source's example sentences and its word list go in separate files.
 
 Per the XSD (via `xs:choice maxOccurs="unbounded"`), sibling order of FORM/PHON/TRANSL/AUDIO/W within S — and FORM/PHON/TRANSL/AUDIO/M within W — is **not enforced**. The diagram shows a typical order, not a required one. (Prior to 2026-06-01 the XSD forced W to the end of S and M to the end of W; this was relaxed because AUDIO needs to be positionable anywhere within S and W, and XSD 1.0 can't express "AUDIO flexible, W/M trailing" without UPA violations. W/M-at-end is now a soft documentation convention.)
 
@@ -73,6 +75,8 @@ Two conventions that most QC code assumes:
 2. **`--kindOf standard`** is the default for orthography extraction; token counting (see "Corpus metrics" below) uses the standard sentence-level `FORM` with original fallback.
 
 `xml:lang` uses ISO 639-3 codes (validated against [QC/validation/iso-639-3.txt](QC/validation/iso-639-3.txt)). The canonical code→language map is [languages.csv](languages.csv) at repo root (single source of truth per POL-039; loaded by `QC/corpus_counts.load_language_codes`, which every other consumer imports). Dialect labels come from the `dialect` attribute; the canonical list is in [dialects.csv](dialects.csv).
+
+Dialect synonyms, the villages tied to each dialect, and how each corpus got its dialect label live in [docs/site/dialect_sources.yaml](docs/site/dialect_sources.yaml) (the Standardization > Dialects page is built from it). When a corpus is ported or relabelled, add or update its record there and run `python docs/tools/dialect_page.py --check`.
 
 **`trv` means Seediq-or-Truku, never just Truku.** ISO 639-3 has a single code `trv` for the whole Seediq family, so every Seediq *and* Truku text is tagged `xml:lang="trv"`; language identity comes from the `dialect` attribute: `trv` + `dialect="Truku"` → Truku, anything else (including no dialect) → Seediq. Never read `trv` as "Truku" from the code alone — e.g. [Corpora/Wikipedias/XML/Seediq/](Corpora/Wikipedias/XML/Seediq/) is `xml:lang="trv"` and is the *Seediq* Wikipedia (there is no Truku Wikipedia). This resolution also selects which reference materials apply (`QC/validation/reference/Truku/` vs `Seediq/`, conversion-table columns, attestation dictionaries).
 

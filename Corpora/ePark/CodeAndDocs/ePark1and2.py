@@ -6,6 +6,7 @@ import requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from tqdm import tqdm 
 
+from epark_dialects import edition_names
 from learning_vocabulary_audio_urls import normalize_audio_url
 
 
@@ -237,17 +238,12 @@ def main():
     Main function to process the dialects and create the XML files.
     """
     curr_dir = os.path.dirname(os.path.abspath(__file__))  # Get the current directory
-    dialects = dict()
     # Define the language codes for each language
     lang_codes = {"Amis":"ami", "Atayal":"tay", "Saisiyat":"xsy", "Thao":"ssf", "Seediq":"trv", "Bunun":"bnn", 
                   "Paiwan":"pwn", "Rukai":"dru", "Truku":"trv", "Kavalan":"ckv", "Tsou":"tsu", "Kanakanavu":"xnb", 
                   "Saaroa":"sxr", "Puyuma":"pyu", "Yami":"tao", "Sakizaya":"szy"}
-    # Read the dialects from 'dialects.csv'
-    with open("dialects.csv", mode='r', encoding='utf-8') as csvfile:
-        reader = csv.reader(csvfile)
-        next(reader)  # Skip header row
-        for _, row in enumerate(reader):
-            dialects[row[0]] = row[1]
+    # ePark edition number -> "<Dialect>_<Language>", named from the repository's dialects.csv
+    dialects = edition_names()
 
     # Process ePark versions 1 and 2
     ePark1_2(curr_dir, dialects, lang_codes, "ePark_1")

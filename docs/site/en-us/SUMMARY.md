@@ -111,6 +111,7 @@
 * [Glossing](standardization/glossing.md)
   * [Gloss dictionary](standardization/gloss-dictionary.md)
   * [Expanded double-duty glosses](standardization/double-duty-glosses.md)
+* [Dialects](standardization/dialects.md)
 
 ## Additional Resources
 

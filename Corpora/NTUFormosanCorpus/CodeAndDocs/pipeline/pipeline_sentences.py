@@ -404,15 +404,39 @@ def language_for(path) -> str:
     return path.parent.name.split("_")[0]
 
 
+_OTHER_NAMES = {}
+
+
+def other_dialect_names(registry, language, official) -> set:
+    """Other names of one registered dialect, for matching a source directory.
+
+    Read from the dialect's `other_names` in docs/site/dialect_sources.yaml, in
+    the same checkout as the registry. Empty when the file or the dialect is
+    absent.
+    """
+    path = Path(registry).parent / "docs" / "site" / "dialect_sources.yaml"
+    if path not in _OTHER_NAMES:
+        import yaml
+        table = {}
+        if path.exists():
+            data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            for entry in data.get("languages") or []:
+                for dialect in entry.get("dialects") or []:
+                    table[(entry.get("language"), dialect.get("name"))] = {
+                        item["name"] for item in dialect.get("other_names") or []}
+        _OTHER_NAMES[path] = table
+    return _OTHER_NAMES[path].get((language, official), set())
+
+
 def dialect_for(path) -> str:
     """Canonical dialect for a source JSON file, via dialects.csv.
 
     Source directories are '<Language>_<Dialect>' and the source's own dialect
     name is not always the registry's: 'Tgdaya' is registered as 'Tegudaya',
     'Isbukun' as 'Junqun', 'Mayrinax' as 'Wenshui'. Match on the Official name
-    or any OtherNames alias and return the Official form. A name the registry
-    does not know (Rukai 'Vedai') becomes 'unknown' -- V036 sanctions that, and
-    guessing a mapping would be inventing data.
+    or any other name recorded for the dialect (other_dialect_names) and return
+    the Official form. A name neither file knows becomes 'unknown' -- V036
+    sanctions that, and guessing a mapping would be inventing data.
     """
     import csv
     raw = path.parent.name.split("_", 1)
@@ -436,8 +460,7 @@ def dialect_for(path) -> str:
                 # (which is how the published corpus labels Kanakanavu and
                 # Sakizaya).
                 return language
-            aliases = [a.strip() for a in (row.get("OtherNames") or "").split("/") if a.strip()]
-            if name == official or name in aliases:
+            if name == official or name in other_dialect_names(registry, language, official):
                 return official
     return "unknown"
 

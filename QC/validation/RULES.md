@@ -57,6 +57,13 @@ the validator names on its `Details:` line, never to the terminal.
 | V161 | `copyright_in_vocabulary` | HARD | file | TEXT/@copyright must equal a rights_vocabulary.csv value exactly. |
 | V162 | `shared_clip_under_different_sentences` | HARD | file | Two S in one file whose AUDIO names the same clip (same url/file, start and end) must carry the same original FORM; one clip cannot be two sentences. |
 | V163 | `audio_on_sentence_with_printed_alternative` | SOFT | file | An S carrying AUDIO whose original FORM still prints an alternative (a slash between words, or an optional part in parentheses) should not carry that audio: the clip read one option, and the sentence states two. |
+| V165 | `root_attributes_need_a_dictionary_file` | HARD | file | S/@original_root, S/@standard_root and S/@root_id belong to dictionary="yes" files, and standard_root and root_id need original_root (POL-065). |
+| V166 | `voice_attribute` | HARD | file | FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV (POL-066). |
+| V167 | `root_exists` | HARD | file | In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root (POL-065). |
+| V168 | `root_not_in_form` | SOFT | file | in a dictionary="yes" file, a root in S/@original_root that is not a substring of the entry's original FORM once hyphens, stress accents and infixes in angle brackets are removed. The message says whether it is within one letter of a substring. |
+| V169 | `entry_with_several_roots` | SOFT | file | in a dictionary="yes" file, an entry whose S/@original_root lists several roots, separated by commas. A few are expected; many are worth a look. |
+| V170 | `dictionary_entry_looks_like_an_affix` | HARD | file | In a dictionary="yes" file, no entry is an affix: an S whose original FORM begins or ends with a hyphen, or is wholly in angle brackets (POL-065). |
+| V171 | `homograph_as_root` | HARD | file | In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, or has another word as its root (POL-065). |
 
 ## `validate_text.py` — text and typography
 
@@ -139,4 +146,4 @@ the validator names on its `Details:` line, never to the terminal.
 | G018 | `latin_gloss_on_chinese_tier` | SOFT | file | W/M glosses declared Chinese (xml:lang="zho") that are Latin letters only — an English word or a Leipzig code in the Chinese column. |
 | G019 | `han_or_kana_in_form` | SOFT | file | S original FORMs that carry kana (Japanese) or three or more Han characters (Chinese or Japanese), one finding per file and script. |
 
-104 rules.
+111 rules.

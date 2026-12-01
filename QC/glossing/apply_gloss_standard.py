@@ -66,6 +66,13 @@ page q1: "NLK before a voice-marked word for sure."), e.g. HPS ``c&+free&>af|pf|
 ``--redo-changed`` re-derives EXISTING standard glosses: one is replaced only if it is exactly what this tool
 produced before these rules (so hand-made standards stay untouched) and the new rules change it.
 
+The ``voice`` attribute (POL-066; maintainer 2026-11-30: "Standardization of glossing will need to standardize that
+attribute, too"): a word (a W, or a single-word S that has no W tier) whose original FORM carries ``voice="<source code>"`` gets ``voice`` on its standard FORM, set
+to what the table converts that code to for the file's language, when that is one of AV/PV/LV/OV. A code the table does
+not convert to one of the four leaves the standard FORM without the attribute (counted ``voice_attribute_unmapped``),
+and a stale standard ``voice`` whose original is gone is removed. ``--voice-attribute-only`` does this and nothing
+else: no TRANSL is stamped or added (for a corpus whose glosses have not been through gloss standardization).
+
 Dry-run by default; ``--write`` modifies the XML in place. Run:
 
   python QC/glossing/apply_gloss_standard.py --corpus NTUFormosanCorpus [--write]
@@ -432,8 +439,35 @@ def _word_has_voice(elements, table, rules, language, context, new=False) -> boo
     return False
 
 
+def standardize_voice_attribute(word: ET.Element, table: "Table", language: str, stats: collections.Counter) -> bool:
+    """POL-066: derive the standard FORM's ``voice`` from the original FORM's, through the conversion table."""
+    def base(kind):
+        return next((f for f in word.findall("FORM") if f.get("kindOf") == kind and f.get("ver") is None), None)
+    original, standard = base("original"), base("standard")
+    code = original.get("voice") if original is not None else None
+    if standard is None:
+        if code:
+            stats["voice_attribute_no_standard_form"] += 1
+        return False
+    target = table.standard_for(code, language) if code else None
+    if target not in VOICES:
+        if code:
+            stats["voice_attribute_unmapped"] += 1
+        if standard.get("voice") is not None:
+            del standard.attrib["voice"]
+            stats["voice_attribute_removed"] += 1
+            return True
+        return False
+    if standard.get("voice") == target:
+        return False
+    standard.set("voice", target)
+    stats["voice_attribute_standardized"] += 1
+    return True
+
+
 def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
-                 stats: collections.Counter, residue: collections.Counter, redo: bool = False):
+                 stats: collections.Counter, residue: collections.Counter, redo: bool = False,
+                 voice_only: bool = False):
     tree = ET.parse(path)
     root = tree.getroot()
     language = language_of(root)
@@ -445,7 +479,14 @@ def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
         ws = parent.findall("W")
         for a, b in zip(ws, ws[1:]):
             next_word[id(a)] = b
+    for sentence in root.iter("S"):
+        # POL-066: a single-word entry with no W tier carries voice on its own FORM
+        if sentence.find("W") is None:
+            changed |= standardize_voice_attribute(sentence, table, language, stats)
     for word in root.iter("W"):
+        changed |= standardize_voice_attribute(word, table, language, stats)
+        if voice_only:
+            continue
         morphs = word.findall("M")
         if rules.context_rules:
             cores = set()
@@ -657,6 +698,8 @@ def main():
     ap.add_argument("--rules")
     ap.add_argument("--redo-changed", action="store_true",
                     help="re-derive existing tool-made standard glosses that the Rule 7 rules change")
+    ap.add_argument("--voice-attribute-only", action="store_true",
+                    help="only derive FORM/@voice on standard FORMs (POL-066); leave every gloss untouched")
     ap.add_argument("--write", action="store_true",
                     help="modify XML in place (default: dry run)")
     args = ap.parse_args()
@@ -680,7 +723,8 @@ def main():
     nfiles = 0
     for f in files:
         try:
-            process_file(f, table, rules, args.write, stats, residue, redo=args.redo_changed)
+            process_file(f, table, rules, args.write, stats, residue, redo=args.redo_changed,
+                         voice_only=args.voice_attribute_only)
             nfiles += 1
         except ET.ParseError as err:
             print(f"PARSE ERROR {f}: {err}", file=sys.stderr)

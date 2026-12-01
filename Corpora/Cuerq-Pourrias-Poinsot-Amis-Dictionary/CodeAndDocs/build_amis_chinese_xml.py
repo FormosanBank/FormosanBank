@@ -11,7 +11,8 @@ Rulings this build follows are quoted in FormosanBank/claudeplans/sweep-qa-decis
 ("Poinsot" entries of 2026-10-16/17). In short:
   * one file pair (headwords, examples) per source label S, N, F, T, Z and "unmarked";
     Z -> XML/Sakizaya (szy, dialect Sakizaya); the rest -> XML/Amis (ami);
-    N, S -> dialect Southern; F, T, unmarked -> dialect Xiuguluan;
+    N -> dialect Southern (FormosanBank's label for 南勢 Amis); S -> dialect unknown (maintainer, 2026-12-01:
+    "We're going to treat his "Southern" as "unknown""); F, T, unmarked -> dialect Xiuguluan;
   * an item marked with several dialects goes to each of their files; a reading marked for one
     dialect gets its own entry in that file only;
   * one S per defined form (derived forms and equivalents); a root is never an entry, and is named
@@ -50,7 +51,7 @@ DIALECT_CODES = ("S", "N", "F", "T", "Z")
 # "Coastal": readings labelled with the places 豐濱 and Tingalaw, ruled 2026-10-17 (cards r5-coastal-373 and
 # r5-coastal-13029, "New Coastal file pair (dialect=\"Coastal\") for these readings"); filled by card_rulings.json
 LABELS = DIALECT_CODES + ("unmarked", "Coastal")
-FILE_DIALECT = {"S": "Southern", "N": "Southern", "F": "Xiuguluan", "T": "Xiuguluan",
+FILE_DIALECT = {"S": "unknown", "N": "Southern", "F": "Xiuguluan", "T": "Xiuguluan",
                 "unmarked": "Xiuguluan", "Z": "Sakizaya", "Coastal": "Coastal"}
 BORROWING = {"J": "Japanese", "Tw": "Hokkien", "Ch": "Mandarin", "英語": "English",
              "希臘文": "Greek", "希伯來語": "Hebrew"}

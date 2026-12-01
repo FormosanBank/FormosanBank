@@ -409,6 +409,18 @@ wants to defer. Working-tree edits only (this skill is **not a git committer**).
    table shows the corpus's languages, and that the corpus appears on each of its
    languages' pages under `site/languages/`.
 
+6. **Record the dialect decision** (for each of the corpus's languages that has two or
+   more dialects in `dialects.csv`). Dialect synonyms, the villages tied to each dialect,
+   and how each corpus got its dialect label live in
+   `<formosanbank_path>/docs/site/dialect_sources.yaml` (the Standardization > Dialects
+   page is built from it). Add or update the corpus's record there: the names the source
+   uses for the dialect, the villages it names, and how the label was decided (or, for
+   `unknown`, why none was assigned). Then:
+   ```bash
+   <python> <formosanbank_path>/docs/tools/dialect_page.py --check
+   ```
+   It must print `0 problem(s)`.
+
 ### Phase 6: Summary
 
 Print:

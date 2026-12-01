@@ -54,6 +54,12 @@
     </xs:restriction>
   </xs:simpleType>
 
+  <xs:simpleType name="TEXT_dictionary_Type">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="yes"/>
+    </xs:restriction>
+  </xs:simpleType>
+
   <xs:simpleType name="TRANSL_kindOf_Type">
     <xs:restriction base="xs:string">
       <xs:enumeration value="original"/>
@@ -112,6 +118,33 @@
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
+    <xs:attribute name="voice" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          The FORM of a word only (POL-066): a W's FORM, or the FORM
+          of an S that is a single word and has no W tier (a dictionary
+          entry). The voice (focus) of the word, where the source
+          itself glosses or labels it. On a
+          `kindOf="original"` FORM it is the source's own code
+          (`AF`, `pf`, …); on a `kindOf="standard"` FORM it is one of
+          `AV`, `PV`, `LV`, `OV` (V166), written by the gloss
+          standardiser from the corpus's conversion table. Never
+          inferred from the word's shape.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+    <xs:attribute name="subdialect" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          The variety, within the file's dialect, that this FORM is
+          from (POL-067): a village's speech or one of the source's
+          named sources. The value is the source's own name or mark for
+          it. Used only in a file whose dialect has several
+          subdialects, and then on every FORM and TRANSL of that file.
+          `TEXT/@dialect` still names the file's dialect.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
     <xs:attribute name="notes" type="xs:string">
       <xs:annotation>
         <xs:documentation>
@@ -158,6 +191,18 @@
           allowed values are owned by V084's allowlist — currently
           `{"alt"}` — deliberately not duplicated as an XSD enumeration,
           so there is one place to update.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+    <xs:attribute name="subdialect" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          The variety, within the file's dialect, that this translation
+          belongs to (POL-067): a village's speech or one of the source's
+          named sources. The value is the source's own name or mark for
+          it. Used only in a file whose dialect has several
+          subdialects, and then on every FORM and TRANSL of that file.
+          `TEXT/@dialect` still names the file's dialect.
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
@@ -366,6 +411,40 @@
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
+    <xs:attribute name="original_root" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          Dictionary and word-list entries only (POL-065): the root
+          the source files this entry under, spelled as the source
+          spells it (the same orthography as the `original` FORM).
+          An entry the source files under no other root names itself;
+          several roots are separated by commas. Used only in a TEXT
+          that carries `dictionary="yes"`.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+    <xs:attribute name="root_id" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          Dictionary and word-list entries only (POL-065): the `id` of
+          the S that is the root's own entry. A root the source prints
+          with no definition still has an S (a FORM and no TRANSL), and
+          an entry the source files under no other root names itself.
+          Where the source gives an entry several roots, the ids are
+          separated by commas, in the order of `original_root`.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+    <xs:attribute name="standard_root" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          Dictionary and word-list entries only (POL-065): the same
+          root as `original_root`, in FormosanBank's common standard
+          orthography (the same orthography as the `standard` FORM).
+          Derived from `original_root`, never written by hand.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
   </xs:complexType>
 
   <!-- TEXT element (root): AUDIO and S are both optional at the schema
@@ -470,6 +549,17 @@
             Dialect label, from the canonical list in `dialects.csv`
             (V036). Together with `xml:lang` this determines language
             identity and which reference materials apply.
+          </xs:documentation>
+        </xs:annotation>
+      </xs:attribute>
+      <xs:attribute name="dictionary" type="TEXT_dictionary_Type">
+        <xs:annotation>
+          <xs:documentation>
+            `yes` when this file is a word list or dictionary list —
+            its S elements are entries (headwords and derived forms
+            with definitions), not example sentences (POL-065).
+            Absent on every other file. A source's example sentences
+            and its word list go in separate files.
           </xs:documentation>
         </xs:annotation>
       </xs:attribute>

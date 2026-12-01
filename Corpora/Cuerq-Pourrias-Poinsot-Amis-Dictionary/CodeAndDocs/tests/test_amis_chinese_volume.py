@@ -7,7 +7,10 @@ FormosanBank/claudeplans/sweep-qa-decision-log.md, "Poinsot round 2"):
   and "unmarked" (everything not marked S, N, F, T or Z);
 - Z is Sakizaya (xml:lang="szy", dialect="Sakizaya") under XML/Sakizaya/;
   everything else is Amis under XML/Amis/;
-- N and S -> dialect="Southern"; F, T and unmarked -> dialect="Xiuguluan";
+- N -> dialect="Southern" (FormosanBank's label for 南勢 Amis); F, T and unmarked -> dialect="Xiuguluan";
+- S (the book's 南方話, "southern speech") -> dialect="unknown" (maintainer, 2026-12-01: "We're going to treat
+  his "Southern" as "unknown""), which replaces the 2026-10-17 "N,S→Southern" for S only; its standard tier
+  therefore does not get the 南勢 conversions o→u and f→v;
 - an item marked with several dialects goes into each of their files;
 - a reading marked as specific to one dialect gets its own entry in that
   dialect's file and does not appear for other dialects;
@@ -54,7 +57,7 @@ DIALECT_CODES = ("S", "N", "F", "T", "Z")
 LABELS = DIALECT_CODES + ("unmarked", "Coastal")   # Coastal: ruled 2026-10-17, cards r5-coastal-373 / -13029
 FILE_DIALECT = {
     "Coastal": "Coastal",
-    "S": "Southern",
+    "S": "unknown",
     "N": "Southern",
     "F": "Xiuguluan",
     "T": "Xiuguluan",
@@ -415,6 +418,43 @@ class FileLayout(unittest.TestCase):
         for (label, kind), (_, rs) in load_all().items():
             with self.subTest(label=label, kind=kind):
                 self.assertGreater(len(rs), 0)
+
+
+class SouthernSpeechStandardTier(unittest.TestCase):
+    """Ruling 2026-12-01: {S} is dialect "unknown", so its standard tier keeps the book's `f` and `o`. The 南勢
+    conversions (o→u, f→v) belong to the {N} files only."""
+
+    @staticmethod
+    def _pairs(label: str) -> list[tuple[str, str, str]]:
+        out = []
+        for kind in KINDS:
+            root, _ = load_all()[(label, kind)]
+            for s in root.iter("S"):
+                orig = [f.text or "" for f in s.findall("FORM") if f.get("kindOf") == "original" and f.get("ver") != "alt"]
+                std = [f.text or "" for f in s.findall("FORM") if f.get("kindOf") == "standard" and f.get("ver") != "alt"]
+                out.append((s.get("id"), " ".join(orig).lower(), " ".join(std).lower()))
+        return out
+
+    def test_s_files_have_a_standard_form_for_every_entry(self) -> None:
+        missing = [i for i, _, std in self._pairs("S") if not std.strip()]
+        self.assertEqual(missing[:10], [], f"{len(missing)} {{S}} entries without a standard FORM")
+
+    def test_s_standard_keeps_f_and_o(self) -> None:
+        pairs = self._pairs("S")
+        self.assertGreater(sum("f" in o for _, o, _ in pairs), 50, "expected many {S} forms with f")
+        self.assertGreater(sum("o" in o for _, o, _ in pairs), 300, "expected many {S} forms with o")
+        lost_f = [(i, o, s) for i, o, s in pairs if s.count("f") != o.count("f")]
+        lost_o = [(i, o, s) for i, o, s in pairs if s.count("o") < o.count("o")]
+        new_v = [(i, o, s) for i, o, s in pairs if s.count("v") > o.count("v")]
+        self.assertEqual(lost_f[:10], [], f"{len(lost_f)} {{S}} standard forms changed an f")
+        self.assertEqual(lost_o[:10], [], f"{len(lost_o)} {{S}} standard forms lost an o")
+        self.assertEqual(new_v[:10], [], f"{len(new_v)} {{S}} standard forms gained a v")
+
+    def test_n_standard_still_gets_the_nanshi_conversions(self) -> None:
+        pairs = self._pairs("N")
+        kept_f = [(i, o, s) for i, o, s in pairs if "f" in s]
+        self.assertEqual(kept_f[:10], [], f"{len(kept_f)} {{N}} standard forms still have f")
+        self.assertGreater(sum("f" in o and "v" in s for _, o, s in pairs), 50, "expected {N} f→v conversions")
 
 
 class DialectAssignment(unittest.TestCase):
