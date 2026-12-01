@@ -104,7 +104,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 01 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: Cuerq-Pourrias-Poinsot-Amis-Dictionary
             scope: entries the book marks {N}
             names: ["北方話 ({N})"]
@@ -135,7 +135,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 02 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: ILRDF_Dicts
             basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
             evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
@@ -177,7 +177,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 03 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: NTUFormosanCorpus
             names: ["Ciwkangan"]
             basis: NTU's source folder is named `Amis_Ciwkangan`. Ciwkangan was already registered as another name of Coastal.
@@ -211,13 +211,13 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 04 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
 
       - name: Hengchun
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 05 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
 
     unassigned:
       - corpus: Cuerq-Pourrias-Poinsot-Amis-Dictionary
@@ -251,7 +251,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 06 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: ILRDF_Dicts
             basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
             evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
@@ -265,7 +265,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 07 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Wenshui
         other_names:
           - name: Mayrinax
@@ -273,7 +273,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 08 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: NTUFormosanCorpus
             names: ["Mayrinax"]
             basis: NTU's source folder is named `Atayal_Mayrinax`. Mayrinax was already registered as another name of Wenshui.
@@ -282,17 +282,17 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 09 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: FourSeasons
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 10 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: YilanZeaol
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 11 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
     unassigned:
       - corpus: Glosbe
         basis: Glosbe entries do not identify a dialect, and a single file probably mixes dialects.
@@ -321,7 +321,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 15 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Tegudaya
         other_names:
           - name: Tgdaya
@@ -339,7 +339,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 16 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: ILRDF_Dicts
             basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
             evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
@@ -366,7 +366,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 17 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: Naomi-Tsukida-Correlative-Clauses-Seediq
             names: ["Teruku"]
             basis: The chapter names its dialect Teruku. The corpus README does not record more than that.
@@ -390,22 +390,22 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 18 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Kaqun
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 19 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Tanqun
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 20 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Luanqun
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 21 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Junqun
         other_names:
           - name: Isbukun
@@ -413,7 +413,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 22 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: ILRDF_Dicts
             basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
             evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
@@ -513,7 +513,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 24 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: ILRDF_Dicts
             basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
             evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
@@ -571,7 +571,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 25 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: Presidential_Apologies
             basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
             evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
@@ -618,7 +618,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 26 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: HundredPaiwanStories
             scope: texts 001–041 (41 texts)
             villages: ["Qatsiɫay", "Tjakuvukuvuɫ", "Ɫaleklek"]
@@ -675,7 +675,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 23 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: FormosanBankGitBook
             basis: The source was supplied by Xuan; Eastern Paiwan was confirmed on 2025-02-24.
             evidence: Corpora/FormosanBankGitBook/README.md, "Languages and dialects"
@@ -720,7 +720,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 27 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Wutai
         other_names:
           - name: Vedai
@@ -732,7 +732,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 28 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: ILRDF_Dicts
             basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
             evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
@@ -747,7 +747,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 29 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Dona
         other_names:
           - name: Tona
@@ -755,7 +755,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 30 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: Huteson-Rukai-Survey
             scope: the Tona imitation test (15 sentences)
             names: ["Tona"]
@@ -768,7 +768,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 31 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: Huteson-Rukai-Survey
             scope: the Maga imitation test (14 sentences)
             names: ["Maga"]
@@ -781,7 +781,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 32 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
 
   # ---------------------------------------------------------------- Puyuma
   - language: Puyuma
@@ -790,7 +790,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 38 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
           - corpus: ILRDF_Dicts
             basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
             evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
@@ -801,7 +801,7 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 39 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Xiqun
         other_names:
           - name: Chulu
@@ -811,12 +811,12 @@ languages:
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 40 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Jianhe
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 41 is this dialect.
-            evidence: Corpora/ePark/CodeAndDocs/dialects.csv (number to dialect name)
+            evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
 
   # ----------------------------------------------------------------- Pazeh
   - language: Pazeh

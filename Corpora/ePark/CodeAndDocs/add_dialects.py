@@ -4,13 +4,11 @@ import xml.etree.ElementTree as ET
 import argparse
 import re
 
+from epark_dialects import DIALECTS_CSV, glottocodes
+
 def main(dialects_csv, final_xml_dir):
-    # Step 1: Read the dialects.csv file
-    dialects_dict = {}
-    with open(dialects_csv, mode='r', encoding='utf-8') as csvfile:
-        reader = csv.DictReader(csvfile)
-        for row in reader:
-            dialects_dict[row['dialect']] = row['glottocode']
+    # Step 1: file stem -> glottocode, from the repository's dialects.csv
+    dialects_dict = glottocodes(dialects_csv)
 
     # Step 2: Iterate through all .xml files in Final_XML and its subdirectories
     for root, dirs, files in os.walk(final_xml_dir):
@@ -48,11 +46,10 @@ def main(dialects_csv, final_xml_dir):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='Process XML files and add glottocode and dialect attributes.')
-    parser.add_argument('--dialects_csv', help='Path to the dialects.csv file')
+    parser.add_argument('--dialects_csv', default=str(DIALECTS_CSV),
+                        help="Path to FormosanBank's dialects.csv (default: the one at the repository root)")
     parser.add_argument('--final_xml_dir', help='Path to the Final_XML directory')
     args = parser.parse_args()
-    if not args.dialects_csv:
-        parser.error("--dialects_csv is required.")
     if not args.final_xml_dir:
         parser.error("--final_xml_dir is required.")
     if not os.path.exists(args.final_xml_dir):

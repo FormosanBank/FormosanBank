@@ -38,8 +38,9 @@ Every `<TEXT>` carries `xml:lang` (ISO 639-3) and a `dialect` attribute:
 
 Seediq and Truku share the ISO code `trv`; `dialect="Truku"` marks the Truku files,
 and the other `trv` dialects are Seediq. For single-dialect languages the `dialect`
-value is the language name. The dialect names come from the numbered source files
-through [CodeAndDocs/dialects.csv](CodeAndDocs/dialects.csv).
+value is the language name. Each numbered source file is matched to a dialect in
+[CodeAndDocs/epark_dialects.py](CodeAndDocs/epark_dialects.py); the dialect names and
+glottocodes come from FormosanBank's [dialects.csv](../../dialects.csv).
 
 ## Source
 
@@ -123,7 +124,7 @@ by hand in the order given under "What each step does".
 
 The scripts and the received source data (`ePark_1/`, `ePark_2/`, `ePark_3/`) are
 in [CodeAndDocs/](CodeAndDocs/). Run the scripts from inside `CodeAndDocs/`:
-several open relative paths (`dialects.csv`, `Final_XML`, `Final_audio`) and
+several open relative paths (`Final_XML`, `Final_audio`) and
 `update_xml_ids.py` only accepts paths that begin with `Final_XML`.
 
 #### Installation
@@ -159,7 +160,7 @@ several open relative paths (`dialects.csv`, `Final_XML`, `Final_audio`) and
 
 - **ePark_1**, **ePark_2**, **ePark_3**: Directories containing the source data files from the ePark dataset, organized by different parts. eParks 2 and 3 contain multiple topics. Data in the different ePark folders are structured differently, and so the code is in this repo is catered to deal with these different structures to process the code.
 - **XML**: Canonical published data in FormosanBank XML format. The older build scripts use `Final_XML` as their local output directory before the result is ported here.
-- **dialects.csv**: A mapping file between numerical codes and the corresponding Formosan dialects used in the ePark dataset.
+- **epark_dialects.py**: Which registered dialect each numbered ePark edition is. The dialect names and glottocodes themselves are read from FormosanBank's `dialects.csv`, at the repository root.
 - **ePark1and2.py**: Script to process and convert the data in `ePark_1` and `ePark_2` directories into the FormosanBank XML format.
 - **ePark3.py**: Script to process and convert the data in the `ePark_3` directory into the FormosanBank XML format.
 - **failed_audio.csv**: A record of audio files that could not be downloaded during the data collection process. There is a failed_audio.csv file in each of the ePark topics in the FinalXML Folder
@@ -206,7 +207,7 @@ values to the current `web.klokah.tw/vocabulary` route when it builds XML, so
 the raw snapshot remains unchanged while regenerated XML stays usable.
 
 For each topic folder it reads every CSV whose name starts with a number, looks
-the number up in `dialects.csv` to get the dialect and language, and writes
+the number up in `epark_dialects.py` to get the dialect and language, and writes
 `Final_XML/ep<1|2>_<topic>/<Language>/<Dialect>_<Language>.xml`. Each row becomes an
 `S` with an original `FORM`, a `zho` `TRANSL` (and an `eng` `TRANSL` when the row has
 more than three columns) and an `AUDIO` element with the file name and source URL.
@@ -260,14 +261,14 @@ and removes the `AUDIO` element of each listed `S` or `W`.
 This could have been done in the previous steps but the conventions hadn't been decided yet. So it is done as a separate step.
 
 ```bash
-python add_dialects.py --dialects_csv dialects.csv --final_xml_dir Final_XML
+python add_dialects.py --final_xml_dir Final_XML
 ```
 
 **_Output_**
 
 - This edits the XML in the `Final_XML` directory.
 - The name of the of the dialect (if any) is read from the filename and stored in XML root as the `dialect` attribute.
-- The corresponding glottocode in `dialects.csv`, if any, is stored in the XML root as the `glottocode` attribute.
+- The corresponding glottocode in FormosanBank's `dialects.csv` (at the repository root), if any, is stored in the XML root as the `glottocode` attribute.
 
 For a file named `<Dialect>_<Language>.xml` the `dialect` value is the part before
 the underscore; for a single-dialect file (`<Language>.xml`) it is the language
@@ -582,7 +583,7 @@ This script processes the data files in `ePark_1` and `ePark_2` directories, dow
 
 5. **ePark1_2(curr_dir, dialects, lang_codes, ePark_ver)**: Processes ePark versions 1 and 2, iterating over directories and files to create XML files for each dialect.
 
-6. **main()**: Initializes variables, reads dialect mappings from `dialects.csv`, and initiates processing of ePark versions 1 and 2.
+6. **main()**: Initializes variables, gets the edition-to-dialect mapping from `epark_dialects.py`, and initiates processing of ePark versions 1 and 2.
 
 ---
 
