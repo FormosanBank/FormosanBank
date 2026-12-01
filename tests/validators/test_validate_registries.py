@@ -31,9 +31,9 @@ def _mini_repo(tmp_path: Path) -> Path:
     (root / "standards.csv").write_text(
         "language,standard_orthography\n" + rows, encoding="utf-8")
     (root / "dialects.csv").write_text(
-        "Language,Official,Chinese,glottocode,OtherNames\n"
-        "Puyuma,Nanwang,南王,nanw1234,\n"
-        "Amis,Coastal,海岸,cent2104,\n",
+        "Language,Official,Chinese,glottocode\n"
+        "Puyuma,Nanwang,南王,nanw1234\n"
+        "Amis,Coastal,海岸,cent2104\n",
         encoding="utf-8")
     # languages.csv mirrors the live ISO map so the mini repo carries the
     # full registry set the validator reads (V155, POL-040).
@@ -109,8 +109,8 @@ def test_conversion_table_column_naming_an_iso_sharing_language_is_clean(
     on it."""
     root = _mini_repo(tmp_path)
     with open(root / "dialects.csv", "a", encoding="utf-8") as f:
-        f.write("Seediq,Tegudaya,德固達雅,teke1282,\n")
-        f.write("Truku,,,,\n")
+        f.write("Seediq,Tegudaya,德固達雅,teke1282\n")
+        f.write("Truku,,,\n")
     with open(root / "languages.csv", "a", encoding="utf-8") as f:
         f.write("trv,Truku,shares trv with Seediq\n")
     (root / "Orthographies" / "ConversionTables"
@@ -162,7 +162,7 @@ def test_rules_sidecar_language_valued_dialect_is_clean(tmp_path):
     """Truku is a canonical trv variety even though it is a Language row."""
     root = _mini_repo(tmp_path)
     with open(root / "dialects.csv", "a", encoding="utf-8") as f:
-        f.write("Truku,,,,\n")
+        f.write("Truku,,,\n")
     (root / "Orthographies" / "Ortho113" / "Seediq.rules.tsv").write_text(
         "pattern\treplacement\tdescription\tdialect\n"
         "x\ty\tTruku-specific\tTruku\n",
@@ -208,9 +208,9 @@ def test_comma_separated_sidecar_dialects_all_checked(tmp_path):
     false positive in the 2026-08-10 baseline run)."""
     root = _mini_repo(tmp_path)
     (root / "dialects.csv").write_text(
-        "Language,Official,Chinese,glottocode,OtherNames\n"
-        "Bunun,Zhuoqun,卓群,taki1252,\n"
-        "Bunun,Kaqun,卡群,taki1251,\n",
+        "Language,Official,Chinese,glottocode\n"
+        "Bunun,Zhuoqun,卓群,taki1252\n"
+        "Bunun,Kaqun,卡群,taki1251\n",
         encoding="utf-8")
     (root / "Orthographies" / "Ortho113" / "Bunun.rules.tsv").write_text(
         "pattern\treplacement\tdescription\tdialect\n"
@@ -228,7 +228,7 @@ def test_comma_separated_sidecar_dialects_all_checked(tmp_path):
 def test_dialects_language_missing_from_languages_registry_is_soft(tmp_path):
     root = _mini_repo(tmp_path)
     with open(root / "dialects.csv", "a", encoding="utf-8") as f:
-        f.write("Atlantean,Deep,深,atla1234,\n")
+        f.write("Atlantean,Deep,深,atla1234\n")
     out = tmp_path / "f.csv"
     assert _run(root, out).returncode == 0
     rows = _findings(out)

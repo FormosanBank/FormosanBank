@@ -592,7 +592,8 @@ def copy_static_assets(static_root: Path, output_dir: Path) -> None:
 
 def assemble_english_sources(repository_root: Path, staging: Path) -> None:
     """Write the generated English pages into the staging source tree."""
-    import gloss_dictionary  # local modules in docs/tools
+    import dialect_page  # local modules in docs/tools
+    import gloss_dictionary
     import language_pages
     import site_stats
 
@@ -617,6 +618,10 @@ def assemble_english_sources(repository_root: Path, staging: Path) -> None:
         target = staging / doc.page
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(render_included_doc(repository_root, doc, site_pages), encoding="utf-8")
+
+    target = staging / dialect_page.PAGE
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(dialect_page.render_page(repository_root, stats), encoding="utf-8")
 
     gloss_dictionary.write_gloss_dictionary(staging)
     history = language_pages.load_history(repository_root / "statistics" / "language_history.csv")

@@ -27,7 +27,7 @@ were read from all 193 published files.
 
 `trv` is the ISO 639-3 code for both Seediq and Truku; with `dialect="Tegudaya"`
 these files are Seediq. NTU's folder names give the dialect as NTU names it:
-[dialects.csv](../../dialects.csv) lists Ciwkangan, Mayrinax, Isbukun, Vedai and
+[dialect_sources.yaml](../../docs/site/dialect_sources.yaml) lists Ciwkangan, Mayrinax, Isbukun, Vedai and
 Tgdaya as other names of Coastal, Wenshui, Junqun, Wutai and Tegudaya. For
 Kavalan (folder `Xinshe`) and Saisiyat (folder `Tong-he`) the XML records the
 language name as the dialect.
@@ -591,7 +591,7 @@ TEXT `dialect` attributes are pinned from a hard-coded table (per
 subcorpus/language; single-dialect languages follow the dialects.csv convention
 dialect == language name; `Sentences/Bunun` is Junqun per maintainer
 determination although the source folder says Isbukun — Isbukun is recorded as
-an OtherName of Junqun in `dialects.csv`).
+another name of Junqun in `docs/site/dialect_sources.yaml`).
 
 * **2. Download the audio**
 

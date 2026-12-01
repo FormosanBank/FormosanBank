@@ -10,6 +10,8 @@ from collections import defaultdict
 import threading
 import re
 
+from epark_dialects import edition_names
+
 def clean_text(text):
     """Normalize whitespace and obvious sentence-punctuation spacing."""
     if text is None:
@@ -756,15 +758,11 @@ def process_epark_conversation_reading(ePark, path, output_path, dialects, lang_
             xmlfile.write(xml_string)
 
 def main():
-    dialects = dict()
     lang_codes = {"Amis":"ami", "Atayal":"tay", "Saisiyat":"xsy", "Thao":"ssf", "Seediq":"trv", "Bunun":"bnn", 
                   "Paiwan":"pwn", "Rukai":"dru", "Truku":"trv", "Kavalan":"ckv", "Tsou":"tsu", "Kanakanavu":"xnb", 
                   "Saaroa":"sxr", "Puyuma":"pyu", "Yami":"tao", "Sakizaya":"szy"}
-    with open("dialects.csv", mode='r', encoding='utf-8') as csvfile:
-        reader = csv.reader(csvfile)
-        next(reader)  # Skip header row
-        for _, row in enumerate(reader):
-            dialects[row[0]] = row[1]
+    # ePark edition number -> "<Dialect>_<Language>", named from the repository's dialects.csv
+    dialects = edition_names()
 
     process_epark_sentence_patterns("句型篇國中", "./ePark_3/1.句型篇國中", "./Final_XML", dialects, lang_codes)
     process_epark_sentence_patterns("句型篇高中", "./ePark_3/2.句型篇高中", "./Final_XML", dialects, lang_codes)
