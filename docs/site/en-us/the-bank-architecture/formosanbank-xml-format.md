@@ -96,7 +96,7 @@ All three require an `id`. IDs for S, W, and M elements must be unique within th
 
 * `audio_url`: A source URL for sentence-level audio.
 * `source`: A sentence-specific provenance note.
-* `original_root` and `standard_root`: In a dictionary file only, the root the source files the entry under, in the source's spelling and in the standard orthography. See [Dictionaries and word lists](#dictionaries-and-word-lists).
+* `original_root`, `standard_root` and `root_id`: In a dictionary file only, the root the source files the entry under, in the source's spelling and in the standard orthography, and the `id` of the root's own entry. See [Dictionaries and word lists](#dictionaries-and-word-lists).
 
 `<W>` and `<M>` may also have:
 
@@ -119,6 +119,7 @@ A file that is a word list or dictionary list is marked `dictionary="yes"` on `<
 
 * `original_root`: the root as the source spells it, in the same orthography as the `original` FORM.
 * `standard_root`: the same root in the standard orthography, like the `standard` FORM. It is derived from `original_root`, never written by hand.
+* `root_id`: the `id` of the `<S>` that is the root's own entry. Every root has one: a root the source prints with no definition gets an `<S>` with a FORM and no TRANSL. An entry the source files under no other root is its own root (its own forms and its own id). Several roots are separated by commas in all three attributes.
 
 ```xml
 <TEXT
@@ -129,7 +130,12 @@ A file that is a word list or dictionary list is marked `dictionary="yes"` on `<
     xml:lang="pwn"
     dialect="Central"
     dictionary="yes">
-    <S id="sample_paiwan_dictionary_S1" original_root="qaɫa" standard_root="qalja">
+    <S id="sample_paiwan_dictionary_S1" original_root="qaɫa" standard_root="qalja" root_id="sample_paiwan_dictionary_S1">
+        <FORM kindOf="original">qaɫa</FORM>
+        <FORM kindOf="standard">qalja</FORM>
+        <TRANSL xml:lang="eng">enemy</TRANSL>
+    </S>
+    <S id="sample_paiwan_dictionary_S2" original_root="qaɫa" standard_root="qalja" root_id="sample_paiwan_dictionary_S1">
         <FORM kindOf="original">ta-qaɫá-n</FORM>
         <FORM kindOf="standard">taqaljan</FORM>
         <TRANSL xml:lang="eng">(one) entire village; fellow villagers</TRANSL>
@@ -371,8 +377,9 @@ This table is generated from `QC/validation/xml_template.xsd` in the FormosanBan
 | --- | --- | --- | --- |
 | `audio_url` | optional | `xs:string` | Source URL for this sentence's audio, where the recording is addressed by URL rather than by file. |
 | `id` | required | `xs:string` | Sentence identifier, unique across all S, W and M within the file (V039). Part of the public identifier surface (POL-037). A sentence split from another for optional material takes the original's id plus `-opt` (POL-028). |
-| `original_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the root the source files this entry under, spelled as the source spells it (the same orthography as the `original` FORM). Absent where the source assigns the entry no root. Used only in a TEXT that carries `dictionary="yes"`. |
+| `original_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the root the source files this entry under, spelled as the source spells it (the same orthography as the `original` FORM). An entry the source files under no other root names itself; several roots are separated by commas. Used only in a TEXT that carries `dictionary="yes"`. |
 | `source` | optional | `xs:string` | Sentence-specific provenance — page, column, or editorial note about where this particular sentence came from. |
+| `root_id` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the `id` of the S that is the root's own entry. A root the source prints with no definition still has an S (a FORM and no TRANSL), and an entry the source files under no other root names itself. Where the source gives an entry several roots, the ids are separated by commas, in the order of `original_root`. |
 | `standard_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the same root as `original_root`, in FormosanBank's common standard orthography (the same orthography as the `standard` FORM). Derived from `original_root`, never written by hand. |
 
 #### `<W>`

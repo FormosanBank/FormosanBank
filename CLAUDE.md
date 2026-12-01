@@ -42,7 +42,7 @@ The XML schema is defined by [QC/validation/xml_template.xsd](QC/validation/xml_
 
 ```
 TEXT (id, citation, BibTeX_citation, copyright, xml:lang, [source, audio, glottocode, dialect, dictionary])
-└── S (id, [original_root, standard_root])                ← sentence tier; usually at least "original" and "standard" FORMs
+└── S (id, [original_root, standard_root, root_id])              ← sentence tier; usually at least "original" and "standard" FORMs
     ├── FORM* (kindOf="original"|"standard"|"alternate", [notes, subdialect])   ← subdialect: POL-067, any tier
     ├── PHON* (kindOf="original"|"standard")
     ├── TRANSL* (xml:lang, [kindOf, ver, notes, subdialect])
@@ -59,7 +59,7 @@ TEXT (id, citation, BibTeX_citation, copyright, xml:lang, [source, audio, glotto
             └── AUDIO?
 ```
 
-**Dictionaries and word lists (POL-065).** A file whose S elements are dictionary entries (headwords and derived forms with definitions), not example sentences, carries `dictionary="yes"` on TEXT; each S may name the root the source files it under in `original_root` (source spelling) and `standard_root` (standard orthography, derived). A source's example sentences and its word list go in separate files.
+**Dictionaries and word lists (POL-065).** A file whose S elements are dictionary entries (headwords and derived forms with definitions), not example sentences, carries `dictionary="yes"` on TEXT; each S names its root in `original_root` (source spelling), `standard_root` (standard orthography, derived) and `root_id` (the id of the root's own S; a root with no definition still gets an S, an entry with no other root is its own root, several roots are comma-separated). Affixes get no entry. A source's example sentences and its word list go in separate files.
 
 Per the XSD (via `xs:choice maxOccurs="unbounded"`), sibling order of FORM/PHON/TRANSL/AUDIO/W within S — and FORM/PHON/TRANSL/AUDIO/M within W — is **not enforced**. The diagram shows a typical order, not a required one. (Prior to 2026-06-01 the XSD forced W to the end of S and M to the end of W; this was relaxed because AUDIO needs to be positionable anywhere within S and W, and XSD 1.0 can't express "AUDIO flexible, W/M trailing" without UPA violations. W/M-at-end is now a soft documentation convention.)
 

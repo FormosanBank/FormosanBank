@@ -31,7 +31,8 @@ regenerated catalogue, and a policy entry (POL-053).
 | --- | --- | --- | --- |
 | `audio_url` | optional | `xs:string` | Source URL for this sentence's audio, where the recording is addressed by URL rather than by file. |
 | `id` | required | `xs:string` | Sentence identifier, unique across all S, W and M within the file (V039). Part of the public identifier surface (POL-037). A sentence split from another for optional material takes the original's id plus `-opt` (POL-028). |
-| `original_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the root the source files this entry under, spelled as the source spells it (the same orthography as the `original` FORM). Absent where the source assigns the entry no root. Used only in a TEXT that carries `dictionary="yes"`. |
+| `original_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the root the source files this entry under, spelled as the source spells it (the same orthography as the `original` FORM). An entry the source files under no other root names itself; several roots are separated by commas. Used only in a TEXT that carries `dictionary="yes"`. |
+| `root_id` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the `id` of the S that is the root's own entry. A root the source prints with no definition still has an S (a FORM and no TRANSL), and an entry the source files under no other root names itself. Where the source gives an entry several roots, the ids are separated by commas, in the order of `original_root`. |
 | `source` | optional | `xs:string` | Sentence-specific provenance — page, column, or editorial note about where this particular sentence came from. |
 | `standard_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the same root as `original_root`, in FormosanBank's common standard orthography (the same orthography as the `standard` FORM). Derived from `original_root`, never written by hand. |
 
@@ -87,4 +88,4 @@ regenerated catalogue, and a policy entry (POL-053).
 | `start` | optional | `xs:double` | Start offset in seconds within the referenced audio file. Typed `xs:double`, so non-numeric values fail at schema time. |
 | `url` | optional | `xs:string` | URL the audio can be fetched from, where it is addressed remotely rather than by filename. |
 
-37 attributes across 8 elements.
+38 attributes across 8 elements.

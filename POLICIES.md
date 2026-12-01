@@ -578,19 +578,27 @@ until the published FORMs using it are migrated, and V157 (SOFT) flags it.
 
 ### POL-065 · RULED · 2026-11-30 · dictionaries and word lists
 **A file that is a word list or dictionary list carries `dictionary="yes"` on
-its `TEXT`, and each entry may name its root in two optional `S` attributes,
-`original_root` and `standard_root`.**
+its `TEXT`, and each entry names its root in three optional `S` attributes:
+`original_root`, `standard_root` and `root_id`.**
 
 - `TEXT/@dictionary` has one allowed value, `yes`. It is present when the file's
   `S` elements are dictionary entries (headwords and derived forms with their
   definitions) and absent on every other file.
-- `S/@original_root` is the root the source files the entry under, spelled as
-  the source spells it: the orthography of the `original` FORM (POL-001).
+- `S/@original_root` is the root, as printed in the source: the orthography of
+  the `original` FORM (POL-001).
 - `S/@standard_root` is that same root in FormosanBank's common standard
   orthography: the orthography of the `standard` FORM (POL-002). Like the
   standard FORM it is derived from the original, never written by hand.
-- Both root attributes are optional. An entry the source assigns no root has
-  neither; they are not used outside a `dictionary="yes"` file.
+- `S/@root_id` is the `id` of the `S` that is the root's own entry.
+- **Every root has an `S`.** If the root is a headword, `root_id` is that
+  headword's id. If the source prints the root with no entry of its own, the
+  root still gets an `S`, with a FORM and no TRANSL.
+- **A root's own entry may have a root that points elsewhere.** An entry the
+  source gives no root is its own root: its `original_root` and `standard_root`
+  are its own FORMs and its `root_id` is its own id.
+- **Several roots** for one word are listed in each attribute, separated by
+  commas, in the same order.
+- **Affixes do not get entries.**
 - **A source's example sentences and its word list go in separate files.** A
   dictionary that also prints example sentences (in its entries or in an
   accompanying grammar sketch) is published as one or more `dictionary="yes"`
@@ -605,11 +613,31 @@ also adding a new optional property to the XML root ("TEXT"), which is
 list, rather than example sentences. (This also means that example sentences and
 word / dictionary lists should go in separate XMLs)."*
 
-The three attributes are declared in `QC/validation/xml_template.xsd`
-(POL-053). `standardize.py` derives `standard_root` from `original_root` on every
-run, by the same steps as the entry's standard FORM. V165 (HARD) refuses a root
+Maintainer (2026-12-01): *"We have optional attributes in dictionary XMLs:
+original_root: the root, as printed in the source; standard_root: the root,
+standardized; root_id: the S id for the root entry itself. If the root is a
+headword already, then it is straightforward to enter the root_id. Note that for
+that headword (the one that is the root), it may have its own root, pointing
+elsewhere. That's fine. However, if that headword was not given a root in the
+source, its root should be set to itself (it's own original and standard FORM
+text, and its own id). If there is no headword, there should still be an S, it
+just won't have a TRANSL. Its root should be set to itself. Where the dictionary
+provides multiple roots for the same word, these will be listed separated by
+commas within the attributes. That should elicit a soft validator warning so
+that we are aware. Having a few of these in a dictionary is just what it is.
+Having a lot of them would result in some concern."* And (2026-11-30): *"Ruled
+for dictionaries, including this one: Affixes do not get entries."*
+
+The attributes are declared in `QC/validation/xml_template.xsd` (POL-053).
+`standardize.py` derives `standard_root` from `original_root` on every run, by
+the same steps as the entry's standard FORM. V165 (HARD) refuses a root
 attribute outside a `dictionary="yes"` file and a `standard_root` with no
 `original_root`.
+
+Not built yet: the validator rules the maintainer asked for with these rulings
+(a SOFT warning for an entry with several roots; a HARD rule for an entry that
+looks like an affix; a HARD rule that every root exists; a SOFT rule that the
+root is contained in the form). V165 does not check `root_id`.
 
 Not followed yet by the dictionaries already published: none carries
 `dictionary="yes"` or a root attribute. Extending the rule to them is a to-do

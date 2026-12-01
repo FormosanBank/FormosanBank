@@ -18,6 +18,7 @@
     audio_url CDATA #IMPLIED
     source CDATA #IMPLIED
     original_root CDATA #IMPLIED
+    root_id CDATA #IMPLIED
     standard_root CDATA #IMPLIED>
 
 <!ELEMENT W (FORM, AUDIO?, TRANSL*, PHON*, M*)>
