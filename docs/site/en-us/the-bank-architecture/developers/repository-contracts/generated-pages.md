@@ -18,6 +18,7 @@ icon: rotate
 | `statistics/<corpus>_corpora_stats.csv` | every statistics table (corpus pages, the corpora index, language pages) |
 | `statistics/language_history.csv` | the growth figures (corpora index and language pages) |
 | `languages.csv`, `dialects.csv` | language names; which languages get a per-dialect table |
+| `Glossing/GlossDictionaries/<Language>.tsv` | the combined [gloss dictionary](../../../standardization/gloss-dictionary.md), and each language page's "Ruled gloss codes" table |
 
 Each generated policy page opens with a "Generated page" note naming its source. Corpus pages are the README as written, with the statistics table inserted under `## Statistics` and relative links turned into GitHub links.
 
