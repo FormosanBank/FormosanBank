@@ -109,6 +109,8 @@
 
 * [Orthography](standardization/orthography.md)
 * [Glossing](standardization/glossing.md)
+  * [Gloss dictionary](standardization/gloss-dictionary.md)
+  * [Expanded double-duty glosses](standardization/double-duty-glosses.md)
 
 ## Additional Resources
 
