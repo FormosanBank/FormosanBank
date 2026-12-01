@@ -11,6 +11,7 @@ import xml.etree.ElementTree as ET
 from copy import deepcopy
 from pathlib import Path
 
+from fix_ferrell import classify_marks
 from normalize_sentence_standards import (
     DEFAULT_DECISIONS,
     strip_source_annotation,
@@ -302,6 +303,40 @@ class CorpusTests(unittest.TestCase):
             if element.tag == "M" and not element.findall("TRANSL")
         ]
         self.assertEqual(unglossed, ["078S4W19M0c"])
+
+    def test_question_marks_are_not_read_as_the_glottal_letter(self) -> None:
+        """In Ferrell's orthography ``?`` is the glottal letter and the question mark.
+
+        A ``?`` directly before a letter is the letter (``sa?a``, ``?aming``);
+        every other ``?`` is a question mark, which stays ``?`` in the standard
+        FORM and is silent in both PHON tiers. An apostrophe is not touched by
+        this rule: standardize.py and add_phonology.py read it as the standard
+        orthography's glottal letter.
+        """
+        checked = 0
+        for root in self.roots.values():
+            for element in root.iter():
+                if element.tag not in {"S", "W", "M"}:
+                    continue
+                originals = element.findall("FORM[@kindOf='original']")
+                if len(originals) != 1 or not originals[0].text:
+                    continue
+                marks = classify_marks(originals[0].text)
+                glottal = marks.count("glottal")
+                question = marks.count("question")
+                apostrophe = marks.count("apostrophe")
+                if not (glottal or question or apostrophe):
+                    continue
+                checked += 1
+                label = element.get("id")
+                standard = direct(element, "FORM", "standard")
+                self.assertEqual(standard.count("?"), question, label)
+                self.assertEqual(standard.count("'"), glottal + apostrophe, label)
+                self.assertEqual(direct(element, "PHON", "original").count("ʔ"), glottal, label)
+                self.assertEqual(
+                    direct(element, "PHON", "standard").count("ʔ"), glottal + apostrophe, label
+                )
+        self.assertGreater(checked, 200)
 
     def test_source_files_and_parser_inventory_are_pinned(self) -> None:
         expected = {}

@@ -122,7 +122,16 @@ fi
         --orthography Ferrell
 )
 
+# Ferrell's "?" is the glottal letter only directly before a letter; every
+# other "?" is a question mark, which the two shared steps above read as the
+# letter. fix_ferrell.py writes those back as "?" in the standard FORM and
+# removes them from both PHON tiers. check_question_marks.py then lists every
+# sentence whose question marks do not match its translation's
+# (reports/qc/question_mark_counts.tsv); it reports, it does not stop the build.
 "$PYTHON_BIN" "$CODE_ROOT/fix_ferrell.py" --corpora-path "$BUILD_ROOT/XML"
+"$PYTHON_BIN" "$CODE_ROOT/scripts/check_question_marks.py" \
+    --corpora-path "$BUILD_ROOT/XML" \
+    --output "$BUILD_ROOT/reports/qc/question_mark_counts.tsv"
 FIRST_NORMALIZE=$(
     "$PYTHON_BIN" "$CODE_ROOT/normalize_sentence_standards.py" \
         --corpora-path "$BUILD_ROOT/XML"
@@ -229,7 +238,7 @@ env \
     "$PYTHON_BIN" -m unittest discover -s "$CODE_ROOT/tests" -v
 
 # --check: the XML, the rebuild reports and the hand-edit changelog must
-# match the committed copies exactly. The four QC logs below are what the
+# match the committed copies exactly. The five QC logs below are what the
 # shared cleaner and validators report about that XML; when a shared tool
 # changes (a new rule, a reworded message) they change with it while the XML
 # does not. A difference there is shown, not fatal: review it and rerun with
@@ -248,7 +257,7 @@ if [[ "$MODE" == "--check" ]]; then
     diff -qr "$BUILD_ROOT/reports/rebuild" "$CODE_ROOT/reports/rebuild"
     cmp "$BUILD_ROOT/CodeAndDocs/manual_edits.md" "$CODE_ROOT/manual_edits.md"
     for log in qc-summary.md soft_findings_review.json \
-        cleaner_warnings.csv quote_corrections.csv; do
+        cleaner_warnings.csv quote_corrections.csv question_mark_counts.tsv; do
         report_qc_log_difference "$BUILD_ROOT/reports/qc/$log" \
             "$CODE_ROOT/reports/qc/$log"
     done
@@ -263,6 +272,8 @@ else
         "$CODE_ROOT/reports/qc/cleaner_warnings.csv"
     cp "$BUILD_ROOT/reports/qc/quote_corrections.csv" \
         "$CODE_ROOT/reports/qc/quote_corrections.csv"
+    cp "$BUILD_ROOT/reports/qc/question_mark_counts.tsv" \
+        "$CODE_ROOT/reports/qc/question_mark_counts.tsv"
     cp "$BUILD_ROOT/CodeAndDocs/manual_edits.md" "$CODE_ROOT/manual_edits.md"
     diff -qr "$BUILD_ROOT/XML" "$PUBLISHED_XML"
     diff -qr "$BUILD_ROOT/reports/rebuild" "$CODE_ROOT/reports/rebuild"
@@ -273,6 +284,8 @@ else
         "$CODE_ROOT/reports/qc/cleaner_warnings.csv"
     cmp "$BUILD_ROOT/reports/qc/quote_corrections.csv" \
         "$CODE_ROOT/reports/qc/quote_corrections.csv"
+    cmp "$BUILD_ROOT/reports/qc/question_mark_counts.tsv" \
+        "$CODE_ROOT/reports/qc/question_mark_counts.tsv"
     cmp "$BUILD_ROOT/CodeAndDocs/manual_edits.md" "$CODE_ROOT/manual_edits.md"
 fi
 

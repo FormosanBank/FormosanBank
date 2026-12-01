@@ -118,7 +118,7 @@ python3 -m pip install -r Corpora/HundredPaiwanStories/CodeAndDocs/requirements.
 Corpora/HundredPaiwanStories/CodeAndDocs/generate_xml.sh --check
 ```
 
-The script verifies the source checksums in `CodeAndDocs/data/source_checksums.sha256`, rebuilds the XML against the current FormosanBank checkout, runs the full validator and test suite, and compares the result with the published files in `XML/Paiwan/`. `--check` fails if the XML, `reports/rebuild/` or `manual_edits.md` differ. The four QC logs in `reports/qc/` (`qc-summary.md`, `soft_findings_review.json`, `cleaner_warnings.csv`, `quote_corrections.csv`) describe what the shared cleaner and validators report, so they change whenever those tools do; `--check` prints any difference in them as a note with the diff instead of failing. Use `--write` only when intentionally regenerating the corpus; it also refreshes those logs.
+The script verifies the source checksums in `CodeAndDocs/data/source_checksums.sha256`, rebuilds the XML against the current FormosanBank checkout, runs the full validator and test suite, and compares the result with the published files in `XML/Paiwan/`. `--check` fails if the XML, `reports/rebuild/` or `manual_edits.md` differ. The five QC logs in `reports/qc/` (`qc-summary.md`, `soft_findings_review.json`, `cleaner_warnings.csv`, `quote_corrections.csv`, `question_mark_counts.tsv`) describe what the shared cleaner, the validators and the question-mark comparison report, so they change whenever those tools do; `--check` prints any difference in them as a note with the diff instead of failing. Use `--write` only when intentionally regenerating the corpus; it also refreshes those logs.
 
 `CodeAndDocs/requirements.txt` pins `lxml`, `python-docx` and `regex`. With
 no argument the script runs in `--write` mode. Three environment variables
@@ -249,11 +249,27 @@ The reviewed decisions, source files, source checksums, authority pins, generato
    Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv` writes the standard
    `FORM`s; `QC/utilities/add_phonology.py --corpora_path XML --orthography
    Ferrell` writes the `PHON`s. Standardization uses the shared `Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv`. The corpus previously carried a corrected private copy; that correction (see "Source review" above) now lives in the shared table, so a rebuild requires a FormosanBank checkout that includes it. See "Hyphens are not part of the standard orthography" below.
-9. **`fix_ferrell.py --corpora-path XML`** (its docstring: "Resolve Ferrell
-   question-mark and glottal-stop ambiguity"). In every `FORM`, a `'` that
-   follows a letter at the end of the text, or that stands before a closing
-   `"` at the end of the text or right after a letter, is written back as
-   `?`; in every `PHON`, a `ʔ` in the same positions is deleted.
+9. **`fix_ferrell.py --corpora-path XML`** tells the source's question marks
+   from its glottal letter. In Ferrell's orthography `?` is both: directly
+   before a letter it is the glottal letter (`sa?a`, `?aming`; in this book
+   only in texts 095–098), and anywhere else it is a question mark
+   (`"aku matsay? su kinuda?" aya`). The two shared steps above read every `?`
+   as the letter, so this step, with the original `FORM` as the witness, writes
+   each question mark back as `?` in the standard `FORM` and removes its `ʔ`
+   from both `PHON` tiers, at the sentence, word and morpheme tiers. Glottal
+   letters and apostrophes are left as the shared tools wrote them. The build
+   stops if the marks of a tier cannot be matched one for one to the original.
+
+   **`scripts/check_question_marks.py`** then compares each sentence's
+   question marks with those of its English translation and lists every
+   sentence where the two counts differ in
+   `reports/qc/question_mark_counts.tsv`. It reports and does not stop the
+   build. Its `kind` column says which way the difference runs:
+   `text_has_more` (the Paiwan line has a question mark the translation
+   lacks, which is how a `?` that is really the glottal letter would show up),
+   `bracketed_query_only` (the counts agree once the translator's `(?)` and
+   `(word?)` queries are set aside) and `translation_has_more` (the
+   translation asks a question the Paiwan line does not mark).
 10. **`normalize_sentence_standards.py --corpora-path XML`**, run twice. It
     checks all 16 rows of `standard_surface_decisions.tsv` against the XML
     (the original `FORM` must match the reviewed source, the standard `FORM`
@@ -288,7 +304,7 @@ The reviewed decisions, source files, source checksums, authority pins, generato
 15. **Compare or install.** `--check` compares as described under "How to
     reproduce". `--write` copies the XML into `XML/Paiwan/` (POL-059: the
     build writes a flat `XML/`; the published files live in a
-    language-named folder), and the rebuild reports, the four QC logs and
+    language-named folder), and the rebuild reports, the five QC logs and
     `manual_edits.md` into `CodeAndDocs/`, then confirms the copies match.
 
 #### What the QC gate fails on
