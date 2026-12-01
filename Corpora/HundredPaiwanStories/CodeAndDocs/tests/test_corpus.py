@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from copy import deepcopy
 from pathlib import Path
 
-from fix_ferrell import classify_marks
+from fix_ferrell import classify_marks, load_glottal_overrides
 from normalize_sentence_standards import (
     DEFAULT_DECISIONS,
     strip_source_annotation,
@@ -55,6 +55,7 @@ def xml_hashes(root: Path) -> dict[str, str]:
 class CorpusTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
+        cls.load_village_tables()
         cls.paths = sorted(XML_ROOT.rglob("*.xml"))
         cls.roots = {path.name: ET.parse(path).getroot() for path in cls.paths}
         cls.sentences = {
@@ -307,36 +308,161 @@ class CorpusTests(unittest.TestCase):
     def test_question_marks_are_not_read_as_the_glottal_letter(self) -> None:
         """In Ferrell's orthography ``?`` is the glottal letter and the question mark.
 
-        A ``?`` directly before a letter is the letter (``sa?a``, ``?aming``);
-        every other ``?`` is a question mark, which stays ``?`` in the standard
-        FORM and is silent in both PHON tiers. An apostrophe is not touched by
-        this rule: standardize.py and add_phonology.py read it as the standard
-        orthography's glottal letter.
+        A ``?`` directly before a letter is the letter (``sa?a``, ``?aming``), as
+        is the one reviewed exception in data/question_mark_glottals.tsv; every
+        other ``?`` is a question mark, which stays ``?`` in the standard FORM
+        and is silent in both PHON tiers. An apostrophe (only the two loanword
+        ones remain) is the standard orthography's glottal letter.
         """
+        overrides = load_glottal_overrides()
         checked = 0
-        for root in self.roots.values():
+        for name, root in self.roots.items():
+            extra = self.village_glottal_letters(name)
             for element in root.iter():
                 if element.tag not in {"S", "W", "M"}:
                     continue
                 originals = element.findall("FORM[@kindOf='original']")
                 if len(originals) != 1 or not originals[0].text:
                     continue
-                marks = classify_marks(originals[0].text)
+                original = originals[0].text
+                positions = overrides.get(element.get("id"), set()) if element.tag == "S" else set()
+                marks = classify_marks(original, positions)
                 glottal = marks.count("glottal")
                 question = marks.count("question")
                 apostrophe = marks.count("apostrophe")
-                if not (glottal or question or apostrophe):
-                    continue
-                checked += 1
+                village = sum(original.lower().count(letter) for letter in extra)
                 label = element.get("id")
                 standard = direct(element, "FORM", "standard")
                 self.assertEqual(standard.count("?"), question, label)
                 self.assertEqual(standard.count("'"), glottal + apostrophe, label)
-                self.assertEqual(direct(element, "PHON", "original").count("ʔ"), glottal, label)
+                self.assertEqual(
+                    direct(element, "PHON", "original").count("ʔ"), glottal + village, label
+                )
                 self.assertEqual(
                     direct(element, "PHON", "standard").count("ʔ"), glottal + apostrophe, label
                 )
+                checked += bool(glottal or question or apostrophe)
         self.assertGreater(checked, 200)
+        self.assertEqual(
+            classify_marks(direct(self.sentences[("PaiwanCh2_037.xml", "037S14")], "FORM", "original"),
+                           overrides["037S14"]),
+            ["glottal", "question", "question"],
+        )
+
+    def village_glottal_letters(self, filename: str) -> list[str]:
+        """Letters this text's village table pronounces with a glottal stop (besides ?)."""
+        table = self.village_tables.get(filename)
+        if table is None:
+            return []
+        return [letter for letter, value in table.items() if "ʔ" in value and letter != "?"]
+
+    @classmethod
+    def load_village_tables(cls) -> None:
+        bank = ROOT.parents[2]
+        cls.village_tables = {}
+        cls.village_names = {}
+        for row in read_tsv(ROOT / "data" / "village_orthographies.tsv"):
+            path = bank / "Orthographies" / row["orthography"] / "Paiwan.tsv"
+            with path.open(encoding="utf-8", newline="") as handle:
+                reader = csv.DictReader(handle, delimiter="\t")
+                column = [name for name in reader.fieldnames if name != "letter"][0]
+                table = {line["letter"]: line[column] for line in reader}
+            first, last = (int(part) for part in row["texts"].split("-"))
+            for number in range(first, last + 1):
+                cls.village_tables[f"PaiwanCh2_{number:03d}.xml"] = table
+                cls.village_names[f"PaiwanCh2_{number:03d}.xml"] = row["village"]
+
+    def test_village_pronunciation_tables(self) -> None:
+        """41 texts take their original PHON from their village's table; the rest do not."""
+        self.assertEqual(len(self.village_tables), 41)
+        reference = {"q": "q", "k": "k", "l": "ɭ", "r": "r", "ḍ": "ɖ"}
+        for name, root in self.roots.items():
+            table = self.village_tables.get(name)
+            phon = " ".join(
+                element.text or ""
+                for element in root.iter("PHON")
+                if element.get("kindOf") == "original"
+            )
+            standard_phon = " ".join(
+                element.text or ""
+                for element in root.iter("PHON")
+                if element.get("kindOf") == "standard"
+            )
+            # The standard tier never carries a village value.
+            self.assertNotIn("[", standard_phon, name)
+            self.assertNotIn("ʁ", standard_phon, name)
+            if table is None:
+                self.assertNotIn("[", phon, name)
+                self.assertNotIn("ʁ", phon, name)
+                continue
+            changed = {letter: table[letter] for letter in reference if table[letter] != reference[letter]}
+            self.assertTrue(changed, name)
+            letters = " ".join(
+                (element.text or "").lower()
+                for element in root.iter("FORM")
+                if element.get("kindOf") == "original"
+            )
+            for letter, value in changed.items():
+                if letter not in letters:
+                    continue
+                if letter == "q":
+                    self.assertNotIn("q", phon, name)
+                else:
+                    self.assertIn(value, phon, f"{name} {letter}")
+        self.assertIn("[ɣ|ɭ]", " ".join(
+            element.text or "" for element in self.roots["PaiwanCh2_035.xml"].iter("PHON")
+            if element.get("kindOf") == "original"))
+
+    def test_single_quotation_marks_are_double(self) -> None:
+        """The book's apostrophe is never the glottal letter (its glottal letter is ?).
+
+        Every single quotation mark became a double one; only the two loanword
+        apostrophes, written between two letters, remain.
+        """
+        kept = []
+        for root in self.roots.values():
+            for form in root.iter("FORM"):
+                # The standard tier writes the glottal letter as ', so only the
+                # original tier is checked.
+                if form.get("kindOf") != "original":
+                    continue
+                text = form.text or ""
+                for index, char in enumerate(text):
+                    if char in "'‘’":
+                        self.assertTrue(
+                            0 < index < len(text) - 1
+                            and text[index - 1].isalpha()
+                            and text[index + 1].isalpha(),
+                            f"{text!r}",
+                        )
+                        kept.append(text[max(0, index - 4): index + 4])
+        # 086S5 (sentence, word and morpheme: tau'iyu) and 097S3 (kisia'an).
+        self.assertEqual(len(kept), 4)
+        self.assertEqual(sum("u'iy" in context for context in kept), 3)
+        self.assertEqual(sum("a'an" in context for context in kept), 1)
+
+    def test_translation_uncertainty_notes(self) -> None:
+        """Every bracketed (?) of a translation is recorded on a word or its sentence."""
+        rows = []
+        with (ROOT / "data" / "translation_uncertainty.tsv").open(encoding="utf-8", newline="") as handle:
+            rows = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\"))
+        self.assertEqual(len(rows), 90)
+        word_rows = [row for row in rows if row["word"]]
+        self.assertEqual(len(word_rows), 20)
+        words = {word.get("id"): word for root in self.roots.values() for word in root.iter("W")}
+        for row in word_rows:
+            form = words[row["word"]].find("FORM[@kindOf='original']")
+            self.assertIn("uncertain", (form.get("notes") or "").split("; "), row["word"])
+        for row in rows:
+            if row["word"]:
+                continue
+            sentence = next(
+                value for key, value in self.sentences.items() if key[1] == row["sentence"]
+            )
+            notes = sentence.find("FORM[@kindOf='original']").get("notes") or ""
+            # A quoted English phrase can itself contain "; " (027S1), so the
+            # note is looked for as a substring rather than as a split piece.
+            self.assertIn(row["note"], notes, row["sentence"])
 
     def test_source_files_and_parser_inventory_are_pinned(self) -> None:
         expected = {}

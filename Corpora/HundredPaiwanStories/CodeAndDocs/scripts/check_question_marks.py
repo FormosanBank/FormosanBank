@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from fix_ferrell import QUESTION, classify_marks  # noqa: E402
+from fix_ferrell import QUESTION, classify_marks, load_glottal_overrides  # noqa: E402
 
 XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 BRACKETED_QUERY = re.compile(r"\([^()]*\?[^()]*\)")
@@ -44,6 +44,7 @@ COLUMNS = (
 
 
 def compare(corpora_path: Path) -> tuple[int, list[dict[str, str]]]:
+    overrides = load_glottal_overrides()
     rows = []
     compared = 0
     for path in sorted(corpora_path.rglob("*.xml")):
@@ -58,7 +59,9 @@ def compare(corpora_path: Path) -> tuple[int, list[dict[str, str]]]:
                 continue
             compared += 1
             translation = " ".join(translations)
-            in_text = classify_marks(original.text).count(QUESTION)
+            in_text = classify_marks(
+                original.text, overrides.get(sentence.get("id", ""), set())
+            ).count(QUESTION)
             in_translation = translation.count("?")
             if in_text == in_translation:
                 continue
