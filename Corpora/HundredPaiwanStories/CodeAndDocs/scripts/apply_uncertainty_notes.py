@@ -1,21 +1,29 @@
 #!/usr/bin/env python3
-"""Record the translator's uncertainty markers on the Paiwan FORMs.
+"""Record the uncertainty markers of the translations and the Paiwan line.
 
 The English translations mark an uncertain rendering with a bracketed question
 mark: ``(?)`` after the word, or the doubt inside the brackets
 (``(loincloth?)``, ``(?I)``, ``(? OA)``). Each one is listed in
-``data/translation_uncertainty.tsv``:
+``data/translation_uncertainty.tsv`` with the note it gives:
 
+* a bare ``(?)`` gives ``uncertain``; a query with words in it, ``(?X)`` or
+  ``(X?)``, gives ``X?`` (``loincloth?``, ``I?``);
 * where the queried English word matches the gloss of exactly one word of the
-  sentence, that word's original FORM gets ``notes="uncertain"``;
-* otherwise the sentence's original FORM gets a note quoting the English that
-  was queried (``uncertain: “they hit one another (?)”``), or ``uncertain: the
-  whole sentence`` when the mark follows a complete sentence.
+  sentence, the note goes on that word's original FORM;
+* otherwise it goes on the sentence's original FORM; for a bare ``(?)`` it then
+  quotes the English that was queried (``uncertain: “they hit one another
+  (?)”``), or reads ``uncertain: the whole sentence`` when the mark follows a
+  complete sentence.
+
+The book also prints ``(?)`` after 11 words of the Paiwan line itself
+(``paqeteleng(?)``). apply_manual_corrections.py removes that mark from the
+sentence and notes it there; ``data/source_uncertain_words.tsv`` names the word
+each one follows, and that word's original FORM gets ``notes="uncertain"``.
 
 A note is added to any notes the FORM already has, separated by ``; ``. The
 translation itself is not changed. The build stops if a row no longer matches
 its sentence: the bracketed query must be the sentence's ``query_number``-th
-and read exactly as listed, and the word must exist.
+and read exactly as listed, and the word must exist with the listed form.
 """
 
 from __future__ import annotations
@@ -29,7 +37,10 @@ from pathlib import Path
 
 XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 BRACKETED_QUERY = re.compile(r"\([^()]*\?[^()]*\)")
-DEFAULT_TABLE = Path(__file__).resolve().parents[1] / "data" / "translation_uncertainty.tsv"
+DATA = Path(__file__).resolve().parents[1] / "data"
+DEFAULT_TABLE = DATA / "translation_uncertainty.tsv"
+DEFAULT_SOURCE_WORDS = DATA / "source_uncertain_words.tsv"
+SOURCE_NOTE = "uncertain"
 
 
 def load(path: Path) -> list[dict[str, str]]:
@@ -47,16 +58,33 @@ def add_note(form: ET.Element, note: str) -> None:
     form.set("notes", "; ".join(parts))
 
 
-def apply(corpora_path: Path, rows: list[dict[str, str]]) -> Counter:
+def apply(
+    corpora_path: Path, rows: list[dict[str, str]], source_words: list[dict[str, str]]
+) -> Counter:
     by_sentence: dict[str, list[dict[str, str]]] = {}
     for row in rows:
         by_sentence.setdefault(row["sentence"], []).append(row)
+    source_by_word = {row["word"]: row for row in source_words}
     totals: Counter = Counter()
     seen: set[str] = set()
+    seen_words: set[str] = set()
     for path in sorted(corpora_path.rglob("*.xml")):
         tree = ET.parse(path)
         root = tree.getroot()
         changed = False
+        for word in root.iter("W"):
+            row = source_by_word.get(word.get("id", ""))
+            if row is None:
+                continue
+            form = word.find("FORM[@kindOf='original']")
+            if form is None or form.text != row["word_form"]:
+                raise SystemExit(
+                    f"apply_uncertainty_notes: {row['word']} is not {row['word_form']!r}"
+                )
+            add_note(form, SOURCE_NOTE)
+            seen_words.add(row["word"])
+            totals["source_word_notes"] += 1
+            changed = True
         for sentence in root.findall("S"):
             sentence_id = sentence.get("id", "")
             if sentence_id not in by_sentence:
@@ -92,6 +120,9 @@ def apply(corpora_path: Path, rows: list[dict[str, str]]) -> Counter:
     missing = set(by_sentence) - seen
     if missing:
         raise SystemExit(f"apply_uncertainty_notes: sentences not found: {sorted(missing)}")
+    missing_words = set(source_by_word) - seen_words
+    if missing_words:
+        raise SystemExit(f"apply_uncertainty_notes: words not found: {sorted(missing_words)}")
     totals["rows"] = len(rows)
     return totals
 
@@ -100,9 +131,10 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--corpora-path", type=Path, default=Path("XML"))
     parser.add_argument("--table", type=Path, default=DEFAULT_TABLE)
+    parser.add_argument("--source-words", type=Path, default=DEFAULT_SOURCE_WORDS)
     args = parser.parse_args()
-    totals = apply(args.corpora_path.resolve(), load(args.table))
-    for key in ("rows", "word_notes", "sentence_notes", "files_changed"):
+    totals = apply(args.corpora_path.resolve(), load(args.table), load(args.source_words))
+    for key in ("rows", "word_notes", "sentence_notes", "source_word_notes", "files_changed"):
         print(f"{key}={totals.get(key, 0)}")
 
 

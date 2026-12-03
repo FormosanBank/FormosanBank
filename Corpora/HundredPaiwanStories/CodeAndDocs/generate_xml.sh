@@ -207,13 +207,15 @@ fi
 
 # The translator's bracketed "(?)" marks an uncertain rendering. Each one is
 # recorded on the Paiwan word it queries, or on the sentence where no single
-# word can be identified (data/translation_uncertainty.tsv).
+# word can be identified (data/translation_uncertainty.tsv). The 11 words the
+# book marks "(?)" on its Paiwan line get notes="uncertain" too
+# (data/source_uncertain_words.tsv).
 UNCERTAIN=$(
     "$PYTHON_BIN" "$CODE_ROOT/scripts/apply_uncertainty_notes.py" \
         --corpora-path "$BUILD_ROOT/XML"
 )
 echo "$UNCERTAIN"
-EXPECTED_UNCERTAIN=$'rows=90\nword_notes=20\nsentence_notes=70\nfiles_changed=40'
+EXPECTED_UNCERTAIN=$'rows=90\nword_notes=20\nsentence_notes=70\nsource_word_notes=11\nfiles_changed=42'
 if [[ "$UNCERTAIN" != "$EXPECTED_UNCERTAIN" ]]; then
     echo "unexpected uncertainty-note result" >&2
     exit 1

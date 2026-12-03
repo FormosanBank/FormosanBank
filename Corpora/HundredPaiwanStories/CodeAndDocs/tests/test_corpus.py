@@ -405,8 +405,10 @@ class CorpusTests(unittest.TestCase):
             for letter, value in changed.items():
                 if letter not in letters:
                     continue
-                if letter == "q":
-                    self.assertNotIn("q", phon, name)
+                if value == "ʔ":
+                    # q in B1/B2 villages, k in B4 villages: the letter's own
+                    # sound never appears.
+                    self.assertNotIn(letter, phon, f"{name} {letter}")
                 else:
                     self.assertIn(value, phon, f"{name} {letter}")
         self.assertIn("[ɣ|ɭ]", " ".join(
@@ -452,7 +454,15 @@ class CorpusTests(unittest.TestCase):
         words = {word.get("id"): word for root in self.roots.values() for word in root.iter("W")}
         for row in word_rows:
             form = words[row["word"]].find("FORM[@kindOf='original']")
-            self.assertIn("uncertain", (form.get("notes") or "").split("; "), row["word"])
+            self.assertIn(row["note"], form.get("notes") or "", row["word"])
+        for row in rows:
+            # A bare (?) gives "uncertain"; a query with words in it, (?X) or
+            # (X?), gives "X?".
+            if row["query"] == "(?)":
+                self.assertTrue(row["note"].startswith("uncertain"), row["sentence"])
+            else:
+                self.assertEqual(row["note"], row["query"][1:-1].replace("?", "").strip() + "?")
+        self.assertEqual(sum(row["query"] != "(?)" for row in rows), 14)
         for row in rows:
             if row["word"]:
                 continue
@@ -463,6 +473,22 @@ class CorpusTests(unittest.TestCase):
             # A quoted English phrase can itself contain "; " (027S1), so the
             # note is looked for as a substring rather than as a split piece.
             self.assertIn(row["note"], notes, row["sentence"])
+
+    def test_paiwan_line_uncertainty_notes(self) -> None:
+        """The 11 words the book prints with (?) on its Paiwan line are noted uncertain."""
+        with (ROOT / "data" / "source_uncertain_words.tsv").open(encoding="utf-8", newline="") as handle:
+            rows = list(csv.DictReader(handle, delimiter="\t"))
+        self.assertEqual(len(rows), 11)
+        words = {word.get("id"): word for root in self.roots.values() for word in root.iter("W")}
+        for row in rows:
+            form = words[row["word"]].find("FORM[@kindOf='original']")
+            self.assertEqual(form.text, row["word_form"], row["word"])
+            self.assertIn("uncertain", (form.get("notes") or "").split("; "), row["word"])
+            sentence = next(
+                value for key, value in self.sentences.items() if key[1] == row["sentence"]
+            )
+            notes = sentence.find("FORM[@kindOf='original']").get("notes") or ""
+            self.assertIn(f"prints {row['printed']}", notes, row["sentence"])
 
     def test_source_files_and_parser_inventory_are_pinned(self) -> None:
         expected = {}

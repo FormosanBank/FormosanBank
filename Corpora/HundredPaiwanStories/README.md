@@ -107,19 +107,19 @@ cut across the four dialect labels, so they are lost in the standard tier.
 | Village (as the book names it) | Texts | `dialect` | Ferrell's group | `q` | `k` | `l` | `r` | `ḍ` |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Qatsiɫay (Ferrell: Tjuaqatsiɫay) | 001–017 | Southern | A1 | q | k | ɭ | r | ɖ |
-| Tjakuvukuvuɫ | 018–034 | Southern | B4 | q | [ʔ\|k] | ɭ | r | ɖ |
+| Tjakuvukuvuɫ | 018–034 | Southern | B4 | q | ʔ | ɭ | r | ɖ |
 | Ɫaleklek (Ferrell: Ɫarəkrək) | 035–041 | Southern | A2 | q | k | [ɣ\|ɭ] | ʁ | r |
 | Kuɫaɫau | 042–051 | Central | A1 | q | k | ɭ | r | ɖ |
 | Patjavaɫ | 052–054 | Eastern | A2 | q | k | [ɣ\|ɭ] | ʁ | r |
-| Tjauvaɫi | 055–057 | Eastern | B4 | q | [ʔ\|k] | ɭ | r | ɖ |
+| Tjauvaɫi | 055–057 | Eastern | B4 | q | ʔ | ɭ | r | ɖ |
 | Tjaɫakavus | 058–059 | Central | B2 | ʔ | [ʔ\|k] | ɭ | r | ɖ |
 | Kaviangan | 060–062 | Central | B1 | ʔ | k | ɭ | r | ɖ |
 | Kapayuanan (Ferrell: Kapaiwanan) | 063–069 | Northern | A1 | q | k | ɭ | r | ɖ |
 | Tjukuvuɫ | 070–074 | Northern | B1 | ʔ | k | ɭ | r | ɖ |
 | Makazayazaya | 095 | Northern | B2 | ʔ | [ʔ\|k] | ɭ | r | ɖ |
 
-`[x|y]` means Ferrell gives both sounds: in B2 and B4 villages some words keep
-`k` and others have a glottal stop, and in A2 villages `l` is said [ɣ] or [ɭ].
+`[x|y]` means Ferrell gives both sounds: in B2 villages some words keep `k`
+and others have a glottal stop, and in A2 villages `l` is said [ɣ] or [ɭ].
 Vaɫulu (texts 075–089, 092–094, 096, 100), Kazazaɫan (098) and the texts that
 name no village are not in Ferrell's table and take the A1 values. Each
 village's values are in `Orthographies/Ferrell/<Village>/Paiwan.tsv`; the
@@ -321,12 +321,19 @@ The reviewed decisions, source files, source checksums, authority pins, generato
 12. **`scripts/apply_uncertainty_notes.py --corpora-path XML`** records the
     translator's bracketed uncertainty markers (`(?)`, `(loincloth?)`,
     `(?I)`) on the Paiwan `FORM`s, from `data/translation_uncertainty.tsv`
-    (90 rows): where the queried English word matches the gloss of exactly one
-    word of the sentence, that word's original `FORM` gets
-    `notes="uncertain"` (20); otherwise the sentence's original `FORM` gets a
-    note quoting the English that was queried, such as `uncertain: “they hit
-    one another (?)”`, or `uncertain: the whole sentence` (70). The translation
-    is not changed. Each row must still match its sentence or the build stops.
+    (90 rows). A bare `(?)` gives the note `uncertain`; a query with words in
+    it, `(?X)` or `(X?)`, gives `X?` (`loincloth?`, `I?`; 14 rows). Where the
+    queried English word matches the gloss of exactly one word of the
+    sentence, the note goes on that word's original `FORM` (20); otherwise on
+    the sentence's original `FORM` (70), where a bare `(?)` note quotes the
+    English that was queried, such as `uncertain: “they hit one another (?)”`,
+    or reads `uncertain: the whole sentence`. The 11 words the book prints
+    with `(?)` on its Paiwan line (see "11 record a source reading marked
+    uncertain" below) also get `notes="uncertain"` on their original `FORM`,
+    from `data/source_uncertain_words.tsv`. The translation is not changed.
+    Each row must still match its sentence or word or the build stops; it must
+    print `rows=90`, `word_notes=20`, `sentence_notes=70`,
+    `source_word_notes=11` and `files_changed=42`.
 13. **`scripts/apply_unclear_glosses.py --corpora-path XML`** writes the
     source's `?` glosses as `<UNCLEAR/>`. The build stops unless it prints
     `unclear_w_glosses=18`, `unclear_m_glosses=338`,
@@ -402,7 +409,8 @@ table has 16 rows, all of them about parenthesised material:
   an editorial annotation *about* the text, not part of it.
   `CodeAndDocs/scripts/apply_manual_corrections.py` removes it from the
   sentence's original FORM before `standardize.py` runs and records what it
-  removed in that FORM's `notes` attribute.
+  removed in that FORM's `notes` attribute; the marked word's own original
+  FORM gets `notes="uncertain"` (step 12).
 
   This matters beyond tidiness: `?` is the **glottal letter** in Ferrell's
   orthography, so a `(?)` left in the original standardizes to a glottal stop
