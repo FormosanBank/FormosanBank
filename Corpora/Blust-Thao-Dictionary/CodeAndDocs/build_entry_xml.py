@@ -414,7 +414,7 @@ CORRECTIONS_PATH = ROOT / "CodeAndDocs" / "source-corrections.json"
 def apply_source_corrections(entries: list[dict]) -> None:
     """Correct the parse where it does not say what the page prints.
 
-    Two kinds, both in source-corrections.json and both content-gated (a row
+    All in source-corrections.json and all content-gated (a row
     that no longer matches the parse stops the build):
 
     - headwords the book prints as several words, of which the parse kept the
@@ -425,6 +425,9 @@ def apply_source_corrections(entries: list[dict]) -> None:
       definition into the FORM's notes; a focus Blust names inside the
       definition becomes the word's voice; a definition the parse attached to
       the wrong one of two equal forms;
+    - a name printed as a sub-sense of the entry above it becomes an entry of
+      its own (`Kansuaz`); two numbered entries of one name share one record,
+      whose notes give both uses (`Pita`);
     - English words: compounds the book hyphenates at a line end, which the
       parse ran together (`long-` / `necked` -> `longnecked`), and misspellings
       the book prints (`annow`), corrected on the maintainer's word.
@@ -463,6 +466,44 @@ def apply_source_corrections(entries: list[dict]) -> None:
                 sense["reference_note"] = row["form_note"]
             if row.get("voice"):
                 sense["voice_in_definition"] = row["voice"]
+    for row in table["own_entries"]:
+        hits = [
+            (i, e) for i, e in enumerate(entries)
+            if e["printed_page"] == row["printed_page"] and e["headword"] == row["entry"]
+            and [s.get("form") for s in e["senses"]].count(row["form"]) == 1
+        ]
+        if len(hits) != 1:
+            raise ValueError(f"source-corrections.json: {row['form']!r} under "
+                             f"{row['entry']!r} matches {len(hits)} entries, not 1")
+        position, entry = hits[0]
+        sense = next(s for s in entry["senses"] if s.get("form") == row["form"])
+        if sense is not entry["senses"][-1]:
+            # Moving a sense from the middle would renumber the ids after it.
+            raise ValueError(f"source-corrections.json: {row['form']!r} is not the last sense")
+        entry["senses"].remove(sense)
+        sense["number"] = None
+        sense["subsense"] = None
+        entries.insert(position + 1, {
+            **{k: v for k, v in entry.items() if k != "senses"},
+            "headword": row["form"], "root_marker": None, "homograph": None,
+            "etymology": None, "senses": [sense],
+        })
+    for row in table["names_with_two_uses"]:
+        def numbered(n):
+            hits = [e for e in entries if e["printed_page"] == row["printed_page"]
+                    and e["headword"] == row["headword"] and e.get("homograph") == n
+                    and len(e["senses"]) == 1]
+            if len(hits) != 1:
+                raise ValueError(f"source-corrections.json: {row['headword']!r} "
+                                 f"homograph {n} matches {len(hits)} entries, not 1")
+            return hits[0]
+        kept, other = numbered(row["kept_homograph"]), numbered(row["other_homograph"])
+        # The other entry is still built, and the duplicate step removes it:
+        # its number on the page stays taken, so no later id moves.
+        kept["senses"][0]["definition"] += "; " + other["senses"][0]["definition"]
+        kept["senses"][0]["reference_note"] = (
+            f"Homograph {other['homograph']} of {other['headword']} shares this record"
+        )
     for row in table["english"]:
         pattern = re.compile(r"(?<![A-Za-z])" + re.escape(row["printed"]) + r"(?![A-Za-z])")
         found = 0

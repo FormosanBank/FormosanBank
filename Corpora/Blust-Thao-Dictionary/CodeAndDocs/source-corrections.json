@@ -97,6 +97,13 @@
       "definition": "be counted; be learned; be read; be studied",
       "printed_page": 350,
       "expect": 1
+    },
+    {
+      "form": "shupilh–in",
+      "scraped": ") be counted; be learned; be read; be studied",
+      "definition": "be counted; be learned; be read; be studied",
+      "printed_page": 350,
+      "expect": 1
     }
   ],
   "english_comment": "Whole-word replacements in the English (definitions, example translations, notes). kind 'scrape': the book prints a hyphen at a line end and the parse dropped it with the line break. kind 'book': a misspelling the book itself prints.",
@@ -298,6 +305,23 @@
       "corrected": "Günther",
       "kind": "scrape",
       "expect": 1
+    }
+  ],
+  "own_entries": [
+    {
+      "_comment": "Printed as sub-sense 1a of the herb `kandash`; a personal name, and every other name in the book is a headword of its own (maintainer, 2026-12-10: \"Kansuaz is its own root, as every other name is\").",
+      "printed_page": 448,
+      "entry": "kandash",
+      "form": "Kansuaz"
+    }
+  ],
+  "names_with_two_uses": [
+    {
+      "_comment": "Two numbered entries with the same name. Both have the translation `Pita`, so one record is published; its notes give both uses (maintainer, 2026-12-10: \"Leave it: one Pita\", \"Notes should mention both name uses.\").",
+      "printed_page": 725,
+      "headword": "Pita",
+      "kept_homograph": 2,
+      "other_homograph": 3
     }
   ]
 }

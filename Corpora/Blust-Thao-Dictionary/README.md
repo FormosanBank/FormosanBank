@@ -165,6 +165,10 @@ under:
 
 **Two of Blust's glosses are corrected on the standard tier.** In text 2, Blust glosses *izaháy* as "was-seen" twice (sentences 25 and 26), which seems very unlikely given its structure and how it is glossed elsewhere ("that", "those", "there"). In context it is almost certainly "those", and it is corrected to "those" on the standard gloss tier. One of those "was-seen"s (sentence 26) appears to belong to the preceding word *riqazan*, which Blust glosses "(when)"; that seems unlikely given the word's construction and that it is glossed "seen" elsewhere, so on the standard tier *riqazan* is glossed "was-seen". The original tier keeps Blust's glosses as printed.
 
+**One name is moved out of the entry it is printed under.** On p. 448 the book prints *Kansuaz* "male name (brother of Kilash)" as sub-sense 1a of the herb *kandash*. Every other personal name in the dictionary is a headword of its own, so here *Kansuaz* is its own root, not a form of *kandash*.
+
+**One record stands for two entries *Pita*.** The book has *Pita* 2 "male name (son of Qaitan)" and *Pita* 3 "a dog name (for male or female dogs)" (p. 725). The English for a name is the name, so both would be the same record; one is published, and its notes give both uses.
+
 FormosanBank's standard tier also drops Blust's stress accents. These sometimes distinguish homographs with different meanings. They remain on the original tier.
 
 ## Reproduction and processing
@@ -334,19 +338,21 @@ folder, in this order:
      build holds aside after step 6 and merges in at step 9.
    - Every reading, of one word or several, goes to the entries file, with
      `original_root` on its S and `dictionary="yes"` on the file; its
-     definition is published as printed, parentheses included (POL-024,
-     dictionaries). Where the two listings of a form name different roots,
+     definition is published as printed, parentheses included. Where the two listings of a form name different roots,
      `original_root` holds both, separated by a comma.
    - `source-corrections.json` is applied to the parse first. Each row is
      checked against the parse and stops the build if it no longer matches:
      10 headwords of several words of which the parse kept only the first
-     (*masizaq a bukay*); 5 definitions (three references moved to the FORM's
-     notes, the focus of *fanuz*, the definition of *lhupish-in*); and 33
+     (*masizaq a bukay*); 6 definitions (three references moved to the FORM's
+     notes, the focus of *fanuz*, the definition of *lhupish-in*, a stray
+     bracket before the definition of *shupilh-in*); *Kansuaz*, made an entry
+     of its own; the two entries *Pita*, published as one record whose notes
+     give both uses; and 33
      English words (26 compounds the book hyphenates at a line end, which the
      parse ran together; the name *Günther*; 6 misspellings the book prints).
    - Senses glossed `(don't) ...` are numbered after the other entries of
      their page (they were added later, and no published id was to move).
-   - Voice (POL-066): where the label names exactly one of `AF`, `PF`, `LF`
+   - Voice: where the label names exactly one of `AF`, `PF`, `LF`
      in every reading, the entry's W FORM gets `voice`. A set phrase and an
      example get none.
      Skipped: a bound root's own definition-less header line; senses glossed

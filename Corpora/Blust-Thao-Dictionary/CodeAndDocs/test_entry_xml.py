@@ -535,6 +535,28 @@ class TestDictionaryFormat(unittest.TestCase):
         self.assertEqual(forms["rusaw a puqu"].find("TRANSL").text, "fish bone")
         self.assertIn("= /qut/", self.base(forms["rusaw a puqu"], "original").get("notes"))
 
+    def test_a_name_printed_as_a_subsense_is_its_own_root(self):
+        s = self.by_id["blust-entry-p0448-s002"]
+        self.assertEqual(self.base(s, "original").text, "Kansuaz")
+        self.assertEqual(s.get("original_root"), "Kansuaz")
+        self.assertEqual(s.get("root_id"), s.get("id"))
+        self.assertEqual(s.find("TRANSL").text, "Kansuaz")
+        self.assertEqual(s.find("TRANSL").get("notes"), "male name (brother of Kilash)")
+
+    def test_one_record_for_the_two_entries_pita_gives_both_uses(self):
+        pitas = [s for s in self.entry_s if self.base(s, "original").text == "Pita"]
+        self.assertEqual([s.get("id") for s in pitas], ["blust-entry-p0725-s016"])
+        self.assertEqual(
+            pitas[0].find("TRANSL").get("notes"),
+            "male name (son of Qaitan); a dog name (for male or female dogs)",
+        )
+
+    def test_the_stray_bracket_is_out_of_a_definition(self):
+        self.assertEqual(
+            self.by_id["blust-entry-p0350-s008"].find("TRANSL").text,
+            "be counted; be learned; be read; be studied",
+        )
+
     def test_english_corrections(self):
         text = " ".join(
             (x.text or "") for r in self.trees.values() for x in r.iter("TRANSL")
