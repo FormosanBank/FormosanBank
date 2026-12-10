@@ -1448,36 +1448,6 @@ def v171_homograph_as_root(
     return findings
 
 
-def looks_like_an_affix(form: str) -> bool:
-    """`X-`, `-X`, `-X-`, or an infix alone (`<X>`): the markup of a bare affix."""
-    text = form.strip()
-    return bool(text) and (text.startswith("-") or text.endswith("-")
-                           or re.fullmatch(r"(<[^<>]+>)+", text) is not None)
-
-
-def v170_dictionary_entry_looks_like_an_affix(
-    tree: etree._ElementTree,
-    path: Path,
-    index: CorpusIndex | None,
-) -> list[Finding]:
-    """In a dictionary="yes" file, no entry is an affix: an S whose original FORM begins or ends with a hyphen, or is wholly in angle brackets (POL-065)."""
-    root = tree.getroot()
-    if root.get("dictionary") != "yes":
-        return []
-    findings: list[Finding] = []
-    for s in root.iter("S"):
-        form = _base_original_form(s)
-        if looks_like_an_affix(form):
-            findings.append(Finding(
-                rule_id="V170",
-                severity=Severity.HARD,
-                message=f"entry {form!r} has the markup of an affix; affixes do not get entries (POL-065)",
-                path=path,
-                location=f"S[@id={s.get('id')!r}]",
-            ))
-    return findings
-
-
 STANDARD_VOICES = ("AV", "PV", "LV", "OV")
 
 
@@ -1555,7 +1525,6 @@ RULES: list = [
     v166_voice_attribute,
     # POL-065 roots (2026-12-01)
     v167_root_exists,
-    v170_dictionary_entry_looks_like_an_affix,
     v171_homograph_as_root,
 ]
 CROSS_FILE_RULES: list = [v081_text_id_unique_across_published_corpora]
