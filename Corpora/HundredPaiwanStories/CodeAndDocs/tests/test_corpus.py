@@ -31,6 +31,7 @@ REPORTS_ROOT = Path(os.environ.get("PAIWAN_REPORTS_ROOT", ROOT / "reports")).res
 SOURCE_ROOT = Path(os.environ.get("PAIWAN_SOURCE_ROOT", ROOT)).resolve()
 COPYRIGHT = "CC BY-NC 4.0"
 MARKERS = "-=<>~()"
+LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 
 
 def direct(element: ET.Element, tag: str, kind: str) -> str:
@@ -192,10 +193,27 @@ class CorpusTests(unittest.TestCase):
             omitted_translation = omitted.find("TRANSL")
             self.assertIsNotNone(primary_translation)
             self.assertIsNotNone(omitted_translation)
+            # The variant's English is the full sentence's. Their notes match
+            # too, except a note the full sentence carries on the optional
+            # word, which the variant -- lacking that word -- carries on its
+            # English instead (011S75: "we", possibly "I", on aken).
+            self.assertEqual(primary_translation.text, omitted_translation.text)
             self.assertEqual(
-                (primary_translation.text, primary_translation.attrib),
-                (omitted_translation.text, omitted_translation.attrib),
+                {key: value for key, value in primary_translation.attrib.items() if key != "notes"},
+                {key: value for key, value in omitted_translation.attrib.items() if key != "notes"},
             )
+            primary_notes = (primary_translation.get("notes") or "").split("; ")
+            omitted_notes = (omitted_translation.get("notes") or "").split("; ")
+            word_notes = {
+                part
+                for word in primary.findall("W")
+                for form in word.findall("FORM")
+                for part in (form.get("notes") or "").split("; ")
+            }
+            extra = [part for part in omitted_notes if part not in primary_notes]
+            self.assertEqual([part for part in primary_notes if part not in omitted_notes], [])
+            for part in extra:
+                self.assertIn(part, word_notes, omitted_id)
             for element in omitted.iter():
                 if element.tag in {"S", "W", "M"}:
                     self.assertTrue(element.get("id", "").startswith(omitted_id))
@@ -473,10 +491,59 @@ class CorpusTests(unittest.TestCase):
             sentence = next(
                 value for key, value in self.sentences.items() if key[1] == row["sentence"]
             )
-            notes = sentence.find("FORM[@kindOf='original']").get("notes") or ""
+            english = [
+                element
+                for element in sentence.findall("TRANSL")
+                if element.get(LANG) == "eng" and element.get("ver") is None
+            ]
+            self.assertEqual(len(english), 1, row["sentence"])
             # A quoted English phrase can itself contain "; " (027S1), so the
             # note is looked for as a substring rather than as a split piece.
-            self.assertIn(row["note"], notes, row["sentence"])
+            self.assertIn(row["note"], english[0].get("notes") or "", row["sentence"])
+            # Notes about the English sit on the English, not on the Paiwan line.
+            self.assertNotIn(
+                row["note"],
+                sentence.find("FORM[@kindOf='original']").get("notes") or "",
+                row["sentence"],
+            )
+
+    def test_translation_brackets(self) -> None:
+        """Each reviewed bracket left the English as an alternative TRANSL or a note."""
+        with (ROOT / "data" / "translation_brackets.tsv").open(encoding="utf-8", newline="") as handle:
+            rows = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\"))
+        self.assertEqual(len(rows), 38)
+        self.assertEqual(
+            {action: sum(row["action"] == action for row in rows) for action in ("alt", "note", "strip")},
+            {"alt": 12, "note": 25, "strip": 1},
+        )
+        sentences = {key[1]: value for key, value in self.sentences.items()}
+        words = {word.get("id"): word for root in self.roots.values() for word in root.iter("W")}
+        for row in rows:
+            sentence = sentences[row["sentence"]]
+            english = [element for element in sentence.findall("TRANSL") if element.get(LANG) == "eng"]
+            main = [element for element in english if element.get("ver") is None]
+            alternatives = [element for element in english if element.get("ver") == "alt"]
+            self.assertEqual(len(main), 1, row["sentence"])
+            self.assertEqual(main[0].text, row["english_after"], row["sentence"])
+            self.assertNotIn(row["bracket"], main[0].text, row["sentence"])
+            if row["action"] == "alt":
+                self.assertEqual([element.text for element in alternatives], [row["alternative"]])
+            else:
+                self.assertEqual(alternatives, [], row["sentence"])
+            if row["action"] == "note":
+                if row["word"]:
+                    for word_id in row["word"].split(","):
+                        form = words[word_id].find("FORM[@kindOf='original']")
+                        self.assertIn(row["note"], form.get("notes") or "", word_id)
+                else:
+                    self.assertIn(row["note"], main[0].get("notes") or "", row["sentence"])
+        # No other sentence gained an alternative translation.
+        with_alternative = {
+            key[1]
+            for key, sentence in self.sentences.items()
+            if any(element.get("ver") == "alt" for element in sentence.findall("TRANSL"))
+        }
+        self.assertEqual(with_alternative, {row["sentence"] for row in rows if row["action"] == "alt"})
 
     def test_paiwan_line_uncertainty_notes(self) -> None:
         """The 11 words the book prints with (?) on its Paiwan line are noted uncertain."""

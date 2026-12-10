@@ -323,7 +323,8 @@ The reviewed decisions, source files, source checksums, authority pins, generato
     `(?I)`) on the Paiwan `FORM`s, from `data/translation_uncertainty.tsv`
     (90 rows). A bare `(?)` (76 rows) gives the note `uncertain`: on the word
     whose gloss matches the queried English word, where exactly one does;
-    otherwise on the sentence, quoting the English that was queried, such as
+    otherwise on the English `TRANSL` (after the book's own translation
+    notes), quoting the English that was queried, such as
     `uncertain: “they hit one another (?)”`, or reading `uncertain: the whole
     sentence`. A query with words in it, `(?X)` or `(X?)` (14 rows), offers X
     as an alternative rendering; each was reviewed one by one, and its note
@@ -332,22 +333,40 @@ The reviewed decisions, source files, source checksums, authority pins, generato
     translator's abbreviation for Ogawa & Asai, 1935) `The author indicated
     uncertainty about Ogawa & Asai's translation of “ancestor”`. It sits on the
     Paiwan word the English renders (on both words in 065S3, which names the
-    tree twice), or on the sentence where no single word does (011S75-omit,
-    031S14, 050S49). The 11 words the book prints
+    tree twice), or on the English `TRANSL` where no single word does
+    (011S75-omit, 031S14, 050S49). The 11 words the book prints
     with `(?)` on its Paiwan line (see "11 record a source reading marked
     uncertain" below) also get `notes="uncertain"` on their original `FORM`,
-    from `data/source_uncertain_words.tsv`. The translation is not changed.
+    from `data/source_uncertain_words.tsv`. The translation text is not
+    changed by this step.
     Each row must still match its sentence or word or the build stops; it must
     print `rows=90`, `word_notes=28`, `sentence_notes=63`,
     `source_word_notes=11` and `files_changed=42`.
-13. **`scripts/apply_unclear_glosses.py --corpora-path XML`** writes the
+13. **`scripts/apply_translation_brackets.py --corpora-path XML`** takes the
+    reviewed brackets out of the English translations, from
+    `data/translation_brackets.tsv` (38 rows, each reviewed one by one). A
+    bracket that gives another reading of the sentence becomes a second
+    English `TRANSL` with `ver="alt"` (12), e.g. 034S30 `So that was the end.`
+    with the alternative `So he was victorious.`; one that swaps a word, gives
+    a literal reading, remarks on the translation or marks English taken from
+    Ogawa & Asai (`(OA)`) becomes a note (25): on the Paiwan word it is about
+    (7), else on the English `TRANSL` (18), e.g. 074S4 `ball (or wheel)` gives
+    `The author gave an alternative translation of “ball”: “wheel”` on
+    `tjukutjuku`; 001S27's `(loincloth?)` leaves the English, its note having
+    been written in step 12. Brackets that supply words the Paiwan leaves
+    unsaid (`(on the platform)`, `(said the crab)`) stay in the English. Each
+    row must still match its sentence, and the English after the removal must
+    equal the row's `english_after`, or the build stops; it must print
+    `brackets_removed=38`, `alternative_translations=12`, `word_notes=7`,
+    `translation_notes=18` and `files_changed=29`.
+14. **`scripts/apply_unclear_glosses.py --corpora-path XML`** writes the
     source's `?` glosses as `<UNCLEAR/>`. The build stops unless it prints
     `unclear_w_glosses=18`, `unclear_m_glosses=338`,
     `placeholder_w_glosses=315`, `placeholder_m_glosses=0`,
     `uncertain_w_glosses=2`, `uncertain_m_glosses=2` and
     `omitted_sentence_translations=0`. See "The source's `?` gloss is
     published as `<UNCLEAR/>`" below.
-14. **Validators.** A folder of links to every other corpus in the checkout is
+15. **Validators.** A folder of links to every other corpus in the checkout is
     made so `validate_xml.py` can check that no `TEXT` id collides with
     another corpus. Then, each writing a CSV under `reports/qc/` in the build
     tree (not committed): `QC/validation/validate_xml.py by_path --path XML
@@ -355,14 +374,14 @@ The reviewed decisions, source files, source checksums, authority pins, generato
     `validate_glosses.py by_path`, and `audit_gloss_scrape.py --xml XML
     --no-source`. Line endings in the report CSV/TSV files are then
     normalized to LF.
-15. **QC gate**, `scripts/review_qc_findings.py`, reads the four CSVs, the XML
+16. **QC gate**, `scripts/review_qc_findings.py`, reads the four CSVs, the XML
     and `standard_surface_decisions.tsv`, and writes
     `reports/qc/soft_findings_review.json` and `reports/qc/qc-summary.md`.
     See "What the QC gate fails on" below.
-16. **Corpus tests.** `python -m unittest discover -s CodeAndDocs/tests`
+17. **Corpus tests.** `python -m unittest discover -s CodeAndDocs/tests`
     (`test_corpus.py`, `test_qc_review.py`, `test_unclear_glosses.py`) against
     the build tree.
-17. **Compare or install.** `--check` compares as described under "How to
+18. **Compare or install.** `--check` compares as described under "How to
     reproduce". `--write` copies the XML into `XML/Paiwan/` (POL-059: the
     build writes a flat `XML/`; the published files live in a
     language-named folder), and the rebuild reports and the five QC logs into

@@ -8,7 +8,7 @@ mark: ``(?)`` after the word, or the doubt inside the brackets
 
 * a bare ``(?)`` gives ``uncertain``; where the queried English word matches
   the gloss of exactly one word of the sentence, the note goes on that word's
-  original FORM, otherwise on the sentence's original FORM, quoting the English
+  original FORM, otherwise on the English TRANSL, quoting the English
   that was queried (``uncertain: “they hit one another (?)”``), or reading
   ``uncertain: the whole sentence`` when the mark follows a complete sentence;
 * a query with words in it, ``(?X)`` or ``(X?)``, offers X as an alternative
@@ -16,15 +16,17 @@ mark: ``(?)`` after the word, or the doubt inside the brackets
   what was queried (``The author indicated uncertainty about the translation
   of “apron”; possibly “loincloth”``; for ``(? OA)``, ``… about Ogawa & Asai's
   translation of “ancestor”``) and sits on the Paiwan word(s) the English
-  renders, or on the sentence where no word does.
+  renders, or on the English TRANSL where no word does.
 
 The book also prints ``(?)`` after 11 words of the Paiwan line itself
 (``paqeteleng(?)``). apply_manual_corrections.py removes that mark from the
 sentence and notes it there; ``data/source_uncertain_words.tsv`` names the word
 each one follows, and that word's original FORM gets ``notes="uncertain"``.
 
-A note is added to any notes the FORM already has, separated by ``; ``. The
-translation itself is not changed. The build stops if a row no longer matches
+A note is added to any notes the element already has (on the English TRANSL,
+the book's own translation notes come first), separated by ``; ``. The
+translation text itself is not changed here; apply_translation_brackets.py,
+which runs next, removes the reviewed brackets. The build stops if a row no longer matches
 its sentence: the bracketed query must be the sentence's ``query_number``-th
 and read exactly as listed, and the word must exist with the listed form.
 """
@@ -118,7 +120,15 @@ def apply(
                         forms.append(form)
                     totals["word_notes"] += len(forms)
                 else:
-                    forms = [sentence.find("FORM[@kindOf='original']")]
+                    # A note about the English with no single Paiwan word goes
+                    # on the English TRANSL, after the book's own notes.
+                    forms = [
+                        element
+                        for element in sentence.findall("TRANSL")
+                        if element.get(XML_LANG) == "eng" and element.get("ver") is None
+                    ][:1]
+                    if not forms:
+                        raise SystemExit(f"apply_uncertainty_notes: {sentence_id}: no English TRANSL")
                     totals["sentence_notes"] += 1
                 for form in forms:
                     add_note(form, row["note"])

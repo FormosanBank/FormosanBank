@@ -206,8 +206,8 @@ if [[ "$SECOND_NORMALIZE" != "$EXPECTED_SECOND_NORMALIZE" ]]; then
 fi
 
 # The translator's bracketed "(?)" marks an uncertain rendering. Each one is
-# recorded on the Paiwan word it queries, or on the sentence where no single
-# word can be identified (data/translation_uncertainty.tsv). The 11 words the
+# recorded on the Paiwan word it queries, or on the English TRANSL where no
+# single word can be identified (data/translation_uncertainty.tsv). The 11 words the
 # book marks "(?)" on its Paiwan line get notes="uncertain" too
 # (data/source_uncertain_words.tsv).
 UNCERTAIN=$(
@@ -218,6 +218,22 @@ echo "$UNCERTAIN"
 EXPECTED_UNCERTAIN=$'rows=90\nword_notes=28\nsentence_notes=63\nsource_word_notes=11\nfiles_changed=42'
 if [[ "$UNCERTAIN" != "$EXPECTED_UNCERTAIN" ]]; then
     echo "unexpected uncertainty-note result" >&2
+    exit 1
+fi
+
+# Brackets in the English that are not translation -- second renderings,
+# literal readings, translator's remarks, "(OA)" marks -- leave the English:
+# each becomes an alternative TRANSL (ver="alt") or a note, as reviewed one by
+# one (data/translation_brackets.tsv). Runs after apply_uncertainty_notes.py,
+# which reads the brackets it witnesses.
+BRACKETS=$(
+    "$PYTHON_BIN" "$CODE_ROOT/scripts/apply_translation_brackets.py" \
+        --corpora-path "$BUILD_ROOT/XML"
+)
+echo "$BRACKETS"
+EXPECTED_BRACKETS=$'brackets_removed=38\nalternative_translations=12\nword_notes=7\ntranslation_notes=18\nfiles_changed=29'
+if [[ "$BRACKETS" != "$EXPECTED_BRACKETS" ]]; then
+    echo "unexpected translation-bracket result" >&2
     exit 1
 fi
 
