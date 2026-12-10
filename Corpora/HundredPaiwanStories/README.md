@@ -322,7 +322,10 @@ The reviewed decisions, source files, source checksums, authority pins, generato
     translator's bracketed uncertainty markers (`(?)`, `(loincloth?)`,
     `(?I)`) on the Paiwan `FORM`s, from `data/translation_uncertainty.tsv`
     (90 rows). A bare `(?)` gives the note `uncertain`; a query with words in
-    it, `(?X)` or `(X?)`, gives `X?` (`loincloth?`, `I?`; 14 rows). Where the
+    it, `(?X)` or `(X?)`, gives `X?` (`loincloth?`, `I?`; 12 rows), except
+    `(? OA)`, where OA is the translator's abbreviation for Ogawa & Asai
+    (1935): that gives `The author indicated uncertainty about Ogawa & Asai's
+    translation of “wire braclets”` (2 rows). Where the
     queried English word matches the gloss of exactly one word of the
     sentence, the note goes on that word's original `FORM` (20); otherwise on
     the sentence's original `FORM` (70), where a bare `(?)` note quotes the

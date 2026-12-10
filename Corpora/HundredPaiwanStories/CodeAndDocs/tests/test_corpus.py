@@ -460,6 +460,14 @@ class CorpusTests(unittest.TestCase):
             # (X?), gives "X?".
             if row["query"] == "(?)":
                 self.assertTrue(row["note"].startswith("uncertain"), row["sentence"])
+            elif row["query"] == "(? OA)":
+                # OA is the translator's abbreviation for Ogawa & Asai (1935).
+                self.assertTrue(
+                    row["note"].startswith(
+                        "The author indicated uncertainty about Ogawa & Asai's translation of “"
+                    ),
+                    row["sentence"],
+                )
             else:
                 self.assertEqual(row["note"], row["query"][1:-1].replace("?", "").strip() + "?")
         self.assertEqual(sum(row["query"] != "(?)" for row in rows), 14)
