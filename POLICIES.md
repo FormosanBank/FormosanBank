@@ -647,8 +647,10 @@ the same steps as the entry's standard FORM. The rules, all for
   whether the root is within one letter (inserted, deleted or replaced) of a
   substring of the form.
 - V169 (SOFT): an entry with several roots.
-- V170 (HARD): an entry that has the markup of an affix: an original FORM that
-  begins or ends with a hyphen, or is wholly in angle brackets.
+- V170 (SOFT): an entry that has the markup of a bound form: an original FORM
+  that begins or ends with a hyphen, or is wholly in angle brackets. An affix
+  gets no entry and a bound root does; the markup cannot tell them apart, so
+  each one is listed for a person to read.
 - V171 (HARD): a homograph as root: an id in `root_id` that names a different
   `S` with the same original FORM as the entry.
 

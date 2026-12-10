@@ -4,7 +4,7 @@ V165: root attributes only in dictionary="yes" files; standard_root and root_id 
 V167 (HARD): every root has an S of its own, found through root_id, in the same corpus.
 V168 (SOFT): the root is not inside the form (notation removed).
 V169 (SOFT): an entry with several roots.
-V170 (HARD): an entry that has the markup of an affix.
+V170 (SOFT): an entry that has the markup of a bound form (affix or bound root).
 V171 (HARD): a homograph (another entry with the same form) as root.
 
 Subprocess-invoked through validate_xml.py, the suite-wide convention.
@@ -174,6 +174,20 @@ def test_V170_fires_on_affix_markup(tmp_path):
     flagged = " ".join(found["V170"])
     assert len(found["V170"]) == 3
     assert "'c1'" in flagged and "'c2'" in flagged and "'c3'" in flagged
+
+
+def test_V170_is_soft(tmp_path):
+    """A bound root is an entry and has the same markup as an affix, so V170 never fails a run."""
+    xml_dir = tmp_path / "XML"
+    xml_dir.mkdir(parents=True, exist_ok=True)
+    (xml_dir / "d.xml").write_text(
+        _HEAD.format(tid="d", dialect="Central", attr='dictionary="yes"') + _entry("c1", "-ngida") + "</TEXT>",
+        encoding="utf-8")
+    csv_path = tmp_path / "findings.csv"
+    run_qc_script(SCRIPT, ["by_path", "--path", str(xml_dir), "--csv", str(csv_path), "--no-exit-on-hard"])
+    with open(csv_path, newline="", encoding="utf-8") as handle:
+        rows = [row for row in csv.DictReader(handle) if row["rule_id"] == "V170"]
+    assert [row["severity"] for row in rows] == ["SOFT"]
 
 
 def test_root_rules_do_not_run_outside_dictionary_files(tmp_path):
