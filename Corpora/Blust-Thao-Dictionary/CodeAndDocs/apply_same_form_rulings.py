@@ -168,10 +168,18 @@ def main() -> int:
     applied = collections.Counter()
     refused = []
     already = 0
+    settled = []
     carried = []
     changed: set = set()
     for ruling in payload["rulings"]:
         members = groups.get(ruling["form"], [])
+        # Which of two duplicate listings survives can change the order of a
+        # group. The glosses identify the members, so a group that holds the
+        # ruled glosses in another order is put in the ruled order.
+        by_gloss = {json.dumps(_gloss(s), ensure_ascii=False): (_p, s) for _p, s in members}
+        wanted = [json.dumps(g, ensure_ascii=False) for g in ruling["glosses"]]
+        if len(by_gloss) == len(members) and sorted(by_gloss) == sorted(wanted):
+            members = [by_gloss[g] for g in wanted]
         ids = [s.get("id") for _p, s in members]
         glosses = [_gloss(s) for _p, s in members]
         if (glosses != ruling["glosses"]
@@ -189,6 +197,7 @@ def main() -> int:
                 # step on a built tree is a normal thing to do and is not a
                 # problem, so it is counted, not shouted about.
                 already += 1
+                settled.append(ruling["form"])
             else:
                 refused.append((ruling["form"], glosses, ruling["glosses"]))
             continue
@@ -213,7 +222,7 @@ def main() -> int:
     total = sum(applied.values())
     print(f"apply_same_form_rulings: {total} of {len(payload['rulings'])} applied "
           f"{dict(applied)}"
-          + (f"; {already} already settled" if already else "")
+          + (f"; {already} already settled: {', '.join(settled)}" if already else "")
           + (f"; {len(carried)} carried over to definitions that now keep "
              f"their parentheses: {', '.join(carried)}" if carried else ""))
     if refused:

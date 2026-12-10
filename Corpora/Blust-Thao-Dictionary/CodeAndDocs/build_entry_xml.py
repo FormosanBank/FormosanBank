@@ -408,6 +408,82 @@ DATA_PATH = ROOT / "CodeAndDocs" / "entry-records.json"
 DEFAULT_OUTPUT = ROOT / "XML" / "Thao"
 
 
+CORRECTIONS_PATH = ROOT / "CodeAndDocs" / "source-corrections.json"
+
+
+def apply_source_corrections(entries: list[dict]) -> None:
+    """Correct the parse where it does not say what the page prints.
+
+    Two kinds, both in source-corrections.json and both content-gated (a row
+    that no longer matches the parse stops the build):
+
+    - headwords the book prints as several words, of which the parse kept the
+      first as the headword and put the rest at the start of the definition
+      (`masizaq a bukay` "sunflower ..." parsed as `masizaq` "a bukay
+      sunflower ...");
+    - definitions: a reference to another Thao word moves out of the
+      definition into the FORM's notes; a focus Blust names inside the
+      definition becomes the word's voice; a definition the parse attached to
+      the wrong one of two equal forms;
+    - English words: compounds the book hyphenates at a line end, which the
+      parse ran together (`long-` / `necked` -> `longnecked`), and misspellings
+      the book prints (`annow`), corrected on the maintainer's word.
+    """
+    table = json.loads(CORRECTIONS_PATH.read_text(encoding="utf-8"))
+    for row in table["headwords"]:
+        hits = [
+            e for e in entries
+            if e["printed_page"] == row["printed_page"] and e["headword"] == row["scraped"]
+            and (e["senses"][0].get("definition") or "").startswith(row["leaked"] + " ")
+        ]
+        if len(hits) != 1:
+            raise ValueError(f"source-corrections.json: headword {row['scraped']!r} "
+                             f"p. {row['printed_page']} matches {len(hits)} entries, not 1")
+        entry = hits[0]
+        first = entry["senses"][0]
+        if (first.get("form") or entry["headword"]) != row["scraped"]:
+            raise ValueError(f"source-corrections.json: {row['scraped']!r} first sense has another form")
+        entry["headword"] = row["printed"]
+        first["form"] = row["printed"]
+        first["definition"] = first["definition"][len(row["leaked"]) + 1:]
+    for row in table["definitions"]:
+        hits = [
+            sense for e in entries for sense in e["senses"]
+            if (sense.get("form") or e["headword"]) == row["form"]
+            and (sense.get("definition") or "").strip() == row["scraped"]
+            and ("printed_page" not in row
+                 or (sense.get("printed_page") or e["printed_page"]) == row["printed_page"])
+        ]
+        if len(hits) != row["expect"]:
+            raise ValueError(f"source-corrections.json: definition of {row['form']!r} "
+                             f"matches {len(hits)} senses, not {row['expect']}")
+        for sense in hits:
+            sense["definition"] = row["definition"]
+            if row.get("form_note"):
+                sense["reference_note"] = row["form_note"]
+            if row.get("voice"):
+                sense["voice_in_definition"] = row["voice"]
+    for row in table["english"]:
+        pattern = re.compile(r"(?<![A-Za-z])" + re.escape(row["printed"]) + r"(?![A-Za-z])")
+        found = 0
+
+        def fix(text):
+            nonlocal found
+            if not isinstance(text, str) or not pattern.search(text):
+                return text
+            found += 1
+            return pattern.sub(row["corrected"], text)
+
+        for e in entries:
+            for sense in e["senses"]:
+                sense["definition"] = fix(sense.get("definition"))
+                for example in sense.get("examples") or []:
+                    example["english"] = fix(example.get("english"))
+        if found != row["expect"]:
+            raise ValueError(f"source-corrections.json: {row['printed']!r} found in "
+                             f"{found} English texts, not {row['expect']}")
+
+
 def sense_form(sense: dict, headword: str) -> str:
     """The Thao side of a sense, or "" when there is nothing publishable.
 
@@ -433,6 +509,11 @@ def form_notes(entry: dict, sense: dict, first: bool) -> str | None:
         parts.append(
             "Sense number inferred from position; the page prints none"
         )
+    if sense.get("reference_note"):
+        # A reference to another Thao word is not a translation (maintainer,
+        # 2026-12-01: "Pointer goes into notes. No translation."; 2026-12-10,
+        # for the three in this book: move them).
+        parts.append(sense["reference_note"])
     return " | ".join(parts) or None
 
 
@@ -670,25 +751,16 @@ def dictionary_translations(gloss: str) -> list[str]:
     return parts
 
 
-PHRASES_ID = "blust_2003_thao_entry_phrases"
-ENTRY_STATS = {"dictionary": 0, "phrases": 0, "definitions keeping a parenthesis that used to be a note": 0}
-
-
-def phrases_root() -> ET.Element:
-    start, end = DICTIONARY_PARTS[0][0], DICTIONARY_PARTS[-1][1]
-    return text_root(
-        PHRASES_ID,
-        f"Blust 2003 Thao-English dictionary, entries of more than one word "
-        f"(phrases Blust lists as entries, with their definitions), printed pp. "
-        f"{start}-{end} (PDF pp. {start + 10}-{end + 10}); {CATALOG_URL}; "
-        f"{PDF_URL}; Basecamp card {BASECAMP_CARD}",
-    )
+ENTRY_STATS = {"dictionary": 0, "phrases": 0, "restored": 0,
+               "definitions keeping a parenthesis that used to be a note": 0,
+               "entries with several roots (before duplicates are removed)": 0}
 
 
 ROOT_RECORDS_ID = "blust_2003_thao_root_records"
 #: Bookkeeping for assign_root_ids.py, rebuilt by every build_all():
-#: S id -> position (in entry-records.json) of the entry that is its root.
-ROOT_ENTRY: dict[str, int] = {}
+#: S id -> positions (in entry-records.json) of the entries that are its roots
+#: (one, except where the book files a form under two roots).
+ROOT_ENTRY: dict[str, list[int]] = {}
 #: position of a root's entry -> ids of the S that are that root's own line.
 OWN_LINES: dict[int, list[str]] = {}
 #: position of a root's entry -> id of the record made for it because the
@@ -696,7 +768,9 @@ OWN_LINES: dict[int, list[str]] = {}
 MADE_RECORDS: dict[int, str] = {}
 
 
-def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[str, ET.ElementTree]:
+def build_entries_part(start, end, entries, counter, roots, restored_after=None) -> tuple[str, ET.ElementTree]:
+    """The word list. `restored_after` is None on the counting pass (see
+    build_all) and otherwise {page: number of the page's last entry}."""
     text_id = f"blust_2003_thao_entries_{start:04d}_{end:04d}"
     root = text_root(
         text_id,
@@ -706,12 +780,15 @@ def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[st
     )
     # POL-065: a word list. Its S are entries, each naming its root.
     root.set("dictionary", "yes")
+    restored: dict[int, int] = {}
+    root_of: dict[str, tuple[str, int]] = {}
     for entry in entries:
         for index, sense in enumerate(entry["senses"]):
             # A bound root is not a word, so its own gloss is not a dictionary
             # entry - only the forms derived from it are (maintainer,
             # 2026-09-11). The root's line is the unnumbered first sense of a
-            # format B entry.
+            # format B entry. (The root still gets a record of its own, with
+            # no translation: build_root_records.)
             #
             # But a header that DEFINES something is not a bound root, whatever
             # the bars around it say: `|Rariku| first district clockwise from
@@ -725,32 +802,24 @@ def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[st
             # `GLOSS?` is Blust saying he could not settle the meaning, so there
             # is nothing to publish: 4 entries.
             if entry.get("root_marker") and index == 0 and sense["number"] is None:
-                if not (sense.get("definition") or "").strip():
+                if not (sense.get("definition") or "").strip() and not sense.get("reference_note"):
                     continue
             if (sense.get("definition") or "").strip() == "GLOSS?":
                 continue
             form_text = sense_form(sense, entry["headword"])
             if _is_published_bound_root(entry, form_text):
                 # "But also entries where the S FORM is a root printed in bars"
-                # (maintainer, 2026-09-11). A bound root is not a word, so it
-                # is not a dictionary entry; only what is derived from it is.
-                # 34 senses.
-                #
-                # This does NOT disturb the earlier ruling above. That one
-                # protects a bar-marked header which is the entry's ONLY
-                # sense - `|Rariku|`, `|Lhqapamumu|`, `|Lhqatafatu|` and six
-                # others, "simply mis-characterized as bound forms". Those
-                # have nothing derived from them, so nothing here reaches
-                # them; a root only goes when the entry proves it is a root by
-                # carrying the forms built on it.
+                # (maintainer, 2026-09-11). 34 senses. This does not disturb
+                # the ruling above: that one protects a bar-marked header which
+                # is the entry's ONLY sense.
                 continue
-            if _negative_imperative_only(sense):
-                # "Definitely remove all the glosses that open with
-                # \"(don't)\"" (maintainer, 2026-09-11). The optional
-                # `(don't)` is Blust telling the reader a bound form takes
-                # either polarity, not a translation of anything. 395 senses,
-                # every one of them the sense's only gloss, so no translation
-                # is orphaned.
+            # A sense glossed "(don't) ..." is published with the gloss as
+            # printed (maintainer, 2026-12-10: "Publish them, with the gloss
+            # as printed"; a word list's definitions keep their parentheses).
+            # They were left out until then, so they are numbered after the
+            # page's other entries: no published id moves.
+            is_restored = _negative_imperative_only(sense)
+            if is_restored and restored_after is None:
                 continue
             if not form_text:
                 continue
@@ -765,41 +834,41 @@ def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[st
             every = readings(form_text, definition)
             root_headword, root_homograph, root_position = roots.root_entry_of(entry, sense)
             filed_under = root_text(root_headword)
-            voice = label_voice(sense.get("label"))
+            voice = label_voice(sense.get("label")) or sense.get("voice_in_definition")
             if voice is None and label_mentions_focus(sense.get("label")):
                 VOICE_UNCLEAR.append((page, form_text, sense["label"]))
             for number, (reading, gloss, alternate) in enumerate(every, start=1):
-                counter[page] = counter.get(page, 0) + 1
+                if is_restored:
+                    restored[page] = restored.get(page, 0) + 1
+                    serial = restored_after.get(page, 0) + restored[page]
+                else:
+                    counter[page] = counter.get(page, 0) + 1
+                    serial = counter[page]
                 where = locator(entry, sense, page)
                 if len(every) > 1:
                     where += f"; reading {number} of {len(every)} of {form_text!r}"
                 form_value = normalize_blust_quotes(reading, set())
-                # An entry of more than one word is a phrase, and goes with the
-                # phrases, not with the word list (maintainer, 2026-11-30, on
-                # the multi-word entries of Ferrell's Paiwan dictionary: "Move
-                # to a sentences file"). The root attributes belong to
-                # dictionary="yes" files only (V165), so a phrase names its
-                # root in its source note instead.
+                # An entry of more than one word is an entry like any other
+                # (maintainer, 2026-12-10: "set phrases are allowed as
+                # headwords in dictionaries").
                 is_phrase = len(form_value.split()) > 1
-                attributes_s = {"id": f"blust-entry-p{page:04d}-s{counter[page]:03d}"}
-                if is_phrase:
-                    where += f"; root {filed_under!r}"
-                    if root_homograph is not None:
-                        where += f" (homograph {root_homograph})"
-                attributes_s["source"] = where
-                if not is_phrase:
-                    attributes_s["original_root"] = filed_under
-                sentence = ET.SubElement(phrases if is_phrase else root, "S", attributes_s)
+                attributes_s = {
+                    "id": f"blust-entry-p{page:04d}-s{serial:03d}",
+                    "source": where,
+                    "original_root": filed_under,
+                }
+                sentence = ET.SubElement(root, "S", attributes_s)
                 ENTRY_STATS["phrases" if is_phrase else "dictionary"] += 1
-                if not is_phrase:
-                    if root_position is None:
-                        raise ValueError(
-                            f"{attributes_s['id']}: the cross-reference names a "
-                            f"root with no entry in the parse: {root_headword!r}")
-                    ROOT_ENTRY[attributes_s["id"]] = root_position
-                    if (not sense.get("cross_references")
-                            and root_text(form_value) == filed_under):
-                        OWN_LINES.setdefault(root_position, []).append(attributes_s["id"])
+                ENTRY_STATS["restored"] += is_restored
+                if root_position is None:
+                    raise ValueError(
+                        f"{attributes_s['id']}: the cross-reference names a "
+                        f"root with no entry in the parse: {root_headword!r}")
+                ROOT_ENTRY[attributes_s["id"]] = [root_position]
+                root_of[attributes_s["id"]] = (filed_under, root_position)
+                if (not sense.get("cross_references")
+                        and root_text(form_value) == filed_under):
+                    OWN_LINES.setdefault(root_position, []).append(attributes_s["id"])
                 attributes = {"kindOf": "original"}
                 notes = form_notes(entry, sense, index == 0)
                 if notes:
@@ -811,18 +880,7 @@ def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[st
                         sentence, "FORM", {"kindOf": "original", "ver": "alt"}
                     )
                     variant.text = normalize_blust_quotes(alternate, set())
-                if gloss and is_phrase:
-                    for position, (value, lifted) in enumerate(
-                        translation_tiers(gloss, reading)
-                    ):
-                        combined = [n for n in ([lifted] if lifted else []) + extra]
-                        add_translation(
-                            sentence,
-                            value,
-                            alternate=position > 0,
-                            notes=" | ".join(combined) or None,
-                        )
-                elif gloss:
+                if gloss:
                     if any(lifted for _value, lifted in translation_tiers(gloss, reading)):
                         ENTRY_STATS["definitions keeping a parenthesis that used to be a note"] += 1
                     for position, value in enumerate(dictionary_translations(gloss)):
@@ -837,6 +895,31 @@ def build_entries_part(start, end, entries, counter, roots, phrases) -> tuple[st
                     VOICE_STATS["phrase entries with a focus label (no voice: the label is on a phrase)"] += 1
                 elif voice and set_voice_on_the_word(sentence, voice):
                     VOICE_STATS["entries with voice"] += 1
+    # Blust lists a derived form twice, under its root and at its own place in
+    # the alphabet, and the duplicate removal keeps one of the two. Where the
+    # two listings name DIFFERENT roots (`kan qca-k` under kan 2 and under
+    # qca 2), the entry has both: "Where the dictionary provides multiple roots
+    # for the same word, these will be listed separated by commas"
+    # (maintainer, 2026-12-01).
+    groups: dict[tuple, list[ET.Element]] = {}
+    for sentence in root.findall("S"):
+        # A root's own line is never one of the two listings of a derived
+        # form: two numbered homograph names (`Pita` 2, `Pita` 3) are two words.
+        if any(sentence.get("id") in own for own in OWN_LINES.values()):
+            continue
+        key = (sentence.find("FORM").text,
+               tuple((t.text, t.get("notes")) for t in sentence.findall("TRANSL")))
+        groups.setdefault(key, []).append(sentence)
+    for members in groups.values():
+        seen: list[tuple[str, int]] = []
+        for sentence in members:
+            if root_of[sentence.get("id")] not in seen:
+                seen.append(root_of[sentence.get("id")])
+        if len(seen) > 1:
+            for sentence in members:
+                sentence.set("original_root", ",".join(spelling for spelling, _ in seen))
+                ROOT_ENTRY[sentence.get("id")] = [position for _, position in seen]
+                ENTRY_STATS["entries with several roots (before duplicates are removed)"] += 1
     ET.indent(root, space="    ")
     return f"{text_id}.xml", ET.ElementTree(root)
 
@@ -948,6 +1031,7 @@ def build_examples_part(start, end, entries, counter) -> tuple[str, ET.ElementTr
 
 def build_all() -> list[tuple[str, ET.ElementTree]]:
     entries = json.loads(DATA_PATH.read_text(encoding="utf-8"))["entries"]
+    apply_source_corrections(entries)
     out = []
     assigned = 0
     # One counter per family for the whole build: a sense or example numbers
@@ -955,7 +1039,6 @@ def build_all() -> list[tuple[str, ET.ElementTree]]:
     # its entry opens on.
     sense_counter, example_counter = {}, {}
     roots = RootIndex(entries)
-    phrases = phrases_root()
     ROOT_ENTRY.clear()
     OWN_LINES.clear()
     MADE_RECORDS.clear()
@@ -970,14 +1053,25 @@ def build_all() -> list[tuple[str, ET.ElementTree]]:
     start, end = DICTIONARY_PARTS[0][0], DICTIONARY_PARTS[-1][1]
     part = [e for e in entries if start <= e["printed_page"] <= end]
     assigned += len(part)
-    out.append(build_entries_part(start, end, part, sense_counter, roots, phrases))
+    # Counting pass: number the entries as they were numbered before the
+    # "(don't)" senses were restored, to learn each page's last number. The
+    # restored senses then take the numbers after it.
+    last_number: dict[int, int] = {}
+    build_entries_part(start, end, part, last_number, roots)
+    for stats in (ROOT_ENTRY, OWN_LINES):
+        stats.clear()
+    VOICE_UNCLEAR.clear()
+    for key in VOICE_STATS:
+        VOICE_STATS[key] = 0
+    for key in ENTRY_STATS:
+        ENTRY_STATS[key] = 0
+    roots = RootIndex(entries)
+    out.append(build_entries_part(start, end, part, sense_counter, roots, last_number))
     out.append(build_examples_part(start, end, part, example_counter))
     if assigned != len(entries):
         raise ValueError(
             f"{len(entries) - assigned} entries fall outside the published page ranges"
         )
-    ET.indent(phrases, space="    ")
-    out.append((f"{PHRASES_ID}.xml", ET.ElementTree(phrases)))
     out.append((f"{ROOT_RECORDS_ID}.xml", ET.ElementTree(build_root_records(entries))))
     LAST_ROOTS["index"] = roots
     return out
@@ -1007,7 +1101,7 @@ def build_root_records(entries) -> ET.Element:
     )
     root.set("dictionary", "yes")
     counter: dict[int, int] = {}
-    for position in sorted(set(ROOT_ENTRY.values())):
+    for position in sorted({p for positions in ROOT_ENTRY.values() for p in positions}):
         if OWN_LINES.get(position):
             continue
         entry = entries[position]
@@ -1105,11 +1199,9 @@ def gloss_illustrated_word(sentence, exemplifies: str, label: str) -> int:
         )
         translation.text = label_gloss(label)
         word.insert(list(word).index(form) + 1, translation)
-        # POL-066: the focus the label names is also the word's voice.
-        voice = label_voice(label)
-        if voice:
-            form.set("voice", voice)
-            VOICE_STATS["example words with voice"] += 1
+        # No voice attribute here: voice is written on the dictionary's
+        # entries only (maintainer, 2026-12-10: "Entries only; take it off
+        # the examples"). The label stays as the word's gloss.
         glossed += 1
     return glossed
 
@@ -1151,9 +1243,9 @@ def write_all(output_dir: Path) -> None:
     )
     roots = LAST_ROOTS["index"]
     print(
-        f"Entries: {ENTRY_STATS['dictionary']} one-word senses in the dictionary "
-        f"files, {ENTRY_STATS['phrases']} of more than one word in "
-        f"{PHRASES_ID}.xml; "
+        f"Entries: {ENTRY_STATS['dictionary']} senses of one word and "
+        f"{ENTRY_STATS['phrases']} of more than one word, of which "
+        f"{ENTRY_STATS['restored']} are glossed \"(don't) ...\"; "
         f"{ENTRY_STATS['definitions keeping a parenthesis that used to be a note']} "
         "definitions keep a parenthesis the sentence rule would lift into a note",
         file=sys.stderr,

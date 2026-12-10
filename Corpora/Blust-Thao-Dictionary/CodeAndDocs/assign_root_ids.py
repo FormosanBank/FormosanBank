@@ -84,25 +84,32 @@ def assign(directory: Path, root_records: Path) -> collections.Counter:
     made_for = {v: k for k, v in builder.MADE_RECORDS.items()}
     unresolved = []
     for sentence_id, sentence in alive.items():
-        position = builder.ROOT_ENTRY.get(sentence_id, made_for.get(sentence_id))
-        own = [i for i in builder.OWN_LINES.get(position, []) if i in alive]
-        if sentence_id in own:
-            # A second sense with the root's own spelling ('ina' mother; 'ina' + name, aunt) is a
-            # homograph of the root's record, and homographs are not each other's root
-            # (maintainer, 2026-12-01: "should either have something else as their root or
-            # themselves as the root"; V171). It is its own root.
-            target = sentence_id
-        else:
-            target = own[0] if own else builder.MADE_RECORDS.get(position)
-        if target is None or target not in alive:
+        positions = builder.ROOT_ENTRY.get(sentence_id) or [made_for.get(sentence_id)]
+        targets = []
+        for position in positions:
+            own = [i for i in builder.OWN_LINES.get(position, []) if i in alive]
+            if sentence_id in own and len(positions) == 1:
+                # A second sense with the root's own spelling ('ina' mother; 'ina' + name, aunt) is a
+                # homograph of the root's record, and homographs are not each other's root
+                # (maintainer, 2026-12-01: "should either have something else as their root or
+                # themselves as the root"; V171). It is its own root.
+                targets.append(sentence_id)
+            else:
+                targets.append(own[0] if own else builder.MADE_RECORDS.get(position))
+        if any(target is None or target not in alive for target in targets):
             unresolved.append(sentence_id)
             continue
-        sentence.set("root_id", target)
-        stats["its own root" if target == sentence_id else "filed under another record"] += 1
-        if alive[target].get("original_root") != sentence.get("original_root"):
+        # Several roots (the book files the form under each): a comma list, in
+        # the order of original_root.
+        sentence.set("root_id", ",".join(targets))
+        stats["its own root" if targets == [sentence_id]
+              else "filed under several records" if len(targets) > 1
+              else "filed under another record"] += 1
+        named = ",".join(alive[target].get("original_root") for target in targets)
+        if named != sentence.get("original_root"):
             raise SystemExit(
                 f"{sentence_id}: original_root {sentence.get('original_root')!r} is not "
-                f"the FORM of its root record {target}")
+                f"the FORM of its root record(s) {targets}: {named!r}")
     if unresolved:
         raise SystemExit(
             f"{len(unresolved)} entries have no surviving root record, e.g. "
