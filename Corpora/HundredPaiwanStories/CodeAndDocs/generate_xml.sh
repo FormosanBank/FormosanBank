@@ -231,7 +231,7 @@ BRACKETS=$(
         --corpora-path "$BUILD_ROOT/XML"
 )
 echo "$BRACKETS"
-EXPECTED_BRACKETS=$'brackets_removed=38\nalternative_translations=12\nword_notes=7\ntranslation_notes=18\nfiles_changed=29'
+EXPECTED_BRACKETS=$'brackets_removed=52\nalternative_translations=13\nword_notes=7\ntranslation_notes=18\nfiles_changed=36'
 if [[ "$BRACKETS" != "$EXPECTED_BRACKETS" ]]; then
     echo "unexpected translation-bracket result" >&2
     exit 1

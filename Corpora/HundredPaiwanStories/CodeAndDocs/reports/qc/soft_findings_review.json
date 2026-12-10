@@ -8,7 +8,7 @@
   "validator_findings": {
     "V061": 0,
     "V064": 1,
-    "V122": 7954,
+    "V122": 7926,
     "G001": 1,
     "G002": 1,
     "G010": 153
@@ -16,7 +16,7 @@
   "findings_by_validator": {
     "xml": {},
     "text": {
-      "SOFT": 8020
+      "SOFT": 7992
     },
     "gloss": {
       "SOFT": 44
@@ -30,14 +30,14 @@
   "infix_root_gap_morphemes": 1370,
   "review": {
     "V061": "none: V061 counts the reduplication marker ~ as a morpheme boundary (2026-11-27)",
-    "V122": "all 7,954 are preserved source TRANSL and W/M FORM notation",
+    "V122": "all 7,926 are preserved source TRANSL and W/M FORM notation",
     "G010": "all 153 are source hyphens kept in the original tier; the standard tier carries none",
     "V064": "the single unglossed M is 078S4W19M0c, the -i the source leaves without a gloss",
     "G002": "078S4W19 has 4 Ms and 3 source gloss units for the same reason",
     "V122_by_tier": {
       "M.TRANSL.original": 3790,
       "M.TRANSL.standard": 2124,
-      "S.TRANSL.unspecified": 374,
+      "S.TRANSL.unspecified": 346,
       "W.TRANSL.original": 3790,
       "W.TRANSL.standard": 564
     }

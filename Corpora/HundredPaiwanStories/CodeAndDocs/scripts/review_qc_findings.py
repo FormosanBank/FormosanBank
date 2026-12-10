@@ -35,10 +35,10 @@ EXPECTED_COUNTS = {
     # 1,302 reduplicated words it used to report are gone; any V061 finding is now a real M-count mismatch.
     "V061": 0,
     "V064": 1,
-    # 2026-12-10: 74 fewer since scripts/apply_translation_brackets.py takes 38
-    # reviewed brackets out of the English (78 paren characters removed, 4 put
+    # 2026-12-10: 102 fewer since scripts/apply_translation_brackets.py takes 52
+    # reviewed brackets out of the English (106 paren characters removed, 4 put
     # back in two ver="alt" translations: 050S43 "insulted(?)", 076S28 "(children)").
-    "V122": 7954,
+    "V122": 7926,
     "G001": 1,
     "G002": 1,
     "G010": 153,
@@ -65,7 +65,7 @@ ACCEPTED_GAP_MORPHEME = "M=078S4W19M0c"
 EXPECTED_V122_TIERS = {
     "M.TRANSL.original": 3790,
     "M.TRANSL.standard": 2124,
-    "S.TRANSL.unspecified": 374,  # 448 before the 38 reviewed brackets left the English (2026-12-10)
+    "S.TRANSL.unspecified": 346,  # 448 before the 52 reviewed brackets left the English (2026-12-10)
     "W.TRANSL.original": 3790,
     "W.TRANSL.standard": 564,
 }

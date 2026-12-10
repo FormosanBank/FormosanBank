@@ -13,8 +13,13 @@ and is listed in ``data/translation_brackets.tsv`` with what to do:
 ``note``   it leaves the English and the row's note is added to the original
            FORM of the listed word(s), or, with no word listed, to the English
            TRANSL's ``notes`` after the book's own notes;
-``strip``  it leaves the English only; its note is written by
-           apply_uncertainty_notes.py, which must run first.
+``strip``  it leaves the English only: a query with words in it (``(?I)``,
+           ``(loincloth?)``), whose note apply_uncertainty_notes.py writes and
+           must therefore run first.
+
+Rows apply in table order within a sentence, each one's ``english_after``
+being the English after it (057S3: the inner query leaves first, then the
+outer alternative).
 
 Brackets that supply words the Paiwan leaves unsaid ("(on the platform)") are
 not listed and stay in the English (POL-024).

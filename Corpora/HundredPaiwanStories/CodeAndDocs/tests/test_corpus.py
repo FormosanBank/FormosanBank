@@ -22,6 +22,7 @@ from normalize_sentence_standards import (
     normalize,
     optional_original_forms,
 )
+from scripts.apply_translation_brackets import remove_bracket
 from scripts.paiwan_source import normalized_letters, parse_docx
 
 
@@ -268,9 +269,20 @@ class CorpusTests(unittest.TestCase):
             ROOT / "data" / "translation_punctuation_corrections.tsv"
         )[0]
         sentence = self.sentences[("PaiwanCh2_057.xml", correction["sentence_id"])]
-        self.assertEqual(
-            sentence.findtext("TRANSL"), correction["corrected_translation"]
-        )
+        # The repaired English is where the reviewed bracket rows start
+        # (apply_translation_brackets.py): applied in order, they give the
+        # published English.
+        with (ROOT / "data" / "translation_brackets.tsv").open(encoding="utf-8", newline="") as handle:
+            bracket_rows = [
+                row
+                for row in csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\")
+                if row["sentence"] == correction["sentence_id"]
+            ]
+        self.assertEqual(len(bracket_rows), 2)
+        english = correction["corrected_translation"]
+        for row in bracket_rows:
+            english = remove_bracket(english, row["bracket"]).strip()
+        self.assertEqual(sentence.findtext("TRANSL"), english)
         self.assertEqual(
             correction["corrected_translation"].count("("),
             correction["corrected_translation"].count(")"),
@@ -511,32 +523,39 @@ class CorpusTests(unittest.TestCase):
         """Each reviewed bracket left the English as an alternative TRANSL or a note."""
         with (ROOT / "data" / "translation_brackets.tsv").open(encoding="utf-8", newline="") as handle:
             rows = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\"))
-        self.assertEqual(len(rows), 38)
+        self.assertEqual(len(rows), 52)
         self.assertEqual(
             {action: sum(row["action"] == action for row in rows) for action in ("alt", "note", "strip")},
-            {"alt": 12, "note": 25, "strip": 1},
+            {"alt": 13, "note": 25, "strip": 14},
         )
         sentences = {key[1]: value for key, value in self.sentences.items()}
         words = {word.get("id"): word for root in self.roots.values() for word in root.iter("W")}
+        by_sentence: dict[str, list[dict[str, str]]] = {}
         for row in rows:
-            sentence = sentences[row["sentence"]]
+            by_sentence.setdefault(row["sentence"], []).append(row)
+        for sentence_id, sentence_rows in by_sentence.items():
+            sentence = sentences[sentence_id]
             english = [element for element in sentence.findall("TRANSL") if element.get(LANG) == "eng"]
             main = [element for element in english if element.get("ver") is None]
-            alternatives = [element for element in english if element.get("ver") == "alt"]
-            self.assertEqual(len(main), 1, row["sentence"])
-            self.assertEqual(main[0].text, row["english_after"], row["sentence"])
-            self.assertNotIn(row["bracket"], main[0].text, row["sentence"])
-            if row["action"] == "alt":
-                self.assertEqual([element.text for element in alternatives], [row["alternative"]])
-            else:
-                self.assertEqual(alternatives, [], row["sentence"])
-            if row["action"] == "note":
+            alternatives = [element.text for element in english if element.get("ver") == "alt"]
+            self.assertEqual(len(main), 1, sentence_id)
+            # Rows apply in order; the last one's english_after is the result.
+            self.assertEqual(main[0].text, sentence_rows[-1]["english_after"], sentence_id)
+            self.assertEqual(
+                alternatives,
+                [row["alternative"] for row in sentence_rows if row["action"] == "alt"],
+                sentence_id,
+            )
+            for row in sentence_rows:
+                self.assertNotIn(row["bracket"], main[0].text, sentence_id)
+                if row["action"] != "note":
+                    continue
                 if row["word"]:
                     for word_id in row["word"].split(","):
                         form = words[word_id].find("FORM[@kindOf='original']")
                         self.assertIn(row["note"], form.get("notes") or "", word_id)
                 else:
-                    self.assertIn(row["note"], main[0].get("notes") or "", row["sentence"])
+                    self.assertIn(row["note"], main[0].get("notes") or "", sentence_id)
         # No other sentence gained an alternative translation.
         with_alternative = {
             key[1]

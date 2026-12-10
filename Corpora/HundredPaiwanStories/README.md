@@ -344,21 +344,23 @@ The reviewed decisions, source files, source checksums, authority pins, generato
     `source_word_notes=11` and `files_changed=42`.
 13. **`scripts/apply_translation_brackets.py --corpora-path XML`** takes the
     reviewed brackets out of the English translations, from
-    `data/translation_brackets.tsv` (38 rows, each reviewed one by one). A
-    bracket that gives another reading of the sentence becomes a second
-    English `TRANSL` with `ver="alt"` (12), e.g. 034S30 `So that was the end.`
-    with the alternative `So he was victorious.`; one that swaps a word, gives
-    a literal reading, remarks on the translation or marks English taken from
-    Ogawa & Asai (`(OA)`) becomes a note (25): on the Paiwan word it is about
-    (7), else on the English `TRANSL` (18), e.g. 074S4 `ball (or wheel)` gives
-    `The author gave an alternative translation of “ball”: “wheel”` on
-    `tjukutjuku`; 001S27's `(loincloth?)` leaves the English, its note having
-    been written in step 12. Brackets that supply words the Paiwan leaves
-    unsaid (`(on the platform)`, `(said the crab)`) stay in the English. Each
-    row must still match its sentence, and the English after the removal must
-    equal the row's `english_after`, or the build stops; it must print
-    `brackets_removed=38`, `alternative_translations=12`, `word_notes=7`,
-    `translation_notes=18` and `files_changed=29`.
+    `data/translation_brackets.tsv` (52 rows, each reviewed one by one, applied
+    in order within a sentence). A bracket that gives another reading of the
+    sentence becomes a second English `TRANSL` with `ver="alt"` (13), e.g.
+    034S30 `So that was the end.` with the alternative `So he was
+    victorious.`; one that swaps a word, gives a literal reading, remarks on
+    the translation or marks English taken from Ogawa & Asai (`(OA)`) becomes
+    a note (25): on the Paiwan word it is about (7), else on the English
+    `TRANSL` (18), e.g. 074S4 `ball (or wheel)` gives `The author gave an
+    alternative translation of “ball”: “wheel”` on `tjukutjuku`. The 14
+    queries with words in them (`(loincloth?)`, `(?I)`, …) leave the English
+    too (14), their notes having been written in step 12; the 76 bare `(?)`
+    stay. Brackets that supply words the Paiwan leaves unsaid (`(on the
+    platform)`, `(said the crab)`) stay in the English. Each row must still
+    match its sentence, and the English after the removal must equal the
+    row's `english_after`, or the build stops; it must print
+    `brackets_removed=52`, `alternative_translations=13`, `word_notes=7`,
+    `translation_notes=18` and `files_changed=36`.
 14. **`scripts/apply_unclear_glosses.py --corpora-path XML`** writes the
     source's `?` glosses as `<UNCLEAR/>`. The build stops unless it prints
     `unclear_w_glosses=18`, `unclear_m_glosses=338`,
