@@ -2,7 +2,7 @@
 <TEXT id="PaiwanCh2_053_THE FLOOD" xml:lang="pwn" copyright="CC BY-NC 4.0" citation="Early, R. J., &amp; Whitehorn, J. (2003). One hundred Paiwan texts. Pacific Linguistics, Research School of Pacific and Asian Studies, The Australian National University." BibTeX_citation="@book{100paiwantexts, author = {Robert Early and John Whitehorn}, title = {One Hundred Paiwan Texts}, year = {2003}, publisher = {Pacific Linguistics, Research School of Pacific and Asian Studies, The Australian National University}}" source="qatsa a zaɫum (Patjavaɫ village, p.245)" dialect="Eastern">
     <S id="053S1">
         <FORM kindOf="original">tangidangida a natjautsikel a qatsa a zaɫum.</FORM>
-        <PHON kindOf="original">taŋidaŋida a nacauʦikəɭ a qaʦa a zaʎum</PHON>
+        <PHON kindOf="original">taŋidaŋida a nacauʦikə[ɣ|ɭ] a qaʦa a zaʎum</PHON>
         <FORM kindOf="standard">tangidangida a natjaucikel a qaca a zaljum.</FORM>
         <PHON kindOf="standard">taŋidaŋida a nacauʦikəɭ a qaʦa a zaʎum</PHON>
         <TRANSL xml:lang="eng">There is a story of a flood long ago.</TRANSL>
@@ -56,7 +56,7 @@
         </W>
         <W id="053S1W3">
             <FORM kindOf="original">na-tjautsikel</FORM>
-            <PHON kindOf="original">nacauʦikəɭ</PHON>
+            <PHON kindOf="original">nacauʦikə[ɣ|ɭ]</PHON>
             <FORM kindOf="standard">na-tjaucikel</FORM>
             <PHON kindOf="standard">nacauʦikəɭ</PHON>
             <TRANSL xml:lang="eng" kindOf="original">past-story</TRANSL>
@@ -71,7 +71,7 @@
             </M>
             <M id="053S1W3M1">
                 <FORM kindOf="original">tjautsikel</FORM>
-                <PHON kindOf="original">cauʦikəɭ</PHON>
+                <PHON kindOf="original">cauʦikə[ɣ|ɭ]</PHON>
                 <FORM kindOf="standard">tjaucikel</FORM>
                 <PHON kindOf="standard">cauʦikəɭ</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">story</TRANSL>
@@ -439,7 +439,7 @@
     </S>
     <S id="053S4">
         <FORM kindOf="original">izua maḍusa marekaka nakidjadjas tua ɫagagaz.</FORM>
-        <PHON kindOf="original">izua maɖusa marəkaka nakiɉaɉas tua ʎagagaz</PHON>
+        <PHON kindOf="original">izua marusa maʁəkaka nakiɉaɉas tua ʎagagaz</PHON>
         <FORM kindOf="standard">izua madrusa marekaka nakidjadjas tua ljagagaz.</FORM>
         <PHON kindOf="standard">izua maɖusa marəkaka nakiɉaɉas tua ʎagagaz</PHON>
         <TRANSL xml:lang="eng">There were two siblings who held on to some ɫagagaz grass.</TRANSL>
@@ -469,7 +469,7 @@
         </W>
         <W id="053S4W2">
             <FORM kindOf="original">ma-ḍusa</FORM>
-            <PHON kindOf="original">maɖusa</PHON>
+            <PHON kindOf="original">marusa</PHON>
             <FORM kindOf="standard">ma-drusa</FORM>
             <PHON kindOf="standard">maɖusa</PHON>
             <TRANSL xml:lang="eng" kindOf="original">num-two</TRANSL>
@@ -484,7 +484,7 @@
             </M>
             <M id="053S4W2M1">
                 <FORM kindOf="original">ḍusa</FORM>
-                <PHON kindOf="original">ɖusa</PHON>
+                <PHON kindOf="original">rusa</PHON>
                 <FORM kindOf="standard">drusa</FORM>
                 <PHON kindOf="standard">ɖusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">two</TRANSL>
@@ -493,14 +493,14 @@
         </W>
         <W id="053S4W3">
             <FORM kindOf="original">mare-kaka</FORM>
-            <PHON kindOf="original">marəkaka</PHON>
+            <PHON kindOf="original">maʁəkaka</PHON>
             <FORM kindOf="standard">mare-kaka</FORM>
             <PHON kindOf="standard">marəkaka</PHON>
             <TRANSL xml:lang="eng" kindOf="original">pair-sibling</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">pair-sibling</TRANSL>
             <M id="053S4W3M0">
                 <FORM kindOf="original">mare</FORM>
-                <PHON kindOf="original">marə</PHON>
+                <PHON kindOf="original">maʁə</PHON>
                 <FORM kindOf="standard">mare</FORM>
                 <PHON kindOf="standard">marə</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">pair</TRANSL>
@@ -590,7 +590,7 @@
     </S>
     <S id="053S5">
         <FORM kindOf="original">qau azua maḍusa nekanga nu kadjunangan, nekanga nu tapaw; naqemauqaung anga sakamaya.</FORM>
-        <PHON kindOf="original">qau azua maɖusa nəkaŋa nu kaɉunaŋan nəkaŋa nu tapaw naqəmauqauŋ aŋa sakamaja</PHON>
+        <PHON kindOf="original">qau azua marusa nəkaŋa nu kaɉunaŋan nəkaŋa nu tapaw naqəmauqauŋ aŋa sakamaja</PHON>
         <FORM kindOf="standard">qau azua madrusa nekanga nu kadjunangan, nekanga nu tapaw; naqemauqaung anga sakamaya.</FORM>
         <PHON kindOf="standard">qau azua maɖusa nəkaŋa nu kaɉunaŋan nəkaŋa nu tapaw naqəmauqauŋ aŋa sakamaja</PHON>
         <TRANSL xml:lang="eng">These two had no land any more and no house; they just cried.</TRANSL>
@@ -636,7 +636,7 @@
         </W>
         <W id="053S5W3">
             <FORM kindOf="original">ma-ḍusa</FORM>
-            <PHON kindOf="original">maɖusa</PHON>
+            <PHON kindOf="original">marusa</PHON>
             <FORM kindOf="standard">ma-drusa</FORM>
             <PHON kindOf="standard">maɖusa</PHON>
             <TRANSL xml:lang="eng" kindOf="original">num-two</TRANSL>
@@ -651,7 +651,7 @@
             </M>
             <M id="053S5W3M1">
                 <FORM kindOf="original">ḍusa</FORM>
-                <PHON kindOf="original">ɖusa</PHON>
+                <PHON kindOf="original">rusa</PHON>
                 <FORM kindOf="standard">drusa</FORM>
                 <PHON kindOf="standard">ɖusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">two</TRANSL>
@@ -861,13 +861,13 @@
     </S>
     <S id="053S6">
         <FORM kindOf="original">palemek a izua qatjulay a ngeḍungeḍuq.</FORM>
-        <PHON kindOf="original">paɭəmək a izua qacuɭaj a ŋəɖuŋəɖuq</PHON>
+        <PHON kindOf="original">pa[ɣ|ɭ]əmək a izua qacu[ɣ|ɭ]aj a ŋəruŋəruq</PHON>
         <FORM kindOf="standard">palemek a izua qatjulay a ngedrungedruq.</FORM>
         <PHON kindOf="standard">paɭəmək a izua qacuɭaj a ŋəɖuŋəɖuq</PHON>
         <TRANSL xml:lang="eng">It happened that there was half a worm.</TRANSL>
         <W id="053S6W1">
             <FORM kindOf="original">pa-lemek</FORM>
-            <PHON kindOf="original">paɭəmək</PHON>
+            <PHON kindOf="original">pa[ɣ|ɭ]əmək</PHON>
             <FORM kindOf="standard">pa-lemek</FORM>
             <PHON kindOf="standard">paɭəmək</PHON>
             <TRANSL xml:lang="eng" kindOf="original">cause-might</TRANSL>
@@ -882,7 +882,7 @@
             </M>
             <M id="053S6W1M1">
                 <FORM kindOf="original">lemek</FORM>
-                <PHON kindOf="original">ɭəmək</PHON>
+                <PHON kindOf="original">[ɣ|ɭ]əmək</PHON>
                 <FORM kindOf="standard">lemek</FORM>
                 <PHON kindOf="standard">ɭəmək</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">might</TRANSL>
@@ -931,14 +931,14 @@
         </W>
         <W id="053S6W4">
             <FORM kindOf="original">qatjulay</FORM>
-            <PHON kindOf="original">qacuɭaj</PHON>
+            <PHON kindOf="original">qacu[ɣ|ɭ]aj</PHON>
             <FORM kindOf="standard">qatjulay</FORM>
             <PHON kindOf="standard">qacuɭaj</PHON>
             <TRANSL xml:lang="eng" kindOf="original">worm</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">worm</TRANSL>
             <M id="053S6W4M0">
                 <FORM kindOf="original">qatjulay</FORM>
-                <PHON kindOf="original">qacuɭaj</PHON>
+                <PHON kindOf="original">qacu[ɣ|ɭ]aj</PHON>
                 <FORM kindOf="standard">qatjulay</FORM>
                 <PHON kindOf="standard">qacuɭaj</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">worm</TRANSL>
@@ -963,14 +963,14 @@
         </W>
         <W id="053S6W6">
             <FORM kindOf="original">ngeḍu~ngeḍuq</FORM>
-            <PHON kindOf="original">ŋəɖuŋəɖuq</PHON>
+            <PHON kindOf="original">ŋəruŋəruq</PHON>
             <FORM kindOf="standard">ngedru~ngedruq</FORM>
             <PHON kindOf="standard">ŋəɖuŋəɖuq</PHON>
             <TRANSL xml:lang="eng" kindOf="original">red~sever</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED~sever</TRANSL>
             <M id="053S6W6M0">
                 <FORM kindOf="original">ngeḍu</FORM>
-                <PHON kindOf="original">ŋəɖu</PHON>
+                <PHON kindOf="original">ŋəru</PHON>
                 <FORM kindOf="standard">ngedru</FORM>
                 <PHON kindOf="standard">ŋəɖu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">red</TRANSL>
@@ -978,7 +978,7 @@
             </M>
             <M id="053S6W6M1">
                 <FORM kindOf="original">ngeḍuq</FORM>
-                <PHON kindOf="original">ŋəɖuq</PHON>
+                <PHON kindOf="original">ŋəruq</PHON>
                 <FORM kindOf="standard">ngedruq</FORM>
                 <PHON kindOf="standard">ŋəɖuq</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">sever</TRANSL>
@@ -988,7 +988,7 @@
     </S>
     <S id="053S7">
         <FORM kindOf="original">qau nu putsaqi a puita, ita vuledan a kadjunangan.</FORM>
-        <PHON kindOf="original">qau nu puʦaqi a puita ita vuɭədan a kaɉunaŋan</PHON>
+        <PHON kindOf="original">qau nu puʦaqi a puita ita vu[ɣ|ɭ]ədan a kaɉunaŋan</PHON>
         <FORM kindOf="standard">qau nu pucaqi a puita, ita vuledan a kadjunangan.</FORM>
         <PHON kindOf="standard">qau nu puʦaqi a puita ita vuɭədan a kaɉunaŋan</PHON>
         <TRANSL xml:lang="eng">Each time it defecated it formed a bit of hill land.</TRANSL>
@@ -1106,14 +1106,14 @@
         </W>
         <W id="053S7W7">
             <FORM kindOf="original">vuled-an</FORM>
-            <PHON kindOf="original">vuɭədan</PHON>
+            <PHON kindOf="original">vu[ɣ|ɭ]ədan</PHON>
             <FORM kindOf="standard">vuled-an</FORM>
             <PHON kindOf="standard">vuɭədan</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mountain-nom</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">mountain-NMLZ</TRANSL>
             <M id="053S7W7M0">
                 <FORM kindOf="original">vuled</FORM>
-                <PHON kindOf="original">vuɭəd</PHON>
+                <PHON kindOf="original">vu[ɣ|ɭ]əd</PHON>
                 <FORM kindOf="standard">vuled</FORM>
                 <PHON kindOf="standard">vuɭəd</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">mountain</TRANSL>
@@ -1179,7 +1179,7 @@
     </S>
     <S id="053S8">
         <FORM kindOf="original">qau djemumak tua pariuk a tsevitseviq anga.</FORM>
-        <PHON kindOf="original">qau ɉəmumak tua pariuk a ʦəviʦəviq aŋa</PHON>
+        <PHON kindOf="original">qau ɉəmumak tua paʁiuk a ʦəviʦəviq aŋa</PHON>
         <FORM kindOf="standard">qau djemumak tua pariuk a ceviceviq anga.</FORM>
         <PHON kindOf="standard">qau ɉəmumak tua pariuk a ʦəviʦəviq aŋa</PHON>
         <TRANSL xml:lang="eng">They also found part of a wok.</TRANSL>
@@ -1241,14 +1241,14 @@
         </W>
         <W id="053S8W4">
             <FORM kindOf="original">pariuk</FORM>
-            <PHON kindOf="original">pariuk</PHON>
+            <PHON kindOf="original">paʁiuk</PHON>
             <FORM kindOf="standard">pariuk</FORM>
             <PHON kindOf="standard">pariuk</PHON>
             <TRANSL xml:lang="eng" kindOf="original">wok</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">wok</TRANSL>
             <M id="053S8W4M0">
                 <FORM kindOf="original">pariuk</FORM>
-                <PHON kindOf="original">pariuk</PHON>
+                <PHON kindOf="original">paʁiuk</PHON>
                 <FORM kindOf="standard">pariuk</FORM>
                 <PHON kindOf="standard">pariuk</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">wok</TRANSL>
@@ -1535,9 +1535,9 @@
     </S>
     <S id="053S12">
         <FORM kindOf="original">"anema tja sapuy?" aya.</FORM>
-        <PHON kindOf="original">anəma ca sapujʔ aja</PHON>
+        <PHON kindOf="original">anəma ca sapuj aja</PHON>
         <FORM kindOf="standard">"anema tja sapuy?" aya.</FORM>
-        <PHON kindOf="standard">anəma ca sapujʔ aja</PHON>
+        <PHON kindOf="standard">anəma ca sapuj aja</PHON>
         <TRANSL xml:lang="eng">"What are we to do for fire?" they said.</TRANSL>
         <W id="053S12W1">
             <FORM kindOf="original">a-nema</FORM>
@@ -1614,13 +1614,13 @@
     </S>
     <S id="053S13">
         <FORM kindOf="original">palemek a mangtjez a valalangan, kematsukatsu tua sapui, a kinats a pinadjekets a pitjua djaɫiq.</FORM>
-        <PHON kindOf="original">paɭəmək a maŋcəz a vaɭaɭaŋan kəmaʦukaʦu tua sapui a kinaʦ a pinaɉəkəʦ a picua ɉaʎiq</PHON>
+        <PHON kindOf="original">pa[ɣ|ɭ]əmək a maŋcəz a va[ɣ|ɭ]a[ɣ|ɭ]aŋan kəmaʦukaʦu tua sapui a kinaʦ a pinaɉəkəʦ a picua ɉaʎiq</PHON>
         <FORM kindOf="standard">palemek a mangtjez a valalangan, kemacukacu tua sapui, a kinac a pinadjekec a pitjua djaljiq.</FORM>
         <PHON kindOf="standard">paɭəmək a maŋcəz a vaɭaɭaŋan kəmaʦukaʦu tua sapui a kinaʦ a pinaɉəkəʦ a picua ɉaʎiq</PHON>
         <TRANSL xml:lang="eng">It happened that a lizard(?) came along carrying fire on a lighted torch held in its mouth.</TRANSL>
         <W id="053S13W1">
             <FORM kindOf="original">pa-lemek</FORM>
-            <PHON kindOf="original">paɭəmək</PHON>
+            <PHON kindOf="original">pa[ɣ|ɭ]əmək</PHON>
             <FORM kindOf="standard">pa-lemek</FORM>
             <PHON kindOf="standard">paɭəmək</PHON>
             <TRANSL xml:lang="eng" kindOf="original">cause-might</TRANSL>
@@ -1635,7 +1635,7 @@
             </M>
             <M id="053S13W1M1">
                 <FORM kindOf="original">lemek</FORM>
-                <PHON kindOf="original">ɭəmək</PHON>
+                <PHON kindOf="original">[ɣ|ɭ]əmək</PHON>
                 <FORM kindOf="standard">lemek</FORM>
                 <PHON kindOf="standard">ɭəmək</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">might</TRANSL>
@@ -1699,15 +1699,15 @@
             </M>
         </W>
         <W id="053S13W5">
-            <FORM kindOf="original">valalangan</FORM>
-            <PHON kindOf="original">vaɭaɭaŋan</PHON>
+            <FORM kindOf="original" notes="uncertain">valalangan</FORM>
+            <PHON kindOf="original">va[ɣ|ɭ]a[ɣ|ɭ]aŋan</PHON>
             <FORM kindOf="standard">valalangan</FORM>
             <PHON kindOf="standard">vaɭaɭaŋan</PHON>
             <TRANSL xml:lang="eng" kindOf="original">lizard</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">lizard</TRANSL>
             <M id="053S13W5M0">
                 <FORM kindOf="original">valalangan</FORM>
-                <PHON kindOf="original">vaɭaɭaŋan</PHON>
+                <PHON kindOf="original">va[ɣ|ɭ]a[ɣ|ɭ]aŋan</PHON>
                 <FORM kindOf="standard">valalangan</FORM>
                 <PHON kindOf="standard">vaɭaɭaŋan</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">lizard</TRANSL>
@@ -1925,7 +1925,7 @@
     </S>
     <S id="053S14">
         <FORM kindOf="original">qau azua maḍusa a kakeḍian patsunan.</FORM>
-        <PHON kindOf="original">qau azua maɖusa a kakəɖian paʦunan</PHON>
+        <PHON kindOf="original">qau azua marusa a kakərian paʦunan</PHON>
         <FORM kindOf="standard">qau azua madrusa a kakedrian pacunan.</FORM>
         <PHON kindOf="standard">qau azua maɖusa a kakəɖian paʦunan</PHON>
         <TRANSL xml:lang="eng">The two children saw it.</TRANSL>
@@ -1971,7 +1971,7 @@
         </W>
         <W id="053S14W3">
             <FORM kindOf="original">ma-ḍusa</FORM>
-            <PHON kindOf="original">maɖusa</PHON>
+            <PHON kindOf="original">marusa</PHON>
             <FORM kindOf="standard">ma-drusa</FORM>
             <PHON kindOf="standard">maɖusa</PHON>
             <TRANSL xml:lang="eng" kindOf="original">num-two</TRANSL>
@@ -1986,7 +1986,7 @@
             </M>
             <M id="053S14W3M1">
                 <FORM kindOf="original">ḍusa</FORM>
-                <PHON kindOf="original">ɖusa</PHON>
+                <PHON kindOf="original">rusa</PHON>
                 <FORM kindOf="standard">drusa</FORM>
                 <PHON kindOf="standard">ɖusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">two</TRANSL>
@@ -2011,7 +2011,7 @@
         </W>
         <W id="053S14W5">
             <FORM kindOf="original">ka~keḍi-an</FORM>
-            <PHON kindOf="original">kakəɖian</PHON>
+            <PHON kindOf="original">kakərian</PHON>
             <FORM kindOf="standard">ka~kedri-an</FORM>
             <PHON kindOf="standard">kakəɖian</PHON>
             <TRANSL xml:lang="eng" kindOf="original">red~small-nom</TRANSL>
@@ -2026,7 +2026,7 @@
             </M>
             <M id="053S14W5M1">
                 <FORM kindOf="original">keḍi</FORM>
-                <PHON kindOf="original">kəɖi</PHON>
+                <PHON kindOf="original">kəri</PHON>
                 <FORM kindOf="standard">kedri</FORM>
                 <PHON kindOf="standard">kəɖi</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">small</TRANSL>
@@ -2076,9 +2076,9 @@
     </S>
     <S id="053S15">
         <FORM kindOf="original">"anema zua?" aya.</FORM>
-        <PHON kindOf="original">anəma zuaʔ aja</PHON>
+        <PHON kindOf="original">anəma zua aja</PHON>
         <FORM kindOf="standard">"anema zua?" aya.</FORM>
-        <PHON kindOf="standard">anəma zuaʔ aja</PHON>
+        <PHON kindOf="standard">anəma zua aja</PHON>
         <TRANSL xml:lang="eng">"What's that?" they said.</TRANSL>
         <W id="053S15W1">
             <FORM kindOf="original">a-nema</FORM>
@@ -2274,7 +2274,7 @@
     </S>
     <S id="053S17">
         <FORM kindOf="original">qau alapen nua maḍusa a kinatsu nua valalangan.</FORM>
-        <PHON kindOf="original">qau aɭapən nua maɖusa a kinaʦu nua vaɭaɭaŋan</PHON>
+        <PHON kindOf="original">qau a[ɣ|ɭ]apən nua marusa a kinaʦu nua va[ɣ|ɭ]a[ɣ|ɭ]aŋan</PHON>
         <FORM kindOf="standard">qau alapen nua madrusa a kinacu nua valalangan.</FORM>
         <PHON kindOf="standard">qau aɭapən nua maɖusa a kinaʦu nua vaɭaɭaŋan</PHON>
         <TRANSL xml:lang="eng">So the two took the torch carried by the lizard.</TRANSL>
@@ -2296,14 +2296,14 @@
         </W>
         <W id="053S17W2">
             <FORM kindOf="original">alap-en</FORM>
-            <PHON kindOf="original">aɭapən</PHON>
+            <PHON kindOf="original">a[ɣ|ɭ]apən</PHON>
             <FORM kindOf="standard">alap-en</FORM>
             <PHON kindOf="standard">aɭapən</PHON>
             <TRANSL xml:lang="eng" kindOf="original">take-pf</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">take-PV</TRANSL>
             <M id="053S17W2M0">
                 <FORM kindOf="original">alap</FORM>
-                <PHON kindOf="original">aɭap</PHON>
+                <PHON kindOf="original">a[ɣ|ɭ]ap</PHON>
                 <FORM kindOf="standard">alap</FORM>
                 <PHON kindOf="standard">aɭap</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">take</TRANSL>
@@ -2336,7 +2336,7 @@
         </W>
         <W id="053S17W4">
             <FORM kindOf="original">ma-ḍusa</FORM>
-            <PHON kindOf="original">maɖusa</PHON>
+            <PHON kindOf="original">marusa</PHON>
             <FORM kindOf="standard">ma-drusa</FORM>
             <PHON kindOf="standard">maɖusa</PHON>
             <TRANSL xml:lang="eng" kindOf="original">num-two</TRANSL>
@@ -2351,7 +2351,7 @@
             </M>
             <M id="053S17W4M1">
                 <FORM kindOf="original">ḍusa</FORM>
-                <PHON kindOf="original">ɖusa</PHON>
+                <PHON kindOf="original">rusa</PHON>
                 <FORM kindOf="standard">drusa</FORM>
                 <PHON kindOf="standard">ɖusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">two</TRANSL>
@@ -2416,14 +2416,14 @@
         </W>
         <W id="053S17W8">
             <FORM kindOf="original">valalangan</FORM>
-            <PHON kindOf="original">vaɭaɭaŋan</PHON>
+            <PHON kindOf="original">va[ɣ|ɭ]a[ɣ|ɭ]aŋan</PHON>
             <FORM kindOf="standard">valalangan</FORM>
             <PHON kindOf="standard">vaɭaɭaŋan</PHON>
             <TRANSL xml:lang="eng" kindOf="original">lizard</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">lizard</TRANSL>
             <M id="053S17W8M0">
                 <FORM kindOf="original">valalangan</FORM>
-                <PHON kindOf="original">vaɭaɭaŋan</PHON>
+                <PHON kindOf="original">va[ɣ|ɭ]a[ɣ|ɭ]aŋan</PHON>
                 <FORM kindOf="standard">valalangan</FORM>
                 <PHON kindOf="standard">vaɭaɭaŋan</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">lizard</TRANSL>
@@ -2433,7 +2433,7 @@
     </S>
     <S id="053S18">
         <FORM kindOf="original">ka alapen anga nazua maḍusa a sapuy, zazua a valalangan "veng," aya tsemikel.</FORM>
-        <PHON kindOf="original">ka aɭapən aŋa nazua maɖusa a sapuj zazua a vaɭaɭaŋan vəŋ aja ʦəmikəɭ</PHON>
+        <PHON kindOf="original">ka a[ɣ|ɭ]apən aŋa nazua marusa a sapuj zazua a va[ɣ|ɭ]a[ɣ|ɭ]aŋan vəŋ aja ʦəmikə[ɣ|ɭ]</PHON>
         <FORM kindOf="standard">ka alapen anga nazua madrusa a sapuy, zazua a valalangan "veng," aya cemikel.</FORM>
         <PHON kindOf="standard">ka aɭapən aŋa nazua maɖusa a sapuj zazua a vaɭaɭaŋan vəŋ aja ʦəmikəɭ</PHON>
         <TRANSL xml:lang="eng">When the two took the fire, the lizard said, "Veng," and went back again.</TRANSL>
@@ -2455,14 +2455,14 @@
         </W>
         <W id="053S18W2">
             <FORM kindOf="original">alap-en</FORM>
-            <PHON kindOf="original">aɭapən</PHON>
+            <PHON kindOf="original">a[ɣ|ɭ]apən</PHON>
             <FORM kindOf="standard">alap-en</FORM>
             <PHON kindOf="standard">aɭapən</PHON>
             <TRANSL xml:lang="eng" kindOf="original">take-pf</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">take-PV</TRANSL>
             <M id="053S18W2M0">
                 <FORM kindOf="original">alap</FORM>
-                <PHON kindOf="original">aɭap</PHON>
+                <PHON kindOf="original">a[ɣ|ɭ]ap</PHON>
                 <FORM kindOf="standard">alap</FORM>
                 <PHON kindOf="standard">aɭap</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">take</TRANSL>
@@ -2519,7 +2519,7 @@
         </W>
         <W id="053S18W5">
             <FORM kindOf="original">ma-ḍusa</FORM>
-            <PHON kindOf="original">maɖusa</PHON>
+            <PHON kindOf="original">marusa</PHON>
             <FORM kindOf="standard">ma-drusa</FORM>
             <PHON kindOf="standard">maɖusa</PHON>
             <TRANSL xml:lang="eng" kindOf="original">num-two</TRANSL>
@@ -2534,7 +2534,7 @@
             </M>
             <M id="053S18W5M1">
                 <FORM kindOf="original">ḍusa</FORM>
-                <PHON kindOf="original">ɖusa</PHON>
+                <PHON kindOf="original">rusa</PHON>
                 <FORM kindOf="standard">drusa</FORM>
                 <PHON kindOf="standard">ɖusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">two</TRANSL>
@@ -2615,14 +2615,14 @@
         </W>
         <W id="053S18W10">
             <FORM kindOf="original">valalangan</FORM>
-            <PHON kindOf="original">vaɭaɭaŋan</PHON>
+            <PHON kindOf="original">va[ɣ|ɭ]a[ɣ|ɭ]aŋan</PHON>
             <FORM kindOf="standard">valalangan</FORM>
             <PHON kindOf="standard">vaɭaɭaŋan</PHON>
             <TRANSL xml:lang="eng" kindOf="original">lizard</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">lizard</TRANSL>
             <M id="053S18W10M0">
                 <FORM kindOf="original">valalangan</FORM>
-                <PHON kindOf="original">vaɭaɭaŋan</PHON>
+                <PHON kindOf="original">va[ɣ|ɭ]a[ɣ|ɭ]aŋan</PHON>
                 <FORM kindOf="standard">valalangan</FORM>
                 <PHON kindOf="standard">vaɭaɭaŋan</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">lizard</TRANSL>
@@ -2663,7 +2663,7 @@
         </W>
         <W id="053S18W13">
             <FORM kindOf="original">ts&lt;em&gt;ikel</FORM>
-            <PHON kindOf="original">ʦəmikəɭ</PHON>
+            <PHON kindOf="original">ʦəmikə[ɣ|ɭ]</PHON>
             <FORM kindOf="standard">c&lt;em&gt;ikel</FORM>
             <PHON kindOf="standard">ʦəmikəɭ</PHON>
             <TRANSL xml:lang="eng" kindOf="original">return&lt;af&gt;</TRANSL>
@@ -2678,7 +2678,7 @@
             </M>
             <M id="053S18W13M1">
                 <FORM kindOf="original">ts-ikel</FORM>
-                <PHON kindOf="original">ʦikəɭ</PHON>
+                <PHON kindOf="original">ʦikə[ɣ|ɭ]</PHON>
                 <FORM kindOf="standard">c-ikel</FORM>
                 <PHON kindOf="standard">ʦikəɭ</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">return</TRANSL>
@@ -2871,7 +2871,7 @@
     </S>
     <S id="053S20">
         <FORM kindOf="original">zazua maḍusa meqatsa tiamadju.</FORM>
-        <PHON kindOf="original">zazua maɖusa məqaʦa tiamaɉu</PHON>
+        <PHON kindOf="original">zazua marusa məqaʦa tiamaɉu</PHON>
         <FORM kindOf="standard">zazua madrusa meqaca tiamadju.</FORM>
         <PHON kindOf="standard">zazua maɖusa məqaʦa tiamaɉu</PHON>
         <TRANSL xml:lang="eng">These two grew up.</TRANSL>
@@ -2901,7 +2901,7 @@
         </W>
         <W id="053S20W2">
             <FORM kindOf="original">ma-ḍusa</FORM>
-            <PHON kindOf="original">maɖusa</PHON>
+            <PHON kindOf="original">marusa</PHON>
             <FORM kindOf="standard">ma-drusa</FORM>
             <PHON kindOf="standard">maɖusa</PHON>
             <TRANSL xml:lang="eng" kindOf="original">num-two</TRANSL>
@@ -2916,7 +2916,7 @@
             </M>
             <M id="053S20W2M1">
                 <FORM kindOf="original">ḍusa</FORM>
-                <PHON kindOf="original">ɖusa</PHON>
+                <PHON kindOf="original">rusa</PHON>
                 <FORM kindOf="standard">drusa</FORM>
                 <PHON kindOf="standard">ɖusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">two</TRANSL>
@@ -2982,7 +2982,7 @@
     </S>
     <S id="053S21">
         <FORM kindOf="original">qau azua qatjulay avan azua palidaw tua qipu.</FORM>
-        <PHON kindOf="original">qau azua qacuɭaj avan azua paɭidaw tua qipu</PHON>
+        <PHON kindOf="original">qau azua qacu[ɣ|ɭ]aj avan azua pa[ɣ|ɭ]idaw tua qipu</PHON>
         <FORM kindOf="standard">qau azua qatjulay avan azua palidaw tua qipu.</FORM>
         <PHON kindOf="standard">qau azua qacuɭaj avan azua paɭidaw tua qipu</PHON>
         <TRANSL xml:lang="eng">It was the worm which excreted soil.</TRANSL>
@@ -3028,14 +3028,14 @@
         </W>
         <W id="053S21W3">
             <FORM kindOf="original">qatjulay</FORM>
-            <PHON kindOf="original">qacuɭaj</PHON>
+            <PHON kindOf="original">qacu[ɣ|ɭ]aj</PHON>
             <FORM kindOf="standard">qatjulay</FORM>
             <PHON kindOf="standard">qacuɭaj</PHON>
             <TRANSL xml:lang="eng" kindOf="original">worm</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">worm</TRANSL>
             <M id="053S21W3M0">
                 <FORM kindOf="original">qatjulay</FORM>
-                <PHON kindOf="original">qacuɭaj</PHON>
+                <PHON kindOf="original">qacu[ɣ|ɭ]aj</PHON>
                 <FORM kindOf="standard">qatjulay</FORM>
                 <PHON kindOf="standard">qacuɭaj</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">worm</TRANSL>
@@ -3084,14 +3084,14 @@
         </W>
         <W id="053S21W6">
             <FORM kindOf="original">p&lt;al&gt;a-id-aw</FORM>
-            <PHON kindOf="original">paɭaidaw</PHON>
+            <PHON kindOf="original">pa[ɣ|ɭ]aidaw</PHON>
             <FORM kindOf="standard">p&lt;al&gt;a-id-aw</FORM>
             <PHON kindOf="standard">paɭaidaw</PHON>
             <TRANSL xml:lang="eng" kindOf="original">cause&lt;qal&gt;-come-lf</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">CAUS&lt;QUAL&gt;-come-LV</TRANSL>
             <M id="053S21W6M0">
                 <FORM kindOf="original">-al-</FORM>
-                <PHON kindOf="original">aɭ</PHON>
+                <PHON kindOf="original">a[ɣ|ɭ]</PHON>
                 <FORM kindOf="standard">-al-</FORM>
                 <PHON kindOf="standard">aɭ</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">qal</TRANSL>
@@ -3157,7 +3157,7 @@
     </S>
     <S id="053S22">
         <FORM kindOf="original">azua maḍusa patsun tua quma.</FORM>
-        <PHON kindOf="original">azua maɖusa paʦun tua quma</PHON>
+        <PHON kindOf="original">azua marusa paʦun tua quma</PHON>
         <FORM kindOf="standard">azua madrusa pacun tua quma.</FORM>
         <PHON kindOf="standard">azua maɖusa paʦun tua quma</PHON>
         <TRANSL xml:lang="eng">The two looked at the fields.</TRANSL>
@@ -3187,7 +3187,7 @@
         </W>
         <W id="053S22W2">
             <FORM kindOf="original">ma-ḍusa</FORM>
-            <PHON kindOf="original">maɖusa</PHON>
+            <PHON kindOf="original">marusa</PHON>
             <FORM kindOf="standard">ma-drusa</FORM>
             <PHON kindOf="standard">maɖusa</PHON>
             <TRANSL xml:lang="eng" kindOf="original">num-two</TRANSL>
@@ -3202,7 +3202,7 @@
             </M>
             <M id="053S22W2M1">
                 <FORM kindOf="original">ḍusa</FORM>
-                <PHON kindOf="original">ɖusa</PHON>
+                <PHON kindOf="original">rusa</PHON>
                 <FORM kindOf="standard">drusa</FORM>
                 <PHON kindOf="standard">ɖusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">two</TRANSL>
@@ -3268,7 +3268,7 @@
     </S>
     <S id="053S23">
         <FORM kindOf="original">neka nu vurasi, neka nu vasa, neka nu vaqu.</FORM>
-        <PHON kindOf="original">nəka nu vurasi nəka nu vasa nəka nu vaqu</PHON>
+        <PHON kindOf="original">nəka nu vuʁasi nəka nu vasa nəka nu vaqu</PHON>
         <FORM kindOf="standard">neka nu vurasi, neka nu vasa, neka nu vaqu.</FORM>
         <PHON kindOf="standard">nəka nu vurasi nəka nu vasa nəka nu vaqu</PHON>
         <TRANSL xml:lang="eng">There was no sweet potato, taro or millet.</TRANSL>
@@ -3306,14 +3306,14 @@
         </W>
         <W id="053S23W3">
             <FORM kindOf="original">vurasi</FORM>
-            <PHON kindOf="original">vurasi</PHON>
+            <PHON kindOf="original">vuʁasi</PHON>
             <FORM kindOf="standard">vurasi</FORM>
             <PHON kindOf="standard">vurasi</PHON>
             <TRANSL xml:lang="eng" kindOf="original">sweet.potato</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">sweet.potato</TRANSL>
             <M id="053S23W3M0">
                 <FORM kindOf="original">vurasi</FORM>
-                <PHON kindOf="original">vurasi</PHON>
+                <PHON kindOf="original">vuʁasi</PHON>
                 <FORM kindOf="standard">vurasi</FORM>
                 <PHON kindOf="standard">vurasi</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">sweet.potato</TRANSL>
@@ -3514,7 +3514,7 @@
     </S>
     <S id="053S25">
         <FORM kindOf="original">qau djemumak tu tsuvuq nua vurasi katua vasa katua vaqu.</FORM>
-        <PHON kindOf="original">qau ɉəmumak tu ʦuvuq nua vurasi katua vasa katua vaqu</PHON>
+        <PHON kindOf="original">qau ɉəmumak tu ʦuvuq nua vuʁasi katua vasa katua vaqu</PHON>
         <FORM kindOf="standard">qau djemumak tu cuvuq nua vurasi katua vasa katua vaqu.</FORM>
         <PHON kindOf="standard">qau ɉəmumak tu ʦuvuq nua vurasi katua vasa katua vaqu</PHON>
         <TRANSL xml:lang="eng" notes="[nua: nu in OA.]">They found shoots of sweet potato, taro and millet;</TRANSL>
@@ -3608,14 +3608,14 @@
         </W>
         <W id="053S25W6">
             <FORM kindOf="original">vurasi</FORM>
-            <PHON kindOf="original">vurasi</PHON>
+            <PHON kindOf="original">vuʁasi</PHON>
             <FORM kindOf="standard">vurasi</FORM>
             <PHON kindOf="standard">vurasi</PHON>
             <TRANSL xml:lang="eng" kindOf="original">sweet.potato</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">sweet.potato</TRANSL>
             <M id="053S25W6M0">
                 <FORM kindOf="original">vurasi</FORM>
-                <PHON kindOf="original">vurasi</PHON>
+                <PHON kindOf="original">vuʁasi</PHON>
                 <FORM kindOf="standard">vurasi</FORM>
                 <PHON kindOf="standard">vurasi</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">sweet.potato</TRANSL>
@@ -3832,9 +3832,9 @@
     </S>
     <S id="053S27">
         <FORM kindOf="original">zazua maḍusa ka meqatsa tiamadju, "kemuda itjen?" aya kemim tua salasaladj.</FORM>
-        <PHON kindOf="original">zazua maɖusa ka məqaʦa tiamaɉu kəmuda icənʔ aja kəmim tua saɭasaɭaɉ</PHON>
+        <PHON kindOf="original">zazua marusa ka məqaʦa tiamaɉu kəmuda icən aja kəmim tua sa[ɣ|ɭ]asa[ɣ|ɭ]aɉ</PHON>
         <FORM kindOf="standard">zazua madrusa ka meqaca tiamadju, "kemuda itjen?" aya kemim tua salasaladj.</FORM>
-        <PHON kindOf="standard">zazua maɖusa ka məqaʦa tiamaɉu kəmuda icənʔ aja kəmim tua saɭasaɭaɉ</PHON>
+        <PHON kindOf="standard">zazua maɖusa ka məqaʦa tiamaɉu kəmuda icən aja kəmim tua saɭasaɭaɉ</PHON>
         <TRANSL xml:lang="eng">When these two grew up, they said "What are we to do?" and looked for mates.</TRANSL>
         <W id="053S27W1">
             <FORM kindOf="original">zua~zua</FORM>
@@ -3862,7 +3862,7 @@
         </W>
         <W id="053S27W2">
             <FORM kindOf="original">ma-ḍusa</FORM>
-            <PHON kindOf="original">maɖusa</PHON>
+            <PHON kindOf="original">marusa</PHON>
             <FORM kindOf="standard">ma-drusa</FORM>
             <PHON kindOf="standard">maɖusa</PHON>
             <TRANSL xml:lang="eng" kindOf="original">num-two</TRANSL>
@@ -3877,7 +3877,7 @@
             </M>
             <M id="053S27W2M1">
                 <FORM kindOf="original">ḍusa</FORM>
-                <PHON kindOf="original">ɖusa</PHON>
+                <PHON kindOf="original">rusa</PHON>
                 <FORM kindOf="standard">drusa</FORM>
                 <PHON kindOf="standard">ɖusa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">two</TRANSL>
@@ -4054,14 +4054,14 @@
         </W>
         <W id="053S27W11">
             <FORM kindOf="original">sala~saladj</FORM>
-            <PHON kindOf="original">saɭasaɭaɉ</PHON>
+            <PHON kindOf="original">sa[ɣ|ɭ]asa[ɣ|ɭ]aɉ</PHON>
             <FORM kindOf="standard">sala~saladj</FORM>
             <PHON kindOf="standard">saɭasaɭaɉ</PHON>
             <TRANSL xml:lang="eng" kindOf="original">red~companion</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED~companion</TRANSL>
             <M id="053S27W11M0">
                 <FORM kindOf="original">sala</FORM>
-                <PHON kindOf="original">saɭa</PHON>
+                <PHON kindOf="original">sa[ɣ|ɭ]a</PHON>
                 <FORM kindOf="standard">sala</FORM>
                 <PHON kindOf="standard">saɭa</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">red</TRANSL>
@@ -4069,7 +4069,7 @@
             </M>
             <M id="053S27W11M1">
                 <FORM kindOf="original">saladj</FORM>
-                <PHON kindOf="original">saɭaɉ</PHON>
+                <PHON kindOf="original">sa[ɣ|ɭ]aɉ</PHON>
                 <FORM kindOf="standard">saladj</FORM>
                 <PHON kindOf="standard">saɭaɉ</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">companion</TRANSL>
@@ -4190,7 +4190,7 @@
     </S>
     <S id="053S29">
         <FORM kindOf="original">tiamadju anga mapuvaɫaw a marekaka.</FORM>
-        <PHON kindOf="original">tiamaɉu aŋa mapuvaʎaw a marəkaka</PHON>
+        <PHON kindOf="original">tiamaɉu aŋa mapuvaʎaw a maʁəkaka</PHON>
         <FORM kindOf="standard">tiamadju anga mapuvaljaw a marekaka.</FORM>
         <PHON kindOf="standard">tiamaɉu aŋa mapuvaʎaw a marəkaka</PHON>
         <TRANSL xml:lang="eng">So those siblings married one another.</TRANSL>
@@ -4292,14 +4292,14 @@
         </W>
         <W id="053S29W5">
             <FORM kindOf="original">mare-kaka</FORM>
-            <PHON kindOf="original">marəkaka</PHON>
+            <PHON kindOf="original">maʁəkaka</PHON>
             <FORM kindOf="standard">mare-kaka</FORM>
             <PHON kindOf="standard">marəkaka</PHON>
             <TRANSL xml:lang="eng" kindOf="original">pair-sibling</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">pair-sibling</TRANSL>
             <M id="053S29W5M0">
                 <FORM kindOf="original">mare</FORM>
-                <PHON kindOf="original">marə</PHON>
+                <PHON kindOf="original">maʁə</PHON>
                 <FORM kindOf="standard">mare</FORM>
                 <PHON kindOf="standard">marə</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">pair</TRANSL>
@@ -4675,7 +4675,7 @@
     </S>
     <S id="053S32">
         <FORM kindOf="original">ka sika masan tjeluɫ nanguaq anga; a puaɫak ini anga ka mavutsa, ini anga ka mataiɫ.</FORM>
-        <PHON kindOf="original">ka sika masan cəɭuʎ naŋuaq aŋa a puaʎak ini aŋa ka mavuʦa ini aŋa ka mataiʎ</PHON>
+        <PHON kindOf="original">ka sika masan cə[ɣ|ɭ]uʎ naŋuaq aŋa a puaʎak ini aŋa ka mavuʦa ini aŋa ka mataiʎ</PHON>
         <FORM kindOf="standard">ka sika masan tjelulj nanguaq anga; a pualjak ini anga ka mavuca, ini anga ka matailj.</FORM>
         <PHON kindOf="standard">ka sika masan cəɭuʎ naŋuaq aŋa a puaʎak ini aŋa ka mavuʦa ini aŋa ka mataiʎ</PHON>
         <TRANSL xml:lang="eng">The third was all right, not blind and not missing any limbs.</TRANSL>
@@ -4737,14 +4737,14 @@
         </W>
         <W id="053S32W4">
             <FORM kindOf="original">tjelu-ɫ</FORM>
-            <PHON kindOf="original">cəɭuʎ</PHON>
+            <PHON kindOf="original">cə[ɣ|ɭ]uʎ</PHON>
             <FORM kindOf="standard">tjelu-lj</FORM>
             <PHON kindOf="standard">cəɭuʎ</PHON>
             <TRANSL xml:lang="eng" kindOf="original">three-times</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">three-times</TRANSL>
             <M id="053S32W4M0">
                 <FORM kindOf="original">tjelu</FORM>
-                <PHON kindOf="original">cəɭu</PHON>
+                <PHON kindOf="original">cə[ɣ|ɭ]u</PHON>
                 <FORM kindOf="standard">tjelu</FORM>
                 <PHON kindOf="standard">cəɭu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">three</TRANSL>
@@ -4986,7 +4986,7 @@
     </S>
     <S id="053S33">
         <FORM kindOf="original">qau avan anga zazua kakeɫangan tu inika puvaɫaw tua kaka; masa palisi, ayanga a tjautsikel.</FORM>
-        <PHON kindOf="original">qau avan aŋa zazua kakəʎaŋan tu inika puvaʎaw tua kaka masa paɭisi ajaŋa a cauʦikəɭ</PHON>
+        <PHON kindOf="original">qau avan aŋa zazua kakəʎaŋan tu inika puvaʎaw tua kaka masa pa[ɣ|ɭ]isi ajaŋa a cauʦikə[ɣ|ɭ]</PHON>
         <FORM kindOf="standard">qau avan anga zazua kakeljangan tu inika puvaljaw tua kaka; masa palisi, ayanga a tjaucikel.</FORM>
         <PHON kindOf="standard">qau avan aŋa zazua kakəʎaŋan tu inika puvaʎaw tua kaka masa paɭisi ajaŋa a cauʦikəɭ</PHON>
         <TRANSL xml:lang="eng">So that's how they knew not to marry siblings, perhaps (because) it's taboo, according to the story.</TRANSL>
@@ -5216,14 +5216,14 @@
         </W>
         <W id="053S33W12">
             <FORM kindOf="original">palisi</FORM>
-            <PHON kindOf="original">paɭisi</PHON>
+            <PHON kindOf="original">pa[ɣ|ɭ]isi</PHON>
             <FORM kindOf="standard">palisi</FORM>
             <PHON kindOf="standard">paɭisi</PHON>
             <TRANSL xml:lang="eng" kindOf="original">taboo</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">taboo</TRANSL>
             <M id="053S33W12M0">
                 <FORM kindOf="original">palisi</FORM>
-                <PHON kindOf="original">paɭisi</PHON>
+                <PHON kindOf="original">pa[ɣ|ɭ]isi</PHON>
                 <FORM kindOf="standard">palisi</FORM>
                 <PHON kindOf="standard">paɭisi</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">taboo</TRANSL>
@@ -5272,14 +5272,14 @@
         </W>
         <W id="053S33W15">
             <FORM kindOf="original">tjautsikel</FORM>
-            <PHON kindOf="original">cauʦikəɭ</PHON>
+            <PHON kindOf="original">cauʦikə[ɣ|ɭ]</PHON>
             <FORM kindOf="standard">tjaucikel</FORM>
             <PHON kindOf="standard">cauʦikəɭ</PHON>
             <TRANSL xml:lang="eng" kindOf="original">story</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">story</TRANSL>
             <M id="053S33W15M0">
                 <FORM kindOf="original">tjautsikel</FORM>
-                <PHON kindOf="original">cauʦikəɭ</PHON>
+                <PHON kindOf="original">cauʦikə[ɣ|ɭ]</PHON>
                 <FORM kindOf="standard">tjaucikel</FORM>
                 <PHON kindOf="standard">cauʦikəɭ</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">story</TRANSL>

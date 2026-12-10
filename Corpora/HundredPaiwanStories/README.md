@@ -98,7 +98,32 @@ On that basis the corpus is published under **CC BY-NC 4.0**: attributed non-com
 
 ## Notes and caveats
 
-None known.
+Ferrell (1982, pp. 4–5) records that Paiwan villages differ in how they
+pronounce `q` and `k` and, to a lesser extent, `l`, `r` and `ḍ`. The book spells
+every village alike, but the original-tier `PHON` gives each text the
+pronunciation Ferrell lists for its village (table below). These differences
+cut across the four dialect labels, so they are lost in the standard tier.
+
+| Village (as the book names it) | Texts | `dialect` | Ferrell's group | `q` | `k` | `l` | `r` | `ḍ` |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Qatsiɫay (Ferrell: Tjuaqatsiɫay) | 001–017 | Southern | A1 | q | k | ɭ | r | ɖ |
+| Tjakuvukuvuɫ | 018–034 | Southern | B4 | q | ʔ | ɭ | r | ɖ |
+| Ɫaleklek (Ferrell: Ɫarəkrək) | 035–041 | Southern | A2 | q | k | [ɣ\|ɭ] | ʁ | r |
+| Kuɫaɫau | 042–051 | Central | A1 | q | k | ɭ | r | ɖ |
+| Patjavaɫ | 052–054 | Eastern | A2 | q | k | [ɣ\|ɭ] | ʁ | r |
+| Tjauvaɫi | 055–057 | Eastern | B4 | q | ʔ | ɭ | r | ɖ |
+| Tjaɫakavus | 058–059 | Central | B2 | ʔ | [ʔ\|k] | ɭ | r | ɖ |
+| Kaviangan | 060–062 | Central | B1 | ʔ | k | ɭ | r | ɖ |
+| Kapayuanan (Ferrell: Kapaiwanan) | 063–069 | Northern | A1 | q | k | ɭ | r | ɖ |
+| Tjukuvuɫ | 070–074 | Northern | B1 | ʔ | k | ɭ | r | ɖ |
+| Makazayazaya | 095 | Northern | B2 | ʔ | [ʔ\|k] | ɭ | r | ɖ |
+
+`[x|y]` means Ferrell gives both sounds: in B2 villages some words keep `k`
+and others have a glottal stop, and in A2 villages `l` is said [ɣ] or [ɭ].
+Vaɫulu (texts 075–089, 092–094, 096, 100), Kazazaɫan (098) and the texts that
+name no village are not in Ferrell's table and take the A1 values. Each
+village's values are in `Orthographies/Ferrell/<Village>/Paiwan.tsv`; the
+village of each text is listed in `CodeAndDocs/data/village_orthographies.tsv`.
 
 ## Reproduction and processing
 
@@ -118,7 +143,7 @@ python3 -m pip install -r Corpora/HundredPaiwanStories/CodeAndDocs/requirements.
 Corpora/HundredPaiwanStories/CodeAndDocs/generate_xml.sh --check
 ```
 
-The script verifies the source checksums in `CodeAndDocs/data/source_checksums.sha256`, rebuilds the XML against the current FormosanBank checkout, runs the full validator and test suite, and compares the result with the published files in `XML/Paiwan/`. `--check` fails if the XML, `reports/rebuild/` or `manual_edits.md` differ. The four QC logs in `reports/qc/` (`qc-summary.md`, `soft_findings_review.json`, `cleaner_warnings.csv`, `quote_corrections.csv`) describe what the shared cleaner and validators report, so they change whenever those tools do; `--check` prints any difference in them as a note with the diff instead of failing. Use `--write` only when intentionally regenerating the corpus; it also refreshes those logs.
+The script verifies the source checksums in `CodeAndDocs/data/source_checksums.sha256`, rebuilds the XML against the current FormosanBank checkout, runs the full validator and test suite, and compares the result with the published files in `XML/Paiwan/`. `--check` fails if the XML or `reports/rebuild/` differ. The five QC logs in `reports/qc/` (`qc-summary.md`, `soft_findings_review.json`, `cleaner_warnings.csv`, `quote_corrections.csv`, `question_mark_counts.tsv`) describe what the shared cleaner, the validators and the question-mark comparison report, so they change whenever those tools do; `--check` prints any difference in them as a note with the diff instead of failing. Use `--write` only when intentionally regenerating the corpus; it also refreshes those logs.
 
 `CodeAndDocs/requirements.txt` pins `lxml`, `python-docx` and `regex`. With
 no argument the script runs in `--write` mode. Three environment variables
@@ -231,30 +256,60 @@ The reviewed decisions, source files, source checksums, authority pins, generato
    - [`CodeAndDocs/data/baseline_morphemes.tsv`](CodeAndDocs/data/baseline_morphemes.tsv) — one row per published morpheme, in document order: its sentence, word, id and original `FORM`.
 
    Together they are exactly what the reconciliation reads and nothing more, so the corpus rebuilds from a checkout of these files alone — no git history required, and nothing breaks if an old commit becomes unreachable. `CodeAndDocs/scripts/export_baseline.py` regenerates the tables from an XML tree, so they can be re-derived and audited against the corpus they came from; it is not part of the build.
-5. **Shared cleaner**, `QC/cleaning/clean_xml.py --corpora_path XML`. Its two
+5. **`scripts/convert_single_quotes.py --corpora-path XML`** writes the
+   source's single quotation marks as double ones in every original `FORM`
+   (sentence, word and morpheme). In this book the apostrophe is never the
+   glottal letter: the glottal letter is `?`, and the introduction (§1.5) keeps
+   the apostrophe only in two loanwords, `tau'iyu` and `kisia'an`. So `‘`
+   becomes `“` and `’` becomes `”`, except a mark between two letters, which is
+   the loanword apostrophe and is kept. The build stops unless it prints
+   `converted_S=55`, `converted_W=2`, `converted_M=2` and keeps 2, 1 and 1.
+6. **Shared cleaner**, `QC/cleaning/clean_xml.py --corpora_path XML`. Its two
    logs are moved to `reports/qc/cleaner_warnings.csv` and
-   `reports/qc/quote_corrections.csv` (see "Validation" below).
-6. **Recorded hand edits**, `QC/cleaning/apply_manual_edits.py --corpora_path
-   XML`, with `CodeAndDocs/manual_edits.xml` copied into the build tree. The
-   build stops unless the output contains `apply: 2 edit(s) across 2 file(s);
-   0 no-op(s)`. It writes `manual_edits.md`. See "Recorded hand edits" below.
+   `reports/qc/quote_corrections.csv`; with the single quotation marks already
+   converted it has nothing to record, and each log is its header alone.
 7. **`scripts/apply_manual_corrections.py --corpora-path XML`** removes the
    source's `(?)` from the 11 sentences whose decision in
    `standard_surface_decisions.tsv` is `remove_parenthesized_uncertainty`, and
    records it in the original `FORM`'s `notes`. The build stops unless it
    prints `reviewed_corrections=11` and `corrected_originals=11`. See "How
    sentence-level corrections are recorded" below.
-8. **Standard tier and phonology.** `QC/utilities/standardize.py --corpora_path
+8. **`fix_ferrell.py mask --corpora-path XML`** tells the source's question
+   marks from its glottal letter. In Ferrell's orthography `?` is both:
+   directly before a letter it is the glottal letter (`sa?a`, `?aming`; in this
+   book in texts 095–098), and anywhere else it is a question mark
+   (`"aku matsay? su kinuda?" aya`). One word-final `?` is a glottal letter by
+   reviewed decision (`037S14`, listed in `data/question_mark_glottals.tsv`).
+   `standardize.py` and `add_phonology.py` read every `?` as the letter, so
+   this step hides the question marks from them by writing each as `？`
+   (U+FF1F), which `standardize.py` copies unchanged and `add_phonology.py`
+   leaves out of `PHON`. The build stops unless it prints
+   `question_marks_masked=220` and `glottal_overrides_used=1`.
+9. **Standard tier and phonology.** `QC/utilities/standardize.py --corpora_path
    XML --language Paiwan --tsv_path
    Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv` writes the standard
    `FORM`s; `QC/utilities/add_phonology.py --corpora_path XML --orthography
-   Ferrell` writes the `PHON`s. Standardization uses the shared `Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv`. The corpus previously carried a corrected private copy; that correction (see "Source review" above) now lives in the shared table, so a rebuild requires a FormosanBank checkout that includes it. See "Hyphens are not part of the standard orthography" below.
-9. **`fix_ferrell.py --corpora-path XML`** (its docstring: "Resolve Ferrell
-   question-mark and glottal-stop ambiguity"). In every `FORM`, a `'` that
-   follows a letter at the end of the text, or that stands before a closing
-   `"` at the end of the text or right after a letter, is written back as
-   `?`; in every `PHON`, a `ʔ` in the same positions is deleted.
-10. **`normalize_sentence_standards.py --corpora-path XML`**, run twice. It
+   Ferrell` writes the `PHON`s. Then each of the 41 texts listed in
+   `data/village_orthographies.tsv` is run through `add_phonology.py` again with
+   its village's table (`--orthography Ferrell/<Village>`), which changes only
+   its original `PHON` (see "Notes and caveats"). The standard `FORM` and
+   standard `PHON` do not depend on the village. See "Hyphens are not part of
+   the standard orthography" below.
+10. **`fix_ferrell.py unmask --corpora-path XML`** writes every `？` back as `?`
+    in the original and standard `FORM`s (`question_marks_restored=440`); the
+    build stops if one has reached a `PHON`.
+
+    **`scripts/check_question_marks.py`** then compares each sentence's
+    question marks with those of its English translation and lists every
+    sentence where the two counts differ in
+    `reports/qc/question_mark_counts.tsv`. It reports and does not stop the
+    build. Its `kind` column says which way the difference runs:
+    `text_has_more` (the Paiwan line has a question mark the translation
+    lacks, which is how a `?` that is really the glottal letter would show up),
+    `bracketed_query_only` (the counts agree once the translator's `(?)` and
+    `(word?)` queries are set aside) and `translation_has_more` (the
+    translation asks a question the Paiwan line does not mark).
+11. **`normalize_sentence_standards.py --corpora-path XML`**, run twice. It
     checks all 16 rows of `standard_surface_decisions.tsv` against the XML
     (the original `FORM` must match the reviewed source, the standard `FORM`
     must equal the reviewed result, each of the 5 optional-token sentences
@@ -263,14 +318,57 @@ The reviewed decisions, source files, source checksums, authority pins, generato
     `corrected_forms=0`, `corrected_phon=0` and
     `normalized_complete_variants=0`: it changes nothing, and running it twice
     proves the result is stable.
-11. **`scripts/apply_unclear_glosses.py --corpora-path XML`** writes the
+12. **`scripts/apply_uncertainty_notes.py --corpora-path XML`** records the
+    translator's bracketed uncertainty markers (`(?)`, `(loincloth?)`,
+    `(?I)`) on the Paiwan `FORM`s, from `data/translation_uncertainty.tsv`
+    (90 rows). A bare `(?)` (76 rows) gives the note `uncertain`: on the word
+    whose gloss matches the queried English word, where exactly one does;
+    otherwise on the English `TRANSL` (after the book's own translation
+    notes), quoting the English that was queried, such as
+    `uncertain: “they hit one another (?)”`, or reading `uncertain: the whole
+    sentence`. A query with words in it, `(?X)` or `(X?)` (14 rows), offers X
+    as an alternative rendering; each was reviewed one by one, and its note
+    spells that out, such as `The author indicated uncertainty about the
+    translation of “apron”; possibly “loincloth”`, or for `(? OA)` (OA is the
+    translator's abbreviation for Ogawa & Asai, 1935) `The author indicated
+    uncertainty about Ogawa & Asai's translation of “ancestor”`. It sits on the
+    Paiwan word the English renders (on both words in 065S3, which names the
+    tree twice), or on the English `TRANSL` where no single word does
+    (011S75-omit, 031S14, 050S49). The 11 words the book prints
+    with `(?)` on its Paiwan line (see "11 record a source reading marked
+    uncertain" below) also get `notes="uncertain"` on their original `FORM`,
+    from `data/source_uncertain_words.tsv`. The translation text is not
+    changed by this step.
+    Each row must still match its sentence or word or the build stops; it must
+    print `rows=90`, `word_notes=28`, `sentence_notes=63`,
+    `source_word_notes=11` and `files_changed=42`.
+13. **`scripts/apply_translation_brackets.py --corpora-path XML`** takes the
+    reviewed brackets out of the English translations, from
+    `data/translation_brackets.tsv` (52 rows, each reviewed one by one, applied
+    in order within a sentence). A bracket that gives another reading of the
+    sentence becomes a second English `TRANSL` with `ver="alt"` (13), e.g.
+    034S30 `So that was the end.` with the alternative `So he was
+    victorious.`; one that swaps a word, gives a literal reading, remarks on
+    the translation or marks English taken from Ogawa & Asai (`(OA)`) becomes
+    a note (25): on the Paiwan word it is about (7), else on the English
+    `TRANSL` (18), e.g. 074S4 `ball (or wheel)` gives `The author gave an
+    alternative translation of “ball”: “wheel”` on `tjukutjuku`. The 14
+    queries with words in them (`(loincloth?)`, `(?I)`, …) leave the English
+    too (14), their notes having been written in step 12; the 76 bare `(?)`
+    stay. Brackets that supply words the Paiwan leaves unsaid (`(on the
+    platform)`, `(said the crab)`) stay in the English. Each row must still
+    match its sentence, and the English after the removal must equal the
+    row's `english_after`, or the build stops; it must print
+    `brackets_removed=52`, `alternative_translations=13`, `word_notes=7`,
+    `translation_notes=18` and `files_changed=36`.
+14. **`scripts/apply_unclear_glosses.py --corpora-path XML`** writes the
     source's `?` glosses as `<UNCLEAR/>`. The build stops unless it prints
     `unclear_w_glosses=18`, `unclear_m_glosses=338`,
     `placeholder_w_glosses=315`, `placeholder_m_glosses=0`,
     `uncertain_w_glosses=2`, `uncertain_m_glosses=2` and
     `omitted_sentence_translations=0`. See "The source's `?` gloss is
     published as `<UNCLEAR/>`" below.
-12. **Validators.** A folder of links to every other corpus in the checkout is
+15. **Validators.** A folder of links to every other corpus in the checkout is
     made so `validate_xml.py` can check that no `TEXT` id collides with
     another corpus. Then, each writing a CSV under `reports/qc/` in the build
     tree (not committed): `QC/validation/validate_xml.py by_path --path XML
@@ -278,18 +376,18 @@ The reviewed decisions, source files, source checksums, authority pins, generato
     `validate_glosses.py by_path`, and `audit_gloss_scrape.py --xml XML
     --no-source`. Line endings in the report CSV/TSV files are then
     normalized to LF.
-13. **QC gate**, `scripts/review_qc_findings.py`, reads the four CSVs, the XML
+16. **QC gate**, `scripts/review_qc_findings.py`, reads the four CSVs, the XML
     and `standard_surface_decisions.tsv`, and writes
     `reports/qc/soft_findings_review.json` and `reports/qc/qc-summary.md`.
     See "What the QC gate fails on" below.
-14. **Corpus tests.** `python -m unittest discover -s CodeAndDocs/tests`
+17. **Corpus tests.** `python -m unittest discover -s CodeAndDocs/tests`
     (`test_corpus.py`, `test_qc_review.py`, `test_unclear_glosses.py`) against
     the build tree.
-15. **Compare or install.** `--check` compares as described under "How to
+18. **Compare or install.** `--check` compares as described under "How to
     reproduce". `--write` copies the XML into `XML/Paiwan/` (POL-059: the
     build writes a flat `XML/`; the published files live in a
-    language-named folder), and the rebuild reports, the four QC logs and
-    `manual_edits.md` into `CodeAndDocs/`, then confirms the copies match.
+    language-named folder), and the rebuild reports and the five QC logs into
+    `CodeAndDocs/`, then confirms the copies match.
 
 #### What the QC gate fails on
 
@@ -308,65 +406,25 @@ validators do not break this corpus's rebuild:
 - **Any other rule** is unreviewed: its SOFT and WARN findings are listed in
   `qc-summary.md` under "Findings from rules this corpus has not reviewed",
   printed as a `NOTE:` during the build, and do not stop it. At the last
-  rebuild (2026-10-18) these were `V135` (66), `V153` (43) and `G014` (5).
+  rebuild (2026-12-01) these were `V135` (66), `V153` (43) and `G014` (5).
 
 #### Validation
 
 The 2026-08-22 current-authority audit completed with zero hard XML, text, gloss, and gloss-scrape findings. All remaining soft findings were exhaustively classified as source-faithful notation or canonical infix and reduplication structures. See `CodeAndDocs/reports/audit-report.md` and `CodeAndDocs/reports/qc/qc-summary.md`.
 
-The source prints quotations with curly marks, which the shared cleaner folds to
-straight ones and then resolves against the glottal letter `'` under POL-035. The
-two logs of that pass are committed with the build:
-
-- `CodeAndDocs/reports/qc/quote_corrections.csv` — the 22 `'` → `"` rewrites the
-  cleaner made to the original tier, with the form before and after each.
-- `CodeAndDocs/reports/qc/cleaner_warnings.csv` — the 27 `'` it flagged but left
-  alone, because the translation did not place the quotation with enough
-  confidence to rule out a glottal reading. `008S28` is the notable one, and a
-  recorded hand edit corrects it afterwards.
-
-The cleaner version the corpus was first built with also rewrote the two `'`
-of `050S39`; the current cleaner reads them as the glottal letter and neither rewrites nor flags them,
-so that sentence is now corrected by a recorded hand edit as well.
-
-#### Recorded hand edits
-
-Two corrections in this corpus are one-off editorial judgements rather than
-a rule, so they use the standard FormosanBank mechanism:
-[`CodeAndDocs/manual_edits.xml`](CodeAndDocs/manual_edits.xml), replayed by
-`QC/cleaning/apply_manual_edits.py` and summarised for readers in
-[`CodeAndDocs/manual_edits.md`](CodeAndDocs/manual_edits.md).
-
-The first record is `008S28`. The source prints its inner quotation with curly
-single quotes (`‘aa’`); the cleaner folds those to `'` and then declines to
-rewrite them as `"`, because the English translation does not place the
-quotation confidently enough to rule out a glottal reading — `'` is the glottal
-letter in this orthography, so the cleaner is deliberately conservative and logs
-the case (rule `c030`) instead of guessing. Here it is a quotation, so the edit
-sets `"aa"` in the original FORM at the sentence, word and morpheme tiers.
-
-The second record is `050S39`. The source prints `“sa-u; ‘idu,’ aya-u, kina.”`
-(“Go and tell him to come here, mother.”): `‘idu,’` is a quotation inside the
-quotation. The cleaner folds the curly marks to `'` and leaves them, so without
-the edit the standard tier would read them as glottal stops (standard PHON
-`sau ʔiduʔ ajau kina`). The edit sets `"idu,"` in the sentence's original FORM
-(the word and morpheme FORMs, `id-u`, carry no quotation mark), giving
-standard PHON `sau idu ajau kina`.
-
-The step runs after the cleaner and *before* `standardize.py` and
-`add_phonology.py`, because an edit record carries no standard FORM and no PHON
-— both are regenerated from the edited original. The build asserts exactly two
-edits apply and **fails on a no-op**: if the pipeline ever produces this
-content by itself the record is obsolete (POL-030) and should be pruned, not
-left to pass silently.
+The source prints quotations with curly marks. Its single ones are written as
+double ones before the shared cleaner runs (step 5), so the cleaner, which would
+otherwise fold them to the glottal letter `'`, has no quotation to resolve; its
+two logs, `CodeAndDocs/reports/qc/quote_corrections.csv` and
+`CodeAndDocs/reports/qc/cleaner_warnings.csv`, are committed and hold only their
+header.
 
 #### How sentence-level corrections are recorded
 
 A handful of sentences need a correction that the blanket pipeline cannot make
-on its own. This corpus uses **both** recording mechanisms, for the two
-different kinds of correction — and **neither edits a generated tier**. Both act
-on the original FORM before `standardize.py` and `add_phonology.py` run, so the
-standard and phonology tiers are always derived, never repaired afterwards.
+on its own. The correction acts on the original FORM before `standardize.py`
+and `add_phonology.py` run, so the standard and phonology tiers are always
+derived, never repaired afterwards.
 
 **A systematic, source-derived rule** goes in a reviewed decision table,
 [`CodeAndDocs/standard_surface_decisions.tsv`](CodeAndDocs/standard_surface_decisions.tsv).
@@ -378,7 +436,8 @@ table has 16 rows, all of them about parenthesised material:
   an editorial annotation *about* the text, not part of it.
   `CodeAndDocs/scripts/apply_manual_corrections.py` removes it from the
   sentence's original FORM before `standardize.py` runs and records what it
-  removed in that FORM's `notes` attribute.
+  removed in that FORM's `notes` attribute; the marked word's own original
+  FORM gets `notes="uncertain"` (step 12).
 
   This matters beyond tidiness: `?` is the **glottal letter** in Ferrell's
   orthography, so a `(?)` left in the original standardizes to a glottal stop
@@ -400,9 +459,6 @@ correction is witness-gated: the sentence's original FORM must still match the
 reviewed source or the build fails rather than correcting drifted text, and the
 pass is idempotent. `normalize_sentence_standards.py` now changes nothing — it
 runs after `standardize.py` purely to verify that all 16 decisions hold.
-
-**A one-off editorial judgement** goes in `manual_edits.xml` — see
-"Recorded hand edits" above.
 
 #### Hyphens are not part of the standard orthography
 
