@@ -321,21 +321,24 @@ The reviewed decisions, source files, source checksums, authority pins, generato
 12. **`scripts/apply_uncertainty_notes.py --corpora-path XML`** records the
     translator's bracketed uncertainty markers (`(?)`, `(loincloth?)`,
     `(?I)`) on the Paiwan `FORM`s, from `data/translation_uncertainty.tsv`
-    (90 rows). A bare `(?)` gives the note `uncertain`; a query with words in
-    it, `(?X)` or `(X?)`, gives `X?` (`loincloth?`, `I?`; 12 rows), except
-    `(? OA)`, where OA is the translator's abbreviation for Ogawa & Asai
-    (1935): that gives `The author indicated uncertainty about Ogawa & Asai's
-    translation of “wire braclets”` (2 rows). Where the
-    queried English word matches the gloss of exactly one word of the
-    sentence, the note goes on that word's original `FORM` (20); otherwise on
-    the sentence's original `FORM` (70), where a bare `(?)` note quotes the
-    English that was queried, such as `uncertain: “they hit one another (?)”`,
-    or reads `uncertain: the whole sentence`. The 11 words the book prints
+    (90 rows). A bare `(?)` (76 rows) gives the note `uncertain`: on the word
+    whose gloss matches the queried English word, where exactly one does;
+    otherwise on the sentence, quoting the English that was queried, such as
+    `uncertain: “they hit one another (?)”`, or reading `uncertain: the whole
+    sentence`. A query with words in it, `(?X)` or `(X?)` (14 rows), offers X
+    as an alternative rendering; each was reviewed one by one, and its note
+    spells that out, such as `The author indicated uncertainty about the
+    translation of “apron”; possibly “loincloth”`, or for `(? OA)` (OA is the
+    translator's abbreviation for Ogawa & Asai, 1935) `The author indicated
+    uncertainty about Ogawa & Asai's translation of “ancestor”`. It sits on the
+    Paiwan word the English renders (on both words in 065S3, which names the
+    tree twice), or on the sentence where no single word does (011S75-omit,
+    031S14, 050S49). The 11 words the book prints
     with `(?)` on its Paiwan line (see "11 record a source reading marked
     uncertain" below) also get `notes="uncertain"` on their original `FORM`,
     from `data/source_uncertain_words.tsv`. The translation is not changed.
     Each row must still match its sentence or word or the build stops; it must
-    print `rows=90`, `word_notes=20`, `sentence_notes=70`,
+    print `rows=90`, `word_notes=28`, `sentence_notes=63`,
     `source_word_notes=11` and `files_changed=42`.
 13. **`scripts/apply_unclear_glosses.py --corpora-path XML`** writes the
     source's `?` glosses as `<UNCLEAR/>`. The build stops unless it prints

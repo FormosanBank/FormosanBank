@@ -6,14 +6,17 @@ mark: ``(?)`` after the word, or the doubt inside the brackets
 (``(loincloth?)``, ``(?I)``, ``(? OA)``). Each one is listed in
 ``data/translation_uncertainty.tsv`` with the note it gives:
 
-* a bare ``(?)`` gives ``uncertain``; a query with words in it, ``(?X)`` or
-  ``(X?)``, gives ``X?`` (``loincloth?``, ``I?``);
-* where the queried English word matches the gloss of exactly one word of the
-  sentence, the note goes on that word's original FORM;
-* otherwise it goes on the sentence's original FORM; for a bare ``(?)`` it then
-  quotes the English that was queried (``uncertain: “they hit one another
-  (?)”``), or reads ``uncertain: the whole sentence`` when the mark follows a
-  complete sentence.
+* a bare ``(?)`` gives ``uncertain``; where the queried English word matches
+  the gloss of exactly one word of the sentence, the note goes on that word's
+  original FORM, otherwise on the sentence's original FORM, quoting the English
+  that was queried (``uncertain: “they hit one another (?)”``), or reading
+  ``uncertain: the whole sentence`` when the mark follows a complete sentence;
+* a query with words in it, ``(?X)`` or ``(X?)``, offers X as an alternative
+  rendering. Each of these 14 was reviewed one by one: the note spells out
+  what was queried (``The author indicated uncertainty about the translation
+  of “apron”; possibly “loincloth”``; for ``(? OA)``, ``… about Ogawa & Asai's
+  translation of “ancestor”``) and sits on the Paiwan word(s) the English
+  renders, or on the sentence where no word does.
 
 The book also prints ``(?)`` after 11 words of the Paiwan line itself
 (``paqeteleng(?)``). apply_manual_corrections.py removes that mark from the
@@ -104,15 +107,21 @@ def apply(
                         f"{row['query']!r} in {english!r}"
                     )
                 if row["word"]:
-                    word = sentence.find(f"W[@id='{row['word']}']")
-                    form = word.find("FORM[@kindOf='original']") if word is not None else None
-                    if form is None:
-                        raise SystemExit(f"apply_uncertainty_notes: no word {row['word']}")
-                    totals["word_notes"] += 1
+                    # One query can be about a word the Paiwan names twice
+                    # (065S3): the ids are comma-separated.
+                    forms = []
+                    for word_id in row["word"].split(","):
+                        word = sentence.find(f"W[@id='{word_id}']")
+                        form = word.find("FORM[@kindOf='original']") if word is not None else None
+                        if form is None:
+                            raise SystemExit(f"apply_uncertainty_notes: no word {word_id}")
+                        forms.append(form)
+                    totals["word_notes"] += len(forms)
                 else:
-                    form = sentence.find("FORM[@kindOf='original']")
+                    forms = [sentence.find("FORM[@kindOf='original']")]
                     totals["sentence_notes"] += 1
-                add_note(form, row["note"])
+                for form in forms:
+                    add_note(form, row["note"])
                 changed = True
         if changed:
             tree.write(path, encoding="utf-8", xml_declaration=True)

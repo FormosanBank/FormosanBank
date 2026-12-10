@@ -215,7 +215,7 @@ UNCERTAIN=$(
         --corpora-path "$BUILD_ROOT/XML"
 )
 echo "$UNCERTAIN"
-EXPECTED_UNCERTAIN=$'rows=90\nword_notes=20\nsentence_notes=70\nsource_word_notes=11\nfiles_changed=42'
+EXPECTED_UNCERTAIN=$'rows=90\nword_notes=28\nsentence_notes=63\nsource_word_notes=11\nfiles_changed=42'
 if [[ "$UNCERTAIN" != "$EXPECTED_UNCERTAIN" ]]; then
     echo "unexpected uncertainty-note result" >&2
     exit 1

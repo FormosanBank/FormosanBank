@@ -450,26 +450,22 @@ class CorpusTests(unittest.TestCase):
             rows = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\"))
         self.assertEqual(len(rows), 90)
         word_rows = [row for row in rows if row["word"]]
-        self.assertEqual(len(word_rows), 20)
+        self.assertEqual(len(word_rows), 27)
         words = {word.get("id"): word for root in self.roots.values() for word in root.iter("W")}
         for row in word_rows:
-            form = words[row["word"]].find("FORM[@kindOf='original']")
-            self.assertIn(row["note"], form.get("notes") or "", row["word"])
+            for word_id in row["word"].split(","):
+                form = words[word_id].find("FORM[@kindOf='original']")
+                self.assertIn(row["note"], form.get("notes") or "", word_id)
         for row in rows:
-            # A bare (?) gives "uncertain"; a query with words in it, (?X) or
-            # (X?), gives "X?".
+            # A bare (?) gives "uncertain"; each query with words in it, (?X)
+            # or (X?), was reviewed one by one and its note spells it out.
             if row["query"] == "(?)":
                 self.assertTrue(row["note"].startswith("uncertain"), row["sentence"])
-            elif row["query"] == "(? OA)":
-                # OA is the translator's abbreviation for Ogawa & Asai (1935).
+            else:
                 self.assertTrue(
-                    row["note"].startswith(
-                        "The author indicated uncertainty about Ogawa & Asai's translation of “"
-                    ),
+                    row["note"].startswith("The author indicated uncertainty about "),
                     row["sentence"],
                 )
-            else:
-                self.assertEqual(row["note"], row["query"][1:-1].replace("?", "").strip() + "?")
         self.assertEqual(sum(row["query"] != "(?)" for row in rows), 14)
         for row in rows:
             if row["word"]:
