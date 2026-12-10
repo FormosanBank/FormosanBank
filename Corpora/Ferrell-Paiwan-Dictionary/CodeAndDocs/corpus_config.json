@@ -1,0 +1,104 @@
+{
+  "citation": "Ferrell, Raleigh. 1982. Paiwan dictionary. Pacific Linguistics, Series C, No. 73. Canberra: Pacific Linguistics, The Australian National University.",
+  "bibtex": "@book{ferrell1982paiwan, author={Ferrell, Raleigh}, title={Paiwan dictionary}, series={Pacific Linguistics, Series C}, number={73}, publisher={Pacific Linguistics, The Australian National University}, address={Canberra}, year={1982}, doi={10.15144/PL-C73}}",
+  "copyright": "CC BY-SA 4.0",
+  "glottocode": "paiw1248",
+  "texts": {
+    "Central": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Central",
+      "file": "Ferrell_Dictionary_Central.xml",
+      "dialect": "Central",
+      "dictionary": true,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: entries with no source label, which Ferrell elicited and checked himself in the Kulalao dialect; and the single words cited with a gloss in the grammar sketch, printed pp. 1-48"
+    },
+    "Southern": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Southern",
+      "file": "Ferrell_Dictionary_Southern.xml",
+      "dialect": "Southern",
+      "dictionary": true,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: entries labelled Q (southern Paiwan forms, especially from Tjua-qatsiɫay, as reported by Ogawa)"
+    },
+    "Eastern": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Eastern",
+      "file": "Ferrell_Dictionary_Eastern.xml",
+      "dialect": "Eastern",
+      "dictionary": true,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: entries labelled T (the original dialect of Tjuabar)"
+    },
+    "Northern": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Northern",
+      "file": "Ferrell_Dictionary_Northern.xml",
+      "dialect": "Northern",
+      "dictionary": true,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: the four entries labelled W whose definition names Tjimul (三地), a Northern village"
+    },
+    "Unknown": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Unknown",
+      "file": "Ferrell_Dictionary_Unknown.xml",
+      "dialect": "unknown",
+      "dictionary": true,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: entries labelled W (western Paiwan forms supplied by Reverend John Whitehorn) or OD (dialects other than Kulalao)"
+    },
+    "PhrasesCentral": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Phrases_Central",
+      "file": "Ferrell_Dictionary_Phrases_Central.xml",
+      "dialect": "Central",
+      "dictionary": false,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: multi-word entries (phrases and sentences) with no source label, which Ferrell elicited and checked himself in the Kulalao dialect"
+    },
+    "PhrasesSouthern": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Phrases_Southern",
+      "file": "Ferrell_Dictionary_Phrases_Southern.xml",
+      "dialect": "Southern",
+      "dictionary": false,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: multi-word entries (phrases and sentences) labelled Q (southern Paiwan forms, especially from Tjua-qatsiɫay, as reported by Ogawa)"
+    },
+    "PhrasesEastern": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Phrases_Eastern",
+      "file": "Ferrell_Dictionary_Phrases_Eastern.xml",
+      "dialect": "Eastern",
+      "dictionary": false,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: multi-word entries (phrases and sentences) labelled T (the original dialect of Tjuabar)"
+    },
+    "PhrasesUnknown": {
+      "id": "Ferrell_1982_Paiwan_Dictionary_Phrases_Unknown",
+      "file": "Ferrell_Dictionary_Phrases_Unknown.xml",
+      "dialect": "unknown",
+      "dictionary": false,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: multi-word entries (phrases and sentences) labelled W (western Paiwan forms supplied by Reverend John Whitehorn) or OD (dialects other than Kulalao)"
+    },
+    "SketchSentences": {
+      "id": "Ferrell_1982_Paiwan_Sketch_Sentences",
+      "file": "Ferrell_Sketch_Sentences.xml",
+      "dialect": "Central",
+      "dictionary": false,
+      "source": "Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; grammar sketch, printed pp. 1-48: phrases and sentences printed with a translation only"
+    }
+  },
+  "labels": {
+    "": [
+      "Central",
+      "Kulalao"
+    ],
+    "Q": [
+      "Southern",
+      "Q"
+    ],
+    "T": [
+      "Eastern",
+      "T"
+    ],
+    "W": [
+      "Unknown",
+      "W"
+    ],
+    "OD": [
+      "Unknown",
+      "OD"
+    ]
+  },
+  "subdialect_files": [
+    "Unknown",
+    "PhrasesUnknown"
+  ]
+}

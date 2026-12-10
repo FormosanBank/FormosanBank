@@ -1,0 +1,8397 @@
+{
+ "counts": {
+  "English misspellings corrected": 45,
+  "affix lines left out (affixes get no record)": 80,
+  "cross-listing lines (root : form)": 866,
+  "cross-listing lines with several forms": 44,
+  "cross-listings printed as a numbered sense of a root": 1,
+  "definitions changed by a scan-check ruling": 4,
+  "definitions split into numbered senses": 141,
+  "definitions with a sense labelled for another source (split)": 494,
+  "definitions with an unbalanced bracket mended": 10,
+  "dictionary entries with a focus mark (voice written)": 37,
+  "dictionary lines read": 11781,
+  "entries confirmed by a scan-check ruling": 129,
+  "entries the maintainer could not decide from the scan (left as transcribed)": 3,
+  "equivalents given the translation of the word they point to": 5,
+  "equivalents left as printed": 32,
+  "equivalents whose printed gloss was put first": 4,
+  "forms changed by a scan-check ruling": 5,
+  "forms supplied for a line printed without one": 1,
+  "headwords written otherwise than printed (headword_rulings.tsv)": 2,
+  "lines printed with two source marks (one record per mark)": 8,
+  "lines under an affix heading merged into the entry with the same form, definition and a root": 16,
+  "lines under an affix heading merged into the rooted entry with the same form, both wordings kept": 67,
+  "lines with alternative forms split (POL-027)": 3,
+  "lines with two spellings made one record with a variant FORM": 4,
+  "multi-word entries moved to phrase files": 733,
+  "optional material expanded into two records": 14,
+  "records made from a sense labelled for another source": 500,
+  "records placed in another dialect's file by dialect_overrides.tsv": 4,
+  "records with more than one root": 71,
+  "records with no definition": 2,
+  "records with no root (under an affix heading)": 125,
+  "records written: Ferrell_Dictionary_Central.xml": 9642,
+  "records written: Ferrell_Dictionary_Eastern.xml": 87,
+  "records written: Ferrell_Dictionary_Northern.xml": 4,
+  "records written: Ferrell_Dictionary_Phrases_Central.xml": 610,
+  "records written: Ferrell_Dictionary_Phrases_Southern.xml": 8,
+  "records written: Ferrell_Dictionary_Phrases_Unknown.xml": 115,
+  "records written: Ferrell_Dictionary_Southern.xml": 348,
+  "records written: Ferrell_Dictionary_Unknown.xml": 2434,
+  "records written: Ferrell_Sketch_Sentences.xml": 117,
+  "references (cf., =, see) moved from a translation to the FORM's note": 574,
+  "root headings with no definition (record with no translation)": 873,
+  "root homonym numbers": 162,
+  "roots printed only as the left side of a cross-listing (record with no translation)": 797,
+  "sense numbers removed from inside a translation": 2,
+  "single sense or homograph numbers removed from a translation": 64,
+  "sketch gloss-line words with a focus mark (voice written)": 23,
+  "sketch items excluded: analysis formula (written with +), not a word": 14,
+  "sketch items excluded: dialect not named (\"in various dialects\"; maintainer 2026-11-30)": 4,
+  "sketch items excluded: dialect-comparison table (phonetic notation), Kuɫaɫau column": 31,
+  "sketch items excluded: listed without a gloss": 335,
+  "sketch items excluded: no gloss or translation printed": 133,
+  "sketch items excluded: not Kulalao Paiwan (marked Amis)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked Chinese documents)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked Dutch documents)": 2,
+  "sketch items excluded: not Kulalao Paiwan (marked Kapaiwanan)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked Kaviangan)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked Makazayazaya)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked Mandarin)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked PAN)": 46,
+  "sketch items excluded: not Kulalao Paiwan (marked Patjavaɫ)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked Pazeh)": 2,
+  "sketch items excluded: not Kulalao Paiwan (marked Qatsiɫay)": 2,
+  "sketch items excluded: not Kulalao Paiwan (marked Tjavuaɫi)": 16,
+  "sketch items excluded: not Kulalao Paiwan (marked Tjaɫakavus)": 16,
+  "sketch items excluded: not Kulalao Paiwan (marked Tjuabar)": 5,
+  "sketch items excluded: not Kulalao Paiwan (marked Tjuaqatsiɫay)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked Tjukuvuɫ)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked other Paiwan dialects)": 1,
+  "sketch items excluded: not Kulalao Paiwan (marked other dialects)": 2,
+  "sketch items excluded: not Kulalao Paiwan (marked Ɫarəkrək)": 1,
+  "sketch items excluded: starred (hypothetical or unattested) form": 10,
+  "sketch items read": 1536,
+  "sketch sentences with a word-by-word gloss tier": 27,
+  "sketch words whose form has several entries: added to the one entry with that meaning": 12,
+  "sketch words whose form has several entries: new entry": 8,
+  "sketch words: affixes left out (affixes get no record)": 57,
+  "sketch words: new entry": 256,
+  "sketch words: same form and translation as a dictionary entry (dropped)": 156,
+  "sketch words: translation added to the dictionary entry with the same form": 321,
+  "source units with no record of their own (rejected.tsv)": 1325
+ },
+ "lists": {
+  "equivalents left as printed": [
+   {
+    "id": "p068_15",
+    "form": "det",
+    "printed": "(= {dut}, q.v.)",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p076_17",
+    "form": "djele",
+    "printed": "(= {djulu})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p080_14",
+    "form": "djum",
+    "printed": "(= {adjum}; cf. also {idjum}, {djaum})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p127_04",
+    "form": "kumkum",
+    "printed": "(= {kutkut})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p128_19",
+    "form": "kutkut",
+    "printed": "(= {kumkum})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p149_04",
+    "form": "ladenga",
+    "printed": "(= {langeda})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p153_16",
+    "form": "lapit",
+    "printed": "(= {latip}, {labits}, {latsip})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p164_33",
+    "form": "lislis",
+    "printed": "(= {ɫisɫis})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p170_34",
+    "form": "luvluv",
+    "printed": "(= {levlev})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p180_01",
+    "form": "nanang",
+    "printed": "(= {panang})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p193_23",
+    "form": "panang",
+    "printed": "(= {nanang})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p200_37",
+    "form": "piɫaq",
+    "printed": "(= {piɫay})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p202_02",
+    "form": "pitseq",
+    "printed": "(= OD {pitsuq})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p202_19",
+    "form": "pitsuq",
+    "printed": "(= W {pitseq})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p220_01",
+    "form": "qazaɫa",
+    "printed": "(= {qaɫaɫay})",
+    "why": "2 different definitions"
+   },
+   {
+    "id": "p221_06",
+    "form": "qeḍat",
+    "printed": "(= {qedat})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p223_25",
+    "form": "qepez",
+    "printed": "(= {qeɫepetj})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p231_35",
+    "form": "qudjereɫ",
+    "printed": "(= {qudjiɫ})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p232_10",
+    "form": "quḍesing",
+    "printed": "(= {ḍuqesing})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p245_25",
+    "form": "retjretj",
+    "printed": "(= {regreg})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p262_15",
+    "form": "semsem",
+    "printed": "(= {sengseng})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p275_14",
+    "form": "taip",
+    "printed": "(= {taɫip})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p289_27",
+    "form": "tjaɫava",
+    "printed": "(= {rangez})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p290_14",
+    "form": "tjaɫuḍ",
+    "printed": "(= W {tjaɫudj})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p297_27",
+    "form": "tjezuq",
+    "printed": "(= {tezu})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p298_04",
+    "form": "tjiḍik",
+    "printed": "(= W {tjazek})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p315_20",
+    "form": "tseqit",
+    "printed": "(= {teqits})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p315_27",
+    "form": "tseraqut",
+    "printed": "(= {tselaqut}; see under {laqut})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p315_37",
+    "form": "tsetek",
+    "printed": "(= {tetsek})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p317_15",
+    "form": "tsidjing",
+    "printed": "(= {tsiɫik}, {tsiɫing})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p347_04",
+    "form": "vetenik",
+    "printed": "(= {vetjenik})",
+    "why": "no entry for that word"
+   },
+   {
+    "id": "p347_28",
+    "form": "vetjus",
+    "printed": "(= {etses})",
+    "why": "no entry for that word"
+   }
+  ],
+  "equivalents given the translation of the word they point to": [
+   {
+    "id": "p161_26",
+    "form": "liɫay",
+    "printed": "(= {riɫay})",
+    "now": "a skinny person (cf. W {liɫay} skinny) (= {riɫay})"
+   },
+   {
+    "id": "p211_25",
+    "form": "qalem",
+    "printed": "(= {qam})",
+    "now": "pangolin, ant-eater (OD {qalem}) (= {qam})"
+   },
+   {
+    "id": "p229_19",
+    "form": "qim",
+    "printed": "(= {kim})",
+    "now": "to search for (= {kim})"
+   },
+   {
+    "id": "p246_07",
+    "form": "ridjay",
+    "printed": "(= {riɫay})",
+    "now": "a skinny person (cf. W {liɫay} skinny) (= {riɫay})"
+   },
+   {
+    "id": "p316_17",
+    "form": "tseveng",
+    "printed": "(= {tsevung})",
+    "now": "to meet; something held in common (as field jointly owned) (= {tsevung})"
+   }
+  ],
+  "pointer-only lines (reference kept as a note, no translation)": [
+   {
+    "id": "p053_20",
+    "form": "adjum",
+    "note": "cf. djum, djaum needle, idjum point"
+   },
+   {
+    "id": "p055_01",
+    "form": "aɫi",
+    "note": "cf. maɫi"
+   },
+   {
+    "id": "p056_05",
+    "form": "alang",
+    "note": "cf. lang"
+   },
+   {
+    "id": "p058_26",
+    "form": "angats",
+    "note": "see pangats bee/wasp; pangangats Ardisia brevicaulis"
+   },
+   {
+    "id": "p059_03",
+    "form": "aqup",
+    "note": "see pinaqup wash face"
+   },
+   {
+    "id": "p059_19",
+    "form": "a ravats",
+    "note": "see ravats extremely"
+   },
+   {
+    "id": "p059_30",
+    "form": "asak",
+    "note": "cf. vasak to clear the way"
+   },
+   {
+    "id": "p060_21",
+    "form": "avak",
+    "note": "cf. vavak soul"
+   },
+   {
+    "id": "p062_02",
+    "form": "babang",
+    "note": "see tjababang blister"
+   },
+   {
+    "id": "p066_28",
+    "form": "burus",
+    "note": "cf. bures"
+   },
+   {
+    "id": "p067_15",
+    "form": "dali",
+    "note": "cf. djali"
+   },
+   {
+    "id": "p068_15",
+    "form": "det",
+    "note": "= dut, q.v."
+   },
+   {
+    "id": "p069_02",
+    "form": "dipu",
+    "note": "cf. sipu to feel for, grope"
+   },
+   {
+    "id": "p069_25",
+    "form": "dut",
+    "note": "cf. det"
+   },
+   {
+    "id": "p070_08",
+    "form": "djakatj",
+    "note": "cf. djakadjak"
+   },
+   {
+    "id": "p071_41",
+    "form": "djali",
+    "note": "cf. dali"
+   },
+   {
+    "id": "p075_33",
+    "form": "djeɫapa",
+    "note": "cf. ɫapa planing-tool"
+   },
+   {
+    "id": "p076_04",
+    "form": "djeɫem",
+    "note": "cf. qudjeɫem smooth"
+   },
+   {
+    "id": "p076_17",
+    "form": "djele",
+    "note": "= djulu"
+   },
+   {
+    "id": "p077_13",
+    "form": "djerakuts",
+    "note": "cf. djakuts grab"
+   },
+   {
+    "id": "p080_14",
+    "form": "djum",
+    "note": "= adjum; cf. also idjum, djaum"
+   },
+   {
+    "id": "p082_24",
+    "form": "ḍamiqi",
+    "note": "cf. qimi cheek"
+   },
+   {
+    "id": "p085_13",
+    "form": "ḍengḍeng",
+    "note": "cf. djengdjeng"
+   },
+   {
+    "id": "p088_13",
+    "form": "ḍumul",
+    "note": "cf. ḍimul fist"
+   },
+   {
+    "id": "p089_34",
+    "form": "eɫay",
+    "note": "cf. saysay"
+   },
+   {
+    "id": "p090_26",
+    "form": "etses",
+    "note": "cf. getses nip head of grain"
+   },
+   {
+    "id": "p090_28",
+    "form": "etses",
+    "note": "cf. vetjus promise"
+   },
+   {
+    "id": "p091_06",
+    "form": "gaga",
+    "note": "cf. gaɫ"
+   },
+   {
+    "id": "p094_05",
+    "form": "gerger",
+    "note": "see also igerger tremble"
+   },
+   {
+    "id": "p095_31",
+    "form": "gitsiɫ",
+    "note": "cf. gatsaɫ stand"
+   },
+   {
+    "id": "p096_13",
+    "form": "guɫats",
+    "note": "cf. gumats scratch"
+   },
+   {
+    "id": "p097_25",
+    "form": "gutsguts",
+    "note": "cf. gumats, garuts"
+   },
+   {
+    "id": "p099_31",
+    "form": "igeges",
+    "note": "cf. ɫeges stand"
+   },
+   {
+    "id": "p101_06",
+    "form": "inekup",
+    "note": "restructured from nekup ?"
+   },
+   {
+    "id": "p101_09",
+    "form": "inepetj",
+    "note": "restructured from nepetj ?"
+   },
+   {
+    "id": "p101_13",
+    "form": "inequt",
+    "note": "restructured from nequt ?"
+   },
+   {
+    "id": "p101_18",
+    "form": "inesug",
+    "note": "restructured from nesug ?"
+   },
+   {
+    "id": "p101_22",
+    "form": "inevar",
+    "note": "restructured from nevar ?"
+   },
+   {
+    "id": "p107_01",
+    "form": "kakimi",
+    "note": "cf. tsimi"
+   },
+   {
+    "id": "p115_17",
+    "form": "keɫ",
+    "note": "cf. ekeɫ run"
+   },
+   {
+    "id": "p116_31",
+    "form": "kelip",
+    "note": "cf. kipkip eyelash"
+   },
+   {
+    "id": "p119_05",
+    "form": "ketsu",
+    "note": "cf. kats bite"
+   },
+   {
+    "id": "p121_22",
+    "form": "kip",
+    "note": "cf. kipkip ibid; kelip drowsy"
+   },
+   {
+    "id": "p127_04",
+    "form": "kumkum",
+    "note": "= kutkut"
+   },
+   {
+    "id": "p128_19",
+    "form": "kutkut",
+    "note": "= kumkum"
+   },
+   {
+    "id": "p130_01",
+    "form": "kuyats",
+    "note": "cf. kuya bad"
+   },
+   {
+    "id": "p131_25",
+    "form": "ɫakits",
+    "note": "cf. ɫaketj button"
+   },
+   {
+    "id": "p132_17",
+    "form": "ɫaɫinga",
+    "note": "cf. ɫinga desire"
+   },
+   {
+    "id": "p136_22",
+    "form": "ɫava",
+    "note": "cf. rangez"
+   },
+   {
+    "id": "p139_17",
+    "form": "ɫelay",
+    "note": "cf. ɫaluay clear"
+   },
+   {
+    "id": "p143_25",
+    "form": "ɫinga",
+    "note": "cf. ɫaɫinga hide behind"
+   },
+   {
+    "id": "p149_04",
+    "form": "ladenga",
+    "note": "= langeda"
+   },
+   {
+    "id": "p151_06",
+    "form": "laɫuay",
+    "note": "cf. ɫaluay"
+   },
+   {
+    "id": "p151_25",
+    "form": "lamedj",
+    "note": "cf. lamequdj"
+   },
+   {
+    "id": "p151_30",
+    "form": "lamequdj",
+    "note": "cf. lamedj"
+   },
+   {
+    "id": "p152_30",
+    "form": "langeda",
+    "note": "cf. OD ladenga"
+   },
+   {
+    "id": "p153_16",
+    "form": "lapit",
+    "note": "= latip, labits, latsip"
+   },
+   {
+    "id": "p153_36",
+    "form": "laqut",
+    "note": "cf. lunay"
+   },
+   {
+    "id": "p153_39",
+    "form": "laqut",
+    "note": "cf. laqit, latuq"
+   },
+   {
+    "id": "p154_09",
+    "form": "latuq",
+    "note": "cf. laqut, laqit"
+   },
+   {
+    "id": "p162_16",
+    "form": "limequ",
+    "note": "cf. limeqe swallow, lamedj/lamequdj swallow; limudj"
+   },
+   {
+    "id": "p162_21",
+    "form": "limu",
+    "note": "cf. limudj"
+   },
+   {
+    "id": "p163_07",
+    "form": "lingaw",
+    "note": "cf. ɫingaw echo"
+   },
+   {
+    "id": "p164_33",
+    "form": "lislis",
+    "note": "= ɫisɫis"
+   },
+   {
+    "id": "p166_05",
+    "form": "livay",
+    "note": "cf. qulivay yellow"
+   },
+   {
+    "id": "p166_22",
+    "form": "livunay",
+    "note": "cf. liqaqut stark naked"
+   },
+   {
+    "id": "p168_31",
+    "form": "lumaɫ",
+    "note": "cf. uma different"
+   },
+   {
+    "id": "p170_34",
+    "form": "luvluv",
+    "note": "= levlev"
+   },
+   {
+    "id": "p171_33",
+    "form": "maɫi",
+    "note": "cf. aɫi different, strange"
+   },
+   {
+    "id": "p175_03",
+    "form": "meqe",
+    "note": "see mequ, mequdj, lamudj"
+   },
+   {
+    "id": "p175_06",
+    "form": "mequ",
+    "note": "see meqe, mequdj, lamudj"
+   },
+   {
+    "id": "p175_10",
+    "form": "mequdj",
+    "note": "cf. lamedj to swallow; meqe, mequ"
+   },
+   {
+    "id": "p178_24",
+    "form": "murmur",
+    "note": "cf. murumur"
+   },
+   {
+    "id": "p179_01",
+    "form": "mutjmutj",
+    "note": "cf. tjimutj to taste"
+   },
+   {
+    "id": "p180_01",
+    "form": "nanang",
+    "note": "= panang"
+   },
+   {
+    "id": "p181_30",
+    "form": "nesi",
+    "note": "cf. nasi breath, life"
+   },
+   {
+    "id": "p193_23",
+    "form": "panang",
+    "note": "= nanang"
+   },
+   {
+    "id": "p198_38",
+    "form": "perak",
+    "note": "cf. tseperak break to pieces"
+   },
+   {
+    "id": "p199_08",
+    "form": "peraw",
+    "note": "cf. pulaw drunkenness"
+   },
+   {
+    "id": "p199_15",
+    "form": "perper",
+    "note": "cf. petspets flap wings"
+   },
+   {
+    "id": "p200_37",
+    "form": "piɫaq",
+    "note": "= piɫay"
+   },
+   {
+    "id": "p202_02",
+    "form": "pitseq",
+    "note": "= OD pitsuq"
+   },
+   {
+    "id": "p202_19",
+    "form": "pitsuq",
+    "note": "= W pitseq"
+   },
+   {
+    "id": "p204_08",
+    "form": "puɫu",
+    "note": "cf. tapuɫu one's lap; ramuɫu sad"
+   },
+   {
+    "id": "p213_03",
+    "form": "qanipi",
+    "note": "cf. qaripi W squashed flat"
+   },
+   {
+    "id": "p220_01",
+    "form": "qazaɫa",
+    "note": "= qaɫaɫay"
+   },
+   {
+    "id": "p220_10",
+    "form": "qedat",
+    "note": "cf. qedi boundary"
+   },
+   {
+    "id": "p220_23",
+    "form": "qedi",
+    "note": "cf. qedat"
+   },
+   {
+    "id": "p221_06",
+    "form": "qeḍat",
+    "note": "= qedat"
+   },
+   {
+    "id": "p221_19",
+    "form": "qeɫepetj",
+    "note": "cf. qepez to hold breath"
+   },
+   {
+    "id": "p222_17",
+    "form": "qelaɫ",
+    "note": "cf. tsuqelaɫ bone"
+   },
+   {
+    "id": "p223_25",
+    "form": "qepez",
+    "note": "= qeɫepetj"
+   },
+   {
+    "id": "p226_36",
+    "form": "qevets",
+    "note": "cf. qevet embrace"
+   },
+   {
+    "id": "p227_19",
+    "form": "qezip",
+    "note": "cf. quzip alive"
+   },
+   {
+    "id": "p227_26",
+    "form": "qiaqi",
+    "note": "cf. ngiangi hubbub"
+   },
+   {
+    "id": "p228_24",
+    "form": "qiɫem",
+    "note": "cf. qiɫqiɫ"
+   },
+   {
+    "id": "p228_36",
+    "form": "qiɫqiɫ",
+    "note": "cf. qiɫem"
+   },
+   {
+    "id": "p231_35",
+    "form": "qudjereɫ",
+    "note": "= qudjiɫ"
+   },
+   {
+    "id": "p232_10",
+    "form": "quḍesing",
+    "note": "= ḍuqesing"
+   },
+   {
+    "id": "p232_15",
+    "form": "quɫa",
+    "note": "cf. quɫaɫa"
+   },
+   {
+    "id": "p232_20",
+    "form": "quɫaɫa",
+    "note": "cf. quɫa"
+   },
+   {
+    "id": "p235_16",
+    "form": "qumaq",
+    "note": "cf. umaq house"
+   },
+   {
+    "id": "p236_08",
+    "form": "ququ",
+    "note": "cf. qulu head"
+   },
+   {
+    "id": "p238_19",
+    "form": "quzem",
+    "note": "cf. zem dark"
+   },
+   {
+    "id": "p242_01",
+    "form": "rasudj",
+    "note": "cf. rimasudj clean, arrange house"
+   },
+   {
+    "id": "p244_04",
+    "form": "regreg",
+    "note": "cf. retjretj, rezrez"
+   },
+   {
+    "id": "p244_38",
+    "form": "rengez",
+    "note": "cf. raung ambush"
+   },
+   {
+    "id": "p245_25",
+    "form": "retjretj",
+    "note": "= regreg"
+   },
+   {
+    "id": "p245_32",
+    "form": "rezrez",
+    "note": "cf. retjretj, regreg"
+   },
+   {
+    "id": "p246_25",
+    "form": "rimasudj",
+    "note": "cf. rasudj well-aligned, in agreement"
+   },
+   {
+    "id": "p251_13",
+    "form": "sa-",
+    "note": "cf. sane-"
+   },
+   {
+    "id": "p262_15",
+    "form": "semsem",
+    "note": "= sengseng"
+   },
+   {
+    "id": "p262_20",
+    "form": "senaw",
+    "note": "cf. vanaw bathe"
+   },
+   {
+    "id": "p263_01",
+    "form": "sengseng",
+    "note": "cf. semsem W throb"
+   },
+   {
+    "id": "p266_06",
+    "form": "sidjisidj",
+    "note": "cf. silidj to slide"
+   },
+   {
+    "id": "p266_14",
+    "form": "sika",
+    "note": "cf. sekam mat"
+   },
+   {
+    "id": "p267_06",
+    "form": "silidj",
+    "note": "cf. sidjisidj slide, scoot; sili tilt"
+   },
+   {
+    "id": "p268_07",
+    "form": "sipu",
+    "note": "cf. dipu grope"
+   },
+   {
+    "id": "p269_35",
+    "form": "suay",
+    "note": "cf. tsuay long time"
+   },
+   {
+    "id": "p272_15",
+    "form": "suqem",
+    "note": "cf. subek cover for mouth and nostrils"
+   },
+   {
+    "id": "p275_14",
+    "form": "taip",
+    "note": "= taɫip"
+   },
+   {
+    "id": "p275_32",
+    "form": "taɫip",
+    "note": "cf. W taip"
+   },
+   {
+    "id": "p283_06",
+    "form": "tetsek",
+    "note": "cf. tsetek OD ibid."
+   },
+   {
+    "id": "p289_27",
+    "form": "tjaɫava",
+    "note": "= rangez"
+   },
+   {
+    "id": "p290_14",
+    "form": "tjaɫuḍ",
+    "note": "= W tjaɫudj"
+   },
+   {
+    "id": "p292_18",
+    "form": "tjaptjap",
+    "note": "cf. tjapis"
+   },
+   {
+    "id": "p295_08",
+    "form": "tjeɫak",
+    "note": "cf. tselaq split"
+   },
+   {
+    "id": "p297_27",
+    "form": "tjezuq",
+    "note": "= tezu"
+   },
+   {
+    "id": "p298_04",
+    "form": "tjiḍik",
+    "note": "= W tjazek"
+   },
+   {
+    "id": "p298_15",
+    "form": "tjikaw",
+    "note": "cf. tsiqaw fish"
+   },
+   {
+    "id": "p299_01",
+    "form": "tjimutj",
+    "note": "cf. mutjmutj suckle"
+   },
+   {
+    "id": "p300_31",
+    "form": "tjuḍuk",
+    "note": "cf. tuluq jump"
+   },
+   {
+    "id": "p303_14",
+    "form": "tjuriking",
+    "note": "cf. viking curved"
+   },
+   {
+    "id": "p305_21",
+    "form": "tsairag",
+    "note": "cf. OD sairag"
+   },
+   {
+    "id": "p309_26",
+    "form": "tsau",
+    "note": "cf. also tsavan"
+   },
+   {
+    "id": "p310_19",
+    "form": "tsavan",
+    "note": "cf. tsau"
+   },
+   {
+    "id": "p314_36",
+    "form": "tseperak",
+    "note": "cf. perak to spread, ooze"
+   },
+   {
+    "id": "p315_20",
+    "form": "tseqit",
+    "note": "= teqits"
+   },
+   {
+    "id": "p315_27",
+    "form": "tseraqut",
+    "note": "= tselaqut; see under laqut"
+   },
+   {
+    "id": "p315_29",
+    "form": "tseratsak",
+    "note": "cf. tsarak startled"
+   },
+   {
+    "id": "p315_33",
+    "form": "tseris",
+    "note": "cf. pa-tsekis make fire with flint and steel"
+   },
+   {
+    "id": "p315_37",
+    "form": "tsetek",
+    "note": "= tetsek"
+   },
+   {
+    "id": "p317_11",
+    "form": "tsidiɫ",
+    "note": "cf. OD tsiziɫ"
+   },
+   {
+    "id": "p317_15",
+    "form": "tsidjing",
+    "note": "= tsiɫik, tsiɫing"
+   },
+   {
+    "id": "p318_12",
+    "form": "tsiling",
+    "note": "variant tsingil"
+   },
+   {
+    "id": "p319_09",
+    "form": "tsingil",
+    "note": "variant tsiling"
+   },
+   {
+    "id": "p326_02",
+    "form": "uḍu",
+    "note": "cf. puḍu swelling, pudenda in estrus; qamuḍu abdomen"
+   },
+   {
+    "id": "p335_06",
+    "form": "valak",
+    "note": "cf. velak swell up; selak swell, rise"
+   },
+   {
+    "id": "p336_09",
+    "form": "valingaɫaw",
+    "note": "cf. vulingaɫaw coil up"
+   },
+   {
+    "id": "p336_26",
+    "form": "valit",
+    "note": "cf. valet do in return"
+   },
+   {
+    "id": "p337_22",
+    "form": "vanaw",
+    "note": "cf. djanaw lake; senaw to wash"
+   },
+   {
+    "id": "p344_18",
+    "form": "veɫu",
+    "note": "cf. veɫuts pull out grass"
+   },
+   {
+    "id": "p344_30",
+    "form": "velak",
+    "note": "cf. selak swell; valak swell, protrude"
+   },
+   {
+    "id": "p346_29",
+    "form": "veriɫats",
+    "note": "cf. beriɫats torn up"
+   },
+   {
+    "id": "p347_04",
+    "form": "vetenik",
+    "note": "= vetjenik"
+   },
+   {
+    "id": "p347_28",
+    "form": "vetjus",
+    "note": "= etses"
+   },
+   {
+    "id": "p350_22",
+    "form": "virengits",
+    "note": "see also under rengets wrinkle"
+   },
+   {
+    "id": "p351_17",
+    "form": "vu",
+    "note": "see variants T ruvu, W uvu"
+   },
+   {
+    "id": "p351_24",
+    "form": "vua",
+    "note": "cf. vuak hatch"
+   },
+   {
+    "id": "p358_17",
+    "form": "zalu",
+    "note": "cf. saɫu satisfied, in agreement"
+   }
+  ],
+  "cross-listing lines with several forms": [
+   {
+    "id": "p065_28",
+    "printed": "bulu : sabulu/tsabulu (orchid)",
+    "records": [
+     [
+      "sabulu",
+      "orchid"
+     ],
+     [
+      "tsabulu",
+      "orchid"
+     ]
+    ]
+   },
+   {
+    "id": "p068_07",
+    "printed": "denga : ladenga/langeda (hear)",
+    "records": [
+     [
+      "ladenga",
+      "hear"
+     ],
+     [
+      "langeda",
+      "hear"
+     ]
+    ]
+   },
+   {
+    "id": "p068_09",
+    "printed": "dep : tedep (enter), {ledep} (dive, plunge)",
+    "records": [
+     [
+      "tedep",
+      "enter"
+     ],
+     [
+      "ledep",
+      "dive, plunge"
+     ]
+    ]
+   },
+   {
+    "id": "p069_11",
+    "printed": "duat : viduat/viguat ribs",
+    "records": [
+     [
+      "viduat",
+      "ribs"
+     ],
+     [
+      "viguat",
+      "ribs"
+     ]
+    ]
+   },
+   {
+    "id": "p082_20",
+    "printed": "ḍaluqesing : ḍuqesing / quḍesing (somersault)",
+    "records": [
+     [
+      "ḍuqesing",
+      "somersault"
+     ],
+     [
+      "quḍesing",
+      "somersault"
+     ]
+    ]
+   },
+   {
+    "id": "p085_09",
+    "printed": "ḍemeng : ḍaḍemeng/ḍamemeng bird (sp.)",
+    "records": [
+     [
+      "ḍaḍemeng",
+      "bird (sp.)"
+     ],
+     [
+      "ḍamemeng",
+      "bird (sp.)"
+     ]
+    ]
+   },
+   {
+    "id": "p089_19",
+    "printed": "edep : ledep (dive), {tedep} (enter)",
+    "records": [
+     [
+      "ledep",
+      "dive"
+     ],
+     [
+      "tedep",
+      "enter"
+     ]
+    ]
+   },
+   {
+    "id": "p119_10",
+    "printed": "keza : tjekeza (bridge); {likezaɫ} (trivet, 3-stone fireplace)",
+    "records": [
+     [
+      "tjekeza",
+      "bridge"
+     ],
+     [
+      "likezaɫ",
+      "trivet, 3-stone fireplace"
+     ]
+    ]
+   },
+   {
+    "id": "p131_30",
+    "printed": "ɫaɫa : quɫaɫá-n (dim light); {luɫaɫa} millet (sp.); {vuɫaɫa} ready to harvest (tree beans)",
+    "records": [
+     [
+      "quɫaɫá-n",
+      "dim light"
+     ],
+     [
+      "luɫaɫa",
+      "millet (sp.)"
+     ],
+     [
+      "vuɫaɫa",
+      "ready to harvest (tree beans)"
+     ]
+    ]
+   },
+   {
+    "id": "p132_01",
+    "printed": "ɫaɫay : qaɫaɫay testicles (cf. {uqaɫay} male); {tjavuɫaɫay} Pratia nummularia, Desmodium quinque-petalum",
+    "records": [
+     [
+      "qaɫaɫay",
+      "testicles (cf. {uqaɫay} male)"
+     ],
+     [
+      "tjavuɫaɫay",
+      "Pratia nummularia, Desmodium quinque-petalum"
+     ]
+    ]
+   },
+   {
+    "id": "p132_27",
+    "printed": "ɫaɫuy : puɫaɫuyan (adult masculine name; juvenile form {ɫua}); {liɫaɫuy} (adult feminine name)",
+    "records": [
+     [
+      "puɫaɫuyan",
+      "adult masculine name; juvenile form {ɫua}"
+     ],
+     [
+      "liɫaɫuy",
+      "adult feminine name"
+     ]
+    ]
+   },
+   {
+    "id": "p135_31",
+    "printed": "ɫau : guɫaɫau dog-louse; {ɫauɫau} crazy (?)",
+    "records": [
+     [
+      "guɫaɫau",
+      "dog-louse"
+     ],
+     [
+      "ɫauɫau",
+      "crazy (?)"
+     ]
+    ]
+   },
+   {
+    "id": "p138_05",
+    "printed": "ɫaw : ɫawɫaw (oil); {liɫaw} (beads of oil on water); {vuliɫawɫaw} whirlwind; {vulingaɫaw} (coil up)",
+    "records": [
+     [
+      "ɫawɫaw",
+      "oil"
+     ],
+     [
+      "liɫaw",
+      "beads of oil on water"
+     ],
+     [
+      "vuliɫawɫaw",
+      "whirlwind"
+     ],
+     [
+      "vulingaɫaw",
+      "coil up"
+     ]
+    ]
+   },
+   {
+    "id": "p141_16",
+    "printed": "ɫetjuk : ɫaɫetjukan (musical bow); {vaɫetjuk} (citrus)",
+    "records": [
+     [
+      "ɫaɫetjukan",
+      "musical bow"
+     ],
+     [
+      "vaɫetjuk",
+      "citrus"
+     ]
+    ]
+   },
+   {
+    "id": "p146_12",
+    "printed": "ɫuaq : viɫuaq (Oreopanax formosana, Hibiscus mutabilis); {tjavaɫuaq} (give new life)",
+    "records": [
+     [
+      "viɫuaq",
+      "Oreopanax formosana, Hibiscus mutabilis"
+     ],
+     [
+      "tjavaɫuaq",
+      "give new life"
+     ]
+    ]
+   },
+   {
+    "id": "p179_27",
+    "printed": "nalu : vanalu (swollen lymph gland); {vunalu} (fledgling)",
+    "records": [
+     [
+      "vanalu",
+      "swollen lymph gland"
+     ],
+     [
+      "vunalu",
+      "fledgling"
+     ]
+    ]
+   },
+   {
+    "id": "p179_32",
+    "printed": "nana : palinana sweet potato (sp.); {valinana} (ibid.)",
+    "records": [
+     [
+      "palinana",
+      "sweet potato (sp.)"
+     ],
+     [
+      "valinana",
+      "ibid."
+     ]
+    ]
+   },
+   {
+    "id": "p180_31",
+    "printed": "naw : djanaw (lake), {senaw} (to wash), {vanaw} (to bathe)",
+    "records": [
+     [
+      "djanaw",
+      "lake"
+     ],
+     [
+      "senaw",
+      "to wash"
+     ],
+     [
+      "vanaw",
+      "to bathe"
+     ]
+    ]
+   },
+   {
+    "id": "p185_11",
+    "printed": "ngedi : ringedi Pseudodrynaria cornans; {tangedingedi} (high bluff)",
+    "records": [
+     [
+      "ringedi",
+      "Pseudodrynaria cornans"
+     ],
+     [
+      "tangedingedi",
+      "high bluff"
+     ]
+    ]
+   },
+   {
+    "id": "p185_28",
+    "printed": "ngela : ingela (tree sp.); {zengela} Vitex negundo",
+    "records": [
+     [
+      "ingela",
+      "tree sp."
+     ],
+     [
+      "zengela",
+      "Vitex negundo"
+     ]
+    ]
+   },
+   {
+    "id": "p185_30",
+    "printed": "ngelay : tjengelay (to like); {vungelay} (pregnant)",
+    "records": [
+     [
+      "tjengelay",
+      "to like"
+     ],
+     [
+      "vungelay",
+      "pregnant"
+     ]
+    ]
+   },
+   {
+    "id": "p186_25",
+    "printed": "ngesel : qangesel odor of excrement; {dingesel} (horrid-looking); {djingesel} /(hit with fist)",
+    "records": [
+     [
+      "qangesel",
+      "odor of excrement"
+     ],
+     [
+      "dingesel",
+      "horrid-looking"
+     ],
+     [
+      "djingesel",
+      "/(hit with fist)"
+     ]
+    ]
+   },
+   {
+    "id": "p199_01",
+    "printed": "perang : qiperang (scatter); {djeperang} (moss, lichen)",
+    "records": [
+     [
+      "qiperang",
+      "scatter"
+     ],
+     [
+      "djeperang",
+      "moss, lichen"
+     ]
+    ]
+   },
+   {
+    "id": "p224_34",
+    "printed": "qesing : ḍuqesing (somersault); {ḍaluqesing} (somersault); {vaqesing} (sneeze)",
+    "records": [
+     [
+      "ḍuqesing",
+      "somersault"
+     ],
+     [
+      "ḍaluqesing",
+      "somersault"
+     ],
+     [
+      "vaqesing",
+      "sneeze"
+     ]
+    ]
+   },
+   {
+    "id": "p224_35",
+    "printed": "qesip : djaqesip (animal's foreleg); {qaresip} (insect sp.)",
+    "records": [
+     [
+      "djaqesip",
+      "animal's foreleg"
+     ],
+     [
+      "qaresip",
+      "insect sp."
+     ]
+    ]
+   },
+   {
+    "id": "p238_06",
+    "printed": "quvu : qaluvu (brushwood fence); {qaruvu} (in a mess)",
+    "records": [
+     [
+      "qaluvu",
+      "brushwood fence"
+     ],
+     [
+      "qaruvu",
+      "in a mess"
+     ]
+    ]
+   },
+   {
+    "id": "p241_26",
+    "printed": "rarat : qararat pebbles; {vararat} woody interior of rattan vine",
+    "records": [
+     [
+      "qararat",
+      "pebbles"
+     ],
+     [
+      "vararat",
+      "woody interior of rattan vine"
+     ]
+    ]
+   },
+   {
+    "id": "p243_13",
+    "printed": "ravay : raɫavay (prepare for); {liɫavay} white heron",
+    "records": [
+     [
+      "raɫavay",
+      "prepare for"
+     ],
+     [
+      "liɫavay",
+      "white heron"
+     ]
+    ]
+   },
+   {
+    "id": "p244_22",
+    "printed": "reɫay : djereɫay algae, moss; {ɫa pa-u-reɫay} (house name)",
+    "records": [
+     [
+      "djereɫay",
+      "algae, moss"
+     ],
+     [
+      "ɫa pa-u-reɫay",
+      "house name"
+     ]
+    ]
+   },
+   {
+    "id": "p245_04",
+    "printed": "repus : qerepus, qurepus cloud",
+    "records": [
+     [
+      "qerepus",
+      "cloud"
+     ],
+     [
+      "qurepus",
+      "cloud"
+     ]
+    ]
+   },
+   {
+    "id": "p270_06",
+    "printed": "sudj : rasudj, rimasudj (arranged, aligned)",
+    "records": [
+     [
+      "rasudj",
+      "arranged, aligned"
+     ],
+     [
+      "rimasudj",
+      "arranged, aligned"
+     ]
+    ]
+   },
+   {
+    "id": "p282_19",
+    "printed": "tengits : lutengits wry face, grimace; {vitengits} to make faces",
+    "records": [
+     [
+      "lutengits",
+      "wry face, grimace"
+     ],
+     [
+      "vitengits",
+      "to make faces"
+     ]
+    ]
+   },
+   {
+    "id": "p314_11",
+    "printed": "tsengel : qetsengel (black); {vetsengel} (headache)",
+    "records": [
+     [
+      "qetsengel",
+      "black"
+     ],
+     [
+      "vetsengel",
+      "headache"
+     ]
+    ]
+   },
+   {
+    "id": "p317_07",
+    "printed": "tsiar : vetsiar (flower; successful hunter); {vutsiar} (flower)",
+    "records": [
+     [
+      "vetsiar",
+      "flower; successful hunter"
+     ],
+     [
+      "vutsiar",
+      "flower"
+     ]
+    ]
+   },
+   {
+    "id": "p318_15",
+    "printed": "tsilu : qetsilu (egg); {quɫimatsilu} Ampelopsis heterophylla",
+    "records": [
+     [
+      "qetsilu",
+      "egg"
+     ],
+     [
+      "quɫimatsilu",
+      "Ampelopsis heterophylla"
+     ]
+    ]
+   },
+   {
+    "id": "p325_32",
+    "printed": "uḍing : tjauḍing (bells); {vare-tja-uḍing} (vine sp.)",
+    "records": [
+     [
+      "tjauḍing",
+      "bells"
+     ],
+     [
+      "vare-tja-uḍing",
+      "vine sp."
+     ]
+    ]
+   },
+   {
+    "id": "p328_01",
+    "printed": "uli : saraulian (hunting-exploit song); {saulian} (plant sp.); {ɫa} {laulian} (house name)",
+    "records": [
+     [
+      "saraulian",
+      "hunting-exploit song"
+     ],
+     [
+      "saulian",
+      "plant sp."
+     ],
+     [
+      "ɫa laulian",
+      "house name"
+     ]
+    ]
+   },
+   {
+    "id": "p330_08",
+    "printed": "uru : ḍauru dried taro; {sauru} (adult masculine name; juvenile form {auɫu})",
+    "records": [
+     [
+      "ḍauru",
+      "dried taro"
+     ],
+     [
+      "sauru",
+      "adult masculine name; juvenile form {auɫu}"
+     ]
+    ]
+   },
+   {
+    "id": "p331_02",
+    "printed": "uzung : ɫauzung Trema orientalis; {qauzung} cockroach",
+    "records": [
+     [
+      "ɫauzung",
+      "Trema orientalis"
+     ],
+     [
+      "qauzung",
+      "cockroach"
+     ]
+    ]
+   },
+   {
+    "id": "p334_05",
+    "printed": "vaɫung : livaɫung (Q bark of bamboo); {ɫa pa-va-vaɫung} (house name)",
+    "records": [
+     [
+      "livaɫung",
+      "Q bark of bamboo"
+     ],
+     [
+      "ɫa pa-va-vaɫung",
+      "house name"
+     ]
+    ]
+   },
+   {
+    "id": "p335_19",
+    "printed": "valek : vavalek small moth (sp.); {ɫivalek} (Clerodendron trichotomum)",
+    "records": [
+     [
+      "vavalek",
+      "small moth (sp.)"
+     ],
+     [
+      "ɫivalek",
+      "Clerodendron trichotomum"
+     ]
+    ]
+   },
+   {
+    "id": "p337_27",
+    "printed": "vanga : vaɫanga (wing); {valanga} (mortar)",
+    "records": [
+     [
+      "vaɫanga",
+      "wing"
+     ],
+     [
+      "valanga",
+      "mortar"
+     ]
+    ]
+   },
+   {
+    "id": "p343_04",
+    "printed": "vawvaw : qulivawvaw (mosquito net); {qutsivawvaw} (firefly)",
+    "records": [
+     [
+      "qulivawvaw",
+      "mosquito net"
+     ],
+     [
+      "qutsivawvaw",
+      "firefly"
+     ]
+    ]
+   },
+   {
+    "id": "p353_02",
+    "printed": "vuɫung : livuɫung bark of areca palm or bamboo; {ɫa pa-va-vuɫung} (house name)",
+    "records": [
+     [
+      "livuɫung",
+      "bark of areca palm or bamboo"
+     ],
+     [
+      "ɫa pa-va-vuɫung",
+      "house name"
+     ]
+    ]
+   }
+  ],
+  "forms with a slash that is neither an infix nor an alternative": [
+   "ḍ/alemḍem"
+  ],
+  "labelled variant forms given the entry's gloss": [
+   {
+    "id": "p085_05",
+    "printed": "ḍemel (1) : keḍemel (thick); W {kuḍemel}",
+    "record": "W kuḍemel: (thick)"
+   },
+   {
+    "id": "p175_29",
+    "printed": "metsaw : ɫametsaw (clear; W {ɫimetsaw})",
+    "record": "W ɫimetsaw: clear"
+   }
+  ],
+  "lines with alternative forms": [
+   {
+    "id": "p099_11",
+    "printed": "idi / sa-idi",
+    "records": [
+     "idi",
+     "sa-idi"
+    ]
+   },
+   {
+    "id": "p100_33",
+    "printed": "in-, /in/",
+    "records": [
+     "in-",
+     "/in/"
+    ]
+   },
+   {
+    "id": "p104_01",
+    "printed": "ka-ngida, ta-ngida",
+    "records": [
+     "ka-ngida",
+     "ta-ngida"
+    ]
+   }
+  ],
+  "records with no definition": [
+   "p141_02",
+   "p358_25"
+  ],
+  "affix lines left out": [
+   {
+    "id": "p053_04",
+    "form": "-a",
+    "translation": "(pluralizer with personal pronouns and pronominal articles)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p054_11",
+    "form": "-aken",
+    "translation": "I, me",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p054_21",
+    "form": "<aɫ>",
+    "translation": "(having sound or quality of)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p055_42",
+    "form": "<al>",
+    "translation": "(having sound or quality of)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p057_21",
+    "form": "-amen",
+    "translation": "we, us (exclusive)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p058_01",
+    "form": "-an",
+    "translation": "(specific location in time or space; specific one, specific type)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p059_04",
+    "form": "<ar>",
+    "translation": "(having sound or quality of)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p059_09",
+    "form": "<ar>",
+    "translation": "[with reduplicated first consonant + a] (do on all sides; constant)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p060_33",
+    "form": "-aw",
+    "translation": "(Object Focus, indefinite future)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p060_35",
+    "form": "-ay",
+    "translation": "(Referent Focus, indefinite future)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p090_04",
+    "form": "-en",
+    "translation": "(Object Focus; specific object)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p098_21",
+    "form": "i-",
+    "translation": "(interjection of wonder or amazement; cf. i above)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p098_33",
+    "form": "-i",
+    "translation": "(Object Focus in subordinate clauses; frequently used as polite imperative)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p100_33_a",
+    "form": "in-",
+    "translation": "(past tense; action has already begun or been done)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p100_33_b",
+    "form": "<in>",
+    "translation": "(past tense; action has already begun or been done)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p100_36",
+    "form": "-in",
+    "translation": "(particular object; = -en [after stems ending in a, u])",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p102_37",
+    "form": "-itjen",
+    "translation": "we (includes person addressed; contrast -amen)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p103_25",
+    "form": "ka-",
+    "translation": "(used with some stems as inchoative marker)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p103_31",
+    "form": "ka- + -an",
+    "translation": "(principle one; specific one/type)",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p103_34",
+    "form": "kaɫa-+-an",
+    "translation": "(time/place characterized by much of)",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p103_36",
+    "form": "ka-",
+    "translation": "(time in past)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p114_17",
+    "form": "ke-",
+    "translation": "I, my (in some set expressions; cf. ku-)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p117_08",
+    "form": "-aken",
+    "translation": "I, me",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p119_25",
+    "form": "ki-tju-",
+    "translation": "to do separately",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p119_27",
+    "form": "ki-sa-",
+    "translation": "to use, utilize for oneself",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p119_29",
+    "form": "ki-sane-",
+    "translation": "to act as",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p119_31",
+    "form": "ki-su-",
+    "translation": "to remove from oneself",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p119_33",
+    "form": "ki-tja-",
+    "translation": "to take for one's use",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p119_36",
+    "form": "ki-",
+    "translation": "(indefinite future)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p119_38",
+    "form": "ki-",
+    "translation": "(approximately, probably)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p123_01",
+    "form": "ku-",
+    "translation": "I, my",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p130_09",
+    "form": "-ɫ",
+    "translation": "(series, sequences; groupings)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p142_01",
+    "form": "ɫi-a-",
+    "translation": "be in/at",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p159_21",
+    "form": "li-",
+    "translation": "(having quality of; stative verb formative affix)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p171_01",
+    "form": "<m>",
+    "translation": "the agent or actor (marks Agent Focus when the word in which it appears is used as verb) [becomes /n/ following p, b, v, m]",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p171_05",
+    "form": "ma-",
+    "translation": "to be affected by (action); to be in a condition of (without volition on one's own part)",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p174_04",
+    "form": "me-",
+    "translation": "to become",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p174_12",
+    "form": "m<ar>e-ka-",
+    "translation": "(members of a category)",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p174_30",
+    "form": "-men",
+    "translation": "we (excluding you)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p174_31",
+    "form": "-amen",
+    "translation": "we (excluding you)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p176_02",
+    "form": "mi-",
+    "translation": "(Agent marker for certain verbs, generally intransitive; variants: min-, ming-)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p176_05",
+    "form": "mi- + -an",
+    "translation": "to simulate, pretend",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p177_06",
+    "form": "-mitja",
+    "translation": "we",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p177_11",
+    "form": "mu-",
+    "translation": "(Agent marker for certain verbs)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p178_12",
+    "form": "-mun",
+    "translation": "you (plural)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p179_07",
+    "form": "<n>",
+    "translation": "agent or actor (marks Agent Focus when word used as verb) [used following p, b, v, m; elsewhere it is /m/]",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p179_10",
+    "form": "-n",
+    "translation": "object or locus",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p189_22",
+    "form": "pa-",
+    "translation": "(to cause to be; to cause to occur; to apply thing to something else)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p191_16",
+    "form": "pa-ka-",
+    "translation": "to cause to be done using a certain utensil or route",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p191_20",
+    "form": "pa-ka-",
+    "translation": "to feel something to be of such-and-such a quality",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p195_23",
+    "form": "pa-sa-",
+    "translation": "to place or put something in or at",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p195_27",
+    "form": "pa-sa-",
+    "translation": "to nearly do, be on the point of doing",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p207_04",
+    "form": "qa-",
+    "translation": "(nominalizing prefix; no longer productive)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p248_24",
+    "form": "ru-",
+    "translation": "to do habitually; be characterized by",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p251_01",
+    "form": "pa-sa-",
+    "translation": "transfer something so",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p251_05",
+    "form": "pa-sa-",
+    "translation": "to nearly; be on the point of",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p251_13",
+    "form": "sa-",
+    "translation": "",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p251_14",
+    "form": "ki-sa-",
+    "translation": "to use, utilize, employ, apply",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p251_17",
+    "form": "sa-",
+    "translation": "",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p251_18",
+    "form": "na-sa-",
+    "translation": "perhaps; most likely is",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p255_15",
+    "form": "ki-sane-",
+    "translation": "to be, act as (profession)",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p259_39",
+    "form": "se-",
+    "translation": "",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p265_10",
+    "form": "si-",
+    "translation": "to be instrument or cause of",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p265_13",
+    "form": "si-",
+    "translation": "",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p265_14",
+    "form": "ka-si-",
+    "translation": "to originate from, come from",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p265_17",
+    "form": "si-",
+    "translation": "belonging to certain time in past",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p269_13",
+    "form": "su-",
+    "translation": "you, your (singular)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p271_28",
+    "form": "-sun",
+    "translation": "you (singular)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p273_27",
+    "form": "ta-",
+    "translation": "in past",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "p285_11",
+    "form": "tu-",
+    "translation": "(construction marker preceding noun phrase which is neither in Focus, nor Agent)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p285_15",
+    "form": "tu-",
+    "translation": "",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "p285_16",
+    "form": "ma-tu-",
+    "translation": "to be similar to, like",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p287_25",
+    "form": "tja-",
+    "translation": "our; we (inclusive)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "p287_32",
+    "form": "ki-tja-",
+    "translation": "to take for use",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p287_40",
+    "form": "tja-i-",
+    "translation": "more in a certain direction",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p288_03",
+    "form": "tja-u-",
+    "translation": "to have just done something",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p297_30",
+    "form": "tji-a-",
+    "translation": "to be or remain at",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p300_03",
+    "form": "ma-tja-tju-",
+    "translation": "to begin to do separately",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p300_10",
+    "form": "pa-tj<aɫ>u-",
+    "translation": "to do up to or as far as",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "p300_12",
+    "form": "tju-a-",
+    "translation": "to be a place characterized by",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p9_011",
+    "form": "ma-",
+    "translation": "(stative verb or adjective)",
+    "why": "an affix: 3 letters or fewer, glossed with a description of its function"
+   },
+   {
+    "id": "sketch p17_001",
+    "form": "<m>",
+    "translation": "agent or actor",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p17_015",
+    "form": "-an",
+    "translation": "specific location in time/space; specific one/type; Referent Focus",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p17_018",
+    "form": "-en",
+    "translation": "object/goal of action; Object Focus",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p17_022",
+    "form": "-aw",
+    "translation": "projected or intended action, Referent Focus",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p17_025",
+    "form": "-ay",
+    "translation": "projected or intended action, Referent Focus",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p17_028",
+    "form": "-u",
+    "translation": "Agent Focus in subordinate clauses; most peremptory imperative",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p17_031",
+    "form": "-i",
+    "translation": "Object Focus in subordinate clauses; polite imperative",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p17_034",
+    "form": "-ɫ",
+    "translation": "things in sequence; groupings; duration of time",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p18_017",
+    "form": "ka-",
+    "translation": "used as inchoative marker with some stems",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p18_030",
+    "form": "ka-",
+    "translation": "in past",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p19_006",
+    "form": "ma-ka-",
+    "translation": "go past, via; having finished",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p19_011",
+    "form": "pa-ka-",
+    "translation": "go/cause to go by way of (place)/conveyance",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p19_019",
+    "form": "ka-si-",
+    "translation": "come from",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p19_037",
+    "form": "ku-",
+    "translation": "my; I (as agent of non-AF verb)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "sketch p20_015",
+    "form": "ɫia-",
+    "translation": "(have) come to be in/at",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p20_021",
+    "form": "li-",
+    "translation": "have quality of",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p20_026",
+    "form": "ma-",
+    "translation": "be affected by; be in condition of (without own volition)",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p21_010",
+    "form": "me-",
+    "translation": "Agent marker for certain verbs, usually involving change of status",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p21_021",
+    "form": "mi-",
+    "translation": "Agent marker for certain verbs, usually intransitive",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p21_034",
+    "form": "mu-",
+    "translation": "Agent marker for certain verbs",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p22_014",
+    "form": "pa-",
+    "translation": "to cause to be/occur",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p22_024",
+    "form": "pi-",
+    "translation": "put in/on; do something to",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p23_001",
+    "form": "ma-pu-",
+    "translation": "do to exclusion of all else",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p23_031",
+    "form": "r<m>a-",
+    "translation": "do at/during",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p23_042",
+    "form": "sa-",
+    "translation": "go to/in direction of",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p23_046",
+    "form": "pa-sa-",
+    "translation": "transfer something to",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p24_001",
+    "form": "pa-sa-",
+    "translation": "nearly; be on point of doing",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p24_009",
+    "form": "ki-sa-",
+    "translation": "use, utilize, employ",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p24_012",
+    "form": "na-sa-",
+    "translation": "perhaps; most likely is",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p24_021",
+    "form": "ki-san(e)-",
+    "translation": "become/act as; one who acts as",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p24_026",
+    "form": "ru-",
+    "translation": "do frequently/habitually; have many of",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p24_040",
+    "form": "se-",
+    "translation": "occur suddenly or unexpectedly/unintentionally",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p25_001",
+    "form": "si-",
+    "translation": "be instrument/cause/beneficiary of; Instrument Focus marker",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p25_006",
+    "form": "si-",
+    "translation": "belonging to certain time in past",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p25_011",
+    "form": "ma-si-",
+    "translation": "carry, transport",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p25_015",
+    "form": "su-",
+    "translation": "your; you (as Agent of non-AF verb)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "sketch p25_026",
+    "form": "ki-su-",
+    "translation": "remove or have removed from oneself",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p25_029",
+    "form": "ta-",
+    "translation": "in past",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p25_032",
+    "form": "tu- : ma-tu-",
+    "translation": "similar to; like",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p25_036",
+    "form": "ma-ru-",
+    "translation": "be dissimilar but of same size",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p25_040",
+    "form": "tja-",
+    "translation": "our; we (inclusive)",
+    "why": "an affix whose meaning is only pronouns"
+   },
+   {
+    "id": "sketch p26_005",
+    "form": "tja-i-",
+    "translation": "more in direction of",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p26_010",
+    "form": "ki-tja-",
+    "translation": "take along for use",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p26_028",
+    "form": "tja-u-",
+    "translation": "to have just done",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p27_001",
+    "form": "tji-a-",
+    "translation": "be/remain at",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p27_005",
+    "form": "ki-tju-",
+    "translation": "do/use separately",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p27_009",
+    "form": "ma-tja-tju-",
+    "translation": "begin doing separately",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p27_013",
+    "form": "tju-a-",
+    "translation": "place characterized by",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p27_019",
+    "form": "m-uri-",
+    "translation": "search for",
+    "why": "a combination of affixes"
+   },
+   {
+    "id": "sketch p33_003",
+    "form": "pu-",
+    "translation": "to place",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p38_003",
+    "form": "ki-",
+    "translation": "get/do for oneself; cause to occur to oneself",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p38_004",
+    "form": "pa-",
+    "translation": "cause/do action directed away from oneself (may or may not involve a secondary agent)",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p38_005",
+    "form": "<m>",
+    "translation": "do/be agent of action",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p38_006",
+    "form": "si-",
+    "translation": "be instigator/actor/beneficiary/instrument of action; do action (in one of these roles)",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p38_007",
+    "form": "ma-",
+    "translation": "be object/recipient of action (usually involves an outside agent); be in a state of",
+    "why": "ruled an affix, one form at a time"
+   },
+   {
+    "id": "sketch p38_008",
+    "form": "se-",
+    "translation": "occur/experience something unexpectedly or suddenly",
+    "why": "ruled an affix, one form at a time"
+   }
+  ],
+  "bound forms kept as entries": [
+   {
+    "id": "p058_06",
+    "form": "-anan",
+    "translation": "still, yet"
+   },
+   {
+    "id": "p058_12",
+    "form": "-anga",
+    "translation": "(completion, certainty; the ex-, the deceased)"
+   },
+   {
+    "id": "p058_24",
+    "form": "-angata",
+    "translation": "(truly, certainly; genuine)"
+   },
+   {
+    "id": "p098_24",
+    "form": "i-",
+    "translation": "no, not (contraction of ini)"
+   },
+   {
+    "id": "p111_10",
+    "form": "kasi-",
+    "translation": "to be from, come from"
+   },
+   {
+    "id": "p114_15",
+    "form": "ke-",
+    "translation": "to eat, consume, drink"
+   },
+   {
+    "id": "p119_19",
+    "form": "ki-",
+    "translation": "get, obtain (thing)"
+   },
+   {
+    "id": "p119_22",
+    "form": "ki-",
+    "translation": "to do willingly to/for self"
+   },
+   {
+    "id": "p119_40",
+    "form": "ki-",
+    "translation": "how it is; how is it?"
+   },
+   {
+    "id": "p138_31",
+    "form": "ɫe-",
+    "translation": "to go in direction of"
+   },
+   {
+    "id": "p173_29",
+    "form": "-maza",
+    "translation": "here"
+   },
+   {
+    "id": "p174_07",
+    "form": "m<aɫ>e-",
+    "translation": "(number of persons)"
+   },
+   {
+    "id": "p174_09",
+    "form": "m<ar>e-",
+    "translation": "(persons having reciprocal relationship)"
+   },
+   {
+    "id": "p174_14",
+    "form": "m<er>e-",
+    "translation": "(be huge)"
+   },
+   {
+    "id": "p180_20",
+    "form": "-navaɫ",
+    "translation": "right(-hand), on the right"
+   },
+   {
+    "id": "p182_29",
+    "form": "-anga",
+    "translation": "completion, certainty"
+   },
+   {
+    "id": "p187_13",
+    "form": "-ngida",
+    "translation": "when?"
+   },
+   {
+    "id": "p188_10",
+    "form": "-nguaq",
+    "translation": "be good, auspicious (OD -ngaq)"
+   },
+   {
+    "id": "p197_09",
+    "form": "pe-",
+    "translation": "to emerge, come into view"
+   },
+   {
+    "id": "p200_11",
+    "form": "pi-",
+    "translation": "to put on or at"
+   },
+   {
+    "id": "p200_14",
+    "form": "pi-",
+    "translation": "to do at random, at will"
+   },
+   {
+    "id": "p200_17",
+    "form": "pi-",
+    "translation": "to wash"
+   },
+   {
+    "id": "p202_26",
+    "form": "pu-",
+    "translation": "to have or produce; acquire"
+   },
+   {
+    "id": "p202_29",
+    "form": "pu-",
+    "translation": "to have abundance of"
+   },
+   {
+    "id": "p239_01",
+    "form": "ra-",
+    "translation": "to do something at (place, time)"
+   },
+   {
+    "id": "p250_26",
+    "form": "sa-",
+    "translation": "(go) to, (move) in direction of"
+   },
+   {
+    "id": "p251_08",
+    "form": "sa-",
+    "translation": "to have odor, quality or flavor of"
+   },
+   {
+    "id": "p251_11",
+    "form": "sa-",
+    "translation": "to wish to"
+   },
+   {
+    "id": "p255_12",
+    "form": "sane-",
+    "translation": "to make, construct"
+   },
+   {
+    "id": "p259_30",
+    "form": "se-",
+    "translation": "people of (Village, Nation)"
+   },
+   {
+    "id": "p259_33",
+    "form": "se-",
+    "translation": "to have quality of"
+   },
+   {
+    "id": "p259_36",
+    "form": "se-",
+    "translation": "to occur unintentionally, unexpectedly"
+   },
+   {
+    "id": "p259_40",
+    "form": "s<ar>e-",
+    "translation": "to be in state of, condition of (without own volition)"
+   },
+   {
+    "id": "p269_15",
+    "form": "su-",
+    "translation": "to remove, leave, desist from"
+   },
+   {
+    "id": "p273_30",
+    "form": "ta-",
+    "translation": "one [note specially sub-entries below for ita, -ntaɫ)"
+   },
+   {
+    "id": "p287_28",
+    "form": "tja-",
+    "translation": "more, better"
+   },
+   {
+    "id": "p287_35",
+    "form": "tj<aɫ>a-",
+    "translation": "most, -est"
+   },
+   {
+    "id": "p287_37",
+    "form": "tj<ar>a-",
+    "translation": "to be definitely"
+   },
+   {
+    "id": "p294_17",
+    "form": "tje-",
+    "translation": "to do at or from a certain place"
+   },
+   {
+    "id": "p300_01",
+    "form": "tju-",
+    "translation": "to do or use separately"
+   },
+   {
+    "id": "p300_06",
+    "form": "tju-",
+    "translation": "be, do at certain place"
+   },
+   {
+    "id": "p300_07",
+    "form": "tj<aɫ>u-",
+    "translation": "to extend or reach as far as"
+   },
+   {
+    "id": "p320_26",
+    "form": "-tsu",
+    "translation": "this"
+   }
+  ],
+  "lines printed with two source marks": [
+   {
+    "id": "p087_17",
+    "form": "ḍiu",
+    "marks": "T/W"
+   },
+   {
+    "id": "p096_10",
+    "form": "g<m>ugu",
+    "marks": "T/Q"
+   },
+   {
+    "id": "p108_05",
+    "form": "kala",
+    "marks": "T/Q"
+   },
+   {
+    "id": "p124_20",
+    "form": "tju-ku-kuḍaw",
+    "marks": "W/Q"
+   },
+   {
+    "id": "p170_10",
+    "form": "lutung",
+    "marks": "T/Q"
+   },
+   {
+    "id": "p197_05",
+    "form": "pa-se-pavang",
+    "marks": "W/Q"
+   },
+   {
+    "id": "p241_07",
+    "form": "tjakurapang",
+    "marks": "T/Q"
+   },
+   {
+    "id": "p315_13_WOD1",
+    "form": "tseqeɫap",
+    "marks": "W/OD"
+   }
+  ],
+  "cross-listings under a spelling that has several numbered headings (first taken)": [
+   {
+    "line": "p066_27",
+    "root": "buru",
+    "headings": [
+     "p066_24",
+     "p066_26"
+    ]
+   }
+  ],
+  "cross-listings whose margin word contains the word listed (the record is its own root)": [
+   "djauɫay : uɫay",
+   "djeɫuay : ɫuay",
+   "djerenaw : renaw",
+   "ḍaḍua : ḍua",
+   "ḍungaɫis : aɫis",
+   "entaɫ : ta",
+   "eta : ta",
+   "gagaɫ : gaɫ",
+   "gagaɫaw : gaɫaw",
+   "inselak : selak",
+   "intuluq : tuluq",
+   "invelak : velak",
+   "inglayap : layap",
+   "itsu : tsu",
+   "izua : zua",
+   "kazair : zair",
+   "kentaɫ : ta",
+   "kintaɫ : ta",
+   "kirimu : rimu",
+   "ɫita : ta",
+   "liqedi : qedi",
+   "maiḍung : iḍung",
+   "malitseng : litseng",
+   "mamaw : amaw",
+   "mangaɫ : angaɫ",
+   "mapu : apu",
+   "masik : asik",
+   "mauɫay : uɫay",
+   "mavan : avan",
+   "maya : aya",
+   "medat : edat",
+   "medjek : edjek",
+   "mekeɫ : ekeɫ",
+   "meɫay : eɫay",
+   "mengeɫ : engeɫ",
+   "mengez : engez",
+   "merem : erem",
+   "meses : eses",
+   "migagitsiɫ : gitsiɫ",
+   "migeges : igeges",
+   "minekup : inekup",
+   "mineperak : perak",
+   "minepetj : inepetj",
+   "minequt : inequt",
+   "minesug : inesug",
+   "minetuluq : inetuluq",
+   "minevar : inevar",
+   "minglayap : layap",
+   "mipuq : ipuq",
+   "mirazek : razek",
+   "mitjatjikaw : tjikaw",
+   "muḍa : uḍa",
+   "mulabus : ulabus",
+   "mulaw : ulaw",
+   "mulaviq : laviq",
+   "mumaɫ : uma-ɫ",
+   "murat : urat",
+   "mutjaq : utjaq",
+   "netaɫ : ta",
+   "tsangadjangadja : ngadja"
+  ],
+  "lines under an affix heading that print their root": [
+   {
+    "id": "p053_05",
+    "form": "ti-a-madju",
+    "printed root": "ti-madju",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p171_14"
+   },
+   {
+    "id": "p055_45",
+    "form": "g<al>emgem",
+    "printed root": "gemgem",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p093_32"
+   },
+   {
+    "id": "p103_26",
+    "form": "ka-djaɫav-u",
+    "printed root": "djaɫaw",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p070_18"
+   },
+   {
+    "id": "p103_27",
+    "form": "ka-puɫu",
+    "printed root": "ma-puɫu",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p204_09"
+   },
+   {
+    "id": "p103_28",
+    "form": "ka-tsiur-i",
+    "printed root": "ma-tsiur",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p320_13"
+   },
+   {
+    "id": "p103_29",
+    "form": "si-ka-taqed",
+    "printed root": "taqed",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p278_19"
+   },
+   {
+    "id": "p103_30",
+    "form": "ka-vala",
+    "printed root": "vala",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p334_24"
+   },
+   {
+    "id": "p103_35",
+    "form": "kaɫa-qudjaɫ-an",
+    "printed root": "qudjaɫ",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p231_26"
+   },
+   {
+    "id": "p159_22",
+    "form": "li-kupu-kupu",
+    "printed root": "kupu",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Central_p127_21"
+   },
+   {
+    "id": "p207_05",
+    "form": "qa-puḍung",
+    "printed root": "puḍung",
+    "record": "Ferrell_1982_Paiwan_Dictionary_Unknown_p203_19"
+   }
+  ],
+  "lines with the same form as their heading (their own root)": [
+   {
+    "id": "p061_04",
+    "form": "aya",
+    "translation": "it is said that he said (stylistic repetition in stories)",
+    "heading": [
+     "p061_01"
+    ]
+   },
+   {
+    "id": "p121_04",
+    "form": "kina",
+    "translation": "bees (after can fly)",
+    "heading": [
+     "p121_03"
+    ]
+   },
+   {
+    "id": "p200_08",
+    "form": "petsungu",
+    "translation": "make a fire! (petsungu-u)",
+    "heading": [
+     "p200_07"
+    ]
+   },
+   {
+    "id": "p231_04",
+    "form": "qivu",
+    "translation": "to speak, call, summon [AF]",
+    "heading": [
+     "p231_03"
+    ]
+   },
+   {
+    "id": "p250_11",
+    "form": "ruvu",
+    "translation": "prison",
+    "heading": [
+     "p250_10"
+    ]
+   },
+   {
+    "id": "p318_05",
+    "form": "tsiɫik",
+    "translation": "congratulatory first cup (handed on by victor to oldest person present)",
+    "heading": [
+     "p318_01"
+    ]
+   }
+  ],
+  "records with more than one root": [
+   {
+    "id": "p071_22",
+    "form": "djalaɫay",
+    "roots": [
+     "djaɫay",
+     "laɫay"
+    ]
+   },
+   {
+    "id": "p074_01",
+    "form": "djaraɫap",
+    "roots": [
+     "djaɫap",
+     "raɫap"
+    ]
+   },
+   {
+    "id": "p074_03",
+    "form": "djarunuq",
+    "roots": [
+     "djunuq",
+     "runuq"
+    ]
+   },
+   {
+    "id": "p088_28_root",
+    "form": "ḍuqesing",
+    "roots": [
+     "ḍaluqesing",
+     "qesing"
+    ]
+   },
+   {
+    "id": "p101_06",
+    "form": "inekup",
+    "roots": [
+     "kup",
+     "nekup"
+    ]
+   },
+   {
+    "id": "p107_19",
+    "form": "kaɫavutan",
+    "roots": [
+     "kavut",
+     "ɫavut"
+    ]
+   },
+   {
+    "id": "p107_25",
+    "form": "kaɫengut",
+    "roots": [
+     "kengut",
+     "ɫengut"
+    ]
+   },
+   {
+    "id": "p107_26",
+    "form": "kaɫiɫem",
+    "roots": [
+     "kiɫem",
+     "ɫiɫem"
+    ]
+   },
+   {
+    "id": "p107_27",
+    "form": "kaɫipa",
+    "roots": [
+     "kipa",
+     "ɫipa"
+    ]
+   },
+   {
+    "id": "p108_14",
+    "form": "kalalip",
+    "roots": [
+     "kalip",
+     "lalip"
+    ]
+   },
+   {
+    "id": "p108_32",
+    "form": "kalitits",
+    "roots": [
+     "kitits",
+     "litits"
+    ]
+   },
+   {
+    "id": "p108_34",
+    "form": "kaludjiɫ",
+    "roots": [
+     "kudjiɫ",
+     "ludjiɫ"
+    ]
+   },
+   {
+    "id": "p109_01",
+    "form": "kaluɫakiɫ",
+    "roots": [
+     "kuɫakiɫ",
+     "ɫakiɫ"
+    ]
+   },
+   {
+    "id": "p110_25",
+    "form": "karaɫiq",
+    "roots": [
+     "kaɫiq",
+     "raɫiq"
+    ]
+   },
+   {
+    "id": "p111_01",
+    "form": "karavar",
+    "roots": [
+     "kavar",
+     "ravar"
+    ]
+   },
+   {
+    "id": "p112_02",
+    "form": "katsalunga",
+    "roots": [
+     "lunga",
+     "tsunga"
+    ]
+   },
+   {
+    "id": "p152_30",
+    "form": "langeda",
+    "roots": [
+     "denga",
+     "ngeda"
+    ]
+   },
+   {
+    "id": "p156_40",
+    "form": "ledep",
+    "roots": [
+     "dep",
+     "edep"
+    ]
+   },
+   {
+    "id": "p173_20",
+    "form": "maudemid",
+    "roots": [
+     "mudemid",
+     "udemid"
+    ]
+   },
+   {
+    "id": "p190_32",
+    "form": "paisu",
+    "roots": [
+     "isu",
+     "maisu"
+    ]
+   },
+   {
+    "id": "p191_01",
+    "form": "paisu",
+    "roots": [
+     "isu",
+     "maisu"
+    ]
+   },
+   {
+    "id": "p194_07",
+    "form": "pangasiɫan",
+    "roots": [
+     "nasiɫ",
+     "ngasiɫ"
+    ]
+   },
+   {
+    "id": "p194_10",
+    "form": "pangetjez",
+    "roots": [
+     "mangtjez",
+     "ngetjez"
+    ]
+   },
+   {
+    "id": "p196_09",
+    "form": "patjatjinekuɫ",
+    "roots": [
+     "nekuɫ",
+     "tjinekuɫ"
+    ]
+   },
+   {
+    "id": "p201_16",
+    "form": "pinaqaqaɫungeḍesan",
+    "roots": [
+     "ɫungeḍes",
+     "ngeḍes"
+    ]
+   },
+   {
+    "id": "p201_17",
+    "form": "pinaqup",
+    "roots": [
+     "minaqup",
+     "naqup"
+    ]
+   },
+   {
+    "id": "p201_20",
+    "form": "pinatuk",
+    "roots": [
+     "atuk",
+     "minatuk",
+     "natuk"
+    ]
+   },
+   {
+    "id": "p201_26",
+    "form": "pingetjus",
+    "roots": [
+     "minetjus",
+     "mingetjus",
+     "ngetjus"
+    ]
+   },
+   {
+    "id": "p209_33",
+    "form": "qaɫaḍangan",
+    "roots": [
+     "ḍangan",
+     "qaḍang"
+    ]
+   },
+   {
+    "id": "p209_38",
+    "form": "qaɫangetj",
+    "roots": [
+     "ɫangetj",
+     "qangetj"
+    ]
+   },
+   {
+    "id": "p210_01",
+    "form": "qaɫangis",
+    "roots": [
+     "ɫangis",
+     "qangis"
+    ]
+   },
+   {
+    "id": "p210_02",
+    "form": "qaɫapang",
+    "roots": [
+     "ɫapang",
+     "qapang"
+    ]
+   },
+   {
+    "id": "p210_04",
+    "form": "qaɫapit",
+    "roots": [
+     "ɫapit",
+     "qapit"
+    ]
+   },
+   {
+    "id": "p210_23",
+    "form": "qaɫesaw",
+    "roots": [
+     "ɫesaw",
+     "qesaw"
+    ]
+   },
+   {
+    "id": "p211_22",
+    "form": "qalameɫan",
+    "roots": [
+     "lameɫ",
+     "qameɫ"
+    ]
+   },
+   {
+    "id": "p211_35",
+    "form": "qaliɫats",
+    "roots": [
+     "liɫats",
+     "qiɫats"
+    ]
+   },
+   {
+    "id": "p212_17",
+    "form": "qaluvu",
+    "roots": [
+     "luvu",
+     "quvu"
+    ]
+   },
+   {
+    "id": "p214_21",
+    "form": "qaraba",
+    "roots": [
+     "qaba",
+     "raba"
+    ]
+   },
+   {
+    "id": "p214_26",
+    "form": "qararat",
+    "roots": [
+     "qarat",
+     "rarat"
+    ]
+   },
+   {
+    "id": "p214_33",
+    "form": "qaravis",
+    "roots": [
+     "qavis",
+     "ravis"
+    ]
+   },
+   {
+    "id": "p215_06",
+    "form": "qarened",
+    "roots": [
+     "qened",
+     "rened"
+    ]
+   },
+   {
+    "id": "p215_07",
+    "form": "qarenev",
+    "roots": [
+     "qenev",
+     "renev"
+    ]
+   },
+   {
+    "id": "p215_09",
+    "form": "qaresip",
+    "roots": [
+     "qesip",
+     "resip"
+    ]
+   },
+   {
+    "id": "p215_10",
+    "form": "qarida",
+    "roots": [
+     "qida",
+     "rida"
+    ]
+   },
+   {
+    "id": "p215_17",
+    "form": "qarizang",
+    "roots": [
+     "qizang",
+     "rizang"
+    ]
+   },
+   {
+    "id": "p215_18",
+    "form": "qarurung",
+    "roots": [
+     "qurung",
+     "rurung"
+    ]
+   },
+   {
+    "id": "p218_16",
+    "form": "qaususu",
+    "roots": [
+     "susu",
+     "usu"
+    ]
+   },
+   {
+    "id": "p229_27",
+    "form": "qinatsap",
+    "roots": [
+     "natsap",
+     "qatsap"
+    ]
+   },
+   {
+    "id": "p232_10",
+    "form": "quḍesing",
+    "roots": [
+     "ḍaluqesing",
+     "ḍesing",
+     "ḍuqesing"
+    ]
+   },
+   {
+    "id": "p246_25",
+    "form": "rimasudj",
+    "roots": [
+     "masudj",
+     "sudj"
+    ]
+   },
+   {
+    "id": "p246_34",
+    "form": "rinegavan",
+    "roots": [
+     "negaw",
+     "regaw"
+    ]
+   },
+   {
+    "id": "p252_31",
+    "form": "saɫiuk",
+    "roots": [
+     "ɫiuk",
+     "siuk"
+    ]
+   },
+   {
+    "id": "p253_31",
+    "form": "salilim",
+    "roots": [
+     "lilim",
+     "silim"
+    ]
+   },
+   {
+    "id": "p257_24",
+    "form": "saraulian",
+    "roots": [
+     "raulian",
+     "uli"
+    ]
+   },
+   {
+    "id": "p275_28",
+    "form": "taɫebuq",
+    "roots": [
+     "ɫebuq",
+     "tebuq"
+    ]
+   },
+   {
+    "id": "p276_39",
+    "form": "talidu",
+    "roots": [
+     "lidu",
+     "tidu"
+    ]
+   },
+   {
+    "id": "p277_01",
+    "form": "talipeɫ",
+    "roots": [
+     "lipeɫ",
+     "tipeɫ"
+    ]
+   },
+   {
+    "id": "p279_06",
+    "form": "tarivak",
+    "roots": [
+     "rivak",
+     "tivak"
+    ]
+   },
+   {
+    "id": "p280_28",
+    "form": "tedep",
+    "roots": [
+     "dep",
+     "edep"
+    ]
+   },
+   {
+    "id": "p289_26",
+    "form": "tjaɫamaḍ",
+    "roots": [
+     "ɫamaḍ",
+     "tjamaḍ"
+    ]
+   },
+   {
+    "id": "p290_25",
+    "form": "tjaleḍek",
+    "roots": [
+     "leḍek",
+     "tjeḍek"
+    ]
+   },
+   {
+    "id": "p290_35",
+    "form": "tjalupung",
+    "roots": [
+     "lupung",
+     "tjupung"
+    ]
+   },
+   {
+    "id": "p298_19",
+    "form": "tjikelaḍung",
+    "roots": [
+     "kelaḍung",
+     "laḍung"
+    ]
+   },
+   {
+    "id": "p306_28",
+    "form": "tsaliqevu",
+    "roots": [
+     "liqevu",
+     "qevu"
+    ]
+   },
+   {
+    "id": "p307_08",
+    "form": "tsalivuduq",
+    "roots": [
+     "livuduq",
+     "vuduq"
+    ]
+   },
+   {
+    "id": "p310_10",
+    "form": "tsaumumu",
+    "roots": [
+     "mumu",
+     "umu"
+    ]
+   },
+   {
+    "id": "p333_27",
+    "form": "vaɫetats",
+    "roots": [
+     "ɫetats",
+     "vetats"
+    ]
+   },
+   {
+    "id": "p335_11",
+    "form": "valanga",
+    "roots": [
+     "langa",
+     "vanga"
+    ]
+   },
+   {
+    "id": "p337_15",
+    "form": "valuqaviq",
+    "roots": [
+     "qaviq",
+     "vuqaviq"
+    ]
+   },
+   {
+    "id": "p350_05",
+    "form": "viniqu",
+    "roots": [
+     "niqu",
+     "viqu"
+    ]
+   },
+   {
+    "id": "p358_19",
+    "form": "zaluzu",
+    "roots": [
+     "luzu",
+     "zuzu"
+    ]
+   }
+  ],
+  "numbered homograph headings given a cross-listing's root (the book does not say which one is meant)": [
+   "p073_03",
+   "p073_03_W1",
+   "p073_04",
+   "p190_32",
+   "p191_01"
+  ],
+  "lines under an affix heading merged into a rooted entry, both wordings kept": [
+   {
+    "dropped": "p053_05",
+    "form": "ti-a-madju",
+    "its wording": "they (ti-madju he/she)",
+    "kept": "p171_16",
+    "kept entry's wording": "they",
+    "added as translations": [
+     "they (ti-madju he/she)"
+    ]
+   },
+   {
+    "dropped": "p054_22",
+    "form": "b<aɫ>angbang",
+    "its wording": "have/make sound like rain on tin roof",
+    "kept": "p062_23",
+    "kept entry's wording": "have sound as of rain falling on tin roof, or beating on tin can",
+    "added as translations": [
+     "have/make sound like rain on tin roof"
+    ]
+   },
+   {
+    "dropped": "p054_25",
+    "form": "q<aɫ>emqem",
+    "its wording": "be sweet-tasting",
+    "kept": "p223_05",
+    "kept entry's wording": "to be sweet",
+    "added as translations": [
+     "be sweet-tasting"
+    ]
+   },
+   {
+    "dropped": "p055_43",
+    "form": "k<al>ingking",
+    "its wording": "have/make sound like 'kingking'",
+    "kept": "p121_20",
+    "kept entry's wording": "to have ringing sound",
+    "added as translations": [
+     "have/make sound like 'kingking'"
+    ]
+   },
+   {
+    "dropped": "p055_45",
+    "form": "g<al>emgem",
+    "its wording": "furious (gemgem fist)",
+    "kept": "p093_36",
+    "kept entry's wording": "angry",
+    "added as translations": [
+     "furious (gemgem fist)"
+    ]
+   },
+   {
+    "dropped": "p055_46",
+    "form": "t<al>angtang",
+    "its wording": "time just before weather turns lighter",
+    "kept": "p278_03",
+    "kept entry's wording": "to be turning light (as weather, or darkness)",
+    "added as translations": [
+     "time just before weather turns lighter"
+    ]
+   },
+   {
+    "dropped": "p058_02",
+    "form": "kan-an",
+    "its wording": "eating-place",
+    "kept": "p109_32",
+    "kept entry's wording": "place where one eats",
+    "added as translations": [
+     "eating-place"
+    ]
+   },
+   {
+    "dropped": "p058_03",
+    "form": "ka-gung-an",
+    "its wording": "ordinary \"yellow\" cow",
+    "kept": "p096_37",
+    "kept entry's wording": "ordinary 'yellow' cow",
+    "added as translations": [
+     "ordinary \"yellow\" cow"
+    ]
+   },
+   {
+    "dropped": "p059_05",
+    "form": "b<ar>engbeng",
+    "its wording": "make buzzing noise (as bees)",
+    "kept": "p063_22",
+    "kept entry's wording": "make buzzing noise, as bee or automobile engine",
+    "added as translations": [
+     "make buzzing noise (as bees)"
+    ]
+   },
+   {
+    "dropped": "p059_06",
+    "form": "ts<ar>abtsab",
+    "its wording": "to clap hands; make noise like that of clapping hands",
+    "kept": "p304_19",
+    "kept entry's wording": "to make slapping noise (as many persons applauding)",
+    "added as translations": [
+     "to clap hands; make noise like that of clapping hands"
+    ]
+   },
+   {
+    "dropped": "p059_08",
+    "form": "g<ar>avagav",
+    "its wording": "to wriggle",
+    "kept": "p092_36",
+    "kept entry's wording": "to crawl (insects); wriggle (child)",
+    "added as translations": [
+     "to wriggle"
+    ]
+   },
+   {
+    "dropped": "p059_11",
+    "form": "tj<ar>a-tjezak",
+    "its wording": "dripping on all sides; constantly dripping",
+    "kept": "p297_24",
+    "kept entry's wording": "to be constantly dripping",
+    "added as translations": [
+     "dripping on all sides; constantly dripping"
+    ]
+   },
+   {
+    "dropped": "p059_12",
+    "form": "k<ar>a-kuda",
+    "its wording": "occupation, (habitual) work",
+    "kept": "p123_34",
+    "kept entry's wording": "to work; labor",
+    "added as translations": [
+     "occupation, (habitual) work"
+    ]
+   },
+   {
+    "dropped": "p090_05",
+    "form": "kan-en",
+    "its wording": "eat it; food, thing to be eaten",
+    "kept": "p109_31",
+    "kept entry's wording": "food",
+    "added as translations": [
+     "eat it; food, thing to be eaten"
+    ]
+   },
+   {
+    "dropped": "p098_25",
+    "form": "i-ka",
+    "its wording": "to be not",
+    "kept": "p100_04",
+    "kept entry's wording": "no, not (abbreviation of ini ka)",
+    "added as translations": [
+     "to be not"
+    ]
+   },
+   {
+    "dropped": "p098_34",
+    "form": "kan-i",
+    "its wording": "(please) eat!; let's eat!",
+    "kept": "p109_25",
+    "kept entry's wording": "let's eat!",
+    "added as translations": [
+     "(please) eat!; let's eat!"
+    ]
+   },
+   {
+    "dropped": "p100_35",
+    "form": "in-alap",
+    "its wording": "have already taken; have started taking",
+    "kept": "p056_20",
+    "kept entry's wording": "something which has been taken; one's catch (hunting)",
+    "added as translations": [
+     "have already taken; have started taking"
+    ]
+   },
+   {
+    "dropped": "p103_26",
+    "form": "ka-djaɫav-u",
+    "its wording": "do it quickly! (djaɫaw rapid(ly))",
+    "kept": "p070_20",
+    "kept entry's wording": "do it more quickly!",
+    "added as translations": [
+     "do it quickly! (djaɫaw rapid(ly))"
+    ]
+   },
+   {
+    "dropped": "p103_27",
+    "form": "ka-puɫu",
+    "its wording": "to mourn (ma-puɫu few persons; lonely)",
+    "kept": "p204_13",
+    "kept entry's wording": "to be in mourning",
+    "added as translations": [
+     "to mourn (ma-puɫu few persons; lonely)"
+    ]
+   },
+   {
+    "dropped": "p103_28",
+    "form": "ka-tsiur-i",
+    "its wording": "let's do it together! (ma-tsiur together)",
+    "kept": "p320_14",
+    "kept entry's wording": "let's go together!",
+    "added as translations": [
+     "let's do it together! (ma-tsiur together)"
+    ]
+   },
+   {
+    "dropped": "p103_30",
+    "form": "ka-vala",
+    "its wording": "feel something to be fortunate (vala fortunate)",
+    "kept": "p334_29",
+    "kept entry's wording": "to feel something to be fortunate",
+    "added as translations": [
+     "feel something to be fortunate (vala fortunate)"
+    ]
+   },
+   {
+    "dropped": "p103_32",
+    "form": "ka-gung-an",
+    "its wording": "'real' cow, ordinary cow",
+    "kept": "p096_37",
+    "kept entry's wording": "ordinary 'yellow' cow",
+    "added as translations": [
+     "'real' cow, ordinary cow"
+    ]
+   },
+   {
+    "dropped": "p103_35",
+    "form": "kaɫa-qudjaɫ-an",
+    "its wording": "rainy season (qudjaɫ rain)",
+    "kept": "p231_31",
+    "kept entry's wording": "rainy season",
+    "added as translations": [
+     "rainy season (qudjaɫ rain)"
+    ]
+   },
+   {
+    "dropped": "p119_20",
+    "form": "ki-vaqu",
+    "its wording": "to get or harvest millet",
+    "kept": "p339_02",
+    "kept entry's wording": "to gather or harvest millet",
+    "added as translations": [
+     "to get or harvest millet"
+    ]
+   },
+   {
+    "dropped": "p119_21",
+    "form": "ki-paisu",
+    "its wording": "to get or seek money",
+    "kept": "p191_03",
+    "kept entry's wording": "to work for wages",
+    "added as translations": [
+     "to get or seek money"
+    ]
+   },
+   {
+    "dropped": "p119_23",
+    "form": "ki-patsay",
+    "its wording": "to commit suicide",
+    "kept": "p196_19",
+    "kept entry's wording": "to commit suicide; lay down one's life",
+    "added as translations": [
+     "to commit suicide"
+    ]
+   },
+   {
+    "dropped": "p119_24",
+    "form": "ki-seqas",
+    "its wording": "to cut oneself",
+    "kept": "p263_33",
+    "kept entry's wording": "to attack (person)",
+    "added as translations": [
+     "to cut oneself"
+    ]
+   },
+   {
+    "dropped": "p119_26",
+    "form": "ki-tju-kuda",
+    "its wording": "to work alone; to do one's own thing separately",
+    "kept": "p123_30",
+    "kept entry's wording": "to do (only) one's own",
+    "added as translations": [
+     "to work alone; to do one's own thing separately"
+    ]
+   },
+   {
+    "dropped": "p130_12",
+    "form": "tja-uma-ɫ",
+    "its wording": "to do again, differently",
+    "kept": "p328_16",
+    "kept entry's wording": "to do again (differently), re-do; one's second spouse",
+    "added as translations": [
+     "to do again, differently"
+    ]
+   },
+   {
+    "dropped": "p130_13",
+    "form": "tj<m>-uma-ɫ",
+    "its wording": "to tell to someone",
+    "kept": "p328_23",
+    "kept entry's wording": "to say, tell; divulge; instruct verbally",
+    "added as translations": [
+     "to tell to someone"
+    ]
+   },
+   {
+    "dropped": "p159_22",
+    "form": "li-kupu-kupu",
+    "its wording": "cup-shaped (kupu cup [Jap.-Eng.])",
+    "kept": "p127_24",
+    "kept entry's wording": "be globular, concave",
+    "added as translations": [
+     "cup-shaped (kupu cup [Jap.-Eng.])"
+    ]
+   },
+   {
+    "dropped": "p171_02",
+    "form": "q<m>uɫuts",
+    "its wording": "to wrestle; a wrestler",
+    "kept": "p233_34",
+    "kept entry's wording": "to grab someone, grapple with",
+    "added as translations": [
+     "to wrestle",
+     "a wrestler"
+    ]
+   },
+   {
+    "dropped": "p171_03",
+    "form": "k<m>an",
+    "its wording": "to eat [AF]; eater, one who eats",
+    "kept": "p109_21",
+    "kept entry's wording": "to eat",
+    "added as translations": [
+     "eater, one who eats"
+    ]
+   },
+   {
+    "dropped": "p171_04",
+    "form": "p<n>iqay",
+    "its wording": "to wound [AF]; one who wounds",
+    "kept": "p201_32",
+    "kept entry's wording": "to wound someone",
+    "added as translations": [
+     "to wound [AF]",
+     "one who wounds"
+    ]
+   },
+   {
+    "dropped": "p171_07",
+    "form": "ma-qudjaɫ",
+    "its wording": "be(come) rained upon",
+    "kept": "p231_28",
+    "kept entry's wording": "to be rained upon",
+    "added as translations": [
+     "be(come) rained upon"
+    ]
+   },
+   {
+    "dropped": "p174_05",
+    "form": "me-tjaɫi-qatsa",
+    "its wording": "to become larger",
+    "kept": "p217_03",
+    "kept entry's wording": "become wide(r)",
+    "added as translations": [
+     "to become larger"
+    ]
+   },
+   {
+    "dropped": "p174_06",
+    "form": "me-vaɫut",
+    "its wording": "to come back to life",
+    "kept": "p334_10",
+    "kept entry's wording": "to revive from (near-)death",
+    "added as translations": [
+     "to come back to life"
+    ]
+   },
+   {
+    "dropped": "p179_08",
+    "form": "p<n>iqay",
+    "its wording": "to wound [AF]; one who wounds",
+    "kept": "p201_32",
+    "kept entry's wording": "to wound someone",
+    "added as translations": []
+   },
+   {
+    "dropped": "p179_09",
+    "form": "q<m>aɫup",
+    "its wording": "to hunt [AF]; hunter",
+    "kept": "p211_13",
+    "kept entry's wording": "to hunt (wild game)",
+    "added as translations": [
+     "to hunt [AF]",
+     "hunter"
+    ]
+   },
+   {
+    "dropped": "p189_24",
+    "form": "pa-patsay",
+    "its wording": "to kill, cause death",
+    "kept": "p196_18",
+    "kept entry's wording": "to kill, put to death, cause death",
+    "added as translations": [
+     "to kill, cause death"
+    ]
+   },
+   {
+    "dropped": "p197_11",
+    "form": "pe-pudek",
+    "its wording": "the navel is showing",
+    "kept": "p203_02",
+    "kept entry's wording": "navel is exposed",
+    "added as translations": [
+     "the navel is showing"
+    ]
+   },
+   {
+    "dropped": "p200_15",
+    "form": "pi-vaik",
+    "its wording": "to ramble, wander at will",
+    "kept": "p332_11",
+    "kept entry's wording": "to wander, ramble aimlessly; loiter",
+    "added as translations": [
+     "to ramble, wander at will"
+    ]
+   },
+   {
+    "dropped": "p200_19",
+    "form": "pi-lima",
+    "its wording": "to wash one's hands",
+    "kept": "p162_08",
+    "kept entry's wording": "to wash hands",
+    "added as translations": [
+     "to wash one's hands"
+    ]
+   },
+   {
+    "dropped": "p200_20",
+    "form": "pi-ququ",
+    "its wording": "to wash one's head",
+    "kept": "p236_09",
+    "kept entry's wording": "to wash one's own head",
+    "added as translations": [
+     "to wash one's head"
+    ]
+   },
+   {
+    "dropped": "p202_27",
+    "form": "pu-aɫak",
+    "its wording": "to give birth to child",
+    "kept": "p054_34",
+    "kept entry's wording": "give birth; become parent",
+    "added as translations": [
+     "to give birth to child"
+    ]
+   },
+   {
+    "dropped": "p202_28",
+    "form": "pu-tsekeɫ",
+    "its wording": "to marry, acquire a spouse",
+    "kept": "p312_04",
+    "kept entry's wording": "to wed",
+    "added as translations": [
+     "to marry, acquire a spouse"
+    ]
+   },
+   {
+    "dropped": "p202_30",
+    "form": "pu-pitsul",
+    "its wording": "to be very strong",
+    "kept": "p202_10",
+    "kept entry's wording": "be strong (physical strength; or, e.g., alcoholic beverage)",
+    "added as translations": [
+     "to be very strong"
+    ]
+   },
+   {
+    "dropped": "p202_32",
+    "form": "pu-gung-an",
+    "its wording": "place where (many) cattle are kept",
+    "kept": "p096_38",
+    "kept entry's wording": "barn, stable; place where cows kept",
+    "added as translations": [
+     "place where (many) cattle are kept"
+    ]
+   },
+   {
+    "dropped": "p202_33",
+    "form": "pu-zaɫum-an",
+    "its wording": "water container",
+    "kept": "p358_01",
+    "kept entry's wording": "a water source; water-vessel",
+    "added as translations": [
+     "water container"
+    ]
+   },
+   {
+    "dropped": "p207_05",
+    "form": "qa-puḍung",
+    "its wording": "a ball (puḍung twist grass)",
+    "kept": "p203_20",
+    "kept entry's wording": "a ball",
+    "added as translations": [
+     "a ball (puḍung twist grass)"
+    ]
+   },
+   {
+    "dropped": "p239_04",
+    "form": "ra-zaɫum",
+    "its wording": "snake (sp.; stays in or near water)",
+    "kept": "p358_04",
+    "kept entry's wording": "Taiwan green snake: Liopeltis major",
+    "added as translations": [
+     "snake (sp.; stays in or near water)"
+    ]
+   },
+   {
+    "dropped": "p248_26",
+    "form": "ru-kai-kai",
+    "its wording": "a chatterbox, talkative person",
+    "kept": "p106_13",
+    "kept entry's wording": "to chatter, be chatterbox",
+    "added as translations": [
+     "a chatterbox, talkative person"
+    ]
+   },
+   {
+    "dropped": "p251_10",
+    "form": "sa-m-aɫi",
+    "its wording": "to marvel at; to feel to be strange",
+    "kept": "p055_07",
+    "kept entry's wording": "find strange; marvel at",
+    "added as translations": [
+     "to marvel at; to feel to be strange"
+    ]
+   },
+   {
+    "dropped": "p255_14",
+    "form": "s<m>ane-quma",
+    "its wording": "to prepare fields",
+    "kept": "p235_10",
+    "kept entry's wording": "to clear away vegetation for swidden fields",
+    "added as translations": [
+     "to prepare fields"
+    ]
+   },
+   {
+    "dropped": "p259_37",
+    "form": "se-djungats",
+    "its wording": "to adhere to accidentally",
+    "kept": "p080_33",
+    "kept entry's wording": "to stick to something",
+    "added as translations": [
+     "to adhere to accidentally"
+    ]
+   },
+   {
+    "dropped": "p259_38",
+    "form": "se-kelay",
+    "its wording": "to get caught upon unexpectedly",
+    "kept": "p116_12",
+    "kept entry's wording": "to hang, be hanging; get caught on something",
+    "added as translations": [
+     "to get caught upon unexpectedly"
+    ]
+   },
+   {
+    "dropped": "p265_11",
+    "form": "si-kán",
+    "its wording": "reason for eating; eating utensil",
+    "kept": "p109_34",
+    "kept entry's wording": "eating implement; reason for eating",
+    "added as translations": [
+     "reason for eating; eating utensil"
+    ]
+   },
+   {
+    "dropped": "p265_12",
+    "form": "si-pa-sevaɫ",
+    "its wording": "to be the cause for carrying-on-back to be caused to occur",
+    "kept": "p264_31",
+    "kept entry's wording": "to call someone else to carry a third person",
+    "added as translations": [
+     "to be the cause for carrying-on-back to be caused to occur"
+    ]
+   },
+   {
+    "dropped": "p269_16",
+    "form": "s<m>u-kasiw",
+    "its wording": "to remove wood; cut branches from tree",
+    "kept": "p111_21",
+    "kept entry's wording": "to remove branches (as when tree to large to be felled)",
+    "added as translations": [
+     "to remove wood; cut branches from tree"
+    ]
+   },
+   {
+    "dropped": "p269_17",
+    "form": "s<m>u-kava",
+    "its wording": "to remove clothes",
+    "kept": "p112_31",
+    "kept entry's wording": "to take off clothes",
+    "added as translations": [
+     "to remove clothes"
+    ]
+   },
+   {
+    "dropped": "p269_20",
+    "form": "ma-su-kungay",
+    "its wording": "it is cleaned; dirt is taken off",
+    "kept": "p127_18",
+    "kept entry's wording": "to be cleaned",
+    "added as translations": [
+     "it is cleaned; dirt is taken off"
+    ]
+   },
+   {
+    "dropped": "p271_30",
+    "form": "ti-sun",
+    "its wording": "you (singular; independent form)",
+    "kept": "p283_40",
+    "kept entry's wording": "you (singular)",
+    "added as translations": [
+     "you (singular; independent form)"
+    ]
+   },
+   {
+    "dropped": "p273_29",
+    "form": "ta-sawni",
+    "its wording": "a little while ago",
+    "kept": "p259_24",
+    "kept entry's wording": "earlier today; a little while ago (today)",
+    "added as translations": [
+     "a little while ago"
+    ]
+   },
+   {
+    "dropped": "p273_31",
+    "form": "ta-alay-an",
+    "its wording": "a single thread (alay thread)",
+    "kept": "p056_28",
+    "kept entry's wording": "a single strand",
+    "added as translations": [
+     "a single thread (alay thread)"
+    ]
+   },
+   {
+    "dropped": "p288_02",
+    "form": "tja-i-viri",
+    "its wording": "(more) on the left; downstream",
+    "kept": "p350_29",
+    "kept entry's wording": "to be upstream; north",
+    "added as translations": [
+     "(more) on the left; downstream"
+    ]
+   },
+   {
+    "dropped": "p294_19",
+    "form": "tje-djalan",
+    "its wording": "to go by way of the road; to find",
+    "kept": "p071_32",
+    "kept entry's wording": "find road, find trail",
+    "added as translations": [
+     "to go by way of the road; to find"
+    ]
+   },
+   {
+    "dropped": "p300_02",
+    "form": "ki-tju-vaday",
+    "its wording": "to separate from someone; go one's own way; divorce someone",
+    "kept": "p331_14",
+    "kept entry's wording": "to leave someone; divorce",
+    "added as translations": [
+     "to separate from someone; go one's own way; divorce someone"
+    ]
+   }
+  ],
+  "lines under an affix heading merged into a rooted entry": [
+   {
+    "dropped": "p054_12",
+    "form": "ti-aken",
+    "kept": "p283_39",
+    "definition": "I"
+   },
+   {
+    "dropped": "p054_23",
+    "form": "k<aɫ>engkeng",
+    "kept": "p117_19",
+    "definition": "have ringing in ears"
+   },
+   {
+    "dropped": "p103_37",
+    "form": "ka-tiaw",
+    "kept": "p284_06",
+    "definition": "yesterday"
+   },
+   {
+    "dropped": "p114_16",
+    "form": "k<n>e-vawa",
+    "kept": "p342_42",
+    "definition": "to drink alcoholic beverage"
+   },
+   {
+    "dropped": "p117_09",
+    "form": "ti-aken",
+    "kept": "p283_39",
+    "definition": "I"
+   },
+   {
+    "dropped": "p117_10",
+    "form": "ni-aken",
+    "kept": "p181_38",
+    "definition": "my, mine"
+   },
+   {
+    "dropped": "p176_03",
+    "form": "mi-tsuleq",
+    "kept": "p322_27",
+    "definition": "refrain from speaking"
+   },
+   {
+    "dropped": "p176_04",
+    "form": "mi-ga-gitsiɫ",
+    "kept": "p095_32",
+    "definition": "stand on tiptoe"
+   },
+   {
+    "dropped": "p179_11",
+    "form": "q<in>aɫá-n",
+    "kept": "p209_27",
+    "definition": "village"
+   },
+   {
+    "dropped": "p179_12",
+    "form": "ka-kesá-n",
+    "kept": "p118_13",
+    "definition": "kitchen, cooking area"
+   },
+   {
+    "dropped": "p187_14",
+    "form": "nu-ngida",
+    "kept": "p182_23",
+    "definition": "when (in future)?"
+   },
+   {
+    "dropped": "p200_18",
+    "form": "pi-kula",
+    "kept": "p125_34",
+    "definition": "to wash one's feet"
+   },
+   {
+    "dropped": "p248_25",
+    "form": "ru-qau-qaung",
+    "kept": "p218_12",
+    "definition": "a crybaby"
+   },
+   {
+    "dropped": "p250_30",
+    "form": "s<m>a-zua",
+    "kept": "p362_33",
+    "definition": "to go there"
+   },
+   {
+    "dropped": "p250_31",
+    "form": "sa-zua-u",
+    "kept": "p362_34",
+    "definition": "go there!"
+   },
+   {
+    "dropped": "p273_32",
+    "form": "ta-iday",
+    "kept": "p099_09",
+    "definition": "one hundred"
+   }
+  ],
+  "sketch translations added to a dictionary entry": [
+   {
+    "sketch": "pix_015",
+    "form": "parakaɫay",
+    "added": [
+     "(priest)"
+    ],
+    "entry": "p194_36",
+    "entry has": [
+     "'priest,' male religious official (in charge of men's house and hunting rituals)"
+    ]
+   },
+   {
+    "sketch": "p1_008",
+    "form": "ka-tsalisi-an",
+    "added": [
+     "mountain-slope dwellers"
+    ],
+    "entry": "p306_36",
+    "entry has": [
+     "mountain tribespeople"
+    ]
+   },
+   {
+    "sketch": "p2_004",
+    "form": "qali",
+    "added": [
+     "friends, comrades"
+    ],
+    "entry": "p211_29",
+    "entry has": [
+     "friend (when both friends are male)"
+    ]
+   },
+   {
+    "sketch": "p7_040",
+    "form": "haya",
+    "added": [
+     "taxi"
+    ],
+    "entry": "p097_37",
+    "entry has": [
+     "automobile, taxi (Jap.)"
+    ]
+   },
+   {
+    "sketch": "p7_047",
+    "form": "qau",
+    "added": [
+     "bamboo"
+    ],
+    "entry": "p217_34",
+    "entry has": [
+     "bamboo (generic); Leleba dolichoclada"
+    ]
+   },
+   {
+    "sketch": "p8_001",
+    "form": "ita",
+    "added": [
+     "one"
+    ],
+    "entry": "p102_29",
+    "entry has": [
+     "one [main entries under ta (one)]"
+    ]
+   },
+   {
+    "sketch": "p8_003",
+    "form": "iku",
+    "added": [
+     "tail"
+    ],
+    "entry": "p100_09",
+    "entry has": [
+     "tail (of animal, bird)"
+    ]
+   },
+   {
+    "sketch": "p8_008",
+    "form": "qeɫung",
+    "added": [
+     "bundle (of rattan)"
+    ],
+    "entry": "p222_14",
+    "entry has": [
+     "a bundle (of rattan)"
+    ]
+   },
+   {
+    "sketch": "p8_009",
+    "form": "pungats",
+    "added": [
+     "fallen tree"
+    ],
+    "entry": "p205_16",
+    "entry has": [
+     "a fallen tree, log"
+    ]
+   },
+   {
+    "sketch": "p8_010",
+    "form": "pangats",
+    "added": [
+     "wasp"
+    ],
+    "entry": "p194_08",
+    "entry has": [
+     "bees, wasps (generic for all except honeybees)"
+    ]
+   },
+   {
+    "sketch": "p8_013",
+    "form": "pipi",
+    "added": [
+     "(man's name)"
+    ],
+    "entry": "p201_30",
+    "entry has": [
+     "(masculine name)"
+    ]
+   },
+   {
+    "sketch": "p8_015",
+    "form": "puk",
+    "added": [
+     "Cajanus Cajan"
+    ],
+    "entry": "p203_26",
+    "entry has": [
+     "tree-bean (tree and bean); Cajanus cajan; Cajanus indicus"
+    ]
+   },
+   {
+    "sketch": "p8_017",
+    "form": "buka",
+    "added": [
+     "(man's name)"
+    ],
+    "entry": "p065_14",
+    "entry has": [
+     "(adult masculine name; juvenile form uka)"
+    ]
+   },
+   {
+    "sketch": "p8_018",
+    "form": "vuka",
+    "added": [
+     "digging stick"
+    ],
+    "entry": "p352_14",
+    "entry has": [
+     "large digging-stick, dibble"
+    ]
+   },
+   {
+    "sketch": "p8_020",
+    "form": "d<m>udu",
+    "added": [
+     "to anger"
+    ],
+    "entry": "p069_14",
+    "entry has": [
+     "to cause anger"
+    ]
+   },
+   {
+    "sketch": "p8_021",
+    "form": "t<m>alaw",
+    "added": [
+     "dip water"
+    ],
+    "entry": "p276_27",
+    "entry has": [
+     "to dip out water",
+     "to catch falling water in container"
+    ]
+   },
+   {
+    "sketch": "p8_026",
+    "form": "qeritj",
+    "added": [
+     "make sound of munching"
+    ],
+    "entry": "p224_20",
+    "entry has": [
+     "(onom.)"
+    ]
+   },
+   {
+    "sketch": "p8_027",
+    "form": "qeris",
+    "added": [
+     "prick, scratch"
+    ],
+    "entry": "p224_14",
+    "entry has": [
+     "a prick or scratch (of thorn)"
+    ]
+   },
+   {
+    "sketch": "p8_028",
+    "form": "qeriḍ",
+    "added": [
+     "pig skin"
+    ],
+    "entry": "p224_13",
+    "entry has": [
+     "skin of pig (domestic or wild)"
+    ]
+   },
+   {
+    "sketch": "p8_029",
+    "form": "qadaw",
+    "added": [
+     "sun"
+    ],
+    "entry": "p207_19",
+    "entry has": [
+     "sun; day; clock, watch",
+     "(adult feminine name; juvenile form adaw)"
+    ]
+   },
+   {
+    "sketch": "p8_033",
+    "form": "tsusu",
+    "added": [
+     "cord for stringing (beads)"
+    ],
+    "entry": "p324_30",
+    "entry has": [
+     "a cord for stringing something on (as beads, millet)"
+    ]
+   },
+   {
+    "sketch": "p8_034",
+    "form": "susu",
+    "added": [
+     "something fulfilled"
+    ],
+    "entry": "p273_01",
+    "entry has": [
+     "something passed on; something imitated"
+    ]
+   },
+   {
+    "sketch": "p8_037",
+    "form": "karang",
+    "added": [
+     "lynx"
+    ],
+    "entry": "p110_27",
+    "entry has": [
+     "mountain cat, lynx"
+    ]
+   },
+   {
+    "sketch": "p8_038",
+    "form": "garang",
+    "added": [
+     "water faucet"
+    ],
+    "entry": "p092_11",
+    "entry has": [
+     "power, influence",
+     "faucet"
+    ]
+   },
+   {
+    "sketch": "p8_041",
+    "form": "quris",
+    "added": [
+     "scouring material"
+    ],
+    "entry": "p236_25",
+    "entry has": [
+     "anything used for scouring"
+    ]
+   },
+   {
+    "sketch": "p8_042",
+    "form": "guris",
+    "added": [
+     "spot, pattern"
+    ],
+    "entry": "p097_09",
+    "entry has": [
+     "spot or pattern (as on animal or bird skin)"
+    ]
+   },
+   {
+    "sketch": "p9_001",
+    "form": "aɫu",
+    "added": [
+     "honey"
+    ],
+    "entry": "p055_35",
+    "entry has": [
+     "honey; candy, sweets"
+    ]
+   },
+   {
+    "sketch": "p9_003",
+    "form": "ɫaketj",
+    "added": [
+     "button"
+    ],
+    "entry": "p131_10",
+    "entry has": [
+     "a button"
+    ]
+   },
+   {
+    "sketch": "p9_004",
+    "form": "raketj",
+    "added": [
+     "do all day long"
+    ],
+    "entry": "p239_30",
+    "entry has": []
+   },
+   {
+    "sketch": "p9_008",
+    "form": "ḍawḍaw",
+    "added": [
+     "ignore, leave behind"
+    ],
+    "entry": "p084_13",
+    "entry has": []
+   },
+   {
+    "sketch": "p9_010",
+    "form": "ngasa",
+    "added": [
+     "interstice"
+    ],
+    "entry": "p184_15",
+    "entry has": [
+     "space, interstice (as crack between two boards)"
+    ]
+   },
+   {
+    "sketch": "p9_013",
+    "form": "tsiqaw",
+    "added": [
+     "fish"
+    ],
+    "entry": "p319_34",
+    "entry has": [
+     "fish (gen.)"
+    ]
+   },
+   {
+    "sketch": "p9_014",
+    "form": "sikau",
+    "added": [
+     "net-bag"
+    ],
+    "entry": "p266_17",
+    "entry has": [
+     "a net-bag carried on back; knapsack"
+    ]
+   },
+   {
+    "sketch": "p9_015",
+    "form": "vaik",
+    "added": [
+     "(someone) is leaving"
+    ],
+    "entry": "p332_01",
+    "entry has": [
+     "to go, leave [AF]"
+    ]
+   },
+   {
+    "sketch": "p9_021",
+    "form": "kan-u",
+    "added": [
+     "now eat!"
+    ],
+    "entry": "p109_24",
+    "entry has": [
+     "eat!"
+    ]
+   },
+   {
+    "sketch": "p9_022",
+    "form": "vaik-anga",
+    "added": [
+     "(he) is going"
+    ],
+    "entry": "p058_13",
+    "entry has": [
+     "already going; certainly going"
+    ]
+   },
+   {
+    "sketch": "p9_023",
+    "form": "vaik-anga",
+    "added": [
+     "is (he) going?"
+    ],
+    "entry": "p058_13",
+    "entry has": [
+     "already going; certainly going"
+    ]
+   },
+   {
+    "sketch": "p9_028",
+    "form": "ma-kan",
+    "added": [
+     "become eaten"
+    ],
+    "entry": "p171_06",
+    "entry has": [
+     "to be eaten"
+    ]
+   },
+   {
+    "sketch": "p10_013",
+    "form": "piliq",
+    "added": [
+     "choose"
+    ],
+    "entry": "p201_11",
+    "entry has": []
+   },
+   {
+    "sketch": "p10_017",
+    "form": "vuɫuq",
+    "added": [
+     "throw"
+    ],
+    "entry": "p353_03",
+    "entry has": [
+     "Polygonum chinense"
+    ]
+   },
+   {
+    "sketch": "p10_020",
+    "form": "kan-en",
+    "added": [
+     "eat [OF]"
+    ],
+    "entry": "p109_31",
+    "entry has": [
+     "food"
+    ]
+   },
+   {
+    "sketch": "p10_021",
+    "form": "aya",
+    "added": [
+     "say"
+    ],
+    "entry": "p061_01",
+    "entry has": [
+     "thus, say thusly; it is said; they say"
+    ]
+   },
+   {
+    "sketch": "p10_023",
+    "form": "djedje",
+    "added": [
+     "do every day"
+    ],
+    "entry": "p075_10",
+    "entry has": []
+   },
+   {
+    "sketch": "p10_024",
+    "form": "djedje-in",
+    "added": [
+     "do every day [OF]"
+    ],
+    "entry": "p075_16",
+    "entry has": [
+     "place where one goes every day"
+    ]
+   },
+   {
+    "sketch": "p10_025",
+    "form": "veli",
+    "added": [
+     "buy"
+    ],
+    "entry": "p345_12",
+    "entry has": [
+     "to buy, sell"
+    ]
+   },
+   {
+    "sketch": "p10_028",
+    "form": "apu",
+    "added": [
+     "chew betel"
+    ],
+    "entry": "p058_33",
+    "entry has": [
+     "betelnut quid"
+    ]
+   },
+   {
+    "sketch": "p11_001",
+    "form": "ɫemet",
+    "added": [
+     "despise"
+    ],
+    "entry": "p139_32",
+    "entry has": []
+   },
+   {
+    "sketch": "p11_004",
+    "form": "penetj",
+    "added": [
+     "decide"
+    ],
+    "entry": "p198_23",
+    "entry has": []
+   },
+   {
+    "sketch": "p11_010",
+    "form": "sapuy",
+    "added": [
+     "fire"
+    ],
+    "entry": "p257_02",
+    "entry has": [
+     "a fire; artificial light"
+    ]
+   },
+   {
+    "sketch": "p11_012",
+    "form": "quma",
+    "added": [
+     "field"
+    ],
+    "entry": "p235_08",
+    "entry has": [
+     "a cultivated field"
+    ]
+   },
+   {
+    "sketch": "p11_013",
+    "form": "s<m>apuy",
+    "added": [
+     "use fire [AF]"
+    ],
+    "entry": "p257_05",
+    "entry has": [
+     "to carry a torch or light"
+    ]
+   },
+   {
+    "sketch": "p11_015",
+    "form": "q<m>uma",
+    "added": [
+     "construct fields [AF]"
+    ],
+    "entry": "p235_09",
+    "entry has": [
+     "to open new fields"
+    ]
+   },
+   {
+    "sketch": "p12_005",
+    "form": "vuɫuq",
+    "added": [
+     "throw at"
+    ],
+    "entry": "p353_03",
+    "entry has": [
+     "Polygonum chinense"
+    ]
+   },
+   {
+    "sketch": "p12_006",
+    "form": "v<n>uɫuq",
+    "added": [
+     "throw at [AF]"
+    ],
+    "entry": "p353_04",
+    "entry has": [
+     "to throw something (with object of hitting something else)"
+    ]
+   },
+   {
+    "sketch": "p12_007",
+    "form": "qatsa",
+    "added": [
+     "be large, big"
+    ],
+    "entry": "p216_34",
+    "entry has": [
+     "big"
+    ]
+   },
+   {
+    "sketch": "p12_008",
+    "form": "keḍi",
+    "added": [
+     "be little, small"
+    ],
+    "entry": "p115_01",
+    "entry has": [
+     "be small; little, few"
+    ]
+   },
+   {
+    "sketch": "p12_009",
+    "form": "qudjiɫ",
+    "added": [
+     "be red"
+    ],
+    "entry": "p232_01",
+    "entry has": [
+     "to be red; have flushed face",
+     "millet (sp.)"
+    ]
+   },
+   {
+    "sketch": "p12_011",
+    "form": "ini",
+    "added": [
+     "no"
+    ],
+    "entry": "p101_26",
+    "entry has": [
+     "not do something; no!"
+    ]
+   },
+   {
+    "sketch": "p12_012",
+    "form": "neka",
+    "added": [
+     "no, not"
+    ],
+    "entry": "p181_02",
+    "entry has": [
+     "there is not; not exist"
+    ]
+   },
+   {
+    "sketch": "p12_013",
+    "form": "ai",
+    "added": [
+     "oh!"
+    ],
+    "entry": "p054_02",
+    "entry has": [
+     "(exclamation)"
+    ]
+   },
+   {
+    "sketch": "p13_015",
+    "form": "-anga",
+    "added": [
+     "certainly,' 'truly doing"
+    ],
+    "entry": "p058_12",
+    "entry has": [
+     "(completion, certainty; the ex-, the deceased)"
+    ]
+   },
+   {
+    "sketch": "p13_016",
+    "form": "-angata",
+    "added": [
+     "definitely"
+    ],
+    "entry": "p058_24",
+    "entry has": [
+     "(truly, certainly; genuine)"
+    ]
+   },
+   {
+    "sketch": "p13_017",
+    "form": "-anan",
+    "added": [
+     "still, yet, continuing to"
+    ],
+    "entry": "p058_06",
+    "entry has": [
+     "still, yet"
+    ]
+   },
+   {
+    "sketch": "p13_022",
+    "form": "tsautsau-angata",
+    "added": [
+     "it is definitely a person!"
+    ],
+    "entry": "p058_25",
+    "entry has": [
+     "it's really a person!"
+    ]
+   },
+   {
+    "sketch": "p14_005",
+    "form": "nu-sawni",
+    "added": [
+     "soon, in a little while (future)"
+    ],
+    "entry": "p259_22",
+    "entry has": [
+     "in a little while, later today"
+    ]
+   },
+   {
+    "sketch": "p14_006",
+    "form": "ka-sawni",
+    "added": [
+     "a little while ago"
+    ],
+    "entry": "p259_23",
+    "entry has": [
+     "earlier today; a little while ago (today)"
+    ]
+   },
+   {
+    "sketch": "p14_008",
+    "form": "nu-ngida",
+    "added": [
+     "when? (in future)"
+    ],
+    "entry": "p182_23",
+    "entry has": [
+     "when (in future)?"
+    ]
+   },
+   {
+    "sketch": "p16_009",
+    "form": "b<aɫ>angbang",
+    "added": [
+     "to have noise as of rain on roof"
+    ],
+    "entry": "p062_23",
+    "entry has": [
+     "have sound as of rain falling on tin roof, or beating on tin can"
+    ]
+   },
+   {
+    "sketch": "p16_011",
+    "form": "s<aɫ>engseng",
+    "added": [
+     "to have a throbbing ache"
+    ],
+    "entry": "p263_02",
+    "entry has": [
+     "to ache, throb"
+    ]
+   },
+   {
+    "sketch": "p16_014",
+    "form": "k<aɫ>uskus-an",
+    "added": [
+     "fingernail, claw"
+    ],
+    "entry": "p128_17",
+    "entry has": [
+     "fingernail, toenail, claw"
+    ]
+   },
+   {
+    "sketch": "p16_016",
+    "form": "k<al>ingking",
+    "added": [
+     "to have or make a sound like \"king\""
+    ],
+    "entry": "p121_20",
+    "entry has": [
+     "to have ringing sound"
+    ]
+   },
+   {
+    "sketch": "p16_017",
+    "form": "tj<al>eqtjeq",
+    "added": [
+     "to have a clicking noise"
+    ],
+    "entry": "p055_44",
+    "entry has": [
+     "make clicking noise"
+    ]
+   },
+   {
+    "sketch": "p16_018",
+    "form": "g<al>emgem",
+    "added": [
+     "be furious"
+    ],
+    "entry": "p093_36",
+    "entry has": [
+     "angry"
+    ]
+   },
+   {
+    "sketch": "p16_019",
+    "form": "k<al>atsakats",
+    "added": [
+     "walk stiffly"
+    ],
+    "entry": "p111_37",
+    "entry has": [
+     "to walk stiffly; walk like crab, weave from side to side when walking",
+     "insect (sp.)"
+    ]
+   },
+   {
+    "sketch": "p16_021",
+    "form": "s<al>apsap",
+    "added": [
+     "to scratch in earth"
+    ],
+    "entry": "p256_33",
+    "entry has": [
+     "to dig in earth (as chicken)"
+    ]
+   },
+   {
+    "sketch": "p16_023",
+    "form": "t<al>avi",
+    "added": [
+     "shelf, rack"
+    ],
+    "entry": "p280_07",
+    "entry has": [
+     "a kitchen-shelf; rack (for pots, utensils, etc.); any large shelf or rack"
+    ]
+   },
+   {
+    "sketch": "p16_025",
+    "form": "t<al>angtang",
+    "added": [
+     "be turning light"
+    ],
+    "entry": "p278_03",
+    "entry has": [
+     "to be turning light (as weather, or darkness)"
+    ]
+   },
+   {
+    "sketch": "p16_026",
+    "form": "v<al>eɫveɫ",
+    "added": [
+     "be pretty"
+    ],
+    "entry": "p344_27",
+    "entry has": [
+     "beautiful, pretty (person)"
+    ]
+   },
+   {
+    "sketch": "p16_029",
+    "form": "b<ar>engbeng",
+    "added": [
+     "make buzzing or humming sound"
+    ],
+    "entry": "p063_22",
+    "entry has": [
+     "make buzzing noise, as bee or automobile engine"
+    ]
+   },
+   {
+    "sketch": "p16_030",
+    "form": "dj<ar>emdjem",
+    "added": [
+     "fine mist falls"
+    ],
+    "entry": "p076_33",
+    "entry has": [
+     "(fine mist) to fall"
+    ]
+   },
+   {
+    "sketch": "p16_031",
+    "form": "g<ar>avagav",
+    "added": [
+     "to crawl, wriggle"
+    ],
+    "entry": "p092_36",
+    "entry has": [
+     "to crawl (insects); wriggle (child)"
+    ]
+   },
+   {
+    "sketch": "p16_034",
+    "form": "s<ar>apsap",
+    "added": [
+     "grope through"
+    ],
+    "entry": "p256_34",
+    "entry has": [
+     "to grope through things"
+    ]
+   },
+   {
+    "sketch": "p16_035",
+    "form": "s<ar>eɫseɫ",
+    "added": [
+     "make buzzing sound"
+    ],
+    "entry": "p261_17",
+    "entry has": [
+     "to make a buzzing sound (as bees)"
+    ]
+   },
+   {
+    "sketch": "p16_037",
+    "form": "k<ar>a-kim",
+    "added": [
+     "to search everywhere"
+    ],
+    "entry": "p059_10",
+    "entry has": [
+     "search everywhere; seek in various directions"
+    ]
+   },
+   {
+    "sketch": "p16_038",
+    "form": "dj<ar>a-djulat",
+    "added": [
+     "move feet constantly"
+    ],
+    "entry": "p080_03",
+    "entry has": [
+     "to constantly move feet (as child's nervous habit)"
+    ]
+   },
+   {
+    "sketch": "p16_039",
+    "form": "dj<ar>a-djiqes",
+    "added": [
+     "splash water on all sides"
+    ],
+    "entry": "p078_38",
+    "entry has": [
+     "to throw or splash water on everything"
+    ]
+   },
+   {
+    "sketch": "p17_004",
+    "form": "q<m>uɫuts",
+    "added": [
+     "wrestler"
+    ],
+    "entry": "p233_34",
+    "entry has": [
+     "to grab someone, grapple with"
+    ]
+   },
+   {
+    "sketch": "p17_009",
+    "form": "k<in>an",
+    "added": [
+     "have eaten; have started eating",
+     "already-eaten food"
+    ],
+    "entry": "p100_34",
+    "entry has": [
+     "have already eaten; have started eating"
+    ]
+   },
+   {
+    "sketch": "p17_011",
+    "form": "in-alap",
+    "added": [
+     "have taken",
+     "object which has been taken"
+    ],
+    "entry": "p056_20",
+    "entry has": [
+     "something which has been taken; one's catch (hunting)"
+    ]
+   },
+   {
+    "sketch": "p17_016",
+    "form": "kan-an",
+    "added": [
+     "eat [RF]",
+     "place where eating occurs"
+    ],
+    "entry": "p109_32",
+    "entry has": [
+     "place where one eats"
+    ]
+   },
+   {
+    "sketch": "p17_017",
+    "form": "pa-gung-an",
+    "added": [
+     "barn, place where cows are kept"
+    ],
+    "entry": "p058_04",
+    "entry has": [
+     "barn; place where cows are kept"
+    ]
+   },
+   {
+    "sketch": "p17_023",
+    "form": "ku-kan-aw",
+    "added": [
+     "I'll eat it [OF]"
+    ],
+    "entry": "p060_34",
+    "entry has": [
+     "I will probably eat it"
+    ]
+   },
+   {
+    "sketch": "p17_026",
+    "form": "ku-kan-ay",
+    "added": [
+     "I'll eat [RF]"
+    ],
+    "entry": "p060_36",
+    "entry has": [
+     "I will probably eat (there)"
+    ]
+   },
+   {
+    "sketch": "p17_029",
+    "form": "kan-u",
+    "added": [
+     "(YOU) eat!"
+    ],
+    "entry": "p109_24",
+    "entry has": [
+     "eat!"
+    ]
+   },
+   {
+    "sketch": "p17_032",
+    "form": "kan-i",
+    "added": [
+     "(please) eat it; let's eat!"
+    ],
+    "entry": "p109_25",
+    "entry has": [
+     "let's eat!"
+    ]
+   },
+   {
+    "sketch": "p17_038",
+    "form": "tj<m>e-uma-ɫ",
+    "added": [
+     "to tell"
+    ],
+    "entry": "p328_19",
+    "entry has": [
+     "to do over and over"
+    ]
+   },
+   {
+    "sketch": "p17_043",
+    "form": "djaraɫap",
+    "added": [
+     "Ficus retusa"
+    ],
+    "entry": "p074_01",
+    "entry has": [
+     "banyan, Ficus retusa, Ficus cuspidato-caudata [fruit ɫa-ɫutu]"
+    ]
+   },
+   {
+    "sketch": "p17_045",
+    "form": "djalayap",
+    "added": [
+     "Citrus depressa"
+    ],
+    "entry": "p071_40",
+    "entry has": [
+     "Citrus depressa (tree, fruit)"
+    ]
+   },
+   {
+    "sketch": "p17_047",
+    "form": "djameti",
+    "added": [
+     "Formosan blue pie"
+    ],
+    "entry": "p072_40",
+    "entry has": [
+     "Formosan blue pie (bird)"
+    ]
+   },
+   {
+    "sketch": "p17_048",
+    "form": "djaqesip",
+    "added": [
+     "animal's fore-leg"
+    ],
+    "entry": "p224_35_a",
+    "entry has": [
+     "animal's foreleg"
+    ]
+   },
+   {
+    "sketch": "p17_049",
+    "form": "djaqesuɫ",
+    "added": [
+     "choke, splutter"
+    ],
+    "entry": "p073_29",
+    "entry has": []
+   },
+   {
+    "sketch": "p17_051",
+    "form": "djarunuq",
+    "added": [
+     "edible tree fungus (sp.)"
+    ],
+    "entry": "p074_03",
+    "entry has": [
+     "edible tree fungus (\"Chinese mushroom,\" mu-erh)"
+    ]
+   },
+   {
+    "sketch": "p18_004",
+    "form": "dje-renaw",
+    "added": [
+     "mineral discoloration (on rock)"
+    ],
+    "entry": "p244_24",
+    "entry has": [
+     "a reddish discoloration on rock (from minerals)"
+    ]
+   },
+   {
+    "sketch": "p18_009",
+    "form": "i",
+    "added": [
+     "be at, in (place)"
+    ],
+    "entry": "p098_18",
+    "entry has": [
+     "be at/in (conjunct verb)"
+    ]
+   },
+   {
+    "sketch": "p18_013",
+    "form": "i-likuz",
+    "added": [
+     "be behind (when stationary)"
+    ],
+    "entry": "p161_10",
+    "entry has": [
+     "behind (when stationary)"
+    ]
+   },
+   {
+    "sketch": "p18_018",
+    "form": "ka-djaɫav-u",
+    "added": [
+     "do it quickly!"
+    ],
+    "entry": "p070_20",
+    "entry has": [
+     "do it more quickly!"
+    ]
+   },
+   {
+    "sketch": "p18_019",
+    "form": "ka-tsiur-i",
+    "added": [
+     "let's do it together!"
+    ],
+    "entry": "p320_14",
+    "entry has": [
+     "let's go together!"
+    ]
+   },
+   {
+    "sketch": "p18_020",
+    "form": "si-ka-taqed",
+    "added": [
+     "reason for sleeping"
+    ],
+    "entry": "p103_29",
+    "entry has": [
+     "reason for sleeping (taqed sleep)"
+    ]
+   },
+   {
+    "sketch": "p18_037",
+    "form": "ka-gung-an",
+    "added": [
+     "yellow (\"real\") cow"
+    ],
+    "entry": "p096_37",
+    "entry has": [
+     "ordinary 'yellow' cow"
+    ]
+   },
+   {
+    "sketch": "p18_038",
+    "form": "ka-vasá-n",
+    "added": [
+     "real taro (prized variety)"
+    ],
+    "entry": "p103_33",
+    "entry has": [
+     "'main' taro (sp., highly valued)"
+    ]
+   },
+   {
+    "sketch": "p19_026",
+    "form": "ki-",
+    "added": [
+     "get, obtain"
+    ],
+    "entry": "p119_19",
+    "entry has": [
+     "get, obtain (thing)"
+    ]
+   },
+   {
+    "sketch": "p19_027",
+    "form": "ki-vawa",
+    "added": [
+     "to get beer, buy alcoholic beverage"
+    ],
+    "entry": "p343_01",
+    "entry has": [
+     "to get beer; to purchase alcoholic beverage"
+    ]
+   },
+   {
+    "sketch": "p19_028",
+    "form": "ki-vasa",
+    "added": [
+     "to gather taro"
+    ],
+    "entry": "p340_12",
+    "entry has": [
+     "to dig taro"
+    ]
+   },
+   {
+    "sketch": "p19_031",
+    "form": "ki-sudju",
+    "added": [
+     "go courting, look for a sweetheart"
+    ],
+    "entry": "p270_11",
+    "entry has": [
+     "to go courting; to find sweetheart"
+    ]
+   },
+   {
+    "sketch": "p19_032",
+    "form": "ki-patsay",
+    "added": [
+     "kill oneself, commit suicide"
+    ],
+    "entry": "p196_19",
+    "entry has": [
+     "to commit suicide; lay down one's life"
+    ]
+   },
+   {
+    "sketch": "p19_033",
+    "form": "ki-paiz",
+    "added": [
+     "fan oneself"
+    ],
+    "entry": "p191_14",
+    "entry has": [
+     "to fan oneself; to have oneself fanned"
+    ]
+   },
+   {
+    "sketch": "p19_039",
+    "form": "ku-kan-en",
+    "added": [
+     "my food",
+     "I eat [OF]"
+    ],
+    "entry": "p123_03",
+    "entry has": [
+     "my food; I eat [OF]"
+    ]
+   },
+   {
+    "sketch": "p20_008",
+    "form": "ɫ<m>a-kama",
+    "added": [
+     "to call someone father"
+    ],
+    "entry": "p109_08",
+    "entry has": [
+     "to call someone 'father'"
+    ]
+   },
+   {
+    "sketch": "p20_013",
+    "form": "ɫe-lauz",
+    "added": [
+     "to descend (go downhill)"
+    ],
+    "entry": "p155_13",
+    "entry has": [
+     "to go downhill"
+    ]
+   },
+   {
+    "sketch": "p20_014",
+    "form": "ɫe-teku",
+    "added": [
+     "to go downward"
+    ],
+    "entry": "p281_17",
+    "entry has": [
+     "to descend"
+    ]
+   },
+   {
+    "sketch": "p20_016",
+    "form": "ɫia-zaya",
+    "added": [
+     "to be high up on the mountain; be upland"
+    ],
+    "entry": "p360_18",
+    "entry has": [
+     "(go) high upland"
+    ]
+   },
+   {
+    "sketch": "p20_017",
+    "form": "ɫia-dút",
+    "added": [
+     "to be near"
+    ],
+    "entry": "p069_27",
+    "entry has": [
+     "near, nearby, go near"
+    ]
+   },
+   {
+    "sketch": "p20_019",
+    "form": "ɫia-vavaw",
+    "added": [
+     "to be in a high/elevated place"
+    ],
+    "entry": "p342_26",
+    "entry has": [
+     "to be or go high; very high"
+    ]
+   },
+   {
+    "sketch": "p20_022",
+    "form": "li-kupu-kupu",
+    "added": [
+     "to be cup-shaped"
+    ],
+    "entry": "p127_24",
+    "entry has": [
+     "be globular, concave"
+    ]
+   },
+   {
+    "sketch": "p20_023",
+    "form": "li-keza-ɫ",
+    "added": [
+     "three-stone fireplace"
+    ],
+    "entry": "p130_14",
+    "entry has": [
+     "a three-stone fireplace"
+    ]
+   },
+   {
+    "sketch": "p20_024",
+    "form": "li-ngadja",
+    "added": [
+     "small wooden bowl"
+    ],
+    "entry": "p183_13",
+    "entry has": [
+     "small wooden bowl (sp.)"
+    ]
+   },
+   {
+    "sketch": "p20_025",
+    "form": "li-tjuku-tjuku",
+    "added": [
+     "disc-shaped"
+    ],
+    "entry": "p301_23",
+    "entry has": [
+     "circular"
+    ]
+   },
+   {
+    "sketch": "p20_027",
+    "form": "ma-kan",
+    "added": [
+     "to be(come) eaten"
+    ],
+    "entry": "p171_06",
+    "entry has": [
+     "to be eaten"
+    ]
+   },
+   {
+    "sketch": "p20_029",
+    "form": "ma-sadaw",
+    "added": [
+     "to receive a gash wound"
+    ],
+    "entry": "p251_29",
+    "entry has": [
+     "to be cut by someone"
+    ]
+   },
+   {
+    "sketch": "p20_031",
+    "form": "ma-qadaw",
+    "added": [
+     "to be bothered by the heat of the sun"
+    ],
+    "entry": "p207_22",
+    "entry has": [
+     "the sun appears; to be burned by sun"
+    ]
+   },
+   {
+    "sketch": "p20_032",
+    "form": "ma-lúm",
+    "added": [
+     "to become ripened"
+    ],
+    "entry": "p168_22",
+    "entry has": [
+     "to be(come) ripe"
+    ]
+   },
+   {
+    "sketch": "p20_036",
+    "form": "mare-kaka",
+    "added": [
+     "siblings"
+    ],
+    "entry": "p106_30",
+    "entry has": [
+     "(two) siblings"
+    ]
+   },
+   {
+    "sketch": "p20_038",
+    "form": "mare-tsekeɫ",
+    "added": [
+     "a married couple"
+    ],
+    "entry": "p312_03",
+    "entry has": [
+     "husband and wife"
+    ]
+   },
+   {
+    "sketch": "p21_013",
+    "form": "me-ngabu",
+    "added": [
+     "turn into a frog"
+    ],
+    "entry": "p182_31",
+    "entry has": [
+     "to turn into a toad"
+    ]
+   },
+   {
+    "sketch": "p21_016",
+    "form": "me-tjaɫi-qatsa",
+    "added": [
+     "to get bigger"
+    ],
+    "entry": "p217_03",
+    "entry has": [
+     "become wide(r)"
+    ]
+   },
+   {
+    "sketch": "p21_018",
+    "form": "mere-tsautsau",
+    "added": [
+     "to be a giant person"
+    ],
+    "entry": "p309_31",
+    "entry has": [
+     "a giant, huge person"
+    ]
+   },
+   {
+    "sketch": "p21_022",
+    "form": "mi-gatsaɫ",
+    "added": [
+     "to stand"
+    ],
+    "entry": "p092_27",
+    "entry has": [
+     "to stand up"
+    ]
+   },
+   {
+    "sketch": "p21_024",
+    "form": "mi-nasi",
+    "added": [
+     "to breathe"
+    ],
+    "entry": "p180_12",
+    "entry has": [
+     "to breathe; to sigh"
+    ]
+   },
+   {
+    "sketch": "p21_029",
+    "form": "mi-arasi-an",
+    "added": [
+     "to be vain/pretentious"
+    ],
+    "entry": "p059_18",
+    "entry has": [
+     "proud or vain person (Jap.?)"
+    ]
+   },
+   {
+    "sketch": "p21_035",
+    "form": "mu-laviq",
+    "added": [
+     "to overflow"
+    ],
+    "entry": "p156_02",
+    "entry has": [
+     "to overflow, spill out"
+    ]
+   },
+   {
+    "sketch": "p22_004",
+    "form": "nu-a",
+    "added": [
+     "belonging to, of [thing]"
+    ],
+    "entry": "p182_16",
+    "entry has": [
+     "belonging to, of (thing)"
+    ]
+   },
+   {
+    "sketch": "p22_007",
+    "form": "nu",
+    "added": [
+     "if; when"
+    ],
+    "entry": "p182_18",
+    "entry has": [
+     "(a) if, when; (b) in future"
+    ]
+   },
+   {
+    "sketch": "p22_011",
+    "form": "nu-sawni",
+    "added": [
+     "soon, right away (today)"
+    ],
+    "entry": "p259_22",
+    "entry has": [
+     "in a little while, later today"
+    ]
+   },
+   {
+    "sketch": "p22_015",
+    "form": "pa-kán",
+    "added": [
+     "to cause eating to occur, feed"
+    ],
+    "entry": "p109_22",
+    "entry has": [
+     "to feed"
+    ]
+   },
+   {
+    "sketch": "p22_016",
+    "form": "pa-patsay",
+    "added": [
+     "to kill, cause dying to occur"
+    ],
+    "entry": "p196_18",
+    "entry has": [
+     "to kill, put to death, cause death"
+    ]
+   },
+   {
+    "sketch": "p22_019",
+    "form": "pa-zaɫum",
+    "added": [
+     "to irrigate, apply water"
+    ],
+    "entry": "p358_03",
+    "entry has": [
+     "to irrigate"
+    ]
+   },
+   {
+    "sketch": "p22_020",
+    "form": "pe-",
+    "added": [
+     "emerge; come into view"
+    ],
+    "entry": "p197_09",
+    "entry has": [
+     "to emerge, come into view"
+    ]
+   },
+   {
+    "sketch": "p22_021",
+    "form": "pe-ngadjay",
+    "added": [
+     "to salivate, drool"
+    ],
+    "entry": "p183_18",
+    "entry has": [
+     "to salivate, slobber, drool"
+    ]
+   },
+   {
+    "sketch": "p22_023",
+    "form": "pe-pudek",
+    "added": [
+     "the navel comes into view"
+    ],
+    "entry": "p203_02",
+    "entry has": [
+     "navel is exposed"
+    ]
+   },
+   {
+    "sketch": "p22_025",
+    "form": "pi-tsekui",
+    "added": [
+     "to put something on the table"
+    ],
+    "entry": "p200_13",
+    "entry has": [
+     "to put it on the table"
+    ]
+   },
+   {
+    "sketch": "p22_028",
+    "form": "pi-kula",
+    "added": [
+     "to wash feet"
+    ],
+    "entry": "p125_34",
+    "entry has": [
+     "to wash one's feet"
+    ]
+   },
+   {
+    "sketch": "p22_029",
+    "form": "pi-ququ",
+    "added": [
+     "to wash head"
+    ],
+    "entry": "p236_09",
+    "entry has": [
+     "to wash one's own head"
+    ]
+   },
+   {
+    "sketch": "p22_030",
+    "form": "pi-vaik",
+    "added": [
+     "to wander at will, ramble"
+    ],
+    "entry": "p332_11",
+    "entry has": [
+     "to wander, ramble aimlessly; loiter"
+    ]
+   },
+   {
+    "sketch": "p22_031",
+    "form": "pi-k<m>an",
+    "added": [
+     "to eat whatever or whenever one wants"
+    ],
+    "entry": "p200_16",
+    "entry has": [
+     "to eat whatever or however one wants"
+    ]
+   },
+   {
+    "sketch": "p22_033",
+    "form": "pu-aɫak",
+    "added": [
+     "to have children, give birth to a child"
+    ],
+    "entry": "p054_34",
+    "entry has": [
+     "give birth; become parent"
+    ]
+   },
+   {
+    "sketch": "p22_037",
+    "form": "pu-gung-an",
+    "added": [
+     "barn; corral (where cows are kept)"
+    ],
+    "entry": "p096_38",
+    "entry has": [
+     "barn, stable; place where cows kept"
+    ]
+   },
+   {
+    "sketch": "p23_005",
+    "form": "qa-pulu",
+    "added": [
+     "trunk, stem"
+    ],
+    "entry": "p204_30",
+    "entry has": [
+     "trunk, stem; place of origin (figurative)"
+    ]
+   },
+   {
+    "sketch": "p23_006",
+    "form": "qa-puḍung",
+    "added": [
+     "ball"
+    ],
+    "entry": "p203_20",
+    "entry has": [
+     "a ball"
+    ]
+   },
+   {
+    "sketch": "p23_009",
+    "form": "qeɫata",
+    "added": [
+     "shield"
+    ],
+    "entry": "p135_16",
+    "entry has": [
+     "shield; take land"
+    ]
+   },
+   {
+    "sketch": "p23_010",
+    "form": "qeludu",
+    "added": [
+     "provider(?)"
+    ],
+    "entry": "p222_34",
+    "entry has": []
+   },
+   {
+    "sketch": "p23_011",
+    "form": "qeruɫung",
+    "added": [
+     "seashell"
+    ],
+    "entry": "p224_25",
+    "entry has": [
+     "a seashell"
+    ]
+   },
+   {
+    "sketch": "p23_013",
+    "form": "quɫipapuduan",
+    "added": [
+     "crown of head"
+    ],
+    "entry": "p233_06",
+    "entry has": [
+     "crown of head (where hair whorls)"
+    ]
+   },
+   {
+    "sketch": "p23_015",
+    "form": "quɫimamaraw",
+    "added": [
+     "beetle (sp.)"
+    ],
+    "entry": "p232_34",
+    "entry has": [
+     "iridescent beetle (sp.)"
+    ]
+   },
+   {
+    "sketch": "p23_020",
+    "form": "qulivawvaw",
+    "added": [
+     "curtain"
+    ],
+    "entry": "p234_32",
+    "entry has": [
+     "mosquito-net; curtain or screen hung before sleeping area"
+    ]
+   },
+   {
+    "sketch": "p23_021",
+    "form": "qulipapunu",
+    "added": [
+     "crown of head"
+    ],
+    "entry": "p234_28",
+    "entry has": [
+     "crown of head; top of mountain, peak"
+    ]
+   },
+   {
+    "sketch": "p23_025",
+    "form": "kaliḍunguḍunguɫ",
+    "added": [
+     "butterfly"
+    ],
+    "entry": "p088_22",
+    "entry has": [
+     "butterfly (gen.)"
+    ]
+   },
+   {
+    "sketch": "p23_028",
+    "form": "ra-",
+    "added": [
+     "having to do with"
+    ],
+    "entry": "p239_01",
+    "entry has": [
+     "to do something at (place, time)"
+    ]
+   },
+   {
+    "sketch": "p23_029",
+    "form": "ra-zaɫum",
+    "added": [
+     "Taiwan green snake"
+    ],
+    "entry": "p358_04",
+    "entry has": [
+     "Taiwan green snake: Liopeltis major"
+    ]
+   },
+   {
+    "sketch": "p23_030",
+    "form": "ra-singiɫ",
+    "added": [
+     "lizard (sp.)"
+    ],
+    "entry": "p267_29",
+    "entry has": [
+     "tree-lizard (sp.; painful bite causes dizziness)"
+    ]
+   },
+   {
+    "sketch": "p23_033",
+    "form": "r<m>a-qadaw",
+    "added": [
+     "do in daytime"
+    ],
+    "entry": "p239_02",
+    "entry has": [
+     "to do during day"
+    ]
+   },
+   {
+    "sketch": "p23_035",
+    "form": "r<m>a-zaɫum-an",
+    "added": [
+     "do in/under water"
+    ],
+    "entry": "p239_03",
+    "entry has": [
+     "to do in the water"
+    ]
+   },
+   {
+    "sketch": "p23_048",
+    "form": "pa-sa-qumaq-an",
+    "added": [
+     "put something inside house"
+    ],
+    "entry": "p195_25",
+    "entry has": [
+     "to put something inside the house"
+    ]
+   },
+   {
+    "sketch": "p24_004",
+    "form": "sa-",
+    "added": [
+     "have odor/quality/flavor of"
+    ],
+    "entry": "p251_08",
+    "entry has": [
+     "to have odor, quality or flavor of"
+    ]
+   },
+   {
+    "sketch": "p24_006",
+    "form": "sa-nguaq",
+    "added": [
+     "be delicious"
+    ],
+    "entry": "p188_23",
+    "entry has": [
+     "be delicious, good to eat"
+    ]
+   },
+   {
+    "sketch": "p24_007",
+    "form": "sa-m-aɫi",
+    "added": [
+     "to feel to be strange"
+    ],
+    "entry": "p055_07",
+    "entry has": [
+     "find strange; marvel at"
+    ]
+   },
+   {
+    "sketch": "p24_008",
+    "form": "sa-kuya",
+    "added": [
+     "taste bad"
+    ],
+    "entry": "p129_25",
+    "entry has": [
+     "bad-tasting"
+    ]
+   },
+   {
+    "sketch": "p24_010",
+    "form": "ki-sa-kizing",
+    "added": [
+     "to use spoon(s)"
+    ],
+    "entry": "p119_28",
+    "entry has": [
+     "to use a spoon"
+    ]
+   },
+   {
+    "sketch": "p24_011",
+    "form": "ki-sa-pitsul",
+    "added": [
+     "to use strength/force"
+    ],
+    "entry": "p251_16",
+    "entry has": [
+     "to use strength"
+    ]
+   },
+   {
+    "sketch": "p24_029",
+    "form": "ru-vaik",
+    "added": [
+     "be constantly on-the-go; vagabond"
+    ],
+    "entry": "p248_27",
+    "entry has": [
+     "a vagabond, one frequently on-the-go"
+    ]
+   },
+   {
+    "sketch": "p24_031",
+    "form": "se-",
+    "added": [
+     "people of (village/nation)"
+    ],
+    "entry": "p259_30",
+    "entry has": [
+     "people of (Village, Nation)"
+    ]
+   },
+   {
+    "sketch": "p24_032",
+    "form": "se-Tjuabar",
+    "added": [
+     "person(s) of/from Tjuabar village"
+    ],
+    "entry": "p259_31",
+    "entry has": [
+     "the people of T'u-pan; a person from T'u-pan"
+    ]
+   },
+   {
+    "sketch": "p24_033",
+    "form": "se-Amilika",
+    "added": [
+     "an American; European(s)"
+    ],
+    "entry": "p259_32",
+    "entry has": [
+     "an American"
+    ]
+   },
+   {
+    "sketch": "p24_037",
+    "form": "s<ar>e-",
+    "added": [
+     "be in state/condition of (without own volition)"
+    ],
+    "entry": "p259_40",
+    "entry has": [
+     "to be in state of, condition of (without own volition)"
+    ]
+   },
+   {
+    "sketch": "p24_038",
+    "form": "s<ar>e-nguaq",
+    "added": [
+     "comfortable; find oneself in good situation"
+    ],
+    "entry": "p259_42",
+    "entry has": [
+     "to find oneself in good condition, comfortable"
+    ]
+   },
+   {
+    "sketch": "p24_039",
+    "form": "s<ar>e-kuya",
+    "added": [
+     "uncomfortable; find oneself in bad situation"
+    ],
+    "entry": "p259_41",
+    "entry has": [
+     "to find oneself in bad condition, uncomfortable"
+    ]
+   },
+   {
+    "sketch": "p24_042",
+    "form": "se-kelay",
+    "added": [
+     "get caught upon something unexpectedly"
+    ],
+    "entry": "p116_12",
+    "entry has": [
+     "to hang, be hanging; get caught on something"
+    ]
+   },
+   {
+    "sketch": "p25_002",
+    "form": "si-kán",
+    "added": [
+     "eating utensil",
+     "reason for eating",
+     "eat [IF]"
+    ],
+    "entry": "p109_34",
+    "entry has": [
+     "eating implement; reason for eating"
+    ]
+   },
+   {
+    "sketch": "p25_004",
+    "form": "si-qunu",
+    "added": [
+     "knife"
+    ],
+    "entry": "p235_37",
+    "entry has": [
+     "a small knife"
+    ]
+   },
+   {
+    "sketch": "p25_007",
+    "form": "si-ngidá-n",
+    "added": [
+     "at what time in past?"
+    ],
+    "entry": "p265_18",
+    "entry has": [
+     "at what time in the past?"
+    ]
+   },
+   {
+    "sketch": "p25_008",
+    "form": "si-tiav-an",
+    "added": [
+     "yesterday's"
+    ],
+    "entry": "p284_08",
+    "entry has": [
+     "yesterday (answer to si-ngida-n when [in past]?)"
+    ]
+   },
+   {
+    "sketch": "p25_009",
+    "form": "si-tsuay-an",
+    "added": [
+     "belonging to ancient times"
+    ],
+    "entry": "p321_03",
+    "entry has": [
+     "ancient; a long time in the past"
+    ]
+   },
+   {
+    "sketch": "p25_012",
+    "form": "ma-si-vaqu",
+    "added": [
+     "to transport millet (as from fields)"
+    ],
+    "entry": "p339_03",
+    "entry has": [
+     "to carry millet home from fields"
+    ]
+   },
+   {
+    "sketch": "p25_017",
+    "form": "su-qaɫup-en",
+    "added": [
+     "your quarry",
+     "you hunt it [OF]"
+    ],
+    "entry": "p269_14",
+    "entry has": [
+     "your quarry; you hunt it"
+    ]
+   },
+   {
+    "sketch": "p25_018",
+    "form": "su-",
+    "added": [
+     "leave, remove, desist from"
+    ],
+    "entry": "p269_15",
+    "entry has": [
+     "to remove, leave, desist from"
+    ]
+   },
+   {
+    "sketch": "p25_021",
+    "form": "s<m>u-kasiw",
+    "added": [
+     "to cut branches from tree"
+    ],
+    "entry": "p111_21",
+    "entry has": [
+     "to remove branches (as when tree to large to be felled)"
+    ]
+   },
+   {
+    "sketch": "p25_022",
+    "form": "ma-su-kungay",
+    "added": [
+     "it is cleaned; dirt is removed"
+    ],
+    "entry": "p127_18",
+    "entry has": [
+     "to be cleaned"
+    ]
+   },
+   {
+    "sketch": "p25_025",
+    "form": "s<m>u-liaw",
+    "added": [
+     "to remove or eat much"
+    ],
+    "entry": "p159_33",
+    "entry has": [
+     "to eat much"
+    ]
+   },
+   {
+    "sketch": "p25_027",
+    "form": "ki-su-kava",
+    "added": [
+     "take off one's own clothes"
+    ],
+    "entry": "p119_32",
+    "entry has": [
+     "to take off one's (own) clothes"
+    ]
+   },
+   {
+    "sketch": "p26_001",
+    "form": "tja-",
+    "added": [
+     "more, to a greater extent; further"
+    ],
+    "entry": "p287_28",
+    "entry has": [
+     "more, better"
+    ]
+   },
+   {
+    "sketch": "p26_009",
+    "form": "tja-i-viri",
+    "added": [
+     "more to the left; downstream"
+    ],
+    "entry": "p350_29",
+    "entry has": [
+     "to be upstream; north"
+    ]
+   },
+   {
+    "sketch": "p26_026",
+    "form": "tjari-vavaw",
+    "added": [
+     "heaven"
+    ],
+    "entry": "p342_23",
+    "entry has": [
+     "heaven (tjare-i-vavaw?)"
+    ]
+   },
+   {
+    "sketch": "p26_032",
+    "form": "tje-",
+    "added": [
+     "choose to do at/from"
+    ],
+    "entry": "p294_17",
+    "entry has": [
+     "to do at or from a certain place"
+    ]
+   },
+   {
+    "sketch": "p26_033",
+    "form": "tje-pana",
+    "added": [
+     "to do at the river; begin doing at river"
+    ],
+    "entry": "p193_16",
+    "entry has": [
+     "to do at the river (e.g., begin fishing, or sleep)"
+    ]
+   },
+   {
+    "sketch": "p26_034",
+    "form": "tje-maza",
+    "added": [
+     "stay here; do from here"
+    ],
+    "entry": "p294_18",
+    "entry has": [
+     "to stay here; to do from here"
+    ]
+   },
+   {
+    "sketch": "p26_035",
+    "form": "tje-djalan",
+    "added": [
+     "to go via the road; to find"
+    ],
+    "entry": "p071_32",
+    "entry has": [
+     "find road, find trail"
+    ]
+   },
+   {
+    "sketch": "p26_044",
+    "form": "tji-ngaḍuy-an",
+    "added": [
+     "lizard (sp.)"
+    ],
+    "entry": "p183_30",
+    "entry has": [
+     "small, scaled lizard (sp.)"
+    ]
+   },
+   {
+    "sketch": "p27_003",
+    "form": "tji-a-viri",
+    "added": [
+     "be on the left; downstream"
+    ],
+    "entry": "p297_32",
+    "entry has": [
+     "to be downstream; on the left"
+    ]
+   },
+   {
+    "sketch": "p27_004",
+    "form": "tju-",
+    "added": [
+     "do/use separately"
+    ],
+    "entry": "p300_01",
+    "entry has": [
+     "to do or use separately"
+    ]
+   },
+   {
+    "sketch": "p27_006",
+    "form": "ki-tju-vaday",
+    "added": [
+     "separate from someone; go own way; divorce someone"
+    ],
+    "entry": "p331_14",
+    "entry has": [
+     "to leave someone; divorce"
+    ]
+   },
+   {
+    "sketch": "p27_008",
+    "form": "ki-tju-varung",
+    "added": [
+     "follow one's own feelings"
+    ],
+    "entry": "p340_03",
+    "entry has": [
+     "to have a different opinion from others"
+    ]
+   },
+   {
+    "sketch": "p27_011",
+    "form": "ma-tja-tju-ki-su-kava",
+    "added": [
+     "each separately begins taking off his own clothes"
+    ],
+    "entry": "p300_05",
+    "entry has": [
+     "to begin each separately taking off his own clothes"
+    ]
+   },
+   {
+    "sketch": "p27_012",
+    "form": "tju-",
+    "added": [
+     "be/do at certain place"
+    ],
+    "entry": "p300_06",
+    "entry has": [
+     "be, do at certain place"
+    ]
+   },
+   {
+    "sketch": "p27_014",
+    "form": "tju-a-qatsiɫay",
+    "added": [
+     "a rocky place"
+    ],
+    "entry": "p300_13",
+    "entry has": [
+     "a place characterized by stones"
+    ]
+   },
+   {
+    "sketch": "p27_016",
+    "form": "uri",
+    "added": [
+     "definite future"
+    ],
+    "entry": "p330_01",
+    "entry has": [
+     "(intentional future)"
+    ]
+   },
+   {
+    "sketch": "p27_024",
+    "form": "va-requng",
+    "added": [
+     "snore"
+    ],
+    "entry": "p245_06",
+    "entry has": [
+     "to snort, snore"
+    ]
+   },
+   {
+    "sketch": "p29_002",
+    "form": "liku-likuz",
+    "added": [
+     "the back part (as of skull)"
+    ],
+    "entry": "p161_15",
+    "entry has": [
+     "the back of the skull"
+    ]
+   },
+   {
+    "sketch": "p29_003",
+    "form": "liɫi-liɫing",
+    "added": [
+     "shade under eaves"
+    ],
+    "entry": "p161_30",
+    "entry has": [
+     "under the eaves of house"
+    ]
+   },
+   {
+    "sketch": "p29_004",
+    "form": "tsau-tsau",
+    "added": [
+     "person(s)"
+    ],
+    "entry": "p309_27",
+    "entry has": [
+     "person, human being; (in some contexts) living being (as embryo found in egg, or bee as opposed to the nest)"
+    ]
+   },
+   {
+    "sketch": "p29_005",
+    "form": "aɫu-aɫu",
+    "added": [
+     "sweets, candy"
+    ],
+    "entry": "p055_36",
+    "entry has": [
+     "long-eared millet (sp.)"
+    ]
+   },
+   {
+    "sketch": "p29_006",
+    "form": "qatjuvi-tjuvi",
+    "added": [
+     "worm(s)"
+    ],
+    "entry": "p216_31",
+    "entry has": [
+     "worms (generic)"
+    ]
+   },
+   {
+    "sketch": "p31_004",
+    "form": "i",
+    "added": [
+     "(be) at/in"
+    ],
+    "entry": "p098_18",
+    "entry has": [
+     "be at/in (conjunct verb)"
+    ]
+   },
+   {
+    "sketch": "p35_001",
+    "form": "dj<m>akadjak",
+    "added": [
+     "kick"
+    ],
+    "entry": "p070_02",
+    "entry has": [
+     "to kick someone or something"
+    ]
+   },
+   {
+    "sketch": "p35_022",
+    "form": "kan-i",
+    "added": [
+     "eat (it)!"
+    ],
+    "entry": "p109_25",
+    "entry has": [
+     "let's eat!"
+    ]
+   },
+   {
+    "sketch": "p35_023",
+    "form": "kan-an",
+    "added": [
+     "eat with it!"
+    ],
+    "entry": "p109_32",
+    "entry has": [
+     "place where one eats"
+    ]
+   },
+   {
+    "sketch": "p36_029",
+    "form": "tukuɫ",
+    "added": [
+     "precede"
+    ],
+    "entry": "p286_01",
+    "entry has": []
+   },
+   {
+    "sketch": "p38_009",
+    "form": "keɫang",
+    "added": [
+     "understand, know about"
+    ],
+    "entry": "p115_22",
+    "entry has": [
+     "know, understand",
+     "(feminine name)"
+    ]
+   },
+   {
+    "sketch": "p38_011",
+    "form": "pa-keɫang",
+    "added": [
+     "cause understanding; inform someone"
+    ],
+    "entry": "p115_24",
+    "entry has": [
+     "inform; cause understanding"
+    ]
+   },
+   {
+    "sketch": "p38_012",
+    "form": "k<m>eɫang",
+    "added": [
+     "understand, know about"
+    ],
+    "entry": "p115_23",
+    "entry has": [
+     "understand, know"
+    ]
+   },
+   {
+    "sketch": "p38_014",
+    "form": "ma-keɫang",
+    "added": [
+     "be(come) known about"
+    ],
+    "entry": "p115_25",
+    "entry has": [
+     "be(come) known (fact)"
+    ]
+   },
+   {
+    "sketch": "p38_015",
+    "form": "se-keɫang",
+    "added": [
+     "learn/be learned about unexpectedly"
+    ],
+    "entry": "p115_26",
+    "entry has": [
+     "find out something; be found out about unexpectedly"
+    ]
+   },
+   {
+    "sketch": "p38_017",
+    "form": "ki-langeda",
+    "added": [
+     "listen to (willingly); obey"
+    ],
+    "entry": "p152_34",
+    "entry has": [
+     "to listen to; obey"
+    ]
+   },
+   {
+    "sketch": "p38_021",
+    "form": "ma-langeda",
+    "added": [
+     "be(come) heard; be audible"
+    ],
+    "entry": "p152_32",
+    "entry has": [
+     "to be heard; be audible"
+    ]
+   },
+   {
+    "sketch": "p38_022",
+    "form": "se-langeda",
+    "added": [
+     "hear/be heard unexpectedly"
+    ],
+    "entry": "p152_35",
+    "entry has": [
+     "to hear unexpectedly (as news)"
+    ]
+   },
+   {
+    "sketch": "p38_024",
+    "form": "pa-qereng",
+    "added": [
+     "lay someone on back"
+    ],
+    "entry": "p224_04",
+    "entry has": [
+     "to lay on back; to put (child) to sleep"
+    ]
+   },
+   {
+    "sketch": "p38_027",
+    "form": "adjuq",
+    "added": [
+     "leave behind"
+    ],
+    "entry": "p053_22",
+    "entry has": [
+     "leave thing behind"
+    ]
+   },
+   {
+    "sketch": "p38_028",
+    "form": "ki-adjuq",
+    "added": [
+     "remain behind (voluntarily)"
+    ],
+    "entry": "p053_26",
+    "entry has": [
+     "remain behind voluntarily"
+    ]
+   },
+   {
+    "sketch": "p38_029",
+    "form": "pa-adjuq",
+    "added": [
+     "cause something to be left behind"
+    ],
+    "entry": "p053_25",
+    "entry has": [
+     "cause leaving behind to occur"
+    ]
+   },
+   {
+    "sketch": "p39_003",
+    "form": "gutsguts",
+    "added": [
+     "scratch"
+    ],
+    "entry": "p097_25",
+    "entry has": []
+   },
+   {
+    "sketch": "p39_004",
+    "form": "ki-gutsguts",
+    "added": [
+     "scratch oneself (to relieve itch)"
+    ],
+    "entry": "p097_30",
+    "entry has": [
+     "to scratch oneself"
+    ]
+   },
+   {
+    "sketch": "p39_005",
+    "form": "pa-gutsguts",
+    "added": [
+     "be itchy; cause scratching"
+    ],
+    "entry": "p097_27",
+    "entry has": [
+     "to cause scratching"
+    ]
+   },
+   {
+    "sketch": "p39_006",
+    "form": "g<m>utsguts",
+    "added": [
+     "scratch (when itching); to weed field"
+    ],
+    "entry": "p097_26",
+    "entry has": [
+     "to scratch (when itching); to weed paddy field"
+    ]
+   },
+   {
+    "sketch": "p39_007",
+    "form": "ma-gutsguts",
+    "added": [
+     "be(come) scratched; ready for weeding"
+    ],
+    "entry": "p097_31",
+    "entry has": [
+     "be scratched; paddy field to be ready for weeding"
+    ]
+   },
+   {
+    "sketch": "p39_015",
+    "form": "t<m>edek",
+    "added": [
+     "insert something into something else as adornment"
+    ],
+    "entry": "p280_27",
+    "entry has": [
+     "to insert something as ornament"
+    ]
+   },
+   {
+    "sketch": "p39_016",
+    "form": "pa-tedek",
+    "added": [
+     "(ibid.)"
+    ],
+    "entry": "p280_26",
+    "entry has": [
+     "to insert something as ornament (e.g., flowers into turban)"
+    ]
+   },
+   {
+    "sketch": "p39_019",
+    "form": "k<m>ulalu",
+    "added": [
+     "play a flute"
+    ],
+    "entry": "p126_03",
+    "entry has": [
+     "to play flute"
+    ]
+   },
+   {
+    "sketch": "p39_020",
+    "form": "pa-kulalu",
+    "added": [
+     "(ibid.)"
+    ],
+    "entry": "p126_02",
+    "entry has": [
+     "to play flute"
+    ]
+   },
+   {
+    "sketch": "p39_021",
+    "form": "ki-tevela",
+    "added": [
+     "respond, reply to"
+    ],
+    "entry": "p283_19",
+    "entry has": [
+     "to respond (as to accusation or berating by someone)"
+    ]
+   },
+   {
+    "sketch": "p39_022",
+    "form": "pa-tevela",
+    "added": [
+     "(ibid.)"
+    ],
+    "entry": "p283_18",
+    "entry has": [
+     "to answer, reply to"
+    ]
+   },
+   {
+    "sketch": "p39_023",
+    "form": "t<m>evela",
+    "added": [
+     "(ibid.)"
+    ],
+    "entry": "p283_17",
+    "entry has": [
+     "to answer, reply to"
+    ]
+   },
+   {
+    "sketch": "p39_024",
+    "form": "q<m>abu",
+    "added": [
+     "submerge something"
+    ],
+    "entry": "p207_11",
+    "entry has": [
+     "to sink something or someone"
+    ]
+   },
+   {
+    "sketch": "p39_025",
+    "form": "pa-qabu",
+    "added": [
+     "(ibid.)"
+    ],
+    "entry": "p207_12",
+    "entry has": [
+     "to cause sinking"
+    ]
+   },
+   {
+    "sketch": "p39_026",
+    "form": "dj<m>ivits",
+    "added": [
+     "reach (for), attain"
+    ],
+    "entry": "p078_40",
+    "entry has": [
+     "to reach for, attain"
+    ]
+   },
+   {
+    "sketch": "p39_027",
+    "form": "pa-djivits",
+    "added": [
+     "(ibid.)"
+    ],
+    "entry": "p078_41",
+    "entry has": [
+     "to reach for, attain"
+    ]
+   },
+   {
+    "sketch": "p40_005",
+    "form": "dj<m>iɫang",
+    "added": [
+     "cause something to become rusty"
+    ],
+    "entry": "p078_09",
+    "entry has": [
+     "to cause to rust"
+    ]
+   },
+   {
+    "sketch": "p40_006",
+    "form": "ma-djeɫek",
+    "added": [
+     "be(come) fond of"
+    ],
+    "entry": "p075_41",
+    "entry has": [
+     "be fond of (place)"
+    ]
+   },
+   {
+    "sketch": "p40_007",
+    "form": "dj<m>eɫek",
+    "added": [
+     "cause someone to become fond of a person/object/place"
+    ],
+    "entry": "p076_03",
+    "entry has": [
+     "to cause to like one's house or place (as, by feeding stray dog); place or person which causes one to feel fond of it"
+    ]
+   },
+   {
+    "sketch": "p40_008",
+    "form": "ma-kelu",
+    "added": [
+     "fall from a height"
+    ],
+    "entry": "p117_01",
+    "entry has": [
+     "to fall (fruit)"
+    ]
+   },
+   {
+    "sketch": "p40_010",
+    "form": "k<m>elu",
+    "added": [
+     "cause something to fall (as, fruit from tree)"
+    ],
+    "entry": "p116_39",
+    "entry has": [
+     "to cause (fruit) to fall"
+    ]
+   },
+   {
+    "sketch": "p40_013",
+    "form": "ki-silidj",
+    "added": [
+     "slide, scoot (as on buttocks) [willfully]"
+    ],
+    "entry": "p267_09",
+    "entry has": [
+     "to intentionally slide or scoot"
+    ]
+   },
+   {
+    "sketch": "p40_014",
+    "form": "s<m>ilidj",
+    "added": [
+     "(ibid.) [intent unspecified]"
+    ],
+    "entry": "p267_07",
+    "entry has": [
+     "to slide downhill; scoot along on buttocks"
+    ]
+   },
+   {
+    "sketch": "p40_015",
+    "form": "ma-silidj",
+    "added": [
+     "(ibid.) [unintentionally]"
+    ],
+    "entry": "p267_08",
+    "entry has": [
+     "to scoot along on buttocks"
+    ]
+   },
+   {
+    "sketch": "p40_020",
+    "form": "si-kavuɫ",
+    "added": [
+     "cause someone to beg (be reason for/instigator of begging)"
+    ],
+    "entry": "p113_23",
+    "entry has": [
+     "to be reason for someone's begging"
+    ]
+   },
+   {
+    "sketch": "p40_022",
+    "form": "si-talem",
+    "added": [
+     "(ibid.)"
+    ],
+    "entry": "p276_35",
+    "entry has": [
+     "to plant (tuber or sprout)"
+    ]
+   },
+   {
+    "sketch": "p40_023",
+    "form": "q<m>azaɫ",
+    "added": [
+     "frighten someone (as, an apparition)"
+    ],
+    "entry": "p219_35",
+    "entry has": [
+     "to frighten (as ghost which appears and disappears mysteriously)"
+    ]
+   },
+   {
+    "sketch": "p40_024",
+    "form": "si-qazaɫ",
+    "added": [
+     "(ibid.); be frightful"
+    ],
+    "entry": "p219_36",
+    "entry has": [
+     "something frightful"
+    ]
+   },
+   {
+    "sketch": "p41_001",
+    "form": "b<n>ures",
+    "added": [
+     "cause liquid to spew out"
+    ],
+    "entry": "p066_21",
+    "entry has": [
+     "to use water-squirter; to spew water (not sputum) from mouth"
+    ]
+   },
+   {
+    "sketch": "p41_003",
+    "form": "si-bures",
+    "added": [
+     "be (liquid that is) spewed out"
+    ],
+    "entry": "p066_22",
+    "entry has": [
+     "something spat out of mouth (not sputum)"
+    ]
+   },
+   {
+    "sketch": "p41_004",
+    "form": "ts<m>aing",
+    "added": [
+     "tether/tie/fasten"
+    ],
+    "entry": "p305_09",
+    "entry has": [
+     "to tether, to tie (as cow to tree)"
+    ]
+   },
+   {
+    "sketch": "p41_005",
+    "form": "si-tsaing",
+    "added": [
+     "be (what is) tied/tethered"
+    ],
+    "entry": "p305_12",
+    "entry has": [
+     "to be tethered"
+    ]
+   },
+   {
+    "sketch": "p41_006",
+    "form": "dj<m>apes",
+    "added": [
+     "blow with breath"
+    ],
+    "entry": "p073_16",
+    "entry has": [
+     "to blow (with breath)"
+    ]
+   },
+   {
+    "sketch": "p41_007",
+    "form": "si-pa-djapes",
+    "added": [
+     "cause blowing to occur: be reason for blowing; be object of blowing"
+    ],
+    "entry": "p073_19",
+    "entry has": [
+     "reason for blowing, or object of blowing"
+    ]
+   },
+   {
+    "sketch": "p41_012",
+    "form": "ita",
+    "added": [
+     "1"
+    ],
+    "entry": "p102_29",
+    "entry has": [
+     "one [main entries under ta (one)]"
+    ]
+   },
+   {
+    "sketch": "p41_013",
+    "form": "ḍusa",
+    "added": [
+     "2"
+    ],
+    "entry": "p089_02",
+    "entry has": [
+     "two"
+    ]
+   },
+   {
+    "sketch": "p41_014",
+    "form": "tjelu",
+    "added": [
+     "3"
+    ],
+    "entry": "p295_28",
+    "entry has": [
+     "three"
+    ]
+   },
+   {
+    "sketch": "p41_016",
+    "form": "lima",
+    "added": [
+     "5"
+    ],
+    "entry": "p162_06",
+    "entry has": [
+     "hand, arm; five"
+    ]
+   },
+   {
+    "sketch": "p41_017",
+    "form": "unem",
+    "added": [
+     "6"
+    ],
+    "entry": "p329_04",
+    "entry has": [
+     "six"
+    ]
+   },
+   {
+    "sketch": "p41_018",
+    "form": "pitju",
+    "added": [
+     "7"
+    ],
+    "entry": "p201_37",
+    "entry has": [
+     "seven"
+    ]
+   },
+   {
+    "sketch": "p41_019",
+    "form": "alu",
+    "added": [
+     "8"
+    ],
+    "entry": "p056_39",
+    "entry has": [
+     "eight"
+    ]
+   },
+   {
+    "sketch": "p41_020",
+    "form": "siva",
+    "added": [
+     "9"
+    ],
+    "entry": "p269_04",
+    "entry has": [
+     "nine"
+    ]
+   },
+   {
+    "sketch": "p41_021",
+    "form": "puluq",
+    "added": [
+     "10"
+    ],
+    "entry": "p204_34",
+    "entry has": [
+     "ten"
+    ]
+   },
+   {
+    "sketch": "p41_028",
+    "form": "iday",
+    "added": [
+     "100"
+    ],
+    "entry": "p099_08",
+    "entry has": [
+     "hundred"
+    ]
+   },
+   {
+    "sketch": "p41_029",
+    "form": "ta-iday",
+    "added": [
+     "one-100"
+    ],
+    "entry": "p099_09",
+    "entry has": [
+     "one hundred"
+    ]
+   },
+   {
+    "sketch": "p42_001",
+    "form": "kuzuɫ",
+    "added": [
+     "thousand"
+    ],
+    "entry": "p130_08",
+    "entry has": [
+     "1,000"
+    ]
+   },
+   {
+    "sketch": "p42_014",
+    "form": "ma-tsidiɫ",
+    "added": [
+     "1 person"
+    ],
+    "entry": "p317_12",
+    "entry has": [
+     "one person; that other person; oneself; to be alone"
+    ]
+   },
+   {
+    "sketch": "p42_016",
+    "form": "ma-tjelu",
+    "added": [
+     "3 persons"
+    ],
+    "entry": "p295_29",
+    "entry has": [
+     "three persons"
+    ]
+   },
+   {
+    "sketch": "p42_018",
+    "form": "maɫe-lima",
+    "added": [
+     "5 persons"
+    ],
+    "entry": "p162_13",
+    "entry has": [
+     "five persons"
+    ]
+   },
+   {
+    "sketch": "p42_019",
+    "form": "maɫe-unem",
+    "added": [
+     "6 persons"
+    ],
+    "entry": "p329_05",
+    "entry has": [
+     "six persons"
+    ]
+   },
+   {
+    "sketch": "p42_021",
+    "form": "maɫe-alu",
+    "added": [
+     "8 persons"
+    ],
+    "entry": "p056_40",
+    "entry has": [
+     "eight (persons)"
+    ]
+   },
+   {
+    "sketch": "p42_022",
+    "form": "maɫe-siva",
+    "added": [
+     "9 persons"
+    ],
+    "entry": "p269_05",
+    "entry has": [
+     "nine (persons)"
+    ]
+   },
+   {
+    "sketch": "p42_023",
+    "form": "maɫe-ta-puluq",
+    "added": [
+     "10 persons"
+    ],
+    "entry": "p204_38",
+    "entry has": [
+     "ten persons"
+    ]
+   },
+   {
+    "sketch": "p44_017",
+    "form": "qiɫas",
+    "added": [
+     "moon, month"
+    ],
+    "entry": "p228_20",
+    "entry has": [
+     "moon; month"
+    ]
+   },
+   {
+    "sketch": "p46_001",
+    "form": "vaqu-an",
+    "added": [
+     "new."
+    ],
+    "entry": "p338_31",
+    "entry has": [
+     "to be new"
+    ]
+   },
+   {
+    "sketch": "p46_016",
+    "form": "qapulu",
+    "added": [
+     "trunk (of tree)"
+    ],
+    "entry": "p213_29",
+    "entry has": [
+     "(trunk, stem; origin)"
+    ]
+   },
+   {
+    "sketch": "p46_017",
+    "form": "pulu",
+    "added": [
+     "haft, handle (as of hoe)."
+    ],
+    "entry": "p204_29",
+    "entry has": [
+     "handle (as for hoe)"
+    ]
+   },
+   {
+    "sketch": "p46_028",
+    "form": "quɫipapuduan",
+    "added": [
+     "crown (of head)"
+    ],
+    "entry": "p233_06",
+    "entry has": [
+     "crown of head (where hair whorls)"
+    ]
+   },
+   {
+    "sketch": "p46_029",
+    "form": "qulipapunu",
+    "added": [
+     "crown (of head)"
+    ],
+    "entry": "p234_28",
+    "entry has": [
+     "crown of head; top of mountain, peak"
+    ]
+   },
+   {
+    "sketch": "p46_032",
+    "form": "quɫimamaraw",
+    "added": [
+     "iridescent beetle"
+    ],
+    "entry": "p232_34",
+    "entry has": [
+     "iridescent beetle (sp.)"
+    ]
+   },
+   {
+    "sketch": "p47_001",
+    "form": "ledep",
+    "added": [
+     "to dive into"
+    ],
+    "entry": "p156_40",
+    "entry has": [
+     "to dive, plunge"
+    ]
+   },
+   {
+    "sketch": "p47_002",
+    "form": "tedep",
+    "added": [
+     "inside, interior"
+    ],
+    "entry": "p280_28",
+    "entry has": [
+     "to enter (as house)"
+    ]
+   },
+   {
+    "sketch": "p47_004",
+    "form": "tjumaq",
+    "added": [
+     "inside of house"
+    ],
+    "entry": "p302_17",
+    "entry has": [
+     "(homeward; at home)"
+    ]
+   },
+   {
+    "sketch": "p47_006",
+    "form": "tjama",
+    "added": [
+     "father (familiar)"
+    ],
+    "entry": "p291_02",
+    "entry has": [
+     "(father)"
+    ]
+   },
+   {
+    "sketch": "p47_024",
+    "form": "regreg",
+    "added": [
+     "to cut with a sawing motion"
+    ],
+    "entry": "p244_04",
+    "entry has": []
+   },
+   {
+    "sketch": "p47_025",
+    "form": "retjretj",
+    "added": [
+     "to cut with a sawing motion"
+    ],
+    "entry": "p245_25",
+    "entry has": []
+   },
+   {
+    "sketch": "p47_026",
+    "form": "rezrez",
+    "added": [
+     "to cut with a sawing motion"
+    ],
+    "entry": "p245_32",
+    "entry has": []
+   },
+   {
+    "sketch": "p47_029",
+    "form": "b<in>iqu",
+    "added": [
+     "banded krait"
+    ],
+    "entry": "p064_26",
+    "entry has": [
+     "Taiwan banded krait, Bungarus multicinctus"
+    ]
+   },
+   {
+    "sketch": "p47_032",
+    "form": "ra-djaɫun",
+    "added": [
+     "Taiwan green snake"
+    ],
+    "entry": "p071_18",
+    "entry has": [
+     "snake (sp.)"
+    ]
+   },
+   {
+    "sketch": "p47_033",
+    "form": "ziwziw",
+    "added": [
+     "wave something back and forth"
+    ],
+    "entry": "p362_26",
+    "entry has": [
+     "sticks carried along as \"torch\" (but not aflame, just with glowing coals at ends)"
+    ]
+   },
+   {
+    "sketch": "p47_036",
+    "form": "ma-qalu",
+    "added": [
+     "deeply-furrowed (terrain, or sow's belly)"
+    ],
+    "entry": "p212_07",
+    "entry has": [
+     "deeply ridged (terrain, or sow when teats swell causing deep ridges in belly)"
+    ]
+   },
+   {
+    "sketch": "p48_002",
+    "form": "ma-lavut",
+    "added": [
+     "escape; become lost to someone"
+    ],
+    "entry": "p156_13",
+    "entry has": [
+     "be dropped, lost; escaped (as animal from trap)"
+    ]
+   },
+   {
+    "sketch": "p48_003",
+    "form": "v<al>ungavung",
+    "added": [
+     "pin feathers"
+    ],
+    "entry": "p354_19",
+    "entry has": [
+     "pin-feathers, tiny feathers growing under large feathers of fowl"
+    ]
+   },
+   {
+    "sketch": "p48_004",
+    "form": "p<al>ungapung-an",
+    "added": [
+     "down, small feathers"
+    ],
+    "entry": "p205_15",
+    "entry has": [
+     "down (feathers)"
+    ]
+   },
+   {
+    "sketch": "p48_005",
+    "form": "tsaqev",
+    "added": [
+     "cover, lid"
+    ],
+    "entry": "p308_16",
+    "entry has": [
+     "a lid, cover"
+    ]
+   },
+   {
+    "sketch": "p48_006",
+    "form": "taquv",
+    "added": [
+     "cap (of mushroom)"
+    ],
+    "entry": "p278_29",
+    "entry has": [
+     "cap of mushroom"
+    ]
+   },
+   {
+    "sketch": "p48_007",
+    "form": "ɫaquv",
+    "added": [
+     "leaf or cloth cover (for millet beer jug)"
+    ],
+    "entry": "p134_35",
+    "entry has": [
+     "a cover (especially, leaf or cloth cover for millet-beer jar)"
+    ]
+   },
+   {
+    "sketch": "p48_008",
+    "form": "ɫakev",
+    "added": [
+     "to protect, ward off attack"
+    ],
+    "entry": "p131_12",
+    "entry has": []
+   },
+   {
+    "sketch": "p48_009",
+    "form": "lakup",
+    "added": [
+     "loose covering (as roof, vine)"
+    ],
+    "entry": "p150_27",
+    "entry has": [
+     "a covering (as new bark which grows over scar on tree)"
+    ]
+   },
+   {
+    "sketch": "p48_010",
+    "form": "laub",
+    "added": [
+     "to cover (as water covers ground)"
+    ],
+    "entry": "p154_25",
+    "entry has": []
+   },
+   {
+    "sketch": "p48_011",
+    "form": "tsauv",
+    "added": [
+     "to cover (as with blanket)"
+    ],
+    "entry": "p310_11",
+    "entry has": []
+   },
+   {
+    "sketch": "p48_012",
+    "form": "tsukev",
+    "added": [
+     "large, removable cover (as for cook-pan)"
+    ],
+    "entry": "p321_37",
+    "entry has": [
+     "a large cover (as for cookpan)"
+    ]
+   },
+   {
+    "sketch": "p48_013",
+    "form": "puday",
+    "added": [
+     "maize"
+    ],
+    "entry": "p202_40",
+    "entry has": [
+     "maize, Indian corn; Zea mays"
+    ]
+   },
+   {
+    "sketch": "p48_014",
+    "form": "paday",
+    "added": [
+     "rice"
+    ],
+    "entry": "p189_30",
+    "entry has": [
+     "rice (plant, grain), Oryza sativa"
+    ]
+   }
+  ],
+  "sketch words whose form has several entries": [
+   {
+    "sketch": "p7_047",
+    "form": "qau",
+    "sketch translation": "bamboo",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p217_33",
+      "translations": [
+       "(conjunction) and so; well now (introduces story or phrase)"
+      ]
+     },
+     {
+      "id": "p217_34",
+      "translations": [
+       "bamboo (generic); Leleba dolichoclada"
+      ]
+     }
+    ],
+    "chosen": "p217_34"
+   },
+   {
+    "sketch": "p9_012",
+    "form": "na",
+    "sketch translation": "(perfective particle)",
+    "outcome": "new entry",
+    "entries": [
+     {
+      "id": "p179_13",
+      "translations": [
+       "of, by, belonging to"
+      ]
+     },
+     {
+      "id": "p179_14",
+      "translations": [
+       "(have) already (done); be very, genuinely, one who has become"
+      ]
+     }
+    ],
+    "chosen": ""
+   },
+   {
+    "sketch": "p10_021",
+    "form": "aya",
+    "sketch translation": "say",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p061_01",
+      "translations": [
+       "thus, say thusly; it is said; they say"
+      ]
+     },
+     {
+      "id": "p061_04",
+      "translations": [
+       "it is said that he said (stylistic repetition in stories)"
+      ]
+     }
+    ],
+    "chosen": "p061_01"
+   },
+   {
+    "sketch": "p14_009",
+    "form": "ka-ngida",
+    "sketch translation": "when? (in past)",
+    "outcome": "new entry",
+    "entries": [
+     {
+      "id": "p104_01_a",
+      "translations": [
+       "when (in past)?"
+      ]
+     },
+     {
+      "id": "p187_15",
+      "translations": [
+       "when (in past)?"
+      ]
+     }
+    ],
+    "chosen": ""
+   },
+   {
+    "sketch": "p18_009",
+    "form": "i",
+    "sketch translation": "be at, in (place)",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p098_12",
+      "translations": [
+       "(interjection) \"so,\" \"well...\""
+      ]
+     },
+     {
+      "id": "p098_14",
+      "translations": [
+       "(appositional particle for personal names and pronouns)"
+      ]
+     },
+     {
+      "id": "p098_18",
+      "translations": [
+       "be at/in (conjunct verb)"
+      ]
+     }
+    ],
+    "chosen": "p098_18"
+   },
+   {
+    "sketch": "p19_026",
+    "form": "ki-",
+    "sketch translation": "get, obtain",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p119_19",
+      "translations": [
+       "get, obtain (thing)"
+      ]
+     },
+     {
+      "id": "p119_22",
+      "translations": [
+       "to do willingly to/for self"
+      ]
+     },
+     {
+      "id": "p119_40",
+      "translations": [
+       "how it is; how is it?"
+      ]
+     }
+    ],
+    "chosen": "p119_19"
+   },
+   {
+    "sketch": "p20_001",
+    "form": "ɫa",
+    "sketch translation": "belonging to a given category (especially plant & animal species)",
+    "outcome": "new entry",
+    "entries": [
+     {
+      "id": "p130_15",
+      "translations": [
+       "(a genetic grouping; member of grouping or category)"
+      ]
+     },
+     {
+      "id": "p130_19",
+      "translations": [
+       "(emphasis; setting apart)"
+      ]
+     }
+    ],
+    "chosen": ""
+   },
+   {
+    "sketch": "p20_002",
+    "form": "ɫa-tsakaw",
+    "sketch translation": "ants (sp.)",
+    "outcome": "new entry",
+    "entries": [
+     {
+      "id": "p130_17",
+      "translations": [
+       "ants (sp.) [tsakaw thief]"
+      ]
+     },
+     {
+      "id": "p305_35",
+      "translations": [
+       "large ants (sp.)"
+      ]
+     }
+    ],
+    "chosen": ""
+   },
+   {
+    "sketch": "p21_036",
+    "form": "na",
+    "sketch translation": "already (definitely) done/doing or have become",
+    "outcome": "new entry",
+    "entries": [
+     {
+      "id": "p179_13",
+      "translations": [
+       "of, by, belonging to"
+      ]
+     },
+     {
+      "id": "p179_14",
+      "translations": [
+       "(have) already (done); be very, genuinely, one who has become"
+      ]
+     }
+    ],
+    "chosen": ""
+   },
+   {
+    "sketch": "p22_003",
+    "form": "nu",
+    "sketch translation": "of; by; belonging to",
+    "outcome": "new entry",
+    "entries": [
+     {
+      "id": "p182_15",
+      "translations": [
+       "belonging to, of"
+      ]
+     },
+     {
+      "id": "p182_18",
+      "translations": [
+       "(a) if, when; (b) in future"
+      ]
+     }
+    ],
+    "chosen": ""
+   },
+   {
+    "sketch": "p22_007",
+    "form": "nu",
+    "sketch translation": "if; when",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p182_15",
+      "translations": [
+       "belonging to, of"
+      ]
+     },
+     {
+      "id": "p182_18",
+      "translations": [
+       "(a) if, when; (b) in future"
+      ]
+     }
+    ],
+    "chosen": "p182_18"
+   },
+   {
+    "sketch": "p23_048",
+    "form": "pa-sa-qumaq-an",
+    "sketch translation": "put something inside house",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p195_25",
+      "translations": [
+       "to put something inside the house"
+      ]
+     },
+     {
+      "id": "p251_03",
+      "translations": [
+       "to put inside the house"
+      ]
+     }
+    ],
+    "chosen": "p195_25"
+   },
+   {
+    "sketch": "p24_004",
+    "form": "sa-",
+    "sketch translation": "have odor/quality/flavor of",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p250_26",
+      "translations": [
+       "(go) to, (move) in direction of"
+      ]
+     },
+     {
+      "id": "p251_08",
+      "translations": [
+       "to have odor, quality or flavor of"
+      ]
+     },
+     {
+      "id": "p251_11",
+      "translations": [
+       "to wish to"
+      ]
+     }
+    ],
+    "chosen": "p251_08"
+   },
+   {
+    "sketch": "p24_010",
+    "form": "ki-sa-kizing",
+    "sketch translation": "to use spoon(s)",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p119_28",
+      "translations": [
+       "to use a spoon"
+      ]
+     },
+     {
+      "id": "p251_15",
+      "translations": [
+       "to use spoons"
+      ]
+     }
+    ],
+    "chosen": "p119_28"
+   },
+   {
+    "sketch": "p24_031",
+    "form": "se-",
+    "sketch translation": "people of (village/nation)",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p259_30",
+      "translations": [
+       "people of (Village, Nation)"
+      ]
+     },
+     {
+      "id": "p259_33",
+      "translations": [
+       "to have quality of"
+      ]
+     },
+     {
+      "id": "p259_36",
+      "translations": [
+       "to occur unintentionally, unexpectedly"
+      ]
+     }
+    ],
+    "chosen": "p259_30"
+   },
+   {
+    "sketch": "p26_012",
+    "form": "ki-tja-lima",
+    "sketch translation": "take hold of someone's hand; lead by hand",
+    "outcome": "new entry",
+    "entries": [
+     {
+      "id": "p119_35",
+      "translations": [
+       "to take someone's hand (as for help in crossing road)"
+      ]
+     },
+     {
+      "id": "p287_34",
+      "translations": [
+       "to take hold of someone's hand"
+      ]
+     }
+    ],
+    "chosen": ""
+   },
+   {
+    "sketch": "p27_004",
+    "form": "tju-",
+    "sketch translation": "do/use separately",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p300_01",
+      "translations": [
+       "to do or use separately"
+      ]
+     },
+     {
+      "id": "p300_06",
+      "translations": [
+       "be, do at certain place"
+      ]
+     }
+    ],
+    "chosen": "p300_01"
+   },
+   {
+    "sketch": "p27_012",
+    "form": "tju-",
+    "sketch translation": "be/do at certain place",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p300_01",
+      "translations": [
+       "to do or use separately"
+      ]
+     },
+     {
+      "id": "p300_06",
+      "translations": [
+       "be, do at certain place"
+      ]
+     }
+    ],
+    "chosen": "p300_06"
+   },
+   {
+    "sketch": "p31_004",
+    "form": "i",
+    "sketch translation": "(be) at/in",
+    "outcome": "added to the one entry with that meaning",
+    "entries": [
+     {
+      "id": "p098_12",
+      "translations": [
+       "(interjection) \"so,\" \"well...\""
+      ]
+     },
+     {
+      "id": "p098_14",
+      "translations": [
+       "(appositional particle for personal names and pronouns)"
+      ]
+     },
+     {
+      "id": "p098_18",
+      "translations": [
+       "be at/in (conjunct verb)"
+      ]
+     }
+    ],
+    "chosen": "p098_18"
+   },
+   {
+    "sketch": "p43_030",
+    "form": "pu-",
+    "sketch translation": "so many times",
+    "outcome": "new entry",
+    "entries": [
+     {
+      "id": "p202_26",
+      "translations": [
+       "to have or produce; acquire"
+      ]
+     },
+     {
+      "id": "p202_29",
+      "translations": [
+       "to have abundance of"
+      ]
+     }
+    ],
+    "chosen": ""
+   }
+  ],
+  "sense numbers left as printed": [
+   "cause blowing to occur: (1) be reason for blowing (2) be object of blowing"
+  ],
+  "phrases with a focus mark (no voice written: the mark is not on one word)": [
+   "p061_10: aya-in-aken ni-madju",
+   "p21_038: na k<m>an-aken"
+  ]
+ }
+}
