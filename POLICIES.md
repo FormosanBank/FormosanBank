@@ -608,6 +608,16 @@ its `TEXT`, and each entry names its root in three optional `S` attributes:
   (including entries made by splitting out the senses of one form) each have
   something else as their root or are their own root.
 - **Affixes do not get entries.**
+- **A bound form that has an entry carries `bound="yes"` on its `S`.** A bound
+  form is one that does not occur as a word by itself: a bound root, or another
+  bound form the dictionary gives an entry. The attribute is for dictionary
+  files only and has one value, `yes`. An entry whose FORM begins or ends with
+  a hyphen, or is wholly in angle brackets, must carry it (V170); a bound form
+  the source marks some other way (Blust prints a bound root between bars)
+  carries it with no hyphen added. Maintainer (2026-12-11): *"Let's add a
+  "bound" attribute specifically for dictionary XMLs. ... This also means our
+  validator can be updated: - and <> are allowed in headwords only if they are
+  tagged as bound."*
 - **Set phrases are allowed as headwords in dictionaries.** An entry of several
   words that the source lists as an entry is an entry like any other, with
   root attributes (maintainer, 2026-12-10: *"Rules: set phrases are allowed as
@@ -646,8 +656,8 @@ The attributes are declared in `QC/validation/xml_template.xsd` (POL-053).
 the same steps as the entry's standard FORM. The rules, all for
 `dictionary="yes"` files only:
 
-- V165 (HARD): a root attribute outside a `dictionary="yes"` file; a
-  `standard_root` or `root_id` with no `original_root`.
+- V165 (HARD): a root attribute or `bound` outside a `dictionary="yes"` file;
+  a `standard_root` or `root_id` with no `original_root`.
 - V167 (HARD): the root exists. Every id in `root_id` is the id of an `S` in
   the same corpus (any file under the corpus's `XML/` folder), that `S`'s
   original FORM is the matching root in `original_root`, and the two lists
@@ -657,10 +667,9 @@ the same steps as the entry's standard FORM. The rules, all for
   whether the root is within one letter (inserted, deleted or replaced) of a
   substring of the form.
 - V169 (SOFT): an entry with several roots.
-- V170 (SOFT): an entry that has the markup of a bound form: an original FORM
-  that begins or ends with a hyphen, or is wholly in angle brackets. An affix
-  gets no entry and a bound root does; the markup cannot tell them apart, so
-  each one is listed for a person to read.
+- V170 (HARD): an entry that has the markup of a bound form (an original FORM
+  that begins or ends with a hyphen, or is wholly in angle brackets) and is
+  not tagged `bound="yes"`.
 - V171 (HARD): a homograph as root: an id in `root_id` that names a different
   `S` with the same original FORM as the entry.
 

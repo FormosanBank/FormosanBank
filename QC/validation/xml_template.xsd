@@ -60,6 +60,12 @@
     </xs:restriction>
   </xs:simpleType>
 
+  <xs:simpleType name="S_bound_Type">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="yes"/>
+    </xs:restriction>
+  </xs:simpleType>
+
   <xs:simpleType name="TRANSL_kindOf_Type">
     <xs:restriction base="xs:string">
       <xs:enumeration value="original"/>
@@ -409,6 +415,19 @@
         <xs:documentation>
           Sentence-specific provenance — page, column, or editorial note
           about where this particular sentence came from.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+    <xs:attribute name="bound" type="S_bound_Type">
+      <xs:annotation>
+        <xs:documentation>
+          Dictionary and word-list entries only (POL-065): `yes` when
+          the entry is a bound form, one that does not occur as a word
+          by itself (a bound root, or another bound form the dictionary
+          gives an entry). Absent on every other entry. An entry whose
+          FORM begins or ends with a hyphen, or is wholly in angle
+          brackets, must carry it (V170); a bound form the source
+          prints without such markup carries it too.
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
