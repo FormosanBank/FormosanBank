@@ -153,12 +153,10 @@ An embedded `Corpora/Virginia_Fey_Dictionary` checkout is detected automatically
 `FORMOSANBANK_ROOT` selects another tools checkout and `PYTHON` selects its
 interpreter. The build uses committed inputs and performs no source download.
 
-The build starts from the preserved hand-corrected baseline and pinned digital
-source, applies source-located repairs, and runs the current shared tools. It
-accounts for 2,012 complete source rows while retaining 2,039 of the 2,040
-published sentence IDs and adding three (S1900, S5142, S6717-opt). S6908
-`ceco.`, the third option of a slash cell, is removed because it is not clear
-how it should be read. Spelling and sound use the shared Amis tables
+The build starts from the hand-corrected baseline and the digital source sheet,
+both committed under `CodeAndDocs`, applies the repairs recorded against the
+source, and runs the current shared tools. A slash cell whose options cannot be
+read with confidence is not published. Spelling and sound use the shared Amis tables
 (Xiuguluan).
 
 The entry point restores the snapshot, checks historical duplicate IDs,
@@ -290,7 +288,8 @@ The checks are run by hand, not by `generate_xml.sh`:
 [audit_source_alignment.py](CodeAndDocs/audit_source_alignment.py) re-reads the
 same pinned inputs and fails on any finding: `TEXT` language, dialect and the
 two header values; duplicate or missing/extra `S` ids against the expected
-inventory; stray character content; each original `FORM` and its `notes`
+inventory (the source rows, the recorded merges, and the records that
+`dictionary_format.tsv` moves between the two files); stray character content; each original `FORM` and its `notes`
 against the recorded source; any remaining `/` in an original `FORM`; both
 `eng` and `zho` translations present, no repeats, `ver="alt"` on later ones,
 every sheet translation present as a translation or a note, and no English

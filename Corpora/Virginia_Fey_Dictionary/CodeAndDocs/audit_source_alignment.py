@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 import sys
@@ -48,10 +49,10 @@ def original_form(sentence: etree._Element) -> etree._Element:
 
 def build_expected(
     decisions: dict, rows: dict[int, list[str]]
-) -> tuple[dict[str, int], dict[str, str], dict[str, str]]:
+) -> tuple[dict[str, int], dict[str, str], dict[str, str | None]]:
     row_by_id = {f"S{row}": row for row in rows}
     form_by_id = {f"S{row}": rows[row][3].strip() for row in rows}
-    form_note_by_id: dict[str, str] = {}
+    form_note_by_id: dict[str, str | None] = {}
 
     for decision in decisions["form_variants"]:
         row = decision["source_row"]
@@ -68,8 +69,39 @@ def build_expected(
     for decision in decisions["single_form_decisions"]:
         sentence_id = f"S{decision['source_row']}"
         form_by_id[sentence_id] = decision["form"]
-        form_note_by_id[sentence_id] = decision["source_form"]
+        # The sheet's text of a repaired row is the converter's damage. It is a
+        # FORM note only where the decision keeps it; otherwise no note at all.
+        form_note_by_id[sentence_id] = (
+            decision["source_form"] if decision.get("keep_source_form_note") else None
+        )
     return row_by_id, form_by_id, form_note_by_id
+
+
+def apply_same_form_merges(
+    decisions: dict, row_by_id: dict[str, int]
+) -> dict[str, list[int]]:
+    """Source rows behind each S: a merged pair is one S carrying both rows."""
+    rows_by_id = {sentence_id: [row] for sentence_id, row in row_by_id.items()}
+    for survivor, merged in decisions["same_form_merges"]["expected"]:
+        if survivor not in rows_by_id or merged not in rows_by_id:
+            raise ValueError(f"same-form merge names an unknown id: {survivor}, {merged}")
+        rows_by_id[survivor].extend(rows_by_id.pop(merged))
+    return rows_by_id
+
+
+def dictionary_format_moves(path: Path) -> tuple[set[str], set[str]]:
+    """Ids that leave, and ids that enter, the sentence file in the dictionary-format step."""
+    leaves: set[str] = set()
+    enters: set[str] = set()
+    with path.open(encoding="utf-8", newline="") as source:
+        for row in csv.DictReader(source, delimiter="\t"):
+            if row["action"] in {"remove_sentence", "sentence_to_entry"}:
+                leaves.add(row["id"])
+            elif row["action"] == "move_to_sentences":
+                enters.add(row["id"])
+            elif row["action"] == "example_to_sentence":
+                enters.add(row["new_text"])
+    return leaves, enters
 
 
 def translation_exceptions(decisions: dict) -> dict[tuple[int, str], set[str]]:
@@ -158,6 +190,18 @@ def main() -> int:
         "--decisions",
         default=str(Path(__file__).with_name("source_decisions.json")),
     )
+    parser.add_argument(
+        "--dictionary-format",
+        default=str(Path(__file__).with_name("dictionary_format.tsv")),
+        help="table of the dictionary-format step (records that leave or enter the sentence file)",
+    )
+    parser.add_argument(
+        "--stage",
+        choices=("published", "reconciled"),
+        default="published",
+        help="published: the built sentence file; reconciled: the output of "
+        "reconcile_source.py, before the dictionary-format step",
+    )
     parser.add_argument("--json", help="optional JSON summary output")
     args = parser.parse_args()
 
@@ -183,7 +227,17 @@ def main() -> int:
     if len(by_id) != len(sentences):
         findings.append("duplicate S ids remain")
 
-    expected_ids = set(row_by_id)
+    rows_by_id = apply_same_form_merges(decisions, row_by_id)
+    expected_ids = set(rows_by_id)
+    entered: set[str] = set()
+    if args.stage == "published":
+        left, entered = dictionary_format_moves(Path(args.dictionary_format).resolve())
+        unknown = left - expected_ids
+        if unknown:
+            findings.append(
+                f"dictionary_format.tsv removes sentence ids the source does not have: {sorted(unknown)}"
+            )
+        expected_ids = (expected_ids - left) | entered
     if set(by_id) != expected_ids:
         findings.append(
             "S inventory mismatch: "
@@ -192,9 +246,9 @@ def main() -> int:
         )
 
     for sentence_id, sentence in by_id.items():
-        if sentence_id not in row_by_id:
+        if sentence_id not in rows_by_id:
             continue
-        source_rows = [row_by_id[sentence_id]]
+        source_rows = rows_by_id[sentence_id]
         if sentence.text and sentence.text.strip():
             findings.append(
                 f"{sentence_id}: stray S character content {sentence.text!r}"
@@ -216,9 +270,15 @@ def main() -> int:
                 f"{sentence_id}: original FORM differs: "
                 f"{tier_text(form)!r} != {expected_form!r}"
             )
-        expected_note = form_note_by_id.get(sentence_id)
-        if expected_note is not None and form.get("notes") != expected_note:
-            findings.append(f"{sentence_id}: source FORM note is missing or changed")
+        if sentence_id in form_note_by_id:
+            expected_note = form_note_by_id[sentence_id]
+            if expected_note is None and form.get("notes") is not None:
+                findings.append(
+                    f"{sentence_id}: FORM carries a note, but the repaired row's "
+                    f"damaged sheet text is not kept as a note: {form.get('notes')!r}"
+                )
+            elif expected_note is not None and form.get("notes") != expected_note:
+                findings.append(f"{sentence_id}: source FORM note is missing or changed")
         if "/" in tier_text(form):
             findings.append(f"{sentence_id}: unresolved slash remains in original FORM")
         validate_translation_shape(sentence, source_rows, rows, exceptions, findings)
