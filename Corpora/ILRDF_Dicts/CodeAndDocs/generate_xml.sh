@@ -37,46 +37,52 @@ cd "$CODEDOCS"
 
 step() { printf '\n== %s ==\n' "$*"; }
 
-step "1/10  source tiers: sentences (2026 snapshots + main's ids, 2024 withdrawn sentences, audio)"
+step "1/11  source tiers: sentences (2026 snapshots + main's ids, 2024 withdrawn sentences, audio)"
 "$PYTHON" "$CODEDOCS/generate_xml.py" generate
 
-step "2/10  source tiers: headword dictionaries"
+step "2/11  source tiers: headword dictionaries"
 "$PYTHON" "$CODEDOCS/generate_dictionary.py"
 
 # Repairs come before the split: the split rewrites the very text a repair
 # matches on (one Thao record is both repaired and split).
-step "3/10  render manual_edits.xml from the reviewed repair table"
+step "3/11  render manual_edits.xml from the reviewed repair table"
 "$PYTHON" "$CODEDOCS/build_manual_edits.py" --xml-dir "$XML_PATH"
 
-step "4/10  re-apply recorded manual edits (original tier, POL-030)"
+step "4/11  re-apply recorded manual edits (original tier, POL-030)"
 "$PYTHON" "$FORMOSANBANK/QC/cleaning/apply_manual_edits.py" --corpora_path "$XML_PATH"
 
-step "5/10  source-side alternatives: maintainer rulings, then automatic resolution"
+step "5/11  source-side alternatives: maintainer rulings, then automatic resolution"
 "$PYTHON" "$CODEDOCS/split_alternatives.py" --apply \
     --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/split_report.csv"
 
 # After the split: a record whose source prints alternatives has already had
 # its recordings moved to TEXT level, so only sentences that keep theirs split.
-step "6/10  one S per distinct recording (-opt, -opt3; maintainer ruling 2026-10-17)"
+step "6/11  one S per distinct recording (-opt, -opt3; maintainer ruling 2026-10-17)"
 "$PYTHON" "$CODEDOCS/one_recording_per_s.py" \
     --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/recording_split_ids.csv"
 
-step "7/10  clean_xml"
+step "7/11  clean_xml"
 "$PYTHON" "$FORMOSANBANK/QC/cleaning/clean_xml.py" \
     --corpora_path "$XML_PATH" --reference_dir "$reference_dir"
 
 # After clean_xml: it turns full-width ？！． into ASCII, which is what
 # exposes some of these spaces.
-step "8/10  original tier: no space next to punctuation at the start/end of a FORM (maintainer ruling 2026-10-18)"
+step "8/11  original tier: no space next to punctuation at the start/end of a FORM (maintainer ruling 2026-10-18)"
 "$PYTHON" "$CODEDOCS/tidy_edge_spaces.py" \
     --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/edge_space_report.csv"
 
-step "9/10  standardize (Ortho113; accents removed)"
+# After the cleaning steps: the review tables name each record by the text
+# those steps leave on the original tier.
+step "9/11  dictionary format: roots, voice, merges, affixes (POL-065, POL-066)"
+"$PYTHON" "$CODEDOCS/dictionary_format.py" \
+    --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/dictionary_format_report.csv"
+
+step "10/11  standardize (Ortho113; accents removed)"
 "$PYTHON" "$FORMOSANBANK/QC/utilities/standardize.py" \
     --corpora_path "$XML_PATH" --remove_accents \
     --ortho-path "$FORMOSANBANK/Orthographies/Ortho113"
 
-step "10/10  phonology: original and standard tiers, Ortho113"
+step "11/11  phonology: original and standard tiers, Ortho113"
 "$PYTHON" "$FORMOSANBANK/QC/utilities/add_phonology.py" \
     --corpora_path "$XML_PATH" --orthography Ortho113
 
