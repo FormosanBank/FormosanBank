@@ -331,6 +331,12 @@ def is_affix(form: str) -> bool:
                         or re.fullmatch(r"\S+-\s*:\s*\S+-", f) is not None)
 
 
+def is_bound_form(form: str) -> bool:
+    """A published form the book writes as bound: a hyphen at either edge, or an infix alone."""
+    f = form.strip()
+    return bool(f) and (f.startswith("-") or f.endswith("-") or re.fullmatch(r"(<[^<>]+>)+", f) is not None)
+
+
 PRONOUN_WORDS = {"i", "me", "my", "mine", "we", "us", "our", "ours", "you", "your", "yours", "he", "she",
                  "him", "her", "his", "hers", "they", "them", "their", "theirs", "it", "its"}
 
@@ -934,6 +940,12 @@ def write_dictionary(entries: list[Entry], out_dir: Path) -> None:
             if e.roots and c.get("dictionary"):
                 attrs += f' original_root={quoteattr(", ".join(r.form for r in e.roots))}'
                 attrs += f' root_id={quoteattr(", ".join(r.sid for r in e.roots))}'
+            if c.get("dictionary") and is_bound_form(e.form):
+                # A bound form that has a record (the affixes were left out above) is tagged
+                # (maintainer, 2026-12-11: "Let's add a "bound" attribute specifically for dictionary
+                # XMLs. Then tag the appropriate Blust entries accordingly. And also Ferrell.").
+                attrs += ' bound="yes"'
+                REPORT["bound forms tagged bound=yes"] += 1
             parts.append(f"  <S {attrs}>\n")
             all_notes = (["Homograph " + e.homonym + " of " + e.form] if e.homonym else []) + e.notes
             if e.row in HEADWORD_NOTES and HEADWORD_NOTES[e.row] not in all_notes:

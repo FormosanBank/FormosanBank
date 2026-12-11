@@ -1160,6 +1160,13 @@ def build_root_records(entries) -> ET.Element:
             "source": locator(entry, {}) + "; the root itself, which has no entry of its own",
             "original_root": spelling,
         })
+        if entry.get("root_marker"):
+            # Blust prints a bound root between bars or before a colon. He
+            # never says which side needs an affix, so no hyphen is added
+            # (maintainer, 2026-12-11: "Let's add a "bound" attribute
+            # specifically for dictionary XMLs. Then tag the appropriate
+            # Blust entries accordingly.").
+            sentence.set("bound", "yes")
         attributes = {"kindOf": "original"}
         if entry.get("homograph") is not None:
             attributes["notes"] = f"Homograph {entry['homograph']} of {entry['headword']}"

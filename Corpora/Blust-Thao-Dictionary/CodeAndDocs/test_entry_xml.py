@@ -744,6 +744,21 @@ class TestDictionaryFormat(unittest.TestCase):
             with self.subTest(sentence=s.get("id")):
                 self.assertEqual(voice, label_voice(label.group(1)) if label else None)
 
+    def test_bound_roots_are_tagged(self):
+        """bound="yes" on the record of a root Blust prints between bars or before a colon, and nowhere else."""
+        tagged = [s for s in self.entry_s if s.get("bound") is not None]
+        self.assertEqual(len(tagged), 563)
+        for s in tagged:
+            with self.subTest(sentence=s.get("id")):
+                self.assertEqual(s.get("bound"), "yes")
+                self.assertRegex(s.get("id"), r"-r\d{3}$")
+                self.assertEqual(s.get("root_id"), s.get("id"))
+                self.assertIn("bound root marked with", s.get("source"))
+                self.assertIsNone(s.find("TRANSL"))
+        untagged_records = [s.get("id") for s in self.entry_s
+                            if re.search(r"-r\d{3}$", s.get("id")) and s.get("bound") is None]
+        self.assertEqual(untagged_records, ["blust-entry-p0954-r001", "blust-entry-p1015-r002"])
+
     def test_no_entry_is_an_affix(self):
         """POL-065: "Affixes do not get entries." Blust's dictionary lists
         none; this keeps it so."""
