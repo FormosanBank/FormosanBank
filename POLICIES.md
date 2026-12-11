@@ -669,7 +669,7 @@ the same steps as the entry's standard FORM. The rules, all for
   a root that differs from its entry only in capitals then passes, except
   that a capital the language's orthography lists as a letter of its own
   (Kavalan `R`, Saisiyat `S`) is never ignored, and that capitals decide
-  when both spellings are entries.
+  when both spellings are entries of the same language.
 - V168 (SOFT): the root is not inside the form. Compared after removing
   hyphens, stress accents and infixes in angle brackets; the message says
   whether the root is within one letter (inserted, deleted or replaced) of a

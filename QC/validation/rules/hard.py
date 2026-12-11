@@ -1434,14 +1434,35 @@ def _without_capitals(form: str, kept: frozenset[str]) -> str:
     return "".join(char if char in kept else char.lower() for char in form)
 
 
+def _file_language(text: etree._Element) -> str:
+    """The language of a file: its name (trv is Seediq or Truku by dialect), else its code."""
+    code = text.get("{http://www.w3.org/XML/1998/namespace}lang")
+    return resolve_language(code, text.get("dialect")) or (code or "")
+
+
 @lru_cache(maxsize=8)
-def _corpus_ids_by_form(xml_root: str) -> dict[str, tuple[str, ...]]:
-    """Original FORM without segmentation markup -> ids of the S that have it."""
-    by_form: dict[str, list[str]] = {}
-    for sid, forms in _corpus_entry_forms(xml_root).items():
-        for form in {_without_segmentation_marks(f) for f in forms}:
-            by_form.setdefault(form, []).append(sid)
-    return {form: tuple(ids) for form, ids in by_form.items()}
+def _corpus_ids_by_form(xml_root: str) -> dict[tuple[str, str], tuple[str, ...]]:
+    """(language, original FORM without segmentation markup) -> ids of the S that have it.
+
+    Keyed by language: a corpus can hold dictionaries of several languages
+    under one XML/ folder, and a word of one language is never the other
+    spelling of a root in another.
+    """
+    by_form: dict[tuple[str, str], list[str]] = {}
+    for xml_path in sorted(Path(xml_root).rglob("*.xml")):
+        try:
+            other = etree.parse(str(xml_path)).getroot()
+        except (etree.XMLSyntaxError, OSError):
+            continue
+        language = _file_language(other)
+        for s in other.iter("S"):
+            sid = s.get("id")
+            if not sid:
+                continue
+            for form in {_without_segmentation_marks(unicodedata.normalize("NFC", "".join(f.itertext())).strip())
+                         for f in s.findall("FORM") if f.get("kindOf") == "original"}:
+                by_form.setdefault((language, form), []).append(sid)
+    return {key: tuple(ids) for key, ids in by_form.items()}
 
 
 def _split_roots(value: str | None) -> list[str]:
@@ -1453,7 +1474,7 @@ def v167_root_exists(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept; a corpus whose CodeAndDocs/qc_settings.json sets V167_root_match_ignores_capitals also passes a root that differs from its entry only in capitals, unless another entry has the root's exact spelling (POL-065)."""
+    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept; a corpus whose CodeAndDocs/qc_settings.json sets V167_root_match_ignores_capitals also passes a root that differs from its entry only in capitals, unless another entry of the same language has the root's exact spelling (POL-065)."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
@@ -1469,8 +1490,8 @@ def v167_root_exists(
             path=path,
             location="TEXT",
         ))
-    kept_capitals = _capitals_that_are_letters(resolve_language(
-        root.get("{http://www.w3.org/XML/1998/namespace}lang"), root.get("dialect")))
+    language = _file_language(root)
+    kept_capitals = _capitals_that_are_letters(language)
     for s in root.iter("S"):
         if s.get("original_root") is None:
             continue
@@ -1494,7 +1515,7 @@ def v167_root_exists(
                         if _without_capitals(bare_root, kept_capitals) in {
                                 _without_capitals(_without_segmentation_marks(form), kept_capitals)
                                 for form in forms[root_id]}:
-                            twins = _corpus_ids_by_form(xml_root).get(bare_root)
+                            twins = _corpus_ids_by_form(xml_root).get((language, bare_root))
                             if twins:
                                 problems.append(
                                     f"root_id {root_id!r} matches the root {root_form!r} only when capitals "

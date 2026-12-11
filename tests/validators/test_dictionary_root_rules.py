@@ -193,6 +193,18 @@ def test_V167_capitals_setting_lets_capitals_decide_when_both_spellings_are_entr
     assert "capitals decide" in found["V167"][0] and "'c3'" in found["V167"][0]
 
 
+def test_V167_capitals_setting_looks_for_the_other_spelling_in_the_same_language_only(tmp_path):
+    """A corpus of several languages: an Amis entry brah is not the other spelling of a Paiwan root."""
+    _capitals_setting(tmp_path)
+    xml_dir = tmp_path / "Corpus" / "XML" / "Amis"
+    xml_dir.mkdir(parents=True)
+    head = _HEAD.format(tid="a", dialect="Central", attr='dictionary="yes"').replace('xml:lang="pwn"', 'xml:lang="ami"')
+    (xml_dir / "a.xml").write_text(head + _entry("a1", "brah", "brah", "a1") + "</TEXT>", encoding="utf-8")
+    found = _corpus_findings(
+        tmp_path, central=_entry("c1", "Brah", "Brah", "c1") + _entry("c2", "m-brah", "brah", "c1"))
+    assert "V167" not in found, found.get("V167")
+
+
 def test_V167_capitals_setting_never_folds_a_capital_that_is_a_letter(tmp_path):
     """Kavalan R and r are different letters (Orthographies/Ortho113/Kavalan.tsv)."""
     _capitals_setting(tmp_path)
