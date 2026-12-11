@@ -42,23 +42,19 @@ Each corpus *should* contain (this is the standard, not always followed in older
 The XML schema is defined by [QC/validation/xml_template.xsd](QC/validation/xml_template.xsd) (migrated from DTD in Phase 4.5; [QC/validation/xml_template.dtd](QC/validation/xml_template.dtd) is retained on disk as a fallback only). The structure is:
 
 ```
-TEXT (id, citation, BibTeX_citation, copyright, xml:lang, [source, audio, glottocode, dialect, dictionary])
-└── S (id, [original_root, standard_root, root_id])              ← sentence tier; usually at least "original" and "standard" FORMs
-    ├── FORM* (kindOf="original"|"standard"|"alternate", [notes, subdialect])   ← subdialect: POL-067, any tier
-    ├── PHON* (kindOf="original"|"standard")
-    ├── TRANSL* (xml:lang, [kindOf, ver, notes, subdialect])
-    ├── AUDIO? (start, end, file, url)
-    └── W* (id, [class, sclass])                          ← word tier (only when corpus is word-segmented)
-        ├── FORM* (kindOf, [voice])                       ← voice only where the source glosses it (POL-066)
-        ├── PHON* (kindOf)
-        ├── TRANSL* (xml:lang, [kindOf, ver, notes])
-        ├── AUDIO?
-        └── M* (id, [class, sclass])                      ← morpheme tier
-            ├── FORM* (kindOf)
-            ├── PHON* (kindOf)
-            ├── TRANSL*
-            └── AUDIO?
+TEXT
+└── S                    ← sentence tier; usually at least "original" and "standard" FORMs
+    ├── FORM*            ← kindOf="original"|"standard"|"alternate"
+    ├── PHON*
+    ├── TRANSL*
+    ├── AUDIO?
+    └── W*               ← word tier (only when corpus is word-segmented)
+        ├── FORM*, PHON*, TRANSL*, AUDIO?
+        └── M*           ← morpheme tier
+            └── FORM*, PHON*, TRANSL*, AUDIO?
 ```
+
+The diagram shows the nesting only. **The attributes of each element are listed in [QC/validation/ATTRIBUTES.md](QC/validation/ATTRIBUTES.md)**, which is generated from the XSD and guarded by a test; look there, not here, for what an element may carry.
 
 **Dictionaries and word lists (POL-065).** A file whose S elements are dictionary entries (headwords and derived forms with definitions), not example sentences, carries `dictionary="yes"` on TEXT; each S names its root in `original_root` (source spelling), `standard_root` (standard orthography, derived) and `root_id` (the id of the root's own S; a root with no definition still gets an S, an entry with no other root is its own root, several roots are comma-separated). Affixes get no entry. A source's example sentences and its word list go in separate files.
 

@@ -483,6 +483,32 @@ def insert_statistics(readme: str, stats_markdown: str) -> str:
     return readme.rstrip() + "\n\n" + section
 
 
+XML_FORMAT_PAGE = PurePosixPath("the-bank-architecture/formosanbank-xml-format.md")
+ATTRIBUTES_SOURCE = "QC/validation/ATTRIBUTES.md"
+ATTRIBUTES_HEADING = re.compile(r"^### Every attribute, in one place[ \t]*$", re.MULTILINE)
+LEVEL3_HEADING = re.compile(r"^### ", re.MULTILINE)
+
+
+def insert_attribute_tables(page: str, catalogue: str) -> str:
+    """Put the per-element tables of ATTRIBUTES.md under the page's attribute heading.
+
+    The page keeps its own introduction under ``### Every attribute, in one
+    place``; the tables (everything in the catalogue from its first ``## ``
+    heading on) follow it, with their headings two levels down. The catalogue
+    is generated from the schema, so the page cannot drift from it.
+    """
+    heading = ATTRIBUTES_HEADING.search(page)
+    if not heading:
+        raise ValueError("the XML format page has no '### Every attribute, in one place' heading")
+    first = LEVEL2_HEADING.search(catalogue)
+    if not first:
+        raise ValueError(f"{ATTRIBUTES_SOURCE} has no '## ' section")
+    tables = re.sub(r"^## ", "#### ", catalogue[first.start():], flags=re.MULTILINE).strip()
+    following = LEVEL3_HEADING.search(page, heading.end())
+    end = following.start() if following else len(page)
+    return page[:end].rstrip() + "\n\n" + tables + "\n" + ("\n" + page[end:] if following else "")
+
+
 def render_corpus_page(
     repository_root: Path,
     page: CorpusPage,
@@ -621,6 +647,15 @@ def assemble_english_sources(repository_root: Path, staging: Path) -> None:
         target = staging / doc.page
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(render_included_doc(repository_root, doc, site_pages), encoding="utf-8")
+
+    target = staging / XML_FORMAT_PAGE
+    target.write_text(
+        insert_attribute_tables(
+            target.read_text(encoding="utf-8"),
+            (repository_root / ATTRIBUTES_SOURCE).read_text(encoding="utf-8"),
+        ),
+        encoding="utf-8",
+    )
 
     target = staging / dialect_page.PAGE
     target.parent.mkdir(parents=True, exist_ok=True)
