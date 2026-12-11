@@ -18,6 +18,7 @@ test -f "$FB/QC/cleaning/clean_xml.py"
 "$PY" "$HERE/process_source.py" --apply-aliases "$FB"
 "$PY" "$HERE/process_source.py" --apply-typography "$FB"
 "$PY" "$HERE/process_source.py" --merge-translations "$FB" ${GLOSBE_WRITE_MERGE_LEDGER:+--write-ledger}
+"$PY" "$HERE/dictionary_format.py"
 "$PY" "$FB/QC/utilities/standardize.py" --tsv_path "$CT/Amis_94_113.tsv" --target_column Coastal --corpora_path "$XML/Amis"
 "$PY" "$FB/QC/utilities/standardize.py" --tsv_path "$CT/Atayal_Church_113.tsv" --target_column standard --corpora_path "$XML/Atayal"
 "$PY" "$FB/QC/utilities/standardize.py" --tsv_path "$CT/Seediq_94_113.tsv" --target_column Truku --corpora_path "$XML/Truku"

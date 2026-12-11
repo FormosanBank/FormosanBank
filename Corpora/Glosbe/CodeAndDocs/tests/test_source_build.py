@@ -94,6 +94,13 @@ def withdrawn():
         return {row["withdrawn_id"]: row for row in csv.DictReader(stream)}
 
 
+def dictionary_rows():
+    import csv
+
+    with (HERE / "dictionary_format.csv").open(encoding="utf-8", newline="") as stream:
+        return list(csv.DictReader(stream))
+
+
 def resolve(sid):
     """A published id, or the id it was withdrawn to (withdrawn_ids.csv)."""
     return withdrawn().get(sid, {}).get("kept_id", sid)
@@ -116,7 +123,10 @@ def test_final_ids_and_approved_tiers():
                  for s in etree.parse(f).findall("S")}
     final = final_sentences()
     ledger = withdrawn()
-    assert published - final.keys() == {k for k, v in ledger.items() if not v["action"].startswith("text")}
+    removed = {r["id"] for r in dictionary_rows()
+               if r["action"] in ("withdraw", "remove_affix", "fold_into_entry")}
+    assert published - final.keys() == removed | {
+        k for k, v in ledger.items() if not v["action"].startswith("text")}
     assert all(v["kept_id"] in final for k, v in ledger.items() if not v["action"].startswith("text"))
     assert ledger["GLOSBE_ami_zho_TMEM_U000046"]["kept_id"] == "GLOSBE_ami_eng_TMEM_U003882"
     assert final.keys() - published == {"GLOSBE_tay_eng_LEXICAL_T5674367316521196016",
@@ -289,3 +299,38 @@ def test_alias_replay_does_not_merge_unreviewed_homographs(tmp_path, monkeypatch
     etree.ElementTree(tree).write(path)
     with pytest.raises(ValueError, match="Reviewed alias no longer matches"):
         SOURCE.apply_reviewed_aliases(bank)
+
+
+def test_entry_files_are_dictionaries_without_roots():
+    from lxml import etree
+
+    for path in sorted((HERE.parent / "XML").rglob("*.xml")):
+        root = etree.parse(path).getroot()
+        assert (root.get("dictionary") == "yes") == path.name.endswith("_lexical.xml"), path.name
+        for s in root.findall("S"):
+            assert not {"original_root", "standard_root", "root_id"} & set(s.attrib)
+            form = s.findtext('FORM[@kindOf="original"]')
+            if root.get("dictionary") == "yes" and (form.startswith("-") or form.endswith("-")):
+                assert s.get("bound") == "yes", form
+
+
+def test_dictionary_format_rows_describe_the_output():
+    final = final_sentences()
+    for row in dictionary_rows():
+        if row["action"] in ("withdraw", "remove_affix", "fold_into_entry"):
+            assert row["id"] not in final
+            continue
+        s = final[row["id"]]
+        assert s.findtext('FORM[@kindOf="original"]') == row["form"]
+        texts = [t.text for t in s.findall("TRANSL")]
+        if row["action"] == "drop_translation":
+            assert row["translation"] not in texts and s.find("TRANSL").get("ver") is None
+        elif row["action"] == "move_to_sentences":
+            assert s.getparent().get("dictionary") is None and row["translation"] in texts
+            assert {e.get("kindOf") for e in s.findall("PHON")} == {"original", "standard"}
+        elif row["action"] == "bound":
+            assert s.get("bound") == "yes"
+    entry_id, form, added = next(r["detail"] for r in dictionary_rows()
+                                 if r["action"] == "fold_into_entry").split("|")
+    assert final[entry_id].findtext('FORM[@kindOf="original"]') == form
+    assert [t.text for t in final[entry_id].findall("TRANSL")] == ["respect", added]
