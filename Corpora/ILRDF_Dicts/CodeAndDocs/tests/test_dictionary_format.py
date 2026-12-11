@@ -96,3 +96,23 @@ def test_a_note_is_added_once():
     df.Language.add_note(form, "借詞")
     assert form.get("notes") == "音譯 | 借詞"
 
+
+
+def test_an_entry_is_its_own_root_only_when_another_entry_names_it():
+    import collections
+    import xml.etree.ElementTree as ET
+    job = df.Language.__new__(df.Language)
+    job.counts = collections.Counter()
+    job.root = ET.fromstring(
+        '<TEXT>'
+        '<S id="a" original_root="kan" root_id="a"><FORM kindOf="original">kan</FORM><TRANSL>eat</TRANSL></S>'
+        '<S id="b" original_root="kan" root_id="a"><FORM kindOf="original">makan</FORM><TRANSL>eats</TRANSL></S>'
+        '<S id="c" original_root="lima" root_id="c"><FORM kindOf="original">lima</FORM><TRANSL>five</TRANSL></S>'
+        '<S id="d" original_root="tu-" root_id="d"><FORM kindOf="original">tu-</FORM></S>'
+        '</TEXT>')
+    job.own_roots()
+    got = {s.get("id"): (s.get("original_root"), s.get("root_id")) for s in job.root.findall("S")}
+    assert got["a"] == ("kan", "a")          # named by b: its own root
+    assert got["b"] == ("kan", "a")
+    assert got["c"] == (None, None)          # the root of nothing: no root attributes
+    assert got["d"] == ("tu-", "d")          # a record with no translation keeps its own root

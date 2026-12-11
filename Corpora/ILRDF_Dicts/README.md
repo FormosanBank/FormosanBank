@@ -557,7 +557,8 @@ name each record by the text those steps leave on the original tier. In order:
    `dictionary_format/glottal_root_links.tsv` (pairs read for meaning one by
    one); otherwise it is a root of its own. A root
    with no entry gets a record with a FORM and no translation. An entry for
-   which the source names no root is its own root. Where an entry of exactly
+   which the source names no root is its own root when other entries name
+   it as their root, and has no root attributes otherwise. Where an entry of exactly
    the root's spelling exists, it is the one named, capitals included. A root
    that is an entry split by focus label (step 4) names every record of that
    entry: the spelling once per record in `original_root`, their ids in the

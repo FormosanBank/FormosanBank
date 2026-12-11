@@ -18,7 +18,8 @@ shared tools. For each `XML/<Language>/<Language>_dictionary.xml` it
      labels into one record per label;
   5. writes each entry's root from the source's `derivativeRoot`
      (`original_root`, `root_id`), adding a record with no translation for a
-     root that has no entry;
+     root that has no entry; an entry the source gives no root to is its own
+     root when other entries name it as theirs, and has no root otherwise;
   6. applies the record decisions in `dictionary_format/record_edits.tsv`
      (translations removed, corrected or moved to the FORM's note, headwords
      freed of an editor's comment, records that leave the sentence file);
@@ -585,6 +586,29 @@ class Language:
             if s.get("root_id") and any(i not in index for i in ids):
                 raise SystemExit(f"record_edits.tsv removed a record that {s.get('id')} names as its root: {s.get('root_id')}")
 
+    # -- 7. own roots ------------------------------------------------------
+    def own_roots(self) -> None:
+        """An entry the source gives no root to is its own root only when another
+        entry names it as its root; otherwise it has no root attributes. A
+        record with no translation exists because entries name it, and keeps
+        its own root."""
+        named: set[str] = set()
+        for s in self.root.findall("S"):
+            for target in (s.get("root_id") or "").split(","):
+                if target and target != s.get("id"):
+                    named.add(target)
+        for s in self.root.findall("S"):
+            if s.get("root_id") != s.get("id"):
+                continue
+            if s.get("id") in named:
+                self.counts["root: its own root (the root of other entries)"] += 1
+            elif s.find("TRANSL") is None:
+                self.counts["root: root-only record (its own root)"] += 1
+            else:
+                del s.attrib["original_root"]
+                del s.attrib["root_id"]
+                self.counts["root: none in the source and the root of no entry (no root attributes)"] += 1
+
     # -- run ---------------------------------------------------------------
     def run(self) -> None:
         self.yami()
@@ -593,6 +617,7 @@ class Language:
         self.voice()
         self.roots()
         self.record_edits()
+        self.own_roots()
         # A form the source writes with a hyphen at an edge, or wholly in angle
         # brackets, is a bound form that kept its entry (the affixes are gone).
         for s in self.root.findall("S"):
