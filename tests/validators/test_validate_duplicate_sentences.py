@@ -466,3 +466,45 @@ def test_csv_carries_language_and_kind(tmp_path):
     header, *rows = out.read_text(encoding="utf-8").splitlines()
     assert header.split(",")[:4] == ["severity", "scope", "language", "kind"]
     assert all(",Amis,identical," in r for r in rows), rows
+
+
+# ---------------------------------------------------------------------------
+# Dictionary roots with no definition (POL-065) are not duplicates of each other
+# ---------------------------------------------------------------------------
+
+def _write_dictionary(path: Path, body: str, dictionary: bool = True):
+    attr = ' dictionary="yes"' if dictionary else ""
+    path.write_text(
+        '<?xml version="1.0" encoding="utf-8"?>\n'
+        f'<TEXT id="T1" xml:lang="ssf" citation="x" BibTeX_citation="x" copyright="x"{attr}>\n'
+        f'{body}\n</TEXT>', encoding="utf-8")
+
+
+def _root(sid, form="utu", root_id=None, transl=""):
+    rid = sid if root_id is None else root_id
+    return (f'<S id="{sid}" original_root="{form}" standard_root="{form}" root_id="{rid}">'
+            f'<FORM kindOf="original">{form}</FORM><FORM kindOf="standard">{form}</FORM>{transl}</S>')
+
+
+def test_two_roots_with_no_definition_are_not_duplicates(tmp_path):
+    _write_dictionary(tmp_path / "d.xml", _root("r1") + _root("r2"))
+    assert vds.find_duplicates(str(tmp_path), dedup_expected=True) == []
+
+
+def test_a_root_with_no_definition_beside_a_defined_homograph_stays_soft(tmp_path):
+    _write_dictionary(tmp_path / "d.xml", _root("r1") + _root("r2")
+                      + _root("e1", transl='<TRANSL xml:lang="eng">grandchild</TRANSL>'))
+    findings = vds.find_duplicates(str(tmp_path), dedup_expected=True)
+    assert [(f.severity, f.kind) for f in findings] == [("SOFT", "translation-differs")]
+
+
+def test_the_root_exception_needs_a_dictionary_file_and_a_self_root(tmp_path):
+    # outside a dictionary file, and for entries filed under another root,
+    # two S with the same FORM and no TRANSL are still the same sentence twice
+    _write_dictionary(tmp_path / "a.xml", '<S id="a1"><FORM kindOf="standard">utu</FORM></S>'
+                      '<S id="a2"><FORM kindOf="standard">utu</FORM></S>', dictionary=False)
+    assert [f.severity for f in vds.find_duplicates(str(tmp_path), dedup_expected=True)] == ["HARD"]
+    other = tmp_path / "other"
+    other.mkdir()
+    _write_dictionary(other / "b.xml", _root("b1", root_id="b9") + _root("b2", root_id="b9"))
+    assert [f.severity for f in vds.find_duplicates(str(other), dedup_expected=True)] == ["HARD"]

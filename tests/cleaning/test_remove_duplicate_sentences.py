@@ -247,3 +247,17 @@ def test_a_different_translation_is_not_a_duplicate(tmp_path):
     assert ("en", "first reading", None) in keys
     assert ("en", "second reading", None) in keys
     assert not [k for k in keys if k[2] == "alt"]
+
+
+def test_dictionary_roots_with_no_definition_are_never_removed(tmp_path):
+    """POL-065 root records: two roots spelt alike are two roots (maintainer, 2026-12-10)."""
+    def root(sid, rid=None):
+        return (f'<S id="{sid}" original_root="utu" standard_root="utu" root_id="{rid or sid}">'
+                '<FORM kindOf="original">utu</FORM><FORM kindOf="standard">utu</FORM></S>')
+    path = tmp_path / "d.xml"
+    path.write_text('<TEXT id="T1" xml:lang="ssf" citation="x" BibTeX_citation="x" copyright="x" '
+                    f'dictionary="yes">{root("r1")}{root("r2")}{root("e1", "r1")}{root("e2", "r1")}</TEXT>',
+                    encoding="utf-8")
+    plan = rds.plan_removals(str(tmp_path), scope="corpus")
+    # the two roots stay; of the two definition-less entries under r1, one goes
+    assert [sid for _f, sid, _kf, _ks in plan] == ["e2"]

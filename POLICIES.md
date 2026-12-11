@@ -299,6 +299,12 @@ duplicate as **SOFT** (maintainer decides), *upgrading to HARD only when
 the corpus's CodeAndDocs declares a dedup step* — a leftover duplicate
 then signals a pipeline defect, not a content question. The within-file
 vs cross-file distinction survives as the finding's `scope`.
+**Dictionary roots with no definition are never duplicates of each other.**
+In a `dictionary="yes"` file (POL-065), an `S` with no TRANSL whose `root_id`
+is its own id is the record of a root. Two of them with the same FORM are two
+roots (a source's numbered homographs), so the check does not report them and
+the dedup step does not remove them. Maintainer (2026-12-10): *"Change the
+shared duplicate check (I approve the change)"*.
 
 ### POL-023 · RULED · 2026-10-17 · M-tier presence
 
@@ -602,6 +608,10 @@ its `TEXT`, and each entry names its root in three optional `S` attributes:
   (including entries made by splitting out the senses of one form) each have
   something else as their root or are their own root.
 - **Affixes do not get entries.**
+- **Set phrases are allowed as headwords in dictionaries.** An entry of several
+  words that the source lists as an entry is an entry like any other, with
+  root attributes (maintainer, 2026-12-10: *"Rules: set phrases are allowed as
+  headwords in dictionaries."*).
 - **A source's example sentences and its word list go in separate files.** A
   dictionary that also prints example sentences (in its entries or in an
   accompanying grammar sketch) is published as one or more `dictionary="yes"`
@@ -678,6 +688,15 @@ entry). On the
 the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
 `AV`, `PV`, `LV`, `OV`.
 
+- **Where the source gives the word more than one voice, the whole cluster is
+  written.** On the standard FORM the voices are joined by `/` when they are
+  alternative readings of the word (`AV/PV`: one or the other) and by `.` when
+  they all apply to the one word (`AV.LV`), the same two signs as in the
+  standard gloss tier. A reading that names no voice contributes nothing.
+  Maintainer (2026-12-10), on labels that do not name a single voice:
+  *"Standardize and then write the whole voice cluster."* and *"we'll have to
+  have the validator accept slash alternatives and ; alternatives."*
+
 - It is set **only where the source glosses or labels the word's voice**. It is
   never inferred from an affix or from the word's shape. Maintainer
   (2026-11-30): *"Only explicitly add focus when the entry has focus glossed by
@@ -692,7 +711,8 @@ the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
   fourth voice, OV, in the NTU corpus), so a code is never mapped by its name
   alone.
 - V166 (HARD): `voice` only on the FORM of a `W` or of a single-word `S` with no
-  `W`; on a standard FORM only `AV`, `PV`, `LV` or `OV`.
+  `W`; on a standard FORM only `AV`, `PV`, `LV` or `OV`, or several of them
+  joined by `/` or `.`.
 
 Maintainer (2026-11-30): *"Ws have an optional `voice` attribute that can be set
 to the voice code as in the original (if kindOf="original") or to one of AV, PV,
