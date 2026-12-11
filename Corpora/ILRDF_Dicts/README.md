@@ -67,7 +67,7 @@ published from its 2024 scrape.
 | | Sentences | Dictionaries |
 |---|---:|---:|
 | Files | 16 | 16 |
-| `S` records | 184,106 | 139,973 |
+| `S` records | 184,106 | 139,997 |
 | Translations (`TRANSL`) | 187,301 | 163,829 |
 | `AUDIO` in an `S` (at most one per `S`) | 130,755 | — |
 | untranscribed `AUDIO` (direct child of `TEXT`) | 1,438 | — |
@@ -75,10 +75,10 @@ published from its 2024 scrape.
 
 | Language | `S` (sentences) | under a main id | new (GUID id) | of which 2024-only | `AUDIO` in an `S` | untranscribed `AUDIO` | headword entries |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Amis | 9,037 | 5,615 | 3,422 | 4 | 6,560 | 32 | 8,434 |
-| Atayal | 9,191 | 6,410 | 2,781 | 89 | 6,885 | 172 | 6,519 |
+| Amis | 9,037 | 5,615 | 3,422 | 4 | 6,560 | 32 | 8,440 |
+| Atayal | 9,191 | 6,410 | 2,781 | 89 | 6,885 | 172 | 6,520 |
 | Bunun | 12,367 | 9,022 | 3,345 | 6 | 10,444 | 59 | 7,512 |
-| Kanakanavu | 8,837 | 5,647 | 3,190 | 537 | 6,609 | 160 | 4,693 |
+| Kanakanavu | 8,837 | 5,647 | 3,190 | 537 | 6,609 | 160 | 4,707 |
 | Kavalan | 10,647 | 8,384 | 2,263 | 138 | 9,287 | 62 | 7,297 |
 | Paiwan | 7,837 | 5,424 | 2,413 | 3 | 5,812 | 81 | 6,619 |
 | Puyuma | 9,631 | 7,279 | 2,352 | 36 | 8,208 | 134 | 8,659 |
@@ -89,9 +89,9 @@ published from its 2024 scrape.
 | Seediq | 7,659 | 5,495 | 2,164 | 29 | 6,115 | 43 | 6,010 |
 | Thao | 9,854 | 6,656 | 3,198 | 22 | 7,653 | 127 | 5,619 |
 | Truku | 29,718 | 4,762 | 24,956 | 6 | 5,810 | 24 | 32,895 |
-| Tsou | 7,181 | 2,954 | 4,227 | 116 | 4,882 | 149 | 5,772 |
+| Tsou | 7,181 | 2,954 | 4,227 | 116 | 4,882 | 149 | 5,775 |
 | Yami | 21,916 | 19,158 | 2,758 | 15 | 20,329 | 41 | 7,359 |
-| **Total** | **184,106** | **113,212** | **70,894** | **1,251** | **130,755** | **1,438** | **139,973** |
+| **Total** | **184,106** | **113,212** | **70,894** | **1,251** | **130,755** | **1,438** | **139,997** |
 
 "Under a main id" includes the `-opt` records split from a main sentence
 (alternatives, and one `S` per recording); "2024-only" sentences are
@@ -240,14 +240,14 @@ The online dictionary's current [copyright statement](https://e-dictionary.ilrdf
 #### Headword files
 
 * **Roots.** An entry's root is the one ILRDF's data names; no word was segmented to find one. 203 headwords had listed roots that ended in a number. This number did not reliably suggest a distinct root -- the words in question had meanings plausibly related to the already-listed root. Thus, they were deleted.
-* **Voice.** `voice` on an original FORM is ILRDF's own focus label for that word, written as the source has it; two labels on one definition are joined by a period. ILRDF publishes no definition of its labels. The standard FORM's `voice` is derived from it by the shared conversion table `Glossing/ConversionTables/ILRDF_Dicts.tsv`: 主事 is AV, 受事 is PV, 處所 is LV, and 受惠, 工具 and 受益 are OV. The other six labels are not standardized, because it is not known what they mark in each language; they stay on the original FORM only. Of the 13,327 entries with a label, 12,136 have a standard voice. The 1,191 without are 975 whose labels are all unstandardized and 216 that pair an unstandardized label with a standardized one (使役 with 受事 123, 主事 with 使役 83, 主事 with 互相 10). How often each label is written, by language:
+* **Voice.** `voice` on an original FORM is ILRDF's own focus label for that word, written as the source has it; two labels on one definition are joined by a period. ILRDF publishes no definition of its labels. The standard FORM's `voice` is derived from it by the shared conversion table `Glossing/ConversionTables/ILRDF_Dicts.tsv`: 主事 is AV, 受事 is PV, 處所 is LV, and 受惠, 工具 and 受益 are OV. The other six labels are not standardized, because it is not known what they mark in each language; they stay on the original FORM only. Of the 13,327 entries with a label, 12,352 have a standard voice. Where a definition pairs an unstandardized label with a standardized one, the standard FORM keeps the unstandardized label as the source writes it, in the source's order: `使役.PV` 120, `AV.使役` 83, `AV.互相` 10, `PV.使役` 3. Thao has no OV, so its one 工具 stays as written (`LV.工具`). The 975 entries without a standard voice have only unstandardized labels. How often each label is written, by language:
 
 | Label | Standard voice | Total | By language |
 |---|---|---|---|
 | 主事 | AV | 7,198 | Atayal 1,824; Bunun 2,050; Kavalan 546; Saaroa 418; Saisiyat 47; Sakizaya 197; Thao 298; Tsou 1,818 |
 | 受事 | PV | 3,522 | Amis 4; Atayal 1,020; Bunun 473; Kavalan 671; Puyuma 1; Saaroa 306; Saisiyat 32; Sakizaya 144; Thao 345; Tsou 526 |
 | 處所 | LV | 1,207 | Atayal 271; Bunun 316; Saisiyat 29; Sakizaya 21; Thao 199; Tsou 371 |
-| 工具 | OV | 265 | Atayal 130; Bunun 111; Saisiyat 14; Sakizaya 9; Thao 1 |
+| 工具 | OV (Thao: not standardized) | 265 | Atayal 130; Bunun 111; Saisiyat 14; Sakizaya 9; Thao 1 |
 | 受惠 | OV | 189 | Atayal 189 |
 | 受益 | OV | 19 | Bunun 19 |
 | 使役 | not standardized | 724 | Bunun 188; Kavalan 461; Saaroa 16; Sakizaya 59 |
@@ -257,7 +257,7 @@ The online dictionary's current [copyright statement](https://e-dictionary.ilrdf
 | 時間 | not standardized | 8 | Bunun 8 |
 | 原因 | not standardized | 3 | Bunun 3 |
 
-* **Bound forms.** 1,465 entries are tagged `bound="yes"`: forms the source writes with a hyphen at an edge. 583 of them are roots the source names but gives no entry, so they have no translation. 61 are affixes that other entries name as their root; an affix that no entry names as its root has no entry.
+* **Bound forms.** 1,478 entries are tagged `bound="yes"`: forms the source writes with a hyphen at an edge. 596 of them are roots the source names but gives no entry, so they have no translation. 61 are affixes that other entries name as their root; an affix that no entry names as its root has no entry.
 
 #### Phonology and the standard tier
 
@@ -619,8 +619,8 @@ prints the commit and the XML digest.
 | `generate_xml.py` | sentences; also the `ledger` and `audit` modes |
 | `generate_dictionary.py` | headword entries |
 | `dictionary_format.py` | headword files: roots, voice, merged entries, affixes, bound forms |
-| `dictionary_format/*.tsv` | the reviewed tables that step reads: affixes removed or kept as bound roots, entries merged, root corrections, record decisions |
-| `qc_settings.json` | per-corpus validator setting: a root is matched to its entry without regard to capitals, with the reason |
+| `dictionary_format/*.tsv` | the reviewed tables that step reads: affixes removed or kept as bound roots, entries merged, root corrections, roots linked to an entry across `'` or `^`, record decisions |
+| `qc_settings.json` | per-corpus validator settings, each with its reason: a root is matched to its entry without regard to capitals, and without regard to `'` and `^` |
 | `split_alternatives.py` | source-side alternatives and the per-sentence rulings |
 | `build_manual_edits.py` | renders `manual_edits.xml` from the repair table |
 | `match_main_ids.py` | one-off: matched main's sentences to the 2026 source; wrote `main_id_ledger.csv` |

@@ -12,6 +12,8 @@ import pytest
 
 XML = pathlib.Path(__file__).resolve().parents[2] / "XML"
 STANDARD = {"主事": "AV", "受事": "PV", "處所": "LV", "受惠": "OV", "工具": "OV", "受益": "OV"}
+#: Thao has no OV: its 工具 stays as the source writes it (the conversion table's Thao exception).
+NOT_STANDARDIZED = {"Thao": {"工具"}}
 
 
 def forms(language):
@@ -30,7 +32,8 @@ def test_focus_labels_are_on_the_original_form(language, at_least):
 
 @pytest.mark.parametrize("language, form, label", [("Kavalan", "paRamesan", "使役.受事"),
                                                    ("Atayal", "minshtoq", "主事"),
-                                                   ("Thao", "finlhuqan", "受事.處所")])
+                                                   ("Thao", "finlhuqan", "受事.處所"),
+                                                   ("Thao", "flhuflhuqan", "處所.工具")])
 def test_known_entries_carry_their_label(language, form, label):
     found = [original.get("voice") for _, original, _ in forms(language)
              if original is not None and original.text == form]
@@ -48,7 +51,8 @@ def test_standard_voice_follows_the_original_label(language):
         target = re.split(r"[./]", standard.get("voice"))
         assert len(source) == len(target), s.get("id")
         # a label with a standard voice is converted; any other is kept as the source writes it
-        assert [STANDARD.get(piece, piece) for piece in source] == target, s.get("id")
+        kept = NOT_STANDARDIZED.get(language, set())
+        assert [piece if piece in kept else STANDARD.get(piece, piece) for piece in source] == target, s.get("id")
         assert any(piece in ("AV", "PV", "LV", "OV") for piece in target), s.get("id")
         standardized += 1
     assert standardized > 500, f"{language}: only {standardized} entries have a standard voice"
