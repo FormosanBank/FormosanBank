@@ -120,7 +120,9 @@ under:
 - **Every root has an `<S>`.** A root with no entry of its own gets a record
   with a FORM and no translation, whose id ends `-rNNN`
   (`blust-entry-p0280-r001`, *acay*): 565 records. 563 are bound roots, which
-  Blust prints between bars or before a colon; the other two are *taku* and
+  Blust prints between bars or before a colon, and they carry `bound="yes"`
+  (no hyphen is added: the book does not say which side takes an affix); the
+  other two are *taku* and
   *tunu*, which the book lists only inside a phrase.
 - **Several roots.** One entry is listed under two roots, *kan qca-k* "I
   stepped on it" (under *kan* 2 and *qca* 2). Its three root attributes hold

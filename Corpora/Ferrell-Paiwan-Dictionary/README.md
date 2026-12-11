@@ -97,7 +97,7 @@ PL."
 
 - **Roots.** Every dictionary record names its root in `original_root` (and `standard_root`) and the id of the root's own record in `root_id`. A line printed under a margin heading has that heading as its root. A heading is its own root, unless the book cross-lists it under another root (`naw : djanaw`), in which case that is its root; cross-listed under several roots, it lists them all, separated by commas. A root the book prints with no definition, or only as the left side of a cross-listing, has a record with a FORM and no TRANSL.
 - **Numbered homograph headings.** `abar (1)` and `abar (2)` are both `original_root="abar"`; `root_id` says which one a line is printed under.
-- **Affixes have no record.** The book's affix headings (`ka-`, `-an`, `/m/`) and the affixes cited in the grammar sketch are left out. A short bound form glossed in plain words (`ru-` "to do habitually", `ke-` "to eat, consume, drink") is left out where it was judged an affix and kept where it was judged a bound root; the list is `CodeAndDocs/source/affix_rulings.tsv`. A word printed under an affix heading has no root, unless the line itself prints one in parentheses.
+- **Affixes have no record.** The book's affix headings (`ka-`, `-an`, `/m/`) and the affixes cited in the grammar sketch are left out. A short bound form glossed in plain words (`ru-` "to do habitually", `ke-` "to eat, consume, drink") is left out where it was judged an affix and kept where it was judged a bound root; the list is `CodeAndDocs/source/affix_rulings.tsv`. A bound form that is kept (`ki-` "get, obtain (thing)", `-maza` "here") carries `bound="yes"` on its record. A word printed under an affix heading has no root, unless the line itself prints one in parentheses.
 - **How far a source mark inside a definition reaches.** The book does not say. This corpus reads a mark as covering every sense after it, up to the next mark. 29 definitions have an unmarked sense after a marked one: in `to grab someone, grapple with; W to grapple to the ground; rape`, both "to grapple to the ground" and "rape" are in the W record. The unmarked sense may in fact be Ferrell's own Kulalao.
 - **Cross-listings with the longer word at the margin** (`mapu : apu (to chew betelnut)`, 60 lines): the record made from the line is its own root, and the margin word gets no record.
 - **One headword is written without its printed punctuation:** the book prints `tju !` ("I don't believe you!; You're lying!"); the entry is `tju` (`headword_rulings.tsv`).
@@ -219,7 +219,8 @@ stops if a row no longer matches.
    meaning consists only of pronouns (`-aken "I, me"`). Short bound forms
    glossed in plain words are listed one by one in `affix_rulings.tsv`. In all,
    80 dictionary lines and 57 sketch words are left out; 43 bound forms are
-   entries.
+   entries. Every record of the dictionary files whose form has a hyphen at
+   either edge, or is an infix alone, gets `bound="yes"`.
 
    *Roots* (`original_root`, `root_id`).
    - A sub-entry's root is its heading. A heading is its own root.

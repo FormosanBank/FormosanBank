@@ -19,7 +19,10 @@ from QC.validation._dialect_inventory import valid_dialects
 from QC.validation._finding import Finding, Severity
 from QC.validation._rights import load_rights_vocabulary
 from QC.validation.rules._form_text import form_text as whole_form_text
-from QC.validation.rules.soft import _carries_parsing, _children, _sentence_words, _tree_language
+from QC.validation.rules.soft import (
+    _carries_parsing, _children, _original_base_form, _sentence_words, _tree_language,
+    looks_like_an_affix,
+)
 
 
 _XSD_PATH = Path(__file__).resolve().parents[1] / "xml_template.xsd"
@@ -1298,7 +1301,7 @@ def v165_root_attributes_need_a_dictionary_file(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """S/@original_root, S/@standard_root and S/@root_id belong to dictionary="yes" files, and standard_root and root_id need original_root (POL-065)."""
+    """S/@original_root, S/@standard_root, S/@root_id and S/@bound belong to dictionary="yes" files, and standard_root and root_id need original_root (POL-065)."""
     root = tree.getroot()
     is_dictionary = root.get("dictionary") == "yes"
     findings: list[Finding] = []
@@ -1306,10 +1309,13 @@ def v165_root_attributes_need_a_dictionary_file(
         has_original = s.get("original_root") is not None
         has_standard = s.get("standard_root") is not None
         has_id = s.get("root_id") is not None
-        if not (has_original or has_standard or has_id):
+        has_bound = s.get("bound") is not None
+        if not (has_original or has_standard or has_id or has_bound):
             continue
-        if not is_dictionary:
+        if not is_dictionary and (has_original or has_standard or has_id):
             problem = 'a root attribute on an S whose TEXT is not dictionary="yes"'
+        elif not is_dictionary:
+            problem = 'bound on an S whose TEXT is not dictionary="yes"'
         elif has_standard and not has_original:
             problem = "standard_root without original_root (the standard root is derived from the original)"
         elif has_id and not has_original:
@@ -1448,6 +1454,30 @@ def v171_homograph_as_root(
     return findings
 
 
+def v170_affix_markup_needs_bound(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """In a dictionary="yes" file, an entry whose original FORM begins or ends with a hyphen, or is wholly in angle brackets, carries bound="yes" (POL-065). Affixes get no entry; a bound form that has one is tagged."""
+    root = tree.getroot()
+    if root.get("dictionary") != "yes":
+        return []
+    findings: list[Finding] = []
+    for s in root.iter("S"):
+        form = _original_base_form(s)
+        if looks_like_an_affix(form) and s.get("bound") != "yes":
+            findings.append(Finding(
+                rule_id="V170",
+                severity=Severity.HARD,
+                message=(f"entry {form!r} has the markup of a bound form and is not tagged bound=\"yes\"; "
+                         "an affix gets no entry, a bound form that has one is tagged (POL-065)"),
+                path=path,
+                location=f"S[@id={s.get('id')!r}]",
+            ))
+    return findings
+
+
 STANDARD_VOICES = ("AV", "PV", "LV", "OV")
 #: One of the four, or several joined: "/" between alternative readings of the
 #: word (AV/PV: one or the other), "." between voices that all apply to the one
@@ -1530,6 +1560,7 @@ RULES: list = [
     v161_copyright_in_vocabulary,
     v165_root_attributes_need_a_dictionary_file,
     v166_voice_attribute,
+    v170_affix_markup_needs_bound,
     # POL-065 roots (2026-12-01)
     v167_root_exists,
     v171_homograph_as_root,

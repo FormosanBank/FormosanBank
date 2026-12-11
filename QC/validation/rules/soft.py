@@ -597,29 +597,6 @@ def looks_like_an_affix(form: str) -> bool:
                            or re.fullmatch(r"(<[^<>]+>)+", text) is not None)
 
 
-def v170_dictionary_entry_looks_like_an_affix(
-    tree: etree._ElementTree,
-    path: Path,
-    index: CorpusIndex | None,
-) -> list[Finding]:
-    """V170 SOFT (POL-065): in a dictionary="yes" file, an entry whose original FORM begins or ends with a hyphen, or is wholly in angle brackets. Affixes get no entry, bound roots do; the markup cannot tell them apart, so each one is listed for a person to read."""
-    root = tree.getroot()
-    if root.get("dictionary") != "yes":
-        return []
-    findings: list[Finding] = []
-    for s in root.iter("S"):
-        form = _original_base_form(s)
-        if looks_like_an_affix(form):
-            findings.append(Finding(
-                rule_id="V170",
-                severity=Severity.SOFT,
-                message=f"V170 SOFT: entry {form!r} has the markup of a bound form; an affix gets no entry, a bound root does (POL-065)",
-                path=path,
-                location=f"S[@id={s.get('id')!r}]",
-            ))
-    return findings
-
-
 RULES: list = [
     v010_count_s_without_form,
     v014_count_missing_standard_form,
@@ -638,6 +615,5 @@ RULES: list = [
     # POL-065 roots (2026-12-01)
     v168_root_not_in_form,
     v169_entry_with_several_roots,
-    v170_dictionary_entry_looks_like_an_affix,
 ]
 CROSS_FILE_RULES: list = []
