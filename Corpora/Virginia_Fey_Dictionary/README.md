@@ -2,10 +2,10 @@
 
 Example sentences and phrases from Virginia Fey's (1986) *Amis Dictionary*
 (阿美語字典), with English and Chinese translations. This candidate contains
-2,042 Amis example records with English and Mandarin readings from Virginia
+2,024 Amis example records with English and Mandarin readings from Virginia
 Fey’s dictionary and its maintained digital edition. The current development
-output contains 2,042 S records from 2,012 source examples, in
-`XML/Amis/Amis.xml`, and 4,696 headword entries, in `XML/Amis/Amis_headwords.xml`. It preserves source spelling and multiple meanings; no
+output contains 2,024 S records, in
+`XML/Amis/Amis.xml`, and 4,707 headword entries, in `XML/Amis/Amis_headwords.xml`. It preserves source spelling and multiple meanings; no
 audio or W/M analysis is supplied. This candidate remains under review. The
 statistics below describe the checked-in candidate XML. On the old
 documentation site this corpus was called Virginia Fey's Amis Dictionary. Two
@@ -20,7 +20,7 @@ per option (S6717 and S6717-opt).
 The language is Amis (`ami`), dialect Xiuguluan. The corpus has two files, the
 example sentences in `XML/Amis/Amis.xml` and the headword entries in
 `XML/Amis/Amis_headwords.xml`; both `TEXT` elements carry `xml:lang="ami"` and
-`dialect="Xiuguluan"`. The source is routed to Xiuguluan: the dictionary's
+`dialect="Xiuguluan"`, and the headword file carries `dictionary="yes"`. The source is routed to Xiuguluan: the dictionary's
 introduction (printed page 13) identifies the main text as Central Amis; the
 FormosanBank registry calls this dialect Xiuguluan.
 
@@ -94,6 +94,15 @@ Commercial AI use requires prior written permission.
 - Original source does not distinguish polysemy from homophony. Thus in the wordlist, any homophones are listed
   under a single headword, with the different homophones' meanings given as different senses.
 
+- The source does not name the root of any entry, so no entry carries root attributes. Its see-also column mixes
+  related words, roots and derived words; it is kept as a note on the `FORM` (`See also: …`).
+
+- 20 entries have no translation: 12 whose translations in the source are placeholders (`(No English)`,
+  `[無中文解釋]`, `N/A`), 5 whose only content is a reference to another word, and 3 whose only content says
+  which word they are the stem of (`stem of maledo`). A reference to another Amis word or to an appendix of the
+  printed book, and a statement of a word's stem or source word, are in the `FORM`'s notes, not in the
+  translation. An entry whose only content is a reference to the appendix is not published.
+
 - The digital source was checked against raw text, corrected Word files and
   conversion history. This is not a complete review of the printed dictionary.
 
@@ -144,16 +153,14 @@ An embedded `Corpora/Virginia_Fey_Dictionary` checkout is detected automatically
 `FORMOSANBANK_ROOT` selects another tools checkout and `PYTHON` selects its
 interpreter. The build uses committed inputs and performs no source download.
 
-The build starts from the preserved hand-corrected baseline and pinned digital
-source, applies source-located repairs, and runs the current shared tools. It
-accounts for 2,012 complete source rows while retaining 2,039 of the 2,040
-published sentence IDs and adding three (S1900, S5142, S6717-opt). S6908
-`ceco.`, the third option of a slash cell, is removed because it is not clear
-how it should be read. Spelling and sound use the shared Amis tables
+The build starts from the hand-corrected baseline and the digital source sheet,
+both committed under `CodeAndDocs`, applies the repairs recorded against the
+source, and runs the current shared tools. A slash cell whose options cannot be
+read with confidence is not published. Spelling and sound use the shared Amis tables
 (Xiuguluan).
 
 The entry point restores the snapshot, checks historical duplicate IDs,
-reconciles source fields, runs shared cleaning, then standardizes and generates
+reconciles source fields, writes the headword entries and puts them in the dictionary format, runs shared cleaning, then standardizes and generates
 PHON with the shared tables (`Orthographies/ConversionTables/Amis_Church_113.tsv`,
 Xiuguluan column, and the Ortho113 profile) before shared deduplication.
 Validation runs separately. The source audit checks the recorded inventory and
@@ -235,24 +242,44 @@ order and stops at the first failure (`set -euo pipefail`).
    and 8 prefix entries (`ala-`, `haki-`, …) are left out. The see-also column (參見) goes to the `FORM`'s notes
    (`See also: miki'a'am`). A Chinese translation the sheet marks `(FIXME)` is not published (only its marked
    part, where the cell has others), and the English translation of that sense says so in its notes.
-6. **`QC/cleaning/clean_xml.py --corpora_path XML`** (shared cleaning:
+6. **[dictionary_format.py](CodeAndDocs/dictionary_format.py)** marks the headword file as a dictionary
+   (`dictionary="yes"` on `TEXT`) and applies the record decisions in
+   [dictionary_format.tsv](CodeAndDocs/dictionary_format.tsv). Each row names an `S` id and the text it expects;
+   the build stops if a record no longer matches. The source names no roots, so no entry gets root attributes.
+
+   | Action | Rows | What it does |
+   | --- | --- | --- |
+   | `move_to_sentences` | 1 | a headword that is a whole sentence moves to the sentence file, keeping its id |
+   | `sentence_to_entry` | 17 | a one-word record with a definition, listed in the source as an example, becomes an entry, keeping its id |
+   | `remove_sentence` | 3 | a sentence record that repeats an entry is removed |
+   | `remove_affix` | 4 | an entry the source calls a prefix or suffix is removed (affixes get no entry) |
+   | `remove_translation` | 26 | a placeholder (`[No English]`, `[無中文解釋]`, `N/A`) is removed |
+   | `move_to_note` | 125 | a reference to another Amis word or to the book's appendix, or a statement of the word's stem or source word, leaves the translation and goes to the `FORM`'s notes |
+   | `reword_translation` | 2 | a translation is reworded: an appendix reference at the end of a definition is dropped, and a misspelled English word (`kness`) is corrected |
+   | `remove_entry` | 1 | an entry left with no translation and only an appendix reference is removed |
+   | `retag_translation`, `add_translation`, `example_to_sentence` | 3 | three sheet rows typed into the wrong column are put right: an English text in the Chinese column is tagged English, a Chinese word inside the English cell becomes the Chinese translation, and an example typed into the definition columns becomes a sentence record |
+   | `repair_see_also` | 15 | a see-also value that lost its first letters in the sheet is restored from the upstream text |
+
+   After a row removes a translation, the first remaining translation of each language is the main one and the
+   others are `ver="alt"`. An entry written with a hyphen at either edge stops the build unless a row covers it.
+7. **`QC/cleaning/clean_xml.py --corpora_path XML`** (shared cleaning:
    punctuation, whitespace, quote and character normalization). No
    `--warnings_dir` is passed, so the per-run `cleaner_warnings.csv` is written
    into `XML/` when there are warnings and removed when there are none; actual
    quote rewrites are appended to `CodeAndDocs/quote_corrections.csv`.
-7. **`QC/utilities/standardize.py --corpora_path XML --tsv_path Orthographies/ConversionTables/Amis_Church_113.tsv --target_column Xiuguluan`**
+8. **`QC/utilities/standardize.py --corpora_path XML --tsv_path Orthographies/ConversionTables/Amis_Church_113.tsv --target_column Xiuguluan`**
    writes the standard `FORM` from the original `FORM` using the Xiuguluan
    column of the shared Amis table, deriving capital-letter rules from the
    table's source profile. Warnings go to `XML/standardize_warnings.csv`.
-8. **`QC/utilities/add_phonology.py --corpora_path XML --orthography Ortho113`**
+9. **`QC/utilities/add_phonology.py --corpora_path XML --orthography Ortho113`**
    writes `PHON` for the original and the standard tier from the shared
    Ortho113 tables (the IPA column is chosen from the dialect).
-9. **`QC/cleaning/remove_duplicate_sentences.py by_path --path XML --apply`**
+10. **`QC/cleaning/remove_duplicate_sentences.py by_path --path XML --apply`**
    (defaults: within the file, standard tier). Two `S` count as duplicates only
    if their standard `FORM` and their full set of translations both match; the
    first by `S` id is kept, and any translation of a removed `S` the survivor
    lacks is added to it as `ver="alt"`.
-10. **Provenance.** If the tools checkout is a Git repository, its `HEAD` commit
+11. **Provenance.** If the tools checkout is a Git repository, its `HEAD` commit
    is written to [CodeAndDocs/provenance.json](CodeAndDocs/provenance.json);
    otherwise the existing file must be present and the script says to verify
    the export's tools revision separately.
@@ -261,7 +288,8 @@ The checks are run by hand, not by `generate_xml.sh`:
 [audit_source_alignment.py](CodeAndDocs/audit_source_alignment.py) re-reads the
 same pinned inputs and fails on any finding: `TEXT` language, dialect and the
 two header values; duplicate or missing/extra `S` ids against the expected
-inventory; stray character content; each original `FORM` and its `notes`
+inventory (the source rows, the recorded merges, and the records that
+`dictionary_format.tsv` moves between the two files); stray character content; each original `FORM` and its `notes`
 against the recorded source; any remaining `/` in an original `FORM`; both
 `eng` and `zho` translations present, no repeats, `ver="alt"` on later ones,
 every sheet translation present as a translation or a note, and no English

@@ -1,8 +1,8 @@
 # Glosbe Formosan Corpus
 
 This corpus contains Glosbe dictionary and translation-memory examples for Amis,
-Atayal, Saisiyat and Truku. It has seven XML files, 5,670 S, 7,659 TRANSL,
-11,340 FORM and 11,340 PHON. There is no W/M analysis or Formosan audio.
+Atayal, Saisiyat and Truku. It has seven XML files, 5,663 S, 7,651 TRANSL,
+11,326 FORM and 11,326 PHON. There is no W/M analysis or Formosan audio.
 Glosbe is crowdsourced; preserving a source pair does not establish that its
 translation or language label is correct. Religious/JW material predominates.
 
@@ -48,8 +48,8 @@ remain distinct.
 
 This corpus contains dictionary and translation-memory entries collected from the
 crowdsourced online dictionary Glosbe, for Amis, Atayal, Saisiyat and Truku: seven
-XML files with 5,670 sentences. Amis has one translation-memory file,
-`XML/Amis/Amis.xml` (4,508 sentences): 2,358 with an English translation only,
+XML files with 5,663 sentences. Amis has one translation-memory file,
+`XML/Amis/Amis.xml` (4,507 sentences): 2,357 with an English translation only,
 1,791 with English and Traditional Chinese, and 359 with Chinese only. The other
 files are the Amis, Atayal, Saisiyat and Truku dictionary entries and two small
 Atayal and Saisiyat translation memories, all translated into English. Religious
@@ -78,7 +78,8 @@ remain in the frozen source and are published as `notes=` on the FORM and the
 English TRANSL. `CodeAndDocs/source_notes.csv` moves sixteen matching
 journal-citation suffixes into FORM/TRANSL notes.
 
-There are 1,304 lexical translations in 1,155 S, including 149 alternate readings.
+The four dictionary files hold 1,294 translations in 1,146 entries, including 148
+alternate readings; each carries `dictionary="yes"` on its `TEXT`.
 Twelve candidates are excluded: one numeric-only entry, nine explicit invalid
 entry/cross-reference notes, and two source-language spelling references without
 an English definition. The source definitions `see (the road)` and `usb` are kept.
@@ -155,7 +156,7 @@ leaves the last reviewed provenance unchanged and prints a notice.
 The entry point starts from committed source records, applies recorded edits,
 cleans, removes within-file duplicates, moves editorial material to notes, replays
 reviewed source aliases, restores main's typography, joins the Amis files,
-standardizes with the tables above, and generates both PHON tiers. It uses no network, private sibling or
+puts the entry files into the dictionary format, standardizes with the tables above, and generates both PHON tiers. It uses no network, private sibling or
 historical tools checkout. Run validation separately using the current QC tools.
 Run `python -m pytest tests` from `CodeAndDocs/` with the same
 `FORMOSANBANK_ROOT`; root-level tests exercise the historical acquisition code.
@@ -399,14 +400,36 @@ alias replay, duplicate removal and the join); it is empty now.
 The two new lexical S use immutable Glosbe translation IDs. Text corrections do
 not renumber records or generate new identities from their spelling.
 
-#### 9. Standardize
+#### 9. Put the entry files into the dictionary format
+
+`dictionary_format.py` sets `dictionary="yes"` on the `TEXT` of the four
+`*_lexical.xml` files and applies the record decisions listed in
+[`CodeAndDocs/dictionary_format.csv`](CodeAndDocs/dictionary_format.csv). Each row
+names an S id, the original FORM and the translation it expects, and the build
+stops if the record no longer matches. The actions are:
+
+| Action | What it does |
+| --- | --- |
+| `withdraw` | removes an entry whose translation is not a translation, or that a Glosbe contributor marked as an incorrect entry |
+| `remove_affix` | removes an entry that is an affix (affixes get no entry) |
+| `bound` | tags an entry that is a bound form with `bound="yes"` on its `S` |
+| `drop_translation` | removes one translation; the next one becomes the main translation |
+| `move_to_sentences` | moves an entry that is a whole question to the language's translation-memory file, keeping its id |
+| `fold_into_entry` | removes a one-word record from a translation-memory file and adds its translation to the matching entry as an alternate |
+
+An entry whose form begins or ends with a hyphen must have a `remove_affix` or
+`bound` row, or the build stops. Glosbe does not name the root of any entry, so
+no entry carries root attributes. The step runs before standardization, so moved
+records get their standard FORM and PHON tiers in the steps below.
+
+#### 10. Standardize
 
 `QC/utilities/standardize.py` runs once per language folder with the conversion
 table and column in the "Standardization and phonology" table above
 (`--tsv_path Orthographies/ConversionTables/<table> --target_column <column>
 --corpora_path XML/<Language>`), writing the standard FORM tier.
 
-#### 10. Generate both PHON tiers
+#### 11. Generate both PHON tiers
 
 `QC/utilities/add_phonology.py` runs once per language folder: Amis
 `--orthography Ortho94 --target_column Coastal`, Atayal `--orthography Church`,
@@ -414,7 +437,7 @@ Truku and Saisiyat `--orthography Ortho94`. `--orthography` selects the profile
 for original PHON; standard PHON uses Ortho113, and `--target_column` selects its
 column (otherwise it is resolved from the file's `dialect`).
 
-#### 11. Record provenance
+#### 12. Record provenance
 
 `process_source.py --record-provenance <FormosanBank>` writes the checkout's
 `git rev-parse HEAD` (or `FORMOSANBANK_COMMIT` when there is no `.git`) to
