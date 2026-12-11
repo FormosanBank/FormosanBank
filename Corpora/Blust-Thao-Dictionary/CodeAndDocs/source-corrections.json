@@ -1,0 +1,327 @@
+{
+  "_comment": "Corrections to the parsed book (entry-records.json), applied by build_entry_xml.py before anything is built. Every row is content-gated: the build stops if a row no longer matches the parse exactly `expect` times. Each was checked against the page of the PDF.",
+  "headwords": [
+    {
+      "printed_page": 562,
+      "scraped": "Maharan",
+      "leaked": "a buqan",
+      "printed": "Maharan a buqan"
+    },
+    {
+      "printed_page": 577,
+      "scraped": "man'a'oga",
+      "leaked": "wa rumfaz",
+      "printed": "man'a'oga wa rumfaz"
+    },
+    {
+      "printed_page": 589,
+      "scraped": "masizaq",
+      "leaked": "a bukay",
+      "printed": "masizaq a bukay"
+    },
+    {
+      "printed_page": 715,
+      "scraped": "pincacacapuan",
+      "leaked": "a ribush",
+      "printed": "pincacacapuan a ribush"
+    },
+    {
+      "printed_page": 812,
+      "scraped": "qulun",
+      "leaked": "qulun",
+      "printed": "qulun qulun"
+    },
+    {
+      "printed_page": 840,
+      "scraped": "risurisu",
+      "leaked": "sinsin",
+      "printed": "risurisu sinsin"
+    },
+    {
+      "printed_page": 872,
+      "scraped": "siqun",
+      "leaked": "siqun",
+      "printed": "siqun siqun"
+    },
+    {
+      "printed_page": 899,
+      "scraped": "sharun",
+      "leaked": "takic",
+      "printed": "sharun takic"
+    },
+    {
+      "printed_page": 995,
+      "scraped": "tishmamraw",
+      "leaked": "a kuskus",
+      "printed": "tishmamraw a kuskus"
+    },
+    {
+      "printed_page": 1015,
+      "scraped": "tunruquz",
+      "leaked": "a kawi",
+      "printed": "tunruquz a kawi"
+    }
+  ],
+  "definitions": [
+    {
+      "form": "pat",
+      "scraped": "(see shpat)",
+      "definition": "",
+      "form_note": "see shpat",
+      "expect": 1
+    },
+    {
+      "form": "shi–maniun",
+      "scraped": "came to visit you (= /shi–suhúy maniun/)",
+      "definition": "came to visit you",
+      "form_note": "= /shi–suhúy maniun/",
+      "expect": 2
+    },
+    {
+      "form": "rusaw a puqu",
+      "scraped": "[= /qut/] fish bone",
+      "definition": "fish bone",
+      "form_note": "= /qut/",
+      "expect": 1
+    },
+    {
+      "form": "fanuz",
+      "scraped": "wake up (AF; tr. and intr.)",
+      "definition": "wake up (tr. and intr.)",
+      "voice": "AF",
+      "expect": 1
+    },
+    {
+      "form": "lhupish–in",
+      "scraped": "",
+      "definition": "be counted; be learned; be read; be studied",
+      "printed_page": 350,
+      "expect": 1
+    },
+    {
+      "form": "shupilh–in",
+      "scraped": ") be counted; be learned; be read; be studied",
+      "definition": "be counted; be learned; be read; be studied",
+      "printed_page": 350,
+      "expect": 1
+    }
+  ],
+  "english_comment": "Whole-word replacements in the English (definitions, example translations, notes). kind 'scrape': the book prints a hyphen at a line end and the parse dropped it with the line break. kind 'book': a misspelling the book itself prints.",
+  "english": [
+    {
+      "printed": "blackfaced",
+      "corrected": "black-faced",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "brownishgreen",
+      "corrected": "brownish-green",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "buttonup",
+      "corrected": "button-up",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "dustpanshaped",
+      "corrected": "dustpan-shaped",
+      "kind": "scrape",
+      "expect": 2
+    },
+    {
+      "printed": "eelshaped",
+      "corrected": "eel-shaped",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "fivelobed",
+      "corrected": "five-lobed",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "fivepetaled",
+      "corrected": "five-petaled",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "inwardfolded",
+      "corrected": "inward-folded",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "longnecked",
+      "corrected": "long-necked",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "onearmed",
+      "corrected": "one-armed",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "oneby",
+      "corrected": "one-by",
+      "kind": "scrape",
+      "expect": 2
+    },
+    {
+      "printed": "quasihistorical",
+      "corrected": "quasi-historical",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "robinsize",
+      "corrected": "robin-size",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "roundbottomed",
+      "corrected": "round-bottomed",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "russetcolored",
+      "corrected": "russet-colored",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "socalled",
+      "corrected": "so-called",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "strongsmelling",
+      "corrected": "strong-smelling",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "termiteresistant",
+      "corrected": "termite-resistant",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "threedimensional",
+      "corrected": "three-dimensional",
+      "kind": "scrape",
+      "expect": 2
+    },
+    {
+      "printed": "tightlywoven",
+      "corrected": "tightly-woven",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "tugof",
+      "corrected": "tug-of",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "turtledesign",
+      "corrected": "turtle-design",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "whitebacked",
+      "corrected": "white-backed",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "yellowbrown",
+      "corrected": "yellow-brown",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "yellowishblack",
+      "corrected": "yellowish-black",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "horsehoof",
+      "corrected": "horse-hoof",
+      "kind": "scrape",
+      "expect": 1
+    },
+    {
+      "printed": "annow",
+      "corrected": "annoy",
+      "kind": "book",
+      "expect": 2
+    },
+    {
+      "printed": "redolant",
+      "corrected": "redolent",
+      "kind": "book",
+      "expect": 1
+    },
+    {
+      "printed": "distraut",
+      "corrected": "distraught",
+      "kind": "book",
+      "expect": 2
+    },
+    {
+      "printed": "idiosyncracy",
+      "corrected": "idiosyncrasy",
+      "kind": "book",
+      "expect": 1
+    },
+    {
+      "printed": "irridescent",
+      "corrected": "iridescent",
+      "kind": "book",
+      "expect": 2
+    },
+    {
+      "printed": "attentioan",
+      "corrected": "attention",
+      "kind": "book",
+      "expect": 1
+    },
+    {
+      "printed": "Gun- ther",
+      "corrected": "Günther",
+      "kind": "scrape",
+      "expect": 1
+    }
+  ],
+  "own_entries": [
+    {
+      "_comment": "Printed as sub-sense 1a of the herb `kandash`; a personal name, and every other name in the book is a headword of its own (maintainer, 2026-12-10: \"Kansuaz is its own root, as every other name is\").",
+      "printed_page": 448,
+      "entry": "kandash",
+      "form": "Kansuaz"
+    }
+  ],
+  "names_with_two_uses": [
+    {
+      "_comment": "Two numbered entries with the same name. Both have the translation `Pita`, so one record is published; its notes give both uses (maintainer, 2026-12-10: \"Leave it: one Pita\", \"Notes should mention both name uses.\").",
+      "printed_page": 725,
+      "headword": "Pita",
+      "kept_homograph": 2,
+      "other_homograph": 3
+    }
+  ]
+}

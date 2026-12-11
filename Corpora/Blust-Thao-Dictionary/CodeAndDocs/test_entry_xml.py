@@ -8,12 +8,14 @@ that nothing the schema forbids reached the file.
 
 import collections
 import re
+import sys
 import unittest
 from pathlib import Path
 
 from lxml import etree
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))  # the builders, so this file also runs on its own
 XML_DIR = Path(__file__).resolve().parents[1] / "XML" / "Thao"
 XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
@@ -59,8 +61,10 @@ class TestEntryXML(unittest.TestCase):
 
     # -- the file is legal at all ---------------------------------------
     def test_both_families_are_present(self):
-        self.assertEqual(len(self.entries), 8)
-        self.assertEqual(len(self.examples), 8)
+        # One file each (maintainer, 2026-12-01: "Nobody is ever going to work
+        # with just a subset, so there's no value in breaking them up").
+        self.assertEqual(list(self.entries), ["blust_2003_thao_entries_0280_1068.xml"])
+        self.assertEqual(list(self.examples), ["blust_2003_thao_examples_0280_1068.xml"])
 
     def test_no_control_characters(self):
         for name, root in self.trees.items():
@@ -112,8 +116,9 @@ class TestEntryXML(unittest.TestCase):
         duplicated = [i for i, n in seen.items() if n > 1]
         self.assertEqual(duplicated, [], duplicated[:5])
         # -qNN is a Thao question quoted inside an "answer to ..."
-        # parenthetical, lifted out as a sentence of its own.
-        pattern = re.compile(r"^blust-(entry|ex)-p\d{4}-[se]\d{3}(-q\d{2})?$")
+        # parenthetical, lifted out as a sentence of its own. -rNNN is the
+        # record made for a root that has no entry of its own (POL-065).
+        pattern = re.compile(r"^blust-(entry-p\d{4}-[sr]|ex-p\d{4}-e)\d{3}(-q\d{2})?$")
         bad = [i for i in seen if not pattern.match(i)]
         self.assertEqual(bad, [], bad[:5])
 
@@ -273,7 +278,7 @@ class TestEntryXML(unittest.TestCase):
         # more on the maintainer's verdicts in same-form-rulings.json, which
         # folded p.345 `pashi-caycuy`, p.793 `pish-qilha-z` and p.1057
         # `pashi-yakin` into the entries they illustrate.
-        self.assertEqual(len(singles), 8, singles[:8])
+        self.assertEqual(len(singles), 8, singles[:9])
 
     def test_every_example_has_a_translation(self):
         # p0835-e006 - `ani yaku ma-min-riqaz atu`, the first defect the
@@ -443,3 +448,348 @@ class TestCuratedReadings(unittest.TestCase):
                 f"the rules no longer reproduce the retired ruling on {key!r}")
             checked += 1
         self.assertGreater(checked, 0)
+
+
+class TestDictionaryFormat(unittest.TestCase):
+    """POL-065 / POL-066: the word list, its roots, the phrases, and voice."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.trees = load()
+        cls.entries = {n: r for n, r in cls.trees.items() if "_entries_" in n}
+        cls.entry_s = [s for r in cls.entries.values() for s in r.findall("S")]
+        cls.by_id = {
+            s.get("id"): s for r in cls.trees.values() for s in r.findall("S")
+        }
+
+    @staticmethod
+    def base(sentence, kind):
+        return next(
+            f for f in sentence.findall("FORM")
+            if f.get("kindOf") == kind and f.get("ver") is None
+        )
+
+    def test_only_the_entries_files_are_dictionary_files(self):
+        for name, root in self.trees.items():
+            with self.subTest(file=name):
+                self.assertEqual(
+                    root.get("dictionary"), "yes" if "_entries_" in name else None
+                )
+
+    def test_every_entry_names_its_root_in_both_spellings(self):
+        missing = [
+            s.get("id") for s in self.entry_s
+            if not s.get("original_root") or not s.get("standard_root")
+        ]
+        self.assertEqual(missing, [])
+
+    def test_no_root_attribute_outside_the_entries_files(self):
+        stray = [
+            s.get("id")
+            for name, root in self.trees.items() if "_entries_" not in name
+            for s in root.findall("S")
+            if s.get("original_root") is not None or s.get("standard_root") is not None
+        ]
+        self.assertEqual(stray, [])
+
+    def test_set_phrases_are_entries_of_the_word_list(self):
+        """An entry of more than one word is in the word list with its root
+        (maintainer, 2026-12-10: "set phrases are allowed as headwords in
+        dictionaries"); there is no separate phrases file."""
+        self.assertNotIn("blust_2003_thao_entry_phrases.xml", self.trees)
+        phrases = [s for s in self.entry_s if len(self.base(s, "original").text.split()) > 1]
+        self.assertGreater(len(phrases), 300)
+        for s in phrases:
+            self.assertTrue(s.get("original_root") and s.get("root_id"), s.get("id"))
+            self.assertIsNone(self.base(s, "original").get("voice"), s.get("id"))
+            self.assertNotRegex(s.get("source"), r"; root ")
+
+    def test_the_headwords_of_several_words_are_whole(self):
+        """Ten headwords the book prints as several words (source-corrections.json)."""
+        forms = {self.base(s, "original").text: s for s in self.entry_s}
+        for form, opens in {
+            "masizaq a bukay": "sunflower", "qulun qulun": "kind of red tree frog",
+            "sharun takic": "the Formosan leopard cat", "tunruquz a kawi": "generic for woodpeckers",
+            "tishmamraw a kuskus": "horse-hoof clover", "risurisu sinsin": "the sound made",
+        }.items():
+            with self.subTest(form=form):
+                self.assertTrue(forms[form].find("TRANSL").text.startswith(opens))
+                self.assertEqual(forms[form].get("root_id"), forms[form].get("id"))
+        self.assertNotIn("masizaq", forms)
+
+    def test_the_dont_senses_are_published_and_no_published_id_moved(self):
+        """Senses glossed "(don't) ..." are entries (maintainer, 2026-12-10)."""
+        dont = [s for s in self.entry_s if any((x.text or "").startswith("(don't)") for x in s.findall("TRANSL"))]
+        self.assertEqual(len(dont), 399)
+        # ag-ka-kakalay -> kakalay:2 (p. 283), "(don't) shiver"
+        self.assertIn("ag-ka-kakalay", {self.base(s, "original").text for s in dont})
+        # ids that were published before the senses were restored
+        for i, form in {"blust-entry-p0282-s009": "p-acay-in", "blust-entry-p0280-s003": "Abish"}.items():
+            self.assertEqual(self.base(self.by_id[i], "original").text, form)
+
+    def test_references_are_in_the_notes_not_the_translation(self):
+        forms = {self.base(s, "original").text: s for s in self.entry_s}
+        self.assertIsNone(forms["pat"].find("TRANSL"))
+        self.assertIn("see shpat", self.base(forms["pat"], "original").get("notes"))
+        self.assertEqual(forms["shi-maniun"].find("TRANSL").text, "came to visit you")
+        self.assertEqual(forms["rusaw a puqu"].find("TRANSL").text, "fish bone")
+        self.assertIn("= /qut/", self.base(forms["rusaw a puqu"], "original").get("notes"))
+
+    def test_a_name_printed_as_a_subsense_is_its_own_root(self):
+        s = self.by_id["blust-entry-p0448-s002"]
+        self.assertEqual(self.base(s, "original").text, "Kansuaz")
+        self.assertEqual(s.get("original_root"), "Kansuaz")
+        self.assertEqual(s.get("root_id"), s.get("id"))
+        self.assertEqual(s.find("TRANSL").text, "Kansuaz")
+        self.assertEqual(s.find("TRANSL").get("notes"), "male name (brother of Kilash)")
+
+    def test_one_record_for_the_two_entries_pita_gives_both_uses(self):
+        pitas = [s for s in self.entry_s if self.base(s, "original").text == "Pita"]
+        self.assertEqual([s.get("id") for s in pitas], ["blust-entry-p0725-s016"])
+        self.assertEqual(
+            pitas[0].find("TRANSL").get("notes"),
+            "male name (son of Qaitan); a dog name (for male or female dogs)",
+        )
+
+    def test_the_stray_bracket_is_out_of_a_definition(self):
+        self.assertEqual(
+            self.by_id["blust-entry-p0350-s008"].find("TRANSL").text,
+            "be counted; be learned; be read; be studied",
+        )
+
+    def test_english_corrections(self):
+        text = " ".join(
+            (x.text or "") for r in self.trees.values() for x in r.iter("TRANSL")
+        )
+        for wrong in ("longnecked", "socalled", "tugof", "oneby", "annow", "attentioan", "\x7f"):
+            self.assertNotIn(wrong, text)
+        for right in ("long-necked", "tug-of-war", "one-by-one", "(Günther)", "woodboring"):
+            self.assertIn(right, text)
+
+    def test_no_voice_on_the_examples(self):
+        for name, root in self.trees.items():
+            if "_entries_" not in name:
+                self.assertEqual([f for f in root.iter("FORM") if f.get("voice")], [], name)
+
+    def test_a_root_is_spelt_as_its_own_record_is(self):
+        """Where the root is itself a published entry, original_root is that
+        entry's original FORM and standard_root its standard FORM."""
+        standard_of = collections.defaultdict(set)
+        for s in self.entry_s:
+            standard_of[self.base(s, "original").text].add(self.base(s, "standard").text)
+        wrong = [
+            (s.get("id"), s.get("original_root"), s.get("standard_root"))
+            for s in self.entry_s
+            if s.get("original_root") in standard_of
+            and s.get("standard_root") not in standard_of[s.get("original_root")]
+        ]
+        self.assertEqual(wrong, [])
+        self.assertGreater(
+            sum(1 for s in self.entry_s if s.get("original_root") in standard_of), 4000
+        )
+
+    def test_no_notation_in_a_root(self):
+        odd = sorted({
+            s.get("original_root") for s in self.entry_s
+            if re.search(r"[^\w'\- ,]|\d", s.get("original_root"))
+        })
+        # A space is a root that is a set phrase (`masizaq a bukay`); a comma
+        # separates two roots (`kan,qca`). No bracket, slash or digit.
+        self.assertEqual(odd, [])
+
+    def test_known_roots(self):
+        """Read off the printed pages: index entry -> the root it points to."""
+        want = {
+            # ag-ka-kakalay -> kakalay:2 (p. 283)
+            "ag-ka-kakalay": "kakalay",
+            # a-iup -> iup:2 (p. 287)
+            "a-iup": "iup",
+            # an-m-aca-acay, sense 2 of the bound root |acay| (p. 280)
+            "an-m-aca-acay": "acay",
+            # ak-saqazi-n -> saqazi:2 (p. 287)
+            "ak-saqazi-n": "saqazi",
+            # maqnap -> paqnap:2 (p. 585)
+            "maqnap": "paqnap",
+            # a word that heads its own entry is its own root
+            "Abish": "Abish",
+            "lahu-lahu": "lahu-lahu",
+        }
+        found = collections.defaultdict(set)
+        for s in self.entry_s:
+            found[self.base(s, "original").text].add(s.get("original_root"))
+        for form, root in want.items():
+            with self.subTest(form=form):
+                self.assertEqual(found.get(form, set()), {root} if root else set())
+
+    def test_every_entry_has_a_root_id_that_is_its_roots_own_record(self):
+        """POL-065: root_id is the id of an S in the word list whose FORM is
+        the root, and that record is its own root."""
+        entries = {s.get("id"): s for s in self.entry_s}
+        for s in self.entry_s:
+            with self.subTest(sentence=s.get("id")):
+                ids = s.get("root_id").split(",")
+                self.assertEqual(len(ids), len(s.get("original_root").split(",")))
+                for i, original, standard in zip(
+                        ids, s.get("original_root").split(","), s.get("standard_root").split(",")):
+                    target = entries.get(i)
+                    self.assertIsNotNone(target, i)
+                    self.assertEqual(self.base(target, "original").text, original)
+                    self.assertEqual(self.base(target, "standard").text, standard)
+                    self.assertEqual(target.get("root_id"), target.get("id"))
+
+    def test_the_one_entry_with_two_roots(self):
+        """`kan qca-k` is listed under kan 2 and under qca 2 (POL-065: comma lists)."""
+        several = [s for s in self.entry_s if "," in s.get("original_root")]
+        self.assertEqual([self.base(s, "original").text for s in several], ["kan qca-k"])
+        self.assertEqual(several[0].get("original_root"), "kan,qca")
+
+    def test_no_entry_has_a_homograph_as_its_root(self):
+        """V171: an entry spelt like its root is its own root, never filed under
+        another record with the same spelling ('ina' mother; 'ina' + name, aunt)."""
+        entries = {s.get("id"): s for s in self.entry_s}
+        for s in self.entry_s:
+            if "," in s.get("root_id"):
+                continue
+            target = entries[s.get("root_id")]
+            if target is not s:
+                with self.subTest(sentence=s.get("id")):
+                    self.assertNotEqual(
+                        self.base(target, "original").text, self.base(s, "original").text)
+        ina = [s for s in self.entry_s if self.base(s, "original").text == "ina"]
+        self.assertEqual(len(ina), 2)
+        for s in ina:
+            self.assertEqual(s.get("root_id"), s.get("id"))
+
+    def test_only_a_made_root_record_lacks_a_translation(self):
+        """A root with no entry of its own gets an S with a FORM and no TRANSL
+        (id ...-rNNN). The only other entries without a translation are the
+        seven headwords printed without a definition (magkaci, pakinwail,
+        pintamar, qinqin, sahay, shpiz, shushqut) and pat, whose whole
+        definition is a reference to shpat and sits in the FORM's notes."""
+        without = {s.get("id") for s in self.entry_s if s.find("TRANSL") is None}
+        made = {s.get("id") for s in self.entry_s if re.search(r"-r\d{3}$", s.get("id"))}
+        self.assertEqual(
+            {self.base(self.by_id[i], "original").text for i in without - made},
+            {"magkaci", "pakinwail", "pintamar", "pat", "qinqin", "saháy",
+             "shpiz", "shushqut"},
+        )
+        self.assertEqual(made - without, set())
+        for s in self.entry_s:
+            if s.get("id") in made:
+                self.assertEqual(s.get("root_id"), s.get("id"))
+                self.assertEqual(self.base(s, "original").text, s.get("original_root"))
+
+    def test_numbered_homograph_roots_have_separate_records(self):
+        """ara 1 and ara 2 are one spelling and two roots: forms filed under
+        them carry different root_ids. utu 1 and utu 2 are both bound roots
+        with no definition, and still get a record each."""
+        ids = collections.defaultdict(set)
+        for s in self.entry_s:
+            ids[s.get("original_root")].add(s.get("root_id"))
+        self.assertGreaterEqual(len(ids["ara"]), 2)
+        self.assertEqual(len(ids["utu"]), 2)
+        self.assertEqual(len(ids["acay"]), 1)
+
+    def test_voice_is_on_one_word_and_pairs_across_tiers(self):
+        """POL-066 / V166: the word's own FORM; AF/PF/LF beside AV/PV/LV."""
+        pair = {"AF": "AV", "PF": "PV", "LF": "LV"}
+        seen = collections.Counter()
+        for root in self.trees.values():
+            for form in root.iter("FORM"):
+                voice = form.get("voice")
+                if voice is None or form.get("kindOf") != "original":
+                    continue
+                parent = form.getparent()
+                self.assertEqual(parent.tag, "W", parent.get("id"))
+                self.assertIn(voice, pair, parent.get("id"))
+                standard = next(
+                    f for f in parent.findall("FORM")
+                    if f.get("kindOf") == "standard" and f.get("ver") is None
+                )
+                self.assertEqual(standard.get("voice"), pair[voice], parent.get("id"))
+                seen[voice] += 1
+        self.assertEqual(set(seen), set(pair))
+
+    def test_an_entry_voice_is_the_focus_of_its_label(self):
+        from build_entry_xml import label_voice
+        for s in self.entry_s:
+            word = s.find("W")
+            voice = self.base(word, "original").get("voice") if word is not None else None
+            label = re.search(
+                r"Grammatical label: (\[.*?\])", self.base(s, "original").get("notes") or ""
+            )
+            if len(self.base(s, "original").text.split()) > 1:
+                continue                      # a label on a phrase is not one word's voice
+            if self.base(s, "original").text == "fanuz":
+                self.assertEqual(voice, "AF")  # named inside the definition (source-corrections.json)
+                continue
+            with self.subTest(sentence=s.get("id")):
+                self.assertEqual(voice, label_voice(label.group(1)) if label else None)
+
+    def test_no_entry_is_an_affix(self):
+        """POL-065: "Affixes do not get entries." Blust's dictionary lists
+        none; this keeps it so."""
+        affixes = [
+            s.get("id") for s in self.entry_s
+            if re.search(r"^-|-$|^<.*>$", self.base(s, "original").text)
+        ]
+        self.assertEqual(affixes, [])
+
+    def test_label_voice(self):
+        from build_entry_xml import label_voice
+        cases = {
+            "[AF]": "AF", "[PF1s/c]": "PF", "[C/PF]": "PF", "[LF1s]": "LF",
+            "[AFcAF]": "AF", "[IT]": None, "[F]": None, "[AF; F]": None,
+            "[AFc; PFc]": None, "[AF/LF]": None, "[AF?]": None, "[LF2c]": None,
+            None: None,
+        }
+        for label, voice in cases.items():
+            with self.subTest(label=label):
+                self.assertEqual(label_voice(label), voice)
+
+    def test_a_definition_keeps_its_parentheses(self):
+        """POL-024, dictionaries: aliwa-k (p. 288) prints its usage in brackets."""
+        aliwak = [s for s in self.entry_s if self.base(s, "original").text == "aliwa-k"]
+        self.assertEqual(len(aliwak), 1)
+        self.assertIn("(said in begging for something)", aliwak[0].find("TRANSL").text)
+
+
+class TestRootIndex(unittest.TestCase):
+    """The root of a sense, straight from the parse (no XML needed)."""
+
+    @classmethod
+    def setUpClass(cls):
+        import json
+        from build_entry_xml import DATA_PATH, RootIndex
+        cls.entries = json.loads(DATA_PATH.read_text(encoding="utf-8"))["entries"]
+        cls.index = RootIndex(cls.entries)
+        cls.roots = {}
+        for entry in cls.entries:
+            for sense in entry["senses"]:
+                key = (entry["headword"], entry["printed_page"],
+                       sense.get("form") or entry["headword"])
+                cls.roots.setdefault(key, cls.index.root_of(entry, sense))
+
+    def test_an_index_entry_takes_the_root_its_cross_reference_names(self):
+        self.assertEqual(self.roots[("ag–ka–kakalay", 283, "ag–ka–kakalay")], ("kakalay", None))
+
+    def test_a_homograph_number_in_a_cross_reference_is_read(self):
+        # `ara1:2` and `utu 1:2`: the subscript is set tight or with a space
+        self.assertEqual(self.roots[("ara–i", 304, "ara–i")], ("ara", 1))
+        self.assertEqual(self.roots[("a–utu–n", 308, "a–utu–n")], ("utu", 1))
+
+    def test_a_sense_of_a_root_entry_is_filed_under_its_headword(self):
+        self.assertEqual(self.roots[("acay", 280, "k–acay")], ("acay", None))
+
+    def test_the_cross_references_that_need_a_reader_are_the_known_eight(self):
+        self.assertEqual(
+            sorted((p["printed_page"], p["cross_reference"]) for p in self.index.problems),
+            [(479, "kalhus:5"), (553, "lhbakbak:3"), (555, "cupish:5"), (567, "ĩhĩh:3"),
+             (585, "paqnap:2"), (589, "rima:7"), (703, "dutkhun:4"), (743, "aruzay:3")],
+        )
+
+    def test_root_text(self):
+        from build_entry_xml import root_text
+        self.assertEqual(root_text("bizu(h)"), "bizu")
+        self.assertEqual(root_text("lahu–lahu"), "lahu-lahu")
+        self.assertEqual(root_text("ra'in"), "ra'in")

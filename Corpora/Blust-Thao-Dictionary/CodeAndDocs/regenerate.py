@@ -209,6 +209,14 @@ def canonical_build(
         ]
     )
     shared_pipeline(formosanbank, python, temporary, xml_root)
+    # The records made for roots that have no entry of their own (POL-065)
+    # have been cleaned, standardized and given PHON with everything else.
+    # They sit out the duplicate steps: two numbered homograph roots with no
+    # definition are one FORM with one (absent) translation, and the remover
+    # would keep a single record for both. assign_root_ids.py puts them into
+    # the entries file afterwards.
+    held_aside = temporary / "blust_2003_thao_root_records.xml"
+    (output_dir / held_aside.name).replace(held_aside)
     # 6. dedup (POL-022: a reference resource runs one).
     #
     # Blust lists every derived form twice - once as a numbered sub-entry under
@@ -234,8 +242,12 @@ def canonical_build(
     # a review page; same-form-rulings.json records the verdicts.
     run([str(python), str(ROOT / "CodeAndDocs" / "apply_same_form_rulings.py"),
          "--path", str(output_dir)])
+    # 6d. With the surviving S ids final, every entry gets root_id, the id of
+    # its root's own record, and the held-aside root records join the entries.
+    run([str(python), str(ROOT / "CodeAndDocs" / "assign_root_ids.py"),
+         "--path", str(output_dir), "--root-records", str(held_aside)])
     # 7. Standard gloss tier (POL-036, additive) for Blust's labels on the
-    # illustrated words. Only the examples files: the five texts keep exactly
+    # illustrated words. Only the examples file: the five texts keep exactly
     # the interlinear glosses Blust printed (maintainer, 2026-11-26: "the texts
     # come with their own glossing. Don't regloss them.").
     for examples in sorted(output_dir.glob("blust_2003_thao_examples_*.xml")):
@@ -247,6 +259,20 @@ def canonical_build(
              "--rules", str(formosanbank / "Glossing" / "ConversionTables"
                             / "Blust-Thao-Dictionary.rules.tsv"),
              "--write"])
+    # 7b. POL-066: the dictionary entries carry Blust's focus code as
+    # voice="AF|PF|LF" on the word's original FORM (build_entry_xml.py). The
+    # same conversion table gives the standard FORM its AV/PV/LV. Voice only:
+    # an entry has no word gloss to standardize. (The examples file gets the
+    # attribute from the full run above.)
+    for entries in sorted(output_dir.glob("blust_2003_thao_entries_*.xml")):
+        run([str(python),
+             str(formosanbank / "QC" / "glossing" / "apply_gloss_standard.py"),
+             "--path", str(entries),
+             "--table", str(formosanbank / "Glossing" / "ConversionTables"
+                            / "Blust-Thao-Dictionary.tsv"),
+             "--rules", str(formosanbank / "Glossing" / "ConversionTables"
+                            / "Blust-Thao-Dictionary.rules.tsv"),
+             "--voice-attribute-only", "--write"])
     # 8. After standardization, the one exception to "the texts keep exactly
     # the glosses Blust printed": three standard-tier glosses in text 2
     # (maintainer, 2026-11-29: "The two cases when izahay is glossed as

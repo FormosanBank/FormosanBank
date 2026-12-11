@@ -9,7 +9,7 @@ sentences, and the five interlinear texts printed in the book.
 - **Primary language:** Thao, ISO 639-3 `ssf`
 - **Dialect:** Thao
 
-All 21 XML files under `XML/Thao/` declare the same values on `<TEXT>`:
+All 22 XML files under `XML/Thao/` declare the same values on `<TEXT>`:
 `xml:lang="ssf"`, `dialect="Thao"` and `glottocode="thao1240"`.
 
 ## Source
@@ -23,7 +23,7 @@ All 21 XML files under `XML/Thao/` declare the same values on `<TEXT>`:
 
 Robert Blust's *Thao Dictionary* (2003) is the standard reference work for Thao, a Formosan language of central Taiwan spoken around Sun-Moon Lake. Published by the Institute of Linguistics (Preparatory Office), Academia Sinica, it runs to over a thousand pages and records the language in far more depth than any other source: headwords and the forms derived from them, grammatical labels, definitions, etymologies reaching back to Proto-Austronesian, and thousands of example sentences collected from speakers.
 
-This corpus is the whole of that linguistic material. It contains the dictionary itself — 7,248 entries and derived forms, each with its English definition — alongside 8,591 example sentences, and the five interlinear texts printed on pages 244–274, which are narrative rather than lexical and carry word-by-word glosses. Every sentence records the printed page it came from, the entry it belongs to, and its sense number, so anything here can be traced back to the book.
+This corpus is the whole of that linguistic material. It contains the dictionary itself — 7,650 entries (headwords, derived forms and set phrases), each with its English definition and the root Blust files it under, and a record for each of the 565 roots that have no entry of their own — alongside 8,591 example sentences, and the five interlinear texts printed on pages 244–274, which are narrative rather than lexical and carry word-by-word glosses. Every sentence records the printed page it came from, the entry it belongs to, and its sense number, so anything here can be traced back to the book.
 
 Thao is severely endangered, with very few remaining first-language speakers. Blust's dictionary is the most substantial record of it that exists, and this is the first time it has been available as structured, searchable data.
 
@@ -38,10 +38,13 @@ cross-references, as well as its example sentences. Front matter, the
 expository chapters and the English-Thao index are not corpus source material
 and are excluded.
 
-The published XML is 21 files: 8 `blust_2003_thao_entries_*.xml` (7,248
-sentences, one per published sense), 8 `blust_2003_thao_examples_*.xml` (8,591
-sentences, one per example reading), and 5 `blust_2003_thao_text_*.xml` (167
-sentences), each dictionary file covering a range of about 100 printed pages.
+The published XML is 7 files:
+
+| files | what they hold | sentences |
+|---|---|---|
+| `blust_2003_thao_entries_0280_1068.xml` | the word list: entries and derived forms, one per published sense (7,650, of which 354 are set phrases of more than one word), and a record for each root that has no entry of its own (565). `dictionary="yes"` (see "The word list and its roots") | 8,215 |
+| `blust_2003_thao_examples_0280_1068.xml` | the example sentences, one per example reading | 8,591 |
+| 5 `blust_2003_thao_text_*.xml` | the five interlinear texts | 167 |
 
 #### Audio
 
@@ -80,6 +83,80 @@ checksum of the authorization document are recorded in
 `Private/` storage. Per POL-042 the XML's `@copyright` carries the licence
 value alone — the permission behind it is documented here and nowhere else.
 
+## The word list and its roots
+
+The `entries` file is a word list (`dictionary="yes"` on `<TEXT>`).
+Each `<S>` is one word with its definition, and names the root Blust files it
+under:
+
+```xml
+<S id="blust-entry-p0280-s011" source="printed p. 280; entry 'acay'; sense 6; bound root marked with bars"
+   original_root="acay" standard_root="athay" root_id="blust-entry-p0280-r001">
+    <FORM kindOf="original" notes="Grammatical label: [LF1s]">ka-ma-p-acay-ak</FORM>
+    <FORM kindOf="standard">ka-ma-p-athay-ak</FORM>
+    <TRANSL xml:lang="eng">I killed</TRANSL>
+    <W id="blust-entry-p0280-s011-w001">
+        <FORM kindOf="original" voice="LF">ka-ma-p-acay-ak</FORM>
+        <FORM kindOf="standard" voice="LV">ka-ma-p-athay-ak</FORM>
+        ...
+```
+
+- **`original_root`** is the root in Blust's spelling, **`standard_root`** the
+  same root in the standard orthography, and **`root_id`** the id of the
+  root's own `<S>`. The dictionary states the root of every form, in one of
+  two ways, and nothing is inferred from a word's shape:
+  - a form listed as a numbered sense of a root's entry has that entry's
+    headword as its root (*ka-ma-p-acay-ak*, sense 6 of *acay*);
+  - a form listed at its own place in the alphabet carries Blust's
+    cross-reference to its root (*ag-qulha* → `qulha:2`), and has the root the
+    cross-reference names.
+
+  A word that heads an entry of its own with no cross-reference is its own
+  root (*Abish*, *lahu-lahu*): its `root_id` is its own id. Blust never files
+  a root under another root, so every root's own record is its own root.
+  One root's entry has a second sense spelt like the root itself (*ina*
+  "mother"; *ina* + a name, "aunt"): that sense is its own root too, because
+  two entries with the same spelling are never each other's root.
+- **Every root has an `<S>`.** A root with no entry of its own gets a record
+  with a FORM and no translation, whose id ends `-rNNN`
+  (`blust-entry-p0280-r001`, *acay*): 565 records. 563 are bound roots, which
+  Blust prints between bars or before a colon; the other two are *taku* and
+  *tunu*, which the book lists only inside a phrase.
+- **Several roots.** One entry is listed under two roots, *kan qca-k* "I
+  stepped on it" (under *kan* 2 and *qca* 2). Its three root attributes hold
+  both, separated by a comma, in the same order.
+- **Homograph roots.** Blust prints 98 root spellings more than once, with a
+  number (*ara* 1, *ara* 2). Their `original_root` is the same and their
+  `root_id` differs. The number itself is in `FORM/@notes`
+  (`Homograph 1 of ara`), on the root's record and on the forms listed in its
+  entry. Two numbered roots that are both bound (*utu* 1, *utu* 2) are two
+  records with the same FORM and no translation; the duplicate check reports
+  these (10 spellings, 22 records).
+- **`voice`** is on the word's FORM (the `<W>` inside the entry) where Blust's
+  grammatical label names one focus: `AF`, `PF` or `LF` on the original FORM,
+  `AV`, `PV` or `LV` on the standard FORM (2,330 entries). It is read off the
+  label only, with one exception: *fanuz*, whose focus Blust names inside the
+  definition. A label that names two focuses or gives a focus in only one of
+  two readings (`[AF/LF]`, `[AFc; PFc]`, `[AF; F]`, `[AF?]`, 17 senses) gets
+  no `voice`, and neither does a set phrase; the label itself is still in
+  `FORM/@notes`. Example sentences carry no `voice`.
+- **The other labels** (`[I]` imperative, `[S]` stative, `[C]` causative,
+  `[IC]` inchoative, `[IT]` iterative ...) are in `FORM/@notes` as
+  `Grammatical label: [...]`, as printed.
+- **Definitions keep their parentheses**: *aliwa-k* "I ask for something out of
+  asserted need; I don't have enough (said in begging for something)".
+- **No affix has an entry.** The dictionary lists none.
+- **Set phrases** (*kay tunu-an*, *m-in-acay a buqan*) are entries like any
+  other, with the root Blust files them under.
+- **References to another Thao word** that Blust attaches to a definition are
+  in `FORM/@notes`, not in the translation: *pat*, whose whole definition is
+  "(see shpat)", has no translation.
+- **Senses glossed `(don't) ...`** are imperatives that Blust glosses for both
+  polarities; the gloss is as printed (*ag-ka-kakalay* "(don't) shiver").
+- **Example sentences** name the entry and sense they are printed under, and
+  the word they illustrate, in `S/@source`:
+  `printed p. 280; entry 'acay'; sense 3; ...; illustrates 'k–acay'`.
+
 ## Notes and caveats
 
 **Blust labels whole words, not morphemes.** His grammatical labels (e.g. `[PF1s/c]`, `[C/PF]`) describe a whole word and do not say which affix carries which category. In each example sentence, the word the example illustrates carries his label as a word-level gloss, with the codes joined by `.`: `[PF1s/c]` → `PF.1s.c`, `[C/PF]` → `C.PF`. **The `.` does not mean the categories sit in one morpheme**: *k–in–alawa–ik* `PF.1s.c` "was made by me" has two affixes (*-in-*, *-ik*). Where Blust gives a word two alternative readings with a semicolon, the gloss writes them with `/`, which means "or" (`[AF; F]` → `AF/F`, *malhinuna* "speak; will speak"). The morphemes (M tier, from his hyphens) carry no glosses. His label as printed is kept in the gloss's `notes`.
@@ -87,6 +164,10 @@ value alone — the permission behind it is documented here and nowhere else.
 **Morpheme boundaries are part of the text.** Blust prints morpheme boundaries in the dictionary examples but not in the interlinear texts, and those hyphens are carried through into the standardized tier. This corpus therefore tokenizes differently from the other Thao material in FormosanBank, and word counts are not directly comparable. The sentences are also segmented into word and morpheme tiers.
 
 **Two of Blust's glosses are corrected on the standard tier.** In text 2, Blust glosses *izaháy* as "was-seen" twice (sentences 25 and 26), which seems very unlikely given its structure and how it is glossed elsewhere ("that", "those", "there"). In context it is almost certainly "those", and it is corrected to "those" on the standard gloss tier. One of those "was-seen"s (sentence 26) appears to belong to the preceding word *riqazan*, which Blust glosses "(when)"; that seems unlikely given the word's construction and that it is glossed "seen" elsewhere, so on the standard tier *riqazan* is glossed "was-seen". The original tier keeps Blust's glosses as printed.
+
+**One name is moved out of the entry it is printed under.** On p. 448 the book prints *Kansuaz* "male name (brother of Kilash)" as sub-sense 1a of the herb *kandash*. Every other personal name in the dictionary is a headword of its own, so here *Kansuaz* is its own root, not a form of *kandash*.
+
+**One record stands for two entries *Pita*.** The book has *Pita* 2 "male name (son of Qaitan)" and *Pita* 3 "a dog name (for male or female dogs)" (p. 725). The English for a name is the name, so both would be the same record; one is published, and its notes give both uses.
 
 FormosanBank's standard tier also drops Blust's stress accents. These sometimes distinguish homographs with different meanings. They remain on the original tier.
 
@@ -149,7 +230,7 @@ The build emits the raw source tiers, applies the canonical cleaner once,
 creates standard FORM with the reviewed Blust-to-Ortho113 table, and creates
 original and standard PHON with the recorded orthography profiles. `--check`
 rebuilds in a temporary directory and requires byte-identical XML. The
-canonical output is 21 files under `XML/Thao`; no `Final_XML/` tree is used.
+canonical output is 7 files under `XML/Thao`; no `Final_XML/` tree is used.
 
 The FormosanBank commit the published XML was built against is recorded in
 [CodeAndDocs/provenance.json](CodeAndDocs/provenance.json) (POL-052). It is
@@ -202,8 +283,9 @@ The entry apparatus is parsed separately by `CodeAndDocs/parse_entries.py` into
 `entry-records.json` -- 6,505 entries and 12,062 senses -- and built into XML by
 `CodeAndDocs/build_entry_xml.py`. The two are kept in separate files because
 they are different kinds of text, not for any rights reason: one S per sense in
-`blust_2003_thao_entries_*.xml`, one S per example in
-`blust_2003_thao_examples_*.xml`.
+`blust_2003_thao_entries_0280_1068.xml` (one-word forms) and
+`blust_2003_thao_entry_phrases.xml` (forms of more than one word), one S per
+example in `blust_2003_thao_examples_0280_1068.xml`.
 
 #### The build, step by step
 
@@ -232,15 +314,50 @@ folder, in this order:
    wholesale, which is why it runs first.
 2. **`build_entry_xml.py --output-dir <tmp>/XML/Thao`** (corpus-local, adds
    files). Reads `entry-records.json`, `curated-readings.json` and
-   `slash-translations.json`, and writes 8 entries files and 8 examples files,
-   one pair per printed-page range (280-379, 380-479, ... 980-1068).
+   `slash-translations.json`, and writes the entries file, the examples file
+   and the phrases file (the numbers in the first two names are the printed
+   pages the dictionary covers, 280-1068).
    - Entries (ids `blust-entry-pPPPP-sNNN`): one S per sense; FORM is the
      headword or derived form, TRANSL the English definition. The etymology
      (first sense only), grammatical label, homograph number and an inferred
-     sense number go in `FORM/@notes`; cross-references are not published.
+     sense number go in `FORM/@notes`.
+   - Roots: each sense gets the root Blust files it under. A sense with a
+     cross-reference (`kakalay:2`, `ara1:2` with a homograph number) takes the
+     headword the cross-reference names; any other sense takes its own
+     entry's headword. The root is written in the spelling of the original
+     FORM tier (Blust's quote convention, then the shared cleaner's
+     `clean_text`); a root printed with an optional final letter (`bizu(h)`,
+     5 roots) is written without it, as its own entry's FORM is. Eight
+     cross-references do not lead to exactly one entry holding the form at
+     the sense they name; the root is still the one printed, and
+     `--report <file>` lists them.
+   - Root records: for each root that some entry is filed under and that has
+     no line of its own among the entries, an S with the root as FORM and no
+     TRANSL, id `blust-entry-pPPPP-rNNN` (the page its entry opens on). These
+     go to a working file, `blust_2003_thao_root_records.xml`, which the
+     build holds aside after step 6 and merges in at step 9.
+   - Every reading, of one word or several, goes to the entries file, with
+     `original_root` on its S and `dictionary="yes"` on the file; its
+     definition is published as printed, parentheses included. Where the two listings of a form name different roots,
+     `original_root` holds both, separated by a comma.
+   - `source-corrections.json` is applied to the parse first. Each row is
+     checked against the parse and stops the build if it no longer matches:
+     10 headwords of several words of which the parse kept only the first
+     (*masizaq a bukay*); 6 definitions (three references moved to the FORM's
+     notes, the focus of *fanuz*, the definition of *lhupish-in*, a stray
+     bracket before the definition of *shupilh-in*); *Kansuaz*, made an entry
+     of its own; the two entries *Pita*, published as one record whose notes
+     give both uses; and 33
+     English words (26 compounds the book hyphenates at a line end, which the
+     parse ran together; the name *Günther*; 6 misspellings the book prints).
+   - Senses glossed `(don't) ...` are numbered after the other entries of
+     their page (they were added later, and no published id was to move).
+   - Voice: where the label names exactly one of `AF`, `PF`, `LF`
+     in every reading, the entry's W FORM gets `voice`. A set phrase and an
+     example get none.
      Skipped: a bound root's own definition-less header line; senses glossed
      `GLOSS?`; a bar-marked root when its entry also carries derived forms;
-     senses whose gloss starts `(don't)`; forms with no letter or digit. For a
+     forms with no letter or digit. For a
      capitalised name whose gloss describes what kind of name it is, the
      English becomes the name itself and the description moves to `@notes`.
    - Examples (ids `blust-ex-pPPPP-eNNN`): one S per example reading; a
@@ -280,38 +397,56 @@ folder, in this order:
    - text 5, sentence 92: Blust prints "attack" under *munay* and nothing under
      *kmay*; *munay* is glossed "come.MV" and *kmay* "attack.AV".
 4. **`QC/cleaning/clean_xml.py --corpora_path <tmp>/XML --reference_dir
-   QC/validation/reference`.** The shared cleaner, run once over all 21 files.
+   QC/validation/reference`.** The shared cleaner, run once over all 7 files.
 5. **`QC/utilities/standardize.py --tsv_path
    Orthographies/ConversionTables/Thao_Blust2003_113.tsv --corpora_path
    <tmp>/XML --ortho-path Orthographies/Ortho113`.** Writes the standard FORM
    in Ortho113. Ortho113 lists `-` as a Thao letter, so the hyphens are kept
-   in the standard tier (with a warning for each).
+   in the standard tier (with a warning for each). It also writes
+   `S/@standard_root` from `S/@original_root`, by the same steps.
 6. **`QC/utilities/add_phonology.py --corpora_path <tmp>/XML --orthography
    Blust2003`.** Writes original PHON from `Orthographies/Blust2003/Thao.tsv`
    and standard PHON from Ortho113.
 7. **`prefer_the_etymology.py --path <tmp>/XML/Thao`** (corpus-local). Groups S
    by FORM (standard, else original) plus their TRANSLs; where a group has a
    member whose `FORM/@notes` carries `Etymology:`, deletes the members that do
-   not, so the next step cannot keep the copy without the etymology.
+   not, so the next step cannot keep the copy without the etymology. It then
+   does the same, among the dictionary's entries, for Blust's printed note
+   (`Source note:`).
 8. **`QC/cleaning/remove_duplicate_sentences.py by_path --path <tmp>/XML/Thao
    --scope corpus --apply`.** POL-022: removes S that repeat another S's
    standard FORM and TRANSLs anywhere in the corpus, keeping the first by
    (file, S id) and moving any TRANSL the survivor lacks onto it as
    `ver="alt"`. This takes out Blust's second listing of each derived form.
 9. **`apply_same_form_rulings.py --path <tmp>/XML/Thao`** (corpus-local).
-   Applies `same-form-rulings.json`: 88 verdicts on groups with the same FORM
+   Applies `same-form-rulings.json`: 89 verdicts on groups with the same FORM
    and different glosses (26 `merge-alt`, 18 `keep-both`, 18 `keep-either`,
-   14 `keep-second`, 11 `keep-first`, 1 `merge-notes`). A verdict whose
+   15 `keep-second`, 11 `keep-first`, 1 `merge-notes`). The members of a group
+   are matched to the verdict by their glosses, not by their order. A verdict whose
    recorded glosses no longer match the build is refused and printed, not
-   applied. It also warns if any of the 4 groups listed as settled by a rule
-   has come back.
+   applied. The verdicts were given when a definition's editorial parentheses
+   were published as notes; a group whose glosses match the recorded ones once
+   those parentheses are set aside is the same group, and its verdict applies
+   (5 groups). Two verdicts no longer have a group to apply to, because the
+   headwords *sharun takic* and *tishmamraw a kuskus* are now whole.
+   Then **`assign_root_ids.py --path <tmp>/XML/Thao --root-records <held
+   aside file>`** (corpus-local): moves the 565 root records into the entries
+   file for their page, ahead of that page's entries, and writes `root_id` on
+   every S of the word list: the first surviving own line of its root, or the
+   record made for it. The root records are kept out of steps 7-9 because two
+   numbered roots with no definition are the same FORM with the same absent
+   translation, and step 8 would keep one record for both.
 10. **`QC/glossing/apply_gloss_standard.py --path <each examples file>
     --table Glossing/ConversionTables/Blust-Thao-Dictionary.tsv --rules
     Glossing/ConversionTables/Blust-Thao-Dictionary.rules.tsv --write`.** Adds
     the standard gloss tier to the label glosses (`PF.1s.c` → `PV.1SG.COMPL`;
-    a bare `F` on a *ma-* form → `FUT.AV`). Only the examples files: the five
+    a bare `F` on a *ma-* form → `FUT.AV`), and `voice` to the standard FORM
+    of a word whose original FORM has it (`AF` → `AV`, `PF` → `PV`, `LF` →
+    `LV`, from the same table). Only the examples file: the five
     texts keep the interlinear glosses Blust printed, apart from the hand edits
-    in step 3 and the three corrections in step 11.
+    in step 3 and the three corrections in step 11. The entries file then gets
+    the same tool with `--voice-attribute-only`, which writes the standard
+    `voice` and no gloss.
 11. **`correct_text_glosses.py --path <tmp>/XML/Thao`** (corpus-local, after
     standardization). Adds a standard-tier gloss to three words of text 2, which
     keep Blust's gloss as `kindOf="original"`: *izaháy* "was-seen" → "those"
