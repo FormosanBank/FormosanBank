@@ -474,10 +474,8 @@ languages:
       Linguists have criticised the four-way split: the Taitung ("Eastern")
       communities came from the north, centre and south of the western side,
       so a village's official label can differ from the origin of its speech.
-      The full research notes, with sources, are in the development
-      repository for the Ferrell Paiwan dictionary
-      (`Formosan-Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md`),
-      which is not yet published in FormosanBank.
+      The full research notes, with sources, are in
+      `Corpora/Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md`.
     dialects:
       - name: Northern
         other_names:
@@ -514,6 +512,13 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 24 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+          - corpus: Ferrell-Paiwan-Dictionary
+            scope: "`Ferrell_Dictionary_Northern.xml` (4 entries)"
+            names: ["W (western Paiwan forms)"]
+            villages: ["Tjimur"]
+            basis: >-
+              Four entries Ferrell marks W (forms supplied by Whitehorn) whose definition names Tjimul (三地), in 三地門鄉, a Northern township. Maintainer decision of 2026-12-01.
+            evidence: Corpora/Ferrell-Paiwan-Dictionary/README.md, "Languages and dialects"; Corpora/Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md
           - corpus: ILRDF_Dicts
             basis: The label is carried over from FormosanBank's 2024 publication of this corpus. The build does not read a dialect from the ILRDF source, and how the label was first chosen is not documented.
             evidence: Corpora/ILRDF_Dicts/README.md, "Languages and dialects"
@@ -572,6 +577,13 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 25 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+          - corpus: Ferrell-Paiwan-Dictionary
+            scope: "the entries Ferrell does not mark: `Ferrell_Dictionary_Central.xml`, `Ferrell_Dictionary_Phrases_Central.xml`, `Ferrell_Sketch_Sentences.xml`"
+            names: ["Kulalao dialect"]
+            villages: ["Kuɫaɫau"]
+            basis: >-
+              Ferrell (p. x): "All unmarked entries in the Paiwan-English dictionary were elicited and checked by myself in the Kulalao [kulalau] dialect". 古樓村 is in 來義鄉, a Central township. He collected them in Tjuabar (土坂), from families who had moved there from Kuɫaɫau; the label follows the speech, not the place of collection.
+            evidence: Corpora/Ferrell-Paiwan-Dictionary/README.md, "Languages and dialects"; Corpora/Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md
           - corpus: Presidential_Apologies
             basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
             evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
@@ -619,6 +631,13 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 26 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+          - corpus: Ferrell-Paiwan-Dictionary
+            scope: "the entries Ferrell marks Q: `Ferrell_Dictionary_Southern.xml`, `Ferrell_Dictionary_Phrases_Southern.xml`"
+            names: ["Q (southern Paiwan forms)"]
+            villages: ["Tjuaqatsiɫay"]
+            basis: >-
+              Ferrell (p. x): "southern Paiwan forms, especially from Tjua-qatsiɫay, as reported by Ogawa". Tjuaqatsiɫay is 石門村, in 牡丹鄉, a Southern township.
+            evidence: Corpora/Ferrell-Paiwan-Dictionary/README.md, "Languages and dialects"; Corpora/Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md
           - corpus: HundredPaiwanStories
             scope: texts 001–041 (41 texts)
             villages: ["Qatsiɫay", "Tjakuvukuvuɫ", "Ɫaleklek"]
@@ -667,7 +686,7 @@ languages:
             location: 達仁鄉, 臺東
             basis: >-
               達仁鄉 is Eastern in all three sources. Caution: several groups live here. Ferrell's Kulalao (Central) data were collected in Tjuabar
-              from families who moved there from Kuɫaɫau; only his entries marked T are the original Tjuabar dialect. No published corpus cites this village yet.
+              from families who moved there from Kuɫaɫau; only his entries marked T are the original Tjuabar dialect.
           - name: Tjariḍik
             spellings: ["大谷", "森永村"]
             location: 達仁鄉, 臺東 (moved from 大谷 to 森永村 in 1953)
@@ -676,6 +695,13 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 23 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+          - corpus: Ferrell-Paiwan-Dictionary
+            scope: "the entries Ferrell marks T: `Ferrell_Dictionary_Eastern.xml`"
+            names: ["T (Tjuabar dialect)"]
+            villages: ["Tjuabar"]
+            basis: >-
+              Ferrell (p. x) marks these "Tjuabar dialect": the original dialect of Tjuabar (土坂村), in 達仁鄉, an Eastern township. Maintainer decision of 2026-11-30.
+            evidence: Corpora/Ferrell-Paiwan-Dictionary/README.md, "Languages and dialects"; Corpora/Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md
           - corpus: FormosanBankGitBook
             basis: The source was supplied by Xuan; Eastern Paiwan was confirmed on 2025-02-24.
             evidence: Corpora/FormosanBankGitBook/README.md, "Languages and dialects"
@@ -697,6 +723,13 @@ languages:
             evidence: Corpora/Paiwan_Stories/README.md, "Languages and dialects"
 
     unassigned:
+      - corpus: Ferrell-Paiwan-Dictionary
+        scope: "the entries Ferrell marks W or OD (`Ferrell_Dictionary_Unknown.xml`, `Ferrell_Dictionary_Phrases_Unknown.xml`)"
+        basis: >-
+          W is "western Paiwan forms; supplied by Reverend John Whitehorn" and OD is "forms from dialects other than Kulalao" (Ferrell, p. x).
+          "Western" is not one of the four labels and names no village; OD covers several dialects under one mark. Each FORM and TRANSL in
+          these files names the mark in its `subdialect` attribute.
+        evidence: Corpora/Ferrell-Paiwan-Dictionary/README.md, "Languages and dialects"; Corpora/Ferrell-Paiwan-Dictionary/CodeAndDocs/dialect_provenance.md
       - corpus: HundredPaiwanStories
         scope: texts 090, 091, 097 and 099
         basis: The book gives no village or dialect for these four ("conversation piece", a bare title, and "Dialect not noted" twice).

@@ -1,0 +1,268 @@
+# Ferrell (1982) Paiwan Dictionary
+
+Raleigh Ferrell's *Paiwan dictionary* (1982) as structured data: the entries of
+the Paiwan-English dictionary with their roots, the phrases and sentences
+printed among them, and the example sentences of the grammar sketch.
+
+## Languages and dialects
+
+- **Language:** Paiwan, ISO 639-3 `pwn`
+- **Dialects:** Central, Southern, Eastern, Northern, and unknown
+
+The base variety is Kulalao (古樓, Laiyi Township, Pingtung). There is one
+dictionary file per FormosanBank dialect label. Ferrell marks each line with
+the source it comes from:
+
+| Ferrell's mark | What it is (Plan and Abbreviations, p. x) | File (`dialect`) | `subdialect` |
+| --- | --- | --- | --- |
+| none | "elicited and checked by myself in the Kulalao dialect" | Central | not used: the file has this one source |
+| Q | "southern Paiwan forms, especially from Tjua-qatsiɫay, as reported by Ogawa" | Southern | not used |
+| T | "Tjuabar dialect" (土坂, Daren Township, Taitung) | Eastern | not used |
+| W | "western Paiwan forms; supplied by Reverend John Whitehorn" | unknown | `W` |
+| OD | "forms from dialects other than Kulalao" | unknown | `OD` |
+
+Four W entries whose definition names Tjimul (三地), a Northern village, are in
+a file of their own with `dialect="Northern"`
+(`CodeAndDocs/source/dialect_overrides.tsv`).
+
+`subdialect` is used only where one file holds several sources: in
+the two unknown-dialect files, on every FORM and TRANSL. A line printed with
+two marks (`T/Q`, `W-OD`) is one record per mark.
+
+The nine files under `XML/Paiwan/`:
+
+| File | `dialect` | What it holds |
+| --- | --- | --- |
+| `Ferrell_Dictionary_Central.xml` | Central | dictionary entries (`dictionary="yes"`) |
+| `Ferrell_Dictionary_Southern.xml` | Southern | dictionary entries (`dictionary="yes"`) |
+| `Ferrell_Dictionary_Eastern.xml` | Eastern | dictionary entries (`dictionary="yes"`) |
+| `Ferrell_Dictionary_Northern.xml` | Northern | dictionary entries (`dictionary="yes"`) |
+| `Ferrell_Dictionary_Unknown.xml` | unknown | dictionary entries (`dictionary="yes"`) |
+| `Ferrell_Dictionary_Phrases_Central.xml` | Central | phrases and sentences printed in the dictionary |
+| `Ferrell_Dictionary_Phrases_Southern.xml` | Southern | phrases and sentences printed in the dictionary |
+| `Ferrell_Dictionary_Phrases_Unknown.xml` | unknown | phrases and sentences printed in the dictionary |
+| `Ferrell_Sketch_Sentences.xml` | Central | phrases and sentences of the grammar sketch |
+
+The evidence behind each dialect label is in
+[CodeAndDocs/dialect_provenance.md](CodeAndDocs/dialect_provenance.md).
+
+## Source
+
+Ferrell, Raleigh. 1982. *Paiwan dictionary*. Pacific Linguistics, Series C,
+No. 73. Canberra: The Australian National University. DOI `10.15144/PL-C73`.
+The book is x + 513 pages: a grammar sketch (printed pp. 1-48), the
+Paiwan-English dictionary (pp. 53-364), an English-Paiwan index, and a page of
+addenda (p. 503). The scanned PDF of the online edition is in
+`CodeAndDocs/Ferrell_1982_Paiwan_Dictionary_PL-C73.pdf` (514 pages, SHA-256
+`92ad7e17139a9caae8e9ef3be3ebec25fe862da0c02ed17fc735018da91a2474`).
+
+Published here:
+
+- **The Paiwan-English dictionary and the addenda**: every printed line (11,781),
+  as a dictionary entry or, for multi-word lines, as a phrase.
+- **The grammar sketch**: its phrases and sentences, and its single words where
+  they are glossed (these are in the Central dictionary file).
+
+Not published: the English-Paiwan index, which is an index to the dictionary;
+affixes (see Notes and caveats); and the sketch's forms that are printed with
+no gloss, belong to another language or to the dialect-comparison table, or are
+reconstructions. Every source line that has no record of its own is listed with
+its reason in `CodeAndDocs/rejected.tsv`.
+
+There is no audio.
+
+## Statistics
+
+The table of word counts, audio, translations and glossing is generated from
+`statistics/Ferrell-Paiwan-Dictionary_corpora_stats.csv` and appears on this corpus's page
+on the [FormosanBank site](https://formosanbank.github.io/FormosanBank/).
+
+## How to cite
+
+If you use this corpus, or anything derived from it, in a publication, cite both
+FormosanBank and:
+
+Ferrell, Raleigh. 1982. Paiwan dictionary. Pacific Linguistics, Series C, No. 73. Canberra: Pacific Linguistics, The Australian National University.
+
+## License
+
+**License:** CC BY-SA 4.0
+**Rights source:** Pacific Linguistics, 2015-05-20; evidence: ask maintainer
+
+The cover page of the online edition reads: "©1982 Pacific Linguistics and/or
+the author(s). Online edition licensed 2015 CC BY-SA 4.0, with permission of
+PL."
+
+## Notes and caveats
+
+- **Roots.** Every dictionary record names its root in `original_root` (and `standard_root`) and the id of the root's own record in `root_id`. A line printed under a margin heading has that heading as its root. A heading is its own root, unless the book cross-lists it under another root (`naw : djanaw`), in which case that is its root; cross-listed under several roots, it lists them all, separated by commas. A root the book prints with no definition, or only as the left side of a cross-listing, has a record with a FORM and no TRANSL.
+- **Numbered homograph headings.** `abar (1)` and `abar (2)` are both `original_root="abar"`; `root_id` says which one a line is printed under.
+- **Affixes have no record.** The book's affix headings (`ka-`, `-an`, `/m/`) and the affixes cited in the grammar sketch are left out. A short bound form glossed in plain words (`ru-` "to do habitually", `ke-` "to eat, consume, drink") is left out where it was judged an affix and kept where it was judged a bound root; the list is `CodeAndDocs/source/affix_rulings.tsv`. A word printed under an affix heading has no root, unless the line itself prints one in parentheses.
+- **How far a source mark inside a definition reaches.** The book does not say. This corpus reads a mark as covering every sense after it, up to the next mark. 29 definitions have an unmarked sense after a marked one: in `to grab someone, grapple with; W to grapple to the ground; rape`, both "to grapple to the ground" and "rape" are in the W record. The unmarked sense may in fact be Ferrell's own Kulalao.
+- **Cross-listings with the longer word at the margin** (`mapu : apu (to chew betelnut)`, 60 lines): the record made from the line is its own root, and the margin word gets no record.
+- **One headword is written without its printed punctuation:** the book prints `tju !` ("I don't believe you!; You're lying!"); the entry is `tju` (`headword_rulings.tsv`).
+- **One headword has its infix notation corrected:** the book prints `ts/maɫeqiɫ-an` ("to be stubborn, hard-headed", p. 306) with one slash, where an infix is written between two; the entry is `ts<m>aɫeqiɫ-an`, with the printed form in its note (`headword_rulings.tsv`).
+- **The W forms are in Whitehorn's cross-dialect spelling.** Whitehorn wrote one spelling for all dialects: by his own account he took "the commonest combination - i.e. velar (k) and uvular (q) - ... as standard", and "where the north-west dialects have the fricative in final position, other dialects have the continuant". So a W form, and the PHON generated from it, shows that standard spelling (q, final w) and not how his north-western speakers pronounced the word (glottal stop, final v). The conversion to the standard orthography changes Ferrell's letters only and does not undo this.
+- **References to other entries are notes, not translation.** A bracketed pointer after a definition (`prison (cf. qatsang pigpen)`, `to lick (= djilaq)`, `flag, banner (see laya)`) is the FORM's note, and the translation is the English definition alone. A line that prints only such a pointer (`aqup (see pinaqup wash face)`) has no translation. Paiwan words used inside English text or an English comment stay in the translation.
+
+## Reproduction and processing
+
+### How to reproduce
+
+```bash
+bash Corpora/Ferrell-Paiwan-Dictionary/CodeAndDocs/generate_xml.sh
+```
+
+The FormosanBank commit the published XML was last built with is recorded in
+[CodeAndDocs/provenance.json](CodeAndDocs/provenance.json) (provenance
+only, a rebuild always runs the current tools).
+
+The build needs the FormosanBank Python environment and the checkout around the
+corpus, whose `QC/` tools, `Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv`
+and `Glossing/ConversionTables/Ferrell-Paiwan-Dictionary.tsv` it uses. It needs
+no network and does not read the PDF: it starts from the transcription tables
+in `CodeAndDocs/source/`. It builds in a temporary directory and replaces
+`XML/Paiwan/` only when every step has succeeded. There is no `validate.sh`;
+the corpus's own check is
+
+```bash
+python -m pytest Corpora/Ferrell-Paiwan-Dictionary/CodeAndDocs/tests -q
+```
+
+which verifies that every row of the two transcription tables is either a
+record in the XML or listed in `rejected.tsv` with a reason.
+
+### What each step does
+
+The inputs, all in `CodeAndDocs/source/`:
+
+| File | What it is |
+| --- | --- |
+| `ferrell_dictionary.tsv` | one row per printed line of the Paiwan-English dictionary and the addenda (11,781 rows): page, line, indent level, form, source marks, definition, and how the row was checked against the scan. Paiwan words cited inside a definition are in braces. |
+| `ferrell_sketch.jsonl` | the Paiwan material of the grammar sketch (1,536 items), each with its page, its kind, and, where it is not published, the reason |
+| `scan_review_rulings.tsv` | forms and definitions settled by reading the scan, line by line |
+| `english_corrections.tsv` | printed English misspellings and their corrections (45) |
+| `bracket_corrections.tsv` | definitions printed with an unbalanced bracket, mended (10) |
+| `headword_rulings.tsv` | headwords written otherwise than printed (2) |
+| `supplied_forms.tsv` | a form the book leaves unprinted, supplied (1) |
+| `alternate_spellings.tsv` | printed alternate spellings, written as `ver="alt"` FORMs (4) |
+| `dialect_overrides.tsv` | records filed under a dialect other than their mark's (4) |
+| `affix_rulings.tsv` | short bound forms judged an affix or an entry, one by one |
+
+Every correction table is checked against the text it was made on: the build
+stops if a row no longer matches.
+
+`generate_xml.sh` runs, in order:
+
+1. **`generate_xml.py`** (tables to original-tier XML). Every count below is
+   from `build_report.json`, which also lists the lines behind it.
+
+   *Corrections to the transcribed text*, each a row of a table that the build
+   checks against the text it was made on:
+   - 45 printed English misspellings (`english_corrections.tsv`);
+   - 10 definitions printed with an unbalanced bracket
+     (`bracket_corrections.tsv`);
+   - 5 forms and 4 definitions settled by reading the scan
+     (`scan_review_rulings.tsv`; the other 129 rows confirm the transcription,
+     and 3 lines that could not be decided from the scan are left as
+     transcribed);
+   - 2 headwords written otherwise than printed (`headword_rulings.tsv`, see
+     Notes and caveats);
+   - 1 form supplied for a line printed without one: `ka`, "when (in past)",
+     p. 104 (`supplied_forms.tsv`).
+
+   *Notation.*
+   - Ferrell's infix notation `k/m/an` is written `k<m>an`.
+   - The braces that mark cited Paiwan words in the table are removed.
+   - Sense numbers are removed: `(1) a; (2) b` becomes two translations of one
+     record (141 definitions); a single leftover number is dropped (66).
+   - A focus mark (`to eat [AF]`) is taken out of the translation and written
+     as the FORM's `voice` attribute (37 dictionary entries, 23 words of the
+     sketch's gloss lines). For a phrase it is a note on the FORM
+     (`voice: AF`, 2 phrases).
+   - A bracketed pointer to another entry (`cf. X`, `= X`, `see X`) is moved
+     from the translation to the FORM's `notes` (574). A line that prints only
+     a pointer has no translation (160).
+   - An equivalent, `kuḍemel W (= keḍemel thick)`, is written with its gloss
+     first: `thick (= keḍemel)` (4). Where the line prints only the reference
+     and the word referred to has exactly one definition, that definition is
+     copied in before the reference (5); otherwise the line is left as printed
+     (32).
+
+   *From lines to records.*
+   - A margin line is a heading; an indented line is a sub-entry of the
+     heading above it.
+   - A heading printed with no definition is a record with a FORM and no
+     TRANSL (873).
+   - A cross-listing `x : y (gloss)` gives a record for `y` (866 lines; 44 of
+     them list several forms, one record each). `x` gets a record with no
+     TRANSL where it has none of its own (797).
+   - Printed alternatives of a form (`au / ?au`) are one record each (3
+     lines); the 4 spellings in `alternate_spellings.tsv` are a second FORM
+     (`ver="alt"`) on one record.
+   - Optional material (`mar(e)-aɫak`) gives two records, without and with it
+     (14 lines).
+   - A sense marked for another source (`small bird (sp.); W puppy`) is a
+     record of its own in that source's file (494 definitions, 500 records). A
+     line printed with two source marks (`T/Q`) is one record per mark (8).
+   - Each record is filed by its source mark (see Languages and dialects); 4
+     records are filed by `dialect_overrides.tsv`.
+   - A line of more than one word goes to the phrase file of its dialect
+     (733). The phrase files are not `dictionary="yes"` and carry no root.
+   - Numbered homograph headings (`abar (1)`, `abar (2)`) keep their number as
+     a note on the FORM (`Homograph 1 of abar`, 162).
+
+   *Affixes.* A form written with a hyphen at either edge, or an infix alone,
+   gets no record when it is 3 letters or fewer and glossed only with a
+   bracketed description of its function (`-an "(specific location in time or
+   space ...)"`), when it is a combination of affixes (`pa-sa-`), or when its
+   meaning consists only of pronouns (`-aken "I, me"`). Short bound forms
+   glossed in plain words are listed one by one in `affix_rulings.tsv`. In all,
+   80 dictionary lines and 57 sketch words are left out; 43 bound forms are
+   entries.
+
+   *Roots* (`original_root`, `root_id`).
+   - A sub-entry's root is its heading. A heading is its own root.
+   - The record made from a cross-listing `x : y` has root `x`; so does `y`'s
+     own entry, where it has one. Cross-listed under several roots, an entry
+     lists them all (71 records). Where the margin word is the longer one
+     (`mapu : apu`, 60 lines), the record is its own root.
+   - A line with the same spelling as its heading is its own root (6).
+   - A line under an affix heading has no root (125), unless the line prints
+     one in parentheses (10).
+   - A word printed under an affix heading and again under its root is one
+     record, with the root: 16 with the same definition, 67 where the two
+     wordings differ and both are kept as translations.
+
+   *The grammar sketch* (1,536 items).
+   - Its phrases and sentences are `Ferrell_Sketch_Sentences.xml` (117); 27
+     have the word-by-word gloss line the sketch prints.
+   - Its glossed single words join the Central dictionary file: 156 that
+     repeat an entry's form and translation are dropped; 321 add their
+     translation to the entry with the same form
+     (`notes="grammar sketch, printed p. N"`); 256 are entries of their own,
+     with no root. Where a form has several entries, the word goes to the one
+     with that meaning (12) or becomes a new entry (8).
+   - Not included: 335 forms listed without a gloss and 133 with no gloss or
+     translation printed; 46 reconstructions (marked PAN) and 56 forms the
+     sketch marks for another language or another Paiwan village; 31 rows of
+     the dialect-comparison table; 14 analysis formulas; 10 starred forms; 4
+     words given only as "in various dialects".
+
+   It writes `rejected.tsv` (every source line with no record of its own, and
+   why: 1,325) and `build_report.json`.
+2. **`QC/cleaning/clean_xml.py`**: the shared cleaning. Its report is kept out
+   of `XML/`.
+3. **`QC/utilities/standardize.py --tsv_path Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv --segmented-without-m-tier`**:
+   writes the standard FORM of every record (`ts` to `c`, `ḍ` to `dr`, `ɫ` to
+   `lj`, `?` to `'`, stress accents removed) and derives `standard_root` from
+   `original_root`.
+4. **`QC/glossing/apply_gloss_standard.py --voice-attribute-only`** with
+   `Glossing/ConversionTables/Ferrell-Paiwan-Dictionary.tsv`: writes the
+   standard FORM's `voice` from the original's (AF to AV, OF to PV, RF to LV,
+   IF to OV). No standard gloss tier is written.
+5. **`QC/utilities/add_phonology.py --orthography Ferrell`**: adds PHON.
+6. Installs the result as `XML/Paiwan/` and records the FormosanBank commit in
+   `provenance.json`.
+
+There is no manual-edits step: every correction is a row of a table.
