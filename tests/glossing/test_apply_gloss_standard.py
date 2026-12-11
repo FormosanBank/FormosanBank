@@ -1159,3 +1159,19 @@ def test_voice_attribute_on_a_single_word_entry_without_W(tmp_path):
     s = ET.parse(d / "a.xml").getroot().find("S")
     assert s.find("FORM[@kindOf='standard']").get("voice") == "AV"
     assert s.find("TRANSL").get("kindOf") is None
+
+
+def test_voice_attribute_cluster_is_converted_code_by_code(tmp_path):
+    """Several voices on one word (maintainer, 2026-12-10: "Standardize and then write the whole voice cluster."):
+    "/" = alternative readings, "." = all apply; each code goes through the table and the sign is kept. One code
+    that is not a voice leaves the whole value unmapped."""
+    d, t, r = make_corpus(tmp_path)
+    (d / "a.xml").write_text(
+        '<TEXT xml:lang="tay" id="t1"><S id="s1"><FORM kindOf="original">a b c</FORM>'
+        '<W id="w1"><FORM kindOf="original" voice="AF/LF">a</FORM><FORM kindOf="standard">a</FORM></W>'
+        '<W id="w2"><FORM kindOf="original" voice="AF.LF">b</FORM><FORM kindOf="standard">b</FORM></W>'
+        '<W id="w3"><FORM kindOf="original" voice="AF/FIL">c</FORM><FORM kindOf="standard" voice="AV">c</FORM></W>'
+        '</S></TEXT>', encoding="utf-8")
+    out = _run_voice(d, t, r, "--voice-attribute-only")
+    assert _voices(d) == {"w1": "AV/LV", "w2": "AV.LV", "w3": None}
+    assert "voice_attribute_standardized=2" in out and "voice_attribute_unmapped=1" in out

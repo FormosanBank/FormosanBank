@@ -693,6 +693,9 @@ the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
   alternative readings of the word (`AV/PV`: one or the other) and by `.` when
   they all apply to the one word (`AV.LV`), the same two signs as in the
   standard gloss tier. A reading that names no voice contributes nothing.
+  The original FORM writes the source's codes with the same two signs
+  (`AF/PF`, `AF.LF`), and `apply_gloss_standard.py` converts each code and
+  joins them the same way.
   Maintainer (2026-12-10), on labels that do not name a single voice:
   *"Standardize and then write the whole voice cluster."* and *"we'll have to
   have the validator accept slash alternatives and ; alternatives."*
