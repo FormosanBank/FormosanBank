@@ -5,7 +5,7 @@ A "complete" inventory that is complete only of itself is the defect this test e
 text, source/pourrias-poinsot.txt (one dictionary entry per line; S ids carry it as -L<line>). Each line is either
 in XML/ or rejected with a reason: ruled out (data/exclusions.tsv, with the ruling as the reason), a printed
 continuation joined to the line above (data/line_wraps.tsv, decision "joined"), or a line whose every record the
-dictionary-format step removed or combined into another line's entry (its report names each one). The extent is checked against
+dictionary-format step removed or merged into another line's entry (its report names each one). The extent is checked against
 the source itself: 17,930 lines.
 """
 import csv
@@ -67,7 +67,7 @@ def folded_units() -> dict[int, str]:
     folded: dict[int, str] = {}
     for row in rows:
         m = re.search(r"-L(\d{5})", row["id"])
-        if m and row["action"].startswith(("removed", "equivalent not repeated", "combined")):
+        if m and (row["action"].startswith("removed") or " merged" in row["action"]):
             folded.setdefault(int(m.group(1)), f"dictionary format: {row['action']}" + (f" ({row['detail']})" if row["detail"] else ""))
     emitted = emitted_units()
     return {n: reason for n, reason in folded.items() if n not in emitted}

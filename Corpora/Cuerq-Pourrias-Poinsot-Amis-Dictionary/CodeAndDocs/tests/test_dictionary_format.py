@@ -43,81 +43,137 @@ def rec(sid, form, zho, origin="head", root="", head="", numbered=False, label="
                origin=origin, line_root=root, line_head=head or form, numbered=numbered)
 
 
-@pytest.fixture()
-def no_tables(monkeypatch):
-    links = [{"root": "zzzroot", "entry_id": "unmarked-L00001-01", "entry_form": "zzz"}]
-    monkeypatch.setattr(D, "table", lambda name: links if name == "near_root_links.tsv" else [])
-
-
-def run(records):
-    extra = [rec("L00001-01", "zzz", ["甲乙丙"]), rec("L00002-01", "pazzz", ["丁戊己"], "direct", "zzzroot")]
-    out, report = D.apply(records + extra)
+def run(records, readings=(), judgments=()):
+    extra = [rec("L00001-01", "zzz", ["甲乙丙"]), rec("L00002-01", "pazzz", ["甲乙己"], "direct", "zzzroot")]
+    tables = {"near_root_links.tsv": [{"root": "zzzroot", "entry_id": "unmarked-L00001-01", "entry_form": "zzz"}],
+              "root_readings.tsv": list(readings), "glottal_judgments.tsv": list(judgments)}
+    old = D.table
+    D.table = lambda name: tables.get(name, [])
+    try:
+        out, report = D.apply(records + extra)
+    finally:
+        D.table = old
     return {r.sid: r for r in out}, report
 
 
-def test_form_after_the_dash_takes_the_line_root(no_tables):
-    out, _ = run([rec("L00010-01", "'aca", ["價錢；價格"]), rec("L00011-01", "mi'aca", ["買"], "direct", "’aca")])
-    assert out["unmarked-L00011-01"].roots == ["'aca"]
-    assert out["unmarked-L00011-01"].root_ids == ["unmarked-L00010-01"]
+def reading(sid, form, root_sid, root_form, verdict):
+    return {"id": f"unmarked-{sid}", "form": form, "root_entry_id": f"unmarked-{root_sid}", "root_entry_form": root_form, "reading": verdict}
+
+
+def judgment(sid, form, entry_sid, entry_form, verdict):
+    return {"id": f"unmarked-{sid}", "form": form, "entry_id": f"unmarked-{entry_sid}", "entry_form": entry_form, "reading": verdict}
+
+
+def test_step01_head_words_stay_separate_and_a_lone_head_word_has_no_root_attributes():
+    out, _ = run([rec("L00110-01", "aikor", ["胞衣；胎盤"]), rec("L00111-01", "aikor", ["胞衣；胎盤"]),
+                  rec("L00120-01", "tapag", ["原因，起源"], numbered=True), rec("L00121-01", "tapag", ["原因，起源"], numbered=True)])
+    assert {"unmarked-L00110-01", "unmarked-L00111-01", "unmarked-L00120-01", "unmarked-L00121-01"} <= set(out)
+    assert out["unmarked-L00110-01"].roots == []
+
+
+def test_step02_derived_form_spelled_like_no_entry_is_an_entry_naming_its_root():
+    out, _ = run([rec("L00010-01", "'aca", ["價錢；價格"]), rec("L00011-01", "mi'aca", ["買；價錢"], "direct", "’aca"),
+                  rec("L00030-02", "mi'acaan", ["買的價錢"], "sub", "'aca")])
+    assert out["unmarked-L00011-01"].roots == ["'aca"] and out["unmarked-L00011-01"].root_ids == ["unmarked-L00010-01"]
+    assert out["unmarked-L00030-02"].roots == ["'aca"]
     assert out["unmarked-L00010-01"].roots == ["'aca"] and out["unmarked-L00010-01"].root_ids == ["unmarked-L00010-01"]
 
 
-def test_equivalent_in_a_root_line_has_no_root(no_tables):
-    out, _ = run([rec("L00020-01", "mi'araw", ["拿；抓住"], "direct", "'araw"), rec("L00020-02", "miala", ["拿；抓住"], "equiv", "'araw", "mi'araw")])
+def test_step03_derived_form_merges_into_the_same_spelled_entry_and_gives_it_the_root():
+    out, _ = run([rec("L00200-01", "ma'orad", ["下雨"]), rec("L00201-01", "ma'orad", ["下雨；雨天"], "direct", "'orad")])
+    assert "unmarked-L00201-01" not in out
+    home = out["unmarked-L00200-01"]
+    assert home.roots == ["'orad"] and [z for z, _ in home.zho] == ["下雨", "下雨；雨天"]
+
+
+def test_step03_two_nested_roots_give_the_shorter_and_unrelated_roots_give_both():
+    out, _ = run([rec("L00090-01", "salo'afag", ["人類的神靈，靈魂"], "direct", "'afag"), rec("L00091-01", "salo'afag", ["人的神靈；靈魂"], "direct", "lo'afag"),
+                  rec("L00100-01", "micias", ["瀑布的聲音"], "direct", "cias"), rec("L00101-01", "micias", ["瀑布的聲音"], "direct", "ciyas")])
+    assert "unmarked-L00091-01" not in out and out["unmarked-L00090-01"].roots == ["'afag"]
+    assert out["unmarked-L00100-01"].roots == ["cias", "ciyas"] and len(out["unmarked-L00100-01"].root_ids) == 2
+
+
+def test_step04_glottal_stop_match_needs_the_same_meaning_or_a_judgment():
+    recs = lambda: [rec("L00310-01", "fala'", ["肩膀；肩"]), rec("L00311-01", "fala", ["肩膀；肩"], "direct", "fal"),
+                    rec("L00320-01", "mata", ["眼睛"]), rec("L00321-01", "ma'ta", ["不成熟的"], "direct", "'ta")]
+    with pytest.raises(ValueError, match="glottal_judgments.tsv"):
+        run(recs())
+    out, _ = run(recs(), judgments=[judgment("L00321-01", "ma'ta", "L00320-01", "mata", "different")])
+    assert "unmarked-L00311-01" not in out and "fala" in out["unmarked-L00310-01"].alt_forms
+    assert "unmarked-L00321-01" in out                                   # steps 5 and 8: set aside, then an entry
+
+
+def test_step05_and_08_derived_form_with_another_meaning_is_set_aside_and_becomes_an_entry():
+    out, _ = run([rec("L00400-01", "tako", ["湖"]), rec("L00401-01", "tako", ["偷"], "direct", "ko")])
+    assert {"unmarked-L00400-01", "unmarked-L00401-01"} <= set(out)
+    assert out["unmarked-L00401-01"].roots == ["ko"]
+
+
+def test_step06_equivalent_takes_the_line_root_only_when_it_is_in_its_spelling():
+    out, _ = run([rec("L00020-01", "mi'araw", ["拿；抓住"], "direct", "'araw"), rec("L00020-02", "miala", ["拿；抓住"], "equiv", "'araw", "mi'araw"),
+                  rec("L00021-01", "pa'araw", ["出示"], "direct", "'araw"), rec("L00021-02", "sapa'araw", ["出示"], "equiv", "'araw", "pa'araw")])
     assert out["unmarked-L00020-02"].roots == []
+    assert out["unmarked-L00021-02"].roots == ["'araw"]
 
 
-def test_elsewhere_in_the_line_needs_the_root_in_its_spelling(no_tables):
-    out, _ = run([rec("L00030-01", "patapag", ["決定"], "direct", "tapag"), rec("L00030-02", "patapagan", ["訂婚"], "sub", "tapag"),
-                  rec("L00030-03", "mafcak", ["裂乾"], "sub", "tapag")])
-    assert out["unmarked-L00030-02"].roots == ["tapag"]
-    assert out["unmarked-L00030-03"].roots == []
+def test_step06_equivalent_merges_into_the_same_spelled_entry_with_roughly_the_same_definition():
+    out, _ = run([rec("L00060-01", "sapay", ["雪橇；滑條車"]), rec("L00060-02", "slic", ["雪橇；滑條車"], "equiv", head="sapay"),
+                  rec("L00070-01", "slic", ["滑條車；雪橇"])])
+    assert "unmarked-L00060-02" not in out
+    assert "= slic" in out["unmarked-L00060-01"].form_notes
+    assert [z for z, _ in out["unmarked-L00070-01"].zho] == ["滑條車；雪橇", "雪橇；滑條車"]
 
 
-def test_root_with_no_entry_gets_a_record_without_translation(no_tables):
-    out, _ = run([rec("L00040-01", "miaanag", ["藏，隱藏"], "direct", "aanag", label="F")])
-    made = out["F-L00040-r01"]
-    assert (made.form, made.zho, made.roots, made.root_ids) == ("aanag", [], ["aanag"], ["F-L00040-r01"])
-    assert out["F-L00040-01"].root_ids == ["F-L00040-r01"]
+def test_step06_equivalent_with_a_root_merges_into_the_entry_of_the_same_spelling_and_root():
+    out, _ = run([rec("L00500-01", "pa'araw", ["出示"], "direct", "'araw"), rec("L00501-02", "pa'araw", ["給看"], "equiv", "'araw", "x")])
+    assert "unmarked-L00501-02" not in out and [z for z, _ in out["unmarked-L00500-01"].zho] == ["出示", "給看"]
 
 
-def test_capitals_count(no_tables):
+def test_step07_root_maps_by_overlap_or_by_a_reading_and_is_refused_otherwise():
+    recs = lambda: [rec("L00600-01", "tako", ["湖"]), rec("L00601-01", "mitako", ["偷"], "direct", "tako")]
+    with pytest.raises(ValueError, match="root_readings.tsv"):
+        run(recs())
+    out, _ = run(recs(), readings=[reading("L00601-01", "mitako", "L00600-01", "tako", "refused")])
+    assert out["unmarked-L00601-01"].root_ids == ["unmarked-L00601-r01"]        # step 13: a record spelled like the head word
+    assert out["unmarked-L00600-01"].roots == []
+    out, _ = run(recs(), readings=[reading("L00601-01", "mitako", "L00600-01", "tako", "plausible")])
+    assert out["unmarked-L00601-01"].root_ids == ["unmarked-L00600-01"] and out["unmarked-L00600-01"].roots == ["tako"]
+
+
+def test_step07_of_two_same_spelled_entries_the_closer_definition_is_the_root_and_a_number_decides():
+    out, _ = run([rec("L00410-01", "piya'", ["蛤，蚶"]), rec("L00411-01", "piya'", ["張開"]), rec("L00412-01", "mipiya'", ["張開雙腳"], "direct", "piya'")])
+    assert out["unmarked-L00412-01"].root_ids == ["unmarked-L00411-01"]
+    a, b = rec("L00420-01", "cafay", ["同伴"], numbered=True), rec("L00421-01", "cafay", ["關心"], numbered=True)
+    a.form_notes, b.form_notes = ["sense 1"], ["sense 2"]
+    d = rec("L00422-01", "micafay", ["懸掛在肩上"], "direct", "cafay", numbered=True)
+    d.form_notes = ["root: cafay", "sense 2"]
+    out, _ = run([a, b, d])
+    assert out["unmarked-L00422-01"].root_ids == ["unmarked-L00421-01"]
+
+
+def test_step07_capitals_count():
     out, _ = run([rec("L00050-01", "Tiwa", ["樹神"]), rec("L00051-01", "patiwa", ["請樹神"], "direct", "tiwa")])
     assert out["unmarked-L00051-01"].root_ids == ["unmarked-L00051-r01"]
 
 
-def test_equivalent_is_not_repeated_when_the_word_has_the_same_definition_elsewhere(no_tables):
-    out, _ = run([rec("L00060-01", "sapay", ["雪橇；滑條車"]), rec("L00060-02", "slic", ["雪橇；滑條車"], "equiv", head="sapay"),
-                  rec("L00070-01", "slic", ["滑條車"])])
-    assert "unmarked-L00060-02" not in out
-    assert "= slic" in out["unmarked-L00060-01"].form_notes
-
-
-def test_equivalent_with_a_different_definition_is_kept_and_not_combined(no_tables):
+def test_step09_and_11_equivalent_with_another_meaning_becomes_an_entry_of_its_own():
     out, _ = run([rec("L00080-02", "sato", ["米的測量"], "equiv", head="tpeg"), rec("L00081-01", "sato", ["後果從句或比較級"])])
     assert {"unmarked-L00080-02", "unmarked-L00081-01"} <= set(out)
 
 
-def test_word_printed_twice_is_one_entry_with_the_shorter_of_two_nested_roots(no_tables):
-    out, _ = run([rec("L00090-01", "salo'afag", ["人類的神靈，靈魂"], "direct", "'afag"),
-                  rec("L00091-01", "salo'afag", ["人的神靈；靈魂"], "direct", "lo'afag")])
-    assert "unmarked-L00091-01" not in out
-    assert out["unmarked-L00090-01"].roots == ["'afag"]
+def test_step11_two_set_aside_equivalents_of_one_word_become_one_entry():
+    out, _ = run([rec("L00700-02", "hoka'", ["鬆開；放鬆"], "equiv", head="x"), rec("L00701-02", "hoka'", ["放鬆；鬆開"], "equiv", head="y")])
+    assert sum(1 for r in out.values() if r.form == "hoka'") == 1
 
 
-def test_word_printed_twice_under_unrelated_roots_keeps_both(no_tables):
-    out, _ = run([rec("L00100-01", "micias", ["瀑布的聲音"], "direct", "cias"), rec("L00101-01", "micias", ["瀑布的聲音"], "direct", "ciyas")])
-    assert out["unmarked-L00100-01"].roots == ["cias", "ciyas"]
-    assert len(out["unmarked-L00100-01"].root_ids) == 2
+def test_step13_one_root_record_per_spelling_and_file():
+    out, _ = run([rec("L00040-01", "miaanag", ["藏，隱藏"], "direct", "aanag", label="F"), rec("L00041-01", "paaanag", ["使藏"], "direct", "aanag", label="F")])
+    made = out["F-L00040-r01"]
+    assert (made.form, made.zho, made.roots, made.root_ids) == ("aanag", [], ["aanag"], ["F-L00040-r01"])
+    assert out["F-L00040-01"].root_ids == out["F-L00041-01"].root_ids == ["F-L00040-r01"]
 
 
-def test_different_definitions_stay_separate_and_numbered_words_are_never_combined(no_tables):
-    out, _ = run([rec("L00110-01", "tako", ["湖"]), rec("L00111-01", "tako", ["偷"]),
-                  rec("L00120-01", "tapag", ["原因，起源"], numbered=True), rec("L00121-01", "tapag", ["原因，起源"], numbered=True)])
-    assert {"unmarked-L00110-01", "unmarked-L00111-01", "unmarked-L00120-01", "unmarked-L00121-01"} <= set(out)
-
-
-def test_final_question_mark_goes_only_from_a_head_word_of_several_words(no_tables):
+def test_final_question_mark_goes_only_from_a_head_word_of_several_words():
     out, _ = run([rec("L00130-01", "ga'ay kiso？", ["你好嗎"]), rec("L00131-01", "hei！", ["是"])])
     assert out["unmarked-L00130-01"].form == "ga'ay kiso" and out["unmarked-L00131-01"].form == "hei！"
 

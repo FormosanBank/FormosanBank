@@ -1,23 +1,37 @@
 """Put the head-word records into the dictionary format.
 
-Called by build_amis_chinese_xml.py on the records of one build, before the files are written. In order it
+Called by build_amis_chinese_xml.py on the records of one build, before the files are written. After the
+preliminaries (one-word example records become entries; the book's affixes and dotted frames go; the notes
+"sense N" and "root: X" go, and the final ? or ! of a head word of several words), the entries and their roots are
+made in thirteen steps, each a function below:
 
-  1. moves the one-word records of data/oneword_examples_to_entries.tsv from the example files to the head-word
-     files, with their ids;
-  2. removes the entries of data/affix_removals.tsv (the book's affixes and frames written with dots);
-  3. removes the notes "sense N" and "root: X" (the root becomes an attribute), and the final ? or ! of a
-     head word of several words;
-  4. drops a record made from an equals sign (`A = B：definition` gives B the definition of A) when B has another
-     record with roughly the same definition, noting "= B" on A; where B appears only as an equivalent, in several
-     lines, records with roughly the same definition become one;
-  5. combines the records of a word the book prints more than once when their definitions are roughly the same;
-  6. gives each entry its root: the word printed before the dash of its line, for a form printed right after the
-     dash, and for a form printed elsewhere in the line when its spelling contains that word; no root for a form
-     given only after an equals sign; itself, for a head word printed with no root. A root with no entry of its
-     own gets a record with a form and no translation.
+   1  head words: an entry for every head-word line; numbered and same-spelled head words stay separate; no roots yet
+   2  a derived form (the form after the dash of `root - form`, or a later form of that line whose spelling
+      contains the root) that is spelled like no entry, glottal stops aside, is an entry naming that root
+   3  a derived form spelled exactly like an entry, with roughly the same definition, is merged into it
+   4  a derived form spelled like an entry but for glottal stops is merged when the two are judged the same word
+   5  the other derived forms are set aside
+   6  equivalents (forms given after an equals sign, and forms glossed inside another word's line): a form names
+      the line's root only if its spelling contains it; it is merged into an entry by the rules of step6(), or set
+      aside
+   7  a named root is mapped to the entry spelled exactly like it when their definitions overlap by a fifth, or,
+      where they do not, when the pair is read as related in data/root_readings.tsv; the
+      roots of data/near_root_links.tsv to a head word spelled slightly differently; an entry that becomes a root
+      and names none is its own root
+   8  the derived forms set aside in step 5 become entries
+   9  step 6 again for the forms it set aside
+  10  step 7 again for the roots not yet mapped
+  11  the forms still set aside become entries
+  12  step 7 again
+  13  a root still unmapped gets a record with a form and no translation, one per spelling in each file
 
-"Roughly the same definition": the two records share more than one Chinese character, and the shared characters
-are at least a third of the characters of the shorter definition.
+An entry that names no root and is the root of nothing has no root attributes.
+
+"Roughly the same definition" (a third): the two share more than one Chinese character, and the shared characters
+are at least a third of the characters of the shorter definition. "Overlap by a fifth": they share a character, and
+the shared characters are at least a fifth of the shorter definition. Where a form could go to several entries, it
+goes to the one whose definition overlaps most. A merge never repeats a definition. Forms are matched within their
+own file; roots are looked for in the entry's own file first, then in the others.
 
 Every table row names an id and the text it expects; a row that no longer matches stops the build.
 """
@@ -26,11 +40,13 @@ from __future__ import annotations
 import csv
 import re
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent / "data"
 CJK = re.compile(r"[㐀-鿿]")
+#: Chinese grammatical words: sharing one of these does not relate two definitions
+FUNCTION_WORDS = set("的了是不有在一之或和等地得被把使很某個要會可以如而與其所")
 
 
 def table(name: str) -> list[dict[str, str]]:
@@ -57,17 +73,32 @@ def line_tag(sid: str) -> str:
 
 
 def bare(text: str) -> str:
-    return spell(text).replace("'", "")
+    """A spelling without its glottal stops."""
+    return spell(text).replace("'", "").replace("^", "")
+
+
+def loose(text: str) -> str:
+    """A spelling as the root check compares it once glottal stops are set aside: no segmentation marks either."""
+    return re.sub(r"[-<>]", "", bare(text))
 
 
 def characters(rec) -> set[str]:
     return set(CJK.findall(" ".join(z for z, _ in rec.zho)))
 
 
+def strength(a, b) -> float:
+    x, y = characters(a), characters(b)
+    return len(x & y) / min(len(x), len(y)) if x and y else 0.0
+
+
 def roughly_same(a, b) -> bool:
     x, y = characters(a), characters(b)
     shared = x & y
     return bool(x and y) and len(shared) > 1 and len(shared) >= 0.33 * min(len(x), len(y))
+
+
+def share_content(a, b) -> bool:
+    return bool((characters(a) & characters(b)) - FUNCTION_WORDS)
 
 
 def components(items: list, same) -> list[list]:
@@ -96,181 +127,387 @@ def merge_into(keep, other) -> None:
     keep.alt_forms += [a for a in [other.form, *other.alt_forms] if spell(a) != spell(keep.form) and a not in keep.alt_forms]
     keep.other += [o for o in other.other if o not in keep.other]
     keep.fra += [f for f in other.fra if f not in keep.fra]
-    keep.printed_roots += [r for r in other.printed_roots if r not in keep.printed_roots]
-    keep.no_root = keep.no_root and other.no_root
 
 
-def apply(records: list) -> tuple[list, list[dict]]:
-    report: list[dict] = []
+def same_roots(a, b, exact: bool = False) -> bool:
+    """The two name the same roots (glottal stops aside unless `exact`); both must name one."""
+    key = spell if exact else bare
+    return bool(a.named) and sorted(map(key, a.named)) == sorted(map(key, b.named))
 
-    def log(action: str, rec, detail: str = "") -> None:
-        report.append({"action": action, "id": rec.sid, "file": rec.label, "form": rec.form, "detail": detail})
 
+def overlap(a, b, share: float) -> bool:
+    x, y = characters(a), characters(b)
+    shared = x & y
+    return bool(shared) and len(shared) >= share * min(len(x), len(y))
+
+
+def add_roots(keep, roots: list[str], run) -> None:
+    """A merged entry gains roots: of two roots where one contains the other, the shorter; otherwise both."""
+    for root in roots:
+        if root in keep.named:
+            continue
+        inside = [r for r in keep.named if bare(r) in bare(root) or bare(root) in bare(r)]
+        if inside:
+            old = inside[0]
+            short = min([old, root], key=lambda r: len(bare(r)))
+            keep.named[keep.named.index(old)] = short
+            run.log("two named roots, one inside the other: the shorter", keep, f"{old}, {root}")
+        else:
+            keep.named.append(root)
+            if len(keep.named) > 1:
+                run.log("two named roots, neither inside the other: both", keep, ", ".join(keep.named))
+
+
+class Run:
+    """The state of one pass through the steps."""
+
+    def __init__(self) -> None:
+        self.report: list[dict] = []
+        self.counts: Counter = Counter()
+        self.entries: list = []
+        self.by_exact: dict[tuple[str, str], list] = defaultdict(list)
+        self.by_bare: dict[tuple[str, str], list] = defaultdict(list)
+        self.judged: dict[tuple[str, str], dict] = {}
+        self.used: set[tuple[str, str]] = set()
+        self.unjudged: list[tuple] = []
+        self.notes_for: dict[tuple[str, str, str], list[str]] = defaultdict(list)
+        self.readings: dict[tuple[str, str], dict] = {}
+        self.used_readings: set[tuple[str, str]] = set()
+        self.unread: list[tuple] = []
+        self.refused: list[tuple] = []
+
+    def log(self, action: str, rec, detail: str = "") -> None:
+        self.report.append({"action": action, "id": rec.sid, "file": rec.label, "form": rec.form, "detail": detail})
+        self.counts[action] += 1
+
+    def add(self, rec, step: int) -> None:
+        rec.made_in = step
+        self.entries.append(rec)
+        self.by_exact[(rec.label, spell(rec.form))].append(rec)
+        self.by_bare[(rec.label, bare(rec.form))].append(rec)
+
+    def exact(self, rec) -> list:
+        return [] if rec.numbered else [e for e in self.by_exact.get((rec.label, spell(rec.form)), []) if not e.numbered]
+
+    def near(self, rec) -> list:
+        """Entries spelled like `rec` but for glottal stops (not exactly like it)."""
+        if rec.numbered:
+            return []
+        return [e for e in self.by_bare.get((rec.label, bare(rec.form)), []) if not e.numbered and spell(e.form) != spell(rec.form)]
+
+    def same_word(self, rec, entry) -> bool:
+        """Is `rec` the word `entry`, which is spelled like it but for glottal stops? Roughly the same definition:
+        yes. Otherwise the pair's reading in data/glottal_judgments.tsv."""
+        if roughly_same(rec, entry):
+            return True
+        key = (rec.sid, entry.sid)
+        row = self.judged.get(key)
+        if row is None:
+            self.unjudged.append((rec, entry))
+            return False
+        if gate(row["form"]) != gate(rec.form) or gate(row["entry_form"]) != gate(entry.form):
+            raise ValueError(f"glottal_judgments.tsv: {key} is not {row['form']!r} against {row['entry_form']!r}")
+        self.used.add(key)
+        return row["reading"] == "same"
+
+    def related(self, rec, entry) -> bool:
+        """The reading of data/root_readings.tsv for an entry and the entry spelled like its root, where their
+        definitions do not overlap by a fifth."""
+        key = (rec.sid, entry.sid)
+        row = self.readings.get(key)
+        if row is None:
+            self.unread.append((rec, entry))
+            return False
+        if gate(row["form"]) != gate(rec.form) or gate(row["root_entry_form"]) != gate(entry.form):
+            raise ValueError(f"root_readings.tsv: {key} is not {row['form']!r} under {row['root_entry_form']!r}")
+        self.used_readings.add(key)
+        if row["reading"] != "plausible":
+            self.refused.append((rec, entry))
+        return row["reading"] == "plausible"
+
+    def merge(self, home, rec, action: str) -> None:
+        merge_into(home, rec)
+        add_roots(home, rec.named, self)
+        if rec.origin in ("equiv", "sub") and spell(rec.line_head) and spell(rec.line_head) != spell(rec.form):
+            self.notes_for[(rec.label, line_tag(rec.sid), spell(rec.line_head))].append(f"= {rec.form}")
+        self.log(action, rec, home.sid)
+
+
+def closest(pool: list, rec):
+    return max(pool, key=lambda e: (strength(e, rec), -pool.index(e))) if pool else None
+
+
+def preliminaries(records: list, run: Run) -> tuple[list, list]:
     by_id = {r.sid: r for r in records}
-
-    # 1. one-word example records become entries
     for row in table("oneword_examples_to_entries.tsv"):
         rec = by_id.get(row["id"])
         texts = [z for z, _ in rec.zho] + [t for t, _ in rec.fra] if rec else []
         if rec is None or rec.kind != "examples" or gate(rec.form) != gate(row["form"]) or gate(row["translation"]) not in map(gate, texts):
             raise ValueError(f"oneword_examples_to_entries.tsv: {row['id']} is not the example {row['form']!r} {row['translation']!r}")
         rec.kind, rec.origin = "headwords", "head"
-        log("example record moved to the head-word file", rec)
-
-    # 2. affixes and dotted frames
+        run.log("example record moved to the head-word file", rec)
     gone: set[int] = set()
     for row in table("affix_removals.tsv"):
         rec = by_id.get(row["id"])
         if rec is None or rec.kind != "headwords" or gate(rec.form) != gate(row["form"]) or gate(rec.zho[0][0] if rec.zho else "") != gate(row["translation"]):
             raise ValueError(f"affix_removals.tsv: {row['id']} is not the entry {row['form']!r} {row['translation']!r}")
         gone.add(id(rec))
-        log("removed: " + row["reason"], rec)
+        run.log("removed: " + row["reason"], rec)
     records = [r for r in records if id(r) not in gone]
-
     heads = [r for r in records if r.kind == "headwords"]
-
-    # 3. notes that become attributes or go; final ? and ! of a head word of several words
     for rec in heads:
-        rec.printed_roots = []          # roots the book prints for this record
-        rec.no_root = False             # True: the line names a root, but not for this form
-        root = spell(rec.line_root)
+        sense = next((re.match(r"sense (\d+)", n) for n in rec.form_notes if n.startswith("sense ")), None)
+        rec.sense = int(sense.group(1)) if sense else None      # the book's number on the word, or on its root
+        rec.named, rec.targets, rec.made_in = [], [], 0
         rec.form_notes = [n for n in rec.form_notes if not n.startswith(("sense ", "root: "))]
         if len(rec.form.split()) > 1 and re.search(r"[?？!！]$", rec.form):
             old = rec.form
             rec.form = re.sub(r"\s*[?？!！]+$", "", rec.form)
-            log("final ? or ! removed from a head word of several words", rec, old)
-        if not root:
-            continue
-        if rec.origin == "direct":
-            rec.printed_roots = [root]
-        elif rec.origin == "sub" and bare(root) in bare(rec.form):
-            rec.printed_roots = [root]
-        else:                            # after an equals sign, or elsewhere without the root in its spelling
-            rec.no_root = True
-            log("no root: " + ("given after an equals sign" if rec.origin == "equiv" else "its spelling does not contain the line's root"), rec, root)
+            run.log("final ? or ! removed from a head word of several words", rec, old)
+    return records, heads
 
-    # 4. equivalents
-    by_word: dict[tuple[str, str], list] = defaultdict(list)
-    for rec in heads:
-        if not rec.numbered:
-            by_word[(rec.label, spell(rec.form))].append(rec)
-    notes_for: dict[tuple[str, str], list[str]] = defaultdict(list)     # (line tag, head form) -> "= B"
-    dropped: set[int] = set()
-    for (label, word), recs in sorted(by_word.items()):
-        equiv = [r for r in recs if r.origin == "equiv"]
-        other = [r for r in recs if r.origin != "equiv"]
-        if other:
-            for r in equiv:
-                if any(roughly_same(r, o) for o in other):
-                    dropped.add(id(r))
-                    notes_for[(line_tag(r.sid), spell(r.line_head))].append(f"= {r.form}")
-                    log("equivalent not repeated: the word has a record with roughly the same definition", r, r.line_head)
-                else:
-                    r.apart = True       # a different definition: kept, never combined
-        elif len(equiv) > 1:
-            for group in components(sorted(equiv, key=lambda r: r.sid), roughly_same):
-                for r in group[1:]:
-                    merge_into(group[0], r)
-                    dropped.add(id(r))
-                    log("combined: given as an equivalent in several lines with roughly the same definition", r, group[0].sid)
-    for rec in heads:
-        extra = notes_for.get((line_tag(rec.sid), spell(rec.form)))
-        if extra and id(rec) not in dropped:
-            rec.form_notes += [n for n in dict.fromkeys(extra) if n not in rec.form_notes]
-    heads = [r for r in heads if id(r) not in dropped]
 
-    # 5. words printed more than once
-    by_word = defaultdict(list)
-    for rec in heads:
-        if not rec.numbered and rec.origin != "equiv":
-            by_word[(rec.label, spell(rec.form))].append(rec)
-    dropped = set()
-    for (label, word), recs in sorted(by_word.items()):
-        if len(recs) < 2:
-            continue
-        for group in components(sorted(recs, key=lambda r: r.sid), roughly_same):
-            for r in group[1:]:
-                merge_into(group[0], r)
-                dropped.add(id(r))
-                log("combined: printed more than once with roughly the same definition", r, group[0].sid)
-            if len(group) > 1:
-                roots = group[0].printed_roots
-                if len(roots) > 1 and all(bare(a) in bare(b) or bare(b) in bare(a) for a in roots for b in roots):
-                    shortest = min(roots, key=lambda r: (len(bare(r)), roots.index(r)))
-                    log("two printed roots, one inside the other: the shorter root", group[0], ", ".join(roots))
-                    group[0].printed_roots = [shortest]
-                elif len(roots) > 1:
-                    log("two printed roots, neither inside the other: both", group[0], ", ".join(roots))
-    heads = [r for r in heads if id(r) not in dropped]
+def is_derived(rec) -> bool:
+    root = spell(rec.line_root)
+    if not root or root == spell(rec.form) or rec.origin == "equiv":
+        return False
+    return rec.origin == "direct" or (rec.origin == "sub" and bare(root) in bare(rec.form))
 
-    # 6. roots
-    links = {spell(r["root"]): r for r in table("near_root_links.tsv")}
+
+def is_head(rec) -> bool:
+    return not is_derived(rec) and rec.origin in ("head", "direct", "")
+
+
+def step1(heads: list, run: Run) -> None:
+    for rec in heads:
+        if is_head(rec):
+            run.add(rec, 1)
+            run.counts["01 head words" + (" numbered by the book" if rec.numbered else "")] += 1
+
+
+def step2(derived: list, run: Run) -> list:
+    """Returns the derived forms that are spelled like an entry (for steps 3 to 5)."""
+    rest = []
+    for rec in derived:
+        rec.named = [spell(rec.line_root)]
+        if run.exact(rec) or run.near(rec):
+            rest.append(rec)
+        else:
+            run.add(rec, 2)
+            run.counts["02 derived forms made entries (spelled like no entry)"] += 1
+    return rest
+
+
+def try_derived(rec, run: Run, step: str) -> bool:
+    """Steps 3 and 4 for one derived form."""
+    home = closest([e for e in run.exact(rec) if roughly_same(e, rec)], rec)
+    if home is not None:
+        run.merge(home, rec, f"{step} derived form merged into the entry of the same spelling (roughly the same definition)")
+        return True
+    if not run.exact(rec):
+        home = closest([e for e in run.near(rec) if run.same_word(rec, e)], rec)
+        if home is not None:
+            run.merge(home, rec, f"{step} derived form merged into an entry spelled like it but for glottal stops")
+            return True
+    return False
+
+
+def step3_4_5(rest: list, run: Run) -> list:
+    aside = []
+    for rec in rest:
+        if not try_derived(rec, run, "03-04"):
+            aside.append(rec)
+            run.counts["05 derived forms set aside"] += 1
+    return aside
+
+
+def try_equivalent(rec, run: Run, step: str) -> bool:
+    """Step 6 for one form: merge it into an entry, or not."""
+    exact, near = run.exact(rec), run.near(rec)
+    if rec.named:
+        pools = [("a1 same spelling and same root", [e for e in exact if same_roots(e, rec, exact=True)]),
+                 ("a2 same spelling and root but for glottal stops, roughly the same definition",
+                  [e for e in exact + near if same_roots(e, rec) and roughly_same(e, rec)]),
+                 ("a3 same spelling, the entry names no root, roughly the same definition",
+                  [e for e in exact if not e.named and roughly_same(e, rec)]),
+                 ("a4 an entry with no root spelled like it but for glottal stops, judged the same word",
+                  [e for e in near if not e.named and not exact and run.same_word(rec, e)])]
+    else:
+        pools = [("b1 same spelling, the entry names no root, roughly the same definition", [e for e in exact if not e.named and roughly_same(e, rec)]),
+                 ("b2 same spelling, the entry names a root, roughly the same definition", [e for e in exact if e.named and roughly_same(e, rec)]),
+                 ("b3 an entry spelled like it but for glottal stops, judged the same word",
+                  [e for e in near if not exact and run.same_word(rec, e)])]
+    for name, pool in pools:
+        home = closest(pool, rec)
+        if home is not None:
+            run.merge(home, rec, f"{step} equivalent merged: {name}")
+            return True
+    return False
+
+
+def equivalent_root(rec) -> None:
+    root = spell(rec.line_root)
+    rec.named = [root] if root and bare(root) in bare(rec.form) and root != spell(rec.form) else []
+
+
+def step6(equivalents: list, run: Run) -> list:
+    aside = []
+    for rec in equivalents:
+        equivalent_root(rec)
+        if not try_equivalent(rec, run, "06"):
+            aside.append(rec)
+            run.counts["06 equivalents set aside"] += 1
+    return aside
+
+
+def step7(links: dict, by_id: dict, run: Run, step: str) -> None:
+    """Map the roots not yet mapped."""
+    labels = sorted({e.label for e in run.entries})
+    for rec in list(run.entries):
+        while len(rec.targets) < len(rec.named):
+            rec.targets.append(None)
+        for k, root in enumerate(rec.named):
+            if rec.targets[k] is not None:
+                continue
+            found = [e for label in dict.fromkeys([rec.label, "unmarked", *labels])
+                     for e in run.by_exact.get((label, root), []) if e is not rec]
+            target = None
+            numbered = [e for e in found if e.numbered and rec.sense is not None and e.sense == rec.sense]
+            if numbered:
+                target = numbered[0]
+                run.counts[f"{step} root mapped by the book's number"] += 1
+            else:
+                for label in dict.fromkeys(e.label for e in found):
+                    tier = [e for e in found if e.label == label]
+                    passed = [e for e in tier if not e.zho or not rec.zho or overlap(e, rec, 0.2)]
+                    good = passed or [e for e in tier if run.related(rec, e)]
+                    if good:
+                        target = closest(good, rec) if passed else good[0]
+                        run.counts[f"{step} root mapped to the entry spelled like it: " + ("definitions overlap by a fifth" if passed else "read as related")] += 1
+                        break
+                if target is None and not found and root in links:
+                    target = by_id[links[root]["entry_id"]]
+                    links[root]["used"] = True
+                    run.counts[f"{step} root linked to a head word spelled slightly differently"] += 1
+            rec.targets[k] = target
+            if target is not None and not target.named and not getattr(target, "own_root", False):
+                target.own_root = True
+                run.counts[f"{step} entry that is a root and names none: its own root"] += 1
+
+
+def step8(aside: list, run: Run) -> None:
+    for rec in aside:
+        if not try_derived(rec, run, "08"):
+            run.add(rec, 8)
+            run.counts["08 set-aside derived forms made entries"] += 1
+
+
+def step9(aside: list, run: Run) -> list:
+    left = []
+    for rec in aside:
+        if not try_equivalent(rec, run, "09"):
+            left.append(rec)
+    return left
+
+
+def step11(left: list, run: Run) -> None:
+    for rec in left:
+        if not try_equivalent(rec, run, "11"):
+            run.add(rec, 11)
+            run.counts["11 set-aside equivalents made entries"] += 1
+
+
+def step13(run: Run) -> list:
+    made: dict[tuple[str, str], object] = {}
+    new: list = []
+    for rec in sorted((e for e in run.entries if e.named), key=lambda r: r.sid):
+        for k, (root, target) in enumerate(zip(rec.named, rec.targets)):
+            if target is not None:
+                continue
+            key = (rec.label, root)
+            if key not in made:
+                stem = f"{rec.label}-{line_tag(rec.sid)}-r"
+                number = sum(1 for other in made.values() if other.sid.startswith(stem)) + 1
+                made[key] = type(rec)(rec.label, "headwords", f"{stem}{number:02d}", root, [], [], origin="root")
+                made[key].named, made[key].targets, made[key].sense, made[key].made_in = [], [], None, 13
+                new.append(made[key])
+                twin = bool(run.by_exact.get(key))
+                run.log("13 root record made" + (": spelled like an entry whose definition does not overlap" if twin else ""), made[key], f"first named by {rec.form}")
+            rec.targets[k] = made[key]
+    return new
+
+
+def write_roots(run: Run, new: list) -> None:
+    for rec in new:
+        rec.roots, rec.root_ids = [spell(rec.form)], [rec.sid]
+    for rec in run.entries:
+        if rec.named:
+            pairs = [(t.form if t.origin != "root" and loose(t.form) != loose(r) else r, t.sid) for r, t in zip(rec.named, rec.targets)]
+            if any(re.search("[,，]", r) for r, _ in pairs):
+                run.log("no root written: a comma cannot be written inside the root attributes", rec)
+                continue
+            rec.roots, rec.root_ids = [spell(r) for r, _ in pairs], [i for _, i in pairs]
+            if len(pairs) > 1:
+                run.log("several roots", rec, ", ".join(rec.roots))
+            run.counts["entries that name a root"] += 1
+        elif getattr(rec, "own_root", False) and not re.search("[,，]", rec.form):
+            rec.roots, rec.root_ids = [spell(rec.form)], [rec.sid]
+            run.counts["entries their own root"] += 1
+        else:
+            run.counts["entries with no root attributes"] += 1
+
+
+def run_steps(records: list) -> tuple[Run, list, list, dict]:
+    run = Run()
+    records, heads = preliminaries(records, run)
+    run.judged = {(r["id"], r["entry_id"]): r for r in table("glottal_judgments.tsv")}
+    run.readings = {(r["id"], r["root_entry_id"]): r for r in table("root_readings.tsv")}
+    links = {spell(r["root"]): dict(r) for r in table("near_root_links.tsv")}
     by_id = {r.sid: r for r in heads}
     for root, row in links.items():
         target = by_id.get(row["entry_id"])
         if target is None or gate(target.form) != gate(row["entry_form"]):
             raise ValueError(f"near_root_links.tsv: {row['entry_id']} is not the entry {row['entry_form']!r}")
-    entries_of: dict[str, list] = defaultdict(list)
-    for rec in heads:
-        entries_of[spell(rec.form)].append(rec)
-    made: dict[tuple[str, str], object] = {}
-    new: list = []
-    used_links: set[str] = set()
-    for rec in sorted(heads, key=lambda r: r.sid):
-        if rec.no_root and not rec.printed_roots:
-            continue
-        if re.search("[,，]", rec.form):          # a comma cannot be written inside the root attributes
-            log("no root written: the form contains a comma", rec)
-            continue
-        if not rec.printed_roots:
-            rec.roots, rec.root_ids = [spell(rec.form)], [rec.sid]
-            continue
-        roots, ids = [], []
-        for root in rec.printed_roots:
-            if root == spell(rec.form):
-                target = rec
-            else:
-                found = [r for r in entries_of.get(root, []) if r is not rec]
-                # the word before the dash is a head word of the book: where the spelling has one record that is
-                # the head word of its own line, that record is the root's entry, whatever else is spelled like it
-                own_line = [r for r in found if r.origin == "head"]
-                found = own_line or found
-                same_file = [r for r in found if r.label == rec.label]
-                plain = [r for r in found if r.label == "unmarked"]
-                pool = same_file or plain or found
-                if len(pool) > 1:
-                    log("no root written: the root is spelled like several entries", rec, f"{root}: " + ", ".join(r.sid for r in pool))
-                    roots = None
-                    break
-                if pool:
-                    target = pool[0]
-                elif root in links:
-                    target = by_id[links[root]["entry_id"]]
-                    used_links.add(root)
-                    log("root linked to a head word spelled slightly differently", rec, f"{root} -> {target.form}")
-                else:
-                    key = (rec.label, root)
-                    if key not in made:
-                        stem = f"{rec.label}-{line_tag(rec.sid)}-r"
-                        number = sum(1 for other in made.values() if other.sid.startswith(stem)) + 1
-                        made[key] = type(rec)(rec.label, "headwords", f"{stem}{number:02d}", root, [], [], origin="root")
-                        made[key].roots, made[key].root_ids = [root], [made[key].sid]
-                        made[key].printed_roots, made[key].no_root = [], False
-                        new.append(made[key])
-                        log("record added for a root with no entry", made[key], f"first named by {rec.form}")
-                    target = made[key]
-            roots.append(root)
-            ids.append(target.sid)
-        if roots is None:
-            continue
-        rec.roots, rec.root_ids = roots, ids
-        if len(roots) > 1:
-            log("several roots", rec, ", ".join(roots))
-    missing = set(links) - used_links
+    ordered = sorted(heads, key=lambda r: r.sid)
+    step1(ordered, run)
+    aside5 = step3_4_5(step2([r for r in ordered if is_derived(r)], run), run)
+    aside6 = step6([r for r in ordered if not is_derived(r) and not is_head(r)], run)
+    step7(links, by_id, run, "07")
+    step8(aside5, run)
+    left9 = step9(aside6, run)
+    step7(links, by_id, run, "10")
+    step11(left9, run)
+    step7(links, by_id, run, "12")
+    new = step13(run)
+    write_roots(run, new)
+    for rec in run.entries:
+        extra = run.notes_for.get((rec.label, line_tag(rec.sid), spell(rec.form)))
+        if extra:
+            rec.form_notes += [n for n in dict.fromkeys(extra) if n not in rec.form_notes]
+    return run, records, new, links
+
+
+def apply(records: list) -> tuple[list, list[dict]]:
+    run, records, new, links = run_steps(records)
+    if run.unjudged:
+        lines = "\n".join(f"  {r.sid}\t{r.form}\t{t.sid}\t{t.form}" for r, t in run.unjudged[:20])
+        raise ValueError(f"glottal_judgments.tsv: {len(run.unjudged)} pair(s) have no reading, e.g.\n{lines}")
+    unused = set(run.judged) - run.used
+    if unused:
+        raise ValueError(f"glottal_judgments.tsv: {len(unused)} row(s) match no pair the build compares, e.g. {sorted(unused)[:5]}")
+    run.unread = list({(id(r), id(t)): (r, t) for r, t in run.unread}.values())
+    if run.unread:
+        lines = "\n".join(f"  {r.sid}\t{r.form}\t{t.sid}\t{t.form}" for r, t in run.unread[:20])
+        raise ValueError(f"root_readings.tsv: {len(run.unread)} pair(s) fail the overlap test and have no reading, e.g.\n{lines}")
+    unused = set(run.readings) - run.used_readings
+    if unused:
+        raise ValueError(f"root_readings.tsv: {len(unused)} row(s) match no pair the build compares, e.g. {sorted(unused)[:5]}")
+    missing = [r for r, row in links.items() if not row.get("used")]
     if missing:
         raise ValueError(f"near_root_links.tsv: no entry names the root(s) {sorted(missing)}")
-    kept = {id(r) for r in heads}
-    return [r for r in records if r.kind != "headwords" or id(r) in kept] + new, report
+    kept = {id(r) for r in run.entries}
+    run.report.append({"action": "COUNTS", "id": "", "file": "", "form": "", "detail": "; ".join(f"{k}: {v}" for k, v in sorted(run.counts.items()))})
+    return [r for r in records if r.kind != "headwords" or id(r) in kept] + new, run.report
 
 
 def write_report(report: list[dict], path: Path) -> None:

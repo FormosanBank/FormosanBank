@@ -1,7 +1,7 @@
 # Cuerq & Pourrias (2002) Amis–Chinese Dictionary
 
 The Amis–Chinese dictionary of Gérard Cuerq and Louis Pourrias (2002), with French translations for its first four
-pages from the Poinsot/Pourrias Amis–French dictionary: 27,548 entries and examples in Amis and Sakizaya, each with its
+pages from the Poinsot/Pourrias Amis–French dictionary: 27,721 entries and examples in Amis and Sakizaya, each with its
 Chinese translation, printed page and line. The corpus folder is `Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/`.
 
 **Status:** built, cleaned, standardized, tested and validated (2026-10-18). Open items deliberately left for later are
@@ -39,8 +39,8 @@ dictionary of Maurice Poinsot and Louis Pourrias. The book labels many entries a
 to: 南方話 {S}, 北方話 {N}, 鳳林話 {F}, 富田語 {T} and Zakiraya 話 {Z}.
 
 This corpus contains the dictionary's head words and the derived forms and equivalents listed under them, each with its
-Chinese definition, plus the Amis example sentences printed in the entries with their Chinese translations: 23,341
-head-word entries (2,521 of them records for a root the book names but does not define) and 4,207 examples in all. The text comes from the g0v community's crowd transcription, typed twice
+Chinese definition, plus the Amis example sentences printed in the entries with their Chinese translations: 23,514
+head-word entries (2,912 of them records for a root the book names but does not define) and 4,207 examples in all. The text comes from the g0v community's crowd transcription, typed twice
 (2017 and 2020) line by line against the page scans, and every entry records the printed page and line it came from. The
 French translations of the first four pages, hand-checked upstream, are included alongside the Chinese.
 
@@ -66,8 +66,8 @@ There is no audio: the source is a printed dictionary, and no XML file has an `A
 #### What the XML contains
 
 Every `S` has a `kindOf="original"` `FORM` (the book's spelling), a `kindOf="standard"` `FORM` (Ortho113) and a standard
-`PHON`. All but 2,647 of the 27,548 `S` also have one or more Chinese `TRANSL` (the first is the main reading, the rest
-`ver="alt"`). Of the 2,647 without Chinese, 2,521 are records for a root that has no entry of its own. The other 126
+`PHON`. All but 3,038 of the 27,721 `S` also have one or more Chinese `TRANSL` (the first is the main reading, the rest
+`ver="alt"`). Of the 3,038 without Chinese, 2,912 are records for a root that has no entry of its own. The other 126
 are 105 with no translation at all (88 examples the book prints without a
 translation and 17 head words with no Chinese gloss), 11 with only a French translation (10 from the 9 French entries
 of pages 1–4 kept separate, `french_decisions.tsv` decision `separate`, one of them filed under both N and Z; and the
@@ -78,8 +78,8 @@ notes give the printed page and line (`printed p.123 l.04`).
 
 The head-word files are dictionary files (`dictionary="yes"` on `TEXT`); the example files are ordinary files. A
 head-word entry names its root in `original_root`, `standard_root` and `root_id` where the book prints one (see
-[Notes and caveats](#notes-and-caveats)): 22,099 entries have root attributes, 15,108 of them as their own root, and
-1,258 have none.
+[Notes and caveats](#notes-and-caveats)): 12,331 entries have root attributes, 4,807 of them as their own root (the 2,912 root records and 1,895 others), and
+11,183 have none.
 
 `S` ids name the file's label and the source line: `<label>-L<line>-<nn>` for head words, `<label>-L<line>-e<nn>` for
 examples (with `-1`, `-2` for alternative sentences), `-s<part>` after the line number for an entry split off a source
@@ -124,19 +124,40 @@ covered by the dictionary's licence. This section records source evidence and sc
 
 **One entry per word.** A head word and each form listed with it (derived forms, `=` equivalents, and pairs of forms
 printed with one shared definition) are separate entries. Forms that differ by one or two letters within one line and
-dialect, with identical translations, are kept together as alternative spellings of one entry. A word the book prints
-more than once, at its own place and again under its root, is one entry when its definitions are roughly the same
-(they share more than one Chinese character, and the shared characters are at least a third of the shorter
-definition); otherwise the printings stay separate entries. A word given as an equivalent of another (`A = B：definition`)
-is not repeated when it has an entry with roughly the same definition; A then carries the note `= B`.
+dialect, with identical translations, are kept together as alternative spellings of one entry. The book's numbered
+words, and head words it prints twice with the same spelling, are separate entries. "Roughly the same definition"
+below means that two definitions share more than one Chinese character and that the shared characters are at least a
+third of the shorter definition.
 
 **Roots.** The root of an entry is the word the book prints before the dash at the start of its line
-(`'aca - mi'aca：買`). A form printed right after the dash has that root. A form printed later in the same line has it
-only when its spelling contains the root. A form given only after an equals sign has no root. A head word printed
-with no root is its own root. A root with no entry of its own has a record with a form and no translation. Where the
-book prints a word under two roots and one root is contained in the other, the entry has the shorter root. Capital
-letters count: a root is matched to a head word only when the spelling is the same. 409 entries have no root because
-the root is spelled like several head words and the book does not say which one is meant.
+(`'aca - mi'aca：買`). A derived form is the form after the dash, or a later form of the line whose spelling contains
+the root. An equivalent is a form given after an equals sign, or glossed inside another word's line; it names the
+line's root only if its spelling contains it. The entries and their roots are made in thirteen steps. A merge keeps
+each distinct definition once and happens only within one file. A form that could go to several entries goes to
+the one whose definition shares the most with it.
+
+| Step | What it does | Count |
+| --- | --- | --- |
+| 1 | Every head-word line is an entry, with the root it names, if any. Numbered words and head words printed twice are separate entries. | 10,845 entries (367 numbered) |
+| 2 | A derived form spelled like no entry (glottal stops aside) is an entry that names its root. | 6,305 entries |
+| 3 | A derived form spelled like an entry, with roughly the same definition, is merged into it; the entry gains the root. | 796 merged |
+| 4 | A derived form spelled like an entry but for glottal stops is merged into it when the two were read as one word (`CodeAndDocs/data/glottal_judgments.tsv`). | 45 merged |
+| 5 | The other derived forms are held back. | 396 |
+| 6 | An equivalent is merged into an entry of the same spelling and root; or of the same spelling, with roughly the same definition; or spelled like it but for glottal stops and read as the same word. The head word of its line then carries the note `= B`. The others are held back. | 1,527 merged; 3,295 held back |
+| 7 | A named root is mapped to the entry spelled like it when their definitions share a Chinese character that is at least a fifth of the shorter one, or when the pair was read as related (`CodeAndDocs/data/root_readings.tsv`). A number the book prints on a derived form selects the numbered word. An entry that becomes a root and names none is its own root. | 2,885 mapped (1,831 by shared characters, 1,054 by reading); 42 by number; 11 by the table below; 1,464 entries their own root |
+| 8 | The derived forms of step 5 become entries, each first tried against the entries made just before it. | 383 entries; 13 merged |
+| 9 | Step 6 again for the equivalents it held back. | 35 merged |
+| 10 | Step 7 again for the roots not yet mapped. | 182 mapped (92; 90); 32 entries their own root |
+| 11 | The equivalents still held back become entries, each first tried against the entries made just before it. | 3,069 entries; 191 merged |
+| 12 | Step 7 again. | 748 mapped (514; 234); 2 by the table below; 398 entries their own root |
+| 13 | A named root still unmapped gets a record with a form and no translation, one per spelling in each file. | 2,912 records (236 spelled like an entry whose definition is unrelated) |
+
+An entry that names no root and is the root of nothing has no root attributes (11,183 entries). Where the book
+prints a word under two roots and one root is contained in the other, the entry has the shorter root (116); otherwise
+it has both (25). A root is looked for in the entry's own file first, then in the others. Capital
+letters count: a root is matched to a head word only when the spelling is the same. Seven roots that differ from a
+head word by a glottal stop or a mark are linked to it (`CodeAndDocs/data/near_root_links.tsv`); the corpus's
+`CodeAndDocs/qc_settings.json` tells the root check to accept that difference.
 
 **Affixes.** Head words whose definition calls them an affix (綴), and frames written with dots (`ni…an`), are not
 entries.
@@ -247,12 +268,12 @@ All the rules below were set by the maintainer, card by card, on the decision pa
 - **One `S` per defined form.** A derived form or an equivalent (`X - Y = Z`) gets its own record at this stage.
 - **Dictionary format.** `dictionary_format.py` then works on all the head-word records together. It moves the
   records of `data/oneword_examples_to_entries.tsv` (5) from the example files to the head-word files; removes the
-  entries of `data/affix_removals.tsv` (103); removes the final `?` or `!` of a head word of several words; drops a
-  record made from an equals sign when the word has another record with roughly the same definition, and combines
-  the records of a word printed more than once when their definitions are roughly the same; and writes each entry's
-  root as described in Notes and caveats, adding a record for each root that has no entry. Seven roots that differ
-  slightly from a head word are linked to it by `data/near_root_links.tsv`. Every table row names an id and the text
-  it expects, and the build stops if a row no longer matches.
+  entries of `data/affix_removals.tsv` (103); removes the final `?` or `!` of a head word of several words; and then
+  makes the entries and their roots in the thirteen steps of Notes and caveats, one function per step. The readings
+  of steps 4 and 6 are `data/glottal_judgments.tsv` (139 pairs: 46 the same word, 93 different) and those of steps
+  7, 10 and 12 are `data/root_readings.tsv` (2,337 pairs: 1,406 plausible, 931 refused); a pair the build has to
+  read that has no row stops the build. Every table row names an id and the text it expects, and the build stops if a row
+  no longer matches.
 - **Dialect markers.** Before the colon, a marker belongs to its `=` group. After the colon, it belongs to its `；` piece.
   An item marked with several dialects goes into each of their files, and a reading marked for one dialect goes into
   that file only.
@@ -349,10 +370,10 @@ independent of the build. It covers the pinned source files (hashes), the file l
 is lost (every source line, Amis word and Chinese run appears somewhere), the rulings, and reproducibility.
 It reads the tree as it is before the dictionary-format step, which it builds into a temporary folder.
 `CodeAndDocs/tests/test_dictionary_format.py` checks that step, on small made-up records and on `XML/`.
-`CodeAndDocs/tests/test_source_accounting.py` checks that every one of the source's 17,930 lines is in `XML/` (17,207),
+`CodeAndDocs/tests/test_source_accounting.py` checks that every one of the source's 17,930 lines is in `XML/` (17,185),
 rejected with a reason (61: 10 ruled exclusions in `exclusions.tsv`, 51 printed continuations joined to the line
 above in `line_wraps.tsv`), or a line whose every record the dictionary-format step removed or combined into another
-line's entry (670, named in that step's report). Current result: **81 of 83 pass**. The 2 failing tests
+line's entry (684, named in that step's report). Current result: **86 of 88 pass**. The 2 failing tests
 (`test_mixed_marker_pieces_are_accounted_for`, `test_every_item_in_a_dialect_file_was_marked_with_that_dialect`) are the
 25 unruled mixed-marker lines listed under “Known gaps” in Notes and caveats. They are expected to fail until those lines are decided.
 
