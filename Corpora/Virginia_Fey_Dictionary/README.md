@@ -5,7 +5,7 @@ Example sentences and phrases from Virginia Fey's (1986) *Amis Dictionary*
 2,024 Amis example records with English and Mandarin readings from Virginia
 Fey’s dictionary and its maintained digital edition. The current development
 output contains 2,024 S records, in
-`XML/Amis/Amis.xml`, and 4,708 headword entries, in `XML/Amis/Amis_headwords.xml`. It preserves source spelling and multiple meanings; no
+`XML/Amis/Amis.xml`, and 4,707 headword entries, in `XML/Amis/Amis_headwords.xml`. It preserves source spelling and multiple meanings; no
 audio or W/M analysis is supplied. This candidate remains under review. The
 statistics below describe the checked-in candidate XML. On the old
 documentation site this corpus was called Virginia Fey's Amis Dictionary. Two
@@ -97,10 +97,11 @@ Commercial AI use requires prior written permission.
 - The source does not name the root of any entry, so no entry carries root attributes. Its see-also column mixes
   related words, roots and derived words; it is kept as a note on the `FORM` (`See also: …`).
 
-- 18 entries have no translation: 12 whose translations in the source are placeholders (`(No English)`,
-  `[無中文解釋]`, `N/A`) and 6 whose only content is a reference to another word or to the book's appendix. A
-  reference to another Amis word or to an appendix of the printed book is in the `FORM`'s notes, not in the
-  translation.
+- 20 entries have no translation: 12 whose translations in the source are placeholders (`(No English)`,
+  `[無中文解釋]`, `N/A`), 5 whose only content is a reference to another word, and 3 whose only content says
+  which word they are the stem of (`stem of maledo`). A reference to another Amis word or to an appendix of the
+  printed book, and a statement of a word's stem or source word, are in the `FORM`'s notes, not in the
+  translation. An entry whose only content is a reference to the appendix is not published.
 
 - The digital source was checked against raw text, corrected Word files and
   conversion history. This is not a complete review of the printed dictionary.
@@ -255,7 +256,9 @@ order and stops at the first failure (`set -euo pipefail`).
    | `remove_sentence` | 3 | a sentence record that repeats an entry is removed |
    | `remove_affix` | 4 | an entry the source calls a prefix or suffix is removed (affixes get no entry) |
    | `remove_translation` | 26 | a placeholder (`[No English]`, `[無中文解釋]`, `N/A`) is removed |
-   | `move_to_note` | 116 | a reference to another Amis word or to the book's appendix leaves the translation and goes to the `FORM`'s notes |
+   | `move_to_note` | 125 | a reference to another Amis word or to the book's appendix, or a statement of the word's stem or source word, leaves the translation and goes to the `FORM`'s notes |
+   | `reword_translation` | 2 | a translation is reworded: an appendix reference at the end of a definition is dropped, and a misspelled English word (`kness`) is corrected |
+   | `remove_entry` | 1 | an entry left with no translation and only an appendix reference is removed |
    | `retag_translation`, `add_translation`, `example_to_sentence` | 3 | three sheet rows typed into the wrong column are put right: an English text in the Chinese column is tagged English, a Chinese word inside the English cell becomes the Chinese translation, and an example typed into the definition columns becomes a sentence record |
    | `repair_see_also` | 15 | a see-also value that lost its first letters in the sheet is restored from the upstream text |
 

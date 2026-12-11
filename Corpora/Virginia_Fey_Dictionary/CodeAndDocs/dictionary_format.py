@@ -13,9 +13,11 @@ Columns of the table: id, action, lang, expects, new_text, note.
   remove_sentence     the sentence record (expects = its FORM) is removed
   sentence_to_entry   the sentence record (expects = its FORM) becomes an entry, same id
   remove_affix        the entry (expects = its FORM) is removed: affixes get no entry
+  remove_entry        the entry (expects = its FORM) is removed: it has no translation
   remove_translation  the TRANSL of that language whose text is `expects` is removed
   move_to_note        that TRANSL becomes `new_text` (removed if empty); `note` is added
                       to the FORM's notes
+  reword_translation  that TRANSL becomes `new_text`; nothing goes to the notes
   retag_translation   that TRANSL (lang = the language it is tagged now) is tagged `new_text`
   add_translation     a TRANSL of that language with the text `new_text` is added
                       (expects = the entry's FORM)
@@ -36,7 +38,7 @@ XML_NS = "http://www.w3.org/XML/1998/namespace"
 LANG = f"{{{XML_NS}}}lang"
 ET.register_namespace("xml", XML_NS)
 ACTIONS = {"move_to_sentences", "remove_sentence", "sentence_to_entry", "remove_affix", "remove_translation",
-           "move_to_note", "retag_translation", "add_translation", "example_to_sentence", "repair_see_also"}
+           "move_to_note", "retag_translation", "remove_entry", "reword_translation", "add_translation", "example_to_sentence", "repair_see_also"}
 
 
 def original_form(s: ET.Element) -> ET.Element:
@@ -99,11 +101,11 @@ def main() -> int:
         if row["id"] not in where:
             fail(row, "no such S")
         root, s = where[row["id"]]
-        if action in ("move_to_sentences", "remove_affix", "add_translation") and root is not head:
+        if action in ("move_to_sentences", "remove_affix", "remove_entry", "add_translation") and root is not head:
             fail(row, "is not in the headword file")
         if action in ("remove_sentence", "sentence_to_entry") and root is not sent:
             fail(row, "is not in the sentence file")
-        if action in ("move_to_sentences", "remove_sentence", "sentence_to_entry", "remove_affix", "add_translation"):
+        if action in ("move_to_sentences", "remove_sentence", "sentence_to_entry", "remove_affix", "remove_entry", "add_translation"):
             if (original_form(s).text or "") != row["expects"]:
                 fail(row, f"FORM is {original_form(s).text!r}, expected {row['expects']!r}")
         if action in ("move_to_sentences", "sentence_to_entry"):
@@ -111,9 +113,16 @@ def main() -> int:
             root.remove(s)
             target.append(s)
             where[row["id"]] = (target, s)
-        elif action in ("remove_sentence", "remove_affix"):
+        elif action in ("remove_sentence", "remove_affix", "remove_entry"):
+            if action == "remove_entry" and s.findall("TRANSL"):
+                fail(row, "still has a translation")
             root.remove(s)
             del where[row["id"]]
+            touched.pop(row["id"], None)
+        elif action == "reword_translation":
+            if not row["new_text"]:
+                fail(row, "needs the new text")
+            find_transl(s, row).text = row["new_text"]
         elif action == "remove_translation":
             s.remove(find_transl(s, row))
             touched[row["id"]] = s
