@@ -216,3 +216,20 @@ def test_corpus_pages_csv_covers_every_corpus_once() -> None:
     corpora = sorted(p.name for p in (root / "Corpora").iterdir() if p.is_dir())
     assert sorted(names) == corpora
     assert len(set(page.slug.casefold() for page in pages)) == len(pages)
+
+
+def test_insert_attribute_tables_puts_the_catalogue_under_the_heading():
+    page = ("# XML\n\n### Every attribute, in one place\n\nIntro.\n\n| old | table |\n\n### After\n\nKept.\n")
+    catalogue = "# XML attributes\n\nPreamble.\n\n## `<TEXT>`\n\n| a | b |\n\n## `<S>`\n\n| c | d |\n\n2 attributes.\n"
+    out = prepare_site.insert_attribute_tables(page, catalogue)
+    assert "Intro." in out and "| old | table |" in out          # the page's own text under the heading stays
+    assert "#### `<TEXT>`\n\n| a | b |" in out and "#### `<S>`" in out
+    assert "Preamble." not in out
+    assert out.index("#### `<S>`") < out.index("### After") and out.endswith("Kept.\n")
+
+
+def test_the_xml_format_page_keeps_no_attribute_table_of_its_own():
+    """The tables come from QC/validation/ATTRIBUTES.md at build time: one source, not two."""
+    page = (Path(__file__).resolve().parents[2] / "docs/site/en-us" / prepare_site.XML_FORMAT_PAGE).read_text(encoding="utf-8")
+    section = page[prepare_site.ATTRIBUTES_HEADING.search(page).end():]
+    assert "| Attribute |" not in section
