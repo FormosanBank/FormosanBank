@@ -12,12 +12,6 @@
         <PHON kindOf="standard">mar[o|u]ʡ itini aʦa itira aʦa</PHON>
         <TRANSL xml:lang="fra">s'asseoir ici ou là, c'est pareil; il n'y a qu'à avoir</TRANSL>
     </S>
-    <S id="unmarked-FR-S002_0096">
-        <FORM kindOf="original" notes="French volume p.002; Poinsot &amp; Pourrias Amis-French S002_0096">ci'ada</FORM>
-        <FORM kindOf="standard">ci'ada</FORM>
-        <PHON kindOf="standard">ʦiʡa[ɬ|ɮ]a</PHON>
-        <TRANSL xml:lang="fra">avoir un ennemi.</TRANSL>
-    </S>
     <S id="unmarked-FR-S002_0150">
         <FORM kindOf="original" notes="French volume p.002; Poinsot &amp; Pourrias Amis-French S002_0150">maadah to ko adada</FORM>
         <FORM kindOf="standard">maadah to ko adada</FORM>
@@ -300,12 +294,6 @@
         <FORM kindOf="standard">halo akoen a pafli</FORM>
         <PHON kindOf="standard">ħaɾ[o|u] ak[o|u]ən a pafɾi</PHON>
         <TRANSL xml:lang="zho">你同樣給我...</TRANSL>
-    </S>
-    <S id="unmarked-L00296-e02">
-        <FORM kindOf="original" notes="printed p.013 l.37–p.013 l.38">misaako-akoay</FORM>
-        <FORM kindOf="standard">misaako-akoay</FORM>
-        <PHON kindOf="standard">misaak[o|u]ak[o|u]aj</PHON>
-        <TRANSL xml:lang="zho">他堅持為自己的計畫</TRANSL>
     </S>
     <S id="unmarked-L00311-e01">
         <FORM kindOf="original" notes="printed p.014 l.17–p.014 l.19">maala no tao ko codad ako</FORM>
@@ -2145,8 +2133,14 @@
         <PHON kindOf="standard">ma[ɬ|ɮ]a[ɬ|ɮ][o|u]ʡ n[o|u] sənsəi k[o|u] faɾ[o|u]ʦ[o|u]ʡ ak[o|u]</PHON>
         <TRANSL xml:lang="zho">我的老師給了我很多的鼓勵</TRANSL>
     </S>
-    <S id="unmarked-L02517-e01">
-        <FORM kindOf="original" notes="printed p.083 l.14–p.083 l.16">o dadatosen iso kako</FORM>
+    <S id="unmarked-L02517-s96-e01">
+        <FORM kindOf="original" notes="printed p.083 l.15; restored from the scan (marked blank in the 2020 proofreading DB)">madadotos ko tayal nagra</FORM>
+        <FORM kindOf="standard">madadotos ko tayal nangra</FORM>
+        <PHON kindOf="standard">ma[ɬ|ɮ]a[ɬ|ɮ][o|u]t[o|u]s k[o|u] tajaɾ naŋra</PHON>
+        <TRANSL xml:lang="zho">在工作責任方面他們接連</TRANSL>
+    </S>
+    <S id="unmarked-L02517-s96-e02">
+        <FORM kindOf="original" notes="printed p.083 l.15; restored from the scan (marked blank in the 2020 proofreading DB)">o dadatosen iso kako</FORM>
         <FORM kindOf="standard">o dadatosen iso kako</FORM>
         <PHON kindOf="standard">[o|u] [ɬ|ɮ]a[ɬ|ɮ]at[o|u]sən is[o|u] kak[o|u]</PHON>
         <TRANSL xml:lang="zho">你將要接替我</TRANSL>
@@ -4434,12 +4428,6 @@
         <FORM kindOf="standard">hako romiad</FORM>
         <PHON kindOf="standard">ħak[o|u] r[o|u]mia[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">每天</TRANSL>
-    </S>
-    <S id="unmarked-L04823-e02">
-        <FORM kindOf="original" notes="printed p.157 l.21">hako...hako...</FORM>
-        <FORM kindOf="standard">hako...hako...</FORM>
-        <PHON kindOf="standard">ħak[o|u]ħak[o|u]</PHON>
-        <TRANSL xml:lang="zho">從各處</TRANSL>
     </S>
     <S id="unmarked-L04826-e01">
         <FORM kindOf="original" notes="printed p.157 l.24">hakowa ko adihay?</FORM>
@@ -7072,6 +7060,12 @@
         <FORM kindOf="standard">kodimot ko lalosidan nona loma'</FORM>
         <PHON kindOf="standard">k[o|u][ɬ|ɮ]im[o|u]t k[o|u] ɾaɾ[o|u]si[ɬ|ɮ]an n[o|u]na ɾ[o|u]maʡ</PHON>
         <TRANSL xml:lang="zho">這個家的東西很亂</TRANSL>
+    </S>
+    <S id="unmarked-L07519-s101-e01">
+        <FORM kindOf="original" notes="printed p.243 l.07; restored from the scan (marked blank in the 2020 proofreading DB)">makonoh kona tamdaw, mafokil a maidi'</FORM>
+        <FORM kindOf="standard">makonoh kona tamdaw, mafokil a maidi'</FORM>
+        <PHON kindOf="standard">mak[o|u]n[o|u]ħ k[o|u]na tam[ɬ|ɮ]aw maf[o|u]kiɾ a mai[ɬ|ɮ]iʡ</PHON>
+        <TRANSL xml:lang="zho">這個人很慷慨，不會小氣</TRANSL>
     </S>
     <S id="unmarked-L07521-e01">
         <FORM kindOf="original" notes="printed p.243 l.10–p.243 l.11">pasakodol ko tagal</FORM>
@@ -14136,12 +14130,6 @@
         <FORM kindOf="standard">mapsi'nira ko damdam i kohaw</FORM>
         <PHON kindOf="standard">mapsiʡnira k[o|u] [ɬ|ɮ]am[ɬ|ɮ]am i k[o|u]ħaw</PHON>
         <TRANSL xml:lang="zho">他壓榨辣椒在湯理</TRANSL>
-    </S>
-    <S id="unmarked-L13255-e01">
-        <FORM kindOf="original" notes="printed p.435 l.10–p.435 l.12">mara…ray</FORM>
-        <FORM kindOf="standard">mara…ray</FORM>
-        <PHON kindOf="standard">mararaj</PHON>
-        <TRANSL xml:lang="zho">很遠</TRANSL>
     </S>
     <S id="unmarked-L13255-e02">
         <FORM kindOf="original" notes="printed p.435 l.10–p.435 l.12">hakowa konika raay?</FORM>
@@ -23334,12 +23322,6 @@
         <FORM kindOf="standard">mayasias ko rmes</FORM>
         <PHON kindOf="standard">majasias k[o|u] rməs</PHON>
         <TRANSL xml:lang="zho">傾流的血</TRANSL>
-    </S>
-    <S id="unmarked-L17893-e01">
-        <FORM kindOf="original" notes="printed p.597 l.37">yo…ho</FORM>
-        <FORM kindOf="standard">yo…ho</FORM>
-        <PHON kindOf="standard">j[o|u]ħ[o|u]</PHON>
-        <TRANSL xml:lang="zho">當…之時</TRANSL>
     </S>
     <S id="unmarked-L17893-e02">
         <FORM kindOf="original" notes="printed p.597 l.37">i yo wawa ho</FORM>

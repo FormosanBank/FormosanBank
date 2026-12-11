@@ -35,6 +35,8 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import dictionary_format
+
 CODE = Path(__file__).resolve().parent          # CodeAndDocs/
 ROOT = CODE.parent                               # the corpus root
 DATA = CODE / "data"
@@ -778,6 +780,15 @@ class Record:
     fra: list[tuple[str, str | None]] = field(default_factory=list)
     alt_forms: list[str] = field(default_factory=list)
     other: list[tuple[str, str, list[str]]] = field(default_factory=list)   # (xml:lang, text, notes): German, Latin
+    # where the form sits in its source line (dictionary_format.py reads these): "direct" = right after the dash of
+    # a "root - form" line, "head" = the head word of a line with no root, "equiv" = given after an equals sign,
+    # "sub" = elsewhere in the line (a form with a gloss of its own inside the definition, a word pair)
+    origin: str = ""
+    line_root: str = ""                 # the word printed before the dash of the line, if any
+    line_head: str = ""                 # the first form the line defines
+    numbered: bool = False              # the book prints a number on this word (<1>, <2>)
+    roots: list[str] = field(default_factory=list)       # S/@original_root, set by dictionary_format.py
+    root_ids: list[str] = field(default_factory=list)    # S/@root_id
 
 
 def defined_form_set(entries: list[Entry]) -> set[str]:
@@ -799,12 +810,19 @@ def build_records(entries: list[Entry], locs: dict[int, str]) -> list[Record]:
         specific = [s for s in e.senses if s.labels and s.zh]
         per_file: dict[tuple[str, str], Record] = {}
 
-        def add(label: str, form: Form, senses: list[Sense], extra: list[str]) -> None:
+        strength = {"direct": 3, "head": 3, "sub": 2, "equiv": 1}
+
+        def add(label: str, form: Form, senses: list[Sense], extra: list[str], origin: str) -> None:
             key = (label, form.text.replace("’", "'"))
             if key not in per_file:
                 notes = [loc] + root_note + e.entry_notes + form.notes + extra
-                per_file[key] = Record(label, "headwords", "", form.text, notes, [])
+                per_file[key] = Record(label, "headwords", "", form.text, notes, [], origin=origin,
+                                       line_root=e.root or "",
+                                       line_head=e.groups[0][0].text if e.groups and e.groups[0] else "",
+                                       numbered=any(n.startswith("sense ") for n in e.entry_notes))
             rec = per_file[key]
+            if strength[origin] > strength[rec.origin]:
+                rec.origin = origin
             for s in senses:
                 if s.zh and (s.zh, s.notes) not in rec.zho:
                     rec.zho.append((s.zh, s.notes))
@@ -812,22 +830,23 @@ def build_records(entries: list[Entry], locs: dict[int, str]) -> list[Record]:
                     rec.form_notes += [n for n in s.notes if n.startswith(("§lat§", "§eng§", "§fra§", "§drop§"))]
 
         head_labels_first = (e.groups[0][0].labels if e.groups and e.groups[0] else set()) or {"unmarked"}
-        for group in e.groups:
+        first = "direct" if e.root else "head"
+        for gi, group in enumerate(e.groups):
             for form in group:
                 for label in sorted(form.labels or {"unmarked"}):
-                    add(label, form, general, [])
+                    add(label, form, general, [], first if gi == 0 else "equiv")
         main_forms = e.groups[0] if e.groups else []
         for s in specific:
             for label in sorted(s.labels):
                 # a sense marker reaches the head forms that carry no dialect marker of their own
                 own = [f for g in e.groups for f in g if not f.labels]
                 for form in (own or main_forms):
-                    add(label, Form(form.text, set(), form.notes), [s], [])
+                    add(label, Form(form.text, set(), form.notes), [s], [], first)
         for s in e.senses:
             for q in s.equivalents:
                 labels = q.labels or s.labels or head_labels_first   # inherited (ruled 2026-10-17)
                 for label in sorted(labels):
-                    add(label, q, [s] if s.zh else general, [f"listed under {main_forms[0].text}"] if main_forms else [])
+                    add(label, q, [s] if s.zh else general, [f"listed under {main_forms[0].text}"] if main_forms else [], "equiv")
         for form_text, gloss, notes in e.subentries:
             inherit = True
             pars = re.findall(r"[(（]([^)）]*)[)）]", form_text)
@@ -839,17 +858,17 @@ def build_records(entries: list[Entry], locs: dict[int, str]) -> list[Record]:
             for one in [clean_form(x) for x in re.split(r"\s*[=＝]\s*", form_text) if clean_form(x)]:
                 for label in sorted(labels):
                     add(label, Form(one, set(), [n for n in notes if not n.startswith("marker: ")]),
-                        [Sense(gloss, set(), [])] if gloss else [], [f"listed under {main_forms[0].text}"] if main_forms else [])
+                        [Sense(gloss, set(), [])] if gloss else [], [f"listed under {main_forms[0].text}"] if main_forms else [], "sub")
         if any(s.zh for s in e.senses) or e.subentries:
             extra_gloss = [f"gloss in source: {g}" for g in e.no_chinese]
             for rec in per_file.values():
                 rec.form_notes += extra_gloss
         if not any(s.zh for s in e.senses) and not e.subentries:
             # nothing in Chinese: keep the head words, with the printed gloss (German -> TRANSL deu, ruled data)
-            for group in e.groups:
+            for gi, group in enumerate(e.groups):
                 for form in group:
                     for label in sorted(form.labels or {"unmarked"}):
-                        add(label, form, [], [])
+                        add(label, form, [], [], first if gi == 0 else "equiv")
             for rec in per_file.values():
                 for g in e.no_chinese:
                     lang = NON_CHINESE.get(e.line)
@@ -880,7 +899,7 @@ def build_records(entries: list[Entry], locs: dict[int, str]) -> list[Record]:
                 for label in sorted(labels):
                     add(label, Form(one, set(), [n for n in ex.notes if not n.startswith("marker: ")]),
                         [Sense(z.strip(), set(), []) for z in re.split(r"[；;]", ex.zh) if z.strip()],
-                        [f"listed under {main_forms[0].text}"] if main_forms else [])
+                        [f"listed under {main_forms[0].text}"] if main_forms else [], "sub")
         e.examples = [ex for ex in e.examples if ex not in pairs]
         k = 0
         for rec in per_file.values():
@@ -1021,9 +1040,13 @@ def apply_card_rulings(records: list[Record], locs: dict[tuple[int, int], str]) 
         if "headwords" in ru:
             records = [r for r in records if not (line_of(r) == n and r.kind == "headwords")]
             for k, h in enumerate(ru["headwords"], start=1):
+                card_root = next((x[6:] for x in h.get("notes", []) if x.startswith("root: ")), "")
                 records.append(Record(h["label"], "headwords", f"{h['label']}-L{n:05d}-{k:02d}", h["form"],
                                       [loc] + h.get("notes", []), [(z, []) for z in h["zho"]],
-                                      alt_forms=list(h.get("alt", [])), other=[tuple(o) for o in h.get("other", [])]))
+                                      alt_forms=list(h.get("alt", [])), other=[tuple(o) for o in h.get("other", [])],
+                                      origin="direct" if card_root else "head", line_root=card_root,
+                                      line_head=ru["headwords"][0]["form"],
+                                      numbered=any(x.startswith("sense ") for x in h.get("notes", []))))
         if "examples" in ru:
             records = [r for r in records if not (line_of(r) == n and r.kind == "examples")]
             for i, x in enumerate(ru["examples"], start=1):
@@ -1186,12 +1209,17 @@ def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], i
                 "glottocode": "saki1247" if label == "Z" else "amis1246",
                 "dialect": FILE_DIALECT[label],
             })
+            if kind == "headwords":
+                root.set("dictionary", "yes")
             mine = [r for r in records if r.label == label and r.kind == kind]
             if not mine:
                 continue        # no empty files (Coastal has head words only); the tests list the expected files
             mine.sort(key=lambda r: r.sid)
             for r in mine:
                 s = ET.SubElement(root, "S", {"id": r.sid})
+                if r.kind == "headwords" and r.roots:
+                    s.set("original_root", ",".join(r.roots))
+                    s.set("root_id", ",".join(r.root_ids))
                 f = ET.SubElement(s, "FORM", {"kindOf": "original"})
                 f.text = r.form
                 notes = "; ".join(dict.fromkeys(x for x in r.form_notes if x))
@@ -1237,7 +1265,7 @@ def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], i
 NON_CHINESE = {int(r["line"]): r["lang"] for r in read_tsv(DATA / "non_chinese_glosses.tsv")}
 
 
-def build(out_dir: Path) -> dict[tuple[str, str], int]:
+def build(out_dir: Path, report_path: Path | None = None, parse_stage_only: bool = False) -> dict[tuple[str, str], int]:
     raw = load_source(SOURCE_TXT)
     joined, members = apply_wraps(apply_corrections(raw))
     locs_raw = printed_locations(raw, SOURCE_DB)
@@ -1256,14 +1284,21 @@ def build(out_dir: Path) -> dict[tuple[str, str], int]:
     records = merge_alts(records)
     records = apply_card_rulings(records, locs)
     records = attach_french(records, entries, raw)
+    if not parse_stage_only:
+        records, report = dictionary_format.apply(records)
+        if report_path is not None:
+            dictionary_format.write_report(report, report_path)
     return write_files(records, out_dir)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--xml-out-dir", type=Path, default=ROOT / "XML")
+    parser.add_argument("--report", type=Path, default=None, help="write what the dictionary-format step did, as CSV")
+    parser.add_argument("--parse-stage-only", action="store_true",
+                        help="stop before the dictionary-format step (the corpus tests check the parse on this output)")
     args = parser.parse_args()
-    counts = build(args.xml_out_dir)
+    counts = build(args.xml_out_dir, args.report, args.parse_stage_only)
     for (label, kind), n in sorted(counts.items()):
         print(f"{label:9} {kind:9} {n:6} S")
 

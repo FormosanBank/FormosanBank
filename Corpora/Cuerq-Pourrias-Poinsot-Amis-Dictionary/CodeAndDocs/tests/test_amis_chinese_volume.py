@@ -47,7 +47,19 @@ CODE = Path(__file__).resolve().parents[1]      # CodeAndDocs/
 REPO = CODE.parent                               # the corpus root
 SOURCE = CODE / "source" / "pourrias-poinsot.txt"
 SOURCE_DB = CODE / "source" / "toufu.sq3"
-XML_DIR = Path(os.environ.get("POINSOT_XML_DIR", REPO / "XML"))  # override to test a scratch build
+def _parse_stage_tree() -> Path:
+    """These tests check the parse of the source: one line, its forms, glosses and markers. They read the tree as it
+    is before the dictionary-format step (which combines and removes records across lines; that step has its own
+    tests in test_dictionary_format.py), built once per run by generate_xml.sh into a temporary folder."""
+    if os.environ.get("POINSOT_XML_DIR"):
+        return Path(os.environ["POINSOT_XML_DIR"])
+    out = Path(tempfile.mkdtemp(prefix="poinsot_parse_stage_")) / "XML"
+    env = dict(os.environ, PARSE_STAGE_ONLY="1", XML_OUT_DIR=str(out), PYTHON=sys.executable)
+    subprocess.run(["bash", str(CODE / "generate_xml.sh")], check=True, env=env, capture_output=True)
+    return out
+
+
+XML_DIR = _parse_stage_tree()
 DATA = CODE / "data"
 BUILD_SCRIPT = CODE / "build_amis_chinese_xml.py"
 
@@ -691,7 +703,9 @@ class NothingLost(unittest.TestCase):
         self.assertEqual(problems[:20], [], f"{len(problems)} Amis/Latin words from the source appear nowhere")
 
     def test_no_chinese_lost(self) -> None:
-        lines = source_lines()
+        # corrected lines: a correction may move the end of a line to the restored line it continues
+        # (lines 2517 and 7519, restored_lines.tsv); the text is then checked where it stands
+        lines = corrected_lines()
         text_by_line: dict[int, str] = defaultdict(str)
         for r in records():
             text_by_line[r.line] += " ".join([r.notes, *r.zho]) + " "

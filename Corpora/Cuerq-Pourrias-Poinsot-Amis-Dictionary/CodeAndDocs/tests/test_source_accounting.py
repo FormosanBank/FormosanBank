@@ -3,8 +3,9 @@
 A "complete" inventory that is complete only of itself is the defect this test exists for (Seediq-Chang: 353 of
 353 blocks "reviewed" while chapters 5 and 6 were never extracted). The unit here is one line of the pinned source
 text, source/pourrias-poinsot.txt (one dictionary entry per line; S ids carry it as -L<line>). Each line is either
-in XML/ or rejected with a reason: ruled out (data/exclusions.tsv, with the ruling as the reason) or a printed
-continuation joined to the line above (data/line_wraps.tsv, decision "joined"). The extent is checked against
+in XML/ or rejected with a reason: ruled out (data/exclusions.tsv, with the ruling as the reason), a printed
+continuation joined to the line above (data/line_wraps.tsv, decision "joined"), or a line whose every record the
+dictionary-format step removed or combined into another line's entry (its report names each one). The extent is checked against
 the source itself: 17,930 lines.
 """
 import csv
@@ -51,6 +52,27 @@ def rejected_units() -> dict[int, str]:
     return rejected
 
 
+def folded_units() -> dict[int, str]:
+    """Lines with no S of their own because the dictionary-format step removed every record they gave, or combined
+    it into the entry of another line. Read from the step's own report, made by a fresh run of the builder."""
+    import subprocess
+    import sys
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        report = Path(tmp) / "report.csv"
+        subprocess.run([sys.executable, str(CODE / "build_amis_chinese_xml.py"), "--xml-out-dir", str(Path(tmp) / "XML"),
+                        "--report", str(report)], check=True, capture_output=True)
+        with report.open(encoding="utf-8", newline="") as handle:
+            rows = list(csv.DictReader(handle))
+    folded: dict[int, str] = {}
+    for row in rows:
+        m = re.search(r"-L(\d{5})", row["id"])
+        if m and row["action"].startswith(("removed", "equivalent not repeated", "combined")):
+            folded.setdefault(int(m.group(1)), f"dictionary format: {row['action']}" + (f" ({row['detail']})" if row["detail"] else ""))
+    emitted = emitted_units()
+    return {n: reason for n, reason in folded.items() if n not in emitted}
+
+
 needs_source = pytest.mark.skipif(not SOURCE.exists(), reason="source not on disk")
 
 
@@ -62,7 +84,7 @@ def test_source_declares_the_same_extent():
 @needs_source
 def test_every_source_unit_is_emitted_or_rejected():
     units = source_units()
-    unaccounted = sorted(units - emitted_units() - set(rejected_units()))
+    unaccounted = sorted(units - emitted_units() - set(rejected_units()) - set(folded_units()))
     assert unaccounted[:20] == [], f"{len(unaccounted)} source lines are neither in XML/ nor rejected"
 
 

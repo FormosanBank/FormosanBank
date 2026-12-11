@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # generate_xml.sh — THE entry point (POL-047): CodeAndDocs/source -> published XML/.
-#   1. build_amis_chinese_xml.py               corpus-local; builds the original tier
+#   1. build_amis_chinese_xml.py               corpus-local; builds the original tier; its last step,
+#                                              dictionary_format.py, puts the head-word records in the dictionary format
 #   2. QC/cleaning/apply_manual_edits.py       no-op unless CodeAndDocs/manual_edits.xml exists
-#   3. QC/cleaning/clean_xml.py
+#   3. QC/cleaning/clean_xml.py                then dictionary_format.py --sync-roots: root attributes take the cleaned spelling
 #   4. QC/utilities/standardize.py             Amis: Amis_Church_113 (ruled 2026-10-17: "Church"); the two {S} files
 #                                              (dialect "unknown") use its Malan column, in a call of their own;
 #                                              Sakizaya: Sakizaya_Church_113 (ruled 2026-10-17: "Let's go with option 2.")
@@ -38,10 +39,14 @@ trap 'rm -rf "$STAGE"' EXIT
 REPORTS="${REPORTS_DIR:-$STAGE/reports}"     # per-run warning reports (POL-033), never installed
 mkdir -p "$REPORTS"
 
-"$PY" "$HERE/build_amis_chinese_xml.py" --xml-out-dir "$STAGE/XML"
+# PARSE_STAGE_ONLY=1 with XML_OUT_DIR=<dir> writes the tree as it is before the dictionary-format step, for the
+# corpus tests that check the parse; nothing under the corpus is touched then.
+"$PY" "$HERE/build_amis_chinese_xml.py" --xml-out-dir "$STAGE/XML" ${PARSE_STAGE_ONLY:+--parse-stage-only}
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path "$STAGE/XML" \
     --manual_file "$HERE/manual_edits.xml" --allow-missing
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$STAGE/XML" --warnings_dir "$REPORTS"
+# root attributes follow the cleaned spelling of the entries they name (before standardize.py derives standard_root)
+"$PY" "$HERE/dictionary_format.py" --sync-roots "$STAGE/XML"
 # The {S} files are dialect "unknown" (the book's 南方話, ruled 2026-12-01). Amis_Church_113 has no column for
 # "unknown", so they are standardized apart from the other Amis files, with the Malan column named explicitly.
 mkdir -p "$STAGE/S/Amis"
@@ -60,6 +65,11 @@ if find "$STAGE/XML" -type f ! -name '*.xml' -print -quit | grep -q .; then
 fi
 
 # Install: the published tree is replaced wholesale, so nothing stale survives a rebuild.
+if [ -n "${XML_OUT_DIR:-}" ]; then
+    rm -rf "$XML_OUT_DIR"; mkdir -p "$(dirname "$XML_OUT_DIR")"; cp -r "$STAGE/XML" "$XML_OUT_DIR"
+    echo "generate_xml.sh: wrote $(find "$XML_OUT_DIR" -name '*.xml' | wc -l) XML file(s) to $XML_OUT_DIR"
+    exit 0
+fi
 rm -rf "$CORPUS/XML"
 cp -r "$STAGE/XML" "$CORPUS/XML"
 
