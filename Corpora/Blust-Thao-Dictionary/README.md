@@ -342,7 +342,7 @@ folder, in this order:
      `original_root` holds both, separated by a comma.
    - `source-corrections.json` is applied to the parse first. Each row is
      checked against the parse and stops the build if it no longer matches:
-     10 headwords of several words of which the parse kept only the first
+     11 headwords of several words of which the parse kept only the first
      (*masizaq a bukay*); 6 definitions (three references moved to the FORM's
      notes, the focus of *fanuz*, the definition of *lhupish-in*, a stray
      bracket before the definition of *shupilh-in*); *Kansuaz*, made an entry

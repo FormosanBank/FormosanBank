@@ -505,17 +505,19 @@ class TestDictionaryFormat(unittest.TestCase):
             self.assertNotRegex(s.get("source"), r"; root ")
 
     def test_the_headwords_of_several_words_are_whole(self):
-        """Ten headwords the book prints as several words (source-corrections.json)."""
+        """Eleven headwords the book prints as several words (source-corrections.json)."""
         forms = {self.base(s, "original").text: s for s in self.entry_s}
         for form, opens in {
             "masizaq a bukay": "sunflower", "qulun qulun": "kind of red tree frog",
             "sharun takic": "the Formosan leopard cat", "tunruquz a kawi": "generic for woodpeckers",
             "tishmamraw a kuskus": "horse-hoof clover", "risurisu sinsin": "the sound made",
+            "hiuq rishuan": "exclamation used to express",
         }.items():
             with self.subTest(form=form):
                 self.assertTrue(forms[form].find("TRANSL").text.startswith(opens))
                 self.assertEqual(forms[form].get("root_id"), forms[form].get("id"))
         self.assertNotIn("masizaq", forms)
+        self.assertNotIn("hiuq", forms)
 
     def test_the_dont_senses_are_published_and_no_published_id_moved(self):
         """Senses glossed "(don't) ..." are entries (maintainer, 2026-12-10)."""

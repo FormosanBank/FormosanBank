@@ -2,6 +2,12 @@
   "_comment": "Corrections to the parsed book (entry-records.json), applied by build_entry_xml.py before anything is built. Every row is content-gated: the build stops if a row no longer matches the parse exactly `expect` times. Each was checked against the page of the PDF.",
   "headwords": [
     {
+      "printed_page": 402,
+      "scraped": "hiuq",
+      "leaked": "rishuan",
+      "printed": "hiuq rishuan"
+    },
+    {
       "printed_page": 562,
       "scraped": "Maharan",
       "leaked": "a buqan",
