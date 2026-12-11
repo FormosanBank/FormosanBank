@@ -12,7 +12,7 @@ cross-references - and emits three families of TEXT:
         S     original_root: the root Blust files the form under (see
               RootIndex); standardize.py derives standard_root from it;
               assign_root_ids.py adds root_id, the id of the root's own S
-        FORM  the Thao headword or derived form; on its word, voice="AF|PF|LF"
+        FORM  the Thao headword or derived form; on its word, voice="AF|PF|LF" (or a cluster)
               where Blust's label names one focus (POL-066)
         TRANSL the English definition as printed, parentheses included
                (POL-024, dictionaries)
@@ -718,27 +718,31 @@ FOCUS_CODES = ("AF", "PF", "LF")
 
 
 def label_voice(label: str | None) -> str | None:
-    """The one focus Blust's label gives the word, or None (POL-066).
+    """The focus, or cluster of focuses, Blust's label gives the word (POL-066).
 
     "Only explicitly add focus when the entry has focus glossed by author.
     Don't infer" (maintainer, 2026-11-30). So the value is read off the label
-    and nothing else, and only when the label is unambiguous: every reading of
-    it (his semicolon separates readings) names a focus, and they all name the
-    same one. `[PF1s/c]` -> PF, `[C/PF]` -> PF, `[AFcAF]` -> AF.
+    and nothing else. `[PF1s/c]` -> PF, `[C/PF]` -> PF, `[AFcAF]` -> AF.
 
-    No voice is written for `[AF; F]` (one reading has no focus), `[AFc; PFc]`
-    and `[AF/LF]` (two focuses), or `[AF?]` and `[LF2c]` (not legend codes as
-    printed). The entries builder lists those senses in VOICE_UNCLEAR.
+    A label that names more than one focus gives the whole cluster (maintainer,
+    2026-12-10: "Standardize and then write the whole voice cluster."), in the
+    signs of this corpus's original glosses: `/` between Blust's alternative
+    readings (his semicolon), `.` between focuses that both apply to the word
+    (his slash). `[AFc; PFc]` -> AF/PF, `[AF/LF1s]` -> AF.LF. A reading that
+    names no focus contributes nothing: `[AF; F]` -> AF, `[LF; I]` -> LF.
+
+    No voice for `[AF?]` and `[LF2c]`: not legend codes as printed. The
+    entries builder lists those senses in VOICE_UNCLEAR.
     """
     if not label:
         return None
     gloss = label_gloss(label)
-    readings_ = [reading.split(".") for reading in gloss.split("/")] if gloss else []
-    focuses = [{atom for atom in reading if atom in FOCUS_CODES} for reading in readings_]
-    named = set().union(*focuses) if focuses else set()
-    if focuses and all(focuses) and len(named) == 1:
-        return next(iter(named))
-    return None
+    readings_ = []
+    for reading in (gloss.split("/") if gloss else []):
+        focuses = list(dict.fromkeys(atom for atom in reading.split(".") if atom in FOCUS_CODES))
+        if focuses and focuses not in readings_:
+            readings_.append(focuses)
+    return "/".join(".".join(focuses) for focuses in readings_) or None
 
 
 def label_mentions_focus(label: str | None) -> bool:
@@ -1302,7 +1306,7 @@ def write_all(output_dir: Path) -> None:
     print(
         "Voice (POL-066): {0} entries, {2} illustrated words in examples; {1} "
         "phrase entries with a focus label carry none; ".format(*VOICE_STATS.values())
-        + f"{len(VOICE_UNCLEAR)} labels name no single focus",
+        + f"{len(VOICE_UNCLEAR)} labels mention a focus and give none",
         file=sys.stderr,
     )
 
@@ -1315,7 +1319,7 @@ def write_report(path: Path) -> None:
         "roots": dict(roots.counts),
         "cross_reference_problems": roots.problems,
         "voice": dict(VOICE_STATS),
-        "labels_naming_no_single_focus": [
+        "labels_mentioning_a_focus_and_giving_none": [
             {"printed_page": page, "form": form, "label": label}
             for page, form, label in VOICE_UNCLEAR
         ],

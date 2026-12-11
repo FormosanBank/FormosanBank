@@ -130,16 +130,17 @@ under:
   `root_id` differs. The number itself is in `FORM/@notes`
   (`Homograph 1 of ara`), on the root's record and on the forms listed in its
   entry. Two numbered roots that are both bound (*utu* 1, *utu* 2) are two
-  records with the same FORM and no translation; the duplicate check reports
-  these (10 spellings, 22 records).
+  records with the same FORM and no translation (10 spellings, 22 records).
 - **`voice`** is on the word's FORM (the `<W>` inside the entry) where Blust's
-  grammatical label names one focus: `AF`, `PF` or `LF` on the original FORM,
-  `AV`, `PV` or `LV` on the standard FORM (2,330 entries). It is read off the
-  label only, with one exception: *fanuz*, whose focus Blust names inside the
-  definition. A label that names two focuses or gives a focus in only one of
-  two readings (`[AF/LF]`, `[AFc; PFc]`, `[AF; F]`, `[AF?]`, 17 senses) gets
-  no `voice`, and neither does a set phrase; the label itself is still in
-  `FORM/@notes`. Example sentences carry no `voice`.
+  grammatical label names a focus: `AF`, `PF` or `LF` on the original FORM,
+  `AV`, `PV` or `LV` on the standard FORM. It is read off the label only, with
+  one exception: *fanuz*, whose focus Blust names inside the definition. Where
+  the label names two focuses, both are written: `/` between alternative
+  readings (*b-in-iqsir* `[AFc; PFc]`: `AF/PF`, `AV/PV`) and `.` where both
+  apply to the word (*k-m-atqtu-ak* `[AF/LF1s]`: `AF.LF`, `AV.LV`). A reading
+  with no focus adds nothing (*malhinuna* `[AF; F]`: `AF`). `[AF?]` and
+  `[LF2c]` (2 entries) get no `voice`, and neither does a set phrase; the
+  label itself is always in `FORM/@notes`. Example sentences carry no `voice`.
 - **The other labels** (`[I]` imperative, `[S]` stative, `[C]` causative,
   `[IC]` inchoative, `[IT]` iterative ...) are in `FORM/@notes` as
   `Grammatical label: [...]`, as printed.
@@ -342,7 +343,7 @@ folder, in this order:
      `original_root` holds both, separated by a comma.
    - `source-corrections.json` is applied to the parse first. Each row is
      checked against the parse and stops the build if it no longer matches:
-     10 headwords of several words of which the parse kept only the first
+     11 headwords of several words of which the parse kept only the first
      (*masizaq a bukay*); 6 definitions (three references moved to the FORM's
      notes, the focus of *fanuz*, the definition of *lhupish-in*, a stray
      bracket before the definition of *shupilh-in*); *Kansuaz*, made an entry
@@ -352,9 +353,9 @@ folder, in this order:
      parse ran together; the name *Günther*; 6 misspellings the book prints).
    - Senses glossed `(don't) ...` are numbered after the other entries of
      their page (they were added later, and no published id was to move).
-   - Voice: where the label names exactly one of `AF`, `PF`, `LF`
-     in every reading, the entry's W FORM gets `voice`. A set phrase and an
-     example get none.
+   - Voice: where the label names `AF`, `PF` or `LF`, the entry's W FORM gets
+     `voice` (several focuses: joined by `/` for alternative readings and `.`
+     where both apply). A set phrase and an example get none.
      Skipped: a bound root's own definition-less header line; senses glossed
      `GLOSS?`; a bar-marked root when its entry also carries derived forms;
      forms with no letter or digit. For a
