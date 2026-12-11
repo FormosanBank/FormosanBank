@@ -71,7 +71,8 @@ Sources name roots in different ways:
 Some things to know when you use roots:
 
 * **Every root has a record.** When a source names a root that has no entry of its own, FormosanBank adds a record with the form and no definition, so that `root_id` always points somewhere.
-* **An entry with no other root is its own root.** Its root attributes repeat its own form and id.
+* **Some entries are their own root.** In a dictionary that names roots, a headword the source files under no other word is treated as a root itself: its root attributes repeat its own form and id.
+* **Some entries have no root at all.** The root attributes are optional, and an entry has none when the source's root for it could not be pinned down: for example, when the root the source names is spelled like several different entries, or when the entry was printed under an affix. In a dictionary that names no roots, no entry has them.
 * **An entry can have several roots.** They are separated by commas in all three attributes. Usually this means the source itself lists the word under more than one root.
 * **Same-spelled entries are never each other's root.**
 
