@@ -29,7 +29,7 @@ The dictionary corpora are:
 Two things are true of every one of them:
 
 * **A set phrase can be a headword.** An entry is not always a single word.
-* **Affixes are not entries.** A prefix, suffix or infix that a source lists as a headword is left out. See [Bound forms and affixes](#bound-forms-and-affixes).
+* **By default, affixes are not entries.** A prefix, suffix or infix that a source lists as a headword is usually left out. See [Bound forms and affixes](#bound-forms-and-affixes).
 
 ***
 
@@ -128,11 +128,9 @@ Do not treat same-spelled entries as established homophones, or the definitions 
 
 ## Bound forms and affixes
 
-**Affixes are not entries.** A headword is left out when the source calls it an affix, when it is a very short form whose only gloss is grammatical, or when its meaning is only a pronoun.
+**By default, affixes are not entries.** A headword is typically left out when the source calls it an affix, when it is a very short form whose only gloss is grammatical, or when its meaning is only a pronoun. This does require some judgment calls, which can vary from item to item. Moreover, sometimes an item that would be considered an affix is listed as the root of other headwords, in which case it is often retained as its own entry.
 
-**A bound form that is not an affix is kept**, and marked `bound="yes"`. A bound form is one that does not occur as a word by itself, such as a bound root. It is usually written with a hyphen at one edge (`tisa'ʉ-`); any entry written that way carries the mark.
-
-The line between an affix and a bound root is a judgment, made from what the source says about the form. A few forms that a source calls affixes are kept as bound forms because other entries name them as their root.
+**A bound form that is kept is marked `bound="yes"`.** A bound form is one that does not occur as a word by itself, such as a bound root. It is usually written with a hyphen at one edge (`tisa'ʉ-`); any entry written that way carries the mark, including an affix-like item retained because other entries name it as their root.
 
 ***
 
