@@ -552,7 +552,10 @@ name each record by the text those steps leave on the original tier. In order:
 5. **Roots.** `S/@original_root` is the source's root (`derivativeRoot`); a
    number at its end is dropped; `X(Y)` is two roots. `S/@root_id` is the
    entry of that spelling: exactly, else ignoring capitals (never Kavalan `R`
-   or Saisiyat `S`) and the marks `-` `<>`, else ignoring `'` and `^`. A root
+   or Saisiyat `S`) and the marks `-` `<>`. A root that differs from an entry
+   by `'` or `^` is that entry's only where the pair is listed in
+   `dictionary_format/glottal_root_links.tsv` (pairs read for meaning one by
+   one); otherwise it is a root of its own. A root
    with no entry gets a record with a FORM and no translation. An entry for
    which the source names no root is its own root. Where an entry of exactly
    the root's spelling exists, it is the one named, capitals included. A root

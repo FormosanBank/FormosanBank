@@ -27,9 +27,10 @@ def test_phonemic_capitals_are_never_folded():
     assert df.match_key("Baki", "Saisiyat") == df.match_key("baki", "Saisiyat")
 
 
-def test_glottal_letters_only_fold_in_the_last_resort_key():
+def test_glottal_letters_are_never_folded_when_matching_a_root():
     assert df.match_key("'afo", "Amis") != df.match_key("afo", "Amis")
-    assert df.glottal_key("'afo^", "Amis") == df.glottal_key("afo", "Amis")
+    assert df.match_key("'afo^", "Amis") != df.match_key("'afo", "Amis")
+    assert not hasattr(df, "glottal_key")
 
 
 def test_two_focus_labels_keep_the_source_order():
@@ -42,6 +43,7 @@ def test_every_table_row_names_an_id_and_the_text_it_expects():
                           ("glottal_merges.tsv", ("ids", "forms")),
                           ("same_spelled_merges.tsv", ("ids", "form")),
                           ("affixes_kept_as_roots.tsv", ("id", "form", "named_as_root", "ruling")),
+                          ("glottal_root_links.tsv", ("root", "entry_id", "entry_form", "entry_translation", "ruling")),
                           ("root_overrides.tsv", ("form", "root"))):
         with (df.TABLES / name).open(encoding="utf-8", newline="") as handle:
             rows = list(csv.DictReader(handle, delimiter="\t"))

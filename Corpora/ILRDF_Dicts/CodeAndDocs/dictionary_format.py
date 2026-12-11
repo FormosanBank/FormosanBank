@@ -89,10 +89,6 @@ def match_key(text: str, language: str) -> str:
     return fold_case(strip_markup(fold_quote(text)), language)
 
 
-def glottal_key(text: str, language: str) -> str:
-    return re.sub(r"['^]", "", match_key(text, language))
-
-
 def source_roots(raw: str) -> list[str]:
     """The roots a derivativeRoot value names: comma list, `X(Y)` is two roots, a final number is dropped."""
     roots: list[str] = []
@@ -373,15 +369,29 @@ class Language:
                      if r["language"] == self.language}
         exact = collections.defaultdict(list)
         folded = collections.defaultdict(list)
-        glottal = collections.defaultdict(list)
+        # A root that differs from an entry by a glottal-stop letter (' or ^) is that entry's
+        # only where the pair is listed in glottal_root_links.tsv; nothing is matched by shape.
+        index = self.by_id()
+        linked: dict[str, ET.Element] = {}
+        for row in table("glottal_root_links.tsv"):
+            if row["language"] != self.language:
+                continue
+            target = index.get(row["entry_id"])
+            if target is None or fold_quote(base_form(target).text or "") != fold_quote(row["entry_form"]):
+                raise SystemExit(f"glottal_root_links.tsv: {row['entry_id']} is not {row['entry_form']!r} in the build")
+            meaning = " ¦ ".join(t.text or "" for t in target.findall("TRANSL"))
+            if meaning != row["entry_translation"]:
+                raise SystemExit(f"glottal_root_links.tsv: {row['entry_form']!r} no longer means {row['entry_translation']!r} "
+                                 f"(now {meaning!r})")
+            linked[fold_quote(row["root"])] = target
+        self.unused_links = set(linked)
 
         def register(s: ET.Element) -> None:
             # The entry's own spelling comes first; an alternate spelling answers only when no entry is spelled so.
             for rank, text in enumerate(forms_of(s)):
-                for index, key in ((exact, text), (folded, match_key(text, self.language)),
-                                   (glottal, glottal_key(text, self.language))):
-                    if all(e is not s for _, e in index[key]):
-                        index[key].append((min(rank, 1), s))
+                for table_, key in ((exact, text), (folded, match_key(text, self.language))):
+                    if all(e is not s for _, e in table_[key]):
+                        table_[key].append((min(rank, 1), s))
 
         def lookup(index, key) -> list[ET.Element]:
             found = index.get(key, [])
@@ -410,9 +420,14 @@ class Language:
                     continue
                 for kind, candidates in (("exact", lookup(exact, root)),
                                          ("ignoring capitals and segmentation marks", lookup(folded, match_key(root, self.language))),
-                                         ("differing only by ' or ^", lookup(glottal, glottal_key(root, self.language)))):
+                                         ("differing by ' or ^, listed in glottal_root_links.tsv",
+                                          [linked[root]] if root in linked else [])):
                     if not candidates:
                         continue
+                    if kind.startswith("differing"):
+                        self.unused_links.discard(root)
+                        if s in candidates:
+                            self.note(f"root matched {kind}", s, f"{root} -> {own[0]}")
                     if s in candidates:
                         targets.append((root, s))
                     elif len(candidates) == 1:
@@ -460,6 +475,8 @@ class Language:
             text = forms_of(record)[0]
             record.set("original_root", text)
             record.set("root_id", record.get("id"))
+        if self.unused_links:
+            raise SystemExit(f"glottal_root_links.tsv: no {self.language} entry names the root(s) {sorted(self.unused_links)}")
 
     # -- 6. record decisions ------------------------------------------------
     @staticmethod
