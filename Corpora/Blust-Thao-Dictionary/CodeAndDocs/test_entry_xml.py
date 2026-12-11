@@ -476,12 +476,31 @@ class TestDictionaryFormat(unittest.TestCase):
                     root.get("dictionary"), "yes" if "_entries_" in name else None
                 )
 
-    def test_every_entry_names_its_root_in_both_spellings(self):
-        missing = [
+    ROOT_ATTRIBUTES = ("original_root", "standard_root", "root_id")
+
+    def test_the_three_root_attributes_come_together(self):
+        partial = [
             s.get("id") for s in self.entry_s
-            if not s.get("original_root") or not s.get("standard_root")
+            if len({bool(s.get(a)) for a in self.ROOT_ATTRIBUTES}) > 1
         ]
-        self.assertEqual(missing, [])
+        self.assertEqual(partial, [])
+
+    def test_an_entry_is_its_own_root_only_when_it_is_the_root_of_others(self):
+        """Maintainer, 2026-12-11: "An entry the source gives no root to but
+        which is the root of other entires is its own root." An entry the book
+        files under no root, and which no other entry names, has no root."""
+        named = {
+            target for s in self.entry_s if s.get("root_id")
+            for target in s.get("root_id").split(",") if target != s.get("id")
+        }
+        own = {s.get("id") for s in self.entry_s if s.get("root_id") == s.get("id")}
+        without = {s.get("id") for s in self.entry_s if s.get("root_id") is None}
+        self.assertEqual(own - named, set())
+        self.assertEqual(without & named, set())
+        self.assertEqual(len(own), 1354)
+        self.assertEqual(len(without), 776)
+        # Abish (p. 280) heads its own entry and has no derived form
+        self.assertIn("blust-entry-p0280-s003", without)
 
     def test_no_root_attribute_outside_the_entries_files(self):
         stray = [
@@ -493,14 +512,13 @@ class TestDictionaryFormat(unittest.TestCase):
         self.assertEqual(stray, [])
 
     def test_set_phrases_are_entries_of_the_word_list(self):
-        """An entry of more than one word is in the word list with its root
+        """An entry of more than one word is in the word list
         (maintainer, 2026-12-10: "set phrases are allowed as headwords in
         dictionaries"); there is no separate phrases file."""
         self.assertNotIn("blust_2003_thao_entry_phrases.xml", self.trees)
         phrases = [s for s in self.entry_s if len(self.base(s, "original").text.split()) > 1]
         self.assertGreater(len(phrases), 300)
         for s in phrases:
-            self.assertTrue(s.get("original_root") and s.get("root_id"), s.get("id"))
             self.assertIsNone(self.base(s, "original").get("voice"), s.get("id"))
             self.assertNotRegex(s.get("source"), r"; root ")
 
@@ -515,7 +533,8 @@ class TestDictionaryFormat(unittest.TestCase):
         }.items():
             with self.subTest(form=form):
                 self.assertTrue(forms[form].find("TRANSL").text.startswith(opens))
-                self.assertEqual(forms[form].get("root_id"), forms[form].get("id"))
+                # filed under no other root: its own root, or (the root of nothing) no root
+                self.assertIn(forms[form].get("root_id"), (None, forms[form].get("id")))
         self.assertNotIn("masizaq", forms)
         self.assertNotIn("hiuq", forms)
 
@@ -537,11 +556,11 @@ class TestDictionaryFormat(unittest.TestCase):
         self.assertEqual(forms["rusaw a puqu"].find("TRANSL").text, "fish bone")
         self.assertIn("= /qut/", self.base(forms["rusaw a puqu"], "original").get("notes"))
 
-    def test_a_name_printed_as_a_subsense_is_its_own_root(self):
+    def test_a_name_printed_as_a_subsense_is_not_filed_under_that_entry(self):
         s = self.by_id["blust-entry-p0448-s002"]
         self.assertEqual(self.base(s, "original").text, "Kansuaz")
-        self.assertEqual(s.get("original_root"), "Kansuaz")
-        self.assertEqual(s.get("root_id"), s.get("id"))
+        for attribute in self.ROOT_ATTRIBUTES:      # not a form of kandash; the root of nothing
+            self.assertIsNone(s.get(attribute))
         self.assertEqual(s.find("TRANSL").text, "Kansuaz")
         self.assertEqual(s.find("TRANSL").get("notes"), "male name (brother of Kilash)")
 
@@ -593,7 +612,7 @@ class TestDictionaryFormat(unittest.TestCase):
     def test_no_notation_in_a_root(self):
         odd = sorted({
             s.get("original_root") for s in self.entry_s
-            if re.search(r"[^\w'\- ,]|\d", s.get("original_root"))
+            if s.get("original_root") and re.search(r"[^\w'\- ,]|\d", s.get("original_root"))
         })
         # A space is a root that is a set phrase (`masizaq a bukay`); a comma
         # separates two roots (`kan,qca`). No bracket, slash or digit.
@@ -612,22 +631,24 @@ class TestDictionaryFormat(unittest.TestCase):
             "ak-saqazi-n": "saqazi",
             # maqnap -> paqnap:2 (p. 585)
             "maqnap": "paqnap",
-            # a word that heads its own entry is its own root
-            "Abish": "Abish",
-            "lahu-lahu": "lahu-lahu",
+            # a word that heads its own entry and has no derived form has no root
+            "Abish": None,
+            "lahu-lahu": None,
         }
         found = collections.defaultdict(set)
         for s in self.entry_s:
             found[self.base(s, "original").text].add(s.get("original_root"))
         for form, root in want.items():
             with self.subTest(form=form):
-                self.assertEqual(found.get(form, set()), {root} if root else set())
+                self.assertEqual(found.get(form, set()), {root})
 
     def test_every_entry_has_a_root_id_that_is_its_roots_own_record(self):
         """POL-065: root_id is the id of an S in the word list whose FORM is
         the root, and that record is its own root."""
         entries = {s.get("id"): s for s in self.entry_s}
         for s in self.entry_s:
+            if s.get("root_id") is None:
+                continue
             with self.subTest(sentence=s.get("id")):
                 ids = s.get("root_id").split(",")
                 self.assertEqual(len(ids), len(s.get("original_root").split(",")))
@@ -641,16 +662,17 @@ class TestDictionaryFormat(unittest.TestCase):
 
     def test_the_one_entry_with_two_roots(self):
         """`kan qca-k` is listed under kan 2 and under qca 2 (POL-065: comma lists)."""
-        several = [s for s in self.entry_s if "," in s.get("original_root")]
+        several = [s for s in self.entry_s if "," in (s.get("original_root") or "")]
         self.assertEqual([self.base(s, "original").text for s in several], ["kan qca-k"])
         self.assertEqual(several[0].get("original_root"), "kan,qca")
 
     def test_no_entry_has_a_homograph_as_its_root(self):
-        """V171: an entry spelt like its root is its own root, never filed under
-        another record with the same spelling ('ina' mother; 'ina' + name, aunt)."""
+        """V171: an entry spelt like its root is never filed under another
+        record with the same spelling ('ina' mother; 'ina' + name, aunt). The
+        second sense is the root of nothing, so it has no root."""
         entries = {s.get("id"): s for s in self.entry_s}
         for s in self.entry_s:
-            if "," in s.get("root_id"):
+            if s.get("root_id") is None or "," in s.get("root_id"):
                 continue
             target = entries[s.get("root_id")]
             if target is not s:
@@ -659,8 +681,7 @@ class TestDictionaryFormat(unittest.TestCase):
                         self.base(target, "original").text, self.base(s, "original").text)
         ina = [s for s in self.entry_s if self.base(s, "original").text == "ina"]
         self.assertEqual(len(ina), 2)
-        for s in ina:
-            self.assertEqual(s.get("root_id"), s.get("id"))
+        self.assertEqual([s.get("root_id") for s in ina], [ina[0].get("id"), None])
 
     def test_only_a_made_root_record_lacks_a_translation(self):
         """A root with no entry of its own gets an S with a FORM and no TRANSL

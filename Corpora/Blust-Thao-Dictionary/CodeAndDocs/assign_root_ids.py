@@ -21,10 +21,15 @@ verdicts. So this runs after those, when the ids are final:
 2. every S in the entries file gets root_id: the first surviving own line of
    its root, or the record made for that root.
 
-A root's own record points at itself. Blust never files a root under another
-root, so every root record here is its own root. Where a root entry has a second
-sense spelt like the root itself, that sense is its own root too (V171), and the
-entry's other forms point at the first.
+3. an entry the book files under no root, and which no other entry names as
+   its root, loses original_root, standard_root and root_id (maintainer,
+   2026-12-11: "An entry the source gives no root to but which is the root of
+   other entires is its own root.").
+
+A root's own record points at itself: Blust never files a root under another
+root. Where a root entry has a second sense spelt like the root itself, that
+sense is not filed under the first (V171), and the entry's other forms point at
+the first; being the root of nothing, the second sense carries no root.
 """
 from __future__ import annotations
 
@@ -39,6 +44,7 @@ from lxml import etree
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_entry_xml as builder  # noqa: E402
 
+ROOT_ATTRIBUTES = ("original_root", "standard_root", "root_id")
 ENTRY_ID = re.compile(r"^blust-entry-p(\d{4})-([rs])(\d{3})$")
 
 
@@ -92,7 +98,8 @@ def assign(directory: Path, root_records: Path) -> collections.Counter:
                 # A second sense with the root's own spelling ('ina' mother; 'ina' + name, aunt) is a
                 # homograph of the root's record, and homographs are not each other's root
                 # (maintainer, 2026-12-01: "should either have something else as their root or
-                # themselves as the root"; V171). It is its own root.
+                # themselves as the root"; V171). It points at itself here, and step 3
+                # takes its root away again unless another entry names it.
                 targets.append(sentence_id)
             else:
                 targets.append(own[0] if own else builder.MADE_RECORDS.get(position))
@@ -114,6 +121,19 @@ def assign(directory: Path, root_records: Path) -> collections.Counter:
         raise SystemExit(
             f"{len(unresolved)} entries have no surviving root record, e.g. "
             + ", ".join(unresolved[:10]))
+    # 3. its own root only when it is the root of other entries
+    named_by_another = {
+        target
+        for sentence_id, sentence in alive.items()
+        for target in sentence.get("root_id").split(",")
+        if target != sentence_id
+    }
+    for sentence_id, sentence in alive.items():
+        if sentence.get("root_id") == sentence_id and sentence_id not in named_by_another:
+            for attribute in ROOT_ATTRIBUTES:
+                del sentence.attrib[attribute]
+            stats["its own root"] -= 1
+            stats["no root (filed under none, the root of none)"] += 1
     for path, tree in trees.items():
         tree.write(str(path), pretty_print=False, encoding="utf-8", xml_declaration=True)
     return stats
