@@ -661,7 +661,8 @@ the same steps as the entry's standard FORM. The rules, all for
 - V167 (HARD): the root exists. Every id in `root_id` is the id of an `S` in
   the same corpus (any file under the corpus's `XML/` folder), that `S`'s
   original FORM is the matching root in `original_root`, and the two lists
-  have the same length.
+  have the same length. The root and the FORM are compared without
+  segmentation markup (`-`, `<`, `>`); capitals count.
 - V168 (SOFT): the root is not inside the form. Compared after removing
   hyphens, stress accents and infixes in angle brackets; the message says
   whether the root is within one letter (inserted, deleted or replaced) of a

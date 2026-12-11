@@ -144,6 +144,23 @@ def test_V167_accepts_a_root_spelled_as_a_variant_form(tmp_path):
     assert "V167" not in found
 
 
+def test_V167_ignores_segmentation_markup_on_either_side(tmp_path):
+    """A bound root entry -aisu is the root "aisu"; a root written a-rara is the entry arara."""
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "-aisu", "aisu", "c1") + _entry("c2", "m-aisu", "aisu", "c1")
+                 + _entry("c3", "arara", "arara", "c3") + _entry("c4", "ma-arara", "a-rara", "c3")
+                 + _entry("c5", "k&lt;m&gt;an", "kman", "c5")))
+    assert "V167" not in found, found.get("V167")
+
+
+def test_V167_keeps_capitals(tmp_path):
+    """Cawi' (a place) is not the root of a word whose root is cawi'."""
+    found = _corpus_findings(
+        tmp_path, central=_entry("c1", "Cawi'", "Cawi'", "c1") + _entry("c2", "mi-cawi'", "cawi'", "c1"))
+    assert any("not the root \"cawi'\"" in m for m in found["V167"]), found.get("V167")
+
+
 def test_V168_reports_one_edit_and_more_than_one_edit(tmp_path):
     found = _corpus_findings(
         tmp_path,

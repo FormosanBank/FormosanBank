@@ -1372,6 +1372,18 @@ def _corpus_xml_root(path: Path) -> Path:
     return resolved.parent
 
 
+_SEGMENTATION_MARKS = re.compile(r"[-<>]")
+
+
+def _without_segmentation_marks(form: str) -> str:
+    """The form with its segmentation markup (-X, X-, -X-, <X>) removed.
+
+    Capitals are kept: a capitalised headword and its lower-case homograph are
+    different entries with different roots.
+    """
+    return _SEGMENTATION_MARKS.sub("", form)
+
+
 def _split_roots(value: str | None) -> list[str]:
     return [part.strip() for part in (value or "").split(",") if part.strip()]
 
@@ -1381,7 +1393,7 @@ def v167_root_exists(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root (POL-065)."""
+    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept (POL-065)."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
@@ -1403,7 +1415,8 @@ def v167_root_exists(
             for root_form, root_id in zip(roots, ids):
                 if root_id not in forms:
                     problems.append(f"root_id {root_id!r} is not the id of any S in this corpus")
-                elif root_form not in forms[root_id]:
+                elif root_form not in forms[root_id] and _without_segmentation_marks(root_form) not in {
+                        _without_segmentation_marks(form) for form in forms[root_id]}:
                     problems.append(
                         f"root_id {root_id!r} is an S whose original FORM is "
                         f"{', '.join(sorted(forms[root_id])) or '(none)'}, not the root {root_form!r}")
