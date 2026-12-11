@@ -7,6 +7,7 @@ Rules that do NOT consult `index` go in RULES; the runner calls them
 in pass 1. Rules that DO consult `index` go in CROSS_FILE_RULES; the
 runner calls them in pass 2 after the index is built.
 """
+import json
 import re
 import unicodedata
 from functools import lru_cache
@@ -14,6 +15,7 @@ from pathlib import Path
 
 from lxml import etree
 
+from QC.corpus_counts import resolve_language
 from QC.validation._corpus_index import CorpusIndex
 from QC.validation._dialect_inventory import valid_dialects
 from QC.validation._finding import Finding, Severity
@@ -1384,6 +1386,64 @@ def _without_segmentation_marks(form: str) -> str:
     return _SEGMENTATION_MARKS.sub("", form)
 
 
+#: Per-corpus validator settings, in the corpus's CodeAndDocs/ beside XML/.
+QC_SETTINGS_FILENAME = "qc_settings.json"
+#: The one setting so far: V167 also accepts a root that differs from its
+#: entry only in capitals. For a source that writes ordinary words with a
+#: capital (first case: the ILRDF dictionaries, Truku). A reason is mandatory.
+V167_CAPITALS_SETTING = "V167_root_match_ignores_capitals"
+
+
+@lru_cache(maxsize=8)
+def _v167_capitals_setting(xml_root: str) -> tuple[bool, str]:
+    """(is the setting on, what is wrong with the settings file or "")."""
+    settings_path = Path(xml_root).parent / "CodeAndDocs" / QC_SETTINGS_FILENAME
+    if not settings_path.is_file():
+        return False, ""
+    try:
+        settings = json.loads(settings_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        return False, f"{QC_SETTINGS_FILENAME} cannot be read: {error}"
+    if not isinstance(settings, dict) or V167_CAPITALS_SETTING not in settings:
+        return False, ""
+    entry = settings[V167_CAPITALS_SETTING]
+    reason = entry.get("reason") if isinstance(entry, dict) else None
+    if not isinstance(reason, str) or not reason.strip():
+        return False, f"{QC_SETTINGS_FILENAME}: {V167_CAPITALS_SETTING} needs a reason"
+    return True, ""
+
+
+@lru_cache(maxsize=32)
+def _capitals_that_are_letters(language: str | None) -> frozenset[str]:
+    """Capitals the language's standard orthography lists as letters of their own.
+
+    Read from Orthographies/Ortho113/<Language>.tsv (Kavalan R, Saisiyat S):
+    such a capital is a different sound from its lower-case letter, so it is
+    never folded.
+    """
+    if not language:
+        return frozenset()
+    table = Path(__file__).resolve().parents[3] / "Orthographies" / "Ortho113" / f"{language}.tsv"
+    if not table.is_file():
+        return frozenset()
+    letters = (line.split("\t")[0].strip() for line in table.read_text(encoding="utf-8").splitlines()[1:])
+    return frozenset(letter for letter in letters if len(letter) == 1 and letter.isupper())
+
+
+def _without_capitals(form: str, kept: frozenset[str]) -> str:
+    return "".join(char if char in kept else char.lower() for char in form)
+
+
+@lru_cache(maxsize=8)
+def _corpus_ids_by_form(xml_root: str) -> dict[str, tuple[str, ...]]:
+    """Original FORM without segmentation markup -> ids of the S that have it."""
+    by_form: dict[str, list[str]] = {}
+    for sid, forms in _corpus_entry_forms(xml_root).items():
+        for form in {_without_segmentation_marks(f) for f in forms}:
+            by_form.setdefault(form, []).append(sid)
+    return {form: tuple(ids) for form, ids in by_form.items()}
+
+
 def _split_roots(value: str | None) -> list[str]:
     return [part.strip() for part in (value or "").split(",") if part.strip()]
 
@@ -1393,12 +1453,24 @@ def v167_root_exists(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept (POL-065)."""
+    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept; a corpus whose CodeAndDocs/qc_settings.json sets V167_root_match_ignores_capitals also passes a root that differs from its entry only in capitals, unless another entry has the root's exact spelling (POL-065)."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
     findings: list[Finding] = []
     forms = None
+    xml_root = str(_corpus_xml_root(path))
+    ignore_capitals, settings_problem = _v167_capitals_setting(xml_root)
+    if settings_problem:
+        findings.append(Finding(
+            rule_id="V167",
+            severity=Severity.HARD,
+            message=f"{settings_problem} (POL-065)",
+            path=path,
+            location="TEXT",
+        ))
+    kept_capitals = _capitals_that_are_letters(resolve_language(
+        root.get("{http://www.w3.org/XML/1998/namespace}lang"), root.get("dialect")))
     for s in root.iter("S"):
         if s.get("original_root") is None:
             continue
@@ -1411,12 +1483,24 @@ def v167_root_exists(
             problems.append(f"original_root names {len(roots)} root(s) and root_id {len(ids)}")
         else:
             if forms is None:
-                forms = _corpus_entry_forms(str(_corpus_xml_root(path)))
+                forms = _corpus_entry_forms(xml_root)
             for root_form, root_id in zip(roots, ids):
                 if root_id not in forms:
                     problems.append(f"root_id {root_id!r} is not the id of any S in this corpus")
                 elif root_form not in forms[root_id] and _without_segmentation_marks(root_form) not in {
                         _without_segmentation_marks(form) for form in forms[root_id]}:
+                    if ignore_capitals:
+                        bare_root = _without_segmentation_marks(root_form)
+                        if _without_capitals(bare_root, kept_capitals) in {
+                                _without_capitals(_without_segmentation_marks(form), kept_capitals)
+                                for form in forms[root_id]}:
+                            twins = _corpus_ids_by_form(xml_root).get(bare_root)
+                            if twins:
+                                problems.append(
+                                    f"root_id {root_id!r} matches the root {root_form!r} only when capitals "
+                                    f"are ignored, and {twins[0]!r} has the root's exact spelling: "
+                                    "capitals decide when both spellings are entries")
+                            continue
                     problems.append(
                         f"root_id {root_id!r} is an S whose original FORM is "
                         f"{', '.join(sorted(forms[root_id])) or '(none)'}, not the root {root_form!r}")
