@@ -30,6 +30,9 @@ HW="$CODEDOCS/headwords"
     --split "$HW/homophone_split.tsv" --restore "$HW/restored_senses.tsv" --replace "$HW/corrected_senses.tsv" \
     --missed "$HW/missed_headwords.tsv" --add-entries "$HW/lost_headwords.tsv" --pieces "$HW/example_pieces_removed.tsv"
 "$PY" "$BANK/QC/cleaning/clean_xml.py" --corpora_path "$STAGE/XML"
+# Dictionary format: record fixes, one-word records, merges, roots (tables in CodeAndDocs/dictionary_format/).
+"$PY" "$CODEDOCS/dictionary_format.py" --headwords "$STAGE/XML/Amis/Safolu/amis_safolu_headwords.xml" \
+    --examples "$STAGE/XML/Amis/Safolu/amis_safolu_examples.xml" --report "${DICTIONARY_FORMAT_REPORT:-$STAGE/dictionary_format_report.csv}"
 "$PY" "$BANK/QC/utilities/standardize.py" --tsv_path "$CONVERSION" \
     --target_column Coastal --corpora_path "$STAGE/XML"
 "$PY" "$BANK/QC/utilities/add_phonology.py" --orthography Church --corpora_path "$STAGE/XML"
