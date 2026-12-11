@@ -1449,6 +1449,12 @@ def v171_homograph_as_root(
 
 
 STANDARD_VOICES = ("AV", "PV", "LV", "OV")
+#: One of the four, or several joined: "/" between alternative readings of the
+#: word (AV/PV: one or the other), "." between voices that all apply to the one
+#: word (AV.LV). The same two signs the standard gloss tier uses.
+_STANDARD_VOICE_VALUE = re.compile(
+    r"(?:{v})(?:[./](?:{v}))*".format(v="|".join(STANDARD_VOICES))
+)
 
 
 def v166_voice_attribute(
@@ -1456,7 +1462,7 @@ def v166_voice_attribute(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV (POL-066)."""
+    """FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV, or several of them joined by "/" (alternatives) or "." (all apply) (POL-066)."""
     findings: list[Finding] = []
     for form in tree.getroot().iter("FORM"):
         voice = form.get("voice")
@@ -1472,8 +1478,9 @@ def v166_voice_attribute(
                            "put it on the word's own FORM")
             else:
                 problem = f"voice on a FORM whose parent is {parent.tag if parent is not None else 'missing'}"
-        elif form.get("kindOf") == "standard" and voice not in STANDARD_VOICES:
-            problem = f"standard FORM voice {voice!r} is not one of {', '.join(STANDARD_VOICES)}"
+        elif form.get("kindOf") == "standard" and not _STANDARD_VOICE_VALUE.fullmatch(voice):
+            problem = (f"standard FORM voice {voice!r} is not one of {', '.join(STANDARD_VOICES)}, "
+                       'or several of them joined by "/" or "."')
         elif not voice.strip():
             problem = "empty voice attribute"
         else:

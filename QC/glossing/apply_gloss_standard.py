@@ -68,7 +68,9 @@ produced before these rules (so hand-made standards stay untouched) and the new 
 
 The ``voice`` attribute (POL-066; maintainer 2026-11-30: "Standardization of glossing will need to standardize that
 attribute, too"): a word (a W, or a single-word S that has no W tier) whose original FORM carries ``voice="<source code>"`` gets ``voice`` on its standard FORM, set
-to what the table converts that code to for the file's language, when that is one of AV/PV/LV/OV. A code the table does
+to what the table converts that code to for the file's language, when that is one of AV/PV/LV/OV. Several codes joined
+by ``/`` (alternative readings) or ``.`` (all apply) are converted one by one and joined the same way (``AF/PF`` ->
+``AV/PV``). A code the table does
 not convert to one of the four leaves the standard FORM without the attribute (counted ``voice_attribute_unmapped``),
 and a stale standard ``voice`` whose original is gone is removed. ``--voice-attribute-only`` does this and nothing
 else: no TRANSL is stamped or added (for a corpus whose glosses have not been through gloss standardization).
@@ -439,6 +441,29 @@ def _word_has_voice(elements, table, rules, language, context, new=False) -> boo
     return False
 
 
+def standard_voice(code: str, table: "Table", language: str) -> str | None:
+    """The standard value of an original ``voice``: one of the four, or a cluster of them.
+
+    A source that gives a word more than one voice writes them joined by ``/`` (alternative readings) or ``.``
+    (all apply to the one word), the signs of the gloss tiers. Each code is looked up on its own and the
+    result is joined by the same signs: ``AF/PF`` -> ``AV/PV``, ``AF.LF`` -> ``AV.LV``. If any code does not
+    convert to one of AV/PV/LV/OV the whole value is unmapped (None). Maintainer, 2026-12-10: "Standardize and
+    then write the whole voice cluster."; 2026-12-11, asked whether to change this tool so: chose "Corpus gloss
+    notation".
+    """
+    pieces = re.split(r"([./])", code.strip())
+    converted = []
+    for position, piece in enumerate(pieces):
+        if position % 2:
+            converted.append(piece)
+            continue
+        target = table.standard_for(piece, language) if piece else None
+        if target not in VOICES:
+            return None
+        converted.append(target)
+    return "".join(converted)
+
+
 def standardize_voice_attribute(word: ET.Element, table: "Table", language: str, stats: collections.Counter) -> bool:
     """POL-066: derive the standard FORM's ``voice`` from the original FORM's, through the conversion table."""
     def base(kind):
@@ -449,8 +474,8 @@ def standardize_voice_attribute(word: ET.Element, table: "Table", language: str,
         if code:
             stats["voice_attribute_no_standard_form"] += 1
         return False
-    target = table.standard_for(code, language) if code else None
-    if target not in VOICES:
+    target = standard_voice(code, table, language) if code else None
+    if target is None:
         if code:
             stats["voice_attribute_unmapped"] += 1
         if standard.get("voice") is not None:

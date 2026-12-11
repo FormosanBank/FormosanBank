@@ -75,3 +75,19 @@ def test_V166_fires_on_a_multi_word_sentence_form(tmp_path):
 def test_V166_fires_on_a_sentence_form_when_the_sentence_has_words(tmp_path):
     w = '<W id="s1w1"><FORM kindOf="original">kman</FORM></W>'
     assert "V166" in _entry_rules(tmp_path, "kman", w)
+
+
+def test_V166_accepts_alternative_voices_joined_by_a_slash(tmp_path):
+    # maintainer, 2026-12-10: "we'll have to have the validator accept slash
+    # alternatives and ; alternatives"; the standard tier writes "or" as "/"
+    assert "V166" not in _rules(tmp_path, "", 'voice="AF; PF"', 'voice="AV/PV"')
+
+
+def test_V166_accepts_voices_that_all_apply_joined_by_a_period(tmp_path):
+    assert "V166" not in _rules(tmp_path, "", 'voice="AF/LF"', 'voice="AV.LV"')
+
+
+def test_V166_fires_on_a_cluster_with_something_that_is_not_a_voice(tmp_path):
+    assert "V166" in _rules(tmp_path, "", 'voice="AF; F"', 'voice="AV/FUT"')
+    assert "V166" in _rules(tmp_path / "b", "", 'voice="AF; PF"', 'voice="AV; PV"')
+    assert "V166" in _rules(tmp_path / "c", "", 'voice="AF"', 'voice="AV/"')

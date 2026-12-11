@@ -127,7 +127,8 @@
           itself glosses or labels it. On a
           `kindOf="original"` FORM it is the source's own code
           (`AF`, `pf`, …); on a `kindOf="standard"` FORM it is one of
-          `AV`, `PV`, `LV`, `OV` (V166), written by the gloss
+          `AV`, `PV`, `LV`, `OV`, or several joined by `/` (alternative
+          readings) or `.` (all apply to the one word) (V166), written by the gloss
           standardiser from the corpus's conversion table. Never
           inferred from the word's shape.
         </xs:documentation>

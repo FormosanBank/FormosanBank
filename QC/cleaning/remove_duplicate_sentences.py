@@ -50,6 +50,7 @@ if str(_THIS.parents[2]) not in sys.path:
 from QC.corpus_counts import is_reproduction_path  # noqa: E402
 from QC.xml_forms import find_base_form  # noqa: E402
 from validate_duplicate_sentences import (  # noqa: E402
+    is_bare_root_record,
     normalize_for_comparison,
     normalize_gloss_for_comparison,
 )
@@ -88,7 +89,12 @@ def _extract_sentences_lxml(xml_path: str, kind_of: str):
         if child is not None:
             norm = normalize_for_comparison(child.text or "")
             if norm:
-                out.append((sid, (norm, sentence_meaning(s))))
+                if is_bare_root_record(s, root):
+                    # A dictionary root with no definition is never a copy of
+                    # another one (POL-065): keyed on its own id, it is kept.
+                    out.append((sid, (norm, ("<root record>", sid))))
+                else:
+                    out.append((sid, (norm, sentence_meaning(s))))
     return out
 
 

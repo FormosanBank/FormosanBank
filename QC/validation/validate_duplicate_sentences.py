@@ -122,6 +122,27 @@ def normalize_gloss_for_comparison(text: str) -> tuple[str, ...]:
     return tuple(sorted(_GLOSS_WORD.findall(text.casefold())))
 
 
+def is_bare_root_record(s, text_root) -> bool:
+    """True for a dictionary root that has no definition of its own (POL-065).
+
+    In a ``dictionary="yes"`` file, an S with no TRANSL whose ``root_id`` is
+    its own id is the record of a root: a bound root the source prints with no
+    definition, or a root the source names and never lists. Two of them with
+    the same FORM are two roots (Blust's numbered homographs ``utu`` 1 and
+    ``utu`` 2), not one sentence twice, so they are never duplicates of each
+    other (maintainer, 2026-12-10: "Change the shared duplicate check (I
+    approve the change)").
+    """
+    return (text_root is not None and text_root.get("dictionary") == "yes"
+            and s.find("TRANSL") is None
+            and bool(s.get("id")) and s.get("root_id") == s.get("id"))
+
+
+def root_record_meaning(s) -> tuple:
+    """The meaning key of a bare root record: its own id, so no two are alike."""
+    return (("", ("<root record>", s.get("id"))),)
+
+
 def extract_sentences(xml_path: str, kind_of: str = "standard"):
     """Return [(s_id, raw_text), ...] for each <S> with a direct-child
     <FORM kindOf=kind_of> that has non-empty text after normalization.
@@ -143,7 +164,9 @@ def extract_sentences(xml_path: str, kind_of: str = "standard"):
         if form is not None:
             text = form_text(form)
             if normalize_for_comparison(text):
-                out.append((sid, text, sentence_meaning(s)))
+                meaning = (root_record_meaning(s) if is_bare_root_record(s, root)
+                           else sentence_meaning(s))
+                out.append((sid, text, meaning))
     return out
 
 
@@ -296,6 +319,10 @@ def find_duplicates(root_path: str, kind_of: str = "standard",
     findings: list[Finding] = []
     for (language, norm_text), entries in index.items():
         if len(entries) < 2:
+            continue
+        if all(m and m[0][1][:1] == ("<root record>",) for _o, m in entries):
+            # Dictionary roots with no definition: each is its own root, so
+            # the same spelling twice is two roots (see is_bare_root_record).
             continue
         occs = [o for o, _m in entries]
         same_meaning = len({m for _o, m in entries}) == 1
