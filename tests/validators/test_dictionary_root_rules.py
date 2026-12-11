@@ -144,6 +144,88 @@ def test_V167_accepts_a_root_spelled_as_a_variant_form(tmp_path):
     assert "V167" not in found
 
 
+def test_V167_ignores_segmentation_markup_on_either_side(tmp_path):
+    """A bound root entry -aisu is the root "aisu"; a root written a-rara is the entry arara."""
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "-aisu", "aisu", "c1") + _entry("c2", "m-aisu", "aisu", "c1")
+                 + _entry("c3", "arara", "arara", "c3") + _entry("c4", "ma-arara", "a-rara", "c3")
+                 + _entry("c5", "k&lt;m&gt;an", "kman", "c5")))
+    assert "V167" not in found, found.get("V167")
+
+
+def test_V167_keeps_capitals(tmp_path):
+    """Cawi' (a place) is not the root of a word whose root is cawi'."""
+    found = _corpus_findings(
+        tmp_path, central=_entry("c1", "Cawi'", "Cawi'", "c1") + _entry("c2", "mi-cawi'", "cawi'", "c1"))
+    assert any("not the root \"cawi'\"" in m for m in found["V167"]), found.get("V167")
+
+
+def _capitals_setting(tmp_path: Path, reason: str = "the source writes ordinary words with a capital") -> None:
+    code = tmp_path / "Corpus" / "CodeAndDocs"
+    code.mkdir(parents=True, exist_ok=True)
+    (code / "qc_settings.json").write_text(
+        '{"V167_root_match_ignores_capitals": {"reason": "%s"}}' % reason, encoding="utf-8")
+
+
+def test_V167_capitals_setting_accepts_a_root_that_differs_only_in_capitals(tmp_path):
+    _capitals_setting(tmp_path)
+    found = _corpus_findings(
+        tmp_path, central=_entry("c1", "Brah", "Brah", "c1") + _entry("c2", "m-brah", "brah", "c1")
+                          + _entry("c3", "s&lt;m&gt;brah", "-Brah", "c1"))
+    assert "V167" not in found, found.get("V167")
+
+
+def test_V167_capitals_setting_still_refuses_another_form(tmp_path):
+    _capitals_setting(tmp_path)
+    found = _corpus_findings(tmp_path, central=_entry("c1", "Brah", "Brah", "c1") + _entry("c2", "m-kan", "kan", "c1"))
+    assert any("not the root 'kan'" in m for m in found["V167"])
+
+
+def test_V167_capitals_setting_lets_capitals_decide_when_both_spellings_are_entries(tmp_path):
+    """Cawi' (a place) and cawi' are both entries: the root cawi' is the lower-case one."""
+    _capitals_setting(tmp_path)
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "Cawi'", "Cawi'", "c1") + _entry("c2", "cawi'", "cawi'", "c2")
+                 + _entry("c3", "mi-cawi'", "cawi'", "c1") + _entry("c4", "pa-cawi'", "cawi'", "c2")))
+    assert len(found["V167"]) == 1, found["V167"]
+    assert "capitals decide" in found["V167"][0] and "'c3'" in found["V167"][0]
+
+
+def test_V167_capitals_setting_looks_for_the_other_spelling_in_the_same_language_only(tmp_path):
+    """A corpus of several languages: an Amis entry brah is not the other spelling of a Paiwan root."""
+    _capitals_setting(tmp_path)
+    xml_dir = tmp_path / "Corpus" / "XML" / "Amis"
+    xml_dir.mkdir(parents=True)
+    head = _HEAD.format(tid="a", dialect="Central", attr='dictionary="yes"').replace('xml:lang="pwn"', 'xml:lang="ami"')
+    (xml_dir / "a.xml").write_text(head + _entry("a1", "brah", "brah", "a1") + "</TEXT>", encoding="utf-8")
+    found = _corpus_findings(
+        tmp_path, central=_entry("c1", "Brah", "Brah", "c1") + _entry("c2", "m-brah", "brah", "c1"))
+    assert "V167" not in found, found.get("V167")
+
+
+def test_V167_capitals_setting_never_folds_a_capital_that_is_a_letter(tmp_path):
+    """Kavalan R and r are different letters (Orthographies/Ortho113/Kavalan.tsv)."""
+    _capitals_setting(tmp_path)
+    xml_dir = tmp_path / "Corpus" / "XML" / "Kavalan"
+    xml_dir.mkdir(parents=True)
+    head = _HEAD.format(tid="k", dialect="Kavalan", attr='dictionary="yes"').replace('xml:lang="pwn"', 'xml:lang="ckv"')
+    (xml_dir / "k.xml").write_text(
+        head + _entry("k1", "Rasa", "Rasa", "k1") + _entry("k2", "m-rasa", "rasa", "k1")
+        + _entry("k3", "Banu", "Banu", "k3") + _entry("k4", "m-banu", "banu", "k3") + "</TEXT>", encoding="utf-8")
+    found = _corpus_findings(tmp_path, central=_entry("c1", "kan", "kan", "c1"))
+    assert len(found["V167"]) == 1, found["V167"]
+    assert "not the root 'rasa'" in found["V167"][0]
+
+
+def test_V167_capitals_setting_needs_a_reason(tmp_path):
+    _capitals_setting(tmp_path, reason=" ")
+    found = _corpus_findings(tmp_path, central=_entry("c1", "Brah", "Brah", "c1") + _entry("c2", "m-brah", "brah", "c1"))
+    assert any("needs a reason" in m for m in found["V167"])
+    assert any("not the root 'brah'" in m for m in found["V167"])
+
+
 def test_V168_reports_one_edit_and_more_than_one_edit(tmp_path):
     found = _corpus_findings(
         tmp_path,

@@ -661,7 +661,15 @@ the same steps as the entry's standard FORM. The rules, all for
 - V167 (HARD): the root exists. Every id in `root_id` is the id of an `S` in
   the same corpus (any file under the corpus's `XML/` folder), that `S`'s
   original FORM is the matching root in `original_root`, and the two lists
-  have the same length.
+  have the same length. The root and the FORM are compared without
+  segmentation markup (`-`, `<`, `>`); capitals count. A corpus whose source
+  writes ordinary words with a capital can set
+  `V167_root_match_ignores_capitals`, with a reason, in its
+  `CodeAndDocs/qc_settings.json` (first case: the ILRDF dictionaries, Truku):
+  a root that differs from its entry only in capitals then passes, except
+  that a capital the language's orthography lists as a letter of its own
+  (Kavalan `R`, Saisiyat `S`) is never ignored, and that capitals decide
+  when both spellings are entries of the same language.
 - V168 (SOFT): the root is not inside the form. Compared after removing
   hyphens, stress accents and infixes in angle brackets; the message says
   whether the root is within one letter (inserted, deleted or replaced) of a
@@ -704,7 +712,10 @@ the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
   standard gloss tier. A reading that names no voice contributes nothing.
   The original FORM writes the source's codes with the same two signs
   (`AF/PF`, `AF.LF`), and `apply_gloss_standard.py` converts each code and
-  joins them the same way.
+  joins them the same way. A label in a cluster that the table does not convert
+  to one of the four is kept as the source has it, beside the voices
+  (`使役.受事` becomes `使役.PV`); a value with no voice in it gets no standard
+  `voice`.
   Maintainer (2026-12-10), on labels that do not name a single voice:
   *"Standardize and then write the whole voice cluster."* and *"we'll have to
   have the validator accept slash alternatives and ; alternatives."*
@@ -723,8 +734,9 @@ the word (`AF`, `pf`, `OF` …). On the `kindOf="standard"` FORM it is one of
   fourth voice, OV, in the NTU corpus), so a code is never mapped by its name
   alone.
 - V166 (HARD): `voice` only on the FORM of a `W` or of a single-word `S` with no
-  `W`; on a standard FORM only `AV`, `PV`, `LV` or `OV`, or several of them
-  joined by `/` or `.`.
+  `W`; on a standard FORM only `AV`, `PV`, `LV` or `OV`, or a cluster joined by
+  `/` or `.` of at least one of them and labels that the original FORM's
+  `voice` has at the same place.
 
 Maintainer (2026-11-30): *"Ws have an optional `voice` attribute that can be set
 to the voice code as in the original (if kindOf="original") or to one of AV, PV,

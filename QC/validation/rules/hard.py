@@ -7,6 +7,7 @@ Rules that do NOT consult `index` go in RULES; the runner calls them
 in pass 1. Rules that DO consult `index` go in CROSS_FILE_RULES; the
 runner calls them in pass 2 after the index is built.
 """
+import json
 import re
 import unicodedata
 from functools import lru_cache
@@ -14,6 +15,7 @@ from pathlib import Path
 
 from lxml import etree
 
+from QC.corpus_counts import resolve_language
 from QC.validation._corpus_index import CorpusIndex
 from QC.validation._dialect_inventory import valid_dialects
 from QC.validation._finding import Finding, Severity
@@ -1372,6 +1374,97 @@ def _corpus_xml_root(path: Path) -> Path:
     return resolved.parent
 
 
+_SEGMENTATION_MARKS = re.compile(r"[-<>]")
+
+
+def _without_segmentation_marks(form: str) -> str:
+    """The form with its segmentation markup (-X, X-, -X-, <X>) removed.
+
+    Capitals are kept: a capitalised headword and its lower-case homograph are
+    different entries with different roots.
+    """
+    return _SEGMENTATION_MARKS.sub("", form)
+
+
+#: Per-corpus validator settings, in the corpus's CodeAndDocs/ beside XML/.
+QC_SETTINGS_FILENAME = "qc_settings.json"
+#: The one setting so far: V167 also accepts a root that differs from its
+#: entry only in capitals. For a source that writes ordinary words with a
+#: capital (first case: the ILRDF dictionaries, Truku). A reason is mandatory.
+V167_CAPITALS_SETTING = "V167_root_match_ignores_capitals"
+
+
+@lru_cache(maxsize=8)
+def _v167_capitals_setting(xml_root: str) -> tuple[bool, str]:
+    """(is the setting on, what is wrong with the settings file or "")."""
+    settings_path = Path(xml_root).parent / "CodeAndDocs" / QC_SETTINGS_FILENAME
+    if not settings_path.is_file():
+        return False, ""
+    try:
+        settings = json.loads(settings_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        return False, f"{QC_SETTINGS_FILENAME} cannot be read: {error}"
+    if not isinstance(settings, dict) or V167_CAPITALS_SETTING not in settings:
+        return False, ""
+    entry = settings[V167_CAPITALS_SETTING]
+    reason = entry.get("reason") if isinstance(entry, dict) else None
+    if not isinstance(reason, str) or not reason.strip():
+        return False, f"{QC_SETTINGS_FILENAME}: {V167_CAPITALS_SETTING} needs a reason"
+    return True, ""
+
+
+@lru_cache(maxsize=32)
+def _capitals_that_are_letters(language: str | None) -> frozenset[str]:
+    """Capitals the language's standard orthography lists as letters of their own.
+
+    Read from Orthographies/Ortho113/<Language>.tsv (Kavalan R, Saisiyat S):
+    such a capital is a different sound from its lower-case letter, so it is
+    never folded.
+    """
+    if not language:
+        return frozenset()
+    table = Path(__file__).resolve().parents[3] / "Orthographies" / "Ortho113" / f"{language}.tsv"
+    if not table.is_file():
+        return frozenset()
+    letters = (line.split("\t")[0].strip() for line in table.read_text(encoding="utf-8").splitlines()[1:])
+    return frozenset(letter for letter in letters if len(letter) == 1 and letter.isupper())
+
+
+def _without_capitals(form: str, kept: frozenset[str]) -> str:
+    return "".join(char if char in kept else char.lower() for char in form)
+
+
+def _file_language(text: etree._Element) -> str:
+    """The language of a file: its name (trv is Seediq or Truku by dialect), else its code."""
+    code = text.get("{http://www.w3.org/XML/1998/namespace}lang")
+    return resolve_language(code, text.get("dialect")) or (code or "")
+
+
+@lru_cache(maxsize=8)
+def _corpus_ids_by_form(xml_root: str) -> dict[tuple[str, str], tuple[str, ...]]:
+    """(language, original FORM without segmentation markup) -> ids of the S that have it.
+
+    Keyed by language: a corpus can hold dictionaries of several languages
+    under one XML/ folder, and a word of one language is never the other
+    spelling of a root in another.
+    """
+    by_form: dict[tuple[str, str], list[str]] = {}
+    for xml_path in sorted(Path(xml_root).rglob("*.xml")):
+        try:
+            other = etree.parse(str(xml_path)).getroot()
+        except (etree.XMLSyntaxError, OSError):
+            continue
+        language = _file_language(other)
+        for s in other.iter("S"):
+            sid = s.get("id")
+            if not sid:
+                continue
+            for form in {_without_segmentation_marks(unicodedata.normalize("NFC", "".join(f.itertext())).strip())
+                         for f in s.findall("FORM") if f.get("kindOf") == "original"}:
+                by_form.setdefault((language, form), []).append(sid)
+    return {key: tuple(ids) for key, ids in by_form.items()}
+
+
 def _split_roots(value: str | None) -> list[str]:
     return [part.strip() for part in (value or "").split(",") if part.strip()]
 
@@ -1381,12 +1474,24 @@ def v167_root_exists(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root (POL-065)."""
+    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept; a corpus whose CodeAndDocs/qc_settings.json sets V167_root_match_ignores_capitals also passes a root that differs from its entry only in capitals, unless another entry of the same language has the root's exact spelling (POL-065)."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
     findings: list[Finding] = []
     forms = None
+    xml_root = str(_corpus_xml_root(path))
+    ignore_capitals, settings_problem = _v167_capitals_setting(xml_root)
+    if settings_problem:
+        findings.append(Finding(
+            rule_id="V167",
+            severity=Severity.HARD,
+            message=f"{settings_problem} (POL-065)",
+            path=path,
+            location="TEXT",
+        ))
+    language = _file_language(root)
+    kept_capitals = _capitals_that_are_letters(language)
     for s in root.iter("S"):
         if s.get("original_root") is None:
             continue
@@ -1399,11 +1504,24 @@ def v167_root_exists(
             problems.append(f"original_root names {len(roots)} root(s) and root_id {len(ids)}")
         else:
             if forms is None:
-                forms = _corpus_entry_forms(str(_corpus_xml_root(path)))
+                forms = _corpus_entry_forms(xml_root)
             for root_form, root_id in zip(roots, ids):
                 if root_id not in forms:
                     problems.append(f"root_id {root_id!r} is not the id of any S in this corpus")
-                elif root_form not in forms[root_id]:
+                elif root_form not in forms[root_id] and _without_segmentation_marks(root_form) not in {
+                        _without_segmentation_marks(form) for form in forms[root_id]}:
+                    if ignore_capitals:
+                        bare_root = _without_segmentation_marks(root_form)
+                        if _without_capitals(bare_root, kept_capitals) in {
+                                _without_capitals(_without_segmentation_marks(form), kept_capitals)
+                                for form in forms[root_id]}:
+                            twins = _corpus_ids_by_form(xml_root).get((language, bare_root))
+                            if twins:
+                                problems.append(
+                                    f"root_id {root_id!r} matches the root {root_form!r} only when capitals "
+                                    f"are ignored, and {twins[0]!r} has the root's exact spelling: "
+                                    "capitals decide when both spellings are entries")
+                            continue
                     problems.append(
                         f"root_id {root_id!r} is an S whose original FORM is "
                         f"{', '.join(sorted(forms[root_id])) or '(none)'}, not the root {root_form!r}")
@@ -1487,12 +1605,35 @@ _STANDARD_VOICE_VALUE = re.compile(
 )
 
 
+def _standard_voice_problem(voice: str, original_voice: str | None) -> str | None:
+    """What is wrong with a standard FORM's voice, or None.
+
+    One of the four, or a cluster. In a cluster a label that is not a voice is
+    allowed beside at least one voice, but only as the source's own label: the
+    word's original FORM must have the same label at the same place in its own
+    cluster (original 使役.受事, standard 使役.PV). That keeps a typing slip
+    (AV.PVV) or a converted gloss code (AV.CAUS) a finding.
+    """
+    if _STANDARD_VOICE_VALUE.fullmatch(voice):
+        return None
+    pieces = re.split(r"[./]", voice)
+    if len(pieces) > 1 and all(pieces) and any(p in STANDARD_VOICES for p in pieces):
+        original_pieces = re.split(r"[./]", original_voice or "")
+        if len(original_pieces) == len(pieces) and all(
+                p in STANDARD_VOICES or p == o for p, o in zip(pieces, original_pieces)):
+            return None
+        return (f"standard FORM voice {voice!r} has a label that is not one of {', '.join(STANDARD_VOICES)} "
+                f"and is not the label at the same place in the original FORM's voice {original_voice!r}")
+    return (f"standard FORM voice {voice!r} is not one of {', '.join(STANDARD_VOICES)}, "
+            'or a cluster joined by "/" or "." with at least one of them')
+
+
 def v166_voice_attribute(
     tree: etree._ElementTree,
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV, or several of them joined by "/" (alternatives) or "." (all apply) (POL-066)."""
+    """FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV, or a cluster joined by "/" (alternatives) or "." (all apply) of at least one of them and labels the original FORM's voice has at the same place (POL-066)."""
     findings: list[Finding] = []
     for form in tree.getroot().iter("FORM"):
         voice = form.get("voice")
@@ -1508,9 +1649,10 @@ def v166_voice_attribute(
                            "put it on the word's own FORM")
             else:
                 problem = f"voice on a FORM whose parent is {parent.tag if parent is not None else 'missing'}"
-        elif form.get("kindOf") == "standard" and not _STANDARD_VOICE_VALUE.fullmatch(voice):
-            problem = (f"standard FORM voice {voice!r} is not one of {', '.join(STANDARD_VOICES)}, "
-                       'or several of them joined by "/" or "."')
+        elif form.get("kindOf") == "standard" and (standard_problem := _standard_voice_problem(
+                voice, next((f.get("voice") for f in parent.findall("FORM")
+                             if f.get("kindOf") == "original" and f.get("ver") is None), None))):
+            problem = standard_problem
         elif not voice.strip():
             problem = "empty voice attribute"
         else:
