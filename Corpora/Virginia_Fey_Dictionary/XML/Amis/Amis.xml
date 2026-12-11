@@ -1,13 +1,5 @@
 <?xml version="1.0" ?>
 <TEXT xml:lang="ami" id="VirginiaFeyDictionary" source="https://github.com/miaoski/amis-data/tree/494e5e4bc276c4d2b8b7b827a2c737597239a73b" copyright="CC BY-NC 3.0" citation="Fey, V. (1986). Amis dictionary. Taipei: The Bible Society. | miaoski. (2023). miaoski/amis-data [Python]. GitHub. https://github.com/miaoski/amis-data (Original work published 2013)" BibTeX_citation="@article{fey1986amis,title={Amis dictionary},author={Fey, Virginia},journal={Taipei: The Bible Society},year={1986}}, @misc{miaoski2023amisfey,author={miaoski},title={miaoski/amis-data [Python]},year={2023},howpublished={\url{https://github.com/miaoski/amis-data}},note={Original work published 2013},publisher={GitHub}}" dialect="Xiuguluan">
-    <S id="S38">
-        <FORM kindOf="original">Fangcalay 'Adingo</FORM>
-        <PHON kindOf="original">faŋʦaɾaj ʡa[ɬ|ɮ]iŋ[o|u]</PHON>
-        <FORM kindOf="standard">Fangcalay 'Adingo</FORM>
-        <PHON kindOf="standard">faŋʦaɾaj ʡa[ɬ|ɮ]iŋ[o|u]</PHON>
-        <TRANSL xml:lang="eng" notes="Holy Spirit * coined expression for">Holy Spirit</TRANSL>
-        <TRANSL xml:lang="zho">聖靈</TRANSL>
-    </S>
     <S id="S51">
         <FORM kindOf="original">paki'afala a mi'orong</FORM>
         <PHON kindOf="original">pakiʡafaɾa a miʡ[o|u]r[o|u]ŋ</PHON>
@@ -26,14 +18,6 @@
         <TRANSL xml:lang="zho" notes="謊言，假話">謊言</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">假話</TRANSL>
     </S>
-    <S id="S96">
-        <FORM kindOf="original">pa'aliwac</FORM>
-        <PHON kindOf="original">paʡaɾiwaʦ</PHON>
-        <FORM kindOf="standard">pa'aliwac</FORM>
-        <PHON kindOf="standard">paʡaɾiwaʦ</PHON>
-        <TRANSL xml:lang="eng">to take time off to do something</TRANSL>
-        <TRANSL xml:lang="zho">暫時…短暫性的</TRANSL>
-    </S>
     <S id="S99">
         <FORM kindOf="original">'alo no coco</FORM>
         <PHON kindOf="original">ʡaɾ[o|u] n[o|u] ʦ[o|u]ʦ[o|u]</PHON>
@@ -41,14 +25,6 @@
         <PHON kindOf="standard">ʡaɾ[o|u] n[o|u] ʦ[o|u]ʦ[o|u]</PHON>
         <TRANSL xml:lang="eng">woman's breast</TRANSL>
         <TRANSL xml:lang="zho">乳溝</TRANSL>
-    </S>
-    <S id="S100">
-        <FORM kindOf="original">kasa'alo'alo</FORM>
-        <PHON kindOf="original">kasaʡaɾ[o|u]ʡaɾ[o|u]</PHON>
-        <FORM kindOf="standard">kasa'alo'alo</FORM>
-        <PHON kindOf="standard">kasaʡaɾ[o|u]ʡaɾ[o|u]</PHON>
-        <TRANSL xml:lang="eng">the humps of a mountain range</TRANSL>
-        <TRANSL xml:lang="zho">峰巒相連狀</TRANSL>
     </S>
     <S id="S130">
         <FORM kindOf="original">'angrer ko sowal</FORM>
@@ -449,14 +425,6 @@
         <TRANSL xml:lang="zho" notes="吞不下，無法下嚥">吞不下</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">無法下嚥</TRANSL>
     </S>
-    <S id="S366">
-        <FORM kindOf="original">ma'noc</FORM>
-        <PHON kindOf="original">maʡn[o|u]ʦ</PHON>
-        <FORM kindOf="standard">ma'noc</FORM>
-        <PHON kindOf="standard">maʡn[o|u]ʦ</PHON>
-        <TRANSL xml:lang="eng">can be swallowed</TRANSL>
-        <TRANSL xml:lang="zho">可以吞下去</TRANSL>
-    </S>
     <S id="S369">
         <FORM kindOf="original">Mi'ocil ko faloco' ako.</FORM>
         <PHON kindOf="original">miʡ[o|u]ʦiɾ k[o|u] faɾ[o|u]ʦ[o|u]ʡ ak[o|u]</PHON>
@@ -509,16 +477,6 @@
         <TRANSL xml:lang="eng">read</TRANSL>
         <TRANSL xml:lang="zho">閱讀或誦讀書本</TRANSL>
     </S>
-    <S id="S422">
-        <FORM kindOf="original">sa'osi</FORM>
-        <PHON kindOf="original">saʡ[o|u]si</PHON>
-        <FORM kindOf="standard">sa'osi</FORM>
-        <PHON kindOf="standard">saʡ[o|u]si</PHON>
-        <TRANSL xml:lang="eng" notes="true * chosen">true</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">chosen</TRANSL>
-        <TRANSL xml:lang="zho" notes="數算，計算">數算</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">計算</TRANSL>
-    </S>
     <S id="S423">
         <FORM kindOf="original">O 'osi a tamdaw cingra.</FORM>
         <PHON kindOf="original">[o|u] ʡ[o|u]si a tam[ɬ|ɮ]aw ʦiŋra</PHON>
@@ -561,15 +519,6 @@
         <TRANSL xml:lang="eng">No one is able to speak pointedly to him.</TRANSL>
         <TRANSL xml:lang="zho">沒有一個人敢當面指責他</TRANSL>
     </S>
-    <S id="S460">
-        <FORM kindOf="original">sa'tip</FORM>
-        <PHON kindOf="original">saʡtip</PHON>
-        <FORM kindOf="standard">sa'tip</FORM>
-        <PHON kindOf="standard">saʡtip</PHON>
-        <TRANSL xml:lang="eng">to the west</TRANSL>
-        <TRANSL xml:lang="zho" notes="在西邊，西部">在西邊</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">西部</TRANSL>
-    </S>
     <S id="S461">
         <FORM kindOf="original">pasa'tip a romakat</FORM>
         <PHON kindOf="original">pasaʡtip a r[o|u]makat</PHON>
@@ -594,14 +543,6 @@
         <PHON kindOf="standard">pasaʡtip a tam[ɬ|ɮ]aw</PHON>
         <TRANSL xml:lang="eng">people that live on the west coast</TRANSL>
         <TRANSL xml:lang="zho">西部人(指住在西海岸的人)</TRANSL>
-    </S>
-    <S id="S466">
-        <FORM kindOf="original">pa'xiw</FORM>
-        <PHON kindOf="original">paʡxiw</PHON>
-        <FORM kindOf="standard">pa'xiw</FORM>
-        <PHON kindOf="standard">paʡxiw</PHON>
-        <TRANSL xml:lang="eng">to burn incense as in worship</TRANSL>
-        <TRANSL xml:lang="zho">上香</TRANSL>
     </S>
     <S id="S469">
         <FORM kindOf="original">Caay ko mama'yof koya tamdaw.</FORM>
@@ -662,14 +603,6 @@
         <PHON kindOf="standard">awaaj k[o|u] a[ɬ|ɮ]əsəs</PHON>
         <TRANSL xml:lang="eng">There was complete silence.</TRANSL>
         <TRANSL xml:lang="zho">寧靜無聲</TRANSL>
-    </S>
-    <S id="S559">
-        <FORM kindOf="original">ahowiday</FORM>
-        <PHON kindOf="original">aħ[o|u]wi[ɬ|ɮ]aj</PHON>
-        <FORM kindOf="standard">ahowiday</FORM>
-        <PHON kindOf="standard">aħ[o|u]wi[ɬ|ɮ]aj</PHON>
-        <TRANSL xml:lang="eng">to be satisfied</TRANSL>
-        <TRANSL xml:lang="zho">滿足</TRANSL>
     </S>
     <S id="S560">
         <FORM kindOf="original">Talaaikor cingra.</FORM>
@@ -789,17 +722,6 @@
         <TRANSL xml:lang="eng">Tribal people have a primitive life style.</TRANSL>
         <TRANSL xml:lang="zho" notes="山胞具有原始生活型態，山地同胞具有原始生活風貌">山胞具有原始生活型態</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">山地同胞具有原始生活風貌</TRANSL>
-    </S>
-    <S id="S612">
-        <FORM kindOf="original">maapiyan</FORM>
-        <PHON kindOf="original">maapijan</PHON>
-        <FORM kindOf="standard">maapiyan</FORM>
-        <PHON kindOf="standard">maapijan</PHON>
-        <TRANSL xml:lang="eng" notes="to need opium for a stimulant * to be without strength because of dependency on a drug">to need opium for a stimulant</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">to be without strength because of dependency on a drug</TRANSL>
-        <TRANSL xml:lang="zho" notes="四肢無力，無精打采，有如吸鴉片者">四肢無力</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">無精打采</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">有如吸鴉片者</TRANSL>
     </S>
     <S id="S618">
         <FORM kindOf="original">Icowa ko kamaro'an iso?</FORM>
@@ -1252,14 +1174,6 @@
         <TRANSL xml:lang="zho" ver="alt">覺醒</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">醒悟</TRANSL>
     </S>
-    <S id="S859">
-        <FORM kindOf="original">micepo'</FORM>
-        <PHON kindOf="original">miʦəp[o|u]ʡ</PHON>
-        <FORM kindOf="standard">micepo'</FORM>
-        <PHON kindOf="standard">miʦəp[o|u]ʡ</PHON>
-        <TRANSL xml:lang="eng">to remove the bark</TRANSL>
-        <TRANSL xml:lang="zho">取榕樹皮切成碎片</TRANSL>
-    </S>
     <S id="S860">
         <FORM kindOf="original">O cepo' no kengkeng konini.</FORM>
         <PHON kindOf="original">[o|u] ʦəp[o|u]ʡ n[o|u] kəŋkəŋ k[o|u]nini</PHON>
@@ -1514,15 +1428,6 @@
         <TRANSL xml:lang="zho" notes="今夜，今天晚上">今夜</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">今天晚上</TRANSL>
     </S>
-    <S id="S1118">
-        <FORM kindOf="original">idadaya</FORM>
-        <PHON kindOf="original">i[ɬ|ɮ]a[ɬ|ɮ]aja</PHON>
-        <FORM kindOf="standard">idadaya</FORM>
-        <PHON kindOf="standard">i[ɬ|ɮ]a[ɬ|ɮ]aja</PHON>
-        <TRANSL xml:lang="eng">last night</TRANSL>
-        <TRANSL xml:lang="zho" notes="昨夜，昨天晚上">昨夜</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">昨天晚上</TRANSL>
-    </S>
     <S id="S1127">
         <FORM kindOf="original">Madado' no singsi ko faloco' ako.</FORM>
         <PHON kindOf="original">ma[ɬ|ɮ]a[ɬ|ɮ][o|u]ʡ n[o|u] siŋsi k[o|u] faɾ[o|u]ʦ[o|u]ʡ ak[o|u]</PHON>
@@ -1555,15 +1460,6 @@
         <PHON kindOf="standard">an[o|u] [ɬ|ɮ]afak</PHON>
         <TRANSL xml:lang="eng">tomorrow</TRANSL>
         <TRANSL xml:lang="zho">明天</TRANSL>
-    </S>
-    <S id="S1132">
-        <FORM kindOf="original">idafak</FORM>
-        <PHON kindOf="original">i[ɬ|ɮ]afak</PHON>
-        <FORM kindOf="standard">idafak</FORM>
-        <PHON kindOf="standard">i[ɬ|ɮ]afak</PHON>
-        <TRANSL xml:lang="eng" notes="this morning * earlier in the day">this morning</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">earlier in the day</TRANSL>
-        <TRANSL xml:lang="zho">今天早晨</TRANSL>
     </S>
     <S id="S1146">
         <FORM kindOf="original">Padamaen kako.</FORM>
@@ -1707,15 +1603,6 @@
         <PHON kindOf="standard">ma[ɬ|ɮ][o|u]kaʡ k[o|u] faɾ[o|u]ʦ[o|u]ʡ nira</PHON>
         <TRANSL xml:lang="eng">His feelings are hurt.</TRANSL>
         <TRANSL xml:lang="zho">他的心受創傷</TRANSL>
-    </S>
-    <S id="S1269">
-        <FORM kindOf="original">ciepocay</FORM>
-        <PHON kindOf="original">ʦiəp[o|u]ʦaj</PHON>
-        <FORM kindOf="standard">ciepocay</FORM>
-        <PHON kindOf="standard">ʦiəp[o|u]ʦaj</PHON>
-        <TRANSL xml:lang="eng">has value</TRANSL>
-        <TRANSL xml:lang="zho" notes="有用，有價值">有用</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">有價值</TRANSL>
     </S>
     <S id="S1270">
         <FORM kindOf="original">awaay ko epoc</FORM>
@@ -2835,23 +2722,6 @@
         <TRANSL xml:lang="zho" notes="待會兒，等一下">待會兒</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">等一下</TRANSL>
     </S>
-    <S id="S1923">
-        <FORM kindOf="original">ihoni</FORM>
-        <PHON kindOf="original">iħ[o|u]ni</PHON>
-        <FORM kindOf="standard">ihoni</FORM>
-        <PHON kindOf="standard">iħ[o|u]ni</PHON>
-        <TRANSL xml:lang="eng">a few moments ago</TRANSL>
-        <TRANSL xml:lang="zho">剛才</TRANSL>
-    </S>
-    <S id="S1924">
-        <FORM kindOf="original">honihoni</FORM>
-        <PHON kindOf="original">ħ[o|u]niħ[o|u]ni</PHON>
-        <FORM kindOf="standard">honihoni</FORM>
-        <PHON kindOf="standard">ħ[o|u]niħ[o|u]ni</PHON>
-        <TRANSL xml:lang="eng">frequently</TRANSL>
-        <TRANSL xml:lang="zho" notes="常常，屢次地">常常</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">屢次地</TRANSL>
-    </S>
     <S id="S1928">
         <FORM kindOf="original">Malahorac ko faloco' nangra.</FORM>
         <PHON kindOf="original">maɾaħ[o|u]raʦ k[o|u] faɾ[o|u]ʦ[o|u]ʡ naŋra</PHON>
@@ -2976,14 +2846,6 @@
         <PHON kindOf="standard">ij[o|u] n[o|u] fit[o|u]ka</PHON>
         <TRANSL xml:lang="eng">medicine for stomach</TRANSL>
         <TRANSL xml:lang="zho" notes="胃藥(引自閩南語)">胃藥</TRANSL>
-    </S>
-    <S id="S2003">
-        <FORM kindOf="original">sapaka^so'an</FORM>
-        <PHON kindOf="original">sapakaʔs[o|u]ʡan</PHON>
-        <FORM kindOf="standard">sapaka^so'an</FORM>
-        <PHON kindOf="standard">sapakaʔs[o|u]ʡan</PHON>
-        <TRANSL xml:lang="eng">looks good tasting</TRANSL>
-        <TRANSL xml:lang="zho">看起來好像很可口的樣子</TRANSL>
     </S>
     <S id="S2042">
         <FORM kindOf="original">i kaemangan ho</FORM>
@@ -3538,14 +3400,6 @@
         <TRANSL xml:lang="eng">The cars scraped each other.</TRANSL>
         <TRANSL xml:lang="zho">車子互相擦撞撞</TRANSL>
     </S>
-    <S id="S2478">
-        <FORM kindOf="original">misakeristo</FORM>
-        <PHON kindOf="original">misakərist[o|u]</PHON>
-        <FORM kindOf="standard">misakeristo</FORM>
-        <PHON kindOf="standard">misakərist[o|u]</PHON>
-        <TRANSL xml:lang="eng">to practice the Christian faith</TRANSL>
-        <TRANSL xml:lang="zho">信奉基督教</TRANSL>
-    </S>
     <S id="S2480">
         <FORM kindOf="original">kerit a lisin</FORM>
         <PHON kindOf="original">kərit a ɾisin</PHON>
@@ -4080,14 +3934,6 @@
         <TRANSL xml:lang="eng">place below</TRANSL>
         <TRANSL xml:lang="zho" notes="在下面，在下方">在下面</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">在下方</TRANSL>
-    </S>
-    <S id="S2804">
-        <FORM kindOf="original" notes="ilaenoay / ikalaenoay">ilaenoay</FORM>
-        <PHON kindOf="original">iɾaən[o|u]aj</PHON>
-        <FORM kindOf="standard">ilaenoay</FORM>
-        <PHON kindOf="standard">iɾaən[o|u]aj</PHON>
-        <TRANSL xml:lang="eng">object below</TRANSL>
-        <TRANSL xml:lang="zho">在下面的</TRANSL>
     </S>
     <S id="S2805">
         <FORM kindOf="original">Palafacen koya kolong ta ira a makilim nira ko kakaenen.</FORM>
@@ -10915,14 +10761,6 @@
         <TRANSL xml:lang="eng">Don't tangle the string.</TRANSL>
         <TRANSL xml:lang="zho">不要把繩子纏結在一起</TRANSL>
     </S>
-    <S id="S5421">
-        <FORM kindOf="original">sapisasing</FORM>
-        <PHON kindOf="original">sapisasiŋ</PHON>
-        <FORM kindOf="standard">sapisasing</FORM>
-        <PHON kindOf="standard">sapisasiŋ</PHON>
-        <TRANSL xml:lang="eng">camera</TRANSL>
-        <TRANSL xml:lang="zho">照像機</TRANSL>
-    </S>
     <S id="S5422">
         <FORM kindOf="original">Masasing nira kako.</FORM>
         <PHON kindOf="original">masasiŋ nira kak[o|u]</PHON>
@@ -16826,14 +16664,6 @@
         <TRANSL xml:lang="zho" notes="？髓，蓪草">髓</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">蓪草</TRANSL>
     </S>
-    <S id="S6909">
-        <FORM kindOf="original" notes="ilaenoay / ikalaenoay">ikalaenoay</FORM>
-        <PHON kindOf="original">ikaɾaən[o|u]aj</PHON>
-        <FORM kindOf="standard">ikalaenoay</FORM>
-        <PHON kindOf="standard">ikaɾaən[o|u]aj</PHON>
-        <TRANSL xml:lang="eng">object below</TRANSL>
-        <TRANSL xml:lang="zho">在下面的</TRANSL>
-    </S>
     <S id="S6910">
         <FORM kindOf="original" notes="Malala' / mafolad cingra.">mafolad cingra.</FORM>
         <PHON kindOf="original">maf[o|u]ɾa[ɬ|ɮ] ʦiŋra</PHON>
@@ -17044,5 +16874,20 @@
         <PHON kindOf="standard">pitəmək kita a min[o|u]kaj</PHON>
         <TRANSL xml:lang="eng">Each of us will go home on his own.</TRANSL>
         <TRANSL xml:lang="zho">他們各自回家</TRANSL>
+    </S>
+    <S id="H0413">
+        <FORM kindOf="original">Tongalen ko tayal.</FORM>
+        <PHON kindOf="original">t[o|u]ŋaɾən k[o|u] tajaɾ</PHON>
+        <FORM kindOf="standard">Tongalen ko tayal.</FORM>
+        <PHON kindOf="standard">t[o|u]ŋaɾən k[o|u] tajaɾ</PHON>
+        <TRANSL xml:lang="eng">Do more work.</TRANSL>
+        <TRANSL xml:lang="zho">工作要增加，做更多的工作</TRANSL>
+    </S>
+    <S id="S3744">
+        <FORM kindOf="original">Pamomok han nira ko fogoh nira i la'ed no tosor nira.</FORM>
+        <PHON kindOf="original">pam[o|u]m[o|u]k ħan nira k[o|u] f[o|u]*[o|u]ħ nira i ɾaʡə[ɬ|ɮ] n[o|u] t[o|u]s[o|u]r nira</PHON>
+        <FORM kindOf="standard">Pamomok han nira ko fongoh nira i la'ed no tosor nira.</FORM>
+        <PHON kindOf="standard">pam[o|u]m[o|u]k ħan nira k[o|u] f[o|u]ŋ[o|u]ħ nira i ɾaʡə[ɬ|ɮ] n[o|u] t[o|u]s[o|u]r nira</PHON>
+        <TRANSL xml:lang="eng">He put his head between his kness.</TRANSL>
     </S>
 </TEXT>

@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<TEXT xml:lang="ami" id="VirginiaFeyDictionary_headwords" source="https://github.com/miaoski/amis-data/tree/494e5e4bc276c4d2b8b7b827a2c737597239a73b (headword entries)" copyright="CC BY-NC 3.0" citation="Fey, V. (1986). Amis dictionary. Taipei: The Bible Society. | miaoski. (2023). miaoski/amis-data [Python]. GitHub. https://github.com/miaoski/amis-data (Original work published 2013)" BibTeX_citation="@article{fey1986amis,title={Amis dictionary},author={Fey, Virginia},journal={Taipei: The Bible Society},year={1986}}, @misc{miaoski2023amisfey,author={miaoski},title={miaoski/amis-data [Python]},year={2023},howpublished={\url{https://github.com/miaoski/amis-data}},note={Original work published 2013},publisher={GitHub}}" dialect="Xiuguluan">
+<TEXT xml:lang="ami" id="VirginiaFeyDictionary_headwords" source="https://github.com/miaoski/amis-data/tree/494e5e4bc276c4d2b8b7b827a2c737597239a73b (headword entries)" copyright="CC BY-NC 3.0" citation="Fey, V. (1986). Amis dictionary. Taipei: The Bible Society. | miaoski. (2023). miaoski/amis-data [Python]. GitHub. https://github.com/miaoski/amis-data (Original work published 2013)" BibTeX_citation="@article{fey1986amis,title={Amis dictionary},author={Fey, Virginia},journal={Taipei: The Bible Society},year={1986}}, @misc{miaoski2023amisfey,author={miaoski},title={miaoski/amis-data [Python]},year={2023},howpublished={\url{https://github.com/miaoski/amis-data}},note={Original work published 2013},publisher={GitHub}}" dialect="Xiuguluan" dictionary="yes">
     <S id="H0001">
         <FORM kindOf="original">'a'adopen</FORM>
         <PHON kindOf="original">ʡaʡa[ɬ|ɮ][o|u]pən</PHON>
@@ -926,7 +926,7 @@
         <FORM kindOf="standard">'apol</FORM>
         <PHON kindOf="standard">ʡap[o|u]ɾ</PHON>
         <TRANSL xml:lang="eng">white</TRANSL>
-        <TRANSL xml:lang="zho">lime paste made from burnt white stone soaked in water that becomes powder</TRANSL>
+        <TRANSL xml:lang="eng" ver="alt">lime paste made from burnt white stone soaked in water that becomes powder</TRANSL>
     </S>
     <S id="H0121">
         <FORM kindOf="original">'aporaw</FORM>
@@ -2811,14 +2811,6 @@
         <TRANSL xml:lang="eng">the name of an Amis village</TRANSL>
         <TRANSL xml:lang="zho">台東縣成功鎮白守連部落名</TRANSL>
     </S>
-    <S id="H0413">
-        <FORM kindOf="original">Tongalen ko tayal.</FORM>
-        <PHON kindOf="original">t[o|u]ŋaɾən k[o|u] tajaɾ</PHON>
-        <FORM kindOf="standard">Tongalen ko tayal.</FORM>
-        <PHON kindOf="standard">t[o|u]ŋaɾən k[o|u] tajaɾ</PHON>
-        <TRANSL xml:lang="eng">Do more work.</TRANSL>
-        <TRANSL xml:lang="zho">工作要增加，做更多的工作</TRANSL>
-    </S>
     <S id="H0416">
         <FORM kindOf="original">a</FORM>
         <PHON kindOf="original">a</PHON>
@@ -3028,12 +3020,12 @@
         <TRANSL xml:lang="zho">讚賞的感嘆詞</TRANSL>
     </S>
     <S id="H0441">
-        <FORM kindOf="original" notes="See also: nomako">ako</FORM>
+        <FORM kindOf="original" notes="See also: nomako | See Appendix 1 pronouns. | 請參閱附錄Ⅰ - 代名詞">ako</FORM>
         <PHON kindOf="original">ak[o|u]</PHON>
         <FORM kindOf="standard">ako</FORM>
         <PHON kindOf="standard">ak[o|u]</PHON>
-        <TRANSL xml:lang="eng">my * mine * by me. See Appendix 1 pronouns.</TRANSL>
-        <TRANSL xml:lang="zho">我的。請參閱附錄Ⅰ - 代名詞</TRANSL>
+        <TRANSL xml:lang="eng">my * mine * by me</TRANSL>
+        <TRANSL xml:lang="zho">我的</TRANSL>
     </S>
     <S id="H0442">
         <FORM kindOf="original">akong</FORM>
@@ -3150,11 +3142,11 @@
         <TRANSL xml:lang="zho">美國，美國人 (from Japanese English 引自日語和英語)</TRANSL>
     </S>
     <S id="H0457">
-        <FORM kindOf="original">amo</FORM>
+        <FORM kindOf="original" notes="See kamo.">amo</FORM>
         <PHON kindOf="original">am[o|u]</PHON>
         <FORM kindOf="standard">amo</FORM>
         <PHON kindOf="standard">am[o|u]</PHON>
-        <TRANSL xml:lang="eng">See kamo. you plural</TRANSL>
+        <TRANSL xml:lang="eng">you plural</TRANSL>
         <TRANSL xml:lang="zho">你們〈第二人稱複數〉</TRANSL>
     </S>
     <S id="H0458">
@@ -4211,12 +4203,12 @@
         <TRANSL xml:lang="zho">不正確，不足，不夠，缺乏，不敷，常用於生計上的不足</TRANSL>
     </S>
     <S id="H0583">
-        <FORM kindOf="original">cangra</FORM>
+        <FORM kindOf="original" notes="See Appendix 1 - Pronouns | 請參閱附錄Ⅰ代名詞">cangra</FORM>
         <PHON kindOf="original">ʦaŋra</PHON>
         <FORM kindOf="standard">cangra</FORM>
         <PHON kindOf="standard">ʦaŋra</PHON>
-        <TRANSL xml:lang="eng">they. See Appendix 1 - Pronouns</TRANSL>
-        <TRANSL xml:lang="zho">他們。請參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">they</TRANSL>
+        <TRANSL xml:lang="zho">他們</TRANSL>
     </S>
     <S id="H0584">
         <FORM kindOf="original">cangray</FORM>
@@ -4599,16 +4591,12 @@
         <PHON kindOf="original">ʦəkər</PHON>
         <FORM kindOf="standard">ceker</FORM>
         <PHON kindOf="standard">ʦəkər</PHON>
-        <TRANSL xml:lang="eng">(No English)</TRANSL>
-        <TRANSL xml:lang="zho">[無漢語解釋]</TRANSL>
     </S>
     <S id="H0629">
         <FORM kindOf="original" notes="See also: macekid">cekid</FORM>
         <PHON kindOf="original">ʦəki[ɬ|ɮ]</PHON>
         <FORM kindOf="standard">cekid</FORM>
         <PHON kindOf="standard">ʦəki[ɬ|ɮ]</PHON>
-        <TRANSL xml:lang="eng">(No English)</TRANSL>
-        <TRANSL xml:lang="zho">[無漢語解釋]</TRANSL>
     </S>
     <S id="H0630">
         <FORM kindOf="original">cekil</FORM>
@@ -5375,13 +5363,13 @@
         <TRANSL xml:lang="zho" ver="alt">生活不檢點，放任，放肆</TRANSL>
     </S>
     <S id="H0719">
-        <FORM kindOf="original">cilengacay</FORM>
+        <FORM kindOf="original" notes="參看 legac | See legac">cilengacay</FORM>
         <PHON kindOf="original">ʦiɾəŋaʦaj</PHON>
         <FORM kindOf="standard">cilengacay</FORM>
         <PHON kindOf="standard">ʦiɾəŋaʦaj</PHON>
-        <TRANSL xml:lang="eng">See legac, to have that kind of plant</TRANSL>
+        <TRANSL xml:lang="eng">to have that kind of plant</TRANSL>
         <TRANSL xml:lang="eng" ver="alt">name of a village</TRANSL>
-        <TRANSL xml:lang="zho">參看 legac 多產月桃之地</TRANSL>
+        <TRANSL xml:lang="zho">多產月桃之地</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">花蓮縣玉里鎮德武落名</TRANSL>
     </S>
     <S id="H0720">
@@ -5565,12 +5553,12 @@
         <TRANSL xml:lang="zho">親家父(引自閩南語)</TRANSL>
     </S>
     <S id="H0742">
-        <FORM kindOf="original">cingra</FORM>
+        <FORM kindOf="original" notes="See Appendix 1 - Pronouns. | 參閱附錄Ⅰ - 代名詞">cingra</FORM>
         <PHON kindOf="original">ʦiŋra</PHON>
         <FORM kindOf="standard">cingra</FORM>
         <PHON kindOf="standard">ʦiŋra</PHON>
-        <TRANSL xml:lang="eng">he * she. See Appendix 1 - Pronouns.</TRANSL>
-        <TRANSL xml:lang="zho">他或她，參閱附錄Ⅰ - 代名詞</TRANSL>
+        <TRANSL xml:lang="eng">he * she</TRANSL>
+        <TRANSL xml:lang="zho">他或她</TRANSL>
     </S>
     <S id="H0743">
         <FORM kindOf="original" notes="See also: Ciokangan">ciokangan</FORM>
@@ -6665,7 +6653,7 @@
         <TRANSL xml:lang="zho">重量的度量衡、稱、秤</TRANSL>
     </S>
     <S id="H0873">
-        <FORM kindOf="original" notes="See also: pacem, tahadafaken">dafak</FORM>
+        <FORM kindOf="original" notes="See also: papacem, tahadafaken">dafak</FORM>
         <PHON kindOf="original">[ɬ|ɮ]afak</PHON>
         <FORM kindOf="standard">dafak</FORM>
         <PHON kindOf="standard">[ɬ|ɮ]afak</PHON>
@@ -6699,7 +6687,7 @@
         <TRANSL xml:lang="zho" ver="alt">財富，財產，財寶</TRANSL>
     </S>
     <S id="H0877">
-        <FORM kindOf="original" notes="See also: ngil">dahang</FORM>
+        <FORM kindOf="original" notes="See also: sangil">dahang</FORM>
         <PHON kindOf="original">[ɬ|ɮ]aħaŋ</PHON>
         <FORM kindOf="standard">dahang</FORM>
         <PHON kindOf="standard">[ɬ|ɮ]aħaŋ</PHON>
@@ -6821,7 +6809,7 @@
         <TRANSL xml:lang="zho">溫和的，溫順的，柔和的，謙恭的，不容易發脾氣</TRANSL>
     </S>
     <S id="H0892">
-        <FORM kindOf="original" notes="See also: damso^">damso^</FORM>
+        <FORM kindOf="original" notes="See also: sapadamso^">damso^</FORM>
         <PHON kindOf="original">[ɬ|ɮ]ams[o|u]ʔ</PHON>
         <FORM kindOf="standard">damso^</FORM>
         <PHON kindOf="standard">[ɬ|ɮ]ams[o|u]ʔ</PHON>
@@ -6947,7 +6935,6 @@
         <PHON kindOf="standard">[ɬ|ɮ]atəŋ</PHON>
         <TRANSL xml:lang="eng">generic term for vegetables</TRANSL>
         <TRANSL xml:lang="eng" ver="alt">any kind of cooked food served except rice</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">(No English description)</TRANSL>
         <TRANSL xml:lang="zho">蔬菜的總稱</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">一切的副食品(飯以外)</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">黑仔菜</TRANSL>
@@ -10084,20 +10071,6 @@
         <TRANSL xml:lang="eng">women's group in the church (from Japanese)</TRANSL>
         <TRANSL xml:lang="zho">婦女會(引自日語)</TRANSL>
     </S>
-    <S id="H1276">
-        <FORM kindOf="original" notes="See also: malo">ha</FORM>
-        <PHON kindOf="original">ħa</PHON>
-        <FORM kindOf="standard">ha</FORM>
-        <PHON kindOf="standard">ħa</PHON>
-        <TRANSL xml:lang="eng">a gremmatical particle</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">a thing used or planned to accomplish a task</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">a thing or action to be done, a planned activity</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">a prefix used in the south on many words</TRANSL>
-        <TRANSL xml:lang="zho">文法上的用詞</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">事情或計劃完成的任務</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">即將完成(成就)的事情或行動(已經計劃就緒的活動)</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">南部阿美語許多詞禍之前加上此字首</TRANSL>
-    </S>
     <S id="H1277">
         <FORM kindOf="original" notes="See also: heca">haca</FORM>
         <PHON kindOf="original">ħaʦa</PHON>
@@ -10165,7 +10138,7 @@
         <TRANSL xml:lang="zho" ver="alt">不明確的數目</TRANSL>
     </S>
     <S id="H1284">
-        <FORM kindOf="original" notes="See also: ngil">hadang</FORM>
+        <FORM kindOf="original" notes="See also: sangil">hadang</FORM>
         <PHON kindOf="original">ħa[ɬ|ɮ]aŋ</PHON>
         <FORM kindOf="standard">hadang</FORM>
         <PHON kindOf="standard">ħa[ɬ|ɮ]aŋ</PHON>
@@ -10485,12 +10458,12 @@
         <TRANSL xml:lang="zho">芹菜，野芹菜</TRANSL>
     </S>
     <S id="H1327">
-        <FORM kindOf="original">haloya</FORM>
+        <FORM kindOf="original" notes="參閱 halo | See halo.">haloya</FORM>
         <PHON kindOf="original">ħaɾ[o|u]ja</PHON>
         <FORM kindOf="standard">haloya</FORM>
         <PHON kindOf="standard">ħaɾ[o|u]ja</PHON>
-        <TRANSL xml:lang="eng">See halo. The difference between halo and haloya is that the second points to a specific something that has previously been referred to</TRANSL>
-        <TRANSL xml:lang="zho">參閱 halo 。連那個…包括那…包含那…</TRANSL>
+        <TRANSL xml:lang="eng">The difference between halo and haloya is that the second points to a specific something that has previously been referred to</TRANSL>
+        <TRANSL xml:lang="zho">連那個…包括那…包含那…</TRANSL>
     </S>
     <S id="H1328">
         <FORM kindOf="original">hamedac</FORM>
@@ -10527,14 +10500,14 @@
         <TRANSL xml:lang="zho">順手牽羊</TRANSL>
     </S>
     <S id="H1332">
-        <FORM kindOf="original">han</FORM>
+        <FORM kindOf="original" notes="見附錄Ⅰ">han</FORM>
         <PHON kindOf="original">ħan</PHON>
         <FORM kindOf="standard">han</FORM>
         <PHON kindOf="standard">ħan</PHON>
         <TRANSL xml:lang="eng">an untranslatable grammatical particle suffix, with a response agent type force</TRANSL>
         <TRANSL xml:lang="eng" ver="alt">a verbal quotation mark, see Appendix 1.</TRANSL>
         <TRANSL xml:lang="zho">無法翻譯的文法尾詞</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">命人(使人)重覆別人說的話或歌詞，見附錄Ⅰ</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">命人(使人)重覆別人說的話或歌詞</TRANSL>
     </S>
     <S id="H1333">
         <FORM kindOf="original">hana</FORM>
@@ -10555,12 +10528,12 @@
         <TRANSL xml:lang="zho" ver="alt">野生植物，類似青苧麻，但不用來做衣料</TRANSL>
     </S>
     <S id="H1335">
-        <FORM kindOf="original">hananay</FORM>
+        <FORM kindOf="original" notes="See Appendix 1. | 參閱附錄I代名詞">hananay</FORM>
         <PHON kindOf="original">ħananaj</PHON>
         <FORM kindOf="standard">hananay</FORM>
         <PHON kindOf="standard">ħananaj</PHON>
-        <TRANSL xml:lang="eng">so called * belonging to that class. See Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">所謂，所成…的人或事，參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">so called * belonging to that class</TRANSL>
+        <TRANSL xml:lang="zho">所謂，所成…的人或事</TRANSL>
     </S>
     <S id="H1336">
         <FORM kindOf="original">hananghang</FORM>
@@ -10571,7 +10544,7 @@
         <TRANSL xml:lang="zho">疼痛，辛辣之痛</TRANSL>
     </S>
     <S id="H1337">
-        <FORM kindOf="original" notes="See also: law">hanaw</FORM>
+        <FORM kindOf="original" notes="See also: salaw">hanaw</FORM>
         <PHON kindOf="original">ħanaw</PHON>
         <FORM kindOf="standard">hanaw</FORM>
         <PHON kindOf="standard">ħanaw</PHON>
@@ -10585,16 +10558,6 @@
         <PHON kindOf="standard">ħanħan</PHON>
         <TRANSL xml:lang="eng">breath</TRANSL>
         <TRANSL xml:lang="zho">氣息，呼吸</TRANSL>
-    </S>
-    <S id="H1339">
-        <FORM kindOf="original">hanho</FORM>
-        <PHON kindOf="original">ħanħ[o|u]</PHON>
-        <FORM kindOf="standard">hanho</FORM>
-        <PHON kindOf="standard">ħanħ[o|u]</PHON>
-        <TRANSL xml:lang="eng">indicates that the action performed on someone or something is a temporary provision for a situation</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">a suffix particle</TRANSL>
-        <TRANSL xml:lang="zho">暫時擱置</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">接尾辭</TRANSL>
     </S>
     <S id="H1340">
         <FORM kindOf="original">hanima</FORM>
@@ -10617,12 +10580,12 @@
         <TRANSL xml:lang="zho">糞便臭味不斷襲人，臭味不斷</TRANSL>
     </S>
     <S id="H1342">
-        <FORM kindOf="original">hanto</FORM>
+        <FORM kindOf="original" notes="See han and Appendix 1. | 參閱 han 和附錄Ⅰ">hanto</FORM>
         <PHON kindOf="original">ħant[o|u]</PHON>
         <FORM kindOf="standard">hanto</FORM>
         <PHON kindOf="standard">ħant[o|u]</PHON>
-        <TRANSL xml:lang="eng">has the same force as han with a punctiliar force. See han and Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">與 han 有相同的意義，與原來相同不要改變。參閱 han 和附錄Ⅰ</TRANSL>
+        <TRANSL xml:lang="eng">has the same force as han with a punctiliar force</TRANSL>
+        <TRANSL xml:lang="zho">與 han 有相同的意義，與原來相同不要改變</TRANSL>
     </S>
     <S id="H1343">
         <FORM kindOf="original">haop</FORM>
@@ -11609,8 +11572,6 @@
         <PHON kindOf="original">i[ɬ|ɮ]ək</PHON>
         <FORM kindOf="standard">idek</FORM>
         <PHON kindOf="standard">i[ɬ|ɮ]ək</PHON>
-        <TRANSL xml:lang="eng">(No English)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋]</TRANSL>
     </S>
     <S id="H1463">
         <FORM kindOf="original">ifenek</FORM>
@@ -11965,14 +11926,6 @@
         <TRANSL xml:lang="eng" ver="alt">medicine</TRANSL>
         <TRANSL xml:lang="zho">驚嘆的意義</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">藥</TRANSL>
-    </S>
-    <S id="H1507">
-        <FORM kindOf="original">ka</FORM>
-        <PHON kindOf="original">ka</PHON>
-        <FORM kindOf="standard">ka</FORM>
-        <PHON kindOf="standard">ka</PHON>
-        <TRANSL xml:lang="eng">prefix</TRANSL>
-        <TRANSL xml:lang="zho">前綴，行為本身</TRANSL>
     </S>
     <S id="H1508">
         <FORM kindOf="original">ka'anofan</FORM>
@@ -12815,12 +12768,12 @@
         <TRANSL xml:lang="zho">十字形交叉，但交叉構成的四角不等於直角</TRANSL>
     </S>
     <S id="H1609">
-        <FORM kindOf="original">kako</FORM>
+        <FORM kindOf="original" notes="參閱附錄Ⅰ | see Appendix 1 - Pronouns">kako</FORM>
         <PHON kindOf="original">kak[o|u]</PHON>
         <FORM kindOf="standard">kako</FORM>
         <PHON kindOf="standard">kak[o|u]</PHON>
-        <TRANSL xml:lang="eng">I * the first person personal pronoun (see Appendix 1 - Pronouns)</TRANSL>
-        <TRANSL xml:lang="zho">我，第一人稱代名詞，參閱附錄Ⅰ</TRANSL>
+        <TRANSL xml:lang="eng">I * the first person personal pronoun</TRANSL>
+        <TRANSL xml:lang="zho">我，第一人稱代名詞</TRANSL>
     </S>
     <S id="H1610">
         <FORM kindOf="original" notes="See also: kakohkohay">kakohkoh</FORM>
@@ -13491,12 +13444,12 @@
         <TRANSL xml:lang="zho">抓握 (滑溜時) 包含用腳趾緊抓之動作</TRANSL>
     </S>
     <S id="H1690">
-        <FORM kindOf="original">kami</FORM>
+        <FORM kindOf="original" notes="See Appendix 1 - Pronouns | 參閱附錄Ⅰ代名詞">kami</FORM>
         <PHON kindOf="original">kami</PHON>
         <FORM kindOf="standard">kami</FORM>
         <PHON kindOf="standard">kami</PHON>
-        <TRANSL xml:lang="eng">us * we (excluding the hearer) See Appendix 1 - Pronouns</TRANSL>
-        <TRANSL xml:lang="zho">我們 (聽者除外) 參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">us * we (excluding the hearer)</TRANSL>
+        <TRANSL xml:lang="zho">我們 (聽者除外)</TRANSL>
     </S>
     <S id="H1691">
         <FORM kindOf="original">kamid</FORM>
@@ -13523,12 +13476,12 @@
         <TRANSL xml:lang="zho">檢視，從稻穀中用手檢視，丟棄粗糠</TRANSL>
     </S>
     <S id="H1694">
-        <FORM kindOf="original">kamo</FORM>
+        <FORM kindOf="original" notes="See Appendix 1 - Pronouns | 參閱附錄I代名詞">kamo</FORM>
         <PHON kindOf="original">kam[o|u]</PHON>
         <FORM kindOf="standard">kamo</FORM>
         <PHON kindOf="standard">kam[o|u]</PHON>
-        <TRANSL xml:lang="eng">you plural. See Appendix 1 - Pronouns</TRANSL>
-        <TRANSL xml:lang="zho">你們，參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">you plural</TRANSL>
+        <TRANSL xml:lang="zho">你們</TRANSL>
     </S>
     <S id="H1695">
         <FORM kindOf="original">kamodo'</FORM>
@@ -15103,8 +15056,6 @@
         <PHON kindOf="original">kəskəs</PHON>
         <FORM kindOf="standard">keskes</FORM>
         <PHON kindOf="standard">kəskəs</PHON>
-        <TRANSL xml:lang="eng">(No English)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋]</TRANSL>
     </S>
     <S id="H1886">
         <FORM kindOf="original">ketem</FORM>
@@ -15373,12 +15324,12 @@
         <TRANSL xml:lang="zho" ver="alt">公民身分，權利，戶籍</TRANSL>
     </S>
     <S id="H1918">
-        <FORM kindOf="original" notes="See also: kaka">kikaka</FORM>
+        <FORM kindOf="original" notes="See also: kaka | See kaka. | 參閱 kaka">kikaka</FORM>
         <PHON kindOf="original">kikaka</PHON>
         <FORM kindOf="standard">kikaka</FORM>
         <PHON kindOf="standard">kikaka</PHON>
-        <TRANSL xml:lang="eng">superior to. See kaka.</TRANSL>
-        <TRANSL xml:lang="zho">優於 (參閱 kaka)</TRANSL>
+        <TRANSL xml:lang="eng">superior to</TRANSL>
+        <TRANSL xml:lang="zho">優於</TRANSL>
     </S>
     <S id="H1919">
         <FORM kindOf="original" notes="See also: mikikay">kikay</FORM>
@@ -15543,12 +15494,12 @@
         <TRANSL xml:lang="zho">切片，碎片</TRANSL>
     </S>
     <S id="H1941">
-        <FORM kindOf="original" notes="See also: falah">kinafalah</FORM>
+        <FORM kindOf="original" notes="See also: falah | See falah | 參閱 falah">kinafalah</FORM>
         <PHON kindOf="original">kinafaɾaħ</PHON>
         <FORM kindOf="standard">kinafalah</FORM>
         <PHON kindOf="standard">kinafaɾaħ</PHON>
-        <TRANSL xml:lang="eng">to give oneself completely to a task (See falah)</TRANSL>
-        <TRANSL xml:lang="zho">犧牲，捨己；為…冒生命的危險，犧牲 (參閱 falah)</TRANSL>
+        <TRANSL xml:lang="eng">to give oneself completely to a task</TRANSL>
+        <TRANSL xml:lang="zho">犧牲，捨己；為…冒生命的危險，犧牲</TRANSL>
     </S>
     <S id="H1942">
         <FORM kindOf="original">kinaira</FORM>
@@ -15767,20 +15718,20 @@
         <TRANSL xml:lang="zho">刮去(表面)，剝掉</TRANSL>
     </S>
     <S id="H1968">
-        <FORM kindOf="original">kiso</FORM>
+        <FORM kindOf="original" notes="See Appendix 1 - Pronouns. | 參閱附錄I代名詞">kiso</FORM>
         <PHON kindOf="original">kis[o|u]</PHON>
         <FORM kindOf="standard">kiso</FORM>
         <PHON kindOf="standard">kis[o|u]</PHON>
-        <TRANSL xml:lang="eng">you (singular) See Appendix 1 - Pronouns.</TRANSL>
-        <TRANSL xml:lang="zho">你，參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">you (singular)</TRANSL>
+        <TRANSL xml:lang="zho">你</TRANSL>
     </S>
     <S id="H1969">
-        <FORM kindOf="original">kita</FORM>
+        <FORM kindOf="original" notes="See Appendix 1 - Pronouns. | 參閱附錄I代名詞">kita</FORM>
         <PHON kindOf="original">kita</PHON>
         <FORM kindOf="standard">kita</FORM>
         <PHON kindOf="standard">kita</PHON>
-        <TRANSL xml:lang="eng">we * us (including the hearer) See Appendix 1 - Pronouns.</TRANSL>
-        <TRANSL xml:lang="zho">我們(包括聽者)，參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">we * us (including the hearer)</TRANSL>
+        <TRANSL xml:lang="zho">我們(包括聽者)</TRANSL>
     </S>
     <S id="H1970">
         <FORM kindOf="original">kitad</FORM>
@@ -15985,12 +15936,10 @@
         <TRANSL xml:lang="zho">挖出，鑿出，刪除，像刪除小斑點的東西</TRANSL>
     </S>
     <S id="H1995">
-        <FORM kindOf="original">ko</FORM>
+        <FORM kindOf="original" notes="See Appendix 1 - Connective Grammatical Markers. | 參閱附錄I，連接詞">ko</FORM>
         <PHON kindOf="original">k[o|u]</PHON>
         <FORM kindOf="standard">ko</FORM>
         <PHON kindOf="standard">k[o|u]</PHON>
-        <TRANSL xml:lang="eng">See Appendix 1 - Connective Grammatical Markers.</TRANSL>
-        <TRANSL xml:lang="zho">參閱附錄I，連接詞</TRANSL>
     </S>
     <S id="H1996">
         <FORM kindOf="original" notes="See also: 'ifcang">ko'icaw</FORM>
@@ -16501,12 +16450,12 @@
         <TRANSL xml:lang="zho">市長，顧問，部落之領袖 (引自日語)</TRANSL>
     </S>
     <S id="H2058">
-        <FORM kindOf="original" notes="See also: konini">kona</FORM>
+        <FORM kindOf="original" notes="See also: konini | See Appendix 1 Pronouns. | 參閱附錄I代名詞">kona</FORM>
         <PHON kindOf="original">k[o|u]na</PHON>
         <FORM kindOf="standard">kona</FORM>
         <PHON kindOf="standard">k[o|u]na</PHON>
-        <TRANSL xml:lang="eng">this. See Appendix 1 Pronouns.</TRANSL>
-        <TRANSL xml:lang="zho">這個，參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">this</TRANSL>
+        <TRANSL xml:lang="zho">這個</TRANSL>
     </S>
     <S id="H2059">
         <FORM kindOf="original">konac</FORM>
@@ -16551,12 +16500,12 @@
         <TRANSL xml:lang="zho" ver="alt">中空</TRANSL>
     </S>
     <S id="H2064">
-        <FORM kindOf="original" notes="See also: kona">konini</FORM>
+        <FORM kindOf="original" notes="See also: kona | See Appendix 1 Pronouns | 參閱附錄I代名詞">konini</FORM>
         <PHON kindOf="original">k[o|u]nini</PHON>
         <FORM kindOf="standard">konini</FORM>
         <PHON kindOf="standard">k[o|u]nini</PHON>
-        <TRANSL xml:lang="eng">this. See Appendix 1 Pronouns</TRANSL>
-        <TRANSL xml:lang="zho">這個；參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">this</TRANSL>
+        <TRANSL xml:lang="zho">這個</TRANSL>
     </S>
     <S id="H2065">
         <FORM kindOf="original" notes="See also: misakonis, makonis, pakonis">konis</FORM>
@@ -16649,12 +16598,12 @@
         <TRANSL xml:lang="zho" ver="alt">運製破裂衣物</TRANSL>
     </S>
     <S id="H2074">
-        <FORM kindOf="original" notes="See also: korira">kora</FORM>
+        <FORM kindOf="original" notes="See also: korira | See Appendix 1 Pronouns. | 參閱附錄I代名詞">kora</FORM>
         <PHON kindOf="original">k[o|u]ra</PHON>
         <FORM kindOf="standard">kora</FORM>
         <PHON kindOf="standard">k[o|u]ra</PHON>
-        <TRANSL xml:lang="eng">that. See Appendix 1 Pronouns.</TRANSL>
-        <TRANSL xml:lang="zho">那個，參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">that</TRANSL>
+        <TRANSL xml:lang="zho">那個</TRANSL>
     </S>
     <S id="H2075">
         <FORM kindOf="original">korac</FORM>
@@ -16723,12 +16672,12 @@
         <TRANSL xml:lang="zho" ver="alt">收集</TRANSL>
     </S>
     <S id="H2083">
-        <FORM kindOf="original" notes="See also: kora">korira</FORM>
+        <FORM kindOf="original" notes="See also: kora | See Appendix 1 Pronouns. | 參閱附錄I代名詞">korira</FORM>
         <PHON kindOf="original">k[o|u]rira</PHON>
         <FORM kindOf="standard">korira</FORM>
         <PHON kindOf="standard">k[o|u]rira</PHON>
-        <TRANSL xml:lang="eng">that. See Appendix 1 Pronouns.</TRANSL>
-        <TRANSL xml:lang="zho">那個，參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">that</TRANSL>
+        <TRANSL xml:lang="zho">那個</TRANSL>
     </S>
     <S id="H2084">
         <FORM kindOf="original" notes="See also: karkar">korkor</FORM>
@@ -16917,12 +16866,12 @@
         <TRANSL xml:lang="zho">抬，扛，起</TRANSL>
     </S>
     <S id="H2106">
-        <FORM kindOf="original">koya</FORM>
+        <FORM kindOf="original" notes="See Appendix 1 - Connective Crammatical Paricles | 參閱附錄I連接詞">koya</FORM>
         <PHON kindOf="original">k[o|u]ja</PHON>
         <FORM kindOf="standard">koya</FORM>
         <PHON kindOf="standard">k[o|u]ja</PHON>
-        <TRANSL xml:lang="eng">the * that * See Appendix 1 - Connective Crammatical Paricles</TRANSL>
-        <TRANSL xml:lang="zho">那個。參閱附錄I連接詞</TRANSL>
+        <TRANSL xml:lang="eng">the * that</TRANSL>
+        <TRANSL xml:lang="zho">那個</TRANSL>
     </S>
     <S id="H2107">
         <FORM kindOf="original">koyasi</FORM>
@@ -18179,12 +18128,10 @@
         <TRANSL xml:lang="zho">衝突，爭執，打架，爭鬥</TRANSL>
     </S>
     <S id="H2255">
-        <FORM kindOf="original" notes="See also: kinalefoh">lefoh</FORM>
+        <FORM kindOf="original" notes="See also: kinalefoh | kinalefoh">lefoh</FORM>
         <PHON kindOf="original">ɾəf[o|u]ħ</PHON>
         <FORM kindOf="standard">lefoh</FORM>
         <PHON kindOf="standard">ɾəf[o|u]ħ</PHON>
-        <TRANSL xml:lang="eng">(kinalefoh)</TRANSL>
-        <TRANSL xml:lang="zho">[kinalefoh]</TRANSL>
     </S>
     <S id="H2256">
         <FORM kindOf="original">lekairaira</FORM>
@@ -18253,12 +18200,10 @@
         <TRANSL xml:lang="zho">沈沒，如一隻動物或一件東西沈沒</TRANSL>
     </S>
     <S id="H2263">
-        <FORM kindOf="original" notes="See also: malenga">lenga</FORM>
+        <FORM kindOf="original" notes="See also: malenga | malega">lenga</FORM>
         <PHON kindOf="original">ɾəŋa</PHON>
         <FORM kindOf="standard">lenga</FORM>
         <PHON kindOf="standard">ɾəŋa</PHON>
-        <TRANSL xml:lang="eng">(malega)</TRANSL>
-        <TRANSL xml:lang="zho">[malega]</TRANSL>
     </S>
     <S id="H2264">
         <FORM kindOf="original">lengac</FORM>
@@ -18270,7 +18215,6 @@
         <TRANSL xml:lang="eng" ver="alt">Orchid-flowered Canna</TRANSL>
         <TRANSL xml:lang="eng" ver="alt">Fragrant Garland-flower * a ginger</TRANSL>
         <TRANSL xml:lang="zho">月桃；柄，莖，可用來編織籃子</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">[無漢譯]</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">雜色美人蕉</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">蝴蝶花</TRANSL>
     </S>
@@ -18319,12 +18263,10 @@
         <TRANSL xml:lang="zho" ver="alt">攫住，擒拿</TRANSL>
     </S>
     <S id="H2270">
-        <FORM kindOf="original" notes="See also: malesafon, milesafon">lesafon</FORM>
+        <FORM kindOf="original" notes="See also: malesafon, milesafon | See malesafon | 參閱 malesafon">lesafon</FORM>
         <PHON kindOf="original">ɾəsaf[o|u]n</PHON>
         <FORM kindOf="standard">lesafon</FORM>
         <PHON kindOf="standard">ɾəsaf[o|u]n</PHON>
-        <TRANSL xml:lang="eng">(See malesafon)</TRANSL>
-        <TRANSL xml:lang="zho">[參閱 malesafon]</TRANSL>
     </S>
     <S id="H2271">
         <FORM kindOf="original">lesi'</FORM>
@@ -18941,12 +18883,12 @@
         <TRANSL xml:lang="zho" ver="alt">出征</TRANSL>
     </S>
     <S id="H2343">
-        <FORM kindOf="original">lingato</FORM>
+        <FORM kindOf="original" notes="參閱 gato | See gato.">lingato</FORM>
         <PHON kindOf="original">ɾiŋat[o|u]</PHON>
         <FORM kindOf="standard">lingato</FORM>
         <PHON kindOf="standard">ɾiŋat[o|u]</PHON>
-        <TRANSL xml:lang="eng">See gato. to begin</TRANSL>
-        <TRANSL xml:lang="zho">參閱 gato 開始</TRANSL>
+        <TRANSL xml:lang="eng">to begin</TRANSL>
+        <TRANSL xml:lang="zho">開始</TRANSL>
     </S>
     <S id="H2344">
         <FORM kindOf="original">lingesa'</FORM>
@@ -19709,12 +19651,10 @@
         <TRANSL xml:lang="zho">服飾，裝飾，行李</TRANSL>
     </S>
     <S id="H2432">
-        <FORM kindOf="original" notes="See also: losilal">losida'</FORM>
+        <FORM kindOf="original" notes="See also: losilal | see malosida' | 參閱 malosida'">losida'</FORM>
         <PHON kindOf="original">ɾ[o|u]si[ɬ|ɮ]aʡ</PHON>
         <FORM kindOf="standard">losida'</FORM>
         <PHON kindOf="standard">ɾ[o|u]si[ɬ|ɮ]aʡ</PHON>
-        <TRANSL xml:lang="eng">(see malosida')</TRANSL>
-        <TRANSL xml:lang="zho">[參閱 malosida']</TRANSL>
     </S>
     <S id="H2434">
         <FORM kindOf="original" notes="See also: solimet">losimet</FORM>
@@ -20209,12 +20149,12 @@
         <TRANSL xml:lang="zho">不平衡，傾斜</TRANSL>
     </S>
     <S id="H2497">
-        <FORM kindOf="original" notes="See also: ako">mako</FORM>
+        <FORM kindOf="original" notes="See also: ako | See Pronouns - Appendix 1. | 參閱附錄I代名詞">mako</FORM>
         <PHON kindOf="original">mak[o|u]</PHON>
         <FORM kindOf="standard">mako</FORM>
         <PHON kindOf="standard">mak[o|u]</PHON>
-        <TRANSL xml:lang="eng">my * mine * I 我的 See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">my * mine * I</TRANSL>
+        <TRANSL xml:lang="zho">我的</TRANSL>
     </S>
     <S id="H2499">
         <FORM kindOf="original" notes="See also: fati'i'an">makofati'i'an</FORM>
@@ -21123,7 +21063,7 @@
         <TRANSL xml:lang="zho">台東阿美豐榮部落名</TRANSL>
     </S>
     <S id="H2613">
-        <FORM kindOf="original" notes="See also: 'oxit, takaw">matakaw</FORM>
+        <FORM kindOf="original" notes="See also: ma'oxit, takaw">matakaw</FORM>
         <PHON kindOf="original">matakaw</PHON>
         <FORM kindOf="standard">matakaw</FORM>
         <PHON kindOf="standard">matakaw</PHON>
@@ -22175,12 +22115,12 @@
         <TRANSL xml:lang="zho">製線圈，捲線團</TRANSL>
     </S>
     <S id="H2740">
-        <FORM kindOf="original" notes="See also: nira, ningra">mira</FORM>
+        <FORM kindOf="original" notes="See also: nira, ningra | See Pronouns - Appendix 1. | 參閱附錄Ｉ代名詞">mira</FORM>
         <PHON kindOf="original">mira</PHON>
         <FORM kindOf="standard">mira</FORM>
         <PHON kindOf="standard">mira</PHON>
-        <TRANSL xml:lang="eng">his * hers * by him or her. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">他的，她的；藉著他或她。參閱附錄Ｉ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">his * hers * by him or her</TRANSL>
+        <TRANSL xml:lang="zho">他的，她的；藉著他或她</TRANSL>
     </S>
     <S id="H2741">
         <FORM kindOf="original" notes="See also: ritos">miritos</FORM>
@@ -22603,12 +22543,12 @@
         <TRANSL xml:lang="zho">縫衣機 (引自日語)</TRANSL>
     </S>
     <S id="H2793">
-        <FORM kindOf="original">miso</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ι代名詞">miso</FORM>
         <PHON kindOf="original">mis[o|u]</PHON>
         <FORM kindOf="standard">miso</FORM>
         <PHON kindOf="standard">mis[o|u]</PHON>
-        <TRANSL xml:lang="eng">yours (singular) * your. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">你的。參閱附錄Ι代名詞</TRANSL>
+        <TRANSL xml:lang="eng">yours (singular) * your</TRANSL>
+        <TRANSL xml:lang="zho">你的</TRANSL>
     </S>
     <S id="H2794">
         <FORM kindOf="original" notes="See also: moamo">miso'em</FORM>
@@ -22627,12 +22567,12 @@
         <TRANSL xml:lang="zho">水煮開前的聲音</TRANSL>
     </S>
     <S id="H2796">
-        <FORM kindOf="original">mita</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">mita</FORM>
         <PHON kindOf="original">mita</PHON>
         <FORM kindOf="standard">mita</FORM>
         <PHON kindOf="standard">mita</PHON>
-        <TRANSL xml:lang="eng">ours (inclusive) * our. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">我們的。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">ours (inclusive) * our</TRANSL>
+        <TRANSL xml:lang="zho">我們的</TRANSL>
     </S>
     <S id="H2797">
         <FORM kindOf="original" notes="See also: tafak">mitafak</FORM>
@@ -22896,9 +22836,7 @@
         <FORM kindOf="standard">momok</FORM>
         <PHON kindOf="standard">m[o|u]m[o|u]k</PHON>
         <TRANSL xml:lang="eng">to stoop and crawl through</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">Pamomok han nira ko fogoh nira i la'ed no tosor nira.</TRANSL>
         <TRANSL xml:lang="zho">鑽進後，匍匐蠕行</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">He put his head between his kness.</TRANSL>
     </S>
     <S id="H2829">
         <FORM kindOf="original" notes="See also: mananaw">monanaw</FORM>
@@ -22935,12 +22873,10 @@
         <TRANSL xml:lang="zho">食物將要腐爛</TRANSL>
     </S>
     <S id="H2833">
-        <FORM kindOf="original" notes="See also: mamora">mora</FORM>
+        <FORM kindOf="original" notes="See also: mamora | See mamora | 參閱 mamora">mora</FORM>
         <PHON kindOf="original">m[o|u]ra</PHON>
         <FORM kindOf="standard">mora</FORM>
         <PHON kindOf="standard">m[o|u]ra</PHON>
-        <TRANSL xml:lang="eng">(See mamora)</TRANSL>
-        <TRANSL xml:lang="zho">[參閱 mamora]</TRANSL>
     </S>
     <S id="H2834">
         <FORM kindOf="original" notes="See also: mola'ay">mora'ay</FORM>
@@ -23187,12 +23123,12 @@
         <TRANSL xml:lang="zho">火中；地獄</TRANSL>
     </S>
     <S id="H2863">
-        <FORM kindOf="original">namo</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄I代名詞">namo</FORM>
         <PHON kindOf="original">nam[o|u]</PHON>
         <FORM kindOf="standard">namo</FORM>
         <PHON kindOf="standard">nam[o|u]</PHON>
-        <TRANSL xml:lang="eng">yours (plural) * your. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">你們的；參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">yours (plural) * your</TRANSL>
+        <TRANSL xml:lang="zho">你們的</TRANSL>
     </S>
     <S id="H2864">
         <FORM kindOf="original" notes="See also: mapananam">nanam</FORM>
@@ -23245,12 +23181,12 @@
         <TRANSL xml:lang="zho">留下來尚未完成的工作或責任</TRANSL>
     </S>
     <S id="H2870">
-        <FORM kindOf="original">nangra</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1 | 參閱附錄I代名詞">nangra</FORM>
         <PHON kindOf="original">naŋra</PHON>
         <FORM kindOf="standard">nangra</FORM>
         <PHON kindOf="standard">naŋra</PHON>
-        <TRANSL xml:lang="eng">their * theirs * belonging to them * they. See Pronouns - Appendix 1</TRANSL>
-        <TRANSL xml:lang="zho">他們的，參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">their * theirs * belonging to them * they</TRANSL>
+        <TRANSL xml:lang="zho">他們的</TRANSL>
     </S>
     <S id="H2871">
         <FORM kindOf="original">nani</FORM>
@@ -24121,8 +24057,6 @@
         <PHON kindOf="original">nikaw</PHON>
         <FORM kindOf="standard">nikaw</FORM>
         <PHON kindOf="standard">nikaw</PHON>
-        <TRANSL xml:lang="eng">(No English description)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋]</TRANSL>
     </S>
     <S id="H2973">
         <FORM kindOf="original" notes="See also: manikiw">nikiw</FORM>
@@ -24141,20 +24075,20 @@
         <TRANSL xml:lang="zho">聯權，統領範圍</TRANSL>
     </S>
     <S id="H2975">
-        <FORM kindOf="original">nima</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ｉ代名詞">nima</FORM>
         <PHON kindOf="original">nima</PHON>
         <FORM kindOf="standard">nima</FORM>
         <PHON kindOf="standard">nima</PHON>
-        <TRANSL xml:lang="eng">whose? for whom? See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">是誰的？參閱附錄Ｉ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">whose? for whom?</TRANSL>
+        <TRANSL xml:lang="zho">是誰的？</TRANSL>
     </S>
     <S id="H2976">
-        <FORM kindOf="original" notes="See also: nira">ningra</FORM>
+        <FORM kindOf="original" notes="See also: nira | See Pronouns - Appendix 1. | 參閱附錄I代名詞">ningra</FORM>
         <PHON kindOf="original">niŋra</PHON>
         <FORM kindOf="standard">ningra</FORM>
         <PHON kindOf="standard">niŋra</PHON>
-        <TRANSL xml:lang="eng">his * hers * by him or her. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">他 (她) 的；藉著他 (她) 。參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">his * hers * by him or her</TRANSL>
+        <TRANSL xml:lang="zho">他 (她) 的；藉著他 (她)</TRANSL>
     </S>
     <S id="H2977">
         <FORM kindOf="original">ninip</FORM>
@@ -24165,12 +24099,12 @@
         <TRANSL xml:lang="zho">啜飲，一點一滴的喝</TRANSL>
     </S>
     <S id="H2978">
-        <FORM kindOf="original" notes="See also: ningra, no mira">nira</FORM>
+        <FORM kindOf="original" notes="See also: ningra, no mira | See Pronouns - Appendix 1. | 參閱附錄I代名詞">nira</FORM>
         <PHON kindOf="original">nira</PHON>
         <FORM kindOf="standard">nira</FORM>
         <PHON kindOf="standard">nira</PHON>
-        <TRANSL xml:lang="eng">his * hers * by him or her. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">他 (她) 的；藉著他 (她)；參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">his * hers * by him or her</TRANSL>
+        <TRANSL xml:lang="zho">他 (她) 的；藉著他 (她)</TRANSL>
     </S>
     <S id="H2979">
         <FORM kindOf="original">nirnir</FORM>
@@ -24231,12 +24165,12 @@
         <TRANSL xml:lang="zho" ver="alt">自我</TRANSL>
     </S>
     <S id="H2986">
-        <FORM kindOf="original">niyam</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄I代名詞">niyam</FORM>
         <PHON kindOf="original">nijam</PHON>
         <FORM kindOf="standard">niyam</FORM>
         <PHON kindOf="standard">nijam</PHON>
-        <TRANSL xml:lang="eng">ours (excluding the hearer) * by us. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">我們的，藉着我們。參閱附錄I代名詞</TRANSL>
+        <TRANSL xml:lang="eng">ours (excluding the hearer) * by us</TRANSL>
+        <TRANSL xml:lang="zho">我們的，藉着我們</TRANSL>
     </S>
     <S id="H2987">
         <FORM kindOf="original" notes="See also: seksek">niyani'</FORM>
@@ -24263,12 +24197,12 @@
         <TRANSL xml:lang="zho">叫某人睜開眼睛</TRANSL>
     </S>
     <S id="H2990">
-        <FORM kindOf="original">no</FORM>
+        <FORM kindOf="original" notes="See Grammar Appendix 2. | 參閱附錄Ⅱ文法">no</FORM>
         <PHON kindOf="original">n[o|u]</PHON>
         <FORM kindOf="standard">no</FORM>
         <PHON kindOf="standard">n[o|u]</PHON>
-        <TRANSL xml:lang="eng">a grammatical particle * of * by. See Grammar Appendix 2.</TRANSL>
-        <TRANSL xml:lang="zho">文法上的用詞有屬於或憑，依據，藉，經等用法。參閱附錄Ⅱ文法</TRANSL>
+        <TRANSL xml:lang="eng">a grammatical particle * of * by</TRANSL>
+        <TRANSL xml:lang="zho">文法上的用詞有屬於或憑，依據，藉，經等用法</TRANSL>
     </S>
     <S id="H2991">
         <FORM kindOf="original">no'no'</FORM>
@@ -24313,12 +24247,12 @@
         <TRANSL xml:lang="zho">漿糊</TRANSL>
     </S>
     <S id="H2996">
-        <FORM kindOf="original" notes="See also: nonini">nona</FORM>
+        <FORM kindOf="original" notes="See also: nonini | See Pronouns Appendix 1. | 參閱附錄Ⅰ代名詞">nona</FORM>
         <PHON kindOf="original">n[o|u]na</PHON>
         <FORM kindOf="standard">nona</FORM>
         <PHON kindOf="standard">n[o|u]na</PHON>
-        <TRANSL xml:lang="eng">of this * by this. See Pronouns Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">這個/憑這個。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">of this * by this</TRANSL>
+        <TRANSL xml:lang="zho">這個/憑這個</TRANSL>
     </S>
     <S id="H2997">
         <FORM kindOf="original">noneng</FORM>
@@ -24329,12 +24263,12 @@
         <TRANSL xml:lang="zho">細心處理使其不毀損與浪費</TRANSL>
     </S>
     <S id="H2998">
-        <FORM kindOf="original" notes="See also: nona">nonini</FORM>
+        <FORM kindOf="original" notes="See also: nona | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">nonini</FORM>
         <PHON kindOf="original">n[o|u]nini</PHON>
         <FORM kindOf="standard">nonini</FORM>
         <PHON kindOf="standard">n[o|u]nini</PHON>
-        <TRANSL xml:lang="eng">this * of this * by this. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">這個，屬這個，依據這個。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">this * of this * by this</TRANSL>
+        <TRANSL xml:lang="zho">這個，屬這個，依據這個</TRANSL>
     </S>
     <S id="H2999">
         <FORM kindOf="original">nonoh</FORM>
@@ -24361,20 +24295,20 @@
         <TRANSL xml:lang="zho">逐漸的，逐次的得到所需要的東西而不超額</TRANSL>
     </S>
     <S id="H3002">
-        <FORM kindOf="original" notes="See also: norira">nora</FORM>
+        <FORM kindOf="original" notes="See also: norira | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">nora</FORM>
         <PHON kindOf="original">n[o|u]ra</PHON>
         <FORM kindOf="standard">nora</FORM>
         <PHON kindOf="standard">n[o|u]ra</PHON>
-        <TRANSL xml:lang="eng">of that * by that. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">屬於那個的，憑藉那個的。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">of that * by that</TRANSL>
+        <TRANSL xml:lang="zho">屬於那個的，憑藉那個的</TRANSL>
     </S>
     <S id="H3003">
-        <FORM kindOf="original" notes="See also: nora">norira</FORM>
+        <FORM kindOf="original" notes="See also: nora | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">norira</FORM>
         <PHON kindOf="original">n[o|u]rira</PHON>
         <FORM kindOf="standard">norira</FORM>
         <PHON kindOf="standard">n[o|u]rira</PHON>
-        <TRANSL xml:lang="eng">of that * by that. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">屬於那個，藉著那個。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">of that * by that</TRANSL>
+        <TRANSL xml:lang="zho">屬於那個，藉著那個</TRANSL>
     </S>
     <S id="H3004">
         <FORM kindOf="original" notes="See also: nirnir">nornor</FORM>
@@ -24385,12 +24319,12 @@
         <TRANSL xml:lang="zho">逐漸的接近，如年紀愈來愈大，如債務逐漸還清</TRANSL>
     </S>
     <S id="H3005">
-        <FORM kindOf="original">noya</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">noya</FORM>
         <PHON kindOf="original">n[o|u]ja</PHON>
         <FORM kindOf="standard">noya</FORM>
         <PHON kindOf="standard">n[o|u]ja</PHON>
-        <TRANSL xml:lang="eng">of the * by the. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">屬於這個，憑著這個。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">of the * by the</TRANSL>
+        <TRANSL xml:lang="zho">屬於這個，憑著這個</TRANSL>
     </S>
     <S id="H3006">
         <FORM kindOf="original">ociya</FORM>
@@ -24481,14 +24415,12 @@
         <TRANSL xml:lang="zho">野狼</TRANSL>
     </S>
     <S id="H3016">
-        <FORM kindOf="original" notes="See also: katop">olif</FORM>
+        <FORM kindOf="original" notes="See also: katop | See the Amis word katop | 參閱阿美語文 katop">olif</FORM>
         <PHON kindOf="original">[o|u]ɾif</PHON>
         <FORM kindOf="standard">olif</FORM>
         <PHON kindOf="standard">[o|u]ɾif</PHON>
         <TRANSL xml:lang="eng">biblical term for olive tree (from Japanese)</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">See the Amis word katop</TRANSL>
         <TRANSL xml:lang="zho">橄欖樹 (引自日語)</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">參閱阿美語文 katop</TRANSL>
     </S>
     <S id="H3017">
         <FORM kindOf="original">olili</FORM>
@@ -24529,12 +24461,12 @@
         <TRANSL xml:lang="zho" ver="alt">沒有體力，軟弱無力</TRANSL>
     </S>
     <S id="H3021">
-        <FORM kindOf="original" notes="See also: onini">ona</FORM>
+        <FORM kindOf="original" notes="See also: onini | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">ona</FORM>
         <PHON kindOf="original">[o|u]na</PHON>
         <FORM kindOf="standard">ona</FORM>
         <PHON kindOf="standard">[o|u]na</PHON>
-        <TRANSL xml:lang="eng">this. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">這是。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">this</TRANSL>
+        <TRANSL xml:lang="zho">這是</TRANSL>
     </S>
     <S id="H3022">
         <FORM kindOf="original" notes="See also: maonaon">onaon</FORM>
@@ -24561,20 +24493,18 @@
         <TRANSL xml:lang="zho">毛毛蟲</TRANSL>
     </S>
     <S id="H3025">
-        <FORM kindOf="original" notes="See also: ona">onini</FORM>
+        <FORM kindOf="original" notes="See also: ona | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">onini</FORM>
         <PHON kindOf="original">[o|u]nini</PHON>
         <FORM kindOf="standard">onini</FORM>
         <PHON kindOf="standard">[o|u]nini</PHON>
-        <TRANSL xml:lang="eng">this. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">這是。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">this</TRANSL>
+        <TRANSL xml:lang="zho">這是</TRANSL>
     </S>
     <S id="H3026">
         <FORM kindOf="original" notes="See also: paonol, pakonira">onol</FORM>
         <PHON kindOf="original">[o|u]n[o|u]ɾ</PHON>
         <FORM kindOf="standard">onol</FORM>
         <PHON kindOf="standard">[o|u]n[o|u]ɾ</PHON>
-        <TRANSL xml:lang="eng">(No English description)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋]</TRANSL>
     </S>
     <S id="H3027">
         <FORM kindOf="original" notes="See also: wa'ay">oo'</FORM>
@@ -24641,20 +24571,18 @@
         <TRANSL xml:lang="zho">毛毯</TRANSL>
     </S>
     <S id="H3035">
-        <FORM kindOf="original" notes="See also: ora">orira</FORM>
+        <FORM kindOf="original" notes="See also: ora | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">orira</FORM>
         <PHON kindOf="original">[o|u]rira</PHON>
         <FORM kindOf="standard">orira</FORM>
         <PHON kindOf="standard">[o|u]rira</PHON>
-        <TRANSL xml:lang="eng">that. ora is a shortened form of orira. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">那個 * ora 是 orira 的簡寫。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">that. ora is a shortened form of orira</TRANSL>
+        <TRANSL xml:lang="zho">那個 * ora 是 orira 的簡寫</TRANSL>
     </S>
     <S id="H3036">
         <FORM kindOf="original" notes="See also: paoror, pacoracor">oror</FORM>
         <PHON kindOf="original">[o|u]r[o|u]r</PHON>
         <FORM kindOf="standard">oror</FORM>
         <PHON kindOf="standard">[o|u]r[o|u]r</PHON>
-        <TRANSL xml:lang="eng">(No English description)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋]</TRANSL>
     </S>
     <S id="H3037">
         <FORM kindOf="original" notes="See also: miosa, paosa">osa</FORM>
@@ -24691,14 +24619,12 @@
         <TRANSL xml:lang="zho" ver="alt">呼喊引某人的注意</TRANSL>
     </S>
     <S id="H3041">
-        <FORM kindOf="original">oya</FORM>
+        <FORM kindOf="original" notes="See Grammar - Appendix 2. | 參閱附錄Ⅱ文法">oya</FORM>
         <PHON kindOf="original">[o|u]ja</PHON>
         <FORM kindOf="standard">oya</FORM>
         <PHON kindOf="standard">[o|u]ja</PHON>
         <TRANSL xml:lang="eng">the * a definite particle</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">See Grammar - Appendix 2.</TRANSL>
         <TRANSL xml:lang="zho">那，定詞</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">參閱附錄Ⅱ文法</TRANSL>
     </S>
     <S id="H3042">
         <FORM kindOf="original">pa'aca</FORM>
@@ -25815,14 +25741,14 @@
         <TRANSL xml:lang="zho" ver="alt">關於</TRANSL>
     </S>
     <S id="H3173">
-        <FORM kindOf="original" notes="See also: pakayra">pakayraan</FORM>
+        <FORM kindOf="original" notes="See also: pakayra | See pakayra | 參閱 pakayra">pakayraan</FORM>
         <PHON kindOf="original">pakajraan</PHON>
         <FORM kindOf="standard">pakayraan</FORM>
         <PHON kindOf="standard">pakajraan</PHON>
         <TRANSL xml:lang="eng">method * way</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">religion. See pakayra</TRANSL>
+        <TRANSL xml:lang="eng" ver="alt">religion</TRANSL>
         <TRANSL xml:lang="zho">方法，道路</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">宗教，信仰。參閱 pakayra</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">宗教，信仰</TRANSL>
     </S>
     <S id="H3174">
         <FORM kindOf="original" notes="See also: kaysing">pakaysingan</FORM>
@@ -28227,7 +28153,7 @@
         <TRANSL xml:lang="zho" ver="alt">比二或三多一點</TRANSL>
     </S>
     <S id="H3454">
-        <FORM kindOf="original" notes="See also: 'ang">pina'angan</FORM>
+        <FORM kindOf="original" notes="See also: na'ang">pina'angan</FORM>
         <PHON kindOf="original">pinaʡaŋan</PHON>
         <FORM kindOf="standard">pina'angan</FORM>
         <PHON kindOf="standard">pinaʡaŋan</PHON>
@@ -29849,8 +29775,6 @@
         <PHON kindOf="original">rə[ɬ|ɮ]iħ</PHON>
         <FORM kindOf="standard">redih</FORM>
         <PHON kindOf="standard">rə[ɬ|ɮ]iħ</PHON>
-        <TRANSL xml:lang="eng">(No English description)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋]</TRANSL>
     </S>
     <S id="H3645">
         <FORM kindOf="original">redo</FORM>
@@ -31260,18 +31184,6 @@
         <TRANSL xml:lang="eng">to cut with scissors</TRANSL>
         <TRANSL xml:lang="zho">用剪刀剪斷</TRANSL>
     </S>
-    <S id="H3812">
-        <FORM kindOf="original">saka</FORM>
-        <PHON kindOf="original">saka</PHON>
-        <FORM kindOf="standard">saka</FORM>
-        <PHON kindOf="standard">saka</PHON>
-        <TRANSL xml:lang="eng">prefix on many words. See Appendix 1 - Grammar.</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">therefore * so</TRANSL>
-        <TRANSL xml:lang="eng" ver="alt">the (first)</TRANSL>
-        <TRANSL xml:lang="zho">加字首語，加在許多字詞之首。參閱附錄Ⅰ文法</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">所以，因此</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">這 (首)</TRANSL>
-    </S>
     <S id="H3813">
         <FORM kindOf="original" notes="See also: sakaeca">sakacaaw</FORM>
         <PHON kindOf="original">sakaʦaaw</PHON>
@@ -32033,8 +31945,6 @@
         <PHON kindOf="original">sapaʡajaw</PHON>
         <FORM kindOf="standard">sapa'ayaw</FORM>
         <PHON kindOf="standard">sapaʡajaw</PHON>
-        <TRANSL xml:lang="eng">N/A</TRANSL>
-        <TRANSL xml:lang="zho">N/A</TRANSL>
     </S>
     <S id="H3906">
         <FORM kindOf="original" notes="See also: rocwi">sapa'eciw</FORM>
@@ -34229,8 +34139,6 @@
         <PHON kindOf="original">s[o|u]n[o|u]r</PHON>
         <FORM kindOf="standard">sonor</FORM>
         <PHON kindOf="standard">s[o|u]n[o|u]r</PHON>
-        <TRANSL xml:lang="eng">(No English description)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋q</TRANSL>
     </S>
     <S id="H4164">
         <FORM kindOf="original">soo'</FORM>
@@ -34609,7 +34517,7 @@
         <TRANSL xml:lang="zho" ver="alt">依靠</TRANSL>
     </S>
     <S id="H4208">
-        <FORM kindOf="original" notes="See also: lico'co">tadimocok</FORM>
+        <FORM kindOf="original" notes="See also: kalico'co">tadimocok</FORM>
         <PHON kindOf="original">ta[ɬ|ɮ]im[o|u]ʦ[o|u]k</PHON>
         <FORM kindOf="standard">tadimocok</FORM>
         <PHON kindOf="standard">ta[ɬ|ɮ]im[o|u]ʦ[o|u]k</PHON>
@@ -34893,7 +34801,7 @@
         <TRANSL xml:lang="zho">灰塵，塵埃</TRANSL>
     </S>
     <S id="H4243">
-        <FORM kindOf="original" notes="See also: taheka^">taheka^</FORM>
+        <FORM kindOf="original" notes="See also: mitaheka^">taheka^</FORM>
         <PHON kindOf="original">taħəkaʔ</PHON>
         <FORM kindOf="standard">taheka^</FORM>
         <PHON kindOf="standard">taħəkaʔ</PHON>
@@ -35047,7 +34955,7 @@
         <TRANSL xml:lang="zho">高，字面上和比喻上的高</TRANSL>
     </S>
     <S id="H4261">
-        <FORM kindOf="original" notes="See also: koliniw, matakaw, 'oxit">takaw</FORM>
+        <FORM kindOf="original" notes="See also: koliniw, matakaw, ma'oxit">takaw</FORM>
         <PHON kindOf="original">takaw</PHON>
         <FORM kindOf="standard">takaw</FORM>
         <PHON kindOf="standard">takaw</PHON>
@@ -35263,12 +35171,12 @@
         <TRANSL xml:lang="zho">傳令，傳達信息</TRANSL>
     </S>
     <S id="H4286">
-        <FORM kindOf="original">takowanan</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">takowanan</FORM>
         <PHON kindOf="original">tak[o|u]wanan</PHON>
         <FORM kindOf="standard">takowanan</FORM>
         <PHON kindOf="standard">tak[o|u]wanan</PHON>
-        <TRANSL xml:lang="eng">me * to me * for me. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">我，為我。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">me * to me * for me</TRANSL>
+        <TRANSL xml:lang="zho">我，為我</TRANSL>
     </S>
     <S id="H4287">
         <FORM kindOf="original">taktak</FORM>
@@ -35717,12 +35625,12 @@
         <TRANSL xml:lang="zho">走吧！呼招別人一起走的口頭語</TRANSL>
     </S>
     <S id="H4338">
-        <FORM kindOf="original">tamiyanan</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">tamiyanan</FORM>
         <PHON kindOf="original">tamijanan</PHON>
         <FORM kindOf="standard">tamiyanan</FORM>
         <PHON kindOf="standard">tamijanan</PHON>
-        <TRANSL xml:lang="eng">to us * us (not including the hearer). See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">我們；對我們，包括聽者。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">to us * us (not including the hearer)</TRANSL>
+        <TRANSL xml:lang="zho">我們；對我們，包括聽者</TRANSL>
     </S>
     <S id="H4339">
         <FORM kindOf="original">tamod</FORM>
@@ -35749,7 +35657,7 @@
         <TRANSL xml:lang="zho">匆忙，緊急</TRANSL>
     </S>
     <S id="H4342">
-        <FORM kindOf="original" notes="See also: yak">tamorak</FORM>
+        <FORM kindOf="original" notes="See also: ciyak">tamorak</FORM>
         <PHON kindOf="original">tam[o|u]rak</PHON>
         <FORM kindOf="standard">tamorak</FORM>
         <PHON kindOf="standard">tam[o|u]rak</PHON>
@@ -35765,12 +35673,12 @@
         <TRANSL xml:lang="zho">扛在頭上或肩上搬運</TRANSL>
     </S>
     <S id="H4344">
-        <FORM kindOf="original">tamowanan</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">tamowanan</FORM>
         <PHON kindOf="original">tam[o|u]wanan</PHON>
         <FORM kindOf="standard">tamowanan</FORM>
         <PHON kindOf="standard">tam[o|u]wanan</PHON>
-        <TRANSL xml:lang="eng">you (plural). See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">你們。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">you (plural)</TRANSL>
+        <TRANSL xml:lang="zho">你們</TRANSL>
     </S>
     <S id="H4345">
         <FORM kindOf="original">tampo</FORM>
@@ -36583,7 +36491,7 @@
         <TRANSL xml:lang="zho">墊子，坐褥</TRANSL>
     </S>
     <S id="H4441">
-        <FORM kindOf="original" notes="See also: kitan">tatafik</FORM>
+        <FORM kindOf="original" notes="See also: kakitan">tatafik</FORM>
         <PHON kindOf="original">tatafik</PHON>
         <FORM kindOf="standard">tatafik</FORM>
         <PHON kindOf="standard">tatafik</PHON>
@@ -36709,7 +36617,7 @@
         <TRANSL xml:lang="zho">一種特別的魚</TRANSL>
     </S>
     <S id="H4456">
-        <FORM kindOf="original" notes="See also: tipelok, dakopak">tatipelok</FORM>
+        <FORM kindOf="original" notes="See also: tipelok, padakopak">tatipelok</FORM>
         <PHON kindOf="original">tatipəɾ[o|u]k</PHON>
         <FORM kindOf="standard">tatipelok</FORM>
         <PHON kindOf="standard">tatipəɾ[o|u]k</PHON>
@@ -37383,8 +37291,6 @@
         <PHON kindOf="original">təɾ[o|u]ħ</PHON>
         <FORM kindOf="standard">teloh</FORM>
         <PHON kindOf="standard">təɾ[o|u]ħ</PHON>
-        <TRANSL xml:lang="eng">(No English description)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋]</TRANSL>
     </S>
     <S id="H4534">
         <FORM kindOf="original">teloho'</FORM>
@@ -38305,7 +38211,7 @@
         <TRANSL xml:lang="zho" ver="alt">劈開，如樹皮或烘烤馬鈴薯的皮</TRANSL>
     </S>
     <S id="H4643">
-        <FORM kindOf="original" notes="See also: tatipelok, dakopak">tipelok</FORM>
+        <FORM kindOf="original" notes="See also: tatipelok, padakopak">tipelok</FORM>
         <PHON kindOf="original">tipəɾ[o|u]k</PHON>
         <FORM kindOf="standard">tipelok</FORM>
         <PHON kindOf="standard">tipəɾ[o|u]k</PHON>
@@ -38425,20 +38331,20 @@
         <TRANSL xml:lang="zho">換衣</TRANSL>
     </S>
     <S id="H4656">
-        <FORM kindOf="original">tisowanan</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">tisowanan</FORM>
         <PHON kindOf="original">tis[o|u]wanan</PHON>
         <FORM kindOf="standard">tisowanan</FORM>
         <PHON kindOf="standard">tis[o|u]wanan</PHON>
-        <TRANSL xml:lang="eng">you (singular). See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">你 (單數) 。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">you (singular)</TRANSL>
+        <TRANSL xml:lang="zho">你 (單數)</TRANSL>
     </S>
     <S id="H4657">
-        <FORM kindOf="original">titaanan</FORM>
+        <FORM kindOf="original" notes="See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">titaanan</FORM>
         <PHON kindOf="original">titaanan</PHON>
         <FORM kindOf="standard">titaanan</FORM>
         <PHON kindOf="standard">titaanan</PHON>
-        <TRANSL xml:lang="eng">us (including the hearer). See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">我們 (包含聽者) 。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">us (including the hearer)</TRANSL>
+        <TRANSL xml:lang="zho">我們 (包含聽者)</TRANSL>
     </S>
     <S id="H4658">
         <FORM kindOf="original">titi</FORM>
@@ -38699,8 +38605,6 @@
         <PHON kindOf="original">t[o|u]fəŋ</PHON>
         <FORM kindOf="standard">tofeng</FORM>
         <PHON kindOf="standard">t[o|u]fəŋ</PHON>
-        <TRANSL xml:lang="eng">(No English description)</TRANSL>
-        <TRANSL xml:lang="zho">[無中文解釋]</TRANSL>
     </S>
     <S id="H4688">
         <FORM kindOf="original">tofific</FORM>
@@ -39161,13 +39065,13 @@
         <TRANSL xml:lang="zho">萌芽，擷牙，芽衝破地表成長</TRANSL>
     </S>
     <S id="H4741">
-        <FORM kindOf="original" notes="See also: tonini">tona</FORM>
+        <FORM kindOf="original" notes="See also: tonini | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">tona</FORM>
         <PHON kindOf="original">t[o|u]na</PHON>
         <FORM kindOf="standard">tona</FORM>
         <PHON kindOf="standard">t[o|u]na</PHON>
-        <TRANSL xml:lang="eng">this. See Pronouns - Appendix 1.</TRANSL>
+        <TRANSL xml:lang="eng">this</TRANSL>
         <TRANSL xml:lang="eng" ver="alt">since * because</TRANSL>
-        <TRANSL xml:lang="zho">這 。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="zho">這</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">之後，自…以來，因為</TRANSL>
     </S>
     <S id="H4742">
@@ -39271,12 +39175,12 @@
         <TRANSL xml:lang="zho" ver="alt">柔軟的</TRANSL>
     </S>
     <S id="H4753">
-        <FORM kindOf="original" notes="See also: tona">tonini</FORM>
+        <FORM kindOf="original" notes="See also: tona | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">tonini</FORM>
         <PHON kindOf="original">t[o|u]nini</PHON>
         <FORM kindOf="standard">tonini</FORM>
         <PHON kindOf="standard">t[o|u]nini</PHON>
-        <TRANSL xml:lang="eng">this. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">這。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">this</TRANSL>
+        <TRANSL xml:lang="zho">這</TRANSL>
     </S>
     <S id="H4754">
         <FORM kindOf="original">tono'</FORM>
@@ -39353,12 +39257,12 @@
         <TRANSL xml:lang="zho">槽</TRANSL>
     </S>
     <S id="H4763">
-        <FORM kindOf="original" notes="See also: torira">tora</FORM>
+        <FORM kindOf="original" notes="See also: torira | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">tora</FORM>
         <PHON kindOf="original">t[o|u]ra</PHON>
         <FORM kindOf="standard">tora</FORM>
         <PHON kindOf="standard">t[o|u]ra</PHON>
-        <TRANSL xml:lang="eng">that. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">那個。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">that</TRANSL>
+        <TRANSL xml:lang="zho">那個</TRANSL>
     </S>
     <S id="H4764">
         <FORM kindOf="original">torecek</FORM>
@@ -39397,12 +39301,12 @@
         <TRANSL xml:lang="zho">台東縣成功鎮都歷部落名</TRANSL>
     </S>
     <S id="H4768">
-        <FORM kindOf="original" notes="See also: tora">torira</FORM>
+        <FORM kindOf="original" notes="See also: tora | See Pronouns - Appendix 1. | 參閱附錄Ⅰ代名詞">torira</FORM>
         <PHON kindOf="original">t[o|u]rira</PHON>
         <FORM kindOf="standard">torira</FORM>
         <PHON kindOf="standard">t[o|u]rira</PHON>
-        <TRANSL xml:lang="eng">that. See Pronouns - Appendix 1.</TRANSL>
-        <TRANSL xml:lang="zho">那個。參閱附錄Ⅰ代名詞</TRANSL>
+        <TRANSL xml:lang="eng">that</TRANSL>
+        <TRANSL xml:lang="zho">那個</TRANSL>
     </S>
     <S id="H4769">
         <FORM kindOf="original">torirac</FORM>
@@ -39531,7 +39435,7 @@
         <TRANSL xml:lang="zho">鐵皮 (引自日語)</TRANSL>
     </S>
     <S id="H4783">
-        <FORM kindOf="original" notes="See also: la^">totat</FORM>
+        <FORM kindOf="original" notes="See also: la^pa">totat</FORM>
         <PHON kindOf="original">t[o|u]tat</PHON>
         <FORM kindOf="standard">totat</FORM>
         <PHON kindOf="standard">t[o|u]tat</PHON>
@@ -40093,5 +39997,149 @@
         <PHON kindOf="standard">j[o|u]ɾin[o|u]ħawa</PHON>
         <TRANSL xml:lang="eng">Easter Lilly (from Japanese)</TRANSL>
         <TRANSL xml:lang="zho">百合花(引自日語)</TRANSL>
+    </S>
+    <S id="S96">
+        <FORM kindOf="original">pa'aliwac</FORM>
+        <PHON kindOf="original">paʡaɾiwaʦ</PHON>
+        <FORM kindOf="standard">pa'aliwac</FORM>
+        <PHON kindOf="standard">paʡaɾiwaʦ</PHON>
+        <TRANSL xml:lang="eng">to take time off to do something</TRANSL>
+        <TRANSL xml:lang="zho">暫時…短暫性的</TRANSL>
+    </S>
+    <S id="S100">
+        <FORM kindOf="original">kasa'alo'alo</FORM>
+        <PHON kindOf="original">kasaʡaɾ[o|u]ʡaɾ[o|u]</PHON>
+        <FORM kindOf="standard">kasa'alo'alo</FORM>
+        <PHON kindOf="standard">kasaʡaɾ[o|u]ʡaɾ[o|u]</PHON>
+        <TRANSL xml:lang="eng">the humps of a mountain range</TRANSL>
+        <TRANSL xml:lang="zho">峰巒相連狀</TRANSL>
+    </S>
+    <S id="S366">
+        <FORM kindOf="original">ma'noc</FORM>
+        <PHON kindOf="original">maʡn[o|u]ʦ</PHON>
+        <FORM kindOf="standard">ma'noc</FORM>
+        <PHON kindOf="standard">maʡn[o|u]ʦ</PHON>
+        <TRANSL xml:lang="eng">can be swallowed</TRANSL>
+        <TRANSL xml:lang="zho">可以吞下去</TRANSL>
+    </S>
+    <S id="S460">
+        <FORM kindOf="original">sa'tip</FORM>
+        <PHON kindOf="original">saʡtip</PHON>
+        <FORM kindOf="standard">sa'tip</FORM>
+        <PHON kindOf="standard">saʡtip</PHON>
+        <TRANSL xml:lang="eng">to the west</TRANSL>
+        <TRANSL xml:lang="zho" notes="在西邊，西部">在西邊</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">西部</TRANSL>
+    </S>
+    <S id="S466">
+        <FORM kindOf="original">pa'xiw</FORM>
+        <PHON kindOf="original">paʡxiw</PHON>
+        <FORM kindOf="standard">pa'xiw</FORM>
+        <PHON kindOf="standard">paʡxiw</PHON>
+        <TRANSL xml:lang="eng">to burn incense as in worship</TRANSL>
+        <TRANSL xml:lang="zho">上香</TRANSL>
+    </S>
+    <S id="S559">
+        <FORM kindOf="original">ahowiday</FORM>
+        <PHON kindOf="original">aħ[o|u]wi[ɬ|ɮ]aj</PHON>
+        <FORM kindOf="standard">ahowiday</FORM>
+        <PHON kindOf="standard">aħ[o|u]wi[ɬ|ɮ]aj</PHON>
+        <TRANSL xml:lang="eng">to be satisfied</TRANSL>
+        <TRANSL xml:lang="zho">滿足</TRANSL>
+    </S>
+    <S id="S612">
+        <FORM kindOf="original">maapiyan</FORM>
+        <PHON kindOf="original">maapijan</PHON>
+        <FORM kindOf="standard">maapiyan</FORM>
+        <PHON kindOf="standard">maapijan</PHON>
+        <TRANSL xml:lang="eng" notes="to need opium for a stimulant * to be without strength because of dependency on a drug">to need opium for a stimulant</TRANSL>
+        <TRANSL xml:lang="eng" ver="alt">to be without strength because of dependency on a drug</TRANSL>
+        <TRANSL xml:lang="zho" notes="四肢無力，無精打采，有如吸鴉片者">四肢無力</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">無精打采</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">有如吸鴉片者</TRANSL>
+    </S>
+    <S id="S859">
+        <FORM kindOf="original">micepo'</FORM>
+        <PHON kindOf="original">miʦəp[o|u]ʡ</PHON>
+        <FORM kindOf="standard">micepo'</FORM>
+        <PHON kindOf="standard">miʦəp[o|u]ʡ</PHON>
+        <TRANSL xml:lang="eng">to remove the bark</TRANSL>
+        <TRANSL xml:lang="zho">取榕樹皮切成碎片</TRANSL>
+    </S>
+    <S id="S1118">
+        <FORM kindOf="original">idadaya</FORM>
+        <PHON kindOf="original">i[ɬ|ɮ]a[ɬ|ɮ]aja</PHON>
+        <FORM kindOf="standard">idadaya</FORM>
+        <PHON kindOf="standard">i[ɬ|ɮ]a[ɬ|ɮ]aja</PHON>
+        <TRANSL xml:lang="eng">last night</TRANSL>
+        <TRANSL xml:lang="zho" notes="昨夜，昨天晚上">昨夜</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">昨天晚上</TRANSL>
+    </S>
+    <S id="S1132">
+        <FORM kindOf="original">idafak</FORM>
+        <PHON kindOf="original">i[ɬ|ɮ]afak</PHON>
+        <FORM kindOf="standard">idafak</FORM>
+        <PHON kindOf="standard">i[ɬ|ɮ]afak</PHON>
+        <TRANSL xml:lang="eng" notes="this morning * earlier in the day">this morning</TRANSL>
+        <TRANSL xml:lang="eng" ver="alt">earlier in the day</TRANSL>
+        <TRANSL xml:lang="zho">今天早晨</TRANSL>
+    </S>
+    <S id="S1269">
+        <FORM kindOf="original">ciepocay</FORM>
+        <PHON kindOf="original">ʦiəp[o|u]ʦaj</PHON>
+        <FORM kindOf="standard">ciepocay</FORM>
+        <PHON kindOf="standard">ʦiəp[o|u]ʦaj</PHON>
+        <TRANSL xml:lang="eng">has value</TRANSL>
+        <TRANSL xml:lang="zho" notes="有用，有價值">有用</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">有價值</TRANSL>
+    </S>
+    <S id="S1924">
+        <FORM kindOf="original">honihoni</FORM>
+        <PHON kindOf="original">ħ[o|u]niħ[o|u]ni</PHON>
+        <FORM kindOf="standard">honihoni</FORM>
+        <PHON kindOf="standard">ħ[o|u]niħ[o|u]ni</PHON>
+        <TRANSL xml:lang="eng">frequently</TRANSL>
+        <TRANSL xml:lang="zho" notes="常常，屢次地">常常</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">屢次地</TRANSL>
+    </S>
+    <S id="S2003">
+        <FORM kindOf="original">sapaka^so'an</FORM>
+        <PHON kindOf="original">sapakaʔs[o|u]ʡan</PHON>
+        <FORM kindOf="standard">sapaka^so'an</FORM>
+        <PHON kindOf="standard">sapakaʔs[o|u]ʡan</PHON>
+        <TRANSL xml:lang="eng">looks good tasting</TRANSL>
+        <TRANSL xml:lang="zho">看起來好像很可口的樣子</TRANSL>
+    </S>
+    <S id="S2478">
+        <FORM kindOf="original">misakeristo</FORM>
+        <PHON kindOf="original">misakərist[o|u]</PHON>
+        <FORM kindOf="standard">misakeristo</FORM>
+        <PHON kindOf="standard">misakərist[o|u]</PHON>
+        <TRANSL xml:lang="eng">to practice the Christian faith</TRANSL>
+        <TRANSL xml:lang="zho">信奉基督教</TRANSL>
+    </S>
+    <S id="S2804">
+        <FORM kindOf="original" notes="ilaenoay / ikalaenoay">ilaenoay</FORM>
+        <PHON kindOf="original">iɾaən[o|u]aj</PHON>
+        <FORM kindOf="standard">ilaenoay</FORM>
+        <PHON kindOf="standard">iɾaən[o|u]aj</PHON>
+        <TRANSL xml:lang="eng">object below</TRANSL>
+        <TRANSL xml:lang="zho">在下面的</TRANSL>
+    </S>
+    <S id="S5421">
+        <FORM kindOf="original">sapisasing</FORM>
+        <PHON kindOf="original">sapisasiŋ</PHON>
+        <FORM kindOf="standard">sapisasing</FORM>
+        <PHON kindOf="standard">sapisasiŋ</PHON>
+        <TRANSL xml:lang="eng">camera</TRANSL>
+        <TRANSL xml:lang="zho">照像機</TRANSL>
+    </S>
+    <S id="S6909">
+        <FORM kindOf="original" notes="ilaenoay / ikalaenoay">ikalaenoay</FORM>
+        <PHON kindOf="original">ikaɾaən[o|u]aj</PHON>
+        <FORM kindOf="standard">ikalaenoay</FORM>
+        <PHON kindOf="standard">ikaɾaən[o|u]aj</PHON>
+        <TRANSL xml:lang="eng">object below</TRANSL>
+        <TRANSL xml:lang="zho">在下面的</TRANSL>
     </S>
 </TEXT>
