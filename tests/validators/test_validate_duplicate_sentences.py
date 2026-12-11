@@ -508,3 +508,12 @@ def test_the_root_exception_needs_a_dictionary_file_and_a_self_root(tmp_path):
     other.mkdir()
     _write_dictionary(other / "b.xml", _root("b1", root_id="b9") + _root("b2", root_id="b9"))
     assert [f.severity for f in vds.find_duplicates(str(other), dedup_expected=True)] == ["HARD"]
+
+
+def test_definition_less_entries_with_no_root_attributes_are_not_duplicates(tmp_path):
+    # POL-065: an entry that is the root of nothing has no root attributes; two
+    # such entries spelt alike, with no definition, are still two entries
+    _write_dictionary(tmp_path / "d.xml", '<S id="n1"><FORM kindOf="original">utu</FORM>'
+                      '<FORM kindOf="standard">utu</FORM></S>'
+                      '<S id="n2"><FORM kindOf="original">utu</FORM><FORM kindOf="standard">utu</FORM></S>')
+    assert vds.find_duplicates(str(tmp_path), dedup_expected=True) == []
