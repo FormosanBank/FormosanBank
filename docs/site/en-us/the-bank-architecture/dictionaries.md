@@ -4,7 +4,9 @@ icon: book-open
 
 # Dictionaries
 
-Several FormosanBank corpora are dictionaries or word lists. They use the same [XML format](formosanbank-xml-format.md) as ordinary texts, with a few additions, and they come with caveats that ordinary texts do not have. This page explains how dictionary data is organized and what to keep in mind when using it. The attributes themselves are defined on the [XML format page](formosanbank-xml-format.md#dictionaries-and-word-lists).
+Some FormosanBank corpora include dictionaries or word lists as separate XML files. These are marked in the XML root by the attribute `dictionary="yes"` on the `<TEXT>` element. They use the same [XML format](formosanbank-xml-format.md) as ordinary texts, with a few additions, and they come with caveats that ordinary texts do not have. This page explains how dictionary data is organized and what to keep in mind when using it. The attributes themselves are defined on the [XML format page](formosanbank-xml-format.md#dictionaries-and-word-lists).
+
+Dictionaries differ from other XMLs in that the entries are individual words or set phrases paired with definitions rather than translations. Dictionaries do not include example sentences; if any such were present in the original source, they are compiled into a separate non-dictionary XML.
 
 A dictionary in FormosanBank is a faithful record of what a source says. It is not a new analysis of the language. Where a source is inconsistent, incomplete, or unclear, the data usually is too, and this page says where.
 
@@ -12,9 +14,7 @@ A dictionary in FormosanBank is a faithful record of what a source says. It is n
 
 ## What counts as a dictionary
 
-A dictionary file is one whose records are entries: a headword or derived form, with its definition. Such a file is marked `dictionary="yes"`. A source's example sentences are published separately, in an ordinary file, so one source often gives two kinds of file.
-
-The dictionary corpora are:
+The corpora that include dictionary files are:
 
 | Corpus | Languages | Definitions in |
 | --- | --- | --- |
