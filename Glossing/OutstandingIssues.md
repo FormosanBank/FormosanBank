@@ -6,6 +6,12 @@ the bottom with their ruling.
 
 ## Open
 
+- **ILRDF Thao 工具** (2026-12-11, ILRDF open questions page 7PFkJYDWr2CoepSkPeWmA2, card "Thao: is there an
+  “other voice” (OV)?"). One entry of the ILRDF Thao dictionary, *flhuflhuqan* 洗…的地方／工具, carries the source labels
+  處所 + 工具. 工具 converts to OV in the other ILRDF languages; for Thao it is left as the source writes it. Unclear
+  because Thao has no OV (Blust's dictionary labels only AF, PF and LF), and the word already has an LV gloss.
+  Maintainer: "工具 for this repo goes in todos. Say unclear because no OV for Thao, and that word already has an LV
+  gloss."
 - **Leftover Chinese 格 codes, still open** (2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug, round 3). Of the
   98 found on main 16a50abeb, 17 are not converted. Left verbatim by the maintainer's choice, to be resolved later: Truku
   Nowbucyang *-an* 受格 ×2 (card ge-truku-an-2, "Follow the Seediq ruling: leave verbatim, on the todo list"; the thesis
