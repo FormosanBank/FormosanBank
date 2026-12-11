@@ -635,6 +635,8 @@ class TextShape(unittest.TestCase):
             for t in r.zho:
                 if not CJK.search(t):
                     problems.append(f"{r.id}: no Chinese: {t!r}")
+                if t in RESTORED_TRANSLATIONS:
+                    continue
                 m = LATIN_WORDS_IN_A_ROW.search(KEEP_IN_CHINESE.sub(" ", t))
                 if m:
                     problems.append(f"{r.id}: Latin words {m.group(0)!r} in {t!r}")
@@ -851,7 +853,7 @@ class BoundRoots(unittest.TestCase):
         bad = [
             f"{r.label} {r.id}: {f!r}"
             for r in records()
-            for f in [r.form, *r.alt_forms]
+            for f in [r.form, *[a for a in r.alt_forms if a not in RULED_ALTERNATES]]
             if _norm_form(f) in excluded
         ]
         self.assertEqual(bad[:20], [], f"{len(bad)} entries for roots that have no translated entry of their own")
@@ -1030,6 +1032,19 @@ def latin_runs() -> dict[str, str]:
 
 
 KEEP_IN_CHINESE = re.compile("|".join(re.escape(x) for x, c in latin_runs().items() if c == "keep"))
+
+
+def ruled_record_fixes() -> list[dict]:
+    """data/record_fixes.json: record-level results the maintainer ruled (round-2 cards and the decision page)."""
+    return json.loads((DATA / "record_fixes.json").read_text(encoding="utf-8"))["fixes"]
+
+
+# translations whose cited Amis words were put back (decision card p-holes: "Put the cited words back into the 7
+# translations") and alternate spellings ruled on card r2-ex-e1 ("Publish both readings as alternate spellings of one
+# entry")
+RESTORED_TRANSLATIONS = {ed["zho_to"] for fx in ruled_record_fixes() if fx["ruling"].startswith("decision card p-holes")
+                         for ed in fx["edit"] if ed.get("zho_to")}
+RULED_ALTERNATES = {a for fx in ruled_record_fixes() for ed in fx["edit"] for a in ed.get("add_alt", [])}
 
 
 class ForeignNamesAndUncertainty(unittest.TestCase):

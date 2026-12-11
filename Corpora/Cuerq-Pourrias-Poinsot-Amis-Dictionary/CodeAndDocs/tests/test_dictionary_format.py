@@ -173,6 +173,30 @@ def test_step13_one_root_record_per_spelling_and_file():
     assert out["F-L00040-01"].root_ids == out["F-L00041-01"].root_ids == ["F-L00040-r01"]
 
 
+def test_step13_one_root_record_per_dialect_in_the_unmarked_file_if_it_names_the_root():
+    # F, T and unmarked are one dialect (Xiuguluan): one record, in the unmarked file although F names the root first
+    out, _ = run([rec("L00040-01", "micfa", ["分開"], "direct", "cfa", label="F"),
+                  rec("L00041-01", "pacfa", ["使分開"], "direct", "cfa", label="T"),
+                  rec("L00042-01", "macfa", ["分開的"], "direct", "cfa", label="unmarked"),
+                  rec("L00043-01", "sacfa", ["分開用的"], "direct", "cfa", label="N")])
+    records = sorted(s for s, r in out.items() if r.form == "cfa")
+    assert records == ["N-L00043-r01", "unmarked-L00042-r01"]
+    assert {out[f"{x}"].root_ids[0] for x in ("F-L00040-01", "T-L00041-01", "unmarked-L00042-01")} == {"unmarked-L00042-r01"}
+    assert out["N-L00043-01"].root_ids == ["N-L00043-r01"]        # another dialect keeps its own record
+
+
+def test_step13_without_an_unmarked_entry_the_record_goes_to_the_first_file_in_source_order():
+    out, _ = run([rec("L00041-01", "pafrah", ["使"], "direct", "frah", label="T"),
+                  rec("L00040-01", "mifrah", ["做"], "direct", "frah", label="F")])
+    assert sorted(s for s, r in out.items() if r.form == "frah") == ["F-L00040-r01"]
+    assert out["T-L00041-01"].root_ids == ["F-L00040-r01"]
+
+
+def test_step13_file_dialects_are_the_builds():
+    import build_amis_chinese_xml as B
+    assert D.FILE_DIALECT == B.FILE_DIALECT and set(D.FILE_ORDER) == set(B.LABELS)
+
+
 def test_final_question_mark_goes_only_from_a_head_word_of_several_words():
     out, _ = run([rec("L00130-01", "ga'ay kiso？", ["你好嗎"]), rec("L00131-01", "hei！", ["是"])])
     assert out["unmarked-L00130-01"].form == "ga'ay kiso" and out["unmarked-L00131-01"].form == "hei！"
@@ -201,7 +225,7 @@ def test_no_note_names_a_sense_number_or_a_root():
 def test_removed_affixes_are_not_entries():
     with (DATA / "affix_removals.tsv").open(encoding="utf-8", newline="") as handle:
         gone = {row["id"] for row in csv.DictReader(handle, delimiter="\t")}
-    assert len(gone) == 103
+    assert len(gone) == 102
     assert sorted(gone & {s.get("id") for _, _, s in entries()}) == []
 
 
@@ -227,3 +251,31 @@ def test_known_entries():
     assert len(restored) == 1 and restored[0].get("original_root") == "coriya'"
     akog = [s for s in by_id.values() if s.find("FORM").text == "akog" and s.get("id").startswith("S-")]
     assert len(akog) == 1
+
+
+def test_no_two_definition_less_records_of_one_spelling_in_one_dialect():
+    dialect = {"unmarked": "Xiuguluan", "F": "Xiuguluan", "T": "Xiuguluan"}
+    seen = {}
+    for path, _, s in entries():
+        if s.find("TRANSL") is None:
+            label = re.search(r"poinsot_chinese_(.+)_headwords", path).group(1)
+            key = (dialect.get(label, label), s.find("FORM").text)
+            assert key not in seen, (key, seen.get(key), s.get("id"))
+            seen[key] = s.get("id")
+
+
+def test_ruled_record_fixes():
+    by_id = {s.get("id"): s for _, _, s in entries()}
+    form = lambda s: s.find("FORM").text
+    alts = lambda s: [f.text for f in s.findall("FORM") if f.get("kindOf") == "original" and f.get("ver") == "alt"]
+    # a word cut where letters printed in parentheses were removed: both readings, one entry
+    assert (form(by_id["unmarked-L02656-01"]), alts(by_id["unmarked-L02656-01"])) == ("datdat", ["datadat"])
+    # an untranslated example cut at its comma is one example record, not head words
+    heads = {form(s) for s in by_id.values()}
+    assert not heads & {"makirec kona wawa", "caay kalahad", "o maan ko tapag iso", "moraraw kako", "mawili to ko cidal"}
+    # the four derived words are no longer alternate spellings of their roots
+    assert alts(by_id["unmarked-L11592-02"]) == [] and alts(by_id["unmarked-L05996-01"]) == []
+    # na is published with its own definition; samtek mitgil keeps only its own
+    zho = lambda s: [t.text for t in s.findall("TRANSL")]
+    assert zho(by_id["N-L10795-01"]) == ["慧心的，持重的人"]
+    assert form(by_id["N-L10795-03"]) == "na" and len(zho(by_id["N-L10795-03"])) == 3

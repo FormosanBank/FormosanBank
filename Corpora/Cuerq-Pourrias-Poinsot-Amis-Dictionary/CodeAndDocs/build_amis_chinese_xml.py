@@ -1002,6 +1002,10 @@ def merge_alts(records: list[Record]) -> list[Record]:
         m = re.search(r"-L(\d{5})(-s\d+)?-\d", r.sid)
         if r.kind == "headwords" and m:
             groups[(m.group(1), m.group(2), r.label)].append(r)
+    # pairs the maintainer ruled apart (data/alternates_kept_apart.tsv): a derived word that this rule had made an
+    # alternate spelling of its own root's entry
+    apart = {(int(r["line"]), r["file"], r["form"], r["alternate"]): r for r in read_tsv(DATA / "alternates_kept_apart.tsv")}
+    used: set[tuple] = set()
     drop: set[int] = set()
     for rs in groups.values():
         rs.sort(key=lambda r: r.sid)
@@ -1017,12 +1021,18 @@ def merge_alts(records: list[Record]) -> list[Record]:
                 a, b = rs[i], rs[j]
                 if a.zho == b.zho and a.other == b.other and own_notes(b) <= own_notes(a) and \
                         edit_distance(a.form.replace("’", "'"), b.form.replace("’", "'")) <= 2:
+                    key = (int(re.search(r"-L(\d{5})", a.sid).group(1)), a.label, a.form, b.form)
+                    if key in apart:
+                        used.add(key)
+                        continue
                     parent[find(j)] = find(i)
         for j in range(len(rs)):
             i = find(j)
             if i != j:
                 rs[i].alt_forms += [f for f in [rs[j].form, *rs[j].alt_forms] if f not in rs[i].alt_forms]
                 drop.add(id(rs[j]))
+    if set(apart) - used:
+        raise ValueError(f"alternates_kept_apart.tsv: no such pair in the build: {sorted(set(apart) - used)}")
     return [r for r in records if id(r) not in drop]
 
 
@@ -1081,6 +1091,59 @@ def apply_card_rulings(records: list[Record], locs: dict[tuple[int, int], str]) 
             group.sort(key=lambda r: a["forms"].index(r.form))
             group[0].alt_forms += [r.form for r in group[1:]]
             records = [r for r in records if r not in group[1:]]
+    return records
+
+
+def apply_record_fixes(records: list[Record], locs: dict[tuple[int, int], str]) -> list[Record]:
+    """Record-level fixes the maintainer ruled (data/record_fixes.json): examples the parser cut at a comma, words cut
+    where printed letters in parentheses were removed, phrases cut after a parenthesis, two entries typed on one line,
+    cited Amis words put back into translations, references moved from a translation to the FORM's note. Every record,
+    Chinese text and note a fix names must be found exactly as written, or the build stops."""
+    fixes = json.loads((DATA / "record_fixes.json").read_text(encoding="utf-8"))["fixes"]
+    line_of = lambda r: int(re.search(r"-L(\d{5})", r.sid).group(1))
+
+    def one(n: int, key: list[str]) -> Record:
+        hit = [r for r in records if line_of(r) == n and [r.label, r.kind, r.form] == key]
+        if len(hit) != 1:
+            raise ValueError(f"record_fixes.json, line {n}: expected one record {key}, found {len(hit)}")
+        return hit[0]
+    for fx in fixes:
+        n = fx["line"]
+        gone = [one(n, key) for key in fx["remove"]]
+        records = [r for r in records if not any(r is g for g in gone)]
+        for ed in fx["edit"]:
+            rec = one(n, ed["record"])
+            if "zho_from" in ed:
+                texts = [z for z, _ in rec.zho]
+                if texts.count(ed["zho_from"]) != 1:
+                    raise ValueError(f"record_fixes.json, line {n}: {rec.sid} has no translation {ed['zho_from']!r}")
+                k = texts.index(ed["zho_from"])
+                notes = list(rec.zho[k][1])
+                for x in ed.get("drop_zho_notes", []):
+                    if x not in notes:
+                        raise ValueError(f"record_fixes.json, line {n}: {rec.sid} translation has no note {x!r}")
+                    notes.remove(x)
+                if ed["zho_to"] is None:
+                    del rec.zho[k]
+                else:
+                    rec.zho[k] = (ed["zho_to"], notes)
+            for x in ed.get("drop_notes", []):
+                if x not in rec.form_notes:
+                    raise ValueError(f"record_fixes.json, line {n}: {rec.sid} has no note {x!r}")
+                rec.form_notes = [y for y in rec.form_notes if y != x]
+            rec.form_notes += ed.get("add_notes", [])
+            rec.zho += [(z, []) for z in ed.get("add_zho", [])]
+            rec.alt_forms += ed.get("add_alt", [])
+            rec.form = ed.get("form", rec.form)
+            for attr in ("origin", "line_root", "line_head"):
+                if attr in ed:
+                    setattr(rec, attr, ed[attr])
+        loc = locs[(n, 0)]
+        for a in fx["add"]:
+            records.append(Record(a["label"], a["kind"], a["id"], a["form"], [loc] + a["notes"], [(z, []) for z in a["zho"]]))
+    ids = [r.sid for r in records]
+    if len(ids) != len(set(ids)):
+        raise ValueError(f"record_fixes.json: duplicate ids {sorted({i for i in ids if ids.count(i) > 1})}")
     return records
 
 
@@ -1283,6 +1346,7 @@ def build(out_dir: Path, report_path: Path | None = None, parse_stage_only: bool
     records = build_records(entries, locs)
     records = merge_alts(records)
     records = apply_card_rulings(records, locs)
+    records = apply_record_fixes(records, locs)
     records = attach_french(records, entries, raw)
     if not parse_stage_only:
         records, report = dictionary_format.apply(records)

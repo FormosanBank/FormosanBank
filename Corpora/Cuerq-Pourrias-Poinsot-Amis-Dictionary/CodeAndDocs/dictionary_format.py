@@ -23,7 +23,7 @@ made in thirteen steps, each a function below:
   10  step 7 again for the roots not yet mapped
   11  the forms still set aside become entries
   12  step 7 again
-  13  a root still unmapped gets a record with a form and no translation, one per spelling in each file
+  13  a root still unmapped gets a record with a form and no translation, one per spelling in each dialect
 
 An entry that names no root and is the root of nothing has no root attributes.
 
@@ -417,23 +417,46 @@ def step11(left: list, run: Run) -> None:
             run.counts["11 set-aside equivalents made entries"] += 1
 
 
+# The dialect of each file (build_amis_chinese_xml.FILE_DIALECT; a test keeps the two the same). unmarked, F and T are
+# all Xiuguluan.
+FILE_DIALECT = {"S": "unknown", "N": "Southern", "F": "Xiuguluan", "T": "Xiuguluan",
+                "unmarked": "Xiuguluan", "Z": "Sakizaya", "Coastal": "Coastal"}
+FILE_ORDER = ("unmarked", "F", "T", "N", "S", "Z", "Coastal")
+
+
 def step13(run: Run) -> list:
-    made: dict[tuple[str, str], object] = {}
-    new: list = []
-    for rec in sorted((e for e in run.entries if e.named), key=lambda r: r.sid):
+    """One root record per spelling per dialect (2026-12-11: "Confirm that we don't have cases with 2 same-spelling
+    roots that lack definitions. Those should be merged"; "cross-dialect repeats are fine. Those are separate
+    dictionaries anyway."). The record goes in the unmarked file if an entry there names the root, otherwise in the
+    file of the first entry, in source order, that names it."""
+    def order(r) -> tuple:
+        m = re.match(r"L(\d{5})", line_tag(r.sid))
+        return (int(m.group(1)) if m else 0, line_tag(r.sid), FILE_ORDER.index(r.label), r.sid)
+    naming: dict[tuple[str, str], list] = defaultdict(list)
+    for rec in sorted((e for e in run.entries if e.named), key=order):
         for k, (root, target) in enumerate(zip(rec.named, rec.targets)):
-            if target is not None:
-                continue
-            key = (rec.label, root)
-            if key not in made:
-                stem = f"{rec.label}-{line_tag(rec.sid)}-r"
-                number = sum(1 for other in made.values() if other.sid.startswith(stem)) + 1
-                made[key] = type(rec)(rec.label, "headwords", f"{stem}{number:02d}", root, [], [], origin="root")
-                made[key].named, made[key].targets, made[key].sense, made[key].made_in = [], [], None, 13
-                new.append(made[key])
-                twin = bool(run.by_exact.get(key))
-                run.log("13 root record made" + (": spelled like an entry whose definition does not overlap" if twin else ""), made[key], f"first named by {rec.form}")
-            rec.targets[k] = made[key]
+            if target is None:
+                naming[(FILE_DIALECT.get(rec.label, rec.label), root)].append((rec, k))
+    new: list = []
+    used_ids: set[str] = set()
+    for (dialect, root), uses in sorted(naming.items(), key=lambda kv: order(kv[1][0][0])):
+        home = next((r for r, _ in uses if r.label == "unmarked"), uses[0][0])
+        stem = f"{home.label}-{line_tag(home.sid)}-r"
+        number = 1
+        while f"{stem}{number:02d}" in used_ids:
+            number += 1
+        made = type(home)(home.label, "headwords", f"{stem}{number:02d}", root, [], [], origin="root")
+        made.named, made.targets, made.sense, made.made_in = [], [], None, 13
+        used_ids.add(made.sid)
+        new.append(made)
+        twin = bool(run.by_exact.get((home.label, root)))
+        files = sorted({r.label for r, _ in uses}, key=FILE_ORDER.index)
+        run.log("13 root record made" + (": spelled like an entry whose definition does not overlap" if twin else ""),
+                made, f"first named by {home.form}" + (f"; named in the files {', '.join(files)}" if len(files) > 1 else ""))
+        if len(files) > 1:
+            run.counts["13 root record named from several files of one dialect"] += 1
+        for rec, k in uses:
+            rec.targets[k] = made
     return new
 
 
