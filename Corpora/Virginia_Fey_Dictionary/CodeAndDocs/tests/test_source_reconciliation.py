@@ -124,11 +124,52 @@ def test_audit_rejects_form_loss_even_when_counts_match(reconciled, tmp_path):
     )
     tree.write(str(path), encoding="utf-8", xml_declaration=True)
     result = subprocess.run(
-        [sys.executable, str(CODE / "audit_source_alignment.py"), "--path", str(path)],
+        [sys.executable, str(CODE / "audit_source_alignment.py"), "--path", str(path),
+         "--stage", "reconciled"],
         capture_output=True, text=True,
     )
     assert result.returncode == 1
     assert "S2908: original FORM differs" in result.stdout
+    # the one planted misalignment is the only finding: the audit is otherwise clean
+    assert "failed with 1 finding(s)" in result.stdout
+
+
+def _audit(path, *extra):
+    return subprocess.run(
+        [sys.executable, str(CODE / "audit_source_alignment.py"), "--path", str(path), *extra],
+        capture_output=True, text=True,
+    )
+
+
+def test_audit_passes_on_the_reconciled_and_the_published_sentence_file(reconciled, tmp_path):
+    path = tmp_path / "reconciled.xml"
+    reconciled.write(str(path), encoding="utf-8", xml_declaration=True)
+    result = _audit(path, "--stage", "reconciled")
+    assert result.returncode == 0, result.stdout
+    result = _audit(CODE.parent / "XML/Amis/Amis.xml")
+    assert result.returncode == 0, result.stdout
+
+
+def test_audit_rejects_a_damaged_text_note_a_lost_merged_translation_and_a_stray_record(tmp_path):
+    tree = etree.parse(str(CODE.parent / "XML/Amis/Amis.xml"))
+    root = tree.getroot()
+    # a repaired row must not carry the sheet's damaged text as a note
+    root.find('.//S[@id="S167"]/FORM[@kindOf="original"]').set("notes", "saso'araw kita anini.")
+    # a merged pair keeps both rows' translations
+    merged = root.find('.//S[@id="S5702"]')
+    for node in merged.findall("TRANSL"):
+        if node.get("ver") == "alt":
+            merged.remove(node)
+    # a record the dictionary-format table sends to the entry file must not be here
+    stray = etree.SubElement(root, "S", id="S96")
+    etree.SubElement(stray, "FORM", kindOf="original").text = "pa'aliwac"
+    path = tmp_path / "damaged.xml"
+    tree.write(str(path), encoding="utf-8", xml_declaration=True)
+    result = _audit(path)
+    assert result.returncode == 1
+    assert "S167: FORM carries a note" in result.stdout
+    assert "S5702: " in result.stdout and "source row text is neither an output nor a note" in result.stdout
+    assert "S inventory mismatch" in result.stdout and "extra=['S96']" in result.stdout
 
 
 def test_reconciliation_rejects_changed_baseline(tmp_path):
