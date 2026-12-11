@@ -703,14 +703,30 @@ class TestDictionaryFormat(unittest.TestCase):
                     continue
                 parent = form.getparent()
                 self.assertEqual(parent.tag, "W", parent.get("id"))
-                self.assertIn(voice, pair, parent.get("id"))
+                codes = re.split(r"[./]", voice)
+                self.assertTrue(set(codes) <= set(pair), parent.get("id"))
+                expected = re.sub(r"[A-Z]+", lambda m: pair[m.group(0)], voice)
                 standard = next(
                     f for f in parent.findall("FORM")
                     if f.get("kindOf") == "standard" and f.get("ver") is None
                 )
-                self.assertEqual(standard.get("voice"), pair[voice], parent.get("id"))
+                self.assertEqual(standard.get("voice"), expected, parent.get("id"))
                 seen[voice] += 1
-        self.assertEqual(set(seen), set(pair))
+        self.assertEqual(set(seen), set(pair) | {"AF/PF", "AF.LF"})
+        self.assertEqual((seen["AF/PF"], seen["AF.LF"]), (2, 2))
+
+    def test_a_label_with_several_focuses_gives_the_cluster(self):
+        """maintainer, 2026-12-10: "Standardize and then write the whole voice cluster."."""
+        forms = {self.base(s, "original").text: s.find("W") for s in self.entry_s}
+        for form, (original, standard) in {
+            "b-in-iqsir": ("AF/PF", "AV/PV"), "f-in-ariw": ("AF/PF", "AV/PV"),
+            "k-m-atqtu-ak": ("AF.LF", "AV.LV"), "k-m-a-na-tusi-an": ("AF.LF", "AV.LV"),
+            "malhinuna": ("AF", "AV"), "mataqaz": ("AF", "AV"), "ku-ruru-an": ("LF", "LV"),
+            "ma-dishka": (None, None), "p-in-atash-an-an": (None, None),
+        }.items():
+            with self.subTest(form=form):
+                self.assertEqual(self.base(forms[form], "original").get("voice"), original)
+                self.assertEqual(self.base(forms[form], "standard").get("voice"), standard)
 
     def test_an_entry_voice_is_the_focus_of_its_label(self):
         from build_entry_xml import label_voice
@@ -741,8 +757,9 @@ class TestDictionaryFormat(unittest.TestCase):
         from build_entry_xml import label_voice
         cases = {
             "[AF]": "AF", "[PF1s/c]": "PF", "[C/PF]": "PF", "[LF1s]": "LF",
-            "[AFcAF]": "AF", "[IT]": None, "[F]": None, "[AF; F]": None,
-            "[AFc; PFc]": None, "[AF/LF]": None, "[AF?]": None, "[LF2c]": None,
+            "[AFcAF]": "AF", "[IT]": None, "[F]": None, "[AF; F]": "AF", "[LF; I]": "LF",
+            "[AFc; PFc]": "AF/PF", "[AF/LF]": "AF.LF", "[AF/LF1s]": "AF.LF",
+            "[AF?]": None, "[LF2c]": None,
             None: None,
         }
         for label, voice in cases.items():
