@@ -154,19 +154,3 @@ Material in a source's definition that is not a definition has been moved to the
 * statements about the word's stem or origin, in dictionaries that otherwise name no roots.
 
 Sense numbers have been removed from definitions; each numbered sense is its own `<TRANSL>`. A remark in parentheses inside a definition stays in the definition.
-
-***
-
-## Varieties
-
-Each dictionary file holds one variety, named in the file's `dialect` attribute. Where one source covers several varieties, its entries are divided among files according to the source's own labels, and an entry marked for two varieties appears in both. The corpus pages explain each source's labels and how they map to [FormosanBank's dialect names](formosan-dialects.md).
-
-***
-
-## Limits to keep in mind
-
-* **The sources have errors, and so do their transcriptions.** Most of these dictionaries reach us as text typed by volunteers from a printed book, or as a website's database. For Cuerq & Pourrias, every root printed before a dash was checked against the scanned pages; the rest of each line was not.
-* **Decisions were made from the definitions.** Linking roots, combining entries, and telling affixes from bound roots were done by comparing what the sources say, mostly without review by speakers of the languages.
-* **When in doubt, entries were kept apart.** This keeps the data close to the sources, at the cost of some duplication.
-
-Each corpus page has a "Notes and caveats" section with the specifics for that dictionary, including counts.
