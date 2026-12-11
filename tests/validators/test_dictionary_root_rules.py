@@ -190,7 +190,7 @@ def test_V167_capitals_setting_lets_capitals_decide_when_both_spellings_are_entr
         central=(_entry("c1", "Cawi'", "Cawi'", "c1") + _entry("c2", "cawi'", "cawi'", "c2")
                  + _entry("c3", "mi-cawi'", "cawi'", "c1") + _entry("c4", "pa-cawi'", "cawi'", "c2")))
     assert len(found["V167"]) == 1, found["V167"]
-    assert "capitals decide" in found["V167"][0] and "'c3'" in found["V167"][0]
+    assert "exact spelling decides" in found["V167"][0] and "'c3'" in found["V167"][0]
 
 
 def test_V167_capitals_setting_looks_for_the_other_spelling_in_the_same_language_only(tmp_path):
@@ -224,6 +224,69 @@ def test_V167_capitals_setting_needs_a_reason(tmp_path):
     found = _corpus_findings(tmp_path, central=_entry("c1", "Brah", "Brah", "c1") + _entry("c2", "m-brah", "brah", "c1"))
     assert any("needs a reason" in m for m in found["V167"])
     assert any("not the root 'brah'" in m for m in found["V167"])
+
+
+def _settings(tmp_path: Path, *names: str) -> None:
+    code = tmp_path / "Corpus" / "CodeAndDocs"
+    code.mkdir(parents=True, exist_ok=True)
+    (code / "qc_settings.json").write_text(
+        "{" + ", ".join('"%s": {"reason": "how the source names its roots"}' % name for name in names) + "}",
+        encoding="utf-8")
+
+
+GLOTTAL = "V167_root_match_ignores_glottal_marks"
+CAPITALS = "V167_root_match_ignores_capitals"
+
+
+def test_V167_keeps_glottal_marks_without_the_setting(tmp_path):
+    found = _corpus_findings(tmp_path, central=_entry("c1", "'alofo^", "'alofo^", "c1") + _entry("c2", "ci-'alofo-ay", "'alofo", "c1"))
+    assert any("not the root" in m for m in found["V167"])
+
+
+def test_V167_glottal_setting_accepts_a_root_that_differs_only_in_glottal_marks(tmp_path):
+    """Root 'alofo for the entry 'alofo^; root tai for the entry ta'i; root 'akong for the entry akong."""
+    _settings(tmp_path, GLOTTAL)
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "'alofo^", "'alofo^", "c1") + _entry("c2", "ci-'alofo-ay", "'alofo", "c1")
+                 + _entry("c3", "ta'i", "ta'i", "c3") + _entry("c4", "mu-tai", "tai", "c3")
+                 + _entry("c5", "akong", "akong", "c5") + _entry("c6", "ma-'akong", "'akong", "c5")))
+    assert "V167" not in found, found.get("V167")
+
+
+def test_V167_glottal_setting_still_refuses_another_form_and_keeps_capitals(tmp_path):
+    _settings(tmp_path, GLOTTAL)
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "ta'i", "ta'i", "c1") + _entry("c2", "mu-kan", "kan", "c1")
+                 + _entry("c3", "Brah", "Brah", "c3") + _entry("c4", "m-brah", "brah", "c3")))
+    assert len(found["V167"]) == 2, found["V167"]
+
+
+def test_V167_glottal_setting_lets_the_exact_spelling_decide_when_both_are_entries(tmp_path):
+    """amo and 'amo are both entries: the root amo is the entry amo."""
+    _settings(tmp_path, GLOTTAL)
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "'amo", "'amo", "c1") + _entry("c2", "amo", "amo", "c2")
+                 + _entry("c3", "amo-su", "amo", "c1") + _entry("c4", "amo-si", "amo", "c2")))
+    assert len(found["V167"]) == 1, found["V167"]
+    assert "exact spelling decides" in found["V167"][0] and "'c3'" in found["V167"][0]
+
+
+def test_V167_both_settings_together(tmp_path):
+    _settings(tmp_path, CAPITALS, GLOTTAL)
+    found = _corpus_findings(tmp_path, central=_entry("c1", "Ta'i", "Ta'i", "c1") + _entry("c2", "mu-tai", "tai", "c1"))
+    assert "V167" not in found, found.get("V167")
+
+
+def test_V167_glottal_setting_needs_a_reason(tmp_path):
+    code = tmp_path / "Corpus" / "CodeAndDocs"
+    code.mkdir(parents=True)
+    (code / "qc_settings.json").write_text('{"%s": {}}' % GLOTTAL, encoding="utf-8")
+    found = _corpus_findings(tmp_path, central=_entry("c1", "ta'i", "ta'i", "c1") + _entry("c2", "mu-tai", "tai", "c1"))
+    assert any("needs a reason" in m for m in found["V167"])
+    assert any("not the root 'tai'" in m for m in found["V167"])
 
 
 def test_V168_reports_one_edit_and_more_than_one_edit(tmp_path):

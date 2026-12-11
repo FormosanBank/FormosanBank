@@ -669,7 +669,14 @@ the same steps as the entry's standard FORM. The rules, all for
   a root that differs from its entry only in capitals then passes, except
   that a capital the language's orthography lists as a letter of its own
   (Kavalan `R`, Saisiyat `S`) is never ignored, and that capitals decide
-  when both spellings are entries of the same language.
+  when both spellings are entries of the same language. A corpus whose
+  source names a root with or without a glottal mark its entry has can set
+  `V167_root_match_ignores_glottal_marks`, with a reason, in the same file
+  (first case: the ILRDF dictionaries): a root that differs from its entry
+  only in `'` or `^` then passes, except that the exact spelling decides
+  when both spellings are entries of the same language. Which entry such a
+  root is linked to is decided in the corpus's build, by meaning; the check
+  does not judge it.
 - V168 (SOFT): the root is not inside the form. Compared after removing
   hyphens, stress accents and infixes in angle brackets; the message says
   whether the root is within one letter (inserted, deleted or replaced) of a
