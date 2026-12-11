@@ -13,6 +13,7 @@
 ## The Bank Architecture
 
 * [FormosanBank XML Format](the-bank-architecture/formosanbank-xml-format.md)
+* [Dictionaries](the-bank-architecture/dictionaries.md)
 * [FormosanBank Policies](the-bank-architecture/policies.md)
 * [Formosan Dialects](the-bank-architecture/formosan-dialects.md)
 * [Known Issues](the-bank-architecture/known-issues.md)
