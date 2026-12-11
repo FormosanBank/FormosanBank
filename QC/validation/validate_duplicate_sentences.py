@@ -123,7 +123,7 @@ def normalize_gloss_for_comparison(text: str) -> tuple[str, ...]:
 
 
 def is_bare_root_record(s, text_root) -> bool:
-    """True for a dictionary root that has no definition of its own (POL-065).
+    """True for a dictionary entry that has no definition and is filed under no other root (POL-065).
 
     In a ``dictionary="yes"`` file, an S with no TRANSL whose ``root_id`` is
     its own id is the record of a root: a bound root the source prints with no
@@ -132,10 +132,19 @@ def is_bare_root_record(s, text_root) -> bool:
     ``utu`` 2), not one sentence twice, so they are never duplicates of each
     other (maintainer, 2026-12-10: "Change the shared duplicate check (I
     approve the change)").
+
+    An entry is its own root only when other entries name it as their root, so
+    a definition-less entry that is the root of nothing has no root attributes
+    at all. It is treated the same way: it is an entry of its own, not a
+    repeat of another definition-less entry spelt alike. A definition-less
+    entry filed under another root is not covered.
     """
-    return (text_root is not None and text_root.get("dictionary") == "yes"
-            and s.find("TRANSL") is None
-            and bool(s.get("id")) and s.get("root_id") == s.get("id"))
+    if not (text_root is not None and text_root.get("dictionary") == "yes"
+            and s.find("TRANSL") is None and bool(s.get("id"))):
+        return False
+    if s.get("root_id") == s.get("id"):
+        return True
+    return not any(s.get(a) for a in ("original_root", "standard_root", "root_id"))
 
 
 def root_record_meaning(s) -> tuple:
@@ -321,8 +330,8 @@ def find_duplicates(root_path: str, kind_of: str = "standard",
         if len(entries) < 2:
             continue
         if all(m and m[0][1][:1] == ("<root record>",) for _o, m in entries):
-            # Dictionary roots with no definition: each is its own root, so
-            # the same spelling twice is two roots (see is_bare_root_record).
+            # Dictionary entries with no definition and no other root: the
+            # same spelling twice is two entries (see is_bare_root_record).
             continue
         occs = [o for o, _m in entries]
         same_meaning = len({m for _o, m in entries}) == 1
