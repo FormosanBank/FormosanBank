@@ -1,7 +1,7 @@
 # Cuerq & Pourrias (2002) Amis–Chinese Dictionary
 
 The Amis–Chinese dictionary of Gérard Cuerq and Louis Pourrias (2002), with French translations for its first four
-pages from the Poinsot/Pourrias Amis–French dictionary: 27,564 entries and examples in Amis and Sakizaya, each with its
+pages from the Poinsot/Pourrias Amis–French dictionary: 27,548 entries and examples in Amis and Sakizaya, each with its
 Chinese translation, printed page and line. The corpus folder is `Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/`.
 
 **Status:** built, cleaned, standardized, tested and validated (2026-10-18). Open items deliberately left for later are
@@ -39,7 +39,7 @@ dictionary of Maurice Poinsot and Louis Pourrias. The book labels many entries a
 to: 南方話 {S}, 北方話 {N}, 鳳林話 {F}, 富田語 {T} and Zakiraya 話 {Z}.
 
 This corpus contains the dictionary's head words and the derived forms and equivalents listed under them, each with its
-Chinese definition, plus the Amis example sentences printed in the entries with their Chinese translations: 23,357
+Chinese definition, plus the Amis example sentences printed in the entries with their Chinese translations: 23,341
 head-word entries (2,521 of them records for a root the book names but does not define) and 4,207 examples in all. The text comes from the g0v community's crowd transcription, typed twice
 (2017 and 2020) line by line against the page scans, and every entry records the printed page and line it came from. The
 French translations of the first four pages, hand-checked upstream, are included alongside the Chinese.
@@ -66,10 +66,10 @@ There is no audio: the source is a printed dictionary, and no XML file has an `A
 #### What the XML contains
 
 Every `S` has a `kindOf="original"` `FORM` (the book's spelling), a `kindOf="standard"` `FORM` (Ortho113) and a standard
-`PHON`. All but 2,658 of the 27,564 `S` also have one or more Chinese `TRANSL` (the first is the main reading, the rest
-`ver="alt"`). Of the 2,658 without Chinese, 2,521 are records for a root that has no entry of its own. The other 137
-are 116 with no translation at all (95 examples the book prints without a
-translation and 21 head words with no Chinese gloss), 11 with only a French translation (10 from the 9 French entries
+`PHON`. All but 2,647 of the 27,548 `S` also have one or more Chinese `TRANSL` (the first is the main reading, the rest
+`ver="alt"`). Of the 2,647 without Chinese, 2,521 are records for a root that has no entry of its own. The other 126
+are 105 with no translation at all (88 examples the book prints without a
+translation and 17 head words with no Chinese gloss), 11 with only a French translation (10 from the 9 French entries
 of pages 1–4 kept separate, `french_decisions.tsv` decision `separate`, one of them filed under both N and Z; and the
 example on source line 91, which the Amis–Chinese volume prints without a translation), 8 with only a Latin and 2 with
 only a German translation. Some also have
@@ -194,7 +194,7 @@ no validator. `refresh_source.sh` needs GitHub access; it is never called by `ge
    and the decision tables in `CodeAndDocs/data/`. Flag: `--xml-out-dir <staging>/XML`. In order, it reads the
    non-empty lines of `source/pourrias-poinsot.txt`; applies `data/text_corrections.tsv` (54 rows; it stops if a
    correction's old text no longer occurs exactly once on its line); joins the lines marked `joined` in
-   `data/line_wraps.tsv` (43) onto the line before; finds each source line's printed page and line in
+   `data/line_wraps.tsv` (51) onto the line before; finds each source line's printed page and line in
    `source/toufu.sq3` (rows marked 這是空白, "this is blank", are skipped; a line that cannot be matched gets the note
    "uncertain; need to check"); splits off the entries marked `split` in `data/line_splits.tsv` (157; it stops if a
    split point is no longer found); adds the 12 lines of `data/restored_lines.tsv`; closes dangling parentheses; drops
@@ -350,7 +350,7 @@ is lost (every source line, Amis word and Chinese run appears somewhere), the ru
 It reads the tree as it is before the dictionary-format step, which it builds into a temporary folder.
 `CodeAndDocs/tests/test_dictionary_format.py` checks that step, on small made-up records and on `XML/`.
 `CodeAndDocs/tests/test_source_accounting.py` checks that every one of the source's 17,930 lines is in `XML/` (17,207),
-rejected with a reason (53: 10 ruled exclusions in `exclusions.tsv`, 43 printed continuations joined to the line
+rejected with a reason (61: 10 ruled exclusions in `exclusions.tsv`, 51 printed continuations joined to the line
 above in `line_wraps.tsv`), or a line whose every record the dictionary-format step removed or combined into another
 line's entry (670, named in that step's report). Current result: **81 of 83 pass**. The 2 failing tests
 (`test_mixed_marker_pieces_are_accounted_for`, `test_every_item_in_a_dialect_file_was_marked_with_that_dialect`) are the
