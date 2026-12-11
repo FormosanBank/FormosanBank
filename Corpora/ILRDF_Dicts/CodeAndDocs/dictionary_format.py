@@ -19,7 +19,10 @@ shared tools. For each `XML/<Language>/<Language>_dictionary.xml` it
   5. writes each entry's root from the source's `derivativeRoot`
      (`original_root`, `root_id`), adding a record with no translation for a
      root that has no entry;
-  6. tags an entry written with a hyphen at an edge, or wholly in angle
+  6. applies the record decisions in `dictionary_format/record_edits.tsv`
+     (translations removed, corrected or moved to the FORM's note, headwords
+     freed of an editor's comment, records that leave the sentence file);
+  7. tags an entry written with a hyphen at an edge, or wholly in angle
      brackets, `bound="yes"`, and marks the file `dictionary="yes"`.
 
 Every table row names the id and the text it expects; a row that no longer
@@ -41,6 +44,7 @@ import xml.etree.ElementTree as ET
 from ilrdf_source import LANGUAGES, normalize_source_form, normalize_source_text, verify_and_load_snapshot
 
 BASE = Path(__file__).resolve().parent
+XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 TABLES = BASE / "dictionary_format"
 SOURCE_DATA = BASE / "source_data"
 
@@ -49,6 +53,7 @@ SOURCE_DATA = BASE / "source_data"
 PHONEMIC_CAPITALS = {"Kavalan": "R", "Saisiyat": "S"}
 YAMI_BRACKET = re.compile(r"^source: (\S+) \(([^()]+)\)$")
 SPLIT_SUFFIX = re.compile(r"-opt\d*$")
+FOCUS_SUFFIX = re.compile(r"-f\d+$")
 
 
 def fold_quote(text: str) -> str:
@@ -132,6 +137,7 @@ class Language:
                     by_name[normalize_source_form(word.get("name"))].append(word)
         self.by_name = by_name
         self.removed_affixes: set[str] = set()
+        self.sentences_changed = False
         self.annotate()
 
     # -- helpers -----------------------------------------------------------
@@ -162,13 +168,18 @@ class Language:
                     re.search(r"\d\s*(?:,|$)", fold_quote(w.get("derivativeRoot") or "")) for w in words):
                 self.counts["root: a final number removed from the source's root"] += 1
             for word in words:
-                if not SPLIT_SUFFIX.search(s.get("id")):
-                    for root in source_roots(word.get("derivativeRoot") or ""):
-                        if root not in roots:
-                            roots.append(root)
+                for root in source_roots(word.get("derivativeRoot") or ""):
+                    if root not in roots:
+                        roots.append(root)
                 for item in word.get("explanationItems") or []:
                     if isinstance(item, dict):
                         labels.setdefault(normalize_source_text(item.get("chineseExplanation")), focus_label(item))
+            if SPLIT_SUFFIX.search(s.get("id")):
+                # One word split off a headword that held two: the source's root belongs to the
+                # whole headword, so it is this word's root only when it is part of the word.
+                own = fold_quote(base_form(s).text or "")
+                roots = [r for r in roots if strip_markup(r) and strip_markup(r) in own]
+                s.set("_split", "yes")
             s.set("_roots", json.dumps(roots, ensure_ascii=False))
             frequency = words[0].get("frequency") if words else 0
             s.set("_freq", str(frequency if isinstance(frequency, (int, float)) else 0))
@@ -239,6 +250,16 @@ class Language:
             self.removed_affixes.add(match_key(row["form"], self.language))
             self.note("affix removed", s, row["basis"])
             self.root.remove(s)
+        # An affix that other entries name as their root keeps its entry, as a bound form.
+        for row in table("affixes_kept_as_roots.tsv"):
+            if row["language"] != self.language:
+                continue
+            s = index.get(row["id"])
+            if s is None or fold_quote(base_form(s).text or "") != fold_quote(row["form"]):
+                raise SystemExit(f"affixes_kept_as_roots.tsv: {row['id']} is not {row['form']!r} in the build")
+            s.set("bound", "yes")
+            s.set("_own_root", "yes")
+            self.note("affix kept as a bound form (entries name it as their root)", s, row["named_as_root"])
 
     # -- 3. merges ---------------------------------------------------------
     def merges(self) -> None:
@@ -374,6 +395,8 @@ class Language:
         for s in entries:
             own = forms_of(s)
             roots = overrides.get(own[0]) or json.loads(s.get("_roots"))
+            if s.get("_own_root"):
+                roots = []
             if own[0] in overrides:
                 self.counts["root: taken from root_overrides.tsv"] += 1
             targets: list[tuple[str, ET.Element]] = []
@@ -397,6 +420,11 @@ class Language:
                         self.counts[f"root: matched an entry ({kind})"] += 1
                         if kind != "exact":
                             self.note(f"root matched {kind}", s, f"{root} -> {forms_of(candidates[0])[0]}")
+                    elif len({FOCUS_SUFFIX.sub("", e.get("id")) for e in candidates}) == 1:
+                        # One source entry, split into a record per focus label: the root is all of them.
+                        targets.extend((forms_of(e)[0] if kind != "exact" else root, e) for e in candidates)
+                        self.note("root: an entry split by focus label; all its records named", s,
+                                  f"{root}: {len(candidates)} records")
                     else:
                         unresolved = f"{root}: {len(candidates)} entries ({kind})"
                     break
@@ -418,6 +446,9 @@ class Language:
             if unresolved:
                 self.note("root: spelled like several entries, no root written", s, unresolved)
                 continue
+            if not targets and s.get("_split"):
+                self.note("root: split-off word, the headword's root is not part of it; no root written", s, " ".join(roots))
+                continue
             if not targets:
                 targets = [(own[0], s)]
                 self.counts["root: none in the source (own root)"] += 1
@@ -430,6 +461,113 @@ class Language:
             record.set("original_root", text)
             record.set("root_id", record.get("id"))
 
+    # -- 6. record decisions ------------------------------------------------
+    @staticmethod
+    def first_is_main(s: ET.Element) -> None:
+        seen = set()
+        for transl in s.findall("TRANSL"):
+            lang = transl.get(XML_LANG)
+            if lang not in seen:
+                transl.attrib.pop("ver", None)
+                seen.add(lang)
+
+    @staticmethod
+    def add_note(form: ET.Element, text: str) -> None:
+        if text and text not in (form.get("notes") or "").split(" | "):
+            form.set("notes", " | ".join(x for x in (form.get("notes"), text) if x))
+
+    def record_edits(self) -> None:
+        rows = [r for r in table("record_edits.tsv") if r["language"] == self.language]
+        self.sentence_path = self.path.with_name(f"{self.language}.xml")
+        self.sentences_changed = False
+        if not rows:
+            return
+        index = self.by_id()
+        self.sentences = ET.parse(self.sentence_path)
+        sentence_root = self.sentences.getroot()
+        sentence_index = {s.get("id"): s for s in sentence_root.findall("S")}
+        for row in rows:
+            pool, parent = (index, self.root) if row["file"] == "dictionary" else (sentence_index, sentence_root)
+            s = pool.get(row["id"])
+            if s is None or fold_quote(base_form(s).text or "") != fold_quote(row["form"]):
+                raise SystemExit(f"record_edits.tsv: {row['id']} is not {row['form']!r} in the build")
+            form, action, expect, value = base_form(s), row["action"], row["expect"], row["value"]
+            texts = [t.text or "" for t in s.findall("TRANSL")]
+            if expect and action != "remove_alternate" and expect not in texts:
+                raise SystemExit(f"record_edits.tsv: {row['id']} ({row['form']}) has no translation {expect!r}")
+            transl = next((t for t in s.findall("TRANSL") if (t.text or "") == expect), None)
+            if action == "remove_record":
+                parent.remove(s)
+                del pool[row["id"]]
+                self.sentences_changed |= row["file"] == "sentences"
+            elif action == "sentence_to_entry":
+                sentence_root.remove(s)
+                del sentence_index[row["id"]]
+                self.sentences_changed = True
+                s.set("original_root", fold_quote(form.text or ""))
+                s.set("root_id", s.get("id"))
+                self.root.append(s)
+                index[s.get("id")] = s
+            elif action == "remove_translation":
+                s.remove(transl)
+                self.first_is_main(s)
+            elif action == "replace_translation":
+                lang, text = value.split("|", 1)
+                transl.set(XML_LANG, lang)
+                transl.text = text
+            elif action == "strip_from_translation":
+                new = (transl.text or "").replace(value, "").strip()
+                if not new:
+                    raise SystemExit(f"record_edits.tsv: {row['id']}: nothing left of {expect!r}")
+                if new in texts:
+                    s.remove(transl)
+                    self.first_is_main(s)
+                else:
+                    transl.text = new
+            elif action == "reference_to_note":
+                new = re.sub(r"\s+", " ", (transl.text or "").replace(value, "")).strip(" ；;，,")
+                self.add_note(form, value.strip("（）()"))
+                if new and new not in [x for x in texts if x != expect]:
+                    transl.text = new
+                else:
+                    s.remove(transl)
+                    self.first_is_main(s)
+            elif action == "translation_to_note":
+                self.add_note(form, expect)
+                s.remove(transl)
+                self.first_is_main(s)
+            elif action == "remove_alternate":
+                gone = [f for f in s.findall("FORM") if f.get("ver") == "alt" and fold_quote(f.text or "") == fold_quote(expect)]
+                if not gone:
+                    raise SystemExit(f"record_edits.tsv: {row['id']} has no alternate {expect!r}")
+                for f in gone:
+                    s.remove(f)
+            elif action == "add_form_note":
+                self.add_note(form, value)
+            elif action == "set_form":
+                new, note = value.split("|", 1)
+                twin = next((e for e in self.root.findall("S") if e is not s and fold_quote(base_form(e).text or "") == new
+                             and expect in [t.text or "" for t in e.findall("TRANSL")]), None)
+                if twin is not None:
+                    # The headword without its comment is an entry already, with this translation: one record.
+                    self.add_note(base_form(twin), note)
+                    self.root.remove(s)
+                    del index[row["id"]]
+                    self.note("record decision: set_form (the entry already exists; this repeat removed)", twin, row["form"])
+                    continue
+                old = fold_quote(form.text or "")
+                form.text = new
+                self.add_note(form, note)
+                if s.get("original_root") == old and s.get("root_id") == s.get("id"):
+                    s.set("original_root", new)
+            else:
+                raise SystemExit(f"record_edits.tsv: unknown action {action!r}")
+            self.note(f"record decision: {action}", None, f"{row['form']} | {expect} | {value}", row["id"])
+        for s in self.root.findall("S"):
+            ids = (s.get("root_id") or "").split(",")
+            if s.get("root_id") and any(i not in index for i in ids):
+                raise SystemExit(f"record_edits.tsv removed a record that {s.get('id')} names as its root: {s.get('root_id')}")
+
     # -- run ---------------------------------------------------------------
     def run(self) -> None:
         self.yami()
@@ -437,12 +575,14 @@ class Language:
         self.merges()
         self.voice()
         self.roots()
+        self.record_edits()
         # A form the source writes with a hyphen at an edge, or wholly in angle
         # brackets, is a bound form that kept its entry (the affixes are gone).
         for s in self.root.findall("S"):
             text = (base_form(s).text or "").strip()
             if text.startswith("-") or text.endswith("-") or (text.startswith("<") and text.endswith(">")):
                 s.set("bound", "yes")
+            if s.get("bound") == "yes":
                 self.counts["bound form: tagged bound=\"yes\""] += 1
         self.root.set("dictionary", "yes")
         for element in self.root.iter():
@@ -450,6 +590,9 @@ class Language:
                 del element.attrib[key]
         ET.indent(self.root, space="    ")
         self.tree.write(str(self.path), encoding="UTF-8", xml_declaration=True)
+        if self.sentences_changed:
+            ET.indent(self.sentences.getroot(), space="    ")
+            self.sentences.write(str(self.sentence_path), encoding="UTF-8", xml_declaration=True)
 
 
 def main() -> int:

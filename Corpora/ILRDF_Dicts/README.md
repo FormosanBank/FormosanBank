@@ -67,31 +67,31 @@ published from its 2024 scrape.
 | | Sentences | Dictionaries |
 |---|---:|---:|
 | Files | 16 | 16 |
-| `S` records | 184,119 | 139,579 |
-| Translations (`TRANSL`) | 187,314 | 164,849 |
-| `AUDIO` in an `S` (at most one per `S`) | 130,763 | — |
+| `S` records | 184,106 | 139,973 |
+| Translations (`TRANSL`) | 187,301 | 163,829 |
+| `AUDIO` in an `S` (at most one per `S`) | 130,755 | — |
 | untranscribed `AUDIO` (direct child of `TEXT`) | 1,438 | — |
-| Variant readings (`FORM kindOf="original" ver="alt"`) | 2,024 | 134 |
+| Variant readings (`FORM kindOf="original" ver="alt"`) | 2,024 | 494 |
 
 | Language | `S` (sentences) | under a main id | new (GUID id) | of which 2024-only | `AUDIO` in an `S` | untranscribed `AUDIO` | headword entries |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Amis | 9,037 | 5,615 | 3,422 | 4 | 6,560 | 32 | 8,444 |
-| Atayal | 9,191 | 6,410 | 2,781 | 89 | 6,885 | 172 | 6,496 |
-| Bunun | 12,368 | 9,022 | 3,346 | 6 | 10,444 | 59 | 7,564 |
-| Kanakanavu | 8,837 | 5,647 | 3,190 | 537 | 6,609 | 160 | 4,415 |
-| Kavalan | 10,647 | 8,384 | 2,263 | 138 | 9,287 | 62 | 7,291 |
-| Paiwan | 7,837 | 5,424 | 2,413 | 3 | 5,812 | 81 | 6,625 |
-| Puyuma | 9,631 | 7,279 | 2,352 | 36 | 8,208 | 134 | 8,636 |
-| Rukai | 15,236 | 10,474 | 4,762 | 2 | 12,958 | 13 | 12,997 |
-| Saaroa | 7,161 | 4,156 | 3,005 | 209 | 4,837 | 130 | 6,092 |
-| Saisiyat | 9,339 | 6,211 | 3,128 | 38 | 7,600 | 93 | 6,268 |
-| Sakizaya | 8,495 | 5,565 | 2,930 | 1 | 6,766 | 118 | 7,078 |
-| Seediq | 7,660 | 5,495 | 2,165 | 29 | 6,115 | 43 | 5,977 |
-| Thao | 9,860 | 6,660 | 3,200 | 22 | 7,658 | 127 | 5,165 |
-| Truku | 29,718 | 4,762 | 24,956 | 6 | 5,810 | 24 | 32,892 |
-| Tsou | 7,186 | 2,956 | 4,230 | 116 | 4,885 | 149 | 5,768 |
-| Yami | 21,916 | 19,158 | 2,758 | 15 | 20,329 | 41 | 7,871 |
-| **Total** | **184,119** | **113,218** | **70,901** | **1,251** | **130,763** | **1,438** | **139,579** |
+| Amis | 9,037 | 5,615 | 3,422 | 4 | 6,560 | 32 | 8,434 |
+| Atayal | 9,191 | 6,410 | 2,781 | 89 | 6,885 | 172 | 6,519 |
+| Bunun | 12,367 | 9,022 | 3,345 | 6 | 10,444 | 59 | 7,512 |
+| Kanakanavu | 8,837 | 5,647 | 3,190 | 537 | 6,609 | 160 | 4,693 |
+| Kavalan | 10,647 | 8,384 | 2,263 | 138 | 9,287 | 62 | 7,297 |
+| Paiwan | 7,837 | 5,424 | 2,413 | 3 | 5,812 | 81 | 6,619 |
+| Puyuma | 9,631 | 7,279 | 2,352 | 36 | 8,208 | 134 | 8,659 |
+| Rukai | 15,236 | 10,474 | 4,762 | 2 | 12,958 | 13 | 13,011 |
+| Saaroa | 7,161 | 4,156 | 3,005 | 209 | 4,837 | 130 | 6,192 |
+| Saisiyat | 9,339 | 6,211 | 3,128 | 38 | 7,600 | 93 | 6,283 |
+| Sakizaya | 8,495 | 5,565 | 2,930 | 1 | 6,766 | 118 | 7,099 |
+| Seediq | 7,659 | 5,495 | 2,164 | 29 | 6,115 | 43 | 6,010 |
+| Thao | 9,854 | 6,656 | 3,198 | 22 | 7,653 | 127 | 5,619 |
+| Truku | 29,718 | 4,762 | 24,956 | 6 | 5,810 | 24 | 32,895 |
+| Tsou | 7,181 | 2,954 | 4,227 | 116 | 4,882 | 149 | 5,772 |
+| Yami | 21,916 | 19,158 | 2,758 | 15 | 20,329 | 41 | 7,359 |
+| **Total** | **184,106** | **113,212** | **70,894** | **1,251** | **130,755** | **1,438** | **139,973** |
 
 "Under a main id" includes the `-opt` records split from a main sentence
 (alternatives, and one `S` per recording); "2024-only" sentences are
@@ -240,14 +240,14 @@ The online dictionary's current [copyright statement](https://e-dictionary.ilrdf
 #### Headword files
 
 * **Roots.** An entry's root is the one ILRDF's data names; no word was segmented to find one. 203 headwords had listed roots that ended in a number. This number did not reliably suggest a distinct root: the words in question generally had meanings plausibly related to the already-listed root. Thus, the numbers were deleted.
-* **Voice.** `voice` on an original FORM is ILRDF's own focus label for that word. The labels are not standardized in this corpus, so the standard FORM carries no `voice`. How often each label is written, by language:
+* **Voice.** `voice` on an original FORM is ILRDF's own focus label for that word, written as the source has it; two labels on one definition are joined by a period. This corpus's build writes the original tier only. How often each label is written, by language:
 
 | Label | Total | By language |
 |---|---|---|
-| 主事 | 7,197 | Atayal 1,824; Bunun 2,050; Kavalan 546; Saaroa 418; Saisiyat 47; Sakizaya 197; Thao 298; Tsou 1,817 |
-| 受事 | 3,521 | Amis 4; Atayal 1,020; Bunun 473; Kavalan 671; Puyuma 1; Saaroa 305; Saisiyat 32; Sakizaya 144; Thao 345; Tsou 526 |
+| 主事 | 7,198 | Atayal 1,824; Bunun 2,050; Kavalan 546; Saaroa 418; Saisiyat 47; Sakizaya 197; Thao 298; Tsou 1,818 |
+| 受事 | 3,522 | Amis 4; Atayal 1,020; Bunun 473; Kavalan 671; Puyuma 1; Saaroa 306; Saisiyat 32; Sakizaya 144; Thao 345; Tsou 526 |
 | 處所 | 1,207 | Atayal 271; Bunun 316; Saisiyat 29; Sakizaya 21; Thao 199; Tsou 371 |
-| 使役 | 723 | Bunun 188; Kavalan 461; Saaroa 15; Sakizaya 59 |
+| 使役 | 724 | Bunun 188; Kavalan 461; Saaroa 16; Sakizaya 59 |
 | 指示 | 320 | Tsou 320 |
 | 工具 | 265 | Atayal 130; Bunun 111; Saisiyat 14; Sakizaya 9; Thao 1 |
 | 受惠 | 189 | Atayal 189 |
@@ -257,7 +257,7 @@ The online dictionary's current [copyright statement](https://e-dictionary.ilrdf
 | 時間 | 8 | Bunun 8 |
 | 原因 | 3 | Bunun 3 |
 
-* **Bound forms.** 1,404 entries are tagged `bound="yes"`: forms the source writes with a hyphen at an edge. 583 of them are roots the source names but gives no entry, so they have no translation.
+* **Bound forms.** 1,465 entries are tagged `bound="yes"`: forms the source writes with a hyphen at an edge. 583 of them are roots the source names but gives no entry, so they have no translation. 61 are affixes that other entries name as their root; an affix that no entry names as its root has no entry.
 
 #### Phonology and the standard tier
 
@@ -534,7 +534,10 @@ name each record by the text those steps leave on the original tier. In order:
    `with ji`; otherwise the word keeps its own entry with that note on its
    FORM.
 2. **Affixes.** The entries in `dictionary_format/affix_removals.tsv` are
-   dropped: affixes get no entry.
+   dropped: affixes get no entry. The affixes in
+   `dictionary_format/affixes_kept_as_roots.tsv` are the exception: other
+   entries name them as their root, so they keep their entry, tagged
+   `bound="yes"`, and are their own root.
 3. **Merged entries.** The entries in `dictionary_format/glottal_merges.tsv`
    (spellings that differ only by `'` or `^`, meanings very close) and
    `dictionary_format/same_spelled_merges.tsv` become one entry: the spelling
@@ -550,8 +553,23 @@ name each record by the text those steps leave on the original tier. In order:
    entry of that spelling: exactly, else ignoring capitals (never Kavalan `R`
    or Saisiyat `S`) and the marks `-` `<>`, else ignoring `'` and `^`. A root
    with no entry gets a record with a FORM and no translation. An entry for
-   which the source names no root is its own root.
-6. **Bound forms.** An entry whose FORM begins or ends with a hyphen, or is
+   which the source names no root is its own root. Where an entry of exactly
+   the root's spelling exists, it is the one named, capitals included. A root
+   that is an entry split by focus label (step 4) names every record of that
+   entry: the spelling once per record in `original_root`, their ids in the
+   same order in `root_id`. A word split off a headword that held two words
+   (`-opt` ids) takes the headword's root only if the root is part of the
+   word; otherwise it has no root attributes.
+6. **Record decisions.** The rows of `dictionary_format/record_edits.tsv`,
+   each naming a record's id, its FORM and the translation it expects: a
+   translation that is not one is removed or corrected; an editor's remark is
+   taken out of a translation or a headword; a reference in brackets after a
+   definition, and a definition that only says which words a root is the
+   root of, move to the FORM's `notes`; a multi-word headword loses its
+   final punctuation; a record of the sentence file that is a word leaves it
+   or becomes an entry (rows with `sentences` in the first column act on
+   `XML/<Language>/<Language>.xml`).
+7. **Bound forms.** An entry whose FORM begins or ends with a hyphen, or is
    wholly in angle brackets, is tagged `bound="yes"`. The file is marked
    `dictionary="yes"`.
 
@@ -589,7 +607,8 @@ prints the commit and the XML digest.
 | `generate_xml.py` | sentences; also the `ledger` and `audit` modes |
 | `generate_dictionary.py` | headword entries |
 | `dictionary_format.py` | headword files: roots, voice, merged entries, affixes, bound forms |
-| `dictionary_format/*.tsv` | the reviewed tables that step reads: affixes removed, entries merged, root corrections |
+| `dictionary_format/*.tsv` | the reviewed tables that step reads: affixes removed or kept as bound roots, entries merged, root corrections, record decisions |
+| `qc_settings.json` | per-corpus validator setting: a root is matched to its entry without regard to capitals, with the reason |
 | `split_alternatives.py` | source-side alternatives and the per-sentence rulings |
 | `build_manual_edits.py` | renders `manual_edits.xml` from the repair table |
 | `match_main_ids.py` | one-off: matched main's sentences to the 2026 source; wrote `main_id_ledger.csv` |

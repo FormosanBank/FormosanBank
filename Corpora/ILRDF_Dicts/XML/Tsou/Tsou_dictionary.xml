@@ -447,7 +447,7 @@
         <PHON kindOf="standard">aepza</PHON>
         <TRANSL xml:lang="zho" notes="動詞">由下而上</TRANSL>
     </S>
-    <S id="Tsou_dd5bee00e-df09-f011-bd64-00155db40116-opt" original_root="apeia" root_id="Tsou_dd5bee00e-df09-f011-bd64-00155db40116-opt" standard_root="apeia">
+    <S id="Tsou_dd5bee00e-df09-f011-bd64-00155db40116-opt">
         <FORM kindOf="original" notes="source: aepza/apeia" voice="受事">apeia</FORM>
         <PHON kindOf="original">apeia</PHON>
         <FORM kindOf="standard">apeia</FORM>
@@ -1878,11 +1878,11 @@
         <PHON kindOf="standard">atuhʦu ɗemoʔeŋho</PHON>
         <TRANSL xml:lang="zho">主播（主講人）</TRANSL>
     </S>
-    <S id="Tsou_dae01d914-df09-f011-bd64-00155db40116" original_root="atuhcu miyafo ci 'oyona tmopsx (建議音譯'uaiciapu)" root_id="Tsou_dae01d914-df09-f011-bd64-00155db40116" standard_root="atuhcu miyafo ci 'oyona tmopsx (建議音譯'uaiciapu)">
-        <FORM kindOf="original">atuhcu miyafo ci 'oyona tmopsx (建議音譯'uaiciapu)</FORM>
-        <PHON kindOf="original">atuhʦu mijafo ʦi ʔojona tmops* ****ʔuaiʦiapu</PHON>
-        <FORM kindOf="standard">atuhcu miyafo ci 'oyona tmopsx (建議音譯'uaiciapu)</FORM>
-        <PHON kindOf="standard">atuhʦu mijafo ʦi ʔojona tmops* ****ʔuaiʦiapu</PHON>
+    <S id="Tsou_dae01d914-df09-f011-bd64-00155db40116" original_root="atuhcu miyafo ci 'oyona tmopsx" root_id="Tsou_dae01d914-df09-f011-bd64-00155db40116" standard_root="atuhcu miyafo ci 'oyona tmopsx">
+        <FORM kindOf="original" notes="建議音譯 'uaiciapu">atuhcu miyafo ci 'oyona tmopsx</FORM>
+        <PHON kindOf="original">atuhʦu mijafo ʦi ʔojona tmops*</PHON>
+        <FORM kindOf="standard">atuhcu miyafo ci 'oyona tmopsx</FORM>
+        <PHON kindOf="standard">atuhʦu mijafo ʦi ʔojona tmops*</PHON>
         <TRANSL xml:lang="zho">外交部</TRANSL>
     </S>
     <S id="Tsou_d7902d914-df09-f011-bd64-00155db40116" original_root="atuhcu 'oyona tmopsʉ no khe'eanga" root_id="Tsou_d7902d914-df09-f011-bd64-00155db40116" standard_root="atuhcu 'oyona tmopsʉ no khe'eanga">
@@ -1906,11 +1906,11 @@
         <PHON kindOf="standard">atuhuʦ ʔojona tmopsɨ ta ʦou</PHON>
         <TRANSL xml:lang="zho">原民會（全稱：原住民族委員會）</TRANSL>
     </S>
-    <S id="Tsou_daf01d914-df09-f011-bd64-00155db40116" original_root="atuhucu mi'ayumonʉ ci 'oyona tmopsʉ (建議音譯neicʉngpu" root_id="Tsou_daf01d914-df09-f011-bd64-00155db40116" standard_root="atuhucu mi'ayumonʉ ci 'oyona tmopsʉ (建議音譯neicʉngpu">
-        <FORM kindOf="original">atuhucu mi'ayumonʉ ci 'oyona tmopsʉ (建議音譯neicʉngpu</FORM>
-        <PHON kindOf="original">atuhuʦu miʔajumonɨ ʦi ʔojona tmopsɨ ****neiʦɨŋpu</PHON>
-        <FORM kindOf="standard">atuhucu mi'ayumonʉ ci 'oyona tmopsʉ (建議音譯neicʉngpu</FORM>
-        <PHON kindOf="standard">atuhuʦu miʔajumonɨ ʦi ʔojona tmopsɨ ****neiʦɨŋpu</PHON>
+    <S id="Tsou_daf01d914-df09-f011-bd64-00155db40116" original_root="atuhucu mi'ayumonʉ ci 'oyona tmopsʉ" root_id="Tsou_daf01d914-df09-f011-bd64-00155db40116" standard_root="atuhucu mi'ayumonʉ ci 'oyona tmopsʉ">
+        <FORM kindOf="original" notes="建議音譯 neicʉngpu">atuhucu mi'ayumonʉ ci 'oyona tmopsʉ</FORM>
+        <PHON kindOf="original">atuhuʦu miʔajumonɨ ʦi ʔojona tmopsɨ</PHON>
+        <FORM kindOf="standard">atuhucu mi'ayumonʉ ci 'oyona tmopsʉ</FORM>
+        <PHON kindOf="standard">atuhuʦu miʔajumonɨ ʦi ʔojona tmopsɨ</PHON>
         <TRANSL xml:lang="zho">內政部</TRANSL>
     </S>
     <S id="Tsou_d91bfe00e-df09-f011-bd64-00155db40116" original_root="atva'esi" root_id="Tsou_dc8b4e00e-df09-f011-bd64-00155db40116" standard_root="atva'esi">
@@ -3382,14 +3382,14 @@
         <PHON kindOf="original">ɓɨnɨvhɨ no masɨeʦɨ</PHON>
         <FORM kindOf="standard">bʉnʉvhʉ no masʉecʉ</FORM>
         <PHON kindOf="standard">ɓɨnɨvhɨ no masɨeʦɨ</PHON>
-        <TRANSL xml:lang="zho">梅子 （t'ocngoyx鄒語專用梅子）</TRANSL>
+        <TRANSL xml:lang="zho">梅子</TRANSL>
     </S>
-    <S id="Tsou_d35b5e00e-df09-f011-bd64-00155db40116-opt" original_root="t'ocngoyx" root_id="Tsou_d35b5e00e-df09-f011-bd64-00155db40116-opt" standard_root="t'ocngoyx">
+    <S id="Tsou_d35b5e00e-df09-f011-bd64-00155db40116-opt">
         <FORM kindOf="original" notes="source: bʉnʉvhʉ no masʉecʉ (tʼocngoyx)">t'ocngoyx</FORM>
         <PHON kindOf="original">tʔoʦŋoj*</PHON>
         <FORM kindOf="standard">t'ocngoyx</FORM>
         <PHON kindOf="standard">tʔoʦŋoj*</PHON>
-        <TRANSL xml:lang="zho">梅子 （t'ocngoyx鄒語專用梅子）</TRANSL>
+        <TRANSL xml:lang="zho">鄒語專用梅子</TRANSL>
     </S>
     <S id="Tsou_d36b5e00e-df09-f011-bd64-00155db40116" original_root="bʉnʉvhʉ no yam'um'a" root_id="Tsou_d36b5e00e-df09-f011-bd64-00155db40116" standard_root="bʉnʉvhʉ no yam'um'a">
         <FORM kindOf="original">bʉnʉvhʉ no yam'um'a</FORM>
@@ -3752,11 +3752,11 @@
         <PHON kindOf="standard">ʦhaeʔu</PHON>
         <TRANSL xml:lang="zho">我的菜</TRANSL>
     </S>
-    <S id="Tsou_db001d914-df09-f011-bd64-00155db40116" original_root="chaicxngpu (音譯)" root_id="Tsou_db001d914-df09-f011-bd64-00155db40116" standard_root="chaicxngpu (音譯)">
-        <FORM kindOf="original">chaicxngpu (音譯)</FORM>
-        <PHON kindOf="original">ʦhaiʦ*ŋpu **</PHON>
-        <FORM kindOf="standard">chaicxngpu (音譯)</FORM>
-        <PHON kindOf="standard">ʦhaiʦ*ŋpu **</PHON>
+    <S id="Tsou_db001d914-df09-f011-bd64-00155db40116" original_root="chaicxngpu" root_id="Tsou_db001d914-df09-f011-bd64-00155db40116" standard_root="chaicxngpu">
+        <FORM kindOf="original" notes="音譯">chaicxngpu</FORM>
+        <PHON kindOf="original">ʦhaiʦ*ŋpu</PHON>
+        <FORM kindOf="standard">chaicxngpu</FORM>
+        <PHON kindOf="standard">ʦhaiʦ*ŋpu</PHON>
         <TRANSL xml:lang="zho">財政部</TRANSL>
     </S>
     <S id="Tsou_d52b5e00e-df09-f011-bd64-00155db40116" original_root="chana" root_id="Tsou_d52b5e00e-df09-f011-bd64-00155db40116" standard_root="chana">
@@ -3855,11 +3855,11 @@
         <PHON kindOf="standard">ʦiŋsiŋ</PHON>
         <TRANSL xml:lang="zho">金星</TRANSL>
     </S>
-    <S id="Tsou_db101d914-df09-f011-bd64-00155db40116" original_root="cingcipu (音譯)" root_id="Tsou_db101d914-df09-f011-bd64-00155db40116" standard_root="cingcipu (音譯)">
-        <FORM kindOf="original">cingcipu (音譯)</FORM>
-        <PHON kindOf="original">ʦiŋʦipu **</PHON>
-        <FORM kindOf="standard">cingcipu (音譯)</FORM>
-        <PHON kindOf="standard">ʦiŋʦipu **</PHON>
+    <S id="Tsou_db101d914-df09-f011-bd64-00155db40116" original_root="cingcipu" root_id="Tsou_db101d914-df09-f011-bd64-00155db40116" standard_root="cingcipu">
+        <FORM kindOf="original" notes="音譯">cingcipu</FORM>
+        <PHON kindOf="original">ʦiŋʦipu</PHON>
+        <FORM kindOf="standard">cingcipu</FORM>
+        <PHON kindOf="standard">ʦiŋʦipu</PHON>
         <TRANSL xml:lang="zho">經濟部</TRANSL>
     </S>
     <S id="Tsou_d59b5e00e-df09-f011-bd64-00155db40116" original_root="cingkoya" root_id="Tsou_d59b5e00e-df09-f011-bd64-00155db40116" standard_root="cingkoya">
@@ -4462,7 +4462,7 @@
         <PHON kindOf="standard">ʦukemono</PHON>
         <TRANSL xml:lang="zho">醬菜</TRANSL>
     </S>
-    <S id="Tsou_dc441d11a-df09-f011-bd64-00155db40116-opt" original_root="chaemasʉecʉ" root_id="Tsou_dc441d11a-df09-f011-bd64-00155db40116-opt" standard_root="chaemasʉecʉ">
+    <S id="Tsou_dc441d11a-df09-f011-bd64-00155db40116-opt">
         <FORM kindOf="original" notes="source: cukemono (chaemasʉecʉ)">chaemasʉecʉ</FORM>
         <PHON kindOf="original">ʦhaemasɨeʦɨ</PHON>
         <FORM kindOf="standard">chaemasʉecʉ</FORM>
@@ -8095,11 +8095,11 @@
         <PHON kindOf="standard">heufʔa</PHON>
         <TRANSL xml:lang="zho" notes="名詞">墳墓</TRANSL>
     </S>
-    <S id="Tsou_d4805d914-df09-f011-bd64-00155db40116" original_root="hexm'ʉ (重複寫第二次)" root_id="Tsou_d4805d914-df09-f011-bd64-00155db40116" standard_root="hexm'ʉ (重複寫第二次)">
-        <FORM kindOf="original">hexm'ʉ (重複寫第二次)</FORM>
-        <PHON kindOf="original">he*mʔɨ ******</PHON>
-        <FORM kindOf="standard">hexm'ʉ (重複寫第二次)</FORM>
-        <PHON kindOf="standard">he*mʔɨ ******</PHON>
+    <S id="Tsou_d4805d914-df09-f011-bd64-00155db40116" original_root="hexm'ʉ" root_id="Tsou_d4805d914-df09-f011-bd64-00155db40116" standard_root="hexm'ʉ">
+        <FORM kindOf="original">hexm'ʉ</FORM>
+        <PHON kindOf="original">he*mʔɨ</PHON>
+        <FORM kindOf="standard">hexm'ʉ</FORM>
+        <PHON kindOf="standard">he*mʔɨ</PHON>
         <TRANSL xml:lang="zho">農作物</TRANSL>
     </S>
     <S id="Tsou_d82b7e00e-df09-f011-bd64-00155db40116" original_root="heʉfngʉ" root_id="Tsou_d82b7e00e-df09-f011-bd64-00155db40116" standard_root="heʉfngʉ">
@@ -9398,7 +9398,7 @@
         <PHON kindOf="standard">hʔoɓotŋona</PHON>
         <TRANSL xml:lang="zho" notes="動詞">眾多</TRANSL>
     </S>
-    <S id="Tsou_d64fad814-df09-f011-bd64-00155db40116" original_root="h'oehangva" root_id="Tsou_d64fad814-df09-f011-bd64-00155db40116" standard_root="h'oehangva">
+    <S id="Tsou_d64fad814-df09-f011-bd64-00155db40116" original_root="'o-" root_id="Tsou_dc2bde00e-df09-f011-bd64-00155db40116" standard_root="'o-">
         <FORM kindOf="original">h'oehangva</FORM>
         <PHON kindOf="original">hʔoehaŋva</PHON>
         <FORM kindOf="standard">h'oehangva</FORM>
@@ -10177,11 +10177,11 @@
         <PHON kindOf="standard">kaosukoŋɗu</PHON>
         <TRANSL xml:lang="zho">高速公路（國語）</TRANSL>
     </S>
-    <S id="Tsou_d21fed814-df09-f011-bd64-00155db40116" original_root="kaosukonglu (音譯)" root_id="Tsou_d21fed814-df09-f011-bd64-00155db40116" standard_root="kaosukonglu (音譯)">
-        <FORM kindOf="original">kaosukonglu (音譯)</FORM>
-        <PHON kindOf="original">kaosukoŋɗu **</PHON>
-        <FORM kindOf="standard">kaosukonglu (音譯)</FORM>
-        <PHON kindOf="standard">kaosukoŋɗu **</PHON>
+    <S id="Tsou_d21fed814-df09-f011-bd64-00155db40116" original_root="kaosukonglu" root_id="Tsou_d21fed814-df09-f011-bd64-00155db40116" standard_root="kaosukonglu">
+        <FORM kindOf="original" notes="音譯">kaosukonglu</FORM>
+        <PHON kindOf="original">kaosukoŋɗu</PHON>
+        <FORM kindOf="standard">kaosukonglu</FORM>
+        <PHON kindOf="standard">kaosukoŋɗu</PHON>
         <TRANSL xml:lang="zho">高速公路</TRANSL>
     </S>
     <S id="Tsou_d30c0e00e-df09-f011-bd64-00155db40116" original_root="kmatpʉskʉ" root_id="Tsou_dc5b8e00e-df09-f011-bd64-00155db40116" standard_root="kmatpʉskʉ">
@@ -10855,17 +10855,10 @@
         <TRANSL xml:lang="zho">水桶</TRANSL>
     </S>
     <S id="Tsou_d1343d11a-df09-f011-bd64-00155db40116" original_root="kuofangpu" root_id="Tsou_d1343d11a-df09-f011-bd64-00155db40116" standard_root="kuofangpu">
-        <FORM kindOf="original">kuofangpu</FORM>
+        <FORM kindOf="original" notes="音譯">kuofangpu</FORM>
         <PHON kindOf="original">kuofaŋpu</PHON>
         <FORM kindOf="standard">kuofangpu</FORM>
         <PHON kindOf="standard">kuofaŋpu</PHON>
-        <TRANSL xml:lang="zho">國防部</TRANSL>
-    </S>
-    <S id="Tsou_d1e02d914-df09-f011-bd64-00155db40116" original_root="kuofangpu (音譯)" root_id="Tsou_d1e02d914-df09-f011-bd64-00155db40116" standard_root="kuofangpu (音譯)">
-        <FORM kindOf="original">kuofangpu (音譯)</FORM>
-        <PHON kindOf="original">kuofaŋpu **</PHON>
-        <FORM kindOf="standard">kuofangpu (音譯)</FORM>
-        <PHON kindOf="standard">kuofaŋpu **</PHON>
         <TRANSL xml:lang="zho">國防部</TRANSL>
     </S>
     <S id="Tsou_d5f00d914-df09-f011-bd64-00155db40116" original_root="kupica" root_id="Tsou_d5f00d914-df09-f011-bd64-00155db40116" standard_root="kupica">
@@ -22691,11 +22684,11 @@
         <PHON kindOf="standard">peʦhipi</PHON>
         <TRANSL xml:lang="zho" notes="動詞">在某物的後方</TRANSL>
     </S>
-    <S id="Tsou_d1701d914-df09-f011-bd64-00155db40116" original_root="pechipi to (兩字要分開)" root_id="Tsou_d1701d914-df09-f011-bd64-00155db40116" standard_root="pechipi to (兩字要分開)">
-        <FORM kindOf="original">pechipi to (兩字要分開)</FORM>
-        <PHON kindOf="original">peʦhipi to *****</PHON>
-        <FORM kindOf="standard">pechipi to (兩字要分開)</FORM>
-        <PHON kindOf="standard">peʦhipi to *****</PHON>
+    <S id="Tsou_d1701d914-df09-f011-bd64-00155db40116" original_root="pechipi to" root_id="Tsou_d1701d914-df09-f011-bd64-00155db40116" standard_root="pechipi to">
+        <FORM kindOf="original">pechipi to</FORM>
+        <PHON kindOf="original">peʦhipi to</PHON>
+        <FORM kindOf="standard">pechipi to</FORM>
+        <PHON kindOf="standard">peʦhipi to</PHON>
         <TRANSL xml:lang="zho">鄰靠著；依附著</TRANSL>
     </S>
     <S id="Tsou_ddafad814-df09-f011-bd64-00155db40116" original_root="pecmu'u" root_id="Tsou_d85bfe00e-df09-f011-bd64-00155db40116" standard_root="pecmu'u">
@@ -40645,6 +40638,13 @@
         <PHON kindOf="standard">ʔiʔiku</PHON>
         <TRANSL xml:lang="zho" notes="名詞">蹣蟲</TRANSL>
     </S>
+    <S id="Tsou_dc2bde00e-df09-f011-bd64-00155db40116" bound="yes" original_root="'o-" root_id="Tsou_dc2bde00e-df09-f011-bd64-00155db40116" standard_root="'o-">
+        <FORM kindOf="original" voice="主事">'o-</FORM>
+        <PHON kindOf="original">ʔo</PHON>
+        <FORM kindOf="standard">'o-</FORM>
+        <PHON kindOf="standard">ʔo</PHON>
+        <TRANSL xml:lang="zho" notes="動詞">專於…</TRANSL>
+    </S>
     <S id="Tsou_dc3bde00e-df09-f011-bd64-00155db40116" original_root="'oahngʉ" root_id="Tsou_dc3bde00e-df09-f011-bd64-00155db40116" standard_root="'oahngʉ">
         <FORM kindOf="original">'oahngʉ</FORM>
         <PHON kindOf="original">ʔoahŋɨ</PHON>
@@ -40660,7 +40660,7 @@
         <PHON kindOf="standard">ʔoahŋɨsi</PHON>
         <TRANSL xml:lang="zho">他的親人</TRANSL>
     </S>
-    <S id="Tsou_d66fad814-df09-f011-bd64-00155db40116" original_root="'oanʉ" root_id="Tsou_d66fad814-df09-f011-bd64-00155db40116" standard_root="'oanʉ">
+    <S id="Tsou_d66fad814-df09-f011-bd64-00155db40116" original_root="'o-" root_id="Tsou_dc2bde00e-df09-f011-bd64-00155db40116" standard_root="'o-">
         <FORM kindOf="original">'oanʉ</FORM>
         <PHON kindOf="original">ʔoanɨ</PHON>
         <FORM kindOf="standard">'oanʉ</FORM>
@@ -40976,13 +40976,6 @@
         <TRANSL xml:lang="zho" ver="alt">學校</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">學校 / 機關 / 政府</TRANSL>
     </S>
-    <S id="Tsou_df903d914-df09-f011-bd64-00155db40116" original_root="'oyonatmopsʉ (重複)" root_id="Tsou_df903d914-df09-f011-bd64-00155db40116" standard_root="'oyonatmopsʉ (重複)">
-        <FORM kindOf="original">'oyonatmopsʉ (重複)</FORM>
-        <PHON kindOf="original">ʔojonatmopsɨ **</PHON>
-        <FORM kindOf="standard">'oyonatmopsʉ (重複)</FORM>
-        <PHON kindOf="standard">ʔojonatmopsɨ **</PHON>
-        <TRANSL xml:lang="zho">這個單字重複要刪除</TRANSL>
-    </S>
     <S id="Tsou_d5607d914-df09-f011-bd64-00155db40116" original_root="'oyona" root_id="Tsou_de0bde00e-df09-f011-bd64-00155db40116" standard_root="'oyona">
         <FORM kindOf="original">'oyonato</FORM>
         <PHON kindOf="original">ʔojonato</PHON>
@@ -40997,7 +40990,7 @@
         <PHON kindOf="standard">ʔojonaʔu</PHON>
         <TRANSL xml:lang="zho">我一直住的 ；我的住所 ；我常待的</TRANSL>
     </S>
-    <S id="Tsou_d65fad814-df09-f011-bd64-00155db40116" original_root="'oyuhsunga" root_id="Tsou_d65fad814-df09-f011-bd64-00155db40116" standard_root="'oyuhsunga">
+    <S id="Tsou_d65fad814-df09-f011-bd64-00155db40116" original_root="'o-" root_id="Tsou_dc2bde00e-df09-f011-bd64-00155db40116" standard_root="'o-">
         <FORM kindOf="original">'oyuhsunga</FORM>
         <PHON kindOf="original">ʔojuhsuŋa</PHON>
         <FORM kindOf="standard">'oyuhsunga</FORM>

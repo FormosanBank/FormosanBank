@@ -341,6 +341,11 @@ Amis,root matched ignoring capitals and segmentation marks,Amis_d48df4b11-6509-f
 Amis,root matched differing only by ' or ^,Amis_d491e4417-6509-f011-bd64-00155db40116,tafalahan,'afo -> 'afo^
 Amis,root-only record added (ordinary spelling),Amis_droot-289b60da7df8325e,tela',first named by tatela'an
 Amis,root-only record added (ordinary spelling),Amis_droot-85e2c4d1f773f260,'a'owang,first named by 'a'owangay
+Amis,record decision: set_form,Amis_d5ede4b11-6509-f011-bd64-00155db40116,,ano o ma:an to...... | 不論 | ano o ma:an to|
+Amis,record decision: set_form (the entry already exists; this repeat removed),Amis_ddd144417-6509-f011-bd64-00155db40116,kalaeno no,kalaeno no…
+Amis,record decision: remove_record,Amis_d5a8d530b-6509-f011-bd64-00155db40116,,"ko, ci | 主格標記（各族用語） | "
+Amis,record decision: remove_record,Amis_dd48e530b-6509-f011-bd64-00155db40116,,"no, ni | 屬格標記（各族用語） | "
+Amis,record decision: remove_record,Amis_d8793530b-6509-f011-bd64-00155db40116,,"to, i | 受格標記（各族用語） | "
 Atayal,merged (glottal-stop spellings),Atayal_d613ea89f-6709-f011-bd64-00155db40116,'ali',into Atayal_df92972c9-6709-f011-bd64-00155db40116 ali'
 Atayal,merged (glottal-stop spellings),Atayal_d83b762d5-6709-f011-bd64-00155db40116,biru,into Atayal_d4e42a89f-6709-f011-bd64-00155db40116 biru'
 Atayal,merged (glottal-stop spellings),Atayal_df13ea89f-6709-f011-bd64-00155db40116,bniru',into Atayal_d6bf55adb-6709-f011-bd64-00155db40116 bniru
@@ -574,61 +579,76 @@ Atayal,root-only record added (ordinary spelling),Atayal_droot-056f8ff4768384ef,
 Atayal,root-only record added (ordinary spelling),Atayal_droot-8fbeb84fc60f70e7,psqabu',first named by minpsqabu'
 Atayal,root-only record added (ordinary spelling),Atayal_droot-1f04b7b353cf6a82,qpuri',first named by minqpuri'
 Atayal,root-only record added (ordinary spelling),Atayal_droot-39c07a01760b1a0f,qumah,first named by minqumah
-Atayal,"root: spelled like several entries, no root written",Atayal_d3444a89f-6709-f011-bd64-00155db40116,minshtoq,shtoq: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_dd544a89f-6709-f011-bd64-00155db40116,minshuq,shuq: 3 entries (exact)
+Atayal,root: an entry split by focus label; all its records named,Atayal_d3444a89f-6709-f011-bd64-00155db40116,minshtoq,shtoq: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_dd544a89f-6709-f011-bd64-00155db40116,minshuq,shuq: 3 records
 Atayal,root-only record added (ordinary spelling),Atayal_droot-f2470244a8153c52,skura',first named by minskura'
-Atayal,"root: spelled like several entries, no root written",Atayal_d0a7ea0a5-6709-f011-bd64-00155db40116,minskyut,skyut: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d3080a0a5-6709-f011-bd64-00155db40116,minsqap,sqap: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d2e82a0a5-6709-f011-bd64-00155db40116,minsturing,sturing: 2 entries (exact)
+Atayal,root: an entry split by focus label; all its records named,Atayal_d0a7ea0a5-6709-f011-bd64-00155db40116,minskyut,skyut: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d3080a0a5-6709-f011-bd64-00155db40116,minsqap,sqap: 3 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d2e82a0a5-6709-f011-bd64-00155db40116,minsturing,sturing: 2 records
 Atayal,root-only record added (ordinary spelling),Atayal_droot-8528df83ae429f80,ptywaw,first named by mintywaw
 Atayal,root-only record added (ordinary spelling),Atayal_droot-93942fc1f4348dcb,t'ru',first named by mint'ru'
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_d40bc62d5-6709-f011-bd64-00155db40116-opt,mzwi,
 Atayal,root-only record added (ordinary spelling),Atayal_droot-8af50d7e8bf4857e,pkyut,first named by mpkyut
-Atayal,"root: spelled like several entries, no root written",Atayal_d7342a89f-6709-f011-bd64-00155db40116,msbzih,sbzih: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d3544a89f-6709-f011-bd64-00155db40116,mshtoq,shtoq: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d3844a89f-6709-f011-bd64-00155db40116,mshuq,shuq: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d0b7ea0a5-6709-f011-bd64-00155db40116,mskyut,skyut: 2 entries (exact)
+Atayal,root: an entry split by focus label; all its records named,Atayal_d7342a89f-6709-f011-bd64-00155db40116,msbzih,sbzih: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d3544a89f-6709-f011-bd64-00155db40116,mshtoq,shtoq: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d3844a89f-6709-f011-bd64-00155db40116,mshuq,shuq: 3 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d0b7ea0a5-6709-f011-bd64-00155db40116,mskyut,skyut: 2 records
 Atayal,root-only record added (ordinary spelling),Atayal_droot-9ab5fdfe8589640e,sngabay,first named by msngabay
-Atayal,"root: spelled like several entries, no root written",Atayal_dad7ea0a5-6709-f011-bd64-00155db40116,msngaqa',sngaqa': 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d317fa0a5-6709-f011-bd64-00155db40116,mspakux,spakux: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d357fa0a5-6709-f011-bd64-00155db40116,mspiray,spiray: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d2f80a0a5-6709-f011-bd64-00155db40116,msqap,sqap: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d7a81a0a5-6709-f011-bd64-00155db40116,mstmaq,stmaq: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d2d82a0a5-6709-f011-bd64-00155db40116,msturing,sturing: 2 entries (exact)
+Atayal,root: an entry split by focus label; all its records named,Atayal_dad7ea0a5-6709-f011-bd64-00155db40116,msngaqa',sngaqa': 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d317fa0a5-6709-f011-bd64-00155db40116,mspakux,spakux: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d357fa0a5-6709-f011-bd64-00155db40116,mspiray,spiray: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d2f80a0a5-6709-f011-bd64-00155db40116,msqap,sqap: 3 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d7a81a0a5-6709-f011-bd64-00155db40116,mstmaq,stmaq: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d2d82a0a5-6709-f011-bd64-00155db40116,msturing,sturing: 2 records
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_daebc62d5-6709-f011-bd64-00155db40116-opt,t'asi,
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_daebc62d5-6709-f011-bd64-00155db40116-opt3,cbingut,
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_d05f95adb-6709-f011-bd64-00155db40116-opt,k'yayan,
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_d8543a89f-6709-f011-bd64-00155db40116-opt,hokung,
 Atayal,root-only record added (ordinary spelling),Atayal_droot-7032d48d4c85b842,phaga',first named by pinhaga'
 Atayal,root-only record added (ordinary spelling),Atayal_droot-4e894b4b49382aee,pmuya',first named by pinm'yan
 Atayal,root-only record added (ordinary spelling),Atayal_droot-ac864574325c137f,pskut,first named by pinsktan
 Atayal,root-only record added (ordinary spelling),Atayal_droot-dfbb296804e473bb,ptlu',first named by pintlwan
 Atayal,root-only record added (ordinary spelling),Atayal_droot-47079631e5d36f03,pzima',first named by pinzima'
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_da4ac62d5-6709-f011-bd64-00155db40116-opt,pklahang laqi hbku,
 Atayal,root-only record added (ordinary spelling),Atayal_droot-12badb83f395c2bf,pskon,first named by ppskon
 Atayal,root-only record added (ordinary spelling),Atayal_droot-8adadcc5ab801b6f,psuyut,first named by ppsuyut
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_dc5726acf-6709-f011-bd64-00155db40116-opt,pquzit qasu plaka,
 Atayal,root-only record added (ordinary spelling),Atayal_droot-8c0ec837db8fdf07,sayu',first named by psayu'
-Atayal,"root: spelled like several entries, no root written",Atayal_df141a89f-6709-f011-bd64-00155db40116,psbswak,sbswak: 3 entries (exact)
+Atayal,root: an entry split by focus label; all its records named,Atayal_df141a89f-6709-f011-bd64-00155db40116,psbswak,sbswak: 3 records
 Atayal,root-only record added (ordinary spelling),Atayal_droot-ad4280b44ac0ad34,shlnga',first named by pshlnga'
-Atayal,"root: spelled like several entries, no root written",Atayal_d3644a89f-6709-f011-bd64-00155db40116,pshtoq,shtoq: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_dd644a89f-6709-f011-bd64-00155db40116,pshuq,shuq: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d0c7ea0a5-6709-f011-bd64-00155db40116,pskyut,skyut: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_dae7ea0a5-6709-f011-bd64-00155db40116,psngaqa',sngaqa': 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d7c81a0a5-6709-f011-bd64-00155db40116,pstmaq,stmaq: 2 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_d2f82a0a5-6709-f011-bd64-00155db40116,psturing,sturing: 2 entries (exact)
+Atayal,root: an entry split by focus label; all its records named,Atayal_d3644a89f-6709-f011-bd64-00155db40116,pshtoq,shtoq: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_dd644a89f-6709-f011-bd64-00155db40116,pshuq,shuq: 3 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d0c7ea0a5-6709-f011-bd64-00155db40116,pskyut,skyut: 2 records
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_dd2f25adb-6709-f011-bd64-00155db40116-opt,Smyus,
+Atayal,root: an entry split by focus label; all its records named,Atayal_dae7ea0a5-6709-f011-bd64-00155db40116,psngaqa',sngaqa': 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d7c81a0a5-6709-f011-bd64-00155db40116,pstmaq,stmaq: 2 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_d2f82a0a5-6709-f011-bd64-00155db40116,psturing,sturing: 2 records
 Atayal,root-only record added (ordinary spelling),Atayal_droot-e84568448414dbd2,syasing,first named by psyasing
 Atayal,root-only record added (ordinary spelling),Atayal_droot-fc84688bd02dcb9b,tapang,first named by ptapang
 Atayal,root matched ignoring capitals and segmentation marks,Atayal_d9b8aa0a5-6709-f011-bd64-00155db40116,ptara',tara' -> Tara'
 Atayal,root-only record added (ordinary spelling),Atayal_droot-6ba8e687536e070f,thuyay,first named by pthuyay
 Atayal,root-only record added (ordinary spelling),Atayal_droot-c9e2ebf114b5ab9c,tzyaw,first named by ptzywaw
 Atayal,root-only record added (ordinary spelling),Atayal_droot-ecd02939a5820140,qzyup,first named by qinzyupan
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_d51f55adb-6709-f011-bd64-00155db40116-opt,tmaq,
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_d2bf65adb-6709-f011-bd64-00155db40116-opt3,ku,
 Atayal,root-only record added (ordinary spelling),Atayal_droot-fef02785ec3c1581,ksaniq,first named by saniq
-Atayal,"root: spelled like several entries, no root written",Atayal_df441a89f-6709-f011-bd64-00155db40116,sbswakan,sbswak: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_df741a89f-6709-f011-bd64-00155db40116,sbswakaw,sbswak: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_df841a89f-6709-f011-bd64-00155db40116,sbswaki,sbswak: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_df341a89f-6709-f011-bd64-00155db40116,sbswakun,sbswak: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_df541a89f-6709-f011-bd64-00155db40116,sinbswakan,sbswak: 3 entries (exact)
+Atayal,root: an entry split by focus label; all its records named,Atayal_df441a89f-6709-f011-bd64-00155db40116,sbswakan,sbswak: 3 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_df741a89f-6709-f011-bd64-00155db40116,sbswakaw,sbswak: 3 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_df841a89f-6709-f011-bd64-00155db40116,sbswaki,sbswak: 3 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_df341a89f-6709-f011-bd64-00155db40116,sbswakun,sbswak: 3 records
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_d36f75adb-6709-f011-bd64-00155db40116-opt,sobus,
+Atayal,root: an entry split by focus label; all its records named,Atayal_df541a89f-6709-f011-bd64-00155db40116,sinbswakan,sbswak: 3 records
 Atayal,root-only record added (ordinary spelling),Atayal_droot-4d0acd4582e7d349,stuqi,first named by sintqyan
 Atayal,root-only record added (ordinary spelling),Atayal_droot-40458ded9dd071bb,kwa'i,first named by skkwa'i
-Atayal,"root: spelled like several entries, no root written",Atayal_df241a89f-6709-f011-bd64-00155db40116,snswak,sbswak: 3 entries (exact)
-Atayal,"root: spelled like several entries, no root written",Atayal_da05e89b7-6709-f011-bd64-00155db40116,spbuling,pbuling: 2 entries (exact)
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_df7f65adb-6709-f011-bd64-00155db40116-opt,lngut,
+Atayal,root: an entry split by focus label; all its records named,Atayal_df241a89f-6709-f011-bd64-00155db40116,snswak,sbswak: 3 records
+Atayal,root: an entry split by focus label; all its records named,Atayal_da05e89b7-6709-f011-bd64-00155db40116,spbuling,pbuling: 2 records
+Atayal,"root: split-off word, the headword's root is not part of it; no root written",Atayal_d04f95adb-6709-f011-bd64-00155db40116-opt,toke,
 Atayal,root-only record added (ordinary spelling),Atayal_droot-cd3d4a8ce2720acf,kyay,first named by tkyay
 Atayal,root-only record added (ordinary spelling),Atayal_droot-7a33d9579a902fd7,'n_gyut,first named by 'n_gyutun
 Atayal,root matched differing only by ' or ^,Atayal_d1743a89f-6709-f011-bd64-00155db40116,'naki',aki' -> aki
+Atayal,record decision: remove_alternate,Atayal_dc73aa89f-6709-f011-bd64-00155db40116,,qhya' | mqhya' | 
+Atayal,record decision: set_form,Atayal_d693853e1-6709-f011-bd64-00155db40116,,qmuzi 掛 | 懸掛（祈使） | qmuzi|
 Bunun,affix removed,Bunun_d006cc094-6b09-f011-bd64-00155db40116,pit-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d026ac094-6b09-f011-bd64-00155db40116,asi-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d0568c094-6b09-f011-bd64-00155db40116,na-,the source's gloss or part of speech calls it an affix (綴)
@@ -657,7 +677,6 @@ Bunun,affix removed,Bunun_d1bf7b0a0-6b09-f011-bd64-00155db40116,tan-,the source'
 Bunun,affix removed,Bunun_d1c47a9a6-6b09-f011-bd64-00155db40116,maku-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d1cf7b0a0-6b09-f011-bd64-00155db40116,-tan,3 letters or fewer; judged an affix on the review page (round 5)
 Bunun,affix removed,Bunun_d1e47a9a6-6b09-f011-bd64-00155db40116,makus-,the source's gloss or part of speech calls it an affix (綴)
-Bunun,affix removed,Bunun_d1f47a9a6-6b09-f011-bd64-00155db40116,mal-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d1ff5b0a0-6b09-f011-bd64-00155db40116,taini-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d2068c094-6b09-f011-bd64-00155db40116,nas-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d226ec094-6b09-f011-bd64-00155db40116,-bis,the source's gloss or part of speech calls it an affix (綴)
@@ -682,9 +701,7 @@ Bunun,affix removed,Bunun_d506ac094-6b09-f011-bd64-00155db40116,aska-,the source
 Bunun,affix removed,Bunun_d5a6ac094-6b09-f011-bd64-00155db40116,pi-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d5d69c094-6b09-f011-bd64-00155db40116,-an,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d686ac094-6b09-f011-bd64-00155db40116,atu-,the source's gloss or part of speech calls it an affix (綴)
-Bunun,affix removed,Bunun_d6b46a9a6-6b09-f011-bd64-00155db40116,mai-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d6d6ac094-6b09-f011-bd64-00155db40116,auk-,the source's gloss or part of speech calls it an affix (綴)
-Bunun,affix removed,Bunun_d7168c094-6b09-f011-bd64-00155db40116,pa-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d7546a9a6-6b09-f011-bd64-00155db40116,maisna-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_d7a6ac094-6b09-f011-bd64-00155db40116,pin-,3 letters or fewer; judged an affix on the review page (round 5)
 Bunun,affix removed,Bunun_d7b69c094-6b09-f011-bd64-00155db40116,-ang,the source's gloss or part of speech calls it an affix (綴)
@@ -725,7 +742,6 @@ Bunun,affix removed,Bunun_dc967c094-6b09-f011-bd64-00155db40116,mu-,the source's
 Bunun,affix removed,Bunun_dcefbb0a0-6b09-f011-bd64-00155db40116,taus-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_dd381a1ac-6b09-f011-bd64-00155db40116,man-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_dd4f5b0a0-6b09-f011-bd64-00155db40116,taiki-,the source's gloss or part of speech calls it an affix (綴)
-Bunun,affix removed,Bunun_dd63ea9a6-6b09-f011-bd64-00155db40116,la-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_ddc68c094-6b09-f011-bd64-00155db40116,paiska-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_ddcb4b89a-6b09-f011-bd64-00155db40116,-su,3 letters or fewer; the gloss is a grammatical label or only a pronoun
 Bunun,affix removed,Bunun_dde69c094-6b09-f011-bd64-00155db40116,pasi-,the source's gloss or part of speech calls it an affix (綴)
@@ -746,6 +762,10 @@ Bunun,affix removed,Bunun_df769c094-6b09-f011-bd64-00155db40116,-as,3 letters or
 Bunun,affix removed,Bunun_dfa68c094-6b09-f011-bd64-00155db40116,al-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_dfaadb89a-6b09-f011-bd64-00155db40116,ci-,the source's gloss or part of speech calls it an affix (綴)
 Bunun,affix removed,Bunun_dfcadb89a-6b09-f011-bd64-00155db40116,-cia,3 letters or fewer; the gloss is a grammatical label or only a pronoun
+Bunun,affix kept as a bound form (entries name it as their root),Bunun_dd63ea9a6-6b09-f011-bd64-00155db40116,la-,la-
+Bunun,affix kept as a bound form (entries name it as their root),Bunun_d6b46a9a6-6b09-f011-bd64-00155db40116,mai-,mai-
+Bunun,affix kept as a bound form (entries name it as their root),Bunun_d1f47a9a6-6b09-f011-bd64-00155db40116,mal-,mal-
+Bunun,affix kept as a bound form (entries name it as their root),Bunun_d7168c094-6b09-f011-bd64-00155db40116,pa-,pa-
 Bunun,merged (glottal-stop spellings),Bunun_ddd638abe-6b09-f011-bd64-00155db40116,hulbu'an,into Bunun_d135873d0-6b09-f011-bd64-00155db40116 hulbuan
 Bunun,merged (glottal-stop spellings),Bunun_d145873d0-6b09-f011-bd64-00155db40116,huma'an,into Bunun_dcc4d73d0-6b09-f011-bd64-00155db40116 humaan
 Bunun,merged (glottal-stop spellings),Bunun_d5a5973d0-6b09-f011-bd64-00155db40116,isci'iv'iv,into Bunun_ded5173d0-6b09-f011-bd64-00155db40116 isciiviv
@@ -804,90 +824,81 @@ Bunun,voice: record split off for a different focus label,Bunun_db5b4b89a-6b09-f
 Bunun,voice: record split off for a different focus label,Bunun_db5b4b89a-6b09-f011-bd64-00155db40116-f3,patasan,處所
 Bunun,voice: record split off for a different focus label,Bunun_d55cf99b2-6b09-f011-bd64-00155db40116-f2,pisha-iap,主事
 Bunun,voice: record split off for a different focus label,Bunun_d583ba9a6-6b09-f011-bd64-00155db40116-f2,supahan,時間
-Bunun,"root: spelled like several entries, no root written",Bunun_dd846a9a6-6b09-f011-bd64-00155db40116,aitazan,atazan: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_dd846a9a6-6b09-f011-bd64-00155db40116,aitazan,atazan: 2 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-8e2f32182b2d2233,hanu,first named by anhanu
 Bunun,root matched ignoring capitals and segmentation marks,Bunun_da2afb89a-6b09-f011-bd64-00155db40116,cinpia,pia -> Pia
 Bunun,root-only record added (ordinary spelling),Bunun_droot-1a376c9783d8eaab,iahdi,first named by is-iahdi
-Bunun,"root: spelled like several entries, no root written",Bunun_d99cf99b2-6b09-f011-bd64-00155db40116,iskakal-ing,iskal-ing: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_d5dd199b2-6b09-f011-bd64-00155db40116,isnanavaan,isnavaan: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_d58d199b2-6b09-f011-bd64-00155db40116,isnavaan,isnava: 3 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_d58d199b2-6b09-f011-bd64-00155db40116-f2,isnavaan,isnava: 3 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_d99cf99b2-6b09-f011-bd64-00155db40116,iskakal-ing,iskal-ing: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_d5dd199b2-6b09-f011-bd64-00155db40116,isnanavaan,isnavaan: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_d58d199b2-6b09-f011-bd64-00155db40116,isnavaan,isnava: 3 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_d58d199b2-6b09-f011-bd64-00155db40116-f2,isnavaan,isnava: 3 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-dc6701c8ff57f407,pa-iskus,first named by ispa-iskus
-Bunun,"root: spelled like several entries, no root written",Bunun_defb1b89a-6b09-f011-bd64-00155db40116,ispaliba,paliba: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_defb1b89a-6b09-f011-bd64-00155db40116,ispaliba,paliba: 2 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-d55e7290f7f04be9,palkan-anak,first named by ispalkan-anak
-Bunun,"root: spelled like several entries, no root written",Bunun_d63d199b2-6b09-f011-bd64-00155db40116,ispapatas,ispatas: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_dbdd199b2-6b09-f011-bd64-00155db40116,ispatu-i-ia,ispatu-ia: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_dbfd199b2-6b09-f011-bd64-00155db40116,ispihahaliv,ispihaliv: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_dc0d199b2-6b09-f011-bd64-00155db40116,ispihahalivhulbu,ispihaliv: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_dbbb9b89a-6b09-f011-bd64-00155db40116,ispisha-iap,pisha-iap: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_d63d199b2-6b09-f011-bd64-00155db40116,ispapatas,ispatas: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_dbdd199b2-6b09-f011-bd64-00155db40116,ispatu-i-ia,ispatu-ia: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_dbfd199b2-6b09-f011-bd64-00155db40116,ispihahaliv,ispihaliv: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_dc0d199b2-6b09-f011-bd64-00155db40116,ispihahalivhulbu,ispihaliv: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_dbbb9b89a-6b09-f011-bd64-00155db40116,ispisha-iap,pisha-iap: 2 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-0ca316856cd4d69f,tan-ali,first named by istan-ali
-Bunun,"root: spelled like several entries, no root written",Bunun_dc8d199b2-6b09-f011-bd64-00155db40116,istatasav,istasav: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_dc8d199b2-6b09-f011-bd64-00155db40116,istatasav,istasav: 2 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-bf758fb50c66138a,isu-uancia,first named by isu-uanacia
 Bunun,root-only record added (ordinary spelling),Bunun_droot-5d1608e092440118,saha,first named by kansaha
 Bunun,root-only record added (ordinary spelling),Bunun_droot-5f498f871d2a082d,kaskas,first named by kaskasun
-Bunun,"root: names a removed affix, not written",Bunun_d981192b8-6b09-f011-bd64-00155db40116,lahandas,la-
-Bunun,"root: names a removed affix, not written",Bunun_d991192b8-6b09-f011-bd64-00155db40116,lakangkang,la-
-Bunun,"root: names a removed affix, not written",Bunun_d9a1192b8-6b09-f011-bd64-00155db40116,lakatkat,la-
-Bunun,"root: names a removed affix, not written",Bunun_d111292b8-6b09-f011-bd64-00155db40116,lakuang,la-
 Bunun,root-only record added (ordinary spelling),Bunun_droot-4e0ae5ef7b5919f5,ning'av,first named by laning'avan
-Bunun,"root: names a removed affix, not written",Bunun_d121292b8-6b09-f011-bd64-00155db40116,latusuk,la-
-Bunun,"root: names a removed affix, not written",Bunun_d131292b8-6b09-f011-bd64-00155db40116,latuza,la-
 Bunun,root-only record added (ordinary spelling),Bunun_droot-28bb9a09a11cc45d,laubun,first named by laubunun
 Bunun,root matched ignoring capitals and segmentation marks,Bunun_d4444a9a6-6b09-f011-bd64-00155db40116,ma-anu,anu -> Anu
 Bunun,root-only record added (ordinary spelling),Bunun_droot-ffc4fbfeb1b24462,cilumah,first named by macilumah
 Bunun,root-only record added (ordinary spelling),Bunun_droot-f2474b08a2f9cab9,cinpalavaaz,first named by macinpalavaaz
 Bunun,root-only record added (ordinary spelling),Bunun_droot-ad65ba3979a19f4b,cinpunu,first named by macinpunu
 Bunun,root-only record added (ordinary spelling),Bunun_droot-301fcbb9de680608,cislaliva,first named by macislaliva
-Bunun,"root: names a removed affix, not written",Bunun_dee68c094-6b09-f011-bd64-00155db40116,maimadadaingaz,mai-
 Bunun,root-only record added (ordinary spelling),Bunun_droot-555bb5bac968740b,kamun,first named by makamun
 Bunun,root-only record added (ordinary spelling),Bunun_droot-674df1454bd77cdc,kinmiing,first named by makinmiing
 Bunun,root-only record added (ordinary spelling),Bunun_droot-f1054039357c355f,laing-as,first named by malaingas
 Bunun,root-only record added (ordinary spelling),Bunun_droot-cae97eb1b0f453e8,dauk,first named by maldauk
-Bunun,"root: names a removed affix, not written",Bunun_d5669c094-6b09-f011-bd64-00155db40116,malhalcis,mal-
 Bunun,root matched ignoring capitals and segmentation marks,Bunun_d2183a1ac-6b09-f011-bd64-00155db40116,malkabunun,bunun -> Bunun
 Bunun,root-only record added (ordinary spelling),Bunun_droot-13311027f23de272,sabah,first named by malsabah
-Bunun,"root: names a removed affix, not written",Bunun_d5769c094-6b09-f011-bd64-00155db40116,malsusuma,mal-
 Bunun,root-only record added (ordinary spelling),Bunun_droot-9dc7e8302302750b,aluskun,first named by maluskun
-Bunun,"root: spelled like several entries, no root written",Bunun_d74aeb89a-6b09-f011-bd64-00155db40116,mapahais,pahais: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_db0b3b89a-6b09-f011-bd64-00155db40116,mapasadu,pasadu: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_db0b3b89a-6b09-f011-bd64-00155db40116-f2,mapasadu,pasadu: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_d74aeb89a-6b09-f011-bd64-00155db40116,mapahais,pahais: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_db0b3b89a-6b09-f011-bd64-00155db40116,mapasadu,pasadu: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_db0b3b89a-6b09-f011-bd64-00155db40116-f2,mapasadu,pasadu: 2 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-bdb42a0b099e429e,pasiuh,first named by mapasiuh
 Bunun,root-only record added (ordinary spelling),Bunun_droot-8ad96607d9d77513,piahdi,first named by mapiahdi
 Bunun,root-only record added (ordinary spelling),Bunun_droot-b7463887ab9997a4,pinzaipuh,first named by mapinzaipuh
-Bunun,"root: spelled like several entries, no root written",Bunun_dbcb9b89a-6b09-f011-bd64-00155db40116,mapisha-iap,pisha-iap: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_dbcb9b89a-6b09-f011-bd64-00155db40116,mapisha-iap,pisha-iap: 2 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-a85acc8e74227a53,saa,first named by masaa
 Bunun,root-only record added (ordinary spelling),Bunun_droot-ef0a7960a0791ab3,sanavsav,first named by masanavsav
-Bunun,"root: spelled like several entries, no root written",Bunun_d30d199b2-6b09-f011-bd64-00155db40116,masnava,isnava: 3 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_d30d199b2-6b09-f011-bd64-00155db40116,masnava,isnava: 3 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-56767ded41134ece,subzak,first named by masubzak
 Bunun,root-only record added (ordinary spelling),Bunun_droot-4e16ea007da5d032,cihav,first named by mincihav
 Bunun,root-only record added (ordinary spelling),Bunun_droot-74b8ed8639e9e427,dangkaz,first named by mindangkaz
 Bunun,root-only record added (ordinary spelling),Bunun_droot-278abf775c3ef291,pakaliva,first named by minpakaliva
 Bunun,root-only record added (ordinary spelling),Bunun_droot-bb0bdc34b034842e,dandaan,first named by mudandaan
 Bunun,root-only record added (ordinary spelling),Bunun_droot-ec7daa77567491b4,unhanu,first named by munhanu
-Bunun,"root: names a removed affix, not written",Bunun_d4f6dc094-6b09-f011-bd64-00155db40116,pacinpalavaaz,pa-
 Bunun,root-only record added (ordinary spelling),Bunun_droot-dffc2f410a7008fb,cipcih,first named by pacipcih
-Bunun,"root: spelled like several entries, no root written",Bunun_d8f6fc094-6b09-f011-bd64-00155db40116,pahainanan,pahainan: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_d73aeb89a-6b09-f011-bd64-00155db40116,pahaisan,pahais: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_d8f6fc094-6b09-f011-bd64-00155db40116,pahainanan,pahainan: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_d73aeb89a-6b09-f011-bd64-00155db40116,pahaisan,pahais: 2 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-b39e0a356ccbc5ac,pasidahda,first named by paisidahdaan
-Bunun,"root: spelled like several entries, no root written",Bunun_df0b1b89a-6b09-f011-bd64-00155db40116,palibaun,paliba: 2 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_d87b2b89a-6b09-f011-bd64-00155db40116,panadadaan,panadaan: 3 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_db7b4b89a-6b09-f011-bd64-00155db40116,papatasan,patasan: 3 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_df0b1b89a-6b09-f011-bd64-00155db40116,palibaun,paliba: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_d87b2b89a-6b09-f011-bd64-00155db40116,panadadaan,panadaan: 3 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_db7b4b89a-6b09-f011-bd64-00155db40116,papatasan,patasan: 3 records
 Bunun,root matched ignoring capitals and segmentation marks,Bunun_d6bb6b89a-6b09-f011-bd64-00155db40116,papia,pia -> Pia
-Bunun,"root: names a removed affix, not written",Bunun_d506dc094-6b09-f011-bd64-00155db40116,pasadu,pa-
-Bunun,"root: names a removed affix, not written",Bunun_d506dc094-6b09-f011-bd64-00155db40116-f2,pasadu,pa-
-Bunun,"root: spelled like several entries, no root written",Bunun_db1b3b89a-6b09-f011-bd64-00155db40116,pasaduan,pasadu: 2 entries (exact)
-Bunun,"root: names a removed affix, not written",Bunun_d516dc094-6b09-f011-bd64-00155db40116,pasaiv,pa-
-Bunun,"root: spelled like several entries, no root written",Bunun_d5ad199b2-6b09-f011-bd64-00155db40116,pasnava,isnava: 3 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_db1b3b89a-6b09-f011-bd64-00155db40116,pasaduan,pasadu: 2 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_d5ad199b2-6b09-f011-bd64-00155db40116,pasnava,isnava: 3 records
 Bunun,root matched ignoring capitals and segmentation marks,Bunun_d6cb6b89a-6b09-f011-bd64-00155db40116,piin,pia -> Pia
-Bunun,"root: spelled like several entries, no root written",Bunun_dbdb9b89a-6b09-f011-bd64-00155db40116,pisha-iapun,pisha-iap: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_dbdb9b89a-6b09-f011-bd64-00155db40116,pisha-iapun,pisha-iap: 2 records
 Bunun,root matched ignoring capitals and segmentation marks,Bunun_d0e6dc094-6b09-f011-bd64-00155db40116,pun,pia -> Pia
-Bunun,"root: spelled like several entries, no root written",Bunun_d5bd199b2-6b09-f011-bd64-00155db40116,sinnava,isnava: 3 entries (exact)
-Bunun,"root: spelled like several entries, no root written",Bunun_d5cd199b2-6b09-f011-bd64-00155db40116,sinnavaan,isnavaan: 2 entries (exact)
+Bunun,root: an entry split by focus label; all its records named,Bunun_d5bd199b2-6b09-f011-bd64-00155db40116,sinnava,isnava: 3 records
+Bunun,root: an entry split by focus label; all its records named,Bunun_d5cd199b2-6b09-f011-bd64-00155db40116,sinnavaan,isnavaan: 2 records
 Bunun,root-only record added (ordinary spelling),Bunun_droot-614faee72576b2f2,tungaus,first named by sintungaus
 Bunun,root-only record added (ordinary spelling),Bunun_droot-09fb6168e86ecba0,sisuhaisun,first named by sisuhis
 Bunun,root-only record added (ordinary spelling),Bunun_droot-26130247bfe5b7c1,talutpu,first named by tailutpu
 Bunun,root matched ignoring capitals and segmentation marks,Bunun_d6db6b89a-6b09-f011-bd64-00155db40116,talpia,pia -> Pia
 Bunun,root-only record added (ordinary spelling),Bunun_droot-a7be5c42d3b98da7,tauslin,first named by tauslinan
+Bunun,record decision: remove_record,Bunun_50ca1a99-c70a-f011-bd65-00155db40116,,Pun40. | 已經四十年了。 | 
+Bunun,record decision: remove_translation,Bunun_d89628abe-6b09-f011-bd64-00155db40116,,luduncia | . | 
+Bunun,record decision: remove_translation,Bunun_db95f8abe-6b09-f011-bd64-00155db40116,,namahtu | . | 
+Bunun,record decision: replace_translation,Bunun_ded5373d0-6b09-f011-bd64-00155db40116,,kalauki | kalauki | eng|karaoke
 Kanakanavu,merged (glottal-stop spellings),Kanakanavu_d436c0258-e509-f011-bd64-00155db40116,ai'i,into Kanakanavu_de2670258-e509-f011-bd64-00155db40116 'ai'i
 Kanakanavu,merged (glottal-stop spellings),Kanakanavu_d446c0258-e509-f011-bd64-00155db40116,akia,into Kanakanavu_de5670258-e509-f011-bd64-00155db40116 'akia
 Kanakanavu,merged (glottal-stop spellings),Kanakanavu_dd12e0a52-e509-f011-bd64-00155db40116,amuseni,into Kanakanavu_d72710258-e509-f011-bd64-00155db40116 'amuseni
@@ -1403,8 +1414,11 @@ Kanakanavu,root matched ignoring capitals and segmentation marks,Kanakanavu_d7a2
 Kanakanavu,root matched ignoring capitals and segmentation marks,Kanakanavu_d7b280a52-e509-f011-bd64-00155db40116,'apu'iaroon,'iarʉ- -> 'iarʉ
 Kanakanavu,root matched ignoring capitals and segmentation marks,Kanakanavu_d3e2c0a52-e509-f011-bd64-00155db40116,'arupakarʉ'ʉ,rʉ'ʉ- -> rʉ'ʉ
 Kanakanavu,root-only record added (written with a hyphen),Kanakanavu_droot-4e3a88b5c7752364,'atʉpʉ-,first named by 'atʉpo
-Kavalan,affix removed,Kavalan_d3aae1ace-e009-f011-bd64-00155db40116,nan-,3 letters or fewer; judged an affix on the review page (round 5)
+Kanakanavu,record decision: reference_to_note,Kanakanavu_dec6f0258-e509-f011-bd64-00155db40116,,marupacʉ | 老鼠（tongingi的另一種說法） | （tongingi的另一種說法）
+Kanakanavu,record decision: reference_to_note,Kanakanavu_d882b0a52-e509-f011-bd64-00155db40116,,siarapici | 或剪的工具；用以（來） 割；剪（與siarapici相同） | （與siarapici相同）
+Kanakanavu,record decision: reference_to_note,Kanakanavu_dc5220a52-e509-f011-bd64-00155db40116,,tamu | 祖父母的總稱或泛指已過世的長輩（百步蛇也稱tamu） | （百步蛇也稱tamu）
 Kavalan,affix removed,Kavalan_dfaf112d4-e009-f011-bd64-00155db40116,Ru-,3 letters or fewer; judged an affix on the review page (round 5)
+Kavalan,affix kept as a bound form (entries name it as their root),Kavalan_d3aae1ace-e009-f011-bd64-00155db40116,nan-,nan-
 Kavalan,merged (glottal-stop spellings),Kavalan_d59310bda-e009-f011-bd64-00155db40116,metung,into Kavalan_d11f412d4-e009-f011-bd64-00155db40116 me'tung
 Kavalan,merged (same spelling),Kavalan_d9da51ace-e009-f011-bd64-00155db40116,seRay,into Kavalan_d5ef712d4-e009-f011-bd64-00155db40116 seRay
 Kavalan,voice: record split off for a different focus label,Kavalan_dcdaa1ace-e009-f011-bd64-00155db40116-f2,paRasan,使役.受事
@@ -1414,18 +1428,16 @@ Kavalan,root-only record added (written with a hyphen),Kavalan_droot-885dd01fce9
 Kavalan,root-only record added (written with a hyphen),Kavalan_droot-d6b6156c89ae2555,likeneng-,first named by melikeneng
 Kavalan,root-only record added (written with a hyphen),Kavalan_droot-70927a79272b31e6,zukan-,first named by mezukan
 Kavalan,root-only record added (written with a hyphen),Kavalan_droot-dc4d1c49527baf2c,zukas-,first named by mezukas
-Kavalan,"root: names a removed affix, not written",Kavalan_dfda71ace-e009-f011-bd64-00155db40116,nantama,nan-
-Kavalan,"root: names a removed affix, not written",Kavalan_dffa71ace-e009-f011-bd64-00155db40116,nantina,nan-
-Kavalan,"root: names a removed affix, not written",Kavalan_dfea71ace-e009-f011-bd64-00155db40116,nantulu,nan-
 Kavalan,root-only record added (written with a hyphen),Kavalan_droot-4405823a7a71c1de,qayaw-,first named by paqayaw
 Kavalan,root-only record added (ordinary spelling),Kavalan_droot-9a7ad15622195240,'med,first named by sa'med
-Paiwan,affix removed,Paiwan_d0eece860-6909-f011-bd64-00155db40116,-an,3 letters or fewer; judged an affix on the review page (round 5)
+Kavalan,record decision: remove_translation,Kavalan_d2ca71ace-e009-f011-bd64-00155db40116,,ussiq | ㄧ | 
 Paiwan,affix removed,Paiwan_d23dad96c-6909-f011-bd64-00155db40116,ru-,3 letters or fewer; judged an affix on the review page (round 5)
-Paiwan,affix removed,Paiwan_d59f2e860-6909-f011-bd64-00155db40116,pa-,3 letters or fewer; judged an affix on the review page (round 5)
 Paiwan,affix removed,Paiwan_d92f5e860-6909-f011-bd64-00155db40116,sa-,3 letters or fewer; judged an affix on the review page (round 5)
-Paiwan,affix removed,Paiwan_d9afae860-6909-f011-bd64-00155db40116,tja-,3 letters or fewer; judged an affix on the review page (round 5)
 Paiwan,affix removed,Paiwan_da7f1e860-6909-f011-bd64-00155db40116,me-,3 letters or fewer; judged an affix on the review page (round 5)
-Paiwan,affix removed,Paiwan_dc3f7e860-6909-f011-bd64-00155db40116,sun-,3 letters or fewer; judged an affix on the review page (round 5)
+Paiwan,affix kept as a bound form (entries name it as their root),Paiwan_dc3f7e860-6909-f011-bd64-00155db40116,sun-,sun-
+Paiwan,affix kept as a bound form (entries name it as their root),Paiwan_d59f2e860-6909-f011-bd64-00155db40116,pa-,pa-
+Paiwan,affix kept as a bound form (entries name it as their root),Paiwan_d0eece860-6909-f011-bd64-00155db40116,-an,-an
+Paiwan,affix kept as a bound form (entries name it as their root),Paiwan_d9afae860-6909-f011-bd64-00155db40116,tja-,tja-
 Paiwan,merged (glottal-stop spellings),Paiwan_d01ece860-6909-f011-bd64-00155db40116,'eleng,into Paiwan_d42a4c27e-6909-f011-bd64-00155db40116 eleng
 Paiwan,merged (glottal-stop spellings),Paiwan_d1b90e166-6909-f011-bd64-00155db40116,'emuba,into Paiwan_d978fe166-6909-f011-bd64-00155db40116 emuba
 Paiwan,merged (glottal-stop spellings),Paiwan_d09ece860-6909-f011-bd64-00155db40116,'uac,into Paiwan_d4f86e166-6909-f011-bd64-00155db40116 uac
@@ -1434,18 +1446,19 @@ Paiwan,merged (glottal-stop spellings),Paiwan_d0cece860-6909-f011-bd64-00155db40
 Paiwan,merged (glottal-stop spellings),Paiwan_d0bece860-6909-f011-bd64-00155db40116,'unduziu,into Paiwan_dccebba84-6909-f011-bd64-00155db40116 unduziu
 Paiwan,root matched ignoring capitals and segmentation marks,Paiwan_d9690e166-6909-f011-bd64-00155db40116,caljebakangata,caljebak- -> caljebak
 Paiwan,root-only record added (ordinary spelling),Paiwan_droot-7a57cbf108b48b98,djiuding,first named by djemuling
+Paiwan,"root: split-off word, the headword's root is not part of it; no root written",Paiwan_d6161ca78-6909-f011-bd64-00155db40116-opt,kingiin,
 Paiwan,root-only record added (ordinary spelling),Paiwan_droot-9246f585ee81a59d,paria,first named by kaseparia
+Paiwan,"root: split-off word, the headword's root is not part of it; no root written",Paiwan_d2261ca78-6909-f011-bd64-00155db40116-opt,puqaqezeljanan,
 Paiwan,root-only record added (ordinary spelling),Paiwan_droot-6c7ea8eba4d3c3c3,singkiu,first named by kisingkiuan
-Paiwan,"root: names a removed affix, not written",Paiwan_d2a88e166-6909-f011-bd64-00155db40116,nisun,sun-
 Paiwan,root matched ignoring capitals and segmentation marks,Paiwan_d9790e166-6909-f011-bd64-00155db40116,pacaljebak,caljebak- -> caljebak
-Paiwan,"root: names a removed affix, not written",Paiwan_d45f1e860-6909-f011-bd64-00155db40116,pavelian,pa-
-Paiwan,"root: names a removed affix, not written",Paiwan_d8c8de166-6909-f011-bd64-00155db40116,pubasuan,-an
-Paiwan,"root: names a removed affix, not written",Paiwan_d8d8de166-6909-f011-bd64-00155db40116,pukisian,-an
 Paiwan,root-only record added (ordinary spelling),Paiwan_droot-63896b1d53bcc8ab,tevela,first named by temevela
-Paiwan,"root: names a removed affix, not written",Paiwan_d108ce166-6909-f011-bd64-00155db40116,tjalja,tja-
-Paiwan,"root: names a removed affix, not written",Paiwan_d2b88e166-6909-f011-bd64-00155db40116,tjanusun,sun-
-Paiwan,"root: names a removed affix, not written",Paiwan_d0f8ce166-6909-f011-bd64-00155db40116,tjatjengelay,tja-
 Paiwan,root-only record added (ordinary spelling),Paiwan_droot-fa5a250d94ee22ee,quljimazingay,first named by 'uljimazingay
+Paiwan,record decision: remove_translation,Paiwan_daf17d272-6909-f011-bd64-00155db40116,,tjaptjap | . | 
+Paiwan,record decision: remove_translation,Paiwan_dfa17d272-6909-f011-bd64-00155db40116,,undu | . | 
+Paiwan,record decision: remove_translation,Paiwan_d98f1e860-6909-f011-bd64-00155db40116,,palic | palic2 | 
+Paiwan,record decision: remove_record,Paiwan_d6161ca78-6909-f011-bd64-00155db40116-opt,,kingiin | 議員 | 
+Paiwan,record decision: remove_record,Paiwan_d2261ca78-6909-f011-bd64-00155db40116,,keisacukiuku (借詞) | 警察局 | 
+Paiwan,record decision: add_form_note,Paiwan_d8412d272-6909-f011-bd64-00155db40116,,keisacukiuku | 警察局 | 借詞
 Puyuma,root-only record added (ordinary spelling),Puyuma_droot-a3b71ac99488b61c,dawilr,first named by ikadawilr
 Puyuma,root-only record added (ordinary spelling),Puyuma_droot-b27c86d2d6a34eff,kadruwan,first named by kadruwadruwan
 Puyuma,root-only record added (ordinary spelling),Puyuma_droot-62e72c8ac1f334a0,tulru,first named by kitulru
@@ -1470,6 +1483,7 @@ Puyuma,root-only record added (ordinary spelling),Puyuma_droot-4c6aafe9ed6b0ba6,
 Puyuma,root-only record added (ordinary spelling),Puyuma_droot-9b7ca082b870c30b,dawak,first named by padadawak
 Puyuma,root-only record added (written with a hyphen),Puyuma_droot-e8cedef37539b53a,-liwasay,first named by paliwasayaw
 Puyuma,root-only record added (ordinary spelling),Puyuma_droot-5c14662062c7ed39,pat,first named by pukaapat
+Puyuma,record decision: set_form (the entry already exists; this repeat removed),Puyuma_dc41d20c2-6d09-f011-bd64-00155db40116,makadare dra,makadare dra...
 Rukai,affix removed,Rukai_d26e3d880-7109-f011-bd64-00155db40116,wa-,3 letters or fewer; judged an affix on the review page (round 5)
 Rukai,affix removed,Rukai_d8a9de07a-7109-f011-bd64-00155db40116,ta-,3 letters or fewer; the gloss is a grammatical label or only a pronoun
 Rukai,root matched ignoring capitals and segmentation marks,Rukai_dcaf4ef6e-7109-f011-bd64-00155db40116,aikayyane,ikay -> Ikay
@@ -1501,56 +1515,56 @@ Rukai,root-only record added (ordinary spelling),Rukai_droot-e39771cbbda567a7,ap
 Rukai,root-only record added (ordinary spelling),Rukai_droot-51ab73b0cc2e8197,lribalribate,first named by walribalribate
 Rukai,root-only record added (ordinary spelling),Rukai_droot-adcb93f37a1d2ed7,mua,first named by wamua
 Rukai,root-only record added (ordinary spelling),Rukai_droot-294662488d08deeb,murumuru,first named by wamurumuru
-Saaroa,affix removed,Saaroa_d03b2abf4-e409-f011-bd64-00155db40116,arupa-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d076bb3ee-e409-f011-bd64-00155db40116,-tumuhlu,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d106cb3ee-e409-f011-bd64-00155db40116,-vura,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d12b1abf4-e409-f011-bd64-00155db40116,ara-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d1d66b3ee-e409-f011-bd64-00155db40116,muru-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d2363b3ee-e409-f011-bd64-00155db40116,kua-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d2b6ab3ee-e409-f011-bd64-00155db40116,tarua-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d2cb0abf4-e409-f011-bd64-00155db40116,apa-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d366bb3ee-e409-f011-bd64-00155db40116,-tʉʉtʉʉrʉ,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_d396bb3ee-e409-f011-bd64-00155db40116,-u,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_d54b7abf4-e409-f011-bd64-00155db40116,hli-,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_d5565b3ee-e409-f011-bd64-00155db40116,mati-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d58b8abf4-e409-f011-bd64-00155db40116,hlingi-,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_d67b3abf4-e409-f011-bd64-00155db40116,-caucau,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d6aafabf4-e409-f011-bd64-00155db40116,-capacapangʉ,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_d75b3abf4-e409-f011-bd64-00155db40116,cu-,3 letters or fewer; the gloss is a grammatical label or only a pronoun
-Saaroa,affix removed,Saaroa_d7b63b3ee-e409-f011-bd64-00155db40116,-laalangʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d8063b3ee-e409-f011-bd64-00155db40116,-lalaucu,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d8863b3ee-e409-f011-bd64-00155db40116,-langʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d8d66b3ee-e409-f011-bd64-00155db40116,-ngahlangahla,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_d9062b3ee-e409-f011-bd64-00155db40116,i-,3 letters or fewer; the gloss is a grammatical label or only a pronoun
-Saaroa,affix removed,Saaroa_d9763b3ee-e409-f011-bd64-00155db40116,-likapʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d9c67b3ee-e409-f011-bd64-00155db40116,pira-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d9d68b3ee-e409-f011-bd64-00155db40116,-saʉlahlʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d9e68b3ee-e409-f011-bd64-00155db40116,si-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d9eb0abf4-e409-f011-bd64-00155db40116,apu-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_d9eefa3fa-e409-f011-bd64-00155db40116,-hlupuu,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_d9f66b3ee-e409-f011-bd64-00155db40116,pa-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_da069b3ee-e409-f011-bd64-00155db40116,-talʉvʉngʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_da0efa3fa-e409-f011-bd64-00155db40116,-hlusuhlusu,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_da56bb3ee-e409-f011-bd64-00155db40116,-ʉlʉsʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_da762b3ee-e409-f011-bd64-00155db40116,-ili,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_da86bb3ee-e409-f011-bd64-00155db40116,-ʉngʉcʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_daa63b3ee-e409-f011-bd64-00155db40116,-lualua,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_db362b3ee-e409-f011-bd64-00155db40116,-isa,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_db467b3ee-e409-f011-bd64-00155db40116,pu-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_db562b3ee-e409-f011-bd64-00155db40116,-ita,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dbb62b3ee-e409-f011-bd64-00155db40116,-kaaka,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dc162b3ee-e409-f011-bd64-00155db40116,-kahlangʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dc163b3ee-e409-f011-bd64-00155db40116,-lʉmʉkʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dc463b3ee-e409-f011-bd64-00155db40116,-lʉngʉsʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dc46bb3ee-e409-f011-bd64-00155db40116,-vahlaʉvaʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dc563b3ee-e409-f011-bd64-00155db40116,-lʉpʉngʉ,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dc763b3ee-e409-f011-bd64-00155db40116,ma-,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dc767b3ee-e409-f011-bd64-00155db40116,-pucu,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_ddb65b3ee-e409-f011-bd64-00155db40116,mu-,3 letters or fewer; the gloss is a grammatical label or only a pronoun
 Saaroa,affix removed,Saaroa_de169b3ee-e409-f011-bd64-00155db40116,tapia-,the source's gloss or part of speech calls it an affix (綴)
 Saaroa,affix removed,Saaroa_de962b3ee-e409-f011-bd64-00155db40116,kia-,3 letters or fewer; the gloss is a grammatical label or only a pronoun
-Saaroa,affix removed,Saaroa_df668b3ee-e409-f011-bd64-00155db40116,-suuru,the source's gloss or part of speech calls it an affix (綴)
-Saaroa,affix removed,Saaroa_dfc6bb3ee-e409-f011-bd64-00155db40116,-virisi,the source's gloss or part of speech calls it an affix (綴)
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d8063b3ee-e409-f011-bd64-00155db40116,-lalaucu,-lalaucu
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dc163b3ee-e409-f011-bd64-00155db40116,-lʉmʉkʉ,-lʉmʉkʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d2cb0abf4-e409-f011-bd64-00155db40116,apa-,apa-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dbb62b3ee-e409-f011-bd64-00155db40116,-kaaka,-kaaka
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dc563b3ee-e409-f011-bd64-00155db40116,-lʉpʉngʉ,-lʉpʉngʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d8d66b3ee-e409-f011-bd64-00155db40116,-ngahlangahla,-ngahlangahla
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_da762b3ee-e409-f011-bd64-00155db40116,-ili,-ili
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d9eb0abf4-e409-f011-bd64-00155db40116,apu-,apu-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d12b1abf4-e409-f011-bd64-00155db40116,ara-,ara-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dc767b3ee-e409-f011-bd64-00155db40116,-pucu,-pucu
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d03b2abf4-e409-f011-bd64-00155db40116,arupa-,arupa-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dc46bb3ee-e409-f011-bd64-00155db40116,-vahlaʉvaʉ,-vahlaʉvaʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d106cb3ee-e409-f011-bd64-00155db40116,-vura,-vura
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d58b8abf4-e409-f011-bd64-00155db40116,hlingi-,hlingi-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_db467b3ee-e409-f011-bd64-00155db40116,pu-,pu-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dfc6bb3ee-e409-f011-bd64-00155db40116,-virisi,-virisi
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_db562b3ee-e409-f011-bd64-00155db40116,-ita,-ita
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_da069b3ee-e409-f011-bd64-00155db40116,-talʉvʉngʉ,-talʉvʉngʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_df668b3ee-e409-f011-bd64-00155db40116,-suuru,-suuru
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_da56bb3ee-e409-f011-bd64-00155db40116,-ʉlʉsʉ,-ʉlʉsʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dc162b3ee-e409-f011-bd64-00155db40116,-kahlangʉ,-kahlangʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d7b63b3ee-e409-f011-bd64-00155db40116,-laalangʉ,-laalangʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d8863b3ee-e409-f011-bd64-00155db40116,-langʉ,-langʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_daa63b3ee-e409-f011-bd64-00155db40116,-lualua,-lualua
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d2363b3ee-e409-f011-bd64-00155db40116,kua-,kua-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d9763b3ee-e409-f011-bd64-00155db40116,-likapʉ,-likapʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d076bb3ee-e409-f011-bd64-00155db40116,-tumuhlu,-tumuhlu
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_da86bb3ee-e409-f011-bd64-00155db40116,-ʉngʉcʉ,-ʉngʉcʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dc763b3ee-e409-f011-bd64-00155db40116,ma-,ma
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d9eefa3fa-e409-f011-bd64-00155db40116,-hlupuu,-hlupuu
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d9d68b3ee-e409-f011-bd64-00155db40116,-saʉlahlʉ,-saʉlahlʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_da0efa3fa-e409-f011-bd64-00155db40116,-hlusuhlusu,-hlusuhlusu
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d1d66b3ee-e409-f011-bd64-00155db40116,muru-,muru-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d366bb3ee-e409-f011-bd64-00155db40116,-tʉʉtʉʉrʉ,-tʉʉtʉʉrʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d6aafabf4-e409-f011-bd64-00155db40116,-capacapangʉ,-capacapangʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d9c67b3ee-e409-f011-bd64-00155db40116,pira-,pira-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_dc463b3ee-e409-f011-bd64-00155db40116,-lʉngʉsʉ,-lʉngʉsʉ
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d9e68b3ee-e409-f011-bd64-00155db40116,si-,si-
+Saaroa,affix kept as a bound form (entries name it as their root),Saaroa_d2b6ab3ee-e409-f011-bd64-00155db40116,tarua-,tarua-
 Saaroa,merged (glottal-stop spellings),Saaroa_db5ababf4-e409-f011-bd64-00155db40116,'ahliacuvunga,into Saaroa_dc4afabf4-e409-f011-bd64-00155db40116 ahliacuvunga
 Saaroa,merged (glottal-stop spellings),Saaroa_d68ababf4-e409-f011-bd64-00155db40116,'alaliamʉ,into Saaroa_dc7aeabf4-e409-f011-bd64-00155db40116 alaliamʉ
 Saaroa,merged (glottal-stop spellings),Saaroa_d6bacabf4-e409-f011-bd64-00155db40116,arisangʉ,into Saaroa_d2dacabf4-e409-f011-bd64-00155db40116 'arisangʉ
@@ -1567,43 +1581,20 @@ Saaroa,root-only record added (ordinary spelling),Saaroa_droot-3dc9b3eccac05e23,
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-37a3fea3d53411c4,ukirimi,first named by akikirikirimi
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-a622d6603b222460,alalamurua,first named by alalamuruana
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-0503dc868bb6c7e9,lumili,first named by aliili
-Saaroa,"root: names a removed affix, not written",Saaroa_d7f6db3ee-e409-f011-bd64-00155db40116,alilaalaucu,-lalaucu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-f6bcd90cc15b599d,alʉ,first named by alʉisa
-Saaroa,"root: names a removed affix, not written",Saaroa_d95a9abf4-e409-f011-bd64-00155db40116,alʉmʉkana,-lʉmʉkʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dbc6db3ee-e409-f011-bd64-00155db40116,alʉmʉkʉ,-lʉmʉkʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-1e2e50282e613a0b,masaihla,first named by amasaihla
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-5752c4843e074354,ami,first named by amia
-Saaroa,"root: names a removed affix, not written",Saaroa_d5b6cb3ee-e409-f011-bd64-00155db40116,apaamii,apa-
-Saaroa,"root: names a removed affix, not written",Saaroa_d5c6cb3ee-e409-f011-bd64-00155db40116,apaaruahlʉ,apa-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-f22f3eee2b28ddd8,maruaru,first named by apaaruaru
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-8e82c006cd2e0b24,maaʉngʉ,first named by apaaʉngʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-0e9451ec28777237,kumita,first named by apakita
-Saaroa,"root: names a removed affix, not written",Saaroa_d1a6db3ee-e409-f011-bd64-00155db40116,aparaakaaka,-kaaka
-Saaroa,"root: names a removed affix, not written",Saaroa_dc76db3ee-e409-f011-bd64-00155db40116,apatialʉpʉngʉ,-lʉpʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1a70b3ee-e409-f011-bd64-00155db40116,apatiangahlangahla,-ngahlangahla
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-6ce84f9e0af40b56,tikuru,first named by apatikuru
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-3b8463d73d4d338b,pausu'ulu,first named by apausu'ulu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-09a21ede7c22a3cf,miungu,first named by apiauungu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-790c7bf16753238a,milii,first named by apilii
-Saaroa,"root: names a removed affix, not written",Saaroa_d096db3ee-e409-f011-bd64-00155db40116,apuaili,-ili
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-2b3d2ba1195652c5,apuhlu,first named by apuapuhlaa
-Saaroa,"root: names a removed affix, not written",Saaroa_d616cb3ee-e409-f011-bd64-00155db40116,apuaualu,apu-
-Saaroa,"root: names a removed affix, not written",Saaroa_d636cb3ee-e409-f011-bd64-00155db40116,apuaupatʉ,apu-
-Saaroa,"root: names a removed affix, not written",Saaroa_d626cb3ee-e409-f011-bd64-00155db40116,apuaʉnʉmʉ,apu-
-Saaroa,"root: names a removed affix, not written",Saaroa_d606cb3ee-e409-f011-bd64-00155db40116,apusasiia,apu-
-Saaroa,"root: names a removed affix, not written",Saaroa_d196db3ee-e409-f011-bd64-00155db40116,araakaaka,-kaaka
-Saaroa,"root: names a removed affix, not written",Saaroa_d6c6cb3ee-e409-f011-bd64-00155db40116,aracahlia,ara-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-4b2e235bbf298f84,camai,first named by ariacamaia
-Saaroa,"root: names a removed affix, not written",Saaroa_d7b70b3ee-e409-f011-bd64-00155db40116,ariapucu,-pucu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-a573e3cbbc832e81,vahlituku,first named by arivahlituku
-Saaroa,"root: names a removed affix, not written",Saaroa_d766cb3ee-e409-f011-bd64-00155db40116,arupaatialu,arupa-
-Saaroa,"root: names a removed affix, not written",Saaroa_d776cb3ee-e409-f011-bd64-00155db40116,arupakakita,arupa-
-Saaroa,"root: names a removed affix, not written",Saaroa_d7a6cb3ee-e409-f011-bd64-00155db40116,arupakakitamana,arupa-
-Saaroa,"root: names a removed affix, not written",Saaroa_d786cb3ee-e409-f011-bd64-00155db40116,arupakari,arupa-
-Saaroa,"root: names a removed affix, not written",Saaroa_d7d6cb3ee-e409-f011-bd64-00155db40116,arupariatʉkʉ,arupa-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-5c8db38e3652fc6e,ausii,first named by ausiihlaisa
-Saaroa,"root: names a removed affix, not written",Saaroa_d81b7abf4-e409-f011-bd64-00155db40116,avahlaʉvaʉ,-vahlaʉvaʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dedb7abf4-e409-f011-bd64-00155db40116,avura,-vura
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-74efc7a865f952a8,ʉnʉmʉ,first named by aʉnʉmʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-e9077c5174c3532b,caalʉ,first named by cacaalʉa
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-58fb592f8be6ceb7,matavuhliu,first named by caipumatavuhliu
@@ -1612,255 +1603,108 @@ Saaroa,root-only record added (ordinary spelling),Saaroa_droot-6a56e02095e7e98c,
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-ffae0f844f3066d7,salia,first named by hlasali
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-ff75f9e722587664,angahli,first named by hliangahlahlana
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-f0f698912413d21a,marapihli,first named by hliaparapihli
-Saaroa,"root: names a removed affix, not written",Saaroa_df76cb3ee-e409-f011-bd64-00155db40116,hlihlingi,hlingi-
-Saaroa,"root: names a removed affix, not written",Saaroa_dd5a9abf4-e409-f011-bd64-00155db40116,hlikuringahlangahla,-ngahlangahla
-Saaroa,"root: names a removed affix, not written",Saaroa_ddc70b3ee-e409-f011-bd64-00155db40116,hlilʉmʉlʉmʉka,-lʉmʉkʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-167dcc8177229e3d,marucu,first named by hlimaru
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-6841b01c376e2e5c,hlimilavaiku,first named by hlimilavaiu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-f8a1ea304c59b2e5,musuturu,first named by hlimusuturu
-Saaroa,"root: names a removed affix, not written",Saaroa_df86cb3ee-e409-f011-bd64-00155db40116,hlingihlingi,hlingi-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-b7f34d11ca9fe219,patʉahlʉ,first named by hlipatʉahlʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d7370b3ee-e409-f011-bd64-00155db40116,hlipu'a,pu-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-5846a556781f58f9,mahlisarʉ,first named by hlisarʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-7854e31fc10a9781,uvura,first named by hlivura
-Saaroa,"root: names a removed affix, not written",Saaroa_da7b7abf4-e409-f011-bd64-00155db40116,iavirisa,-virisi
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-2c18b1a19f996b45,mana,first named by ihlaisamana
-Saaroa,"root: names a removed affix, not written",Saaroa_d166db3ee-e409-f011-bd64-00155db40116,ihlata,-ita
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-9489ba957235f7fd,iniciki,first named by inicita
-Saaroa,"root: names a removed affix, not written",Saaroa_d74aaabf4-e409-f011-bd64-00155db40116,italʉvʉngʉ,-talʉvʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1eaaabf4-e409-f011-bd64-00155db40116,karasuuru,-suuru
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-580eadb034813a16,tahlanahlamu,first named by kari tahlana
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-04c994dbc4fabe6f,kari,first named by karihla'alua
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-d0ce3969a9b80bf6,kavahlʉna,first named by kavahlʉisa
-Saaroa,"root: names a removed affix, not written",Saaroa_d0a6db3ee-e409-f011-bd64-00155db40116,kiaili,-ili
-Saaroa,"root: names a removed affix, not written",Saaroa_d1b70b3ee-e409-f011-bd64-00155db40116,kiangahlangahla,-ngahlangahla
-Saaroa,"root: names a removed affix, not written",Saaroa_dc7b1abf4-e409-f011-bd64-00155db40116,kiaʉlʉsʉ,-ʉlʉsʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-06bd69c12c076ffa,kiahlahlamuaku,first named by kihlamuhlamuhlamu
-Saaroa,"root: names a removed affix, not written",Saaroa_d206db3ee-e409-f011-bd64-00155db40116,kirakahlangʉ,-kahlangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1faaabf4-e409-f011-bd64-00155db40116,kirasuuru,-suuru
-Saaroa,"root: names a removed affix, not written",Saaroa_d746db3ee-e409-f011-bd64-00155db40116,kisualaalangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d896db3ee-e409-f011-bd64-00155db40116,kisualangʉ,-langʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dab6db3ee-e409-f011-bd64-00155db40116,kisualualu,-lualua
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-fd27c9ec59e0b18b,kumakikita,first named by kitaʉ a
-Saaroa,"root: names a removed affix, not written",Saaroa_dc8b1abf4-e409-f011-bd64-00155db40116,kiʉlʉsʉ,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1f6db3ee-e409-f011-bd64-00155db40116,kuakahlangʉ,-kahlangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d756db3ee-e409-f011-bd64-00155db40116,kualaalangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d8a6db3ee-e409-f011-bd64-00155db40116,kualangʉ,-langʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d3e6db3ee-e409-f011-bd64-00155db40116,kuamaini,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d3f6db3ee-e409-f011-bd64-00155db40116,kuamaivʉvʉrʉnga,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d406db3ee-e409-f011-bd64-00155db40116,kuamamahlipapu,kua-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-d0f8999dcec758ee,ruvana,first named by kuaruvaruvana
-Saaroa,"root: names a removed affix, not written",Saaroa_d416db3ee-e409-f011-bd64-00155db40116,kuasakasakavʉ,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d426db3ee-e409-f011-bd64-00155db40116,kuasiusu,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d436db3ee-e409-f011-bd64-00155db40116,kuatahlamʉ,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d446db3ee-e409-f011-bd64-00155db40116,kuatakuliacʉa,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d456db3ee-e409-f011-bd64-00155db40116,kuatiirii,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d476db3ee-e409-f011-bd64-00155db40116,kuatuutukurau,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d486db3ee-e409-f011-bd64-00155db40116,kuauliulivi,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d496db3ee-e409-f011-bd64-00155db40116,kuaʉlʉsʉ,kua-
-Saaroa,"root: names a removed affix, not written",Saaroa_d9b6db3ee-e409-f011-bd64-00155db40116,kulikapʉ,-likapʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d4a6db3ee-e409-f011-bd64-00155db40116,kumacu,kua-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-2da50378b3ae3bb5,kumakita,first named by kumakitakiia
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-3f77f921d3e550e1,ku,first named by kupi
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-8f0195dc76f1f530,kurarau,first named by kurarauna
-Saaroa,"root: names a removed affix, not written",Saaroa_d1da9abf4-e409-f011-bd64-00155db40116,kutumuhlu,-tumuhlu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-661464b9ec3cbe85,maci'icu,first named by kuupaci'i
-Saaroa,"root: names a removed affix, not written",Saaroa_dc86db3ee-e409-f011-bd64-00155db40116,kʉlʉpʉngʉ,-lʉpʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dc96db3ee-e409-f011-bd64-00155db40116,lalʉpʉngʉ,-lʉpʉngʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-46b30d8785703e5c,lumatipi,first named by latipi
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-468646db08c53b9b,pualiuhlu,first named by lualiuhlu
-Saaroa,"root: names a removed affix, not written",Saaroa_dbd6db3ee-e409-f011-bd64-00155db40116,lʉmʉmʉkʉ,-lʉmʉkʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-8ca5f4a7fc97cf38,umumana,first named by ma umuma
-Saaroa,"root: names a removed affix, not written",Saaroa_d766db3ee-e409-f011-bd64-00155db40116,maalaalangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d8b6db3ee-e409-f011-bd64-00155db40116,maalangʉ,-langʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d9d6db3ee-e409-f011-bd64-00155db40116,maalikapʉ,-likapʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dad6db3ee-e409-f011-bd64-00155db40116,maalualu,-lualua
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-00706dbc79b021b9,maaru,first named by maarucu
-Saaroa,"root: names a removed affix, not written",Saaroa_d1bb5abf4-e409-f011-bd64-00155db40116,maaʉngʉcʉ,-ʉngʉcʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-b3b7219a93220253,taisa,first named by mahlutaisa
-Saaroa,"root: names a removed affix, not written",Saaroa_d1c6db3ee-e409-f011-bd64-00155db40116,maiaakaaka,-kaaka
-Saaroa,"root: names a removed affix, not written",Saaroa_d7f70b3ee-e409-f011-bd64-00155db40116,maipapucu,-pucu
-Saaroa,"root: names a removed affix, not written",Saaroa_d22a9abf4-e409-f011-bd64-00155db40116,maisana,ma
-Saaroa,"root: names a removed affix, not written",Saaroa_da9b7abf4-e409-f011-bd64-00155db40116,maivavirisi,-virisi
-Saaroa,"root: names a removed affix, not written",Saaroa_da8b7abf4-e409-f011-bd64-00155db40116,maivirisi,-virisi
-Saaroa,"root: names a removed affix, not written",Saaroa_d776db3ee-e409-f011-bd64-00155db40116,makaalalangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d786db3ee-e409-f011-bd64-00155db40116,makahlualaangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d8e6db3ee-e409-f011-bd64-00155db40116,makahlualangʉ,-langʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d8c6db3ee-e409-f011-bd64-00155db40116,makalangʉ,-langʉ
+Saaroa,root matched ignoring capitals and segmentation marks,Saaroa_d22a9abf4-e409-f011-bd64-00155db40116,maisana,ma -> ma-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-b1de92cdad7bd48d,tavahlihla,first named by makatavahlihla
-Saaroa,"root: names a removed affix, not written",Saaroa_dc9b1abf4-e409-f011-bd64-00155db40116,makaʉlʉsʉ,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d216db3ee-e409-f011-bd64-00155db40116,makukahlangʉ,-kahlangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d0b6db3ee-e409-f011-bd64-00155db40116,malikiaili,-ili
-Saaroa,"root: names a removed affix, not written",Saaroa_d806db3ee-e409-f011-bd64-00155db40116,malilaalaucu,-lalaucu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-b09fe76bc00ff815,alusapʉ,first named by malusapʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-1de6d190c683cf5c,mamaini,first named by mamainiahlaina
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-5b18293eb983dddb,masu'una,first named by mamasu a
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-80cb35cf2f6ecb65,anaʉ,first named by manaʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-851d84b169e540ec,mapaci,first named by mapacina
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-c88cbace856718dc,apuhlarʉ,first named by mapuhlarʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1b6db3ee-e409-f011-bd64-00155db40116,maraakaaka,-kaaka
-Saaroa,"root: names a removed affix, not written",Saaroa_d036db3ee-e409-f011-bd64-00155db40116,marahlupu,-hlupuu
-Saaroa,"root: names a removed affix, not written",Saaroa_d046db3ee-e409-f011-bd64-00155db40116,marahlupuhlupu,-hlupuu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-f8ef28cbf071d92f,mapuhli,first named by marapuhli
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-1e409268d5af8997,tapu'aina,first named by maratatapu'ai
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-67d8d842a73b1c2b,marapici,first named by mariapici
-Saaroa,"root: names a removed affix, not written",Saaroa_d7d70b3ee-e409-f011-bd64-00155db40116,mariapucu,-pucu
-Saaroa,"root: names a removed affix, not written",Saaroa_d226db3ee-e409-f011-bd64-00155db40116,marikahlangʉ,-kahlangʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-74dc70ebfadcf019,sipangʉhlʉva,first named by maruapangʉhlʉvʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-f64860137c91e08a,atarʉngʉrʉ,first named by matarʉngʉrʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d236db3ee-e409-f011-bd64-00155db40116,matikahlangʉ,-kahlangʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-31e97f7313da45ac,atilavaʉ,first named by matilavaʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dca6db3ee-e409-f011-bd64-00155db40116,matilʉpʉngʉ,-lʉpʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1c70b3ee-e409-f011-bd64-00155db40116,matingahlangahla,-ngahlangahla
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-4b571365850570f6,matumuhlu,first named by matumuhlucu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-314694eafc9de3f6,mavacangʉaku,first named by mavacangiu i
-Saaroa,"root: names a removed affix, not written",Saaroa_d82b7abf4-e409-f011-bd64-00155db40116,mavahlaʉvaʉ,-vahlaʉvaʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-870c745741cc02d7,vahlita,first named by mavahlita
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-46e6bb8400e03769,iakauru,first named by miakauru
-Saaroa,"root: names a removed affix, not written",Saaroa_d7e70b3ee-e409-f011-bd64-00155db40116,miapucupucu,-pucu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-868ea1b4f10262ba,miararuma,first named by miararumana
-Saaroa,"root: names a removed affix, not written",Saaroa_d89aaabf4-e409-f011-bd64-00155db40116,miatalʉvʉngʉ,-talʉvʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_daab7abf4-e409-f011-bd64-00155db40116,miavirisi,-virisi
-Saaroa,"root: names a removed affix, not written",Saaroa_dcbb1abf4-e409-f011-bd64-00155db40116,miaʉlʉsʉ,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d0c6db3ee-e409-f011-bd64-00155db40116,mitaluaili,-ili
-Saaroa,"root: names a removed affix, not written",Saaroa_d75aaabf4-e409-f011-bd64-00155db40116,mitalʉvʉngʉ,-talʉvʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d7a6db3ee-e409-f011-bd64-00155db40116,mualaalangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d8f6db3ee-e409-f011-bd64-00155db40116,mualangʉ,-langʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d6ca9abf4-e409-f011-bd64-00155db40116,mualilikapʉ,-likapʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dac6db3ee-e409-f011-bd64-00155db40116,mualualu,-lualua
-Saaroa,"root: names a removed affix, not written",Saaroa_d6da9abf4-e409-f011-bd64-00155db40116,mualualunai,-lualua
-Saaroa,"root: names a removed affix, not written",Saaroa_de1a9abf4-e409-f011-bd64-00155db40116,muasaʉlahlʉ,-saʉlahlʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dccb1abf4-e409-f011-bd64-00155db40116,muaʉlʉsʉ,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d056db3ee-e409-f011-bd64-00155db40116,muhlusuhlusu,-hlusuhlusu
-Saaroa,"root: names a removed affix, not written",Saaroa_d9c6db3ee-e409-f011-bd64-00155db40116,mulikapʉ,-likapʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1d70b3ee-e409-f011-bd64-00155db40116,mungahlangahla,-ngahlangahla
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-4d5c6da899433872,muraravʉkʉ,first named by muravʉkʉ ka
-Saaroa,"root: names a removed affix, not written",Saaroa_df06fb3ee-e409-f011-bd64-00155db40116,murulaʉlaʉ,muru-
-Saaroa,"root: names a removed affix, not written",Saaroa_dee6fb3ee-e409-f011-bd64-00155db40116,murulʉlʉ,muru-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-daa0f9028164d89c,murumita,first named by murumitatahliariia
-Saaroa,"root: names a removed affix, not written",Saaroa_def6fb3ee-e409-f011-bd64-00155db40116,mururahlʉnga,muru-
-Saaroa,"root: names a removed affix, not written",Saaroa_ded6fb3ee-e409-f011-bd64-00155db40116,murutumuhlu,muru-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-fa7a13f4b785d28f,musala,first named by musalacu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-0747d6a51d6a1d9e,papuhla,first named by muupapuhla
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-02a77b33dd5a9883,muacʉkʉhlʉ,first named by mʉcʉkʉhlicu a
-Saaroa,"root: names a removed affix, not written",Saaroa_dcb6db3ee-e409-f011-bd64-00155db40116,mʉlʉpʉngʉ,-lʉpʉngʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-05be8aad53cc0848,ngaliku,first named by ngaliisa
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-e74fc8c64d3ed39f,marangʉrʉhla,first named by ngʉrʉhlaisa
-Saaroa,"root: names a removed affix, not written",Saaroa_d906db3ee-e409-f011-bd64-00155db40116,paahlulangʉ,-langʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1f70b3ee-e409-f011-bd64-00155db40116,paangahlangahla,-ngahlangahla
-Saaroa,"root: names a removed affix, not written",Saaroa_d8070b3ee-e409-f011-bd64-00155db40116,paapapucu,-pucu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-c0a8b702e1e01ad2,maarasaʉ,first named by paarasaʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-bda67f40ca4d1485,pahlusahli,first named by paasusahli
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-fc2da5b0d2775179,uumu,first named by paau
-Saaroa,"root: names a removed affix, not written",Saaroa_d7b6db3ee-e409-f011-bd64-00155db40116,pahlualaalangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dcdb1abf4-e409-f011-bd64-00155db40116,pahlʉlʉsa,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1e6db3ee-e409-f011-bd64-00155db40116,paiaakaaka,-kaaka
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-ab2df8347a9638df,marapakiaturua,first named by pakiaturuana
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-e6226f6fa07df65a,pakiaturuaku,first named by pakiturukia
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-248d5b47f9f94ca9,matarʉngʉrʉngʉ,first named by paratarʉngʉricu a
-Saaroa,"root: names a removed affix, not written",Saaroa_d8170b3ee-e409-f011-bd64-00155db40116,paripucupucu,-pucu
-Saaroa,"root: names a removed affix, not written",Saaroa_dabb7abf4-e409-f011-bd64-00155db40116,parivirisi,-virisi
-Saaroa,"root: names a removed affix, not written",Saaroa_d066db3ee-e409-f011-bd64-00155db40116,pasahlaluhlalusu,-hlusuhlusu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-e1edbddc601dc0a2,pasakulai,first named by pasakulaikiia
-Saaroa,"root: names a removed affix, not written",Saaroa_dcd6db3ee-e409-f011-bd64-00155db40116,pasalʉpʉngʉ,-lʉpʉngʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-c0dc59038bc44bc8,pasapucuaku,first named by pasapuucu
-Saaroa,"root: names a removed affix, not written",Saaroa_dceb1abf4-e409-f011-bd64-00155db40116,pasaʉlʉsʉ,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dcfb1abf4-e409-f011-bd64-00155db40116,pasiaʉlʉsʉ,-ʉlʉsʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-97819184741b32c8,mataingalʉ,first named by pataingalʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d1cb5abf4-e409-f011-bd64-00155db40116,pataʉngʉʉngʉcʉ,-ʉngʉcʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-8e013e589f2a6676,matialu,first named by patialu
-Saaroa,"root: names a removed affix, not written",Saaroa_d1e70b3ee-e409-f011-bd64-00155db40116,patingahlangahla,-ngahlangahla
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-027b9f4ed92fa148,patʉkʉ,first named by patʉkʉtana
-Saaroa,"root: names a removed affix, not written",Saaroa_de9b0abf4-e409-f011-bd64-00155db40116,patʉʉtʉʉrʉ,-tʉʉtʉʉrʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_da9aaabf4-e409-f011-bd64-00155db40116,paucacapacapangʉ,-capacapangʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-b00f0212c7167ed0,paʉcʉngʉ,first named by paʉcʉngiu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-dc8e6de5b4618d1f,pahlumiamiaisa,first named by pi pahlumiamia
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-ba3adbe2bb9d9bc7,papakalavungu,first named by pi papa'a ia
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-0ddd90b766a5b645,pasamiaku,first named by pi pasamia
-Saaroa,"root: names a removed affix, not written",Saaroa_d74a9abf4-e409-f011-bd64-00155db40116,piacapacapangʉ,-capacapangʉ
 Saaroa,root-only record added (written with a hyphen),Saaroa_droot-46b9ddc5ad3cd044,pi-,first named by piakulai
-Saaroa,"root: names a removed affix, not written",Saaroa_db2aaabf4-e409-f011-bd64-00155db40116,picapacapangʉ,-capacapangʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-dd0b8f597ff102b4,picua,first named by picumapaci
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-3418a22c63366a44,pihlingi,first named by pihlingina
-Saaroa,"root: names a removed affix, not written",Saaroa_daf6db3ee-e409-f011-bd64-00155db40116,pilaalualua,-lualua
-Saaroa,"root: names a removed affix, not written",Saaroa_d6b70b3ee-e409-f011-bd64-00155db40116,piracaucau,pira-
-Saaroa,"root: names a removed affix, not written",Saaroa_d6c70b3ee-e409-f011-bd64-00155db40116,piratuhluhlu,pira-
-Saaroa,"root: names a removed affix, not written",Saaroa_d8bb0abf4-e409-f011-bd64-00155db40116,piratumuhlu,-tumuhlu
-Saaroa,"root: names a removed affix, not written",Saaroa_d1d6db3ee-e409-f011-bd64-00155db40116,pisukaaka,-kaaka
-Saaroa,"root: names a removed affix, not written",Saaroa_d20aaabf4-e409-f011-bd64-00155db40116,pisuuru,-suuru
-Saaroa,"root: names a removed affix, not written",Saaroa_dd1ababf4-e409-f011-bd64-00155db40116,pualalangʉkia,-laalangʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-4a68d426458ae7d7,puatusu,first named by puatuatususuhlatʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d91b0abf4-e409-f011-bd64-00155db40116,puatʉʉtʉʉrʉ,-tʉʉtʉʉrʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-89e7749cefcf3187,vulaihli,first named by puavulaihli
-Saaroa,"root: names a removed affix, not written",Saaroa_dd0b1abf4-e409-f011-bd64-00155db40116,puaʉlʉsʉ,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d246db3ee-e409-f011-bd64-00155db40116,pukahlangʉ,-kahlangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d29b2abf4-e409-f011-bd64-00155db40116,puuaʉlʉsʉ,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d7470b3ee-e409-f011-bd64-00155db40116,pu'a,pu-
-Saaroa,"root: names a removed affix, not written",Saaroa_dcc6db3ee-e409-f011-bd64-00155db40116,pʉlʉpʉngʉ,-lʉpʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dc56db3ee-e409-f011-bd64-00155db40116,rualʉʉlʉngʉsʉ,-lʉngʉsʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-603b6a7c7602164d,rukurapa,first named by rukurapa ia
-Saaroa,"root: names a removed affix, not written",Saaroa_d2070b3ee-e409-f011-bd64-00155db40116,rungahla,-ngahlangahla
-Saaroa,"root: names a removed affix, not written",Saaroa_dacb7abf4-e409-f011-bd64-00155db40116,ruvirisi,-virisi
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-5895132aa90333bc,ararʉrʉmʉrʉa,first named by rʉrʉmʉrʉa
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-a4117d8e131046d9,ruavici,first named by saaruavica
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-577ff9f561be8cb4,sahli,first named by sahlimiatungusu
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-4088d71041f17cba,sapi,first named by sapisapia
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-dacb91e475a46ebe,siakilia,first named by siakiliana
-Saaroa,"root: names a removed affix, not written",Saaroa_de4a9abf4-e409-f011-bd64-00155db40116,siiriasangi,si-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-4a7463466efa6fe0,kilaliali,first named by sikilaliali
-Saaroa,"root: names a removed affix, not written",Saaroa_de5a9abf4-e409-f011-bd64-00155db40116,sipaasʉʉrʉpa,si-
-Saaroa,"root: names a removed affix, not written",Saaroa_df6adabf4-e409-f011-bd64-00155db40116,sipakuakahlangʉ,-kahlangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_de6a9abf4-e409-f011-bd64-00155db40116,sipaususa,si-
-Saaroa,"root: names a removed affix, not written",Saaroa_de8a9abf4-e409-f011-bd64-00155db40116,sitaluavaʉlana,si-
-Saaroa,"root: names a removed affix, not written",Saaroa_de9a9abf4-e409-f011-bd64-00155db40116,sitatʉkʉtʉka,si-
-Saaroa,"root: names a removed affix, not written",Saaroa_deaa9abf4-e409-f011-bd64-00155db40116,situahlahlama,si-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-9f17f695708378e3,vaasu,first named by taavaavaasu
-Saaroa,"root: names a removed affix, not written",Saaroa_d256db3ee-e409-f011-bd64-00155db40116,takahlangʉ,-kahlangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_da96cb3ee-e409-f011-bd64-00155db40116,takuacapacapangʉ,-capacapangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d2ab2abf4-e409-f011-bd64-00155db40116,takuaʉlʉsʉ,-ʉlʉsʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d8270b3ee-e409-f011-bd64-00155db40116,takupucupucu,-pucu
-Saaroa,"root: names a removed affix, not written",Saaroa_dcf6db3ee-e409-f011-bd64-00155db40116,takʉlʉpʉngʉ,-lʉpʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d0e6db3ee-e409-f011-bd64-00155db40116,talaaili,-ili
-Saaroa,"root: names a removed affix, not written",Saaroa_d7c6db3ee-e409-f011-bd64-00155db40116,talaalaalangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_db06db3ee-e409-f011-bd64-00155db40116,talalualua,-lualua
-Saaroa,"root: names a removed affix, not written",Saaroa_d0f6db3ee-e409-f011-bd64-00155db40116,tapiaili,-ili
-Saaroa,"root: names a removed affix, not written",Saaroa_ddbababf4-e409-f011-bd64-00155db40116,taruacucuvungana,tarua-
-Saaroa,"root: names a removed affix, not written",Saaroa_dd9ababf4-e409-f011-bd64-00155db40116,taruamahlipapu,tarua-
-Saaroa,"root: names a removed affix, not written",Saaroa_ddaababf4-e409-f011-bd64-00155db40116,taruana,tarua-
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-8a033d402d94eb2f,tarutʉahlʉ,first named by taruatʉahlʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-c906a252b4a95c5e,ta'ʉhla,first named by ta'ʉhlana
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-c103d480b2d5a21c,tihla'ahlʉ,first named by tihla'ahlʉisa
-Saaroa,"root: names a removed affix, not written",Saaroa_d7d6db3ee-e409-f011-bd64-00155db40116,tualaalangʉ,-laalangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_d916db3ee-e409-f011-bd64-00155db40116,tualangʉ,-langʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-f8ce4a542614c839,tuapihli,first named by tuapiapihla
-Saaroa,"root: names a removed affix, not written",Saaroa_d266db3ee-e409-f011-bd64-00155db40116,tumakahlangʉ,-kahlangʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dd06db3ee-e409-f011-bd64-00155db40116,tumalʉpʉngʉ,-lʉpʉngʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-dd2573139f10bbde,tumimahla,first named by tumatimahla
-Saaroa,"root: names a removed affix, not written",Saaroa_d2bb2abf4-e409-f011-bd64-00155db40116,tumaʉlʉsʉ,-ʉlʉsʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-aa75840e4a36d2ea,ucani,first named by tumucaniaari
-Saaroa,"root: names a removed affix, not written",Saaroa_ddab0abf4-e409-f011-bd64-00155db40116,ulualʉpʉngʉ,-lʉpʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_dd16db3ee-e409-f011-bd64-00155db40116,umalilʉpʉngʉ,-lʉpʉngʉ
-Saaroa,"root: names a removed affix, not written",Saaroa_df7b0abf4-e409-f011-bd64-00155db40116,umalualuaku,-lualua
-Saaroa,"root: names a removed affix, not written",Saaroa_d2cb2abf4-e409-f011-bd64-00155db40116,umariaʉlʉsʉ,-ʉlʉsʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-67bc59aa083ae0f6,vurauhlu,first named by vuuvurauhlua
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-78ec5cd7ae2ebd14,ʉhlarʉ,first named by ʉhlaʉhlarʉ
 Saaroa,root-only record added (ordinary spelling),Saaroa_droot-9cf47d71dc2a656d,takuhluhla,first named by 'ahlipaputakuhluhla
-Saisiyat,affix removed,Saisiyat_d0b03828f-df09-f011-bd64-00155db40116,San-,the source's gloss or part of speech calls it an affix (綴)
 Saisiyat,affix removed,Saisiyat_d0fbf8989-df09-f011-bd64-00155db40116,kin-,3 letters or fewer; judged an affix on the review page (round 5)
-Saisiyat,affix removed,Saisiyat_d2f05828f-df09-f011-bd64-00155db40116,taka-,the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_d5309828f-df09-f011-bd64-00155db40116,'iS-,the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_d6e05828f-df09-f011-bd64-00155db40116,tani-,the source's gloss or part of speech calls it an affix (綴)
 Saisiyat,affix removed,Saisiyat_d834e7a95-df09-f011-bd64-00155db40116,-riyae',the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_da205828f-df09-f011-bd64-00155db40116,taSi-,the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_da8bd8989-df09-f011-bd64-00155db40116,-hae:ae',the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_db106828f-df09-f011-bd64-00155db40116,ti-,the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_dbd04828f-df09-f011-bd64-00155db40116,Si-,the source's gloss or part of speech calls it an affix (綴)
 Saisiyat,affix removed,Saisiyat_dcfc18989-df09-f011-bd64-00155db40116,-masak,the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_dd403828f-df09-f011-bd64-00155db40116,Sil-,the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_dd807828f-df09-f011-bd64-00155db40116,'alno-,the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_ddc08828f-df09-f011-bd64-00155db40116,'il-,the source's gloss or part of speech calls it an affix (綴)
 Saisiyat,affix removed,Saisiyat_de8c38989-df09-f011-bd64-00155db40116,pan-,the source's gloss or part of speech calls it an affix (綴)
-Saisiyat,affix removed,Saisiyat_ded07828f-df09-f011-bd64-00155db40116,'al-,the source's gloss or part of speech calls it an affix (綴)
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_d0b03828f-df09-f011-bd64-00155db40116,San-,San-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_dd403828f-df09-f011-bd64-00155db40116,Sil-,Sil-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_dbd04828f-df09-f011-bd64-00155db40116,Si-,Si-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_da8bd8989-df09-f011-bd64-00155db40116,-hae:ae',-hae:ae'
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_dd807828f-df09-f011-bd64-00155db40116,'alno-,'alno-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_ddc08828f-df09-f011-bd64-00155db40116,'il-,'il-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_da205828f-df09-f011-bd64-00155db40116,taSi-,taSi-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_d2f05828f-df09-f011-bd64-00155db40116,taka-,taka-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_d6e05828f-df09-f011-bd64-00155db40116,tani-,tani-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_db106828f-df09-f011-bd64-00155db40116,ti-,ti-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_ded07828f-df09-f011-bd64-00155db40116,'al-,'al-
+Saisiyat,affix kept as a bound form (entries name it as their root),Saisiyat_d5309828f-df09-f011-bd64-00155db40116,'iS-,'iS-
 Saisiyat,merged (glottal-stop spellings),Saisiyat_d0b05828f-df09-f011-bd64-00155db40116,So'pih,into Saisiyat_df804828f-df09-f011-bd64-00155db40116 Sopih
 Saisiyat,merged (glottal-stop spellings),Saisiyat_d9f09828f-df09-f011-bd64-00155db40116,'alkoysiya,into Saisiyat_dd407828f-df09-f011-bd64-00155db40116 'alkoysiya'
 Saisiyat,merged (glottal-stop spellings),Saisiyat_d5b09828f-df09-f011-bd64-00155db40116,'ititi'an,into Saisiyat_d5e09828f-df09-f011-bd64-00155db40116 'it'iti'an
@@ -1877,20 +1721,9 @@ Saisiyat,merged (glottal-stop spellings),Saisiyat_df305828f-df09-f011-bd64-00155
 Saisiyat,merged (glottal-stop spellings),Saisiyat_df405828f-df09-f011-bd64-00155db40116,ta'ngoray,into Saisiyat_d7405828f-df09-f011-bd64-00155db40116 tangoray
 Saisiyat,merged (glottal-stop spellings),Saisiyat_d310f828f-df09-f011-bd64-00155db40116,ta'pik,into Saisiyat_d8705828f-df09-f011-bd64-00155db40116 tapik
 Saisiyat,merged (glottal-stop spellings),Saisiyat_dd706828f-df09-f011-bd64-00155db40116,tomamol,into Saisiyat_de806828f-df09-f011-bd64-00155db40116 toma'mol
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d1b03828f-df09-f011-bd64-00155db40116,SanSan'aSay,San-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d0d03828f-df09-f011-bd64-00155db40116,Sananaw,San-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d1503828f-df09-f011-bd64-00155db40116,Sanibih,San-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d1703828f-df09-f011-bd64-00155db40116,Sanmasak,San-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d1803828f-df09-f011-bd64-00155db40116,Sanmotot,San-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d2103828f-df09-f011-bd64-00155db40116,San'ilaw,San-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-53be9853fa4333fd,haehoway,first named by Sihahoway
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dd203828f-df09-f011-bd64-00155db40116,Sil'elngih,Sil-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-b51f20bafbdffe34,porok,first named by Siporok
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-48ab06596ad6c327,'oeteoh,first named by Siyapoetoeh
-Saisiyat,"root: names a removed affix, not written",Saisiyat_da304828f-df09-f011-bd64-00155db40116,Si'aSay,Si-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_db104828f-df09-f011-bd64-00155db40116,Si'i:zo',Si-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_db904828f-df09-f011-bd64-00155db40116,Si'oehaez,Si-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_db204828f-df09-f011-bd64-00155db40116,Si'ohay,Si-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-99b8e2d7a89f4738,Sobae:oeh,first named by Sobae:oehen
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-494aac986cd2e7d7,Sinibih,first named by Sominibih
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-a3492dc1fa698e74,howar,first named by hahawar
@@ -1903,73 +1736,138 @@ Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-38bf85536b091
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-65426c32b42cbb9d,timtim,first named by katimtim
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-854594ea2662d44f,kasaw,first named by ka'ilkashawan
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-615ab5695413bedd,'omaS,first named by ka'omaSen
-Saisiyat,"root: names a removed affix, not written",Saisiyat_decbf8989-df09-f011-bd64-00155db40116,konhae:ae',-hae:ae'
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dedbf8989-df09-f011-bd64-00155db40116,konhae:ae'ani,-hae:ae'
 Saisiyat,root-only record added (written with a hyphen),Saisiyat_droot-8a5a6e45fd045c05,maS-,first named by maSkalkalaeh
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d7bc18989-df09-f011-bd64-00155db40116,malno-,'alno-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-46c26f1b0b6a8648,ziza,first named by mayziza
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d59c28989-df09-f011-bd64-00155db40116,mil-,'il-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-53641b8848722424,'iltamako',first named by miltamako'
 Saisiyat,root matched differing only by ' or ^,Saisiyat_dbfc28989-df09-f011-bd64-00155db40116,miriri:i','iriri':i' -> 'iriri:i'
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-bc5575061df10526,'ohae:ae',first named by monhae:ae'
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-4060d1e80a5c5ced,haka,first named by nakara:
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-0b7ff28d42910f1e,'as'asay,first named by pak'as'asay
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-8ddc9226f1cb90d6,lomikas,first named by palomikas
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dd7c38989-df09-f011-bd64-00155db40116,panhae:ae',-hae:ae'
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-8a086b7a5e663070,tae'aes,first named by patae'aes
 Saisiyat,root matched differing only by ' or ^,Saisiyat_dcf0b828f-df09-f011-bd64-00155db40116,payziza'en,payziza' -> payziza
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dddc48989-df09-f011-bd64-00155db40116,pa'ilhaehae:ae'en,-hae:ae'
-Saisiyat,"root: names a removed affix, not written",Saisiyat_df70a828f-df09-f011-bd64-00155db40116,pa'il'iyo'en,'il-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-6de0091f870c8eb3,peleng,first named by pelpelengan
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d6cc58989-df09-f011-bd64-00155db40116,ponhae:ae',-hae:ae'
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-ee8c17514c5b5a53,sa:yae',first named by sa:yae'an
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-eeeb3fe453b984b8,sakep,first named by sasakepan
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-6dcef3ce348eab18,siblaeh,first named by siblaehan
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-6a12470b64726239,ta:oS,first named by ta:oSon
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d9b05828f-df09-f011-bd64-00155db40116,taSimalat,taSi-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d844f7a95-df09-f011-bd64-00155db40116,taSize:ez,taSi-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d2805828f-df09-f011-bd64-00155db40116,takahiza,taka-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d6805828f-df09-f011-bd64-00155db40116,taniSaypapa:aS,tani-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d6905828f-df09-f011-bd64-00155db40116,taniSowaw,tani-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d6a05828f-df09-f011-bd64-00155db40116,taniSo'on,tani-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d6b05828f-df09-f011-bd64-00155db40116,taniyaba',tani-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d6d05828f-df09-f011-bd64-00155db40116,tani'oya',tani-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-9ab36582148856ec,talokoy,first named by tatalokoy
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-f7ac19557466d31a,tat'eS,first named by tat'eSen
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-02e46fa6f96cb150,SiSil,first named by tiSiSil
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d2506828f-df09-f011-bd64-00155db40116,tibaehko',ti-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d2a06828f-df09-f011-bd64-00155db40116,tiboe:oe',ti-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d2806828f-df09-f011-bd64-00155db40116,tiboway,ti-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d2d06828f-df09-f011-bd64-00155db40116,tihae:ae',-hae:ae'
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d3806828f-df09-f011-bd64-00155db40116,tikaehaew,ti-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-6017c914236ae209,katkaw,first named by tikakaw
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4806828f-df09-f011-bd64-00155db40116,tilhae:ae',-hae:ae'
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-e252568a44b4c8d6,ti'oetoeh,first named by tini'oetoeh
-Saisiyat,"root: names a removed affix, not written",Saisiyat_da706828f-df09-f011-bd64-00155db40116,ti'anhi',ti-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-293a25416aae8475,tasalaz,first named by tomasalaz
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dc407828f-df09-f011-bd64-00155db40116,'alhae:ae','al-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dc307828f-df09-f011-bd64-00155db40116,'alhaehae'oe:,'al-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d920c828f-df09-f011-bd64-00155db40116,'alho:ot,'al-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dd707828f-df09-f011-bd64-00155db40116,'alnoSaySiyat,'alno-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dd607828f-df09-f011-bd64-00155db40116,'alnomoto:,'alno-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_de007828f-df09-f011-bd64-00155db40116,'alra:i','al-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_de307828f-df09-f011-bd64-00155db40116,'altikal,'al-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4309828f-df09-f011-bd64-00155db40116,'iSbabangoe','iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4409828f-df09-f011-bd64-00155db40116,'iSkakowa:om,'iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4709828f-df09-f011-bd64-00155db40116,'iSlalba','iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4809828f-df09-f011-bd64-00155db40116,'iSlal'i:,'iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4909828f-df09-f011-bd64-00155db40116,'iSmamorok,'iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d5009828f-df09-f011-bd64-00155db40116,'iSra:yo','iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4d09828f-df09-f011-bd64-00155db40116,'iSraki','iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4e09828f-df09-f011-bd64-00155db40116,'iSrara:ang,'iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d4f09828f-df09-f011-bd64-00155db40116,'iSrarhoe','iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d5109828f-df09-f011-bd64-00155db40116,'iSwawalo','iS-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d5209828f-df09-f011-bd64-00155db40116,'iS'ae'aehoe','iS-
 Saisiyat,root-only record added (ordinary spelling),Saisiyat_droot-be2500104ca8d3bd,te'wes,first named by 'ikababoesoe'an
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dd308828f-df09-f011-bd64-00155db40116,'ilbalbalay,'il-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_d084f7a95-df09-f011-bd64-00155db40116,'iliso:,'il-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_ddc09828f-df09-f011-bd64-00155db40116,'ilkashaw,'il-
-Saisiyat,"root: names a removed affix, not written",Saisiyat_dd408828f-df09-f011-bd64-00155db40116,'ilkasnaw,'il-
+Saisiyat,record decision: strip_from_translation,Saisiyat_d5f4b7a95-df09-f011-bd64-00155db40116,,hakamatortoroe' | 當老師（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d89bd8989-df09-f011-bd64-00155db40116,,hayza' | 有（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dfdbd8989-df09-f011-bd64-00155db40116,,hinkosiza: | 轉向（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dbe09828f-df09-f011-bd64-00155db40116,,hoSoe'an | 床底（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd909828f-df09-f011-bd64-00155db40116,,i | 連語（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d054c7a95-df09-f011-bd64-00155db40116,,kabih | 旁邊（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d990d828f-df09-f011-bd64-00155db40116,,kapaSket | 頭飾（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd4487a95-df09-f011-bd64-00155db40116,,kapa'onhaelan | 朋友；同學（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd04b7a95-df09-f011-bd64-00155db40116,,katal'izaeh | 裝飾品（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d8d0a828f-df09-f011-bd64-00155db40116,,kati'aelae'an | 前面（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d9b4e7a95-df09-f011-bd64-00155db40116,,ka'ina'an | 母親；媽媽（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d5c4c7a95-df09-f011-bd64-00155db40116,,kitoyae'an | 餓的樣子（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d16c08989-df09-f011-bd64-00155db40116,,korkoring | 孩子；小孩（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d45c28989-df09-f011-bd64-00155db40116,,mae'iyaeh | 人（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d23c28989-df09-f011-bd64-00155db40116,,ma'onhael | 一起（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_da4c28989-df09-f011-bd64-00155db40116,,minSa'la' | 先行（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dbfc28989-df09-f011-bd64-00155db40116,,miriri:i' | 站（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d59c48989-df09-f011-bd64-00155db40116,,paSraya' | 砍（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd54b7a95-df09-f011-bd64-00155db40116,,pakhinghingha'an | 一半；一樣（平均）（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d8dc38989-df09-f011-bd64-00155db40116,,pakpaka'alo'an | 非常可憐的樣子（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_deec38989-df09-f011-bd64-00155db40116,,pangrang | 鳳梨（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd9c48989-df09-f011-bd64-00155db40116,,pa'aewhay | 壞；不好（使動）（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d5d4d7a95-df09-f011-bd64-00155db40116,,pinaehrahrangan | 談過的；約定好的（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d2fc58989-df09-f011-bd64-00155db40116,,pinatiyay | 田裡（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d5c507a95-df09-f011-bd64-00155db40116,,pisozan | 有汗毛的樣子（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d5dc58989-df09-f011-bd64-00155db40116,,pit'aza' | 播種祭（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dfdc58989-df09-f011-bd64-00155db40116,,ra:ma' | 雨傘（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d314d7a95-df09-f011-bd64-00155db40116,,ritinSiya' | 腳踏車；單車（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d94c68989-df09-f011-bd64-00155db40116,,sawki' | 披草刀（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd602828f-df09-f011-bd64-00155db40116,,soma'oe' | 贈送（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_def02828f-df09-f011-bd64-00155db40116,,sowiti' | 一點；一些（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d0e06828f-df09-f011-bd64-00155db40116,,taew'an | 家（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dc84d7a95-df09-f011-bd64-00155db40116,,takonre're' | 來壓住（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d044d7a95-df09-f011-bd64-00155db40116,,tepeSani | 吐口水（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d044d7a95-df09-f011-bd64-00155db40116,,tepeSani | 吐出（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_da806828f-df09-f011-bd64-00155db40116,,ti'a' | 針（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_db14f7a95-df09-f011-bd64-00155db40116,,wa'ae' | 水鹿（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d8107828f-df09-f011-bd64-00155db40116,,yako | 我（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d884a7a95-df09-f011-bd64-00155db40116,,'aSkani | 被放入（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d874a7a95-df09-f011-bd64-00155db40116,,'aS'aSay | 浪費（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d8f08828f-df09-f011-bd64-00155db40116,,'aehae' | 一（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d9108828f-df09-f011-bd64-00155db40116,,'aehis | 酸（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d9208828f-df09-f011-bd64-00155db40116,,'aehoe' | 狗（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d814a7a95-df09-f011-bd64-00155db40116,,'aelaw | 魚（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d894a7a95-df09-f011-bd64-00155db40116,,'aewhay | 壞；不好（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_da34d7a95-df09-f011-bd64-00155db40116,,'aewlang | 棵；株（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d9f08828f-df09-f011-bd64-00155db40116,,'aewpir | 地瓜；甘薯（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_da308828f-df09-f011-bd64-00155db40116,,'ae'ay | 腳（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_db707828f-df09-f011-bd64-00155db40116,,'akoey | 多（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd34a7a95-df09-f011-bd64-00155db40116,,'aloloS | 覆蓋（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_de607828f-df09-f011-bd64-00155db40116,,'al'alihan | 近（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_de907828f-df09-f011-bd64-00155db40116,,'al'alingo' | 未成熟（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_de907828f-df09-f011-bd64-00155db40116,,'al'alingo' | 幼果；雛果（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_df807828f-df09-f011-bd64-00155db40116,,'ampowa' | 為什麼（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_df807828f-df09-f011-bd64-00155db40116,,'ampowa' | 怎麼；為什麼（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d0508828f-df09-f011-bd64-00155db40116,,'angiS | 兇；狠（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d1008828f-df09-f011-bd64-00155db40116,,'araSen | 帶（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d9409828f-df09-f011-bd64-00155db40116,,'a'amar | 犁田的工具（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d034d7a95-df09-f011-bd64-00155db40116,,'elngihan | 黑色（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d034d7a95-df09-f011-bd64-00155db40116,,'elngihan | 黑（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd10c828f-df09-f011-bd64-00155db40116,,'i:zo' | 裡面（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd208828f-df09-f011-bd64-00155db40116,,'ila'ino' | 去哪裡（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_ddd08828f-df09-f011-bd64-00155db40116,,'ima | …的（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_daa4d7a95-df09-f011-bd64-00155db40116,,'inaSkan | 放置（完成式）（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dfd4b7a95-df09-f011-bd64-00155db40116,,'inalibih | 帶回的；帶回（完成）（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dea08828f-df09-f011-bd64-00155db40116,,'inaraS | 帶（完成）（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d5a4c7a95-df09-f011-bd64-00155db40116,,'inaro' | 長（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_def08828f-df09-f011-bd64-00155db40116,,'inay | 來自（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d1809828f-df09-f011-bd64-00155db40116,,'ino:ol | 留（完成）（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d0f09828f-df09-f011-bd64-00155db40116,,'inokay | 沒有（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d1e09828f-df09-f011-bd64-00155db40116,,'insa'an | 待會兒；等一下（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_db8497a95-df09-f011-bd64-00155db40116,,'isahini | 現在（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d5d09828f-df09-f011-bd64-00155db40116,,'itoSan | 短（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d6a09828f-df09-f011-bd64-00155db40116,,'iyahinboe' | 尿急；想尿尿（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d6c09828f-df09-f011-bd64-00155db40116,,'iyakin | 我（受格）（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d554b7a95-df09-f011-bd64-00155db40116,,'iyangen | 搓撚成線（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d554b7a95-df09-f011-bd64-00155db40116,,'iyangen | 搓成線（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d724d7a95-df09-f011-bd64-00155db40116,,'iyapiyak | 壓扁（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d014c7a95-df09-f011-bd64-00155db40116,,'iyawazwaz | 半夜（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dc80c828f-df09-f011-bd64-00155db40116,,'iyo' | 藥（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d8c0b828f-df09-f011-bd64-00155db40116,,'izi' | 別；不（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dca0c828f-df09-f011-bd64-00155db40116,,'i'ini' | 還未（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d1c0e828f-df09-f011-bd64-00155db40116,,'oeboeh | 羽毛（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_de00a828f-df09-f011-bd64-00155db40116,,'oem'oemaehan | 山上；山林（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d510e828f-df09-f011-bd64-00155db40116,,'oes'oeso'an | 山上（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d510e828f-df09-f011-bd64-00155db40116,,'oes'oeso'an | 芒草叢；山上（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dc70d828f-df09-f011-bd64-00155db40116,,'okay | 沒有（否定詞）（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dc04e7a95-df09-f011-bd64-00155db40116,,'oka' | 不是（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dc04e7a95-df09-f011-bd64-00155db40116,,'oka' | 沒有（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dcc0d828f-df09-f011-bd64-00155db40116,,'okik | 沒有；不（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd20d828f-df09-f011-bd64-00155db40116,,'ol'olae'an | 小（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d320f828f-df09-f011-bd64-00155db40116,,'oma:ih | 叫喚（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_de20a828f-df09-f011-bd64-00155db40116,,'omahowiS | 介意；傷心（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_ddf4a7a95-df09-f011-bd64-00155db40116,,'omalep | 狩獵（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dd90d828f-df09-f011-bd64-00155db40116,,'omam'amoeh | 趕快（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_dda0d828f-df09-f011-bd64-00155db40116,,'omangang | 罵（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_de20d828f-df09-f011-bd64-00155db40116,,'omaySi' | 懷孕（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d580e828f-df09-f011-bd64-00155db40116,,'omazip | 削（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d5f0c828f-df09-f011-bd64-00155db40116,,'omoral | 下雨（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d120e828f-df09-f011-bd64-00155db40116,,'oyaeh | 也；還（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d110e828f-df09-f011-bd64-00155db40116,,'oya' | 媽媽；母親（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d110e828f-df09-f011-bd64-00155db40116,,'oya' | 媽媽（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: strip_from_translation,Saisiyat_d170e828f-df09-f011-bd64-00155db40116,,'o'owa' | 嬰兒；娃娃（重複的詞彙） | （重複的詞彙）
+Saisiyat,record decision: reference_to_note,Saisiyat_d5703828f-df09-f011-bd64-00155db40116,,Sa' | 說（同 koSa'） | （同 koSa'）
+Saisiyat,record decision: reference_to_note,Saisiyat_d0ebd8989-df09-f011-bd64-00155db40116,,bo:ay | 給（同be:ay） | （同be:ay）
+Saisiyat,record decision: reference_to_note,Saisiyat_d6bc18989-df09-f011-bd64-00155db40116,,kamanra:an | 男生（同kamanmanra:an） | （同kamanmanra:an）
+Saisiyat,record decision: reference_to_note,Saisiyat_d39c48989-df09-f011-bd64-00155db40116,,pas'el | 生長（同pase'el） | （同pase'el）
+Saisiyat,record decision: reference_to_note,Saisiyat_d7d06828f-df09-f011-bd64-00155db40116,,tinosas'i: | 外號（同tawsas'i:） | （同tawsas'i:）
+Saisiyat,record decision: reference_to_note,Saisiyat_d8a07828f-df09-f011-bd64-00155db40116,,ya:o | 我（同yako） | （同yako）
+Saisiyat,record decision: reference_to_note,Saisiyat_d7908828f-df09-f011-bd64-00155db40116,,'a'leb | 門（同'a'eleb ） | （同'a'eleb ）
 Sakizaya,merged (glottal-stop spellings),Sakizaya_d4af9b20d-e309-f011-bd64-00155db40116,biluwa',into Sakizaya_df0ffb20d-e309-f011-bd64-00155db40116 biluwa
 Sakizaya,merged (glottal-stop spellings),Sakizaya_d2f3fab13-e309-f011-bd64-00155db40116,iciba',into Sakizaya_de803b30d-e309-f011-bd64-00155db40116 iciba
 Sakizaya,merged (glottal-stop spellings),Sakizaya_d3e3fab13-e309-f011-bd64-00155db40116,lumenia'y,into Sakizaya_dbb04b30d-e309-f011-bd64-00155db40116 lumeni'ay
@@ -2034,6 +1932,35 @@ Sakizaya,root-only record added (ordinary spelling),Sakizaya_droot-f17b54ba567da
 Sakizaya,root-only record added (ordinary spelling),Sakizaya_droot-7993e67d123f076a,cukap,first named by sicukap
 Sakizaya,root-only record added (ordinary spelling),Sakizaya_droot-b9f8bd4a8222760a,kuyu,first named by sikuyu
 Sakizaya,root-only record added (ordinary spelling),Sakizaya_droot-84ec362f3898a73b,kikul,first named by tanukikul
+Sakizaya,record decision: remove_translation,Sakizaya_da749ab13-e309-f011-bd64-00155db40116,,misengel | misengel | 
+Sakizaya,record decision: remove_translation,Sakizaya_d543fab13-e309-f011-bd64-00155db40116,,sawni | sawni | 
+Sakizaya,record decision: strip_from_translation,Sakizaya_d1a06b30d-e309-f011-bd64-00155db40116,,a macilal | 出太陽（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d4f08b30d-e309-f011-bd64-00155db40116,,a palekal | 舉辦（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d44f7b20d-e309-f011-bd64-00155db40116,,adidi' | 小、一點點（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d0841ab13-e309-f011-bd64-00155db40116,,adidi'ay | 小的（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d8ef7b20d-e309-f011-bd64-00155db40116,,asu'ay | 好吃的（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d90f7b20d-e309-f011-bd64-00155db40116,,asu'en | 好吃（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d9ef9b20d-e309-f011-bd64-00155db40116,,buyu' | 山（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_df908b30d-e309-f011-bd64-00155db40116,,dibu | 巢（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d1141ab13-e309-f011-bd64-00155db40116,,i enal | 在平地/在平原（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_dc4fab20d-e309-f011-bd64-00155db40116,,kakabi'an | 房間、床、（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d01fdb20d-e309-f011-bd64-00155db40116,,kamu | 語言（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d493fab13-e309-f011-bd64-00155db40116,,kilang | 樹（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d0a41ab13-e309-f011-bd64-00155db40116,,laluma'an | 親戚（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_dbb04b30d-e309-f011-bd64-00155db40116,,lumeni'ay | 黑色的（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_dc5fab20d-e309-f011-bd64-00155db40116,,mabi' | 睡覺（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d1341ab13-e309-f011-bd64-00155db40116,,milami' | 採菜（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d1041ab13-e309-f011-bd64-00155db40116,,misalami' | 煮菜（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d1c06b30d-e309-f011-bd64-00155db40116,,misiwsiw | 吹口哨（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d7504b30d-e309-f011-bd64-00155db40116,,niyazu' | 部落（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d4307b30d-e309-f011-bd64-00155db40116,,sakamua may | 說說看 （重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_db206b30d-e309-f011-bd64-00155db40116,,sakapahen | 去...好（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_dff06b30d-e309-f011-bd64-00155db40116,,sizumaay | 隨便的（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d033fab13-e309-f011-bd64-00155db40116,,tabuyu' | 去上山（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d3e41ab13-e309-f011-bd64-00155db40116,,takini' | 小刀（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_db402b30d-e309-f011-bd64-00155db40116,,tatenga'ay | 真的（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: strip_from_translation,Sakizaya_d8006b30d-e309-f011-bd64-00155db40116,,ti'kuk | 蛋（重複的詞彙） | （重複的詞彙）
+Sakizaya,record decision: remove_record,Sakizaya_d4707b30d-e309-f011-bd64-00155db40116,,a mabi' | 睡覺（重複的句子） | 
 Seediq,affix removed,Seediq_d2d82903a-e409-f011-bd64-00155db40116,p-,3 letters or fewer; judged an affix on the review page (round 5)
 Seediq,affix removed,Seediq_da084903a-e409-f011-bd64-00155db40116,sk-,3 letters or fewer; judged an affix on the review page (round 5)
 Seediq,affix removed,Seediq_dc185903a-e409-f011-bd64-00155db40116,de-,3 letters or fewer; the gloss is a grammatical label or only a pronoun
@@ -2100,6 +2027,7 @@ Seediq,root-only record added (ordinary spelling),Seediq_droot-b229b05237db19b4,
 Seediq,root matched ignoring capitals and segmentation marks,Seediq_dccca8840-e409-f011-bd64-00155db40116,ulaalang,alang -> Alang
 Seediq,root-only record added (ordinary spelling),Seediq_droot-4201c1402b1042e4,weewa,first named by uweewa
 Seediq,root-only record added (ordinary spelling),Seediq_droot-696597492e44bb05,cbiq,first named by yayung
+Seediq,record decision: remove_record,Seediq_2269d0cc-f40a-f011-bd65-00155db40116,,同397 | 山洞住了一隻又大又黑的熊。 | 
 Thao,merged (glottal-stop spellings),Thao_da179b466-e009-f011-bd64-00155db40116,qriuin,into Thao_d8b05a572-e009-f011-bd64-00155db40116 qriu'in
 Thao,voice: record split off for a different focus label,Thao_d5dc1ac6c-e009-f011-bd64-00155db40116-f2,paqaan,處所
 Thao,root-only record added (ordinary spelling),Thao_droot-f0674c36741b0360,suun,first named by Matansuun
@@ -2619,6 +2547,20 @@ Thao,root matched ignoring capitals and segmentation marks,Thao_d9ebeac6c-e009-f
 Thao,root matched ignoring capitals and segmentation marks,Thao_d9fbeac6c-e009-f011-bd64-00155db40116,unlhaqlhaqan,lhaqlhaq- -> lhaqlhaq
 Thao,root matched ignoring capitals and segmentation marks,Thao_d4a06a572-e009-f011-bd64-00155db40116,uqthan,qtha- -> qtha
 Thao,root matched ignoring capitals and segmentation marks,Thao_d4b06a572-e009-f011-bd64-00155db40116,uqthawan,qtha- -> qtha
+Thao,record decision: remove_record,Thao_ed777f58-e70a-f011-bd65-00155db40116,,tipuquan | 骨片縫製 | 
+Thao,record decision: remove_record,Thao_3814,,shaunatazaihun | 到你那裡 | 
+Thao,record decision: remove_record,Thao_2213,,mapakanshihala | 摔角。 | 
+Thao,record decision: sentence_to_entry,Thao_3674,,paytunakiza | 被我斬斷了 | 
+Thao,record decision: sentence_to_entry,Thao_2532,,matansharapiza | 黃昏天將暗時 | 
+Thao,record decision: reference_to_note,Thao_d03cdac6c-e009-f011-bd64-00155db40116,,isai | 在那裡（isahai的縮略） | （isahai的縮略）
+Thao,record decision: reference_to_note,Thao_d0bbfac6c-e009-f011-bd64-00155db40116,,lhituzak | 被我接起來 （lhituzik 亦可） | （lhituzik 亦可）
+Thao,record decision: reference_to_note,Thao_d9b82b466-e009-f011-bd64-00155db40116,,makitdishlum | 逐漸變綠（同katdishlum） | （同katdishlum）
+Thao,record decision: reference_to_note,Thao_d317cb466-e009-f011-bd64-00155db40116,,makunasahai | 跑向那裡（與makunasai相同） | （與makunasai相同）
+Thao,record decision: reference_to_note,Thao_d8bbfac6c-e009-f011-bd64-00155db40116,,matamuqmuq | 胡亂寫，亂寫字（與matamamuqmuq同義） | （與matamamuqmuq同義）
+Thao,record decision: reference_to_note,Thao_dbf78b466-e009-f011-bd64-00155db40116,,ma'iu | 麻油（來自閩南話的外來語，亦即芝麻油，係用芝麻提鍊的食用油脂，邵語為lhanaz a lhimash） | （來自閩南話的外來語，亦即芝麻油，係用芝麻提鍊的食用油脂，邵語為lhanaz a lhimash）
+Thao,record decision: reference_to_note,Thao_dd283b466-e009-f011-bd64-00155db40116,,mika'ina | 像媽媽（亦作maka'ina） | （亦作maka'ina）
+Thao,record decision: reference_to_note,Thao_dbd79b466-e009-f011-bd64-00155db40116,,pakashuruz | 植物名稱，牛頓棕（得名於根著牢固，很難拔除，只要拔幾株就肚子餓了，語根shuruz為＂餓＂的語根） | （得名於根著牢固，很難拔除，只要拔幾株就肚子餓了，語根shuruz為＂餓＂的語根）
+Thao,record decision: remove_record,Thao_163a8752-e70a-f011-bd65-00155db40116,,kmufulh tafuq | 蓋屋頂 | 
 Truku,root matched ignoring capitals and segmentation marks,Truku_d1ad16372-e209-f011-bd64-00155db40116,Emphuya,huya -> Huya
 Truku,root matched ignoring capitals and segmentation marks,Truku_ddfcf6372-e209-f011-bd64-00155db40116,Mkla,kla -> Kla
 Truku,root matched ignoring capitals and segmentation marks,Truku_d9bd16372-e209-f011-bd64-00155db40116,Saan,usa -> Usa
@@ -3167,13 +3109,81 @@ Truku,root matched ignoring capitals and segmentation marks,Truku_d2ec27960-e209
 Truku,root matched ignoring capitals and segmentation marks,Truku_d3b7e8854-e209-f011-bd64-00155db40116,tthbaraw,hbaraw -> Hbaraw
 Truku,root matched ignoring capitals and segmentation marks,Truku_d26237166-e209-f011-bd64-00155db40116,tthlama,hlama -> Hlama
 Truku,root matched ignoring capitals and segmentation marks,Truku_d35858854-e209-f011-bd64-00155db40116,tthuya,huya -> Huya
+Truku,record decision: remove_translation,Truku_d6f479d42-e209-f011-bd64-00155db40116,,mhhalig | mhhalig | 
+Truku,record decision: remove_translation,Truku_d51cd6372-e209-f011-bd64-00155db40116,,ʉ | ？ | 
+Truku,record decision: reference_to_note,Truku_ddef2a43c-e209-f011-bd64-00155db40116,,asaw | 與；因為…所以（yaasa為同義詞） | （yaasa為同義詞）
+Truku,record decision: reference_to_note,Truku_df4f2a43c-e209-f011-bd64-00155db40116,,baax | 收割後整地（已收的農作連根拔起，為使再種的作物成長），與；因為…所以（yaasa為同義詞） | （yaasa為同義詞）
+Truku,record decision: reference_to_note,Truku_d0bf4a43c-e209-f011-bd64-00155db40116,,brbar | 螻蛄蟲吃稻米根的聲音（與garsun同義） | （與garsun同義）
+Truku,record decision: reference_to_note,Truku_db2f5a43c-e209-f011-bd64-00155db40116,,cih | 一點點（是cicih的縮寫） | （是cicih的縮寫）
+Truku,record decision: reference_to_note,Truku_db2f5a43c-e209-f011-bd64-00155db40116,,cih | 少許（與cicih， cipiq， ciming， bilaq， biciq， piciq， cipuq同義同用）。 | （與cicih， cipiq， ciming， bilaq， biciq， piciq， cipuq同義同用）
+Truku,record decision: reference_to_note,Truku_d17f6a43c-e209-f011-bd64-00155db40116,,csiyus | 炒菜（與ptsiyus同義） | （與ptsiyus同義）
+Truku,record decision: reference_to_note,Truku_dfcf7a43c-e209-f011-bd64-00155db40116,,dhug | 鎖住、固定、綁緊（tmdhug同用） | （tmdhug同用）
+Truku,record decision: reference_to_note,Truku_dfec47960-e209-f011-bd64-00155db40116,,niya | 他的（與nhiya同義） | （與nhiya同義）
+Truku,record decision: reference_to_note,Truku_da2949548-e209-f011-bd64-00155db40116,,qrung | 盾牌（與qruy同義） | （與qruy同義）
+Truku,record decision: reference_to_note,Truku_df6ce8d4e-e209-f011-bd64-00155db40116,,rinah | 反而更（與rndah同義） | （與rndah同義）
+Truku,record decision: reference_to_note,Truku_d96d38d4e-e209-f011-bd64-00155db40116,,rngur | 堆積大石頭（是ngrngur的字根） | （是ngrngur的字根）
+Truku,record decision: reference_to_note,Truku_dd4c87960-e209-f011-bd64-00155db40116,,skaya | 飛（與skiya同義） | （與skiya同義）
+Truku,record decision: reference_to_note,Truku_db4899548-e209-f011-bd64-00155db40116,,tluling | 腳趾（與tduling同義） | （與tduling同義）
+Truku,record decision: reference_to_note,Truku_dd1929548-e209-f011-bd64-00155db40116,,tmurak | 黃瓜（作物名，與tbuwir同義） | （作物名，與tbuwir同義）
+Truku,record decision: reference_to_note,Truku_dc2939548-e209-f011-bd64-00155db40116,,tngay | 滿（與thngay同義） | （與thngay同義）
+Truku,record decision: reference_to_note,Truku_da1ce8d4e-e209-f011-bd64-00155db40116,,tradaw | 男子帥氣樣（與tlabing同義） | （與tlabing同義）
+Truku,record decision: reference_to_note,Truku_d3ad18d4e-e209-f011-bd64-00155db40116,,tuhuy | 和好（與tghuy同義） | （與tghuy同義）
+Truku,record decision: reference_to_note,Truku_dbed18d4e-e209-f011-bd64-00155db40116,,tuus | 專吃衣、木頭、稻米的蛀蟲（與tgus同義） | （與tgus同義）
+Truku,record decision: reference_to_note,Truku_dc7d28d4e-e209-f011-bd64-00155db40116,,utux | 剛死的人（過世的人即稱utux） | （過世的人即稱utux）
+Truku,record decision: reference_to_note,Truku_d40d48d4e-e209-f011-bd64-00155db40116,,yaha | 等一會兒（nlbu yahan＂等一會兒＂的縮寫） | （nlbu yahan＂等一會兒＂的縮寫）
+Truku,record decision: translation_to_note,Truku_d4df4a43c-e209-f011-bd64-00155db40116,,brbiq | 是＂mgbrbiqn嘶叫＂；＂mnegbrbiq愛哭＂；＂mqmbrbiq想怒吸＂；＂nbrbiq大聲嚷嚷＂；＂pnbrbiq使…號啕大哭＂；＂smbrbiq哭號＂的詞根。 | 
+Truku,record decision: translation_to_note,Truku_d8bfba43c-e209-f011-bd64-00155db40116,,elay | 是＂kmneelay用腳尖走路＂；＂skeelay靜悄悄的＂；＂skneelay輕輕的＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d7f8a9548-e209-f011-bd64-00155db40116,,gila | 是＂sgila因…耽誤＂；＂sglaan讓…耽誤＂；＂sglai使…耽誤＂；＂mgila耽誤；延誤＂；＂tggila拖拖拉拉＂的詞根。 | 
+Truku,record decision: translation_to_note,Truku_dbad28d4e-e209-f011-bd64-00155db40116,,hibung | 是＂embrhibung黃色＂；＂mgrhibung變黃色＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_dbed28d4e-e209-f011-bd64-00155db40116,,hika | 是＂hiya ka就在那裡＂的縮寫（語） | 
+Truku,record decision: translation_to_note,Truku_dc2d28d4e-e209-f011-bd64-00155db40116,,hina | 是＂hiya那裡＂的縮寫 | 
+Truku,record decision: translation_to_note,Truku_dd67e8854-e209-f011-bd64-00155db40116,,huping | 是＂sprhuping肉桂味＂；＂prhuping山肉桂＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_dda7e8854-e209-f011-bd64-00155db40116,,huril | 是＂hmuril鈴鐺＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_de27f8854-e209-f011-bd64-00155db40116,,jiyal | 是＂tjiyal捕捉、釣到＂、＂ptjiyal善於釣＂、＂ptlayaw設陷阱＂、＂tmgjial戰爭＂、＂tnjiyal被捕捉、釣到＂的詞根。 | 
+Truku,record decision: translation_to_note,Truku_d2d808854-e209-f011-bd64-00155db40116,,kahing | 是＂skahing沙卡亨＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d12818854-e209-f011-bd64-00155db40116,,kala | 是＂mgkala超越＂、＂mnkala上來了＂、＂pgkala使…上來＂、＂pnklai要讓…上來＂的詞根。 | 
+Truku,record decision: translation_to_note,Truku_d94818854-e209-f011-bd64-00155db40116,,kaxa | 是＂mkaxa後天＂、＂pkaxa延誤、費時＂＂pxaan使…久等＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_dc4818854-e209-f011-bd64-00155db40116,,kayuh | 是＂kmayuh一些＂、＂kyuhan已擦傷＂、＂tgkayuh被擦傷＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d04f5a43c-e209-f011-bd64-00155db40116,,kil | 是＂klkilan腳搖動＂、＂kmlkil跺腳＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d05f5a43c-e209-f011-bd64-00155db40116,,kila | 是＂smkila適應＂、＂sklaan適應的地方＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d24f5a43c-e209-f011-bd64-00155db40116,,kkak | 是＂kmgkak摸黑找東西＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d2ef5a43c-e209-f011-bd64-00155db40116,,kkaw | 是＂kmgkaw騷癢＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d0bf6a43c-e209-f011-bd64-00155db40116,,klan | 是＂mklan固執＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d24faa43c-e209-f011-bd64-00155db40116,,kraya | 是＂準備…＂、＂pskryai做記號＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_dd8faa43c-e209-f011-bd64-00155db40116,,ku | ＂yaku我＂的縮寫 | 
+Truku,record decision: translation_to_note,Truku_d29fba43c-e209-f011-bd64-00155db40116,,kuruy | 是＂kmeuruy觀察＂、＂kruyi要觀察＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d76fba43c-e209-f011-bd64-00155db40116,,kuwir | 是＂bkuwir捻紗團＂、＂ptkwiraw讓…捲起紗＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_df2fba43c-e209-f011-bd64-00155db40116,,las | 是＂lmlslas發出撕裂聲＂、＂lslas撕裂聲＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_da93d9d42-e209-f011-bd64-00155db40116,,mama | 為＂knegmama很遲鈍＂；＂mgmama遲鈍＂；＂pnegmama遲鈍的＂的詞根。 | 
+Truku,record decision: translation_to_note,Truku_dc2889548-e209-f011-bd64-00155db40116,,miyak | 為＂empmiyak要忙家務事＂；＂mmiyak忙家務事＂；＂mnegmiyak在忙家務事＂的詞根。 | 
+Truku,record decision: translation_to_note,Truku_dcd889548-e209-f011-bd64-00155db40116,,mkay | 為＂mmkay整理家事＂；＂empmkay要整理家事＂；＂npmkay應該做家事＂的詞根。 | 
+Truku,record decision: translation_to_note,Truku_dfbd4805a-e209-f011-bd64-00155db40116,,mux | 為＂tmeemux交配＂的詞根（單用在人性交方面，較粗俗用語）。 | 
+Truku,record decision: translation_to_note,Truku_d3bd5805a-e209-f011-bd64-00155db40116,,nais | 是＂empnasi一下子＂；＂mnais很快速＂；＂pnais一會兒＂；＂pneysun要很快＂；＂tgpnais很快的＂詞根。 | 
+Truku,record decision: translation_to_note,Truku_d3cd5805a-e209-f011-bd64-00155db40116,,nak | 是＂nanak自己＂的縮寫 | 
+Truku,record decision: translation_to_note,Truku_d25c67960-e209-f011-bd64-00155db40116,,padaw | 是＂spadaw不可靠的人＂的詞根（無意義詞）。 | 
+Truku,record decision: translation_to_note,Truku_df88e9548-e209-f011-bd64-00155db40116,,qlalu | 是＂msqlalu浮在水面上＂；＂sqlalu會浮在水面上＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_dfd8e9548-e209-f011-bd64-00155db40116,,qlit | 是＂psqlit使溢滿＂；＂sqqlit溢滿狀＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d44969548-e209-f011-bd64-00155db40116,,raki | 是＂smraki哄孩子睡覺＂；＂snraki捕活物的餌＂；＂tmraki放置誘餌；引誘＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d03979548-e209-f011-bd64-00155db40116,,raqil | 是＂mqraqil辛苦＂；＂mtnraqil兩者相剋＂；＂msqraqil用皮遮蓋＂；＂smraqil慫恿＂；＂tmraqil虐待＂的字根 | 
+Truku,record decision: translation_to_note,Truku_dfdd38d4e-e209-f011-bd64-00155db40116,,rpaw | 是＂pgrpaw黎明＂ ；＂emprpaw要黎明了＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_dd8cd805a-e209-f011-bd64-00155db40116,,ruma | 是＂mgtruma下面的人＂；＂mktruma南部人＂；＂truma下面＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_dd6cf805a-e209-f011-bd64-00155db40116,,ruwas | 是＂mtruwas離開；分開＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d27d0805a-e209-f011-bd64-00155db40116,,sahu | 是＂pgsahu毒害＂；＂spgsahu以…毒害＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d67d1805a-e209-f011-bd64-00155db40116,,saya | 是＂msaya先將水煮沸＂；＂spsaya因…先將水煮沸＂；＂ssaya蜻蜓＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d70d1805a-e209-f011-bd64-00155db40116,,sban | 是＂crsban很蔭涼＂；＂rsban蔭涼處＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d3fc77960-e209-f011-bd64-00155db40116,,si | 是＂ksi就這樣＂的縮寫 | 
+Truku,record decision: translation_to_note,Truku_d58c87960-e209-f011-bd64-00155db40116,,siyak | 是＂embsiyak搶著吃＂；＂sbsiyak搶著吃（衝出）的原因＂；＂tksiyak衝出懸崖＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_d3ff8a43c-e209-f011-bd64-00155db40116,,sngut | 是＂gmsngut求情（請求）＂；＂sksngut喜歡請求＂的詞根 | 
+Truku,record decision: translation_to_note,Truku_db23c9d42-e209-f011-bd64-00155db40116,,sun | 是＂ksun這麼做＂的縮寫 | 
+Truku,record decision: translation_to_note,Truku_d39d18d4e-e209-f011-bd64-00155db40116,,tuh | 是＂mutuh切斷＂、＂putuh斷＂的縮寫 | 
+Truku,record decision: set_form,Truku_d761c7166-e209-f011-bd64-00155db40116,,iq wa! | 好的 | iq wa|
 Tsou,affix removed,Tsou_d00c1e00e-df09-f011-bd64-00155db40116,pei-,the source's gloss or part of speech calls it an affix (綴)
 Tsou,affix removed,Tsou_d05b5e00e-df09-f011-bd64-00155db40116,boe-,the source's gloss or part of speech calls it an affix (綴)
 Tsou,affix removed,Tsou_d08b9e00e-df09-f011-bd64-00155db40116,le-,3 letters or fewer; judged an affix on the review page (round 5)
 Tsou,affix removed,Tsou_d12b5e00e-df09-f011-bd64-00155db40116,boh-,the source's gloss or part of speech calls it an affix (綴)
 Tsou,affix removed,Tsou_d69bce00e-df09-f011-bd64-00155db40116,mei-,the source's gloss or part of speech calls it an affix (綴)
 Tsou,affix removed,Tsou_d6abce00e-df09-f011-bd64-00155db40116,meia-,the source's gloss or part of speech calls it an affix (綴)
-Tsou,affix removed,Tsou_dc2bde00e-df09-f011-bd64-00155db40116,'o-,3 letters or fewer; judged an affix on the review page (round 5)
+Tsou,affix kept as a bound form (entries name it as their root),Tsou_dc2bde00e-df09-f011-bd64-00155db40116,'o-,'o-
 Tsou,merged (glottal-stop spellings),Tsou_dfd03d914-df09-f011-bd64-00155db40116,a'emo,into Tsou_d3d42d11a-df09-f011-bd64-00155db40116 'a'emo
 Tsou,merged (glottal-stop spellings),Tsou_d72fdd814-df09-f011-bd64-00155db40116,a'hi'h'isa,into Tsou_d67b4e00e-df09-f011-bd64-00155db40116 a'hi'hisa
 Tsou,merged (glottal-stop spellings),Tsou_d6fffd814-df09-f011-bd64-00155db40116,bu'o'o'te,into Tsou_dec41d11a-df09-f011-bd64-00155db40116 bu'oo'te
@@ -3250,6 +3260,7 @@ Tsou,"voice: multi-word entry, focus label not written",Tsou_d5abce00e-df09-f011
 Tsou,"voice: multi-word entry, focus label not written",Tsou_d5bbce00e-df09-f011-bd64-00155db40116,yupa toosa'o,主事
 Tsou,root-only record added (ordinary spelling),Tsou_droot-c1986dfeb5b3a41f,aaso,first named by aasa
 Tsou,root-only record added (ordinary spelling),Tsou_droot-f938048731f7913d,aatiski,first named by aatiska
+Tsou,"root: split-off word, the headword's root is not part of it; no root written",Tsou_dd5bee00e-df09-f011-bd64-00155db40116-opt,apeia,
 Tsou,root-only record added (ordinary spelling),Tsou_droot-6fda80f37b4e451b,afnaso,first named by afnasa
 Tsou,root-only record added (ordinary spelling),Tsou_droot-efc0b28fa159ffd8,ahoi,first named by ahoza
 Tsou,root-only record added (ordinary spelling),Tsou_droot-fd3c4a9f7c8550c5,baito,first named by aiti
@@ -3266,7 +3277,9 @@ Tsou,root-only record added (ordinary spelling),Tsou_droot-fc194a4892dc6538,atav
 Tsou,root-only record added (ordinary spelling),Tsou_droot-c446a1bd99fc6a9c,auyu,first named by aueva
 Tsou,root-only record added (ordinary spelling),Tsou_droot-284b50762d58fed8,ausuhcu,first named by ausuhca
 Tsou,root-only record added (ordinary spelling),Tsou_droot-3c67a5b4ed35a748,kuzo,first named by buhkuzo
+Tsou,"root: split-off word, the headword's root is not part of it; no root written",Tsou_d35b5e00e-df09-f011-bd64-00155db40116-opt,t'ocngoyx,
 Tsou,root-only record added (ordinary spelling),Tsou_droot-44f8b405c4421779,chae,first named by chachaesi
+Tsou,"root: split-off word, the headword's root is not part of it; no root written",Tsou_dc441d11a-df09-f011-bd64-00155db40116-opt,chaemasʉecʉ,
 Tsou,root-only record added (ordinary spelling),Tsou_droot-f32ca24065788515,ehohamo,first named by ehohanva
 Tsou,root-only record added (ordinary spelling),Tsou_droot-08f2200d4da08b35,hie,first named by esmomzahie
 Tsou,root-only record added (ordinary spelling),Tsou_droot-bfe51fe205ba2b7c,hia,first named by hiahe
@@ -3275,7 +3288,6 @@ Tsou,root-only record added (ordinary spelling),Tsou_droot-47b4d82f651c1427,hioa
 Tsou,root matched differing only by ' or ^,Tsou_d5b42d11a-df09-f011-bd64-00155db40116,hisihe,hisi -> h'isi
 Tsou,root-only record added (ordinary spelling),Tsou_droot-eb41287a62ad7f89,hoci,first named by hocila
 Tsou,root-only record added (ordinary spelling),Tsou_droot-e27e7b62a068facf,hote,first named by hotela
-Tsou,"root: names a removed affix, not written",Tsou_d64fad814-df09-f011-bd64-00155db40116,h'oehangva,'o-
 Tsou,root-only record added (ordinary spelling),Tsou_droot-8a8bfcbae993afe3,ianan'ou,first named by ianan'ova
 Tsou,root-only record added (ordinary spelling),Tsou_droot-2e920c10db9ae870,ihe,first named by ihecu
 Tsou,root-only record added (ordinary spelling),Tsou_droot-927e828a99d414a2,ino,first named by inohe
@@ -3328,11 +3340,25 @@ Tsou,root-only record added (ordinary spelling),Tsou_droot-d4c3817c725cf07a,yuyu
 Tsou,root-only record added (ordinary spelling),Tsou_droot-4f9d0790f40dc4fd,zou,first named by zoucuc'o
 Tsou,root-only record added (ordinary spelling),Tsou_droot-e0a012febe58f914,'aʉnpʉnpʉ,first named by 'anpʉnpa
 Tsou,root-only record added (ordinary spelling),Tsou_droot-12fc034ab827e3a3,'aoko,first named by 'aoka
-Tsou,"root: names a removed affix, not written",Tsou_d66fad814-df09-f011-bd64-00155db40116,'oanʉ,'o-
-Tsou,"root: names a removed affix, not written",Tsou_d65fad814-df09-f011-bd64-00155db40116,'oyuhsunga,'o-
 Tsou,root matched differing only by ' or ^,Tsou_de506d914-df09-f011-bd64-00155db40116,'o'okono,'o'oko -> o'o'ko
 Tsou,root matched differing only by ' or ^,Tsou_de606d914-df09-f011-bd64-00155db40116,'o'okoto,'o'oko -> o'o'ko
 Tsou,root matched differing only by ' or ^,Tsou_de706d914-df09-f011-bd64-00155db40116,'o'oko'u,'o'oko -> o'o'ko
+Tsou,record decision: remove_record,Tsou_235,,pasʉaʉlʉ | 箭竹 | 
+Tsou,record decision: remove_record,Tsou_815,,maisica | 像那個(近) | 
+Tsou,record decision: remove_record,Tsou_698fe765-e10a-f011-bd65-00155db40116,,lema'cohio. | 專於教授；指老師 | 
+Tsou,record decision: set_form,Tsou_dae01d914-df09-f011-bd64-00155db40116,,atuhcu miyafo ci 'oyona tmopsx (建議音譯'uaiciapu) | 外交部 | atuhcu miyafo ci 'oyona tmopsx|建議音譯 'uaiciapu
+Tsou,record decision: set_form,Tsou_daf01d914-df09-f011-bd64-00155db40116,,atuhucu mi'ayumonʉ ci 'oyona tmopsʉ (建議音譯neicʉngpu | 內政部 | atuhucu mi'ayumonʉ ci 'oyona tmopsʉ|建議音譯 neicʉngpu
+Tsou,record decision: set_form,Tsou_db001d914-df09-f011-bd64-00155db40116,,chaicxngpu (音譯) | 財政部 | chaicxngpu|音譯
+Tsou,record decision: set_form,Tsou_db101d914-df09-f011-bd64-00155db40116,,cingcipu (音譯) | 經濟部 | cingcipu|音譯
+Tsou,record decision: set_form,Tsou_d21fed814-df09-f011-bd64-00155db40116,,kaosukonglu (音譯) | 高速公路 | kaosukonglu|音譯
+Tsou,record decision: set_form (the entry already exists; this repeat removed),Tsou_d1343d11a-df09-f011-bd64-00155db40116,kuofangpu,kuofangpu (音譯)
+Tsou,record decision: set_form,Tsou_d4805d914-df09-f011-bd64-00155db40116,,hexm'ʉ (重複寫第二次) | 農作物 | hexm'ʉ|
+Tsou,record decision: set_form,Tsou_d1701d914-df09-f011-bd64-00155db40116,,pechipi to (兩字要分開) | 鄰靠著；依附著 | pechipi to|
+Tsou,record decision: remove_record,Tsou_df903d914-df09-f011-bd64-00155db40116,,'oyonatmopsʉ (重複) | 這個單字重複要刪除 | 
+Tsou,record decision: remove_record,Tsou_6893e765-e10a-f011-bd65-00155db40116,,aasvʉtʉ yaahioa ci oko no tmopsʉ | 一面工作一面讀書 | 
+Tsou,record decision: remove_record,Tsou_6c94e765-e10a-f011-bd65-00155db40116,,atuhca aiti ci tposx | 必需要修的課程 | 
+Tsou,record decision: replace_translation,Tsou_d35b5e00e-df09-f011-bd64-00155db40116,,bʉnʉvhʉ no masʉecʉ | 梅子 （t'ocngoyx鄒語專用梅子） | zho|梅子
+Tsou,record decision: replace_translation,Tsou_d35b5e00e-df09-f011-bd64-00155db40116-opt,,t'ocngoyx | 梅子 （t'ocngoyx鄒語專用梅子） | zho|鄒語專用梅子
 Yami,yami: companion-word record removed,Yami_dc0b24bf7-df09-f011-bd64-00155db40116-opt,kaji,source: aaenan (kaji)
 Yami,yami: companion-word record removed,Yami_dc2b24bf7-df09-f011-bd64-00155db40116-opt,ji,source: aaong (ji)
 Yami,yami: companion-word record removed,Yami_dc4b24bf7-df09-f011-bd64-00155db40116-opt,ji,source: aap (ji)
@@ -4261,3 +4287,5 @@ Yami,merged (glottal-stop spellings),Yami_df7ac4bf7-df09-f011-bd64-00155db40116,
 Yami,merged (glottal-stop spellings),Yami_d8bf343fd-df09-f011-bd64-00155db40116,'ovid,into Yami_dc9ed43fd-df09-f011-bd64-00155db40116 ovid
 Yami,root-only record added (ordinary spelling),Yami_droot-cde034b490e67dcf,apiya,first named by neyapia
 Yami,root-only record added (ordinary spelling),Yami_droot-4bb1b3d36f3d9f68,mazday,first named by nimazday
+Yami,record decision: remove_translation,Yami_db5f443fd-df09-f011-bd64-00155db40116,,asa | ㄧ | 
+Yami,record decision: set_form (the entry already exists; this repeat removed),Yami_db3b24bf7-df09-f011-bd64-00155db40116,teyrahem no,teyrahem no…

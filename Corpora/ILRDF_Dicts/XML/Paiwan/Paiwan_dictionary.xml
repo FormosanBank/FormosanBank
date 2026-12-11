@@ -1,5 +1,12 @@
 <?xml version="1.0" ?>
 <TEXT id="ILRDF_Dicts_Paiwan_dictionary" xml:lang="pwn" source="Indigenous Languages Research and Development Foundation Dictionaries" audio="segmented" dialect="Northern" copyright="CC BY-NC 4.0" citation="Council of Indigenous Peoples, &amp; Indigenous Languages Research and Development Foundation. (n.d.). 原住民族語言線上辭典: 排灣語 [Indigenous Languages Online Dictionary: Paiwan language]. Retrieved 2026-05-04, from https://e-dictionary.ilrdf.org.tw/" BibTeX_citation="@misc{ILRDF_Paiwan, author = {{Council of Indigenous Peoples} and {{Indigenous Languages Research and Development Foundation}}}, title = {原住民族語言線上辭典: 排灣語 [Indigenous Languages Online Dictionary: Paiwan language]}, note = {Retrieved 2026-05-04}, url = {https://e-dictionary.ilrdf.org.tw/}}" dictionary="yes">
+    <S id="Paiwan_d0eece860-6909-f011-bd64-00155db40116" bound="yes" original_root="-an" root_id="Paiwan_d0eece860-6909-f011-bd64-00155db40116" standard_root="-an">
+        <FORM kindOf="original">-an</FORM>
+        <PHON kindOf="original">an</PHON>
+        <FORM kindOf="standard">-an</FORM>
+        <PHON kindOf="standard">an</PHON>
+        <TRANSL xml:lang="zho">具有｢表明地點｣之意</TRANSL>
+    </S>
     <S id="Paiwan_d37f5e860-6909-f011-bd64-00155db40116" original_root="-reka" root_id="Paiwan_d37f5e860-6909-f011-bd64-00155db40116" bound="yes" standard_root="-reka">
         <FORM kindOf="original">-reka</FORM>
         <PHON kindOf="original">rəka</PHON>
@@ -6658,13 +6665,6 @@
         <PHON kindOf="standard">i ʎavaran a ʦau</PHON>
         <TRANSL xml:lang="zho">議員</TRANSL>
     </S>
-    <S id="Paiwan_d6161ca78-6909-f011-bd64-00155db40116-opt" original_root="kingiin" root_id="Paiwan_d6161ca78-6909-f011-bd64-00155db40116-opt" standard_root="kingiin">
-        <FORM kindOf="original" notes="source: i ljavaran a cau / kingiin">kingiin</FORM>
-        <PHON kindOf="original">kiŋiin</PHON>
-        <FORM kindOf="standard">kingiin</FORM>
-        <PHON kindOf="standard">kiŋiin</PHON>
-        <TRANSL xml:lang="zho">議員</TRANSL>
-    </S>
     <S id="Paiwan_df3d8d96c-6909-f011-bd64-00155db40116" original_root="inu" root_id="Paiwan_da8eee860-6909-f011-bd64-00155db40116" standard_root="inu">
         <FORM kindOf="original">iainuan</FORM>
         <PHON kindOf="original">iainuan</PHON>
@@ -9456,20 +9456,13 @@
         <TRANSL xml:lang="zho" ver="alt">很少；很小</TRANSL>
     </S>
     <S id="Paiwan_d8412d272-6909-f011-bd64-00155db40116" original_root="kiuku" root_id="Paiwan_d8aefe860-6909-f011-bd64-00155db40116" standard_root="kiuku">
-        <FORM kindOf="original">keisacukiuku</FORM>
+        <FORM kindOf="original" notes="借詞">keisacukiuku</FORM>
         <PHON kindOf="original">kəisaʦukiuku</PHON>
         <FORM kindOf="standard">keisacukiuku</FORM>
         <PHON kindOf="standard">kəisaʦukiuku</PHON>
         <TRANSL xml:lang="zho">警察局</TRANSL>
     </S>
-    <S id="Paiwan_d2261ca78-6909-f011-bd64-00155db40116" original_root="keisacukiuku (借詞)" root_id="Paiwan_d2261ca78-6909-f011-bd64-00155db40116" standard_root="keisacukiuku (借詞)">
-        <FORM kindOf="original" notes="source: keisacukiuku (借詞) / puqaqezeljanan">keisacukiuku (借詞)</FORM>
-        <PHON kindOf="original">kəisaʦukiuku **</PHON>
-        <FORM kindOf="standard">keisacukiuku (借詞)</FORM>
-        <PHON kindOf="standard">kəisaʦukiuku **</PHON>
-        <TRANSL xml:lang="zho">警察局</TRANSL>
-    </S>
-    <S id="Paiwan_d2261ca78-6909-f011-bd64-00155db40116-opt" original_root="puqaqezeljanan" root_id="Paiwan_d2261ca78-6909-f011-bd64-00155db40116-opt" standard_root="puqaqezeljanan">
+    <S id="Paiwan_d2261ca78-6909-f011-bd64-00155db40116-opt">
         <FORM kindOf="original" notes="source: keisacukiuku (借詞) / puqaqezeljanan">puqaqezeljanan</FORM>
         <PHON kindOf="original">puqaqəzəʎanan</PHON>
         <FORM kindOf="standard">puqaqezeljanan</FORM>
@@ -23936,7 +23929,7 @@
         <PHON kindOf="standard">nimun</PHON>
         <TRANSL xml:lang="zho">你們的</TRANSL>
     </S>
-    <S id="Paiwan_d2a88e166-6909-f011-bd64-00155db40116" original_root="nisun" root_id="Paiwan_d2a88e166-6909-f011-bd64-00155db40116" standard_root="nisun">
+    <S id="Paiwan_d2a88e166-6909-f011-bd64-00155db40116" original_root="sun-" root_id="Paiwan_dc3f7e860-6909-f011-bd64-00155db40116" standard_root="sun-">
         <FORM kindOf="original">nisun</FORM>
         <PHON kindOf="original">nisun</PHON>
         <FORM kindOf="standard">nisun</FORM>
@@ -24122,6 +24115,13 @@
         <FORM kindOf="standard">pa 'ulid</FORM>
         <PHON kindOf="standard">pa ʔuɭid</PHON>
         <TRANSL xml:lang="zho">真的</TRANSL>
+    </S>
+    <S id="Paiwan_d59f2e860-6909-f011-bd64-00155db40116" bound="yes" original_root="pa-" root_id="Paiwan_d59f2e860-6909-f011-bd64-00155db40116" standard_root="pa-">
+        <FORM kindOf="original">pa-</FORM>
+        <PHON kindOf="original">pa</PHON>
+        <FORM kindOf="standard">pa-</FORM>
+        <PHON kindOf="standard">pa</PHON>
+        <TRANSL xml:lang="zho">具有｢使｣或｢讓｣之意</TRANSL>
     </S>
     <S id="Paiwan_d108ee166-6909-f011-bd64-00155db40116" original_root="beriq" root_id="Paiwan_d42ece860-6909-f011-bd64-00155db40116" standard_root="beriq">
         <FORM kindOf="original">paberiq</FORM>
@@ -25129,7 +25129,6 @@
         <FORM kindOf="standard">palic</FORM>
         <PHON kindOf="standard">paɭiʦ</PHON>
         <TRANSL xml:lang="zho">織工之珠</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">palic2</TRANSL>
     </S>
     <S id="Paiwan_d80f2e860-6909-f011-bd64-00155db40116" original_root="palic-" root_id="Paiwan_d80f2e860-6909-f011-bd64-00155db40116" bound="yes" standard_root="palic-">
         <FORM kindOf="original">palic-</FORM>
@@ -26839,7 +26838,7 @@
         <PHON kindOf="standard">pavəɭi</PHON>
         <TRANSL xml:lang="zho">賣；出售</TRANSL>
     </S>
-    <S id="Paiwan_d45f1e860-6909-f011-bd64-00155db40116" original_root="pavelian" root_id="Paiwan_d45f1e860-6909-f011-bd64-00155db40116" standard_root="pavelian">
+    <S id="Paiwan_d45f1e860-6909-f011-bd64-00155db40116" original_root="pa-" root_id="Paiwan_d59f2e860-6909-f011-bd64-00155db40116" standard_root="pa-">
         <FORM kindOf="original">pavelian</FORM>
         <PHON kindOf="original">pavəɭian</PHON>
         <FORM kindOf="standard">pavelian</FORM>
@@ -28312,7 +28311,7 @@
         <PHON kindOf="standard">puarai</PHON>
         <TRANSL xml:lang="zho">放魚網</TRANSL>
     </S>
-    <S id="Paiwan_d8c8de166-6909-f011-bd64-00155db40116" original_root="pubasuan" root_id="Paiwan_d8c8de166-6909-f011-bd64-00155db40116" standard_root="pubasuan">
+    <S id="Paiwan_d8c8de166-6909-f011-bd64-00155db40116" original_root="-an" root_id="Paiwan_d0eece860-6909-f011-bd64-00155db40116" standard_root="-an">
         <FORM kindOf="original">pubasuan</FORM>
         <PHON kindOf="original">pubasuan</PHON>
         <FORM kindOf="standard">pubasuan</FORM>
@@ -28572,7 +28571,7 @@
         <PHON kindOf="standard">pukiɖiŋan</PHON>
         <TRANSL xml:lang="zho">男子名</TRANSL>
     </S>
-    <S id="Paiwan_d8d8de166-6909-f011-bd64-00155db40116" original_root="pukisian" root_id="Paiwan_d8d8de166-6909-f011-bd64-00155db40116" standard_root="pukisian">
+    <S id="Paiwan_d8d8de166-6909-f011-bd64-00155db40116" original_root="-an" root_id="Paiwan_d0eece860-6909-f011-bd64-00155db40116" standard_root="-an">
         <FORM kindOf="original">pukisian</FORM>
         <PHON kindOf="original">pukisian</PHON>
         <FORM kindOf="standard">pukisian</FORM>
@@ -38888,6 +38887,13 @@
         <PHON kindOf="standard">sun</PHON>
         <TRANSL xml:lang="zho">你</TRANSL>
     </S>
+    <S id="Paiwan_dc3f7e860-6909-f011-bd64-00155db40116" bound="yes" original_root="sun-" root_id="Paiwan_dc3f7e860-6909-f011-bd64-00155db40116" standard_root="sun-">
+        <FORM kindOf="original">sun-</FORM>
+        <PHON kindOf="original">sun</PHON>
+        <FORM kindOf="standard">sun-</FORM>
+        <PHON kindOf="standard">sun</PHON>
+        <TRANSL xml:lang="zho">具有｢…你｣之意</TRANSL>
+    </S>
     <S id="Paiwan_dc5f7e860-6909-f011-bd64-00155db40116" original_root="sunatj" root_id="Paiwan_dc5f7e860-6909-f011-bd64-00155db40116" standard_root="sunatj">
         <FORM kindOf="original">sunatj</FORM>
         <PHON kindOf="original">sunac</PHON>
@@ -40828,6 +40834,13 @@
         <TRANSL xml:lang="zho" ver="alt">比較用詞</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">［屬］</TRANSL>
     </S>
+    <S id="Paiwan_d9afae860-6909-f011-bd64-00155db40116" bound="yes" original_root="tja-" root_id="Paiwan_d9afae860-6909-f011-bd64-00155db40116" standard_root="tja-">
+        <FORM kindOf="original">tja-</FORM>
+        <PHON kindOf="original">ca</PHON>
+        <FORM kindOf="standard">tja-</FORM>
+        <PHON kindOf="standard">ca</PHON>
+        <TRANSL xml:lang="zho">具有｢比較｣之意</TRANSL>
+    </S>
     <S id="Paiwan_d848fe166-6909-f011-bd64-00155db40116" original_root="cekes" root_id="Paiwan_da7ece860-6909-f011-bd64-00155db40116" standard_root="cekes">
         <FORM kindOf="original">tjacekes</FORM>
         <PHON kindOf="original">caʦəkəs</PHON>
@@ -41128,7 +41141,7 @@
         <PHON kindOf="standard">caɭik</PHON>
         <TRANSL xml:lang="zho">絆腳物；被…纏住；翹腳</TRANSL>
     </S>
-    <S id="Paiwan_d108ce166-6909-f011-bd64-00155db40116" original_root="tjalja" root_id="Paiwan_d108ce166-6909-f011-bd64-00155db40116" standard_root="tjalja">
+    <S id="Paiwan_d108ce166-6909-f011-bd64-00155db40116" original_root="tja-" root_id="Paiwan_d9afae860-6909-f011-bd64-00155db40116" standard_root="tja-">
         <FORM kindOf="original">tjalja</FORM>
         <PHON kindOf="original">caʎa</PHON>
         <FORM kindOf="standard">tjalja</FORM>
@@ -41500,7 +41513,7 @@
         <TRANSL xml:lang="zho">…我們</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">對我們</TRANSL>
     </S>
-    <S id="Paiwan_d2b88e166-6909-f011-bd64-00155db40116" original_root="tjanusun" root_id="Paiwan_d2b88e166-6909-f011-bd64-00155db40116" standard_root="tjanusun">
+    <S id="Paiwan_d2b88e166-6909-f011-bd64-00155db40116" original_root="sun-" root_id="Paiwan_dc3f7e860-6909-f011-bd64-00155db40116" standard_root="sun-">
         <FORM kindOf="original">tjanusun</FORM>
         <PHON kindOf="original">canusun</PHON>
         <FORM kindOf="standard">tjanusun</FORM>
@@ -41534,8 +41547,7 @@
         <PHON kindOf="original">capcap</PHON>
         <FORM kindOf="standard">tjaptjap</FORM>
         <PHON kindOf="standard">capcap</PHON>
-        <TRANSL xml:lang="zho">.</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">水溝</TRANSL>
+        <TRANSL xml:lang="zho">水溝</TRANSL>
     </S>
     <S id="Paiwan_d11d7d96c-6909-f011-bd64-00155db40116" original_root="garang" root_id="Paiwan_de9ede860-6909-f011-bd64-00155db40116" standard_root="garang">
         <FORM kindOf="original">tjapugarang</FORM>
@@ -41750,7 +41762,7 @@
         <PHON kindOf="standard">cacəkəcəkan</PHON>
         <TRANSL xml:lang="zho">關卡</TRANSL>
     </S>
-    <S id="Paiwan_d0f8ce166-6909-f011-bd64-00155db40116" original_root="tjatjengelay" root_id="Paiwan_d0f8ce166-6909-f011-bd64-00155db40116" standard_root="tjatjengelay">
+    <S id="Paiwan_d0f8ce166-6909-f011-bd64-00155db40116" original_root="tja-" root_id="Paiwan_d9afae860-6909-f011-bd64-00155db40116" standard_root="tja-">
         <FORM kindOf="original">tjatjengelay</FORM>
         <PHON kindOf="original">cacəŋəɭaj</PHON>
         <FORM kindOf="standard">tjatjengelay</FORM>
@@ -43564,8 +43576,7 @@
         <FORM kindOf="standard">undu</FORM>
         <PHON kindOf="standard">undu</PHON>
         <FORM kindOf="standard" ver="alt">'undu</FORM>
-        <TRANSL xml:lang="zho">.</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">運動；伸展運動（日語借詞）</TRANSL>
+        <TRANSL xml:lang="zho">運動；伸展運動（日語借詞）</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">運動</TRANSL>
     </S>
     <S id="Paiwan_dccebba84-6909-f011-bd64-00155db40116" original_root="unduziu" root_id="Paiwan_dccebba84-6909-f011-bd64-00155db40116" standard_root="unduziu">

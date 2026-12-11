@@ -41,6 +41,7 @@ def test_every_table_row_names_an_id_and_the_text_it_expects():
     for name, columns in (("affix_removals.tsv", ("id", "form", "basis")),
                           ("glottal_merges.tsv", ("ids", "forms")),
                           ("same_spelled_merges.tsv", ("ids", "form")),
+                          ("affixes_kept_as_roots.tsv", ("id", "form", "named_as_root", "ruling")),
                           ("root_overrides.tsv", ("form", "root"))):
         with (df.TABLES / name).open(encoding="utf-8", newline="") as handle:
             rows = list(csv.DictReader(handle, delimiter="\t"))
@@ -66,3 +67,30 @@ def test_an_entry_split_by_focus_label_keeps_every_definition():
 def test_a_space_before_an_edge_hyphen_is_dropped_as_on_a_form():
     assert df.source_roots("pepe -") == ["pepe-"]
     assert df.source_roots("- an") == ["-an"]
+
+
+def test_record_edit_rows_name_an_id_a_form_and_a_ruling():
+    with (df.TABLES / "record_edits.tsv").open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle, delimiter="\t"))
+    assert rows
+    assert {row["file"] for row in rows} <= {"dictionary", "sentences"}
+    assert all(row[c].strip() for row in rows for c in ("language", "id", "action", "form", "ruling"))
+    seen = [(row["file"], row["id"], row["action"], row["expect"]) for row in rows]
+    assert len(seen) == len(set(seen))
+
+
+def test_the_first_translation_of_a_language_is_never_an_alternate():
+    import xml.etree.ElementTree as ET
+    s = ET.fromstring('<S><TRANSL xml:lang="zho" ver="alt">a</TRANSL><TRANSL xml:lang="zho" ver="alt">b</TRANSL>'
+                      '<TRANSL xml:lang="eng" ver="alt">c</TRANSL></S>')
+    df.Language.first_is_main(s)
+    assert [t.get("ver") for t in s.findall("TRANSL")] == [None, "alt", None]
+
+
+def test_a_note_is_added_once():
+    import xml.etree.ElementTree as ET
+    form = ET.fromstring('<FORM kindOf="original" notes="音譯">x</FORM>')
+    df.Language.add_note(form, "音譯")
+    df.Language.add_note(form, "借詞")
+    assert form.get("notes") == "音譯 | 借詞"
+
