@@ -87,6 +87,22 @@ def test_V166_accepts_voices_that_all_apply_joined_by_a_period(tmp_path):
     assert "V166" not in _rules(tmp_path, "", 'voice="AF/LF"', 'voice="AV.LV"')
 
 
+def test_V166_accepts_the_sources_own_label_beside_a_voice(tmp_path):
+    """A label the conversion table does not map stays as the source has it (使役.受事 -> 使役.PV)."""
+    assert "V166" not in _rules(tmp_path, "", 'voice="使役.受事"', 'voice="使役.PV"')
+    assert "V166" not in _rules(tmp_path / "b", "", 'voice="主事.互相"', 'voice="AV.互相"')
+    assert "V166" not in _rules(tmp_path / "c", "", 'voice="主事/使役.受事"', 'voice="AV/使役.PV"')
+
+
+def test_V166_fires_on_a_label_the_original_does_not_have_there(tmp_path):
+    assert "V166" in _rules(tmp_path, "", 'voice="使役.受事"', 'voice="CAUS.PV"')        # converted, not kept
+    assert "V166" in _rules(tmp_path / "b", "", 'voice="受事.使役"', 'voice="使役.PV"')   # another place
+    assert "V166" in _rules(tmp_path / "c", "", 'voice="AF.PF"', 'voice="AV.PVV"')         # typing slip
+    assert "V166" in _rules(tmp_path / "d", "", "", 'voice="使役.PV"')                     # no original voice
+    assert "V166" in _rules(tmp_path / "e", "", 'voice="使役.互相"', 'voice="使役.互相"')  # no voice at all
+    assert "V166" in _rules(tmp_path / "f", "", 'voice="使役"', 'voice="使役"')            # a single label
+
+
 def test_V166_fires_on_a_cluster_with_something_that_is_not_a_voice(tmp_path):
     assert "V166" in _rules(tmp_path, "", 'voice="AF; F"', 'voice="AV/FUT"')
     assert "V166" in _rules(tmp_path / "b", "", 'voice="AF; PF"', 'voice="AV; PV"')

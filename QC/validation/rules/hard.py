@@ -1487,12 +1487,35 @@ _STANDARD_VOICE_VALUE = re.compile(
 )
 
 
+def _standard_voice_problem(voice: str, original_voice: str | None) -> str | None:
+    """What is wrong with a standard FORM's voice, or None.
+
+    One of the four, or a cluster. In a cluster a label that is not a voice is
+    allowed beside at least one voice, but only as the source's own label: the
+    word's original FORM must have the same label at the same place in its own
+    cluster (original 使役.受事, standard 使役.PV). That keeps a typing slip
+    (AV.PVV) or a converted gloss code (AV.CAUS) a finding.
+    """
+    if _STANDARD_VOICE_VALUE.fullmatch(voice):
+        return None
+    pieces = re.split(r"[./]", voice)
+    if len(pieces) > 1 and all(pieces) and any(p in STANDARD_VOICES for p in pieces):
+        original_pieces = re.split(r"[./]", original_voice or "")
+        if len(original_pieces) == len(pieces) and all(
+                p in STANDARD_VOICES or p == o for p, o in zip(pieces, original_pieces)):
+            return None
+        return (f"standard FORM voice {voice!r} has a label that is not one of {', '.join(STANDARD_VOICES)} "
+                f"and is not the label at the same place in the original FORM's voice {original_voice!r}")
+    return (f"standard FORM voice {voice!r} is not one of {', '.join(STANDARD_VOICES)}, "
+            'or a cluster joined by "/" or "." with at least one of them')
+
+
 def v166_voice_attribute(
     tree: etree._ElementTree,
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV, or several of them joined by "/" (alternatives) or "." (all apply) (POL-066)."""
+    """FORM/@voice only on the FORM of a word (a W, or a single-word S with no W); on a standard FORM only AV, PV, LV or OV, or a cluster joined by "/" (alternatives) or "." (all apply) of at least one of them and labels the original FORM's voice has at the same place (POL-066)."""
     findings: list[Finding] = []
     for form in tree.getroot().iter("FORM"):
         voice = form.get("voice")
@@ -1508,9 +1531,10 @@ def v166_voice_attribute(
                            "put it on the word's own FORM")
             else:
                 problem = f"voice on a FORM whose parent is {parent.tag if parent is not None else 'missing'}"
-        elif form.get("kindOf") == "standard" and not _STANDARD_VOICE_VALUE.fullmatch(voice):
-            problem = (f"standard FORM voice {voice!r} is not one of {', '.join(STANDARD_VOICES)}, "
-                       'or several of them joined by "/" or "."')
+        elif form.get("kindOf") == "standard" and (standard_problem := _standard_voice_problem(
+                voice, next((f.get("voice") for f in parent.findall("FORM")
+                             if f.get("kindOf") == "original" and f.get("ver") is None), None))):
+            problem = standard_problem
         elif not voice.strip():
             problem = "empty voice attribute"
         else:
