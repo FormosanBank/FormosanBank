@@ -53,7 +53,8 @@ excluded and recorded; some yield two sentences), and 158 example sentences that
 definition field ([CodeAndDocs/definition_examples.json](CodeAndDocs/definition_examples.json)). 153 pairs of
 sentences with the same standard text but different translations are then combined
 ([CodeAndDocs/same_sentence_merges.tsv](CodeAndDocs/same_sentence_merges.tsv)), and shared dictionary dedup
-removes 122 exact duplicates. The dictionary-format step takes 449 one-word and miswritten records out of the sentence file (see "Notes and caveats"), leaving **49,878 sentences**. Published ids stay fixed, except the 153 retired by
+removes 118 exact duplicates; 4 more, which differ from the sentence they repeat only by a spelling difference that
+standardization removes, become that sentence's alternative `FORM`. The dictionary-format step takes 449 one-word and miswritten records out of the sentence file (see "Notes and caveats"), leaving **49,878 sentences**. Published ids stay fixed, except the 153 retired by
 those combinations (the `drop_id` column); a second
 reading of a source example keeps the base id and adds `-opt`, `-opt3`, etc.
 
@@ -133,6 +134,9 @@ the signature or grant date.
 - **Headwords that differ only by `'` or `^`** are one entry where their meanings are the same (220 entries merged
   into others): the less-used spelling is an alternative `FORM`, and the translations are combined without repeating
   one ([dictionary_format/glottal_merges.tsv](CodeAndDocs/dictionary_format/glottal_merges.tsv)).
+- The original source sometimes lists two headwords that are the same word with the same definition but spelled
+  differently, but where the spelling differences disappear after standardization (especially o/u differences). These
+  are listed as a single headword with variant spellings on the original tier.
 - **One-word records of the sentence file.** A word with a gloss that the dictionary lists among another headword's
   examples is a headword entry: 157 become entries, 256 are left out because their headword has the meaning, and 37
   add their meaning to their headword
@@ -154,7 +158,7 @@ The build reads a committed snapshot of the source (49,419 example fields at `g0
 * **Example sentences in the definition field.** 158 example sentences that the source has in a headword's definition field are added as `S50338`–`S50495`; where the source document broke one across paragraphs it is rebuilt from the pieces. Three more are already published with a different translation; theirs is added to the published sentence as `ver="alt"` (POL-025: S02224, S19851, S20552).
 * **Headword entries** from a committed snapshot of the headword fields (editors' version `4cb82539d`), with the decisions listed under "Headword entries" below.
 * **The same sentence with different translations** (153 pairs, [same_sentence_merges.tsv](CodeAndDocs/same_sentence_merges.tsv)): two real translations become one sentence with the second as `ver="alt"` (131; where the two print the Amis differently, the second spelling is kept as an alternative `FORM`); a typo is deleted (2); a translation that is a strict substring of the other is deleted (17); a sentence with no translation is deleted (3). Maintainer: "two real translations -> use the ver="alt" option", "A typo variant -> delete the typo", "delete the fragment", "delete the one with the empty translation".
-* **Duplicates** are removed only when both the standard text and the translations are identical (122 example sentences, 31 headword entries).
+* **Duplicates** are removed only when both the standard text and the translations are identical (118 example sentences, 6 headword entries). Where the original spellings of such a pair differ, the second spelling is kept as an alternative `FORM` of the first record instead (4 example sentences, 25 headword entries).
 
 The [README](https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/Safolu-Amis-Dictionary/README.md) gives the details, the full list of decisions, and how to reproduce the corpus.
 (This page is that README; the details follow.)
@@ -268,25 +272,34 @@ In order (`CodeAndDocs/generate_xml.sh`), all inside a temporary staging folder
 4. `QC/utilities/standardize.py` with `Orthographies/ConversionTables/Amis_Church_113.tsv`,
    column `Coastal`, makes the standard tier (it also turns `u` into `o` and
    `g` into `ng`).
-   Alternative FORMs get a standard copy too (25 in the published XML).
+   Alternative FORMs get a standard copy too (in the published XML, 28 in the sentence file and 245 in the headword file).
 5. `QC/utilities/add_phonology.py --orthography Church` writes PHON. Maintainer:
    original PHON from "Church/Amis.tsv as is — And then use the Church_113
    converter to make the standard tier."
    Original PHON comes from `Orthographies/Church/Amis.tsv`; standard PHON
    comes from the Ortho113 Amis table, column resolved from the dialect.
-6. `QC/cleaning/remove_duplicate_sentences.py` removes a sentence only when its
+6. [`spelling_variants.py`](CodeAndDocs/spelling_variants.py) keeps the spellings the next step would delete. It asks
+   the duplicate remover which records it would delete; a record whose original `FORM` differs from the record kept
+   (e.g. `cincu` and `cinco` 珍珠, `pusi` and `posi` 貓, `'Afosaway a nanum.` and `'Afosaway a nanom.` 溫水) is folded into
+   the kept record: its original `FORM` becomes a `kindOf="original" ver="alt"` FORM and its standard `FORM` a
+   `kindOf="standard" ver="alt"` FORM; a note it carries is added to the kept record unless a note there already says
+   it (`cinco`'s translation note becomes `閩南語借詞 | 國語借詞`); a `root_id` naming it is pointed at the kept record;
+   and the record is deleted. 4 example sentences and 25 headword entries in this build. Maintainer: "These spelling
+   variants that end up being identical on the standard tier should end up as spelling variants on the original
+   tier". Run as `--path <staging>/XML --bank <FormosanBank>`.
+7. `QC/cleaning/remove_duplicate_sentences.py` removes a sentence only when its
    standard FORM **and** its translations equal another's (sentences with the same standard FORM and different
    translations were already combined by `generate_xml.py`, above). Maintainer: "Don't dedup based on
    the original tier. Dedup if standard tiers are identical."
    Run as `by_path --path <staging>/XML --apply` (defaults `--scope file`,
    `--tier standard`): it compares the base standard FORM (never a `ver="alt"`
    one) plus all translations, keeps the first sentence by id and deletes the
-   rest (122 example sentences and 31 headword entries in this build; the headword entries removed have the same
-   standard headword and the same senses as another, e.g. `pusi` / `posi` 貓).
-7. An inline Python step writes `provenance.json` with the FormosanBank
+   rest (118 example sentences and 6 headword entries in this build; the headword entries removed have the same
+   headword and the same senses as another, e.g. the third `'edox` 穀子，種子。, `H00614-3`).
+8. An inline Python step writes `provenance.json` with the FormosanBank
    checkout's `git rev-parse HEAD` (without Git metadata it keeps the previous
    file and prints a warning).
-8. The staged XML is copied to `XML/Amis/Safolu/amis_safolu_examples.xml` and
+9. The staged XML is copied to `XML/Amis/Safolu/amis_safolu_examples.xml` and
    `XML/Amis/Safolu/amis_safolu_headwords.xml`, and the provenance to `CodeAndDocs/provenance.json`.
 
 #### Per-sentence decisions
