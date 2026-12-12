@@ -1086,6 +1086,84 @@ def test_novoice_converts_only_the_bare_word(tmp_path):
     assert g["m31"][("standard",)] == "CAUS"
 
 
+# ---- Two +novoice expansions in one word (maintainer 2026-12-12: "Do the engine fix, it's approved."): the
+# first voice-bearing target in rules-file order that fires wins; the others see a voiced word. Kanakanavu
+# ni-pa-ara-kuracʉ is 完成貌.受事焦點-使動-變-生氣 in the 語法概論 (9-3b, p.95): PFV.PV + plain CAUS ----
+
+STACK_TABLE = [
+    ("PFV", "10", "KEEP", "PFV", "Leipzig", "", ""),
+    ("完成", "10", "CONVERT", "PFV", "zho", "", ""),
+    ("CAUS", "10", "KEEP", "CAUS", "registry", "", ""),
+    ("使役", "10", "CONVERT", "CAUS", "zho", "", ""),
+]
+STACK_RULES = RULES + [
+    ("PFV&ni&+novoice", "CONTEXT-CONVERT→PFV.PV", "bare perfective is the PV member"),
+    ("完成&ni&+novoice", "CONTEXT-CONVERT→PFV.PV", "bare perfective is the PV member"),
+    ("CAUS&pa&+novoice", "CONTEXT-CONVERT→CAUS.AV", "bare causative is the AV member"),
+    ("使役&pa&+novoice", "CONTEXT-CONVERT→CAUS.AV", "bare causative is the AV member"),
+]
+
+
+def _stack_m(word_id, forms_glosses):
+    ms = "".join(
+        f'<M id="{word_id}m{i}"><FORM>{form}</FORM>'
+        f'<TRANSL xml:lang="eng" kindOf="original">{eng}</TRANSL>'
+        f'<TRANSL xml:lang="zho" kindOf="original">{zho}</TRANSL></M>'
+        for i, (form, eng, zho) in enumerate(forms_glosses, 1))
+    return f'<W id="{word_id}"><FORM>{"".join(f for f, _e, _z in forms_glosses)}</FORM>{ms}</W>'
+
+
+STACK_XML = """<TEXT xml:lang="xnb" id="t10">
+<S id="s1">
+  <FORM kindOf="original">x</FORM>
+  {both}{caus}{pfv}{reversed}
+</S>
+</TEXT>""".format(
+    both=_stack_m("both", [("ni", "PFV", "完成"), ("pa", "CAUS", "使役"), ("cvr", "grow", "生長")]),
+    caus=_stack_m("caus", [("pa", "CAUS", "使役"), ("kn", "eat", "吃")]),
+    pfv=_stack_m("pfv", [("ni", "PFV", "完成"), ("kn", "eat", "吃")]),
+    # the causative morpheme first in the word: precedence comes from the rules file, not morpheme order
+    reversed=_stack_m("rev", [("pa", "CAUS", "使役"), ("ni", "PFV", "完成"), ("kn", "eat", "吃")]),
+)
+
+
+XL = "{http://www.w3.org/XML/1998/namespace}lang"
+
+
+def _std_by_lang(d):
+    root = ET.parse(d / "a.xml").getroot()
+    return {(el.get("id"), t.get(XL)): t.text for el in root.iter() if el.tag in ("W", "M")
+            for t in el.findall("TRANSL") if t.get("kindOf") == "standard"}
+
+
+def test_novoice_first_expansion_in_rules_order_wins(tmp_path):
+    d = tmp_path / "XML"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "a.xml").write_text(STACK_XML, encoding="utf-8")
+    t = tmp_path / "table.tsv"
+    with open(t, "w", newline="") as h:
+        w = csv.writer(h, delimiter="\t", lineterminator="\n")
+        w.writerow(["source_code", "count", "status", "standard", "basis", "notes", "language_overrides"])
+        w.writerows(STACK_TABLE)
+    r = tmp_path / "rules.tsv"
+    with open(r, "w", newline="") as h:
+        w = csv.writer(h, delimiter="\t", lineterminator="\n")
+        w.writerow(["pattern", "replacement", "description"])
+        w.writerows(STACK_RULES)
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    s = _std_by_lang(d)
+    for lang in ("eng", "zho"):
+        # perfective + causative, both bare in the source: the perfective (listed first) gives the voice
+        assert s[("bothm1", lang)] == "PFV.PV"
+        assert s[("bothm2", lang)] == "CAUS"
+        assert s[("revm1", lang)] == "CAUS"
+        assert s[("revm2", lang)] == "PFV.PV"
+        # each expansion alone is unchanged
+        assert s[("causm1", lang)] == "CAUS.AV"
+        assert s[("pfvm1", lang)] == "PFV.PV"
+
+
 # --- POL-066: FORM/@voice is standardised from the conversion table ----------
 
 VOICE_XML = """<TEXT xml:lang="{lang}" id="t1">
