@@ -1912,6 +1912,12 @@ def split_morphemes(token: str, *, is_source: bool) -> list[tuple[str, str]]:
             if not is_source:
                 if before:
                     parts.append((before, current_boundary))
+                elif after:
+                    # The source sometimes prints the gloss infix-first (p.161, ex. 15-16: ʔ<um>avunu
+                    # glossed "<AV>bury"). The source side always lists the root before its infixes,
+                    # so put the root gloss first too; otherwise the root gets <AV> and -um- gets "bury".
+                    parts.append((after, current_boundary))
+                    after = ""
                 parts.extend((f"<{infix}>", "infix") for infix in infixes)
                 if after:
                     parts.append((after, "suffix"))
