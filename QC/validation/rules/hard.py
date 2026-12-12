@@ -1493,7 +1493,7 @@ def v167_root_exists(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in a dictionary="yes" file of the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept; a corpus whose CodeAndDocs/qc_settings.json sets V167_root_match_ignores_capitals or V167_root_match_ignores_glottal_marks also passes a root that differs from its entry only in capitals or only in the glottal marks ' and ^, unless another entry (in a dictionary file) of the same language has the root's exact spelling (POL-065)."""
+    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in a dictionary="yes" file of the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept; a corpus whose CodeAndDocs/qc_settings.json sets V167_root_match_ignores_capitals or V167_root_match_ignores_glottal_marks also passes a root that differs from its entry only in capitals or only in the glottal marks ' and ^, unless another entry (in a dictionary file) of the same language has the root's exact spelling; a root never has a space (several roots are separated by commas) (POL-065)."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
@@ -1528,7 +1528,9 @@ def v167_root_exists(
             continue
         roots = _split_roots(unicodedata.normalize("NFC", s.get("original_root")))
         ids = _split_roots(s.get("root_id"))
-        problems: list[str] = []
+        problems: list[str] = [
+            f"the root {root_form!r} has a space: a multi-word phrase is never a root"
+            for root_form in roots if any(char.isspace() for char in root_form)]
         if not ids:
             problems.append("original_root without root_id: every root has an S of its own")
         elif len(ids) != len(roots):

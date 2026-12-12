@@ -128,6 +128,20 @@ def test_V167_fires_when_the_two_lists_differ_in_length(tmp_path):
     assert any("names 2 root(s) and root_id 1" in m for m in found["V167"])
 
 
+def test_V167_fires_on_a_root_with_a_space(tmp_path):
+    """A multi-word phrase is never a root, even when an entry has that form."""
+    found = _corpus_findings(
+        tmp_path, central=_entry("c1", "ɫaku a", "ɫaku a", "c1") + _entry("c2", "ma-ɫaku-a", "ɫaku a", "c1"))
+    assert sum("has a space" in m for m in found["V167"]) == 2, found.get("V167")
+
+
+def test_V167_accepts_the_space_after_the_comma_between_two_roots(tmp_path):
+    found = _corpus_findings(
+        tmp_path, central=_entry("c1", "kup", "kup", "c1") + _entry("c2", "nekup", "nekup", "c2")
+                          + _entry("c3", "inekup", "kup, nekup", "c1, c2"))
+    assert not any("has a space" in m for m in found.get("V167", [])), found.get("V167")
+
+
 def test_V167_fires_on_a_root_in_a_file_that_is_not_a_dictionary(tmp_path):
     """A record in a phrase or sentence file is not an entry and is never a root."""
     found = _corpus_findings(

@@ -667,7 +667,9 @@ the same steps as the entry's standard FORM. The rules, all for
   the corpus's `XML/` folder; a record in a file of sentences or phrases is
   never a root, and never counts as the root's exact spelling), that `S`'s
   original FORM is the matching root in `original_root`, and the two lists
-  have the same length. The root and the FORM are compared without
+  have the same length. A root never has a space: a multi-word phrase is
+  never a root (the space after the comma between two roots is not part of
+  either). The root and the FORM are compared without
   segmentation markup (`-`, `<`, `>`); capitals count. A corpus whose source
   writes ordinary words with a capital can set
   `V167_root_match_ignores_capitals`, with a reason, in its
