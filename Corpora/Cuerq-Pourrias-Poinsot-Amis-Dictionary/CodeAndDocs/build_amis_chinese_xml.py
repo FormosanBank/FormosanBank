@@ -1126,7 +1126,7 @@ def apply_record_fixes(records: list[Record], locs: dict[tuple[int, int], str]) 
                 if ed["zho_to"] is None:
                     del rec.zho[k]
                 else:
-                    rec.zho[k] = (ed["zho_to"], notes)
+                    rec.zho[k] = (ed["zho_to"], notes + ed.get("add_zho_notes", []))
             for x in ed.get("drop_notes", []):
                 if x not in rec.form_notes:
                     raise ValueError(f"record_fixes.json, line {n}: {rec.sid} has no note {x!r}")

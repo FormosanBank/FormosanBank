@@ -1951,13 +1951,6 @@
         <TRANSL xml:lang="zho" ver="alt">按蚊</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">庫蚊</TRANSL>
     </S>
-    <S id="F-L06073-01" original_root="kagkag" root_id="unmarked-L06070-01" standard_root="kangkang">
-        <FORM kindOf="original" notes="printed p.197 l.25">pikagkagan</FORM>
-        <FORM kindOf="standard">pikangkangan</FORM>
-        <PHON kindOf="standard">pikaŋkaŋan</PHON>
-        <TRANSL xml:lang="zho">鐘</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">犁鏵用為鐘</TRANSL>
-    </S>
     <S id="F-L06079-02">
         <FORM kindOf="original" notes="printed p.197 l.31">kahacraan</FORM>
         <FORM kindOf="standard">kahacraan</FORM>
@@ -3846,11 +3839,12 @@
         <PHON kindOf="standard">piʡ[ɬ|ɮ]aʦ</PHON>
         <TRANSL xml:lang="zho">懸崖</TRANSL>
     </S>
-    <S id="F-L12760-01">
-        <FORM kindOf="original" notes="printed p.418 l.15">pikagkagan</FORM>
+    <S id="F-L12760-01" original_root="kagkag" root_id="unmarked-L06070-01" standard_root="kangkang">
+        <FORM kindOf="original" notes="printed p.418 l.15; printed p.197 l.25">pikagkagan</FORM>
         <FORM kindOf="standard">pikangkangan</FORM>
         <PHON kindOf="standard">pikaŋkaŋan</PHON>
         <TRANSL xml:lang="zho">鐘</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">犁鏵用為鐘</TRANSL>
     </S>
     <S id="F-L12762-01">
         <FORM kindOf="original" notes="printed p.418 l.17">pikawayay</FORM>
@@ -4392,16 +4386,11 @@
         <PHON kindOf="standard">rnəm</PHON>
         <TRANSL xml:lang="zho">深陷</TRANSL>
     </S>
-    <S id="F-L13820-01" original_root="rocek" root_id="F-L13820-r01" standard_root="rocek">
+    <S id="F-L13820-01" original_root="rocek" root_id="unmarked-L13816-r01" standard_root="rocek">
         <FORM kindOf="original" notes="printed p.455 l.25">mirocek</FORM>
         <FORM kindOf="standard">mirocek</FORM>
         <PHON kindOf="standard">mir[o|u]ʦək</PHON>
         <TRANSL xml:lang="zho">不斷地，不停地</TRANSL>
-    </S>
-    <S id="F-L13820-r01" original_root="rocek" root_id="F-L13820-r01" standard_root="rocek">
-        <FORM kindOf="original">rocek</FORM>
-        <FORM kindOf="standard">rocek</FORM>
-        <PHON kindOf="standard">r[o|u]ʦək</PHON>
     </S>
     <S id="F-L13832-01" original_root="rodah" root_id="F-L13832-r01" standard_root="rodah">
         <FORM kindOf="original" notes="printed p.455 l.39">marodah</FORM>

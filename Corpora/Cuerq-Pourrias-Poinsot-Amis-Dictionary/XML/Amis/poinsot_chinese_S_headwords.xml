@@ -5912,11 +5912,12 @@
         <PHON kindOf="standard">pa[o|u]finan</PHON>
         <TRANSL xml:lang="zho">郵局</TRANSL>
     </S>
-    <S id="S-L12188-01">
-        <FORM kindOf="original" notes="printed p.398 l.38">papacem</FORM>
+    <S id="S-L12188-01" original_root="pacem" root_id="S-L11533-01" standard_root="pacem">
+        <FORM kindOf="original" notes="printed p.398 l.38; printed p.377 l.09; restored from the scan (marked blank in the 2020 proofreading DB)">papacem</FORM>
         <FORM kindOf="standard">papacem</FORM>
         <PHON kindOf="standard">papaʦəm</PHON>
         <TRANSL xml:lang="zho">明天早晨</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">明天</TRANSL>
     </S>
     <S id="S-L12198-01">
         <FORM kindOf="original" notes="printed p.399 l.11">papaho</FORM>

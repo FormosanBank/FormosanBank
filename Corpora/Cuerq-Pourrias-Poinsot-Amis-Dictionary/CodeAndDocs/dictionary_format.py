@@ -99,13 +99,14 @@ def definition(rec) -> frozenset[str]:
 
 
 def roughly_same(a, b) -> bool:
-    """More than one shared Chinese character, at least a third of the shorter definition; or the same definition
-    (2026-12-12: "Yes, identical one-character definitions should merge.")."""
+    """More than one shared Chinese character, at least a third of the shorter definition; or one identical sense,
+    however short (2026-12-12: "Yes, identical one-character definitions should merge."; then "yes" to merging entries
+    that share one identical sense when the rest fails the test)."""
     x, y = characters(a), characters(b)
     shared = x & y
     if bool(x and y) and len(shared) > 1 and len(shared) >= 0.33 * min(len(x), len(y)):
         return True
-    return bool(definition(a)) and definition(a) == definition(b)
+    return bool(definition(a) & definition(b))
 
 
 def share_content(a, b) -> bool:

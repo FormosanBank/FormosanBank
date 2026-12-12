@@ -135,6 +135,13 @@ def test_step06_identical_one_character_definitions_count_as_roughly_the_same():
     assert "unmarked-L00060-02" in out
 
 
+def test_step06_one_identical_sense_is_enough_even_when_the_rest_fails_the_test():
+    # 2026-12-12: "yes" (talolog 嚴重的；深；深的 / 深)
+    out, _ = run([rec("L00060-01", "tama", ["深"]), rec("L00060-02", "talolog", ["深"], "equiv", head="tama"),
+                  rec("L00070-01", "talolog", ["嚴重的", "深", "深的"])])
+    assert "unmarked-L00060-02" not in out
+
+
 def test_step06_equivalent_with_a_root_merges_into_the_entry_of_the_same_spelling_and_root():
     out, _ = run([rec("L00500-01", "pa'araw", ["出示"], "direct", "'araw"), rec("L00501-02", "pa'araw", ["給看"], "equiv", "'araw", "x")])
     assert "unmarked-L00501-02" not in out and [z for z, _ in out["unmarked-L00500-01"].zho] == ["出示", "給看"]
