@@ -35,6 +35,8 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import dictionary_format
+
 CODE = Path(__file__).resolve().parent          # CodeAndDocs/
 ROOT = CODE.parent                               # the corpus root
 DATA = CODE / "data"
@@ -778,6 +780,15 @@ class Record:
     fra: list[tuple[str, str | None]] = field(default_factory=list)
     alt_forms: list[str] = field(default_factory=list)
     other: list[tuple[str, str, list[str]]] = field(default_factory=list)   # (xml:lang, text, notes): German, Latin
+    # where the form sits in its source line (dictionary_format.py reads these): "direct" = right after the dash of
+    # a "root - form" line, "head" = the head word of a line with no root, "equiv" = given after an equals sign,
+    # "sub" = elsewhere in the line (a form with a gloss of its own inside the definition, a word pair)
+    origin: str = ""
+    line_root: str = ""                 # the word printed before the dash of the line, if any
+    line_head: str = ""                 # the first form the line defines
+    numbered: bool = False              # the book prints a number on this word (<1>, <2>)
+    roots: list[str] = field(default_factory=list)       # S/@original_root, set by dictionary_format.py
+    root_ids: list[str] = field(default_factory=list)    # S/@root_id
 
 
 def defined_form_set(entries: list[Entry]) -> set[str]:
@@ -799,12 +810,19 @@ def build_records(entries: list[Entry], locs: dict[int, str]) -> list[Record]:
         specific = [s for s in e.senses if s.labels and s.zh]
         per_file: dict[tuple[str, str], Record] = {}
 
-        def add(label: str, form: Form, senses: list[Sense], extra: list[str]) -> None:
+        strength = {"direct": 3, "head": 3, "sub": 2, "equiv": 1}
+
+        def add(label: str, form: Form, senses: list[Sense], extra: list[str], origin: str) -> None:
             key = (label, form.text.replace("’", "'"))
             if key not in per_file:
                 notes = [loc] + root_note + e.entry_notes + form.notes + extra
-                per_file[key] = Record(label, "headwords", "", form.text, notes, [])
+                per_file[key] = Record(label, "headwords", "", form.text, notes, [], origin=origin,
+                                       line_root=e.root or "",
+                                       line_head=e.groups[0][0].text if e.groups and e.groups[0] else "",
+                                       numbered=any(n.startswith("sense ") for n in e.entry_notes))
             rec = per_file[key]
+            if strength[origin] > strength[rec.origin]:
+                rec.origin = origin
             for s in senses:
                 if s.zh and (s.zh, s.notes) not in rec.zho:
                     rec.zho.append((s.zh, s.notes))
@@ -812,22 +830,23 @@ def build_records(entries: list[Entry], locs: dict[int, str]) -> list[Record]:
                     rec.form_notes += [n for n in s.notes if n.startswith(("§lat§", "§eng§", "§fra§", "§drop§"))]
 
         head_labels_first = (e.groups[0][0].labels if e.groups and e.groups[0] else set()) or {"unmarked"}
-        for group in e.groups:
+        first = "direct" if e.root else "head"
+        for gi, group in enumerate(e.groups):
             for form in group:
                 for label in sorted(form.labels or {"unmarked"}):
-                    add(label, form, general, [])
+                    add(label, form, general, [], first if gi == 0 else "equiv")
         main_forms = e.groups[0] if e.groups else []
         for s in specific:
             for label in sorted(s.labels):
                 # a sense marker reaches the head forms that carry no dialect marker of their own
                 own = [f for g in e.groups for f in g if not f.labels]
                 for form in (own or main_forms):
-                    add(label, Form(form.text, set(), form.notes), [s], [])
+                    add(label, Form(form.text, set(), form.notes), [s], [], first)
         for s in e.senses:
             for q in s.equivalents:
                 labels = q.labels or s.labels or head_labels_first   # inherited (ruled 2026-10-17)
                 for label in sorted(labels):
-                    add(label, q, [s] if s.zh else general, [f"listed under {main_forms[0].text}"] if main_forms else [])
+                    add(label, q, [s] if s.zh else general, [f"listed under {main_forms[0].text}"] if main_forms else [], "equiv")
         for form_text, gloss, notes in e.subentries:
             inherit = True
             pars = re.findall(r"[(（]([^)）]*)[)）]", form_text)
@@ -839,17 +858,17 @@ def build_records(entries: list[Entry], locs: dict[int, str]) -> list[Record]:
             for one in [clean_form(x) for x in re.split(r"\s*[=＝]\s*", form_text) if clean_form(x)]:
                 for label in sorted(labels):
                     add(label, Form(one, set(), [n for n in notes if not n.startswith("marker: ")]),
-                        [Sense(gloss, set(), [])] if gloss else [], [f"listed under {main_forms[0].text}"] if main_forms else [])
+                        [Sense(gloss, set(), [])] if gloss else [], [f"listed under {main_forms[0].text}"] if main_forms else [], "sub")
         if any(s.zh for s in e.senses) or e.subentries:
             extra_gloss = [f"gloss in source: {g}" for g in e.no_chinese]
             for rec in per_file.values():
                 rec.form_notes += extra_gloss
         if not any(s.zh for s in e.senses) and not e.subentries:
             # nothing in Chinese: keep the head words, with the printed gloss (German -> TRANSL deu, ruled data)
-            for group in e.groups:
+            for gi, group in enumerate(e.groups):
                 for form in group:
                     for label in sorted(form.labels or {"unmarked"}):
-                        add(label, form, [], [])
+                        add(label, form, [], [], first if gi == 0 else "equiv")
             for rec in per_file.values():
                 for g in e.no_chinese:
                     lang = NON_CHINESE.get(e.line)
@@ -880,7 +899,7 @@ def build_records(entries: list[Entry], locs: dict[int, str]) -> list[Record]:
                 for label in sorted(labels):
                     add(label, Form(one, set(), [n for n in ex.notes if not n.startswith("marker: ")]),
                         [Sense(z.strip(), set(), []) for z in re.split(r"[；;]", ex.zh) if z.strip()],
-                        [f"listed under {main_forms[0].text}"] if main_forms else [])
+                        [f"listed under {main_forms[0].text}"] if main_forms else [], "sub")
         e.examples = [ex for ex in e.examples if ex not in pairs]
         k = 0
         for rec in per_file.values():
@@ -983,6 +1002,10 @@ def merge_alts(records: list[Record]) -> list[Record]:
         m = re.search(r"-L(\d{5})(-s\d+)?-\d", r.sid)
         if r.kind == "headwords" and m:
             groups[(m.group(1), m.group(2), r.label)].append(r)
+    # pairs the maintainer ruled apart (data/alternates_kept_apart.tsv): a derived word that this rule had made an
+    # alternate spelling of its own root's entry
+    apart = {(int(r["line"]), r["file"], r["form"], r["alternate"]): r for r in read_tsv(DATA / "alternates_kept_apart.tsv")}
+    used: set[tuple] = set()
     drop: set[int] = set()
     for rs in groups.values():
         rs.sort(key=lambda r: r.sid)
@@ -998,12 +1021,18 @@ def merge_alts(records: list[Record]) -> list[Record]:
                 a, b = rs[i], rs[j]
                 if a.zho == b.zho and a.other == b.other and own_notes(b) <= own_notes(a) and \
                         edit_distance(a.form.replace("’", "'"), b.form.replace("’", "'")) <= 2:
+                    key = (int(re.search(r"-L(\d{5})", a.sid).group(1)), a.label, a.form, b.form)
+                    if key in apart:
+                        used.add(key)
+                        continue
                     parent[find(j)] = find(i)
         for j in range(len(rs)):
             i = find(j)
             if i != j:
                 rs[i].alt_forms += [f for f in [rs[j].form, *rs[j].alt_forms] if f not in rs[i].alt_forms]
                 drop.add(id(rs[j]))
+    if set(apart) - used:
+        raise ValueError(f"alternates_kept_apart.tsv: no such pair in the build: {sorted(set(apart) - used)}")
     return [r for r in records if id(r) not in drop]
 
 
@@ -1021,9 +1050,13 @@ def apply_card_rulings(records: list[Record], locs: dict[tuple[int, int], str]) 
         if "headwords" in ru:
             records = [r for r in records if not (line_of(r) == n and r.kind == "headwords")]
             for k, h in enumerate(ru["headwords"], start=1):
+                card_root = next((x[6:] for x in h.get("notes", []) if x.startswith("root: ")), "")
                 records.append(Record(h["label"], "headwords", f"{h['label']}-L{n:05d}-{k:02d}", h["form"],
                                       [loc] + h.get("notes", []), [(z, []) for z in h["zho"]],
-                                      alt_forms=list(h.get("alt", [])), other=[tuple(o) for o in h.get("other", [])]))
+                                      alt_forms=list(h.get("alt", [])), other=[tuple(o) for o in h.get("other", [])],
+                                      origin="direct" if card_root else "head", line_root=card_root,
+                                      line_head=ru["headwords"][0]["form"],
+                                      numbered=any(x.startswith("sense ") for x in h.get("notes", []))))
         if "examples" in ru:
             records = [r for r in records if not (line_of(r) == n and r.kind == "examples")]
             for i, x in enumerate(ru["examples"], start=1):
@@ -1058,6 +1091,59 @@ def apply_card_rulings(records: list[Record], locs: dict[tuple[int, int], str]) 
             group.sort(key=lambda r: a["forms"].index(r.form))
             group[0].alt_forms += [r.form for r in group[1:]]
             records = [r for r in records if r not in group[1:]]
+    return records
+
+
+def apply_record_fixes(records: list[Record], locs: dict[tuple[int, int], str]) -> list[Record]:
+    """Record-level fixes the maintainer ruled (data/record_fixes.json): examples the parser cut at a comma, words cut
+    where printed letters in parentheses were removed, phrases cut after a parenthesis, two entries typed on one line,
+    cited Amis words put back into translations, references moved from a translation to the FORM's note. Every record,
+    Chinese text and note a fix names must be found exactly as written, or the build stops."""
+    fixes = json.loads((DATA / "record_fixes.json").read_text(encoding="utf-8"))["fixes"]
+    line_of = lambda r: int(re.search(r"-L(\d{5})", r.sid).group(1))
+
+    def one(n: int, key: list[str]) -> Record:
+        hit = [r for r in records if line_of(r) == n and [r.label, r.kind, r.form] == key]
+        if len(hit) != 1:
+            raise ValueError(f"record_fixes.json, line {n}: expected one record {key}, found {len(hit)}")
+        return hit[0]
+    for fx in fixes:
+        n = fx["line"]
+        gone = [one(n, key) for key in fx["remove"]]
+        records = [r for r in records if not any(r is g for g in gone)]
+        for ed in fx["edit"]:
+            rec = one(n, ed["record"])
+            if "zho_from" in ed:
+                texts = [z for z, _ in rec.zho]
+                if texts.count(ed["zho_from"]) != 1:
+                    raise ValueError(f"record_fixes.json, line {n}: {rec.sid} has no translation {ed['zho_from']!r}")
+                k = texts.index(ed["zho_from"])
+                notes = list(rec.zho[k][1])
+                for x in ed.get("drop_zho_notes", []):
+                    if x not in notes:
+                        raise ValueError(f"record_fixes.json, line {n}: {rec.sid} translation has no note {x!r}")
+                    notes.remove(x)
+                if ed["zho_to"] is None:
+                    del rec.zho[k]
+                else:
+                    rec.zho[k] = (ed["zho_to"], notes + ed.get("add_zho_notes", []))
+            for x in ed.get("drop_notes", []):
+                if x not in rec.form_notes:
+                    raise ValueError(f"record_fixes.json, line {n}: {rec.sid} has no note {x!r}")
+                rec.form_notes = [y for y in rec.form_notes if y != x]
+            rec.form_notes += ed.get("add_notes", [])
+            rec.zho += [(z, []) for z in ed.get("add_zho", [])]
+            rec.alt_forms += ed.get("add_alt", [])
+            rec.form = ed.get("form", rec.form)
+            for attr in ("origin", "line_root", "line_head"):
+                if attr in ed:
+                    setattr(rec, attr, ed[attr])
+        loc = locs[(n, 0)]
+        for a in fx["add"]:
+            records.append(Record(a["label"], a["kind"], a["id"], a["form"], [loc] + a["notes"], [(z, []) for z in a["zho"]]))
+    ids = [r.sid for r in records]
+    if len(ids) != len(set(ids)):
+        raise ValueError(f"record_fixes.json: duplicate ids {sorted({i for i in ids if ids.count(i) > 1})}")
     return records
 
 
@@ -1186,12 +1272,17 @@ def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], i
                 "glottocode": "saki1247" if label == "Z" else "amis1246",
                 "dialect": FILE_DIALECT[label],
             })
+            if kind == "headwords":
+                root.set("dictionary", "yes")
             mine = [r for r in records if r.label == label and r.kind == kind]
             if not mine:
                 continue        # no empty files (Coastal has head words only); the tests list the expected files
             mine.sort(key=lambda r: r.sid)
             for r in mine:
                 s = ET.SubElement(root, "S", {"id": r.sid})
+                if r.kind == "headwords" and r.roots:
+                    s.set("original_root", ",".join(r.roots))
+                    s.set("root_id", ",".join(r.root_ids))
                 f = ET.SubElement(s, "FORM", {"kindOf": "original"})
                 f.text = r.form
                 notes = "; ".join(dict.fromkeys(x for x in r.form_notes if x))
@@ -1237,7 +1328,7 @@ def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], i
 NON_CHINESE = {int(r["line"]): r["lang"] for r in read_tsv(DATA / "non_chinese_glosses.tsv")}
 
 
-def build(out_dir: Path) -> dict[tuple[str, str], int]:
+def build(out_dir: Path, report_path: Path | None = None, parse_stage_only: bool = False) -> dict[tuple[str, str], int]:
     raw = load_source(SOURCE_TXT)
     joined, members = apply_wraps(apply_corrections(raw))
     locs_raw = printed_locations(raw, SOURCE_DB)
@@ -1255,15 +1346,23 @@ def build(out_dir: Path) -> dict[tuple[str, str], int]:
     records = build_records(entries, locs)
     records = merge_alts(records)
     records = apply_card_rulings(records, locs)
+    records = apply_record_fixes(records, locs)
     records = attach_french(records, entries, raw)
+    if not parse_stage_only:
+        records, report = dictionary_format.apply(records)
+        if report_path is not None:
+            dictionary_format.write_report(report, report_path)
     return write_files(records, out_dir)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--xml-out-dir", type=Path, default=ROOT / "XML")
+    parser.add_argument("--report", type=Path, default=None, help="write what the dictionary-format step did, as CSV")
+    parser.add_argument("--parse-stage-only", action="store_true",
+                        help="stop before the dictionary-format step (the corpus tests check the parse on this output)")
     args = parser.parse_args()
-    counts = build(args.xml_out_dir)
+    counts = build(args.xml_out_dir, args.report, args.parse_stage_only)
     for (label, kind), n in sorted(counts.items()):
         print(f"{label:9} {kind:9} {n:6} S")
 

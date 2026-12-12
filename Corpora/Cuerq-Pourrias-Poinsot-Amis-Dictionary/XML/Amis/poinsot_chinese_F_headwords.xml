@@ -1,12 +1,17 @@
 <?xml version="1.0" ?>
-<TEXT id="poinsot_chinese_F_headwords" citation="Cuerq, G. (顧向前, Ci Ka Ogto), &amp; Pourrias, L. (博利亞) (2002). O Citig no Amis: 阿美語－漢語字典. French translations for pages 1-4: Poinsot, M., &amp; Pourrias, L. (n.d.). Amis-French dictionary. Missions Etrangères de Paris." BibTeX_citation="@book{cuerq_pourrias_2002, author={Cuerq, G{\'e}rard and Pourrias, Louis}, title={O Citig no Amis: 阿美語－漢語字典}, year={2002}, note={Compiler 顧向前 (Ci Ka Ogto); Amis text revised by 博利亞 Louis Pourrias. French translations for pages 1-4 from Poinsot, Maurice and Pourrias, Louis, Amis-French dictionary, n.d.}}" copyright="CC BY-NC 4.0" xml:lang="ami" source="wildjcrt/amis-chinese-poinsot-onefile@365cfceca84c0edbb6af08133ce4e05e5c5291c0 pourrias-poinsot.txt; printed page/line from miaoski/amis-chinese-poinsot@a35e2cbfd48002e15ddca87f674045c0376ed2cc toufu.sq3; source label F" glottocode="amis1246" dialect="Xiuguluan">
-    <S id="F-L00013-01">
-        <FORM kindOf="original" notes="printed p.005 l.23; root: aanag">miaanag</FORM>
+<TEXT id="poinsot_chinese_F_headwords" citation="Cuerq, G. (顧向前, Ci Ka Ogto), &amp; Pourrias, L. (博利亞) (2002). O Citig no Amis: 阿美語－漢語字典. French translations for pages 1-4: Poinsot, M., &amp; Pourrias, L. (n.d.). Amis-French dictionary. Missions Etrangères de Paris." BibTeX_citation="@book{cuerq_pourrias_2002, author={Cuerq, G{\'e}rard and Pourrias, Louis}, title={O Citig no Amis: 阿美語－漢語字典}, year={2002}, note={Compiler 顧向前 (Ci Ka Ogto); Amis text revised by 博利亞 Louis Pourrias. French translations for pages 1-4 from Poinsot, Maurice and Pourrias, Louis, Amis-French dictionary, n.d.}}" copyright="CC BY-NC 4.0" xml:lang="ami" source="wildjcrt/amis-chinese-poinsot-onefile@365cfceca84c0edbb6af08133ce4e05e5c5291c0 pourrias-poinsot.txt; printed page/line from miaoski/amis-chinese-poinsot@a35e2cbfd48002e15ddca87f674045c0376ed2cc toufu.sq3; source label F" glottocode="amis1246" dialect="Xiuguluan" dictionary="yes">
+    <S id="F-L00013-01" original_root="aanag" root_id="F-L00013-r01" standard_root="aanang">
+        <FORM kindOf="original" notes="printed p.005 l.23">miaanag</FORM>
         <FORM kindOf="standard">miaanang</FORM>
         <PHON kindOf="standard">miaanaŋ</PHON>
         <TRANSL xml:lang="zho">藏，隱藏</TRANSL>
         <TRANSL xml:lang="fra">cacher</TRANSL>
         <TRANSL xml:lang="fra" ver="alt">mettre à l'abri</TRANSL>
+    </S>
+    <S id="F-L00013-r01" original_root="aanag" root_id="F-L00013-r01" standard_root="aanang">
+        <FORM kindOf="original">aanag</FORM>
+        <FORM kindOf="standard">aanang</FORM>
+        <PHON kindOf="standard">aanaŋ</PHON>
     </S>
     <S id="F-L00244-01">
         <FORM kindOf="original" notes="printed p.012 l.16">agtoan</FORM>
@@ -27,11 +32,16 @@
         <PHON kindOf="standard">aij[o|u]ŋ</PHON>
         <TRANSL xml:lang="zho">警察員</TRANSL>
     </S>
-    <S id="F-L00276-01">
-        <FORM kindOf="original" notes="printed p.013 l.14; root: aka">kaaka</FORM>
+    <S id="F-L00276-01" original_root="aka" root_id="F-L00276-r01" standard_root="aka">
+        <FORM kindOf="original" notes="printed p.013 l.14">kaaka</FORM>
         <FORM kindOf="standard">kaaka</FORM>
         <PHON kindOf="standard">kaaka</PHON>
         <TRANSL xml:lang="zho">大</TRANSL>
+    </S>
+    <S id="F-L00276-r01" original_root="aka" root_id="F-L00276-r01" standard_root="aka">
+        <FORM kindOf="original">aka</FORM>
+        <FORM kindOf="standard">aka</FORM>
+        <PHON kindOf="standard">aka</PHON>
     </S>
     <S id="F-L00278-01">
         <FORM kindOf="original" notes="printed p.013 l.16">akakawang</FORM>
@@ -108,13 +118,6 @@
         <PHON kindOf="standard">aɾim</PHON>
         <TRANSL xml:lang="zho">青腫</TRANSL>
     </S>
-    <S id="F-L00389-03">
-        <FORM kindOf="original" notes="printed p.016 l.35">pado</FORM>
-        <FORM kindOf="standard">pado</FORM>
-        <PHON kindOf="standard">pa[ɬ|ɮ][o|u]</PHON>
-        <TRANSL xml:lang="zho">朋友</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">同班</TRANSL>
-    </S>
     <S id="F-L00413-03">
         <FORM kindOf="original" notes="printed p.017 l.21">alodaw</FORM>
         <FORM kindOf="standard">alodaw</FORM>
@@ -150,7 +153,7 @@
         <TRANSL xml:lang="zho" ver="alt">堆</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">高處 (路面)</TRANSL>
     </S>
-    <S id="F-L00504-01">
+    <S id="F-L00504-01" original_root="'anag" root_id="F-L00504-01" standard_root="'anang">
         <FORM kindOf="original" notes="printed p.020 l.13">'anag</FORM>
         <FORM kindOf="standard">'anang</FORM>
         <PHON kindOf="standard">ʡanaŋ</PHON>
@@ -183,17 +186,10 @@
         <TRANSL xml:lang="zho">籚竹</TRANSL>
     </S>
     <S id="F-L00543-01">
-        <FORM kindOf="original" notes="printed p.021 l.17">ano'ayaw-</FORM>
-        <FORM kindOf="standard">ano'ayaw-</FORM>
+        <FORM kindOf="original" notes="printed p.021 l.17">ano'ayaw</FORM>
+        <FORM kindOf="standard">ano'ayaw</FORM>
         <PHON kindOf="standard">an[o|u]ʡajaw</PHON>
         <TRANSL xml:lang="zho">以後</TRANSL>
-    </S>
-    <S id="F-L00592-01">
-        <FORM kindOf="original" notes="printed p.022 l.32; root: apa">kaapa</FORM>
-        <FORM kindOf="standard">kaapa</FORM>
-        <PHON kindOf="standard">kaapa</PHON>
-        <TRANSL xml:lang="zho">大</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">高</TRANSL>
     </S>
     <S id="F-L00602-01">
         <FORM kindOf="original" notes="printed p.023 l.07">'apalo</FORM>
@@ -245,17 +241,17 @@
         <FORM kindOf="standard" ver="alt">'anapar</FORM>
         <TRANSL xml:lang="zho">很欠倩</TRANSL>
     </S>
-    <S id="F-L00686-01">
-        <FORM kindOf="original" notes="printed p.025 l.22; root: 'araw">mi'araw</FORM>
+    <S id="F-L00686-01" original_root="'araw" root_id="unmarked-L00680-01" standard_root="'araw">
+        <FORM kindOf="original" notes="printed p.025 l.22">mi'araw</FORM>
         <FORM kindOf="standard">mi'araw</FORM>
         <PHON kindOf="standard">miʡaraw</PHON>
         <TRANSL xml:lang="zho">拿</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">去會面</TRANSL>
     </S>
     <S id="F-L00752-01">
-        <FORM kindOf="original" notes="printed p.027 l.21">arohon</FORM>
-        <FORM kindOf="standard">arohon</FORM>
-        <PHON kindOf="standard">ar[o|u]ħ[o|u]n</PHON>
+        <FORM kindOf="original" notes="printed p.027 l.21">arofon</FORM>
+        <FORM kindOf="standard">arofon</FORM>
+        <PHON kindOf="standard">ar[o|u]f[o|u]n</PHON>
         <TRANSL xml:lang="zho">辣椒</TRANSL>
     </S>
     <S id="F-L00753-01">
@@ -310,8 +306,8 @@
         <TRANSL xml:lang="zho">扎吵架的兩個對方人物拉開</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">分開</TRANSL>
     </S>
-    <S id="F-L00903-01">
-        <FORM kindOf="original" notes="printed p.031 l.38; root: 'awit">mi'awit</FORM>
+    <S id="F-L00903-01" original_root="'awit" root_id="unmarked-L16555-03" standard_root="'awit">
+        <FORM kindOf="original" notes="printed p.031 l.38">mi'awit</FORM>
         <FORM kindOf="standard">mi'awit</FORM>
         <PHON kindOf="standard">miʡawit</PHON>
         <TRANSL xml:lang="zho">手裡拿著一個東西</TRANSL>
@@ -328,8 +324,8 @@
         <PHON kindOf="standard">ʦaanan</PHON>
         <TRANSL xml:lang="zho">不舒服</TRANSL>
     </S>
-    <S id="F-L01019-01">
-        <FORM kindOf="original" notes="printed p.035 l.23">cacaliw a madiw</FORM>
+    <S id="F-L01019-01" original_root="caliw" root_id="unmarked-L01301-01" standard_root="caliw">
+        <FORM kindOf="original" notes="printed p.035 l.23; printed p.044 l.11">cacaliw a madiw</FORM>
         <FORM kindOf="standard">cacaliw a madiw</FORM>
         <PHON kindOf="standard">ʦaʦaɾiw a ma[ɬ|ɮ]iw</PHON>
         <TRANSL xml:lang="zho">交錯的歌</TRANSL>
@@ -346,8 +342,8 @@
         <PHON kindOf="standard">ʦa[ɬ|ɮ]iwaa</PHON>
         <TRANSL xml:lang="zho">稻虱子</TRANSL>
     </S>
-    <S id="F-L01148-01">
-        <FORM kindOf="original" notes="printed p.039 l.18; root: cafi'">malcafi'cafi'</FORM>
+    <S id="F-L01148-01" original_root="cafi'" root_id="unmarked-L01145-01" standard_root="cafi'">
+        <FORM kindOf="original" notes="printed p.039 l.18">malcafi'cafi'</FORM>
         <FORM kindOf="standard">malcafi'cafi'</FORM>
         <PHON kindOf="standard">maɾʦafiʡʦafiʡ</PHON>
         <TRANSL xml:lang="zho">賽跑，比賽</TRANSL>
@@ -371,12 +367,6 @@
         <FORM kindOf="standard">calanohay</FORM>
         <PHON kindOf="standard">ʦaɾan[o|u]ħaj</PHON>
         <TRANSL xml:lang="zho">旱稻</TRANSL>
-    </S>
-    <S id="F-L01302-01">
-        <FORM kindOf="original" notes="printed p.044 l.11; root: caliw">cacaliw a madiw</FORM>
-        <FORM kindOf="standard">cacaliw a madiw</FORM>
-        <PHON kindOf="standard">ʦaʦaɾiw a ma[ɬ|ɮ]iw</PHON>
-        <TRANSL xml:lang="zho">交錯的歌</TRANSL>
     </S>
     <S id="F-L01376-01">
         <FORM kindOf="original" notes="printed p.046 l.28">capay</FORM>
@@ -410,11 +400,16 @@
         <PHON kindOf="standard">ʦawiʡ</PHON>
         <TRANSL xml:lang="zho">上楣</TRANSL>
     </S>
-    <S id="F-L01471-01">
-        <FORM kindOf="original" notes="printed p.049 l.29; root: cdah">kacdahay</FORM>
+    <S id="F-L01471-01" original_root="cdah" root_id="F-L01471-r01" standard_root="cdah">
+        <FORM kindOf="original" notes="printed p.049 l.29">kacdahay</FORM>
         <FORM kindOf="standard">kacdahay</FORM>
         <PHON kindOf="standard">kaʦ[ɬ|ɮ]aħaj</PHON>
         <TRANSL xml:lang="zho">鹹的</TRANSL>
+    </S>
+    <S id="F-L01471-r01" original_root="cdah" root_id="F-L01471-r01" standard_root="cdah">
+        <FORM kindOf="original">cdah</FORM>
+        <FORM kindOf="standard">cdah</FORM>
+        <PHON kindOf="standard">ʦ[ɬ|ɮ]aħ</PHON>
     </S>
     <S id="F-L01480-01">
         <FORM kindOf="original" notes="printed p.049 l.38">cdemay</FORM>
@@ -424,25 +419,12 @@
         <TRANSL xml:lang="zho" ver="alt">少量</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">一點</TRANSL>
     </S>
-    <S id="F-L01488-01">
-        <FORM kindOf="original" notes="printed p.050 l.12; root: cdog">pacdog</FORM>
-        <FORM kindOf="standard">pacdong</FORM>
-        <PHON kindOf="standard">paʦ[ɬ|ɮ][o|u]ŋ</PHON>
-        <TRANSL xml:lang="zho">放進</TRANSL>
-    </S>
-    <S id="F-L01500-01">
-        <FORM kindOf="original" notes="printed p.050 l.25; root: cekcek">sacekeck</FORM>
+    <S id="F-L01500-01" original_root="cekcek" root_id="unmarked-L16646-02" standard_root="cekcek">
+        <FORM kindOf="original" notes="printed p.050 l.25">sacekeck</FORM>
         <FORM kindOf="standard">sacekeck</FORM>
         <PHON kindOf="standard">saʦəkəʦk</PHON>
         <TRANSL xml:lang="zho">鳥嘴</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">喙</TRANSL>
-    </S>
-    <S id="F-L01520-01">
-        <FORM kindOf="original" notes="printed p.051 l.14; root: cfa">tahcfaay</FORM>
-        <FORM kindOf="standard">tahcfaay</FORM>
-        <PHON kindOf="standard">taħʦfaaj</PHON>
-        <TRANSL xml:lang="zho">有罪的</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">犯罪的</TRANSL>
     </S>
     <S id="F-L01534-01">
         <FORM kindOf="original" notes="printed p.051 l.28">cfay</FORM>
@@ -496,11 +478,16 @@
         <PHON kindOf="standard">ʦinaʦən</PHON>
         <TRANSL xml:lang="zho">稻或黍子的種類</TRANSL>
     </S>
-    <S id="F-L01835-01">
-        <FORM kindOf="original" notes="printed p.060 l.32; root: ciner">miciner</FORM>
+    <S id="F-L01835-01" original_root="ciner" root_id="F-L01835-r01" standard_root="ciner">
+        <FORM kindOf="original" notes="printed p.060 l.32">miciner</FORM>
         <FORM kindOf="standard">miciner</FORM>
         <PHON kindOf="standard">miʦinər</PHON>
         <TRANSL xml:lang="zho">背靠</TRANSL>
+    </S>
+    <S id="F-L01835-r01" original_root="ciner" root_id="F-L01835-r01" standard_root="ciner">
+        <FORM kindOf="original">ciner</FORM>
+        <FORM kindOf="standard">ciner</FORM>
+        <PHON kindOf="standard">ʦinər</PHON>
     </S>
     <S id="F-L01977-01">
         <FORM kindOf="original" notes="printed p.064 l.32">ckar</FORM>
@@ -508,11 +495,16 @@
         <PHON kindOf="standard">ʦkar</PHON>
         <TRANSL xml:lang="zho">嚇一跳</TRANSL>
     </S>
-    <S id="F-L01994-01">
-        <FORM kindOf="original" notes="printed p.065 l.14; root: ckih">sackih</FORM>
+    <S id="F-L01994-01" original_root="ckih" root_id="F-L01994-r01" standard_root="ckih">
+        <FORM kindOf="original" notes="printed p.065 l.14">sackih</FORM>
         <FORM kindOf="standard">sackih</FORM>
         <PHON kindOf="standard">saʦkiħ</PHON>
         <TRANSL xml:lang="zho">鳥爪</TRANSL>
+    </S>
+    <S id="F-L01994-r01" original_root="ckih" root_id="F-L01994-r01" standard_root="ckih">
+        <FORM kindOf="original">ckih</FORM>
+        <FORM kindOf="standard">ckih</FORM>
+        <PHON kindOf="standard">ʦkiħ</PHON>
     </S>
     <S id="F-L02014-01">
         <FORM kindOf="original" notes="printed p.065 l.40">ckoray</FORM>
@@ -527,11 +519,16 @@
         <TRANSL xml:lang="zho">誕生</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">出生</TRANSL>
     </S>
-    <S id="F-L02037-01">
-        <FORM kindOf="original" notes="printed p.066 l.32; root: cles">micles</FORM>
+    <S id="F-L02037-01" original_root="cles" root_id="F-L02037-r01" standard_root="cles">
+        <FORM kindOf="original" notes="printed p.066 l.32">micles</FORM>
         <FORM kindOf="standard">micles</FORM>
         <PHON kindOf="standard">miʦɾəs</PHON>
         <TRANSL xml:lang="zho">去皮</TRANSL>
+    </S>
+    <S id="F-L02037-r01" original_root="cles" root_id="F-L02037-r01" standard_root="cles">
+        <FORM kindOf="original">cles</FORM>
+        <FORM kindOf="standard">cles</FORM>
+        <PHON kindOf="standard">ʦɾəs</PHON>
     </S>
     <S id="F-L02170-01">
         <FORM kindOf="original" notes="printed p.071 l.15">cogal</FORM>
@@ -552,8 +549,8 @@
         <PHON kindOf="standard">ʦ[o|u]ħ[o|u]ʡ</PHON>
         <TRANSL xml:lang="zho">小腿</TRANSL>
     </S>
-    <S id="F-L02203-01">
-        <FORM kindOf="original" notes="printed p.072 l.15; root: cokah">micokah</FORM>
+    <S id="F-L02203-01" original_root="cokah" root_id="unmarked-L02201-r01" standard_root="cokah">
+        <FORM kindOf="original" notes="printed p.072 l.15">micokah</FORM>
         <FORM kindOf="standard">micokah</FORM>
         <PHON kindOf="standard">miʦ[o|u]kaħ</PHON>
         <TRANSL xml:lang="zho">相對的</TRANSL>
@@ -565,17 +562,22 @@
         <PHON kindOf="standard">ʦ[o|u]kas</PHON>
         <TRANSL xml:lang="zho">往前踢</TRANSL>
     </S>
-    <S id="F-L02215-01">
+    <S id="F-L02215-01" original_root="cokat" root_id="F-L02215-01" standard_root="cokat">
         <FORM kindOf="original" notes="printed p.072 l.28">cokat</FORM>
         <FORM kindOf="standard">cokat</FORM>
         <PHON kindOf="standard">ʦ[o|u]kat</PHON>
         <TRANSL xml:lang="zho">障礙</TRANSL>
     </S>
-    <S id="F-L02223-01">
-        <FORM kindOf="original" notes="printed p.072 l.37; root: cokeh">micokeh</FORM>
+    <S id="F-L02223-01" original_root="cokeh" root_id="F-L02223-r01" standard_root="cokeh">
+        <FORM kindOf="original" notes="printed p.072 l.37">micokeh</FORM>
         <FORM kindOf="standard">micokeh</FORM>
         <PHON kindOf="standard">miʦ[o|u]kəħ</PHON>
         <TRANSL xml:lang="zho">自細地找</TRANSL>
+    </S>
+    <S id="F-L02223-r01" original_root="cokeh" root_id="F-L02223-r01" standard_root="cokeh">
+        <FORM kindOf="original">cokeh</FORM>
+        <FORM kindOf="standard">cokeh</FORM>
+        <PHON kindOf="standard">ʦ[o|u]kəħ</PHON>
     </S>
     <S id="F-L02228-01">
         <FORM kindOf="original" notes="printed p.073 l.08">cokika</FORM>
@@ -621,8 +623,8 @@
         <PHON kindOf="standard">ʦ[o|u]mək</PHON>
         <TRANSL xml:lang="zho">低頭</TRANSL>
     </S>
-    <S id="F-L02298-01">
-        <FORM kindOf="original" notes="printed p.075 l.10; root: conihar">miconihar</FORM>
+    <S id="F-L02298-01" original_root="conihar" root_id="unmarked-L11014-r01" standard_root="conihar">
+        <FORM kindOf="original" notes="printed p.075 l.10">miconihar</FORM>
         <FORM kindOf="standard">miconihar</FORM>
         <PHON kindOf="standard">miʦ[o|u]niħar</PHON>
         <TRANSL xml:lang="zho">發火</TRANSL>
@@ -651,11 +653,16 @@
         <PHON kindOf="standard">ʦ[o|u]r[o|u]k</PHON>
         <TRANSL xml:lang="zho">用長槍刺死某人(或某野獸)</TRANSL>
     </S>
-    <S id="F-L02428-01">
-        <FORM kindOf="original" notes="printed p.079 l.39; root: cren">micren</FORM>
+    <S id="F-L02428-01" original_root="cren" root_id="F-L02428-r01" standard_root="cren">
+        <FORM kindOf="original" notes="printed p.079 l.39">micren</FORM>
         <FORM kindOf="standard">micren</FORM>
         <PHON kindOf="standard">miʦrən</PHON>
         <TRANSL xml:lang="zho">深陷</TRANSL>
+    </S>
+    <S id="F-L02428-r01" original_root="cren" root_id="F-L02428-r01" standard_root="cren">
+        <FORM kindOf="original">cren</FORM>
+        <FORM kindOf="standard">cren</FORM>
+        <PHON kindOf="standard">ʦrən</PHON>
     </S>
     <S id="F-L02447-01">
         <FORM kindOf="original" notes="printed p.081 l.08">da'</FORM>
@@ -682,24 +689,34 @@
         <PHON kindOf="standard">[ɬ|ɮ]a[ɬ|ɮ]ajaw</PHON>
         <TRANSL xml:lang="zho">蜻蜓</TRANSL>
     </S>
-    <S id="F-L02487-01">
-        <FORM kindOf="original" notes="printed p.082 l.19; root: dadico">madadico</FORM>
+    <S id="F-L02487-01" original_root="dadico" root_id="unmarked-L02486-01" standard_root="dadico">
+        <FORM kindOf="original" notes="printed p.082 l.19">madadico</FORM>
         <FORM kindOf="standard">madadico</FORM>
         <PHON kindOf="standard">ma[ɬ|ɮ]a[ɬ|ɮ]iʦ[o|u]</PHON>
         <TRANSL xml:lang="zho">人群的擁擠</TRANSL>
     </S>
-    <S id="F-L02523-01">
-        <FORM kindOf="original" notes="printed p.083 l.22; root: dafahfah">misadafahfah</FORM>
+    <S id="F-L02523-01" original_root="dafahfah" root_id="F-L02523-r01" standard_root="dafahfah">
+        <FORM kindOf="original" notes="printed p.083 l.22">misadafahfah</FORM>
         <FORM kindOf="standard">misadafahfah</FORM>
         <PHON kindOf="standard">misa[ɬ|ɮ]afaħfaħ</PHON>
         <TRANSL xml:lang="zho">浪費</TRANSL>
     </S>
-    <S id="F-L02550-01">
-        <FORM kindOf="original" notes="printed p.084 l.15; root: dagiya">midagiya</FORM>
+    <S id="F-L02523-r01" original_root="dafahfah" root_id="F-L02523-r01" standard_root="dafahfah">
+        <FORM kindOf="original">dafahfah</FORM>
+        <FORM kindOf="standard">dafahfah</FORM>
+        <PHON kindOf="standard">[ɬ|ɮ]afaħfaħ</PHON>
+    </S>
+    <S id="F-L02550-01" original_root="dagiya" root_id="F-L02550-r01" standard_root="dangiya">
+        <FORM kindOf="original" notes="printed p.084 l.15">midagiya</FORM>
         <FORM kindOf="standard">midangiya</FORM>
         <PHON kindOf="standard">mi[ɬ|ɮ]aŋija</PHON>
         <TRANSL xml:lang="zho">窺伺</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">埋伏</TRANSL>
+    </S>
+    <S id="F-L02550-r01" original_root="dagiya" root_id="F-L02550-r01" standard_root="dangiya">
+        <FORM kindOf="original">dagiya</FORM>
+        <FORM kindOf="standard">dangiya</FORM>
+        <PHON kindOf="standard">[ɬ|ɮ]aŋija</PHON>
     </S>
     <S id="F-L02578-01">
         <FORM kindOf="original" notes="printed p.085 l.08–p.085 l.09">damdam</FORM>
@@ -722,12 +739,23 @@
         <TRANSL xml:lang="zho">咽峽炎</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">喉嚨痛</TRANSL>
     </S>
-    <S id="F-L02653-01">
-        <FORM kindOf="original" notes="printed p.087 l.19; root: dasoh">misadasoh</FORM>
+    <S id="F-L02653-01" original_root="dasoh" root_id="F-L02653-r01" standard_root="dasoh">
+        <FORM kindOf="original" notes="printed p.087 l.19; printed p.463 l.16">misadasoh</FORM>
         <FORM kindOf="standard">misadasoh</FORM>
         <PHON kindOf="standard">misa[ɬ|ɮ]as[o|u]ħ</PHON>
         <TRANSL xml:lang="zho">說謊</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">騙</TRANSL>
+    </S>
+    <S id="F-L02653-r01" original_root="dasoh" root_id="F-L02653-r01" standard_root="dasoh">
+        <FORM kindOf="original">dasoh</FORM>
+        <FORM kindOf="standard">dasoh</FORM>
+        <PHON kindOf="standard">[ɬ|ɮ]as[o|u]ħ</PHON>
+    </S>
+    <S id="F-L02687-s104-01">
+        <FORM kindOf="original" notes="printed p.088 l.22; restored from the scan (marked blank in the 2020 proofreading DB)">dawmi'</FORM>
+        <FORM kindOf="standard">dawmi'</FORM>
+        <PHON kindOf="standard">[ɬ|ɮ]awmiʡ</PHON>
+        <TRANSL xml:lang="zho">磨碎</TRANSL>
     </S>
     <S id="F-L02758-01">
         <FORM kindOf="original" notes="printed p.090 l.36">didag</FORM>
@@ -735,7 +763,7 @@
         <PHON kindOf="standard">[ɬ|ɮ]i[ɬ|ɮ]aŋ</PHON>
         <TRANSL xml:lang="zho">忙於</TRANSL>
     </S>
-    <S id="F-L02764-01">
+    <S id="F-L02764-01" original_root="difa" root_id="F-L02764-01" standard_root="difa">
         <FORM kindOf="original" notes="printed p.091 l.07">difa</FORM>
         <FORM kindOf="standard">difa</FORM>
         <PHON kindOf="standard">[ɬ|ɮ]ifa</PHON>
@@ -770,17 +798,27 @@
         <PHON kindOf="standard">ʡ[ɬ|ɮ][o|u]</PHON>
         <TRANSL xml:lang="zho">腿肚，小腿</TRANSL>
     </S>
-    <S id="F-L02895-01">
-        <FORM kindOf="original" notes="printed p.095 l.09; root: doa; printed in parentheses: (dowa)">misadoa</FORM>
+    <S id="F-L02895-01" original_root="doa" root_id="F-L02895-r01" standard_root="doa">
+        <FORM kindOf="original" notes="printed p.095 l.09; printed in parentheses: (dowa)">misadoa</FORM>
         <FORM kindOf="standard">misadoa</FORM>
         <PHON kindOf="standard">misa[ɬ|ɮ][o|u]a</PHON>
         <TRANSL xml:lang="zho">暴風雨後的平靜</TRANSL>
     </S>
-    <S id="F-L02897-01">
-        <FORM kindOf="original" notes="printed p.095 l.11; root: doaig">madoaig</FORM>
+    <S id="F-L02895-r01" original_root="doa" root_id="F-L02895-r01" standard_root="doa">
+        <FORM kindOf="original">doa</FORM>
+        <FORM kindOf="standard">doa</FORM>
+        <PHON kindOf="standard">[ɬ|ɮ][o|u]a</PHON>
+    </S>
+    <S id="F-L02897-01" original_root="doaig" root_id="F-L02897-r01" standard_root="doaing">
+        <FORM kindOf="original" notes="printed p.095 l.11">madoaig</FORM>
         <FORM kindOf="standard">madoaing</FORM>
         <PHON kindOf="standard">ma[ɬ|ɮ][o|u]aiŋ</PHON>
         <TRANSL xml:lang="zho">譫妄</TRANSL>
+    </S>
+    <S id="F-L02897-r01" original_root="doaig" root_id="F-L02897-r01" standard_root="doaing">
+        <FORM kindOf="original">doaig</FORM>
+        <FORM kindOf="standard">doaing</FORM>
+        <PHON kindOf="standard">[ɬ|ɮ][o|u]aiŋ</PHON>
     </S>
     <S id="F-L02918-01">
         <FORM kindOf="original" notes="printed p.095 l.36">dodof</FORM>
@@ -788,8 +826,8 @@
         <PHON kindOf="standard">[ɬ|ɮ][o|u][ɬ|ɮ][o|u]f</PHON>
         <TRANSL xml:lang="zho">內部空的</TRANSL>
     </S>
-    <S id="F-L02944-01">
-        <FORM kindOf="original" notes="printed p.096 l.29; root: dogdog">midogdog</FORM>
+    <S id="F-L02944-01" original_root="dogdog" root_id="unmarked-L02943-01" standard_root="dongdong">
+        <FORM kindOf="original" notes="printed p.096 l.29">midogdog</FORM>
         <FORM kindOf="standard">midongdong</FORM>
         <PHON kindOf="standard">mi[ɬ|ɮ][o|u]ŋ[ɬ|ɮ][o|u]ŋ</PHON>
         <TRANSL xml:lang="zho">愉愉地行動</TRANSL>
@@ -852,11 +890,16 @@
         <PHON kindOf="standard">kaɾiwatəs</PHON>
         <TRANSL xml:lang="zho">小辣椒</TRANSL>
     </S>
-    <S id="F-L03105-01">
-        <FORM kindOf="original" notes="printed p.102 l.17; root: faay">mafaay</FORM>
+    <S id="F-L03105-01" original_root="faay" root_id="F-L03105-r01" standard_root="faay">
+        <FORM kindOf="original" notes="printed p.102 l.17">mafaay</FORM>
         <FORM kindOf="standard">mafaay</FORM>
         <PHON kindOf="standard">mafaaj</PHON>
         <TRANSL xml:lang="zho">弱的</TRANSL>
+    </S>
+    <S id="F-L03105-r01" original_root="faay" root_id="F-L03105-r01" standard_root="faay">
+        <FORM kindOf="original">faay</FORM>
+        <FORM kindOf="standard">faay</FORM>
+        <PHON kindOf="standard">faaj</PHON>
     </S>
     <S id="F-L03126-01">
         <FORM kindOf="original" notes="printed p.102 l.38">fadadiol</FORM>
@@ -889,11 +932,16 @@
         <PHON kindOf="standard">faŋaw</PHON>
         <TRANSL xml:lang="zho">漂浮</TRANSL>
     </S>
-    <S id="F-L03298-01">
-        <FORM kindOf="original" notes="printed p.108 l.12; root: fahnot">mifahnot</FORM>
+    <S id="F-L03298-01" original_root="fahnot" root_id="F-L03298-r01" standard_root="fahnot">
+        <FORM kindOf="original" notes="printed p.108 l.12">mifahnot</FORM>
         <FORM kindOf="standard">mifahnot</FORM>
         <PHON kindOf="standard">mifaħn[o|u]t</PHON>
         <TRANSL xml:lang="zho">拔出草</TRANSL>
+    </S>
+    <S id="F-L03298-r01" original_root="fahnot" root_id="F-L03298-r01" standard_root="fahnot">
+        <FORM kindOf="original">fahnot</FORM>
+        <FORM kindOf="standard">fahnot</FORM>
+        <PHON kindOf="standard">faħn[o|u]t</PHON>
     </S>
     <S id="F-L03327-01">
         <FORM kindOf="original" notes="printed p.108 l.42">fa'ket</FORM>
@@ -913,24 +961,39 @@
         <PHON kindOf="standard">fakɾit</PHON>
         <TRANSL xml:lang="zho">輕的</TRANSL>
     </S>
-    <S id="F-L03345-01">
-        <FORM kindOf="original" notes="printed p.109 l.24; root: fakorac">mafakohac</FORM>
+    <S id="F-L03345-01" original_root="fakorac" root_id="F-L03345-r01" standard_root="fakorac">
+        <FORM kindOf="original" notes="printed p.109 l.24">mafakohac</FORM>
         <FORM kindOf="standard">mafakohac</FORM>
         <PHON kindOf="standard">mafak[o|u]ħaʦ</PHON>
         <TRANSL xml:lang="zho">爆裂(樹，石頭)</TRANSL>
     </S>
-    <S id="F-L03349-01">
-        <FORM kindOf="original" notes="printed p.109 l.28; root: fala">mifala</FORM>
+    <S id="F-L03345-r01" original_root="fakorac" root_id="F-L03345-r01" standard_root="fakorac">
+        <FORM kindOf="original">fakorac</FORM>
+        <FORM kindOf="standard">fakorac</FORM>
+        <PHON kindOf="standard">fak[o|u]raʦ</PHON>
+    </S>
+    <S id="F-L03349-01" original_root="fala" root_id="F-L03349-r01" standard_root="fala">
+        <FORM kindOf="original" notes="printed p.109 l.28">mifala</FORM>
         <FORM kindOf="standard">mifala</FORM>
         <PHON kindOf="standard">mifaɾa</PHON>
         <TRANSL xml:lang="zho">取消一個辯論</TRANSL>
     </S>
-    <S id="F-L03385-01">
-        <FORM kindOf="original" notes="printed p.110 l.28; root: falasih">mifalasih</FORM>
+    <S id="F-L03349-r01" original_root="fala" root_id="F-L03349-r01" standard_root="fala">
+        <FORM kindOf="original">fala</FORM>
+        <FORM kindOf="standard">fala</FORM>
+        <PHON kindOf="standard">faɾa</PHON>
+    </S>
+    <S id="F-L03385-01" original_root="falasih" root_id="F-L03385-r01" standard_root="falasih">
+        <FORM kindOf="original" notes="printed p.110 l.28">mifalasih</FORM>
         <FORM kindOf="standard">mifalasih</FORM>
         <PHON kindOf="standard">mifaɾasiħ</PHON>
         <TRANSL xml:lang="zho">土地的界限</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">割樹為界限耕地(或想耕的)</TRANSL>
+    </S>
+    <S id="F-L03385-r01" original_root="falasih" root_id="F-L03385-r01" standard_root="falasih">
+        <FORM kindOf="original">falasih</FORM>
+        <FORM kindOf="standard">falasih</FORM>
+        <PHON kindOf="standard">faɾasiħ</PHON>
     </S>
     <S id="F-L03401-01">
         <FORM kindOf="original" notes="printed p.111 l.10">falayfay</FORM>
@@ -938,7 +1001,7 @@
         <PHON kindOf="standard">faɾajfaj</PHON>
         <TRANSL xml:lang="zho">太寬大的衣服</TRANSL>
     </S>
-    <S id="F-L03411-01">
+    <S id="F-L03411-01" original_root="faleg" root_id="F-L03411-01" standard_root="faleng">
         <FORM kindOf="original" notes="printed p.111 l.20">faleg</FORM>
         <FORM kindOf="standard">faleng</FORM>
         <PHON kindOf="standard">faɾəŋ</PHON>
@@ -965,12 +1028,12 @@
         <TRANSL xml:lang="zho">蜀黍，高梁</TRANSL>
     </S>
     <S id="F-L03541-02">
-        <FORM kindOf="original" notes="printed p.115 l.20; root: far">miwarwar</FORM>
+        <FORM kindOf="original" notes="printed p.115 l.20">miwarwar</FORM>
         <FORM kindOf="standard">miwarwar</FORM>
         <PHON kindOf="standard">miwarwar</PHON>
         <TRANSL xml:lang="zho">使消散，分散</TRANSL>
     </S>
-    <S id="F-L03554-01">
+    <S id="F-L03554-01" original_root="farat" root_id="F-L03554-01" standard_root="farat">
         <FORM kindOf="original" notes="printed p.115 l.36">farat</FORM>
         <FORM kindOf="standard">farat</FORM>
         <PHON kindOf="standard">farat</PHON>
@@ -982,11 +1045,16 @@
         <PHON kindOf="standard">faratik</PHON>
         <TRANSL xml:lang="zho">搖動</TRANSL>
     </S>
-    <S id="F-L03560-01">
-        <FORM kindOf="original" notes="printed p.115 l.42; root: fared">i fared</FORM>
+    <S id="F-L03560-01" original_root="fared" root_id="F-L03560-r01" standard_root="fared">
+        <FORM kindOf="original" notes="printed p.115 l.42">i fared</FORM>
         <FORM kindOf="standard">i fared</FORM>
         <PHON kindOf="standard">i farə[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">上面</TRANSL>
+    </S>
+    <S id="F-L03560-r01" original_root="fared" root_id="F-L03560-r01" standard_root="fared">
+        <FORM kindOf="original">fared</FORM>
+        <FORM kindOf="standard">fared</FORM>
+        <PHON kindOf="standard">farə[ɬ|ɮ]</PHON>
     </S>
     <S id="F-L03577-01">
         <FORM kindOf="original" notes="printed p.116 l.23">farod</FORM>
@@ -994,7 +1062,7 @@
         <PHON kindOf="standard">far[o|u][ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">綁，梱</TRANSL>
     </S>
-    <S id="F-L03596-01">
+    <S id="F-L03596-01" original_root="fa'sin" root_id="F-L03596-01" standard_root="fa'sin">
         <FORM kindOf="original" notes="printed p.117 l.09">fa'sin</FORM>
         <FORM kindOf="standard">fa'sin</FORM>
         <PHON kindOf="standard">faʡsin</PHON>
@@ -1006,7 +1074,7 @@
         <PHON kindOf="standard">fata[o|u]ŋi</PHON>
         <TRANSL xml:lang="zho">木耳</TRANSL>
     </S>
-    <S id="F-L03630-01">
+    <S id="F-L03630-01" original_root="fatel" root_id="F-L03630-01" standard_root="fatel">
         <FORM kindOf="original" notes="printed p.118 l.07">fatel</FORM>
         <FORM kindOf="standard">fatel</FORM>
         <PHON kindOf="standard">fatəɾ</PHON>
@@ -1024,14 +1092,14 @@
         <PHON kindOf="standard">fəɾʦət</PHON>
         <TRANSL xml:lang="zho">堵塞的鼻子</TRANSL>
     </S>
-    <S id="F-L03753-01">
-        <FORM kindOf="original" notes="printed p.121 l.31; root: fidag">mafidag</FORM>
+    <S id="F-L03753-01" original_root="fidag" root_id="N-L03754-01" standard_root="fidang">
+        <FORM kindOf="original" notes="printed p.121 l.31">mafidag</FORM>
         <FORM kindOf="standard">mafidang</FORM>
         <PHON kindOf="standard">mafi[ɬ|ɮ]aŋ</PHON>
         <TRANSL xml:lang="zho">假藉口</TRANSL>
     </S>
-    <S id="F-L03782-01">
-        <FORM kindOf="original" notes="printed p.122 l.27; root: fihkod">tafihkod</FORM>
+    <S id="F-L03782-01" original_root="fihkod" root_id="unmarked-L03782-r01" standard_root="fihkod">
+        <FORM kindOf="original" notes="printed p.122 l.27">tafihkod</FORM>
         <FORM kindOf="standard">tafihkod</FORM>
         <PHON kindOf="standard">tafiħk[o|u][ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">束縳自己</TRANSL>
@@ -1045,14 +1113,19 @@
         <TRANSL xml:lang="zho">熱</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">出汗，流汗</TRANSL>
     </S>
-    <S id="F-L03841-01">
-        <FORM kindOf="original" notes="printed p.124 l.21; root: firi">misafiri</FORM>
+    <S id="F-L03841-01" original_root="firi" root_id="F-L03841-r01" standard_root="firi">
+        <FORM kindOf="original" notes="printed p.124 l.21">misafiri</FORM>
         <FORM kindOf="standard">misafiri</FORM>
         <PHON kindOf="standard">misafiri</PHON>
         <TRANSL xml:lang="zho">欺騙</TRANSL>
     </S>
-    <S id="F-L03851-01">
-        <FORM kindOf="original" notes="printed p.124 l.32; root: fisonan">pafisonan</FORM>
+    <S id="F-L03841-r01" original_root="firi" root_id="F-L03841-r01" standard_root="firi">
+        <FORM kindOf="original">firi</FORM>
+        <FORM kindOf="standard">firi</FORM>
+        <PHON kindOf="standard">firi</PHON>
+    </S>
+    <S id="F-L03851-01" original_root="fisonan" root_id="F-L03851-r01" standard_root="fisonan">
+        <FORM kindOf="original" notes="printed p.124 l.32">pafisonan</FORM>
         <FORM kindOf="original" ver="alt">fafisonan</FORM>
         <FORM kindOf="standard">pafisonan</FORM>
         <PHON kindOf="standard">pafis[o|u]nan</PHON>
@@ -1060,6 +1133,11 @@
         <TRANSL xml:lang="zho">蹺蹺板</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">嬰兒小床</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">吊床</TRANSL>
+    </S>
+    <S id="F-L03851-r01" original_root="fisonan" root_id="F-L03851-r01" standard_root="fisonan">
+        <FORM kindOf="original">fisonan</FORM>
+        <FORM kindOf="standard">fisonan</FORM>
+        <PHON kindOf="standard">fis[o|u]nan</PHON>
     </S>
     <S id="F-L03853-01">
         <FORM kindOf="original" notes="printed p.124 l.34">fitagilaay</FORM>
@@ -1073,32 +1151,32 @@
         <PHON kindOf="standard">fita[o|u]ŋir</PHON>
         <TRANSL xml:lang="zho">蘑菇</TRANSL>
     </S>
-    <S id="F-L03881-01">
+    <S id="F-L03881-01" original_root="fitrak" root_id="F-L03881-01" standard_root="fitrak">
         <FORM kindOf="original" notes="printed p.125 l.30">fitrak</FORM>
         <FORM kindOf="standard">fitrak</FORM>
         <PHON kindOf="standard">fitrak</PHON>
         <TRANSL xml:lang="zho">蛋殼</TRANSL>
     </S>
-    <S id="F-L03895-01">
+    <S id="F-L03895-01" original_root="fkac" root_id="F-L03895-01" standard_root="fkac">
         <FORM kindOf="original" notes="printed p.126 l.12">fkac</FORM>
         <FORM kindOf="standard">fkac</FORM>
         <PHON kindOf="standard">fkaʦ</PHON>
         <TRANSL xml:lang="zho">奔跑</TRANSL>
     </S>
-    <S id="F-L03900-01">
+    <S id="F-L03900-01" original_root="fker" root_id="F-L03900-01" standard_root="fker">
         <FORM kindOf="original" notes="printed p.126 l.18">fker</FORM>
         <FORM kindOf="standard">fker</FORM>
         <PHON kindOf="standard">fkər</PHON>
         <TRANSL xml:lang="zho">抽筋，痙攣</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">麻木</TRANSL>
     </S>
-    <S id="F-L03923-01">
-        <FORM kindOf="original" notes="printed p.127 l.08; root: flec">maflec</FORM>
+    <S id="F-L03923-01" original_root="flec" root_id="F-L03925-01" standard_root="flec">
+        <FORM kindOf="original" notes="printed p.127 l.08">maflec</FORM>
         <FORM kindOf="standard">maflec</FORM>
         <PHON kindOf="standard">mafɾəʦ</PHON>
         <TRANSL xml:lang="zho">回去，離開，又出發</TRANSL>
     </S>
-    <S id="F-L03925-01">
+    <S id="F-L03925-01" original_root="flec" root_id="F-L03925-01" standard_root="flec">
         <FORM kindOf="original" notes="printed p.127 l.10">flec</FORM>
         <FORM kindOf="standard">flec</FORM>
         <PHON kindOf="standard">fɾəʦ</PHON>
@@ -1116,7 +1194,7 @@
         <PHON kindOf="standard">fɾ[o|u]k</PHON>
         <TRANSL xml:lang="zho">一陣風</TRANSL>
     </S>
-    <S id="F-L03960-01">
+    <S id="F-L03960-01" original_root="'fo" root_id="F-L03960-01" standard_root="'fo">
         <FORM kindOf="original" notes="printed p.128 l.18">'fo</FORM>
         <FORM kindOf="standard">'fo</FORM>
         <PHON kindOf="standard">ʡf[o|u]</PHON>
@@ -1135,13 +1213,18 @@
         <PHON kindOf="standard">f[o|u][ɬ|ɮ]ata</PHON>
         <TRANSL xml:lang="zho">大寬的籃</TRANSL>
     </S>
-    <S id="F-L04008-01">
-        <FORM kindOf="original" notes="printed p.129 l.31; root: fodet">mafodet</FORM>
+    <S id="F-L04008-01" original_root="fodet" root_id="F-L04008-r01" standard_root="fodet">
+        <FORM kindOf="original" notes="printed p.129 l.31">mafodet</FORM>
         <FORM kindOf="standard">mafodet</FORM>
         <PHON kindOf="standard">maf[o|u][ɬ|ɮ]ət</PHON>
         <TRANSL xml:lang="zho">鼻卡他，鼻炎</TRANSL>
     </S>
-    <S id="F-L04030-01">
+    <S id="F-L04008-r01" original_root="fodet" root_id="F-L04008-r01" standard_root="fodet">
+        <FORM kindOf="original">fodet</FORM>
+        <FORM kindOf="standard">fodet</FORM>
+        <PHON kindOf="standard">f[o|u][ɬ|ɮ]ət</PHON>
+    </S>
+    <S id="F-L04030-01" original_root="fodoy" root_id="F-L04030-01" standard_root="fodoy">
         <FORM kindOf="original" notes="printed p.130 l.16">fodoy</FORM>
         <FORM kindOf="standard">fodoy</FORM>
         <PHON kindOf="standard">f[o|u][ɬ|ɮ][o|u]j</PHON>
@@ -1161,14 +1244,14 @@
         <TRANSL xml:lang="zho">舞衣，節日盛衣</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">武裝：穿戰士的全副武器，衣服和武器，為的是敵人害怕</TRANSL>
     </S>
-    <S id="F-L04082-03">
-        <FORM kindOf="original" notes="printed p.131 l.41–p.131 l.42; root: fo'is; listed under paoriday a fo'is">ma'alolay a fo'is</FORM>
+    <S id="F-L04082-03" original_root="fo'is" root_id="unmarked-L04164-02" standard_root="fo'is">
+        <FORM kindOf="original" notes="printed p.131 l.41–p.131 l.42; listed under paoriday a fo'is">ma'alolay a fo'is</FORM>
         <FORM kindOf="standard">ma'alolay a fo'is</FORM>
         <PHON kindOf="standard">maʡaɾ[o|u]ɾaj a f[o|u]ʡis</PHON>
         <TRANSL xml:lang="zho">流星</TRANSL>
     </S>
-    <S id="F-L04084-01">
-        <FORM kindOf="original" notes="printed p.132 l.08; root: fokac">mafokac</FORM>
+    <S id="F-L04084-01" original_root="fokac" root_id="unmarked-L04083-r01" standard_root="fokac">
+        <FORM kindOf="original" notes="printed p.132 l.08">mafokac</FORM>
         <FORM kindOf="standard">mafokac</FORM>
         <PHON kindOf="standard">maf[o|u]kaʦ</PHON>
         <TRANSL xml:lang="zho">跑</TRANSL>
@@ -1198,11 +1281,16 @@
         <PHON kindOf="standard">f[o|u]ɾaħata</PHON>
         <TRANSL xml:lang="zho">蕈</TRANSL>
     </S>
-    <S id="F-L04176-01">
-        <FORM kindOf="original" notes="printed p.134 l.42; root: fonooy">mafonooy</FORM>
+    <S id="F-L04176-01" original_root="fonooy" root_id="F-L04176-r01" standard_root="fonooy">
+        <FORM kindOf="original" notes="printed p.134 l.42">mafonooy</FORM>
         <FORM kindOf="standard">mafonooy</FORM>
         <PHON kindOf="standard">maf[o|u]n[o|u][o|u]j</PHON>
         <TRANSL xml:lang="zho">腹瀉</TRANSL>
+    </S>
+    <S id="F-L04176-r01" original_root="fonooy" root_id="F-L04176-r01" standard_root="fonooy">
+        <FORM kindOf="original">fonooy</FORM>
+        <FORM kindOf="standard">fonooy</FORM>
+        <PHON kindOf="standard">f[o|u]n[o|u][o|u]j</PHON>
     </S>
     <S id="F-L04192-01">
         <FORM kindOf="original" notes="printed p.135 l.25">forahata</FORM>
@@ -1210,11 +1298,16 @@
         <PHON kindOf="standard">f[o|u]raħata</PHON>
         <TRANSL xml:lang="zho">蜉蝣</TRANSL>
     </S>
-    <S id="F-L04195-01">
-        <FORM kindOf="original" notes="printed p.135 l.28; root: forat">maforat</FORM>
+    <S id="F-L04195-01" original_root="forat" root_id="F-L04195-r01" standard_root="forat">
+        <FORM kindOf="original" notes="printed p.135 l.28">maforat</FORM>
         <FORM kindOf="standard">maforat</FORM>
         <PHON kindOf="standard">maf[o|u]rat</PHON>
         <TRANSL xml:lang="zho">展開</TRANSL>
+    </S>
+    <S id="F-L04195-r01" original_root="forat" root_id="F-L04195-r01" standard_root="forat">
+        <FORM kindOf="original">forat</FORM>
+        <FORM kindOf="standard">forat</FORM>
+        <PHON kindOf="standard">f[o|u]rat</PHON>
     </S>
     <S id="F-L04200-01">
         <FORM kindOf="original" notes="printed p.135 l.34">forcok</FORM>
@@ -1222,13 +1315,13 @@
         <PHON kindOf="standard">f[o|u]rʦ[o|u]k</PHON>
         <TRANSL xml:lang="zho">香港腳</TRANSL>
     </S>
-    <S id="F-L04210-02">
-        <FORM kindOf="original" notes="printed p.136 l.08; root: forifor">miforifor</FORM>
+    <S id="F-L04210-02" original_root="forifor" root_id="unmarked-L04209-01" standard_root="forifor">
+        <FORM kindOf="original" notes="printed p.136 l.08">miforifor</FORM>
         <FORM kindOf="standard">miforifor</FORM>
         <PHON kindOf="standard">mif[o|u]rif[o|u]r</PHON>
         <TRANSL xml:lang="zho">反抗</TRANSL>
     </S>
-    <S id="F-L04214-01">
+    <S id="F-L04214-01" original_root="forirak" root_id="F-L04214-01" standard_root="forirak">
         <FORM kindOf="original" notes="printed p.136 l.14">forirak</FORM>
         <FORM kindOf="standard">forirak</FORM>
         <PHON kindOf="standard">f[o|u]rirak</PHON>
@@ -1242,11 +1335,16 @@
         <PHON kindOf="standard">f[o|u]rsət</PHON>
         <TRANSL xml:lang="zho">有霧的天氣</TRANSL>
     </S>
-    <S id="F-L04226-01">
-        <FORM kindOf="original" notes="printed p.136 l.27; root: forsiw">miforsiw</FORM>
+    <S id="F-L04226-01" original_root="forsiw" root_id="F-L04226-r01" standard_root="forsiw">
+        <FORM kindOf="original" notes="printed p.136 l.27">miforsiw</FORM>
         <FORM kindOf="standard">miforsiw</FORM>
         <PHON kindOf="standard">mif[o|u]rsiw</PHON>
         <TRANSL xml:lang="zho">除草</TRANSL>
+    </S>
+    <S id="F-L04226-r01" original_root="forsiw" root_id="F-L04226-r01" standard_root="forsiw">
+        <FORM kindOf="original">forsiw</FORM>
+        <FORM kindOf="standard">forsiw</FORM>
+        <PHON kindOf="standard">f[o|u]rsiw</PHON>
     </S>
     <S id="F-L04230-01">
         <FORM kindOf="original" notes="printed p.136 l.31">fosar</FORM>
@@ -1260,34 +1358,49 @@
         <PHON kindOf="standard">f[o|u]s[o|u]ɾ</PHON>
         <TRANSL xml:lang="zho">洞，孔</TRANSL>
     </S>
-    <S id="F-L04280-01">
-        <FORM kindOf="original" notes="printed p.138 l.14; root: frafrihay">mifrafrihay</FORM>
+    <S id="F-L04280-01" original_root="frafrihay" root_id="F-L04280-r01" standard_root="frafrihay">
+        <FORM kindOf="original" notes="printed p.138 l.14">mifrafrihay</FORM>
         <FORM kindOf="standard">mifrafrihay</FORM>
         <PHON kindOf="standard">mifrafriħaj</PHON>
         <TRANSL xml:lang="zho">浪費</TRANSL>
     </S>
-    <S id="F-L04284-01">
-        <FORM kindOf="original" notes="printed p.138 l.20–p.138 l.21; root: frah">frahfrah</FORM>
+    <S id="F-L04280-r01" original_root="frafrihay" root_id="F-L04280-r01" standard_root="frafrihay">
+        <FORM kindOf="original">frafrihay</FORM>
+        <FORM kindOf="standard">frafrihay</FORM>
+        <PHON kindOf="standard">frafriħaj</PHON>
+    </S>
+    <S id="F-L04284-01" original_root="frah" root_id="unmarked-L04285-r01" standard_root="frah">
+        <FORM kindOf="original" notes="printed p.138 l.20–p.138 l.21">frahfrah</FORM>
         <FORM kindOf="standard">frahfrah</FORM>
         <PHON kindOf="standard">fraħfraħ</PHON>
         <TRANSL xml:lang="zho">揮霍的，浪費</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">匆匆</TRANSL>
     </S>
-    <S id="F-L04292-01">
-        <FORM kindOf="original" notes="printed p.138 l.29; root: frec">mafrec</FORM>
+    <S id="F-L04292-01" original_root="frec" root_id="F-L04292-r01" standard_root="frec">
+        <FORM kindOf="original" notes="printed p.138 l.29">mafrec</FORM>
         <FORM kindOf="standard">mafrec</FORM>
         <PHON kindOf="standard">mafrəʦ</PHON>
         <TRANSL xml:lang="zho">又出發</TRANSL>
     </S>
-    <S id="F-L04293-01">
-        <FORM kindOf="original" notes="printed p.138 l.30; root: frecay">mifrecay</FORM>
+    <S id="F-L04292-r01" original_root="frec" root_id="F-L04292-r01" standard_root="frec">
+        <FORM kindOf="original">frec</FORM>
+        <FORM kindOf="standard">frec</FORM>
+        <PHON kindOf="standard">frəʦ</PHON>
+    </S>
+    <S id="F-L04293-01" original_root="frecay" root_id="F-L04293-r01" standard_root="frecay">
+        <FORM kindOf="original" notes="printed p.138 l.30">mifrecay</FORM>
         <FORM kindOf="standard">mifrecay</FORM>
         <PHON kindOf="standard">mifrəʦaj</PHON>
         <TRANSL xml:lang="zho">使更美</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">裝飾</TRANSL>
     </S>
-    <S id="F-L04294-01">
-        <FORM kindOf="original" notes="printed p.138 l.31; root: freg">mafreg</FORM>
+    <S id="F-L04293-r01" original_root="frecay" root_id="F-L04293-r01" standard_root="frecay">
+        <FORM kindOf="original">frecay</FORM>
+        <FORM kindOf="standard">frecay</FORM>
+        <PHON kindOf="standard">frəʦaj</PHON>
+    </S>
+    <S id="F-L04294-01" original_root="freg" root_id="N-L08672-03" standard_root="freng">
+        <FORM kindOf="original" notes="printed p.138 l.31">mafreg</FORM>
         <FORM kindOf="standard">mafreng</FORM>
         <PHON kindOf="standard">mafrəŋ</PHON>
         <TRANSL xml:lang="zho">災難</TRANSL>
@@ -1299,26 +1412,41 @@
         <PHON kindOf="standard">frən</PHON>
         <TRANSL xml:lang="zho">小台風</TRANSL>
     </S>
-    <S id="F-L04297-01">
-        <FORM kindOf="original" notes="printed p.138 l.34; root: fri'">misafri'</FORM>
+    <S id="F-L04297-01" original_root="fri'" root_id="F-L04297-r01" standard_root="fri'">
+        <FORM kindOf="original" notes="printed p.138 l.34">misafri'</FORM>
         <FORM kindOf="standard">misafri'</FORM>
         <PHON kindOf="standard">misafriʡ</PHON>
         <TRANSL xml:lang="zho">欺騙</TRANSL>
     </S>
-    <S id="F-L04307-01">
-        <FORM kindOf="original" notes="printed p.139 l.08; root: frot">pafron</FORM>
+    <S id="F-L04297-r01" original_root="fri'" root_id="F-L04297-r01" standard_root="fri'">
+        <FORM kindOf="original">fri'</FORM>
+        <FORM kindOf="standard">fri'</FORM>
+        <PHON kindOf="standard">friʡ</PHON>
+    </S>
+    <S id="F-L04307-01" original_root="frot" root_id="F-L04307-r01" standard_root="frot">
+        <FORM kindOf="original" notes="printed p.139 l.08">pafron</FORM>
         <FORM kindOf="standard">pafron</FORM>
         <PHON kindOf="standard">pafr[o|u]n</PHON>
         <TRANSL xml:lang="zho">強迫某人做某事</TRANSL>
     </S>
-    <S id="F-L04310-01">
-        <FORM kindOf="original" notes="printed p.139 l.11; root: fsi">mafsi</FORM>
+    <S id="F-L04307-r01" original_root="frot" root_id="F-L04307-r01" standard_root="frot">
+        <FORM kindOf="original">frot</FORM>
+        <FORM kindOf="standard">frot</FORM>
+        <PHON kindOf="standard">fr[o|u]t</PHON>
+    </S>
+    <S id="F-L04310-01" original_root="fsi" root_id="F-L04310-r01" standard_root="fsi">
+        <FORM kindOf="original" notes="printed p.139 l.11">mafsi</FORM>
         <FORM kindOf="standard">mafsi</FORM>
         <PHON kindOf="standard">mafsi</PHON>
         <TRANSL xml:lang="zho">水泡</TRANSL>
     </S>
-    <S id="F-L04313-01">
-        <FORM kindOf="original" notes="printed p.139 l.15; root: fso">ci fso</FORM>
+    <S id="F-L04310-r01" original_root="fsi" root_id="F-L04310-r01" standard_root="fsi">
+        <FORM kindOf="original">fsi</FORM>
+        <FORM kindOf="standard">fsi</FORM>
+        <PHON kindOf="standard">fsi</PHON>
+    </S>
+    <S id="F-L04313-01" original_root="fso" root_id="unmarked-L04312-01" standard_root="fso">
+        <FORM kindOf="original" notes="printed p.139 l.15">ci fso</FORM>
         <FORM kindOf="standard">ci fso</FORM>
         <PHON kindOf="standard">ʦi fs[o|u]</PHON>
         <TRANSL xml:lang="zho">穿洞的</TRANSL>
@@ -1378,7 +1506,7 @@
         <TRANSL xml:lang="zho">嘴，口</TRANSL>
     </S>
     <S id="F-L04445-02">
-        <FORM kindOf="original" notes="printed p.144 l.26; root: gargar">galgal</FORM>
+        <FORM kindOf="original" notes="printed p.144 l.26">galgal</FORM>
         <FORM kindOf="standard">ngalngal</FORM>
         <PHON kindOf="standard">ŋaɾŋaɾ</PHON>
         <TRANSL xml:lang="zho">辛勤地工作都沒有休息</TRANSL>
@@ -1402,12 +1530,17 @@
         <PHON kindOf="standard">ŋi[ɬ|ɮ]aħ</PHON>
         <TRANSL xml:lang="zho">乾的鼻涕，污穢</TRANSL>
     </S>
-    <S id="F-L04585-01">
-        <FORM kindOf="original" notes="printed p.149 l.07; root: 'giw">pa'giw</FORM>
+    <S id="F-L04585-01" original_root="'giw" root_id="F-L04585-r01" standard_root="'ngiw">
+        <FORM kindOf="original" notes="printed p.149 l.07">pa'giw</FORM>
         <FORM kindOf="standard">pa'ngiw</FORM>
         <PHON kindOf="standard">paʡŋiw</PHON>
         <TRANSL xml:lang="zho">擦油</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">(宗) 敷聖油</TRANSL>
+    </S>
+    <S id="F-L04585-r01" original_root="'giw" root_id="F-L04585-r01" standard_root="'ngiw">
+        <FORM kindOf="original">'giw</FORM>
+        <FORM kindOf="standard">'ngiw</FORM>
+        <PHON kindOf="standard">ʡŋiw</PHON>
     </S>
     <S id="F-L04656-01">
         <FORM kindOf="original" notes="printed p.151 l.16">grigalan</FORM>
@@ -1427,7 +1560,7 @@
         <PHON kindOf="standard">ħaʦaən</PHON>
         <TRANSL xml:lang="zho">雙的，再一次</TRANSL>
     </S>
-    <S id="F-L04681-01">
+    <S id="F-L04681-01" original_root="haciw" root_id="F-L04681-01" standard_root="haciw">
         <FORM kindOf="original" notes="printed p.152 l.29">haciw</FORM>
         <FORM kindOf="standard">haciw</FORM>
         <PHON kindOf="standard">ħaʦiw</PHON>
@@ -1464,17 +1597,22 @@
         <PHON kindOf="standard">ħatam</PHON>
         <TRANSL xml:lang="zho">反對，對抗，拒絕，不接受</TRANSL>
     </S>
-    <S id="F-L04992-01">
-        <FORM kindOf="original" notes="printed p.163 l.12; root: hater">pahater</FORM>
+    <S id="F-L04992-01" original_root="hater" root_id="unmarked-L04991-r01" standard_root="hater">
+        <FORM kindOf="original" notes="printed p.163 l.12">pahater</FORM>
         <FORM kindOf="standard">pahater</FORM>
         <PHON kindOf="standard">paħatər</PHON>
         <TRANSL xml:lang="zho">樂意地，自願地</TRANSL>
     </S>
-    <S id="F-L05019-01">
-        <FORM kindOf="original" notes="printed p.164 l.15; root: hawa'">mihawa'</FORM>
+    <S id="F-L05019-01" original_root="hawa'" root_id="F-L05019-r01" standard_root="hawa'">
+        <FORM kindOf="original" notes="printed p.164 l.15">mihawa'</FORM>
         <FORM kindOf="standard">mihawa'</FORM>
         <PHON kindOf="standard">miħawaʡ</PHON>
         <TRANSL xml:lang="zho">移開</TRANSL>
+    </S>
+    <S id="F-L05019-r01" original_root="hawa'" root_id="F-L05019-r01" standard_root="hawa'">
+        <FORM kindOf="original">hawa'</FORM>
+        <FORM kindOf="standard">hawa'</FORM>
+        <PHON kindOf="standard">ħawaʡ</PHON>
     </S>
     <S id="F-L05039-01">
         <FORM kindOf="original" notes="printed p.164 l.39">hay 'i wawa</FORM>
@@ -1482,11 +1620,16 @@
         <PHON kindOf="standard">ħaj ʡi wawa</PHON>
         <TRANSL xml:lang="zho">就是這樣</TRANSL>
     </S>
-    <S id="F-L05106-01">
-        <FORM kindOf="original" notes="printed p.167 l.10; root: hgot">mihgot</FORM>
+    <S id="F-L05106-01" original_root="hgot" root_id="F-L05106-r01" standard_root="hngot">
+        <FORM kindOf="original" notes="printed p.167 l.10">mihgot</FORM>
         <FORM kindOf="standard">mihngot</FORM>
         <PHON kindOf="standard">miħŋ[o|u]t</PHON>
         <TRANSL xml:lang="zho">用鼻吸氣</TRANSL>
+    </S>
+    <S id="F-L05106-r01" original_root="hgot" root_id="F-L05106-r01" standard_root="hngot">
+        <FORM kindOf="original">hgot</FORM>
+        <FORM kindOf="standard">hngot</FORM>
+        <PHON kindOf="standard">ħŋ[o|u]t</PHON>
     </S>
     <S id="F-L05131-01">
         <FORM kindOf="original" notes="printed p.167 l.41">hidi</FORM>
@@ -1494,17 +1637,22 @@
         <PHON kindOf="standard">ħi[ɬ|ɮ]i</PHON>
         <TRANSL xml:lang="zho">心理發怒</TRANSL>
     </S>
-    <S id="F-L05157-01">
-        <FORM kindOf="original" notes="printed p.168 l.31; root: hilam">mihilam</FORM>
+    <S id="F-L05157-01" original_root="hilam" root_id="unmarked-L05189-02" standard_root="hilam">
+        <FORM kindOf="original" notes="printed p.168 l.31">mihilam</FORM>
         <FORM kindOf="standard">mihilam</FORM>
         <PHON kindOf="standard">miħiɾam</PHON>
         <TRANSL xml:lang="zho">仔細尋找</TRANSL>
     </S>
-    <S id="F-L05158-01">
-        <FORM kindOf="original" notes="printed p.168 l.32; root: hilap">mihilap</FORM>
+    <S id="F-L05158-01" original_root="hilap" root_id="F-L05158-r01" standard_root="hilap">
+        <FORM kindOf="original" notes="printed p.168 l.32">mihilap</FORM>
         <FORM kindOf="standard">mihilap</FORM>
         <PHON kindOf="standard">miħiɾap</PHON>
         <TRANSL xml:lang="zho">去看看</TRANSL>
+    </S>
+    <S id="F-L05158-r01" original_root="hilap" root_id="F-L05158-r01" standard_root="hilap">
+        <FORM kindOf="original">hilap</FORM>
+        <FORM kindOf="standard">hilap</FORM>
+        <PHON kindOf="standard">ħiɾap</PHON>
     </S>
     <S id="F-L05184-01">
         <FORM kindOf="original" notes="printed p.169 l.22">hinakit</FORM>
@@ -1524,8 +1672,8 @@
         <PHON kindOf="standard">ħinajan</PHON>
         <TRANSL xml:lang="zho">公的鳥(公雞)</TRANSL>
     </S>
-    <S id="F-L05209-01">
-        <FORM kindOf="original" notes="printed p.170 l.14; root: hinig">mihinig</FORM>
+    <S id="F-L05209-01" original_root="hinig" root_id="unmarked-L02839-02" standard_root="hining">
+        <FORM kindOf="original" notes="printed p.170 l.14">mihinig</FORM>
         <FORM kindOf="standard">mihining</FORM>
         <PHON kindOf="standard">miħiniŋ</PHON>
         <TRANSL xml:lang="zho">看</TRANSL>
@@ -1534,7 +1682,7 @@
         <TRANSL xml:lang="zho" ver="alt">偷偷地看</TRANSL>
     </S>
     <S id="F-L05264-01">
-        <FORM kindOf="original" notes="printed p.171 l.39; root: hki anini">mahki anini</FORM>
+        <FORM kindOf="original" notes="printed p.171 l.39">mahki anini</FORM>
         <FORM kindOf="standard">mahki anini</FORM>
         <PHON kindOf="standard">maħki anini</PHON>
         <TRANSL xml:lang="zho">今天開始</TRANSL>
@@ -1552,14 +1700,19 @@
         <PHON kindOf="standard">ħɾ[o|u]p</PHON>
         <TRANSL xml:lang="zho">吞，咽</TRANSL>
     </S>
-    <S id="F-L05281-01">
-        <FORM kindOf="original" notes="printed p.172 l.20; root: hmamoto">mihmamoto</FORM>
+    <S id="F-L05281-01" original_root="hmamoto" root_id="F-L05281-r01" standard_root="hmamoto">
+        <FORM kindOf="original" notes="printed p.172 l.20">mihmamoto</FORM>
         <FORM kindOf="standard">mihmamoto</FORM>
         <PHON kindOf="standard">miħmam[o|u]t[o|u]</PHON>
         <TRANSL xml:lang="zho">抄手</TRANSL>
     </S>
-    <S id="F-L05302-01">
-        <FORM kindOf="original" notes="printed p.173 l.07; root: hnam">mahnam</FORM>
+    <S id="F-L05281-r01" original_root="hmamoto" root_id="F-L05281-r01" standard_root="hmamoto">
+        <FORM kindOf="original">hmamoto</FORM>
+        <FORM kindOf="standard">hmamoto</FORM>
+        <PHON kindOf="standard">ħmam[o|u]t[o|u]</PHON>
+    </S>
+    <S id="F-L05302-01" original_root="hnam" root_id="unmarked-L05300-r01" standard_root="hnam">
+        <FORM kindOf="original" notes="printed p.173 l.07">mahnam</FORM>
         <FORM kindOf="standard">mahnam</FORM>
         <PHON kindOf="standard">maħnam</PHON>
         <TRANSL xml:lang="zho">不堅定的</TRANSL>
@@ -1570,17 +1723,22 @@
         <PHON kindOf="standard">ħ[o|u]ŋaj</PHON>
         <TRANSL xml:lang="zho">小的</TRANSL>
     </S>
-    <S id="F-L05362-01">
+    <S id="F-L05362-01" original_root="holit" root_id="F-L05362-01" standard_root="holit">
         <FORM kindOf="original" notes="printed p.174 l.37">holit</FORM>
         <FORM kindOf="standard">holit</FORM>
         <PHON kindOf="standard">ħ[o|u]ɾit</PHON>
         <TRANSL xml:lang="zho">跡</TRANSL>
     </S>
-    <S id="F-L05429-01">
-        <FORM kindOf="original" notes="printed p.176 l.38; root: hrek">mihrek</FORM>
+    <S id="F-L05429-01" original_root="hrek" root_id="F-L05429-r01" standard_root="hrek">
+        <FORM kindOf="original" notes="printed p.176 l.38">mihrek</FORM>
         <FORM kindOf="standard">mihrek</FORM>
         <PHON kindOf="standard">miħrək</PHON>
         <TRANSL xml:lang="zho">安慰</TRANSL>
+    </S>
+    <S id="F-L05429-r01" original_root="hrek" root_id="F-L05429-r01" standard_root="hrek">
+        <FORM kindOf="original">hrek</FORM>
+        <FORM kindOf="standard">hrek</FORM>
+        <PHON kindOf="standard">ħrək</PHON>
     </S>
     <S id="F-L05444-01">
         <FORM kindOf="original" notes="printed p.177 l.20">htaw</FORM>
@@ -1603,19 +1761,24 @@
         <TRANSL xml:lang="zho">在地上</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">清楚的</TRANSL>
     </S>
-    <S id="F-L05519-01">
-        <FORM kindOf="original" notes="printed p.180 l.12; root: ifagat">ciifagat</FORM>
+    <S id="F-L05519-01" original_root="ifagat" root_id="unmarked-L01678-03" standard_root="ifangat">
+        <FORM kindOf="original" notes="printed p.180 l.12">ciifagat</FORM>
         <FORM kindOf="standard">ciifangat</FORM>
         <PHON kindOf="standard">ʦiifaŋat</PHON>
         <TRANSL xml:lang="zho">感到熱，悶熱</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">流汗</TRANSL>
     </S>
-    <S id="F-L05521-01">
-        <FORM kindOf="original" notes="printed p.180 l.14; root: ifay">maifay</FORM>
+    <S id="F-L05521-01" original_root="ifay" root_id="F-L05521-r01" standard_root="ifay">
+        <FORM kindOf="original" notes="printed p.180 l.14">maifay</FORM>
         <FORM kindOf="standard">maifay</FORM>
         <PHON kindOf="standard">maifaj</PHON>
         <TRANSL xml:lang="zho">鬆掉的</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">鬆的</TRANSL>
+    </S>
+    <S id="F-L05521-r01" original_root="ifay" root_id="F-L05521-r01" standard_root="ifay">
+        <FORM kindOf="original">ifay</FORM>
+        <FORM kindOf="standard">ifay</FORM>
+        <PHON kindOf="standard">ifaj</PHON>
     </S>
     <S id="F-L05537-01">
         <FORM kindOf="original" notes="printed p.180 l.33">'iger</FORM>
@@ -1624,14 +1787,14 @@
         <TRANSL xml:lang="zho">溼的</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">潮溼</TRANSL>
     </S>
-    <S id="F-L05540-02">
-        <FORM kindOf="original" notes="printed p.180 l.36; root: 'iget">ma'iget</FORM>
+    <S id="F-L05540-02" original_root="'iget" root_id="unmarked-L05538-01" standard_root="'inget">
+        <FORM kindOf="original" notes="printed p.180 l.36">ma'iget</FORM>
         <FORM kindOf="standard">ma'inget</FORM>
         <PHON kindOf="standard">maʡiŋət</PHON>
         <TRANSL xml:lang="zho">發怒</TRANSL>
     </S>
-    <S id="F-L05569-01">
-        <FORM kindOf="original" notes="printed p.181 l.31; root: 'ikes">ma'ikes</FORM>
+    <S id="F-L05569-01" original_root="'ikes" root_id="F-L05569-r01" standard_root="'ikes">
+        <FORM kindOf="original" notes="printed p.181 l.31">ma'ikes</FORM>
         <FORM kindOf="standard">ma'ikes</FORM>
         <PHON kindOf="standard">maʡikəs</PHON>
         <TRANSL xml:lang="zho">矮壯的</TRANSL>
@@ -1639,6 +1802,11 @@
         <TRANSL xml:lang="zho" ver="alt">發育不良</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">生長不良</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">老葉子</TRANSL>
+    </S>
+    <S id="F-L05569-r01" original_root="'ikes" root_id="F-L05569-r01" standard_root="'ikes">
+        <FORM kindOf="original">'ikes</FORM>
+        <FORM kindOf="standard">'ikes</FORM>
+        <PHON kindOf="standard">ʡikəs</PHON>
     </S>
     <S id="F-L05602-01">
         <FORM kindOf="original" notes="printed p.182 l.31">'ili</FORM>
@@ -1652,7 +1820,7 @@
         <PHON kindOf="standard">ʡiɾif</PHON>
         <TRANSL xml:lang="zho">體側，胸側</TRANSL>
     </S>
-    <S id="F-L05680-01">
+    <S id="F-L05680-01" original_root="inah" root_id="F-L05680-01" standard_root="inah">
         <FORM kindOf="original" notes="printed p.184 l.38">inah</FORM>
         <FORM kindOf="standard">inah</FORM>
         <PHON kindOf="standard">inaħ</PHON>
@@ -1671,17 +1839,24 @@
         <PHON kindOf="standard">ʡit[o|u]k[o|u]ɾ</PHON>
         <TRANSL xml:lang="zho">芽</TRANSL>
     </S>
-    <S id="F-L05870-01">
-        <FORM kindOf="original" notes="printed p.191 l.15; root: ka">ka'ca</FORM>
+    <S id="F-L05870-01" original_root="ka" root_id="unmarked-L05869-r01" standard_root="ka">
+        <FORM kindOf="original" notes="printed p.191 l.15">ka'ca</FORM>
         <FORM kindOf="standard">ka'ca</FORM>
         <PHON kindOf="standard">kaʡʦa</PHON>
         <TRANSL xml:lang="zho">禁止：＂你不能作這事＂</TRANSL>
     </S>
-    <S id="F-L05876-01">
-        <FORM kindOf="original" notes="printed p.191 l.21">kaapa</FORM>
+    <S id="F-L05876-01" original_root="apa" root_id="F-L05876-r01" standard_root="apa">
+        <FORM kindOf="original" notes="printed p.191 l.21; printed p.022 l.32">kaapa</FORM>
         <FORM kindOf="standard">kaapa</FORM>
         <PHON kindOf="standard">kaapa</PHON>
         <TRANSL xml:lang="zho">大，長，高</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">大</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">高</TRANSL>
+    </S>
+    <S id="F-L05876-r01" original_root="apa" root_id="F-L05876-r01" standard_root="apa">
+        <FORM kindOf="original">apa</FORM>
+        <FORM kindOf="standard">apa</FORM>
+        <PHON kindOf="standard">apa</PHON>
     </S>
     <S id="F-L05878-01">
         <FORM kindOf="original" notes="printed p.191 l.23">kacacakan</FORM>
@@ -1727,19 +1902,19 @@
         <PHON kindOf="standard">kaəkaʡ</PHON>
         <TRANSL xml:lang="zho">懸岩，峭壁</TRANSL>
     </S>
-    <S id="F-L06015-01">
-        <FORM kindOf="original" notes="printed p.195 l.35; root: kafag">cikafag</FORM>
+    <S id="F-L06015-01" original_root="kafag" root_id="F-L06017-01" standard_root="kafang">
+        <FORM kindOf="original" notes="printed p.195 l.35">cikafag</FORM>
         <FORM kindOf="standard">cikafang</FORM>
         <PHON kindOf="standard">ʦikafaŋ</PHON>
         <TRANSL xml:lang="zho">多穿些衣，穿暖和</TRANSL>
     </S>
-    <S id="F-L06016-01">
-        <FORM kindOf="original" notes="printed p.195 l.36; root: kafag">pakafag</FORM>
+    <S id="F-L06016-01" original_root="kafag" root_id="F-L06017-01" standard_root="kafang">
+        <FORM kindOf="original" notes="printed p.195 l.36">pakafag</FORM>
         <FORM kindOf="standard">pakafang</FORM>
         <PHON kindOf="standard">pakafaŋ</PHON>
         <TRANSL xml:lang="zho">給某人穿暖暖的</TRANSL>
     </S>
-    <S id="F-L06017-01">
+    <S id="F-L06017-01" original_root="kafag" root_id="F-L06017-01" standard_root="kafang">
         <FORM kindOf="original" notes="printed p.195 l.37">kafag</FORM>
         <FORM kindOf="standard">kafang</FORM>
         <PHON kindOf="standard">kafaŋ</PHON>
@@ -1757,11 +1932,16 @@
         <PHON kindOf="standard">kafkaʦan</PHON>
         <TRANSL xml:lang="zho">運動場</TRANSL>
     </S>
-    <S id="F-L06044-01">
-        <FORM kindOf="original" notes="printed p.196 l.29; root: kaflot">makaflot</FORM>
+    <S id="F-L06044-01" original_root="kaflot" root_id="F-L06044-r01" standard_root="kaflot">
+        <FORM kindOf="original" notes="printed p.196 l.29">makaflot</FORM>
         <FORM kindOf="standard">makaflot</FORM>
         <PHON kindOf="standard">makafɾ[o|u]t</PHON>
         <TRANSL xml:lang="zho">敲東西 ( = 打，碰，撞)</TRANSL>
+    </S>
+    <S id="F-L06044-r01" original_root="kaflot" root_id="F-L06044-r01" standard_root="kaflot">
+        <FORM kindOf="original">kaflot</FORM>
+        <FORM kindOf="standard">kaflot</FORM>
+        <PHON kindOf="standard">kafɾ[o|u]t</PHON>
     </S>
     <S id="F-L06066-01">
         <FORM kindOf="original" notes="printed p.197 l.18">kagdaway</FORM>
@@ -1771,24 +1951,22 @@
         <TRANSL xml:lang="zho" ver="alt">按蚊</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">庫蚊</TRANSL>
     </S>
-    <S id="F-L06073-01">
-        <FORM kindOf="original" notes="printed p.197 l.25; root: kagkag">pikagkagan</FORM>
-        <FORM kindOf="standard">pikangkangan</FORM>
-        <PHON kindOf="standard">pikaŋkaŋan</PHON>
-        <TRANSL xml:lang="zho">鐘</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">犁鏵用為鐘</TRANSL>
-    </S>
     <S id="F-L06079-02">
         <FORM kindOf="original" notes="printed p.197 l.31">kahacraan</FORM>
         <FORM kindOf="standard">kahacraan</FORM>
         <PHON kindOf="standard">kaħaʦraan</PHON>
         <TRANSL xml:lang="zho">終點站，停靠站</TRANSL>
     </S>
-    <S id="F-L06084-01">
-        <FORM kindOf="original" notes="printed p.197 l.36; root: kahat">mikahat</FORM>
+    <S id="F-L06084-01" original_root="kahat" root_id="F-L06084-r01" standard_root="kahat">
+        <FORM kindOf="original" notes="printed p.197 l.36">mikahat</FORM>
         <FORM kindOf="standard">mikahat</FORM>
         <PHON kindOf="standard">mikaħat</PHON>
         <TRANSL xml:lang="zho">大把地拿</TRANSL>
+    </S>
+    <S id="F-L06084-r01" original_root="kahat" root_id="F-L06084-r01" standard_root="kahat">
+        <FORM kindOf="original">kahat</FORM>
+        <FORM kindOf="standard">kahat</FORM>
+        <PHON kindOf="standard">kaħat</PHON>
     </S>
     <S id="F-L06085-01">
         <FORM kindOf="original" notes="printed p.197 l.37">kahcdah</FORM>
@@ -1796,7 +1974,7 @@
         <PHON kindOf="standard">kaħʦ[ɬ|ɮ]aħ</PHON>
         <TRANSL xml:lang="zho">鹹的</TRANSL>
     </S>
-    <S id="F-L06104-01">
+    <S id="F-L06104-01" original_root="kahkah" root_id="F-L06104-01" standard_root="kahkah">
         <FORM kindOf="original" notes="printed p.198 l.23">kahkah</FORM>
         <FORM kindOf="standard">kahkah</FORM>
         <PHON kindOf="standard">kaħkaħ</PHON>
@@ -1840,11 +2018,16 @@
         <PHON kindOf="standard">kaka[o|u]mɾaan</PHON>
         <TRANSL xml:lang="zho">珍貴的財物</TRANSL>
     </S>
-    <S id="F-L06236-01">
-        <FORM kindOf="original" notes="printed p.202 l.21; root: kakit">mikakit</FORM>
+    <S id="F-L06236-01" original_root="kakit" root_id="F-L06236-r01" standard_root="kakit">
+        <FORM kindOf="original" notes="printed p.202 l.21">mikakit</FORM>
         <FORM kindOf="standard">mikakit</FORM>
         <PHON kindOf="standard">mikakit</PHON>
         <TRANSL xml:lang="zho">指揮，統帥</TRANSL>
+    </S>
+    <S id="F-L06236-r01" original_root="kakit" root_id="F-L06236-r01" standard_root="kakit">
+        <FORM kindOf="original">kakit</FORM>
+        <FORM kindOf="standard">kakit</FORM>
+        <PHON kindOf="standard">kakit</PHON>
     </S>
     <S id="F-L06262-01">
         <FORM kindOf="original" notes="printed p.203 l.14">kakofih</FORM>
@@ -1858,12 +2041,17 @@
         <PHON kindOf="standard">kak[o|u]ŋk[o|u]ŋan</PHON>
         <TRANSL xml:lang="zho">鈴，鈴鐺</TRANSL>
     </S>
-    <S id="F-L06269-01">
-        <FORM kindOf="original" notes="printed p.203 l.21">kakomoan</FORM>
+    <S id="F-L06269-01" original_root="komo" root_id="F-L06269-r01" standard_root="komo">
+        <FORM kindOf="original" notes="printed p.203 l.21; printed p.248 l.25">kakomoan</FORM>
         <FORM kindOf="standard">kakomoan</FORM>
         <PHON kindOf="standard">kak[o|u]m[o|u]an</PHON>
         <TRANSL xml:lang="zho">牛軛</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">馱鞍</TRANSL>
+    </S>
+    <S id="F-L06269-r01" original_root="komo" root_id="F-L06269-r01" standard_root="komo">
+        <FORM kindOf="original">komo</FORM>
+        <FORM kindOf="standard">komo</FORM>
+        <PHON kindOf="standard">k[o|u]m[o|u]</PHON>
     </S>
     <S id="F-L06272-01">
         <FORM kindOf="original" notes="printed p.203 l.24">kakonas</FORM>
@@ -1880,8 +2068,8 @@
         <TRANSL xml:lang="zho" ver="alt">扭歪的手，殘廢的手</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">稻穗</TRANSL>
     </S>
-    <S id="F-L06281-01">
-        <FORM kindOf="original" notes="printed p.203 l.35; root: kakotog">kakotog no laway</FORM>
+    <S id="F-L06281-01" original_root="kakotog" root_id="S-L06280-01" standard_root="kakotong">
+        <FORM kindOf="original" notes="printed p.203 l.35">kakotog no laway</FORM>
         <FORM kindOf="standard">kakotong no laway</FORM>
         <PHON kindOf="standard">kak[o|u]t[o|u]ŋ n[o|u] ɾawaj</PHON>
         <TRANSL xml:lang="zho">額</TRANSL>
@@ -1934,13 +2122,13 @@
         <PHON kindOf="standard">kaɾakataj</PHON>
         <TRANSL xml:lang="zho">活潑的，輕快的</TRANSL>
     </S>
-    <S id="F-L06406-01">
-        <FORM kindOf="original" notes="printed p.207 l.40; root: kalim">pakalim</FORM>
+    <S id="F-L06406-01" original_root="kalim" root_id="F-L06408-01" standard_root="kalim">
+        <FORM kindOf="original" notes="printed p.207 l.40">pakalim</FORM>
         <FORM kindOf="standard">pakalim</FORM>
         <PHON kindOf="standard">pakaɾim</PHON>
         <TRANSL xml:lang="zho">勇敢的</TRANSL>
     </S>
-    <S id="F-L06408-01">
+    <S id="F-L06408-01" original_root="kalim" root_id="F-L06408-01" standard_root="kalim">
         <FORM kindOf="original" notes="printed p.208 l.07">kalim</FORM>
         <FORM kindOf="standard">kalim</FORM>
         <PHON kindOf="standard">kaɾim</PHON>
@@ -1952,22 +2140,16 @@
         <PHON kindOf="standard">kaɾipi[ɬ|ɮ]aan</PHON>
         <TRANSL xml:lang="zho">付款人</TRANSL>
     </S>
-    <S id="F-L06452-01">
-        <FORM kindOf="original" notes="printed p.209 l.22; root: kaloc">mikaloc</FORM>
+    <S id="F-L06452-01" original_root="kaloc" root_id="unmarked-L06451-r01" standard_root="kaloc">
+        <FORM kindOf="original" notes="printed p.209 l.22">mikaloc</FORM>
         <FORM kindOf="standard">mikaloc</FORM>
         <PHON kindOf="standard">mikaɾ[o|u]ʦ</PHON>
         <TRANSL xml:lang="zho">要求，請求</TRANSL>
     </S>
-    <S id="F-L06474-03">
-        <FORM kindOf="original" notes="printed p.210 l.11–p.210 l.13; root: kama">makamaay</FORM>
+    <S id="F-L06474-03" original_root="kama" root_id="unmarked-L06473-r01" standard_root="kama">
+        <FORM kindOf="original" notes="printed p.210 l.11–p.210 l.13">makamaay</FORM>
         <FORM kindOf="standard">makamaay</FORM>
         <PHON kindOf="standard">makamaaj</PHON>
-        <TRANSL xml:lang="zho">支吾</TRANSL>
-    </S>
-    <S id="F-L06474-04">
-        <FORM kindOf="original" notes="printed p.210 l.11–p.210 l.13; root: kama">misakamakama</FORM>
-        <FORM kindOf="standard">misakamakama</FORM>
-        <PHON kindOf="standard">misakamakama</PHON>
         <TRANSL xml:lang="zho">支吾</TRANSL>
     </S>
     <S id="F-L06510-01">
@@ -1976,14 +2158,14 @@
         <PHON kindOf="standard">kamiħi</PHON>
         <TRANSL xml:lang="zho">柔軟的</TRANSL>
     </S>
-    <S id="F-L06601-01">
-        <FORM kindOf="original" notes="printed p.214 l.17; root: kapa">misakapa</FORM>
+    <S id="F-L06601-01" original_root="kapa" root_id="unmarked-L06599-01" standard_root="kapa">
+        <FORM kindOf="original" notes="printed p.214 l.17">misakapa</FORM>
         <FORM kindOf="standard">misakapa</FORM>
         <PHON kindOf="standard">misakapa</PHON>
         <TRANSL xml:lang="zho">[巫] 把手放在某人的頭上</TRANSL>
     </S>
-    <S id="F-L06644-01">
-        <FORM kindOf="original" notes="printed p.215 l.31; root: kapo">away ko kapo</FORM>
+    <S id="F-L06644-01" original_root="kapo" root_id="unmarked-L06643-01" standard_root="kapo">
+        <FORM kindOf="original" notes="printed p.215 l.31">away ko kapo</FORM>
         <FORM kindOf="standard">away ko kapo</FORM>
         <PHON kindOf="standard">awaj k[o|u] kap[o|u]</PHON>
         <TRANSL xml:lang="zho">沒有興趣</TRANSL>
@@ -2065,23 +2247,28 @@
         <TRANSL xml:lang="zho">饅刀</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">飯刮子</TRANSL>
     </S>
-    <S id="F-L06835-01">
-        <FORM kindOf="original" notes="printed p.221 l.23; root: kasaw">pakasaw</FORM>
+    <S id="F-L06835-01" original_root="kasaw" root_id="unmarked-L06834-01" standard_root="kasaw">
+        <FORM kindOf="original" notes="printed p.221 l.23">pakasaw</FORM>
         <FORM kindOf="standard">pakasaw</FORM>
         <PHON kindOf="standard">pakasaw</PHON>
         <TRANSL xml:lang="zho">禁食， 守齊</TRANSL>
     </S>
-    <S id="F-L06862-01">
-        <FORM kindOf="original" notes="printed p.222 l.15; root: kata">masikata</FORM>
+    <S id="F-L06862-01" original_root="kata" root_id="unmarked-L06860-r01" standard_root="kata">
+        <FORM kindOf="original" notes="printed p.222 l.15">masikata</FORM>
         <FORM kindOf="standard">masikata</FORM>
         <PHON kindOf="standard">masikata</PHON>
         <TRANSL xml:lang="zho">便秘</TRANSL>
     </S>
-    <S id="F-L06866-01">
-        <FORM kindOf="original" notes="printed p.222 l.19; root: katagad">makatagad</FORM>
+    <S id="F-L06866-01" original_root="katagad" root_id="F-L06866-r01" standard_root="katangad">
+        <FORM kindOf="original" notes="printed p.222 l.19">makatagad</FORM>
         <FORM kindOf="standard">makatangad</FORM>
         <PHON kindOf="standard">makataŋa[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">黎明</TRANSL>
+    </S>
+    <S id="F-L06866-r01" original_root="katagad" root_id="F-L06866-r01" standard_root="katangad">
+        <FORM kindOf="original">katagad</FORM>
+        <FORM kindOf="standard">katangad</FORM>
+        <PHON kindOf="standard">kataŋa[ɬ|ɮ]</PHON>
     </S>
     <S id="F-L06880-01">
         <FORM kindOf="original" notes="printed p.222 l.35">katapa</FORM>
@@ -2096,11 +2283,16 @@
         <PHON kindOf="standard">katawaj</PHON>
         <TRANSL xml:lang="zho">木薯</TRANSL>
     </S>
-    <S id="F-L06925-01">
-        <FORM kindOf="original" notes="printed p.224 l.13; root: kawah">makawah</FORM>
+    <S id="F-L06925-01" original_root="kawah" root_id="F-L06925-r01" standard_root="kawah">
+        <FORM kindOf="original" notes="printed p.224 l.13">makawah</FORM>
         <FORM kindOf="standard">makawah</FORM>
         <PHON kindOf="standard">makawaħ</PHON>
         <TRANSL xml:lang="zho">裝出內行的樣子，自吹自擂</TRANSL>
+    </S>
+    <S id="F-L06925-r01" original_root="kawah" root_id="F-L06925-r01" standard_root="kawah">
+        <FORM kindOf="original">kawah</FORM>
+        <FORM kindOf="standard">kawah</FORM>
+        <PHON kindOf="standard">kawaħ</PHON>
     </S>
     <S id="F-L06970-01">
         <FORM kindOf="original" notes="printed p.225 l.31">kawmi'</FORM>
@@ -2109,26 +2301,36 @@
         <TRANSL xml:lang="zho">鬆軟的</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">柔軟易析的樣子</TRANSL>
     </S>
-    <S id="F-L07018-01">
-        <FORM kindOf="original" notes="printed p.227 l.25; root: kdan">pipoikdan</FORM>
+    <S id="F-L07018-01" original_root="kdan" root_id="F-L07018-r01" standard_root="kdan">
+        <FORM kindOf="original" notes="printed p.227 l.25">pipoikdan</FORM>
         <FORM kindOf="standard">pipoikdan</FORM>
         <PHON kindOf="standard">pip[o|u]ik[ɬ|ɮ]an</PHON>
         <TRANSL xml:lang="zho">新年</TRANSL>
     </S>
-    <S id="F-L07030-01">
-        <FORM kindOf="original" notes="printed p.227 l.38; root: kdet">masokdet</FORM>
+    <S id="F-L07018-r01" original_root="kdan" root_id="F-L07018-r01" standard_root="kdan">
+        <FORM kindOf="original">kdan</FORM>
+        <FORM kindOf="standard">kdan</FORM>
+        <PHON kindOf="standard">k[ɬ|ɮ]an</PHON>
+    </S>
+    <S id="F-L07030-01" original_root="kdet" root_id="unmarked-L07027-01" standard_root="kdet">
+        <FORM kindOf="original" notes="printed p.227 l.38">masokdet</FORM>
         <FORM kindOf="standard">masokdet</FORM>
         <PHON kindOf="standard">mas[o|u]k[ɬ|ɮ]ət</PHON>
         <TRANSL xml:lang="zho">縮進去</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">(蝸牛類)收進觸角</TRANSL>
     </S>
-    <S id="F-L07034-03">
-        <FORM kindOf="original" notes="printed p.227 l.42; root: kdoh">fahal</FORM>
+    <S id="F-L07034-03" original_root="kdoh" root_id="F-L07034-r01" standard_root="kdoh">
+        <FORM kindOf="original" notes="printed p.227 l.42">fahal</FORM>
         <FORM kindOf="standard">fahal</FORM>
         <PHON kindOf="standard">faħaɾ</PHON>
         <TRANSL xml:lang="zho">未預見到的意外</TRANSL>
     </S>
-    <S id="F-L07050-01">
+    <S id="F-L07034-r01" original_root="kdoh" root_id="F-L07034-r01" standard_root="kdoh">
+        <FORM kindOf="original">kdoh</FORM>
+        <FORM kindOf="standard">kdoh</FORM>
+        <PHON kindOf="standard">k[ɬ|ɮ][o|u]ħ</PHON>
+    </S>
+    <S id="F-L07050-01" original_root="kelkel" root_id="F-L07050-01" standard_root="kelkel">
         <FORM kindOf="original" notes="printed p.228 l.24">kelkel</FORM>
         <FORM kindOf="standard">kelkel</FORM>
         <PHON kindOf="standard">kəɾkəɾ</PHON>
@@ -2233,29 +2435,33 @@
         <TRANSL xml:lang="zho">確信的，可靠的</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">忠誠的，忠實的</TRANSL>
     </S>
-    <S id="F-L07602-02">
-        <FORM kindOf="original" notes="printed p.245 l.22; root: koko'; sense 2">misakoko'</FORM>
+    <S id="F-L07602-02" original_root="koko'" root_id="F-L07602-r01" standard_root="koko'">
+        <FORM kindOf="original" notes="printed p.245 l.22">misakoko'</FORM>
         <FORM kindOf="standard">misakoko'</FORM>
         <PHON kindOf="standard">misak[o|u]k[o|u]ʡ</PHON>
         <TRANSL xml:lang="zho">雞嗚</TRANSL>
     </S>
-    <S id="F-L07646-01">
-        <FORM kindOf="original" notes="printed p.246 l.37; root: koliflif">pakoliflif</FORM>
+    <S id="F-L07602-r01" original_root="koko'" root_id="F-L07602-r01" standard_root="koko'">
+        <FORM kindOf="original">koko'</FORM>
+        <FORM kindOf="standard">koko'</FORM>
+        <PHON kindOf="standard">k[o|u]k[o|u]ʡ</PHON>
+    </S>
+    <S id="F-L07646-01" original_root="koliflif" root_id="F-L07646-r01" standard_root="koliflif">
+        <FORM kindOf="original" notes="printed p.246 l.37">pakoliflif</FORM>
         <FORM kindOf="standard">pakoliflif</FORM>
         <PHON kindOf="standard">pak[o|u]ɾifɾif</PHON>
         <TRANSL xml:lang="zho">眨眼示意</TRANSL>
     </S>
-    <S id="F-L07650-01">
-        <FORM kindOf="original" notes="printed p.246 l.41; root: koliniw">mikoliniw</FORM>
+    <S id="F-L07646-r01" original_root="koliflif" root_id="F-L07646-r01" standard_root="koliflif">
+        <FORM kindOf="original">koliflif</FORM>
+        <FORM kindOf="standard">koliflif</FORM>
+        <PHON kindOf="standard">k[o|u]ɾifɾif</PHON>
+    </S>
+    <S id="F-L07650-01" original_root="koliniw" root_id="unmarked-L15915-02" standard_root="koliniw">
+        <FORM kindOf="original" notes="printed p.246 l.41">mikoliniw</FORM>
         <FORM kindOf="standard">mikoliniw</FORM>
         <PHON kindOf="standard">mik[o|u]ɾiniw</PHON>
         <TRANSL xml:lang="zho">偷</TRANSL>
-    </S>
-    <S id="F-L07696-01">
-        <FORM kindOf="original" notes="printed p.248 l.25; root: komo">kakomoan</FORM>
-        <FORM kindOf="standard">kakomoan</FORM>
-        <PHON kindOf="standard">kak[o|u]m[o|u]an</PHON>
-        <TRANSL xml:lang="zho">牛軛</TRANSL>
     </S>
     <S id="F-L07709-01">
         <FORM kindOf="original" notes="printed p.248 l.41">komod</FORM>
@@ -2269,8 +2475,8 @@
         <PHON kindOf="standard">k[o|u]m[o|u]ʡ[o|u][ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">刺</TRANSL>
     </S>
-    <S id="F-L07717-01">
-        <FORM kindOf="original" notes="printed p.249 l.14; root: komot">kalakomotay</FORM>
+    <S id="F-L07717-01" original_root="komot" root_id="unmarked-L10445-r01" standard_root="komot">
+        <FORM kindOf="original" notes="printed p.249 l.14">kalakomotay</FORM>
         <FORM kindOf="standard">kalakomotay</FORM>
         <PHON kindOf="standard">kaɾak[o|u]m[o|u]taj</PHON>
         <TRANSL xml:lang="zho">扮小丑</TRANSL>
@@ -2300,11 +2506,16 @@
         <PHON kindOf="standard">k[o|u]rm[o|u]ʦ</PHON>
         <TRANSL xml:lang="zho">攀援植物的果實</TRANSL>
     </S>
-    <S id="F-L07832-01">
-        <FORM kindOf="original" notes="printed p.252 l.36; root: kota">makota</FORM>
+    <S id="F-L07832-01" original_root="kota" root_id="F-L07832-r01" standard_root="kota">
+        <FORM kindOf="original" notes="printed p.252 l.36">makota</FORM>
         <FORM kindOf="standard">makota</FORM>
         <PHON kindOf="standard">mak[o|u]ta</PHON>
         <TRANSL xml:lang="zho">濁水，混水</TRANSL>
+    </S>
+    <S id="F-L07832-r01" original_root="kota" root_id="F-L07832-r01" standard_root="kota">
+        <FORM kindOf="original">kota</FORM>
+        <FORM kindOf="standard">kota</FORM>
+        <PHON kindOf="standard">k[o|u]ta</PHON>
     </S>
     <S id="F-L07851-01">
         <FORM kindOf="original" notes="printed p.253 l.20">kotkot</FORM>
@@ -2312,8 +2523,8 @@
         <PHON kindOf="standard">k[o|u]tk[o|u]t</PHON>
         <TRANSL xml:lang="zho">狐立牙齒</TRANSL>
     </S>
-    <S id="F-L07853-01">
-        <FORM kindOf="original" notes="printed p.253 l.22; root: koto">mikoto</FORM>
+    <S id="F-L07853-01" original_root="koto" root_id="unmarked-L07853-r01" standard_root="koto">
+        <FORM kindOf="original" notes="printed p.253 l.22">mikoto</FORM>
         <FORM kindOf="standard">mikoto</FORM>
         <PHON kindOf="standard">mik[o|u]t[o|u]</PHON>
         <TRANSL xml:lang="zho">跟蹤</TRANSL>
@@ -2327,34 +2538,44 @@
         <TRANSL xml:lang="zho" ver="alt">龍眼(果)，桂圓</TRANSL>
     </S>
     <S id="F-L07904-02">
-        <FORM kindOf="original" notes="printed p.254 l.41; sense 2">kpa</FORM>
+        <FORM kindOf="original" notes="printed p.254 l.41">kpa</FORM>
         <FORM kindOf="standard">kpa</FORM>
         <PHON kindOf="standard">kpa</PHON>
         <TRANSL xml:lang="zho">槍的聲</TRANSL>
     </S>
-    <S id="F-L07922-01">
-        <FORM kindOf="original" notes="printed p.255 l.25; root: krec">sapikrec</FORM>
+    <S id="F-L07922-01" original_root="krec" root_id="F-L07922-r01" standard_root="krec">
+        <FORM kindOf="original" notes="printed p.255 l.25">sapikrec</FORM>
         <FORM kindOf="standard">sapikrec</FORM>
         <PHON kindOf="standard">sapikrəʦ</PHON>
         <TRANSL xml:lang="zho">法律，法令</TRANSL>
     </S>
-    <S id="F-L07923-01">
-        <FORM kindOf="original" notes="printed p.255 l.26; root: krec">mikrec</FORM>
+    <S id="F-L07922-r01" original_root="krec" root_id="F-L07922-r01" standard_root="krec">
+        <FORM kindOf="original">krec</FORM>
+        <FORM kindOf="standard">krec</FORM>
+        <PHON kindOf="standard">krəʦ</PHON>
+    </S>
+    <S id="F-L07923-01" original_root="krec" root_id="F-L07922-r01" standard_root="krec">
+        <FORM kindOf="original" notes="printed p.255 l.26">mikrec</FORM>
         <FORM kindOf="standard">mikrec</FORM>
         <PHON kindOf="standard">mikrəʦ</PHON>
         <TRANSL xml:lang="zho">開鬧鐘</TRANSL>
     </S>
-    <S id="F-L07966-02">
-        <FORM kindOf="original" notes="printed p.256 l.36; root: ksem">maksem</FORM>
+    <S id="F-L07966-02" original_root="ksem" root_id="unmarked-L07965-01" standard_root="ksem">
+        <FORM kindOf="original" notes="printed p.256 l.36">maksem</FORM>
         <FORM kindOf="standard">maksem</FORM>
         <PHON kindOf="standard">maksəm</PHON>
         <TRANSL xml:lang="zho">擔心，平安</TRANSL>
     </S>
-    <S id="F-L07974-01">
-        <FORM kindOf="original" notes="printed p.257 l.08; root: ktef">miktef</FORM>
+    <S id="F-L07974-01" original_root="ktef" root_id="F-L07974-r01" standard_root="ktef">
+        <FORM kindOf="original" notes="printed p.257 l.08">miktef</FORM>
         <FORM kindOf="standard">miktef</FORM>
         <PHON kindOf="standard">miktəf</PHON>
         <TRANSL xml:lang="zho">收害黍</TRANSL>
+    </S>
+    <S id="F-L07974-r01" original_root="ktef" root_id="F-L07974-r01" standard_root="ktef">
+        <FORM kindOf="original">ktef</FORM>
+        <FORM kindOf="standard">ktef</FORM>
+        <PHON kindOf="standard">ktəf</PHON>
     </S>
     <S id="F-L07978-01">
         <FORM kindOf="original" notes="printed p.257 l.12–p.257 l.13">ktep</FORM>
@@ -2413,11 +2634,16 @@
         <PHON kindOf="standard">ɾari[ɬ|ɮ]af</PHON>
         <TRANSL xml:lang="zho">箭袋</TRANSL>
     </S>
-    <S id="F-L08498-01">
-        <FORM kindOf="original" notes="printed p.275 l.23; root: larohroh">milarohroh</FORM>
+    <S id="F-L08498-01" original_root="larohroh" root_id="F-L08498-r01" standard_root="larohroh">
+        <FORM kindOf="original" notes="printed p.275 l.23">milarohroh</FORM>
         <FORM kindOf="standard">milarohroh</FORM>
         <PHON kindOf="standard">miɾar[o|u]ħr[o|u]ħ</PHON>
         <TRANSL xml:lang="zho">打雷</TRANSL>
+    </S>
+    <S id="F-L08498-r01" original_root="larohroh" root_id="F-L08498-r01" standard_root="larohroh">
+        <FORM kindOf="original">larohroh</FORM>
+        <FORM kindOf="standard">larohroh</FORM>
+        <PHON kindOf="standard">ɾar[o|u]ħr[o|u]ħ</PHON>
     </S>
     <S id="F-L08528-02">
         <FORM kindOf="original" notes="printed p.276 l.18">lata'</FORM>
@@ -2432,14 +2658,19 @@
         <TRANSL xml:lang="zho">艷山薑</TRANSL>
         <TRANSL xml:lang="lat" notes="scientific name">Alpinia speciosa</TRANSL>
     </S>
-    <S id="F-L08598-01">
-        <FORM kindOf="original" notes="printed p.278 l.34; root: lawit">milawit</FORM>
+    <S id="F-L08598-01" original_root="lawit" root_id="F-L08598-r01" standard_root="lawit">
+        <FORM kindOf="original" notes="printed p.278 l.34">milawit</FORM>
         <FORM kindOf="standard">milawit</FORM>
         <PHON kindOf="standard">miɾawit</PHON>
         <TRANSL xml:lang="zho">過山</TRANSL>
     </S>
-    <S id="F-L08599-01">
-        <FORM kindOf="original" notes="printed p.278 l.35; root: lawit">salawit</FORM>
+    <S id="F-L08598-r01" original_root="lawit" root_id="F-L08598-r01" standard_root="lawit">
+        <FORM kindOf="original">lawit</FORM>
+        <FORM kindOf="standard">lawit</FORM>
+        <PHON kindOf="standard">ɾawit</PHON>
+    </S>
+    <S id="F-L08599-01" original_root="lawit" root_id="F-L08598-r01" standard_root="lawit">
+        <FORM kindOf="original" notes="printed p.278 l.35">salawit</FORM>
         <FORM kindOf="standard">salawit</FORM>
         <PHON kindOf="standard">saɾawit</PHON>
         <TRANSL xml:lang="zho">下行的小道</TRANSL>
@@ -2450,8 +2681,8 @@
         <PHON kindOf="standard">ɾajiʡ</PHON>
         <TRANSL xml:lang="zho">謝謝</TRANSL>
     </S>
-    <S id="F-L08668-01">
-        <FORM kindOf="original" notes="printed p.281 l.15; root: lemlem">milemlem</FORM>
+    <S id="F-L08668-01" original_root="lemlem" root_id="unmarked-L08667-r01" standard_root="lemlem">
+        <FORM kindOf="original" notes="printed p.281 l.15">milemlem</FORM>
         <FORM kindOf="standard">milemlem</FORM>
         <PHON kindOf="standard">miɾəmɾəm</PHON>
         <TRANSL xml:lang="zho">有耐性的</TRANSL>
@@ -2459,12 +2690,17 @@
         <TRANSL xml:lang="zho" ver="alt">制服</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">抑制</TRANSL>
     </S>
-    <S id="F-L08684-01">
-        <FORM kindOf="original" notes="printed p.281 l.34; root: lfi’">malfi'</FORM>
+    <S id="F-L08684-01" original_root="lfi'" root_id="F-L08684-r01" standard_root="lfi'">
+        <FORM kindOf="original" notes="printed p.281 l.34">malfi'</FORM>
         <FORM kindOf="standard">malfi'</FORM>
         <PHON kindOf="standard">maɾfiʡ</PHON>
         <TRANSL xml:lang="zho">向某人微笑</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">閃耀</TRANSL>
+    </S>
+    <S id="F-L08684-r01" original_root="lfi'" root_id="F-L08684-r01" standard_root="lfi'">
+        <FORM kindOf="original">lfi'</FORM>
+        <FORM kindOf="standard">lfi'</FORM>
+        <PHON kindOf="standard">ɾfiʡ</PHON>
     </S>
     <S id="F-L08696-01">
         <FORM kindOf="original" notes="printed p.282 l.15">lfok</FORM>
@@ -2511,13 +2747,13 @@
         <TRANSL xml:lang="zho">洗髮</TRANSL>
     </S>
     <S id="F-L08967-01">
-        <FORM kindOf="original" notes="printed p.290 l.37–p.290 l.38">li'li'</FORM>
+        <FORM kindOf="original" notes="printed p.290 l.37–p.290 l.38; = mafotos (糖尿病的一種病症)">li'li'</FORM>
         <FORM kindOf="standard">li'li'</FORM>
         <PHON kindOf="standard">ɾiʡɾiʡ</PHON>
-        <TRANSL xml:lang="zho">瘭疽 = mafotos (糖尿病的一種病症)</TRANSL>
+        <TRANSL xml:lang="zho">瘭疽</TRANSL>
     </S>
-    <S id="F-L08984-01">
-        <FORM kindOf="original" notes="printed p.291 l.21; root: liloc">mililoc</FORM>
+    <S id="F-L08984-01" original_root="liloc" root_id="unmarked-L04541-02" standard_root="liloc">
+        <FORM kindOf="original" notes="printed p.291 l.21">mililoc</FORM>
         <FORM kindOf="standard">mililoc</FORM>
         <PHON kindOf="standard">miɾiɾ[o|u]ʦ</PHON>
         <TRANSL xml:lang="zho">洗澡</TRANSL>
@@ -2529,14 +2765,19 @@
         <PHON kindOf="standard">ɾinsəs</PHON>
         <TRANSL xml:lang="zho">使驚愕</TRANSL>
     </S>
-    <S id="F-L09079-01">
-        <FORM kindOf="original" notes="printed p.294 l.14; root: lipa">malalipalipa</FORM>
+    <S id="F-L09079-01" original_root="lipa" root_id="F-L09079-r01" standard_root="lipa">
+        <FORM kindOf="original" notes="printed p.294 l.14">malalipalipa</FORM>
         <FORM kindOf="standard">malalipalipa</FORM>
         <PHON kindOf="standard">maɾaɾipaɾipa</PHON>
         <TRANSL xml:lang="zho">協助</TRANSL>
     </S>
-    <S id="F-L09081-01">
-        <FORM kindOf="original" notes="printed p.294 l.16–p.294 l.17; root: li’pah">mali'pah</FORM>
+    <S id="F-L09079-r01" original_root="lipa" root_id="F-L09079-r01" standard_root="lipa">
+        <FORM kindOf="original">lipa</FORM>
+        <FORM kindOf="standard">lipa</FORM>
+        <PHON kindOf="standard">ɾipa</PHON>
+    </S>
+    <S id="F-L09081-01" original_root="li'pah" root_id="unmarked-L09081-r01" standard_root="li'pah">
+        <FORM kindOf="original" notes="printed p.294 l.16–p.294 l.17">mali'pah</FORM>
         <FORM kindOf="standard">mali'pah</FORM>
         <PHON kindOf="standard">maɾiʡpaħ</PHON>
         <TRANSL xml:lang="zho">酒鬼</TRANSL>
@@ -2584,19 +2825,24 @@
         <PHON kindOf="standard">ɾij[o|u]k</PHON>
         <TRANSL xml:lang="zho">蘆席的邊</TRANSL>
     </S>
-    <S id="F-L09245-01">
-        <FORM kindOf="original" notes="printed p.299 l.19; root: liyot">saliyot maliyotay</FORM>
+    <S id="F-L09245-01" original_root="liyot" root_id="unmarked-L09246-r01" standard_root="liyot">
+        <FORM kindOf="original" notes="printed p.299 l.19">saliyot maliyotay</FORM>
         <FORM kindOf="standard">saliyot maliyotay</FORM>
         <PHON kindOf="standard">saɾij[o|u]t maɾij[o|u]taj</PHON>
         <TRANSL xml:lang="zho">口吃的</TRANSL>
     </S>
-    <S id="F-L09283-01">
-        <FORM kindOf="original" notes="printed p.300 l.30; root: lnem">milnem</FORM>
+    <S id="F-L09283-01" original_root="lnem" root_id="F-L09283-r01" standard_root="lnem">
+        <FORM kindOf="original" notes="printed p.300 l.30">milnem</FORM>
         <FORM kindOf="standard">milnem</FORM>
         <PHON kindOf="standard">miɾnəm</PHON>
         <TRANSL xml:lang="zho">沉沒</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">跳下</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">潛水</TRANSL>
+    </S>
+    <S id="F-L09283-r01" original_root="lnem" root_id="F-L09283-r01" standard_root="lnem">
+        <FORM kindOf="original">lnem</FORM>
+        <FORM kindOf="standard">lnem</FORM>
+        <PHON kindOf="standard">ɾnəm</PHON>
     </S>
     <S id="F-L09305-01">
         <FORM kindOf="original" notes="printed p.301 l.25">lodi'</FORM>
@@ -2611,23 +2857,33 @@
         <PHON kindOf="standard">ɾ[o|u]kiʦ</PHON>
         <TRANSL xml:lang="zho">陰莖</TRANSL>
     </S>
-    <S id="F-L09455-01">
-        <FORM kindOf="original" notes="printed p.306 l.15; root: loma’">salaloma'</FORM>
+    <S id="F-L09455-01" original_root="loma'" root_id="unmarked-L09443-01" standard_root="loma'">
+        <FORM kindOf="original" notes="printed p.306 l.15">salaloma'</FORM>
         <FORM kindOf="standard">salaloma'</FORM>
         <PHON kindOf="standard">saɾaɾ[o|u]maʡ</PHON>
         <TRANSL xml:lang="zho">適宜於結婚</TRANSL>
     </S>
-    <S id="F-L09461-01">
-        <FORM kindOf="original" notes="printed p.306 l.21; root: lomanan">malomaan</FORM>
+    <S id="F-L09461-01" original_root="lomanan" root_id="F-L09461-r01" standard_root="lomanan">
+        <FORM kindOf="original" notes="printed p.306 l.21">malomaan</FORM>
         <FORM kindOf="standard">malomaan</FORM>
         <PHON kindOf="standard">maɾ[o|u]maan</PHON>
         <TRANSL xml:lang="zho">沒有關係</TRANSL>
     </S>
-    <S id="F-L09470-01">
-        <FORM kindOf="original" notes="printed p.306 l.31; root: lomi’">malomi'</FORM>
+    <S id="F-L09461-r01" original_root="lomanan" root_id="F-L09461-r01" standard_root="lomanan">
+        <FORM kindOf="original">lomanan</FORM>
+        <FORM kindOf="standard">lomanan</FORM>
+        <PHON kindOf="standard">ɾ[o|u]manan</PHON>
+    </S>
+    <S id="F-L09470-01" original_root="lomi'" root_id="F-L09470-r01" standard_root="lomi'">
+        <FORM kindOf="original" notes="printed p.306 l.31">malomi'</FORM>
         <FORM kindOf="standard">malomi'</FORM>
         <PHON kindOf="standard">maɾ[o|u]miʡ</PHON>
         <TRANSL xml:lang="zho">日照，日射病</TRANSL>
+    </S>
+    <S id="F-L09470-r01" original_root="lomi'" root_id="F-L09470-r01" standard_root="lomi'">
+        <FORM kindOf="original">lomi'</FORM>
+        <FORM kindOf="standard">lomi'</FORM>
+        <PHON kindOf="standard">ɾ[o|u]miʡ</PHON>
     </S>
     <S id="F-L09478-01">
         <FORM kindOf="original" notes="printed p.306 l.40">lomla</FORM>
@@ -2636,13 +2892,18 @@
         <TRANSL xml:lang="zho">重要的</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">珍惜</TRANSL>
     </S>
-    <S id="F-L09480-01">
-        <FORM kindOf="original" notes="printed p.307 l.08; root: lomlom">milomlom</FORM>
+    <S id="F-L09480-01" original_root="lomlom" root_id="F-L09480-r01" standard_root="lomlom">
+        <FORM kindOf="original" notes="printed p.307 l.08">milomlom</FORM>
         <FORM kindOf="standard">milomlom</FORM>
         <PHON kindOf="standard">miɾ[o|u]mɾ[o|u]m</PHON>
         <TRANSL xml:lang="zho">隼合在廣場</TRANSL>
     </S>
-    <S id="F-L09496-01">
+    <S id="F-L09480-r01" original_root="lomlom" root_id="F-L09480-r01" standard_root="lomlom">
+        <FORM kindOf="original">lomlom</FORM>
+        <FORM kindOf="standard">lomlom</FORM>
+        <PHON kindOf="standard">ɾ[o|u]mɾ[o|u]m</PHON>
+    </S>
+    <S id="F-L09496-01" original_root="lonalon" root_id="F-L09496-01" standard_root="lonalon">
         <FORM kindOf="original" notes="printed p.307 l.33">lonalon</FORM>
         <FORM kindOf="standard">lonalon</FORM>
         <PHON kindOf="standard">ɾ[o|u]naɾ[o|u]n</PHON>
@@ -2654,7 +2915,7 @@
         <PHON kindOf="standard">ɾ[o|u]nip</PHON>
         <TRANSL xml:lang="zho">改變</TRANSL>
     </S>
-    <S id="F-L09525-01">
+    <S id="F-L09525-01" original_root="looh" root_id="F-L09525-01" standard_root="looh">
         <FORM kindOf="original" notes="printed p.308 l.29">looh</FORM>
         <FORM kindOf="standard">looh</FORM>
         <PHON kindOf="standard">ɾ[o|u][o|u]ħ</PHON>
@@ -2673,8 +2934,8 @@
         <PHON kindOf="standard">maʡai[ɬ|ɮ][o|u]</PHON>
         <TRANSL xml:lang="zho">始祖的女人(光復鄉的傳說)</TRANSL>
     </S>
-    <S id="F-L09676-01">
-        <FORM kindOf="original" notes="printed p.314 l.31–p.314 l.32; root: maan">lamaan</FORM>
+    <S id="F-L09676-01" original_root="maan" root_id="unmarked-L09669-01" standard_root="maan">
+        <FORM kindOf="original" notes="printed p.314 l.31–p.314 l.32">lamaan</FORM>
         <FORM kindOf="standard">lamaan</FORM>
         <PHON kindOf="standard">ɾamaan</PHON>
         <TRANSL xml:lang="zho">有時候</TRANSL>
@@ -2822,8 +3083,8 @@
         <PHON kindOf="standard">misaf[o|u]k[o|u]j</PHON>
         <TRANSL xml:lang="zho">交叉手</TRANSL>
     </S>
-    <S id="F-L10425-01">
-        <FORM kindOf="original" notes="printed p.338 l.10–p.338 l.11">misakamakama</FORM>
+    <S id="F-L10425-01" original_root="kama" root_id="unmarked-L06473-r01" standard_root="kama">
+        <FORM kindOf="original" notes="printed p.338 l.10–p.338 l.11; printed p.210 l.11–p.210 l.13">misakamakama</FORM>
         <FORM kindOf="standard">misakamakama</FORM>
         <PHON kindOf="standard">misakamakama</PHON>
         <TRANSL xml:lang="zho">漂泊</TRANSL>
@@ -2842,11 +3103,17 @@
         <TRANSL xml:lang="zho">雞鳴</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">養雞寮</TRANSL>
     </S>
-    <S id="F-L10487-01">
-        <FORM kindOf="original" notes="printed p.340 l.11">misapic</FORM>
+    <S id="F-L10487-01" original_root="sapic" root_id="F-L10487-r01" standard_root="sapic">
+        <FORM kindOf="original" notes="printed p.340 l.11; printed p.481 l.29">misapic</FORM>
         <FORM kindOf="standard">misapic</FORM>
         <PHON kindOf="standard">misapiʦ</PHON>
         <TRANSL xml:lang="zho">說謊，說假話</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">說謊</TRANSL>
+    </S>
+    <S id="F-L10487-r01" original_root="sapic" root_id="F-L10487-r01" standard_root="sapic">
+        <FORM kindOf="original">sapic</FORM>
+        <FORM kindOf="standard">sapic</FORM>
+        <PHON kindOf="standard">sapiʦ</PHON>
     </S>
     <S id="F-L10492-01">
         <FORM kindOf="original" notes="printed p.340 l.16">misaptii'</FORM>
@@ -2856,23 +3123,33 @@
         <TRANSL xml:lang="zho" ver="alt">收穫的季節</TRANSL>
     </S>
     <S id="F-L10503-01">
-        <FORM kindOf="original" notes="printed p.340 l.27">misasosolot to hanhan</FORM>
+        <FORM kindOf="original" notes="printed p.340 l.27; printed p.509 l.22; listed under solot">misasosolot to hanhan</FORM>
         <FORM kindOf="standard">misasosolot to hanhan</FORM>
         <PHON kindOf="standard">misas[o|u]s[o|u]ɾ[o|u]t t[o|u] ħanħan</PHON>
         <TRANSL xml:lang="zho">死亡</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">奄奄一息</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">死，死亡</TRANSL>
     </S>
-    <S id="F-L10510-01">
-        <FORM kindOf="original" notes="printed p.340 l.34">misata'irag</FORM>
+    <S id="F-L10510-01" original_root="ta'irag" root_id="F-L10510-r01" standard_root="ta'irang">
+        <FORM kindOf="original" notes="printed p.340 l.34; printed p.527 l.24">misata'irag</FORM>
         <FORM kindOf="standard">misata'irang</FORM>
         <PHON kindOf="standard">misataʡiraŋ</PHON>
         <TRANSL xml:lang="zho">後悔，懊悔</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">恨自己的罪</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">懊悔，後悔</TRANSL>
     </S>
-    <S id="F-L10513-01">
-        <FORM kindOf="original" notes="printed p.340 l.37">misatamlac</FORM>
+    <S id="F-L10510-r01" original_root="ta'irag" root_id="F-L10510-r01" standard_root="ta'irang">
+        <FORM kindOf="original">ta'irag</FORM>
+        <FORM kindOf="standard">ta'irang</FORM>
+        <PHON kindOf="standard">taʡiraŋ</PHON>
+    </S>
+    <S id="F-L10513-01" original_root="tamlac" root_id="unmarked-L16147-01" standard_root="tamlac">
+        <FORM kindOf="original" notes="printed p.340 l.37; printed p.536 l.22">misatamlac</FORM>
         <FORM kindOf="standard">misatamlac</FORM>
         <PHON kindOf="standard">misatamɾaʦ</PHON>
         <TRANSL xml:lang="zho">洗身的儀式</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">淨禮</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">洗身(手)禮</TRANSL>
     </S>
     <S id="F-L10545-01">
         <FORM kindOf="original" notes="printed p.341 l.34">mkar</FORM>
@@ -2886,8 +3163,8 @@
         <PHON kindOf="standard">mna[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">很久不在後重新出現</TRANSL>
     </S>
-    <S id="F-L10584-01">
-        <FORM kindOf="original" notes="printed p.343 l.08; root: mocirid">pamociriday a faloco'</FORM>
+    <S id="F-L10584-01" original_root="mocirid" root_id="unmarked-L10583-01" standard_root="mocirid">
+        <FORM kindOf="original" notes="printed p.343 l.08">pamociriday a faloco'</FORM>
         <FORM kindOf="standard">pamociriday a faloco'</FORM>
         <PHON kindOf="standard">pam[o|u]ʦiri[ɬ|ɮ]aj a faɾ[o|u]ʦ[o|u]ʡ</PHON>
         <TRANSL xml:lang="zho">無誠意，勉強</TRANSL>
@@ -2910,11 +3187,16 @@
         <PHON kindOf="standard">m[o|u]ɾnəm</PHON>
         <TRANSL xml:lang="zho">深陷</TRANSL>
     </S>
-    <S id="F-L10713-01">
-        <FORM kindOf="original" notes="printed p.347 l.08; root: monok">pakamonok</FORM>
+    <S id="F-L10713-01" original_root="monok" root_id="F-L10713-r01" standard_root="monok">
+        <FORM kindOf="original" notes="printed p.347 l.08">pakamonok</FORM>
         <FORM kindOf="standard">pakamonok</FORM>
         <PHON kindOf="standard">pakam[o|u]n[o|u]k</PHON>
         <TRANSL xml:lang="zho">任意，隨意</TRANSL>
+    </S>
+    <S id="F-L10713-r01" original_root="monok" root_id="F-L10713-r01" standard_root="monok">
+        <FORM kindOf="original">monok</FORM>
+        <FORM kindOf="standard">monok</FORM>
+        <PHON kindOf="standard">m[o|u]n[o|u]k</PHON>
     </S>
     <S id="F-L10720-01">
         <FORM kindOf="original" notes="printed p.347 l.16">mooro</FORM>
@@ -2960,11 +3242,16 @@
         <TRANSL xml:lang="zho">綠豆</TRANSL>
         <TRANSL xml:lang="lat" notes="scientific name">Phaseohis radiatus</TRANSL>
     </S>
-    <S id="F-L10902-01">
-        <FORM kindOf="original" notes="printed p.354 l.06; root: nanokas">pananokas</FORM>
+    <S id="F-L10902-01" original_root="nanokas" root_id="F-L10902-r01" standard_root="nanokas">
+        <FORM kindOf="original" notes="printed p.354 l.06">pananokas</FORM>
         <FORM kindOf="standard">pananokas</FORM>
         <PHON kindOf="standard">panan[o|u]kas</PHON>
         <TRANSL xml:lang="zho">重修舊好</TRANSL>
+    </S>
+    <S id="F-L10902-r01" original_root="nanokas" root_id="F-L10902-r01" standard_root="nanokas">
+        <FORM kindOf="original">nanokas</FORM>
+        <FORM kindOf="standard">nanokas</FORM>
+        <PHON kindOf="standard">nan[o|u]kas</PHON>
     </S>
     <S id="F-L10930-01">
         <FORM kindOf="original" notes="printed p.355 l.07">na'ra</FORM>
@@ -2972,12 +3259,17 @@
         <PHON kindOf="standard">naʡra</PHON>
         <TRANSL xml:lang="zho">他們的，為他們</TRANSL>
     </S>
-    <S id="F-L10932-01">
-        <FORM kindOf="original" notes="printed p.355 l.10; root: nararaya">minararay</FORM>
+    <S id="F-L10932-01" original_root="nararaya" root_id="F-L10932-r01" standard_root="nararaya">
+        <FORM kindOf="original" notes="printed p.355 l.10">minararay</FORM>
         <FORM kindOf="standard">minararay</FORM>
         <PHON kindOf="standard">minararaj</PHON>
         <TRANSL xml:lang="zho">使延續</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">延長時限</TRANSL>
+    </S>
+    <S id="F-L10932-r01" original_root="nararaya" root_id="F-L10932-r01" standard_root="nararaya">
+        <FORM kindOf="original">nararaya</FORM>
+        <FORM kindOf="standard">nararaya</FORM>
+        <PHON kindOf="standard">nararaja</PHON>
     </S>
     <S id="F-L10954-01">
         <FORM kindOf="original" notes="printed p.355 l.35">nawi</FORM>
@@ -3004,17 +3296,27 @@
         <PHON kindOf="standard">niħniħ</PHON>
         <TRANSL xml:lang="zho">小的，矮小的</TRANSL>
     </S>
-    <S id="F-L11040-01">
-        <FORM kindOf="original" notes="printed p.359 l.09–p.359 l.12; root: nior">masanior</FORM>
+    <S id="F-L11040-01" original_root="nior" root_id="F-L11040-r01" standard_root="nior">
+        <FORM kindOf="original" notes="printed p.359 l.09–p.359 l.12">masanior</FORM>
         <FORM kindOf="standard">masanior</FORM>
         <PHON kindOf="standard">masani[o|u]r</PHON>
         <TRANSL xml:lang="zho">旋風的沙子，滾滾沙子</TRANSL>
     </S>
-    <S id="F-L11089-01">
-        <FORM kindOf="original" notes="printed p.360 l.36; root: nocos">minocos</FORM>
+    <S id="F-L11040-r01" original_root="nior" root_id="F-L11040-r01" standard_root="nior">
+        <FORM kindOf="original">nior</FORM>
+        <FORM kindOf="standard">nior</FORM>
+        <PHON kindOf="standard">ni[o|u]r</PHON>
+    </S>
+    <S id="F-L11089-01" original_root="nocos" root_id="F-L11089-r01" standard_root="nocos">
+        <FORM kindOf="original" notes="printed p.360 l.36">minocos</FORM>
         <FORM kindOf="standard">minocos</FORM>
         <PHON kindOf="standard">min[o|u]ʦ[o|u]s</PHON>
         <TRANSL xml:lang="zho">工作時代替某人</TRANSL>
+    </S>
+    <S id="F-L11089-r01" original_root="nocos" root_id="F-L11089-r01" standard_root="nocos">
+        <FORM kindOf="original">nocos</FORM>
+        <FORM kindOf="standard">nocos</FORM>
+        <PHON kindOf="standard">n[o|u]ʦ[o|u]s</PHON>
     </S>
     <S id="F-L11092-01">
         <FORM kindOf="original" notes="printed p.360 l.39">nofregan</FORM>
@@ -3022,11 +3324,16 @@
         <PHON kindOf="standard">n[o|u]frəŋan</PHON>
         <TRANSL xml:lang="zho">狂風，陣風</TRANSL>
     </S>
-    <S id="F-L11110-01">
-        <FORM kindOf="original" notes="printed p.361 l.21; root: nokoy">monokoy</FORM>
+    <S id="F-L11110-01" original_root="nokoy" root_id="F-L11110-r01" standard_root="nokoy">
+        <FORM kindOf="original" notes="printed p.361 l.21">monokoy</FORM>
         <FORM kindOf="standard">monokoy</FORM>
         <PHON kindOf="standard">m[o|u]n[o|u]k[o|u]j</PHON>
         <TRANSL xml:lang="zho">背</TRANSL>
+    </S>
+    <S id="F-L11110-r01" original_root="nokoy" root_id="F-L11110-r01" standard_root="nokoy">
+        <FORM kindOf="original">nokoy</FORM>
+        <FORM kindOf="standard">nokoy</FORM>
+        <PHON kindOf="standard">n[o|u]k[o|u]j</PHON>
     </S>
     <S id="F-L11113-01">
         <FORM kindOf="original" notes="printed p.361 l.24">nolo</FORM>
@@ -3072,7 +3379,7 @@
         <PHON kindOf="standard">ʡ[o|u]mɾa</PHON>
         <TRANSL xml:lang="zho">很可惜！</TRANSL>
     </S>
-    <S id="F-L11335-01">
+    <S id="F-L11335-01" original_root="'orac" root_id="F-L11335-01" standard_root="'orac">
         <FORM kindOf="original" notes="printed p.369 l.10">'orac</FORM>
         <FORM kindOf="standard">'orac</FORM>
         <PHON kindOf="standard">ʡ[o|u]raʦ</PHON>
@@ -3091,7 +3398,7 @@
         <TRANSL xml:lang="zho">米的一類</TRANSL>
     </S>
     <S id="F-L11384-02">
-        <FORM kindOf="original" notes="printed p.370 l.38; root: ’osac">osas</FORM>
+        <FORM kindOf="original" notes="printed p.370 l.38">osas</FORM>
         <FORM kindOf="standard">osas</FORM>
         <PHON kindOf="standard">[o|u]sas</PHON>
         <TRANSL xml:lang="zho">變得鮮艷的</TRANSL>
@@ -3115,22 +3422,16 @@
         <TRANSL xml:lang="zho">分開打架的人</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">勸架的</TRANSL>
     </S>
-    <S id="F-L11502-01">
-        <FORM kindOf="original" notes="printed p.375 l.42–p.376 l.07; root: paca’dog">paca'dog to taloodan</FORM>
+    <S id="F-L11502-01" original_root="paca'dog" root_id="unmarked-L01111-01" standard_root="paca'dong">
+        <FORM kindOf="original" notes="printed p.375 l.42–p.376 l.07; = papokaw">paca'dog to taloodan</FORM>
         <FORM kindOf="standard">paca'dong to taloodan</FORM>
         <PHON kindOf="standard">paʦaʡ[ɬ|ɮ][o|u]ŋ t[o|u] taɾ[o|u][o|u][ɬ|ɮ]an</PHON>
         <TRANSL xml:lang="zho">把…套上軛</TRANSL>
     </S>
-    <S id="F-L11502-02">
-        <FORM kindOf="original" notes="printed p.375 l.42–p.376 l.07; root: paca’dog; listed under paca’dog to taloodan">paca'dog to pokaw</FORM>
+    <S id="F-L11502-02" original_root="paca'dog" root_id="unmarked-L01111-01" standard_root="paca'dong">
+        <FORM kindOf="original" notes="printed p.375 l.42–p.376 l.07; listed under paca’dog to taloodan">paca'dog to pokaw</FORM>
         <FORM kindOf="standard">paca'dong to pokaw</FORM>
         <PHON kindOf="standard">paʦaʡ[ɬ|ɮ][o|u]ŋ t[o|u] p[o|u]kaw</PHON>
-        <TRANSL xml:lang="zho">給…裝馱鞍</TRANSL>
-    </S>
-    <S id="F-L11502-03">
-        <FORM kindOf="original" notes="printed p.375 l.42–p.376 l.07; root: paca’dog; listed under paca’dog to taloodan">papokaw</FORM>
-        <FORM kindOf="standard">papokaw</FORM>
-        <PHON kindOf="standard">pap[o|u]kaw</PHON>
         <TRANSL xml:lang="zho">給…裝馱鞍</TRANSL>
     </S>
     <S id="F-L11523-01">
@@ -3145,11 +3446,17 @@
         <PHON kindOf="standard">tatam[o|u][ɬ|ɮ][o|u]ʡ</PHON>
         <TRANSL xml:lang="zho">綠蠅</TRANSL>
     </S>
-    <S id="F-L11525-01">
-        <FORM kindOf="original" notes="printed p.376 l.36">pacdog</FORM>
+    <S id="F-L11525-01" original_root="cdog" root_id="F-L11525-r01" standard_root="cdong">
+        <FORM kindOf="original" notes="printed p.376 l.36; printed p.050 l.12">pacdog</FORM>
         <FORM kindOf="standard">pacdong</FORM>
         <PHON kindOf="standard">paʦ[ɬ|ɮ][o|u]ŋ</PHON>
         <TRANSL xml:lang="zho">裝進，放在…</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">放進</TRANSL>
+    </S>
+    <S id="F-L11525-r01" original_root="cdog" root_id="F-L11525-r01" standard_root="cdong">
+        <FORM kindOf="original">cdog</FORM>
+        <FORM kindOf="standard">cdong</FORM>
+        <PHON kindOf="standard">ʦ[ɬ|ɮ][o|u]ŋ</PHON>
     </S>
     <S id="F-L11570-01">
         <FORM kindOf="original" notes="printed p.378 l.18">paclol</FORM>
@@ -3170,10 +3477,12 @@
         <TRANSL xml:lang="zho">害怕</TRANSL>
     </S>
     <S id="F-L11659-01">
-        <FORM kindOf="original" notes="printed p.381 l.13">pado</FORM>
+        <FORM kindOf="original" notes="printed p.381 l.13; printed p.016 l.35">pado</FORM>
         <FORM kindOf="standard">pado</FORM>
         <PHON kindOf="standard">pa[ɬ|ɮ][o|u]</PHON>
         <TRANSL xml:lang="zho">朋友，同年</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">朋友</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">同班</TRANSL>
     </S>
     <S id="F-L11659-02">
         <FORM kindOf="original" notes="printed p.381 l.13; listed under pado">slal</FORM>
@@ -3181,11 +3490,16 @@
         <PHON kindOf="standard">sɾaɾ</PHON>
         <TRANSL xml:lang="zho">朋友，同年</TRANSL>
     </S>
-    <S id="F-L11699-01">
-        <FORM kindOf="original" notes="printed p.382 l.23; root: pafcay">mapafcay a adada</FORM>
+    <S id="F-L11699-01" original_root="pafcay" root_id="F-L11699-r01" standard_root="pafcay">
+        <FORM kindOf="original" notes="printed p.382 l.23">mapafcay a adada</FORM>
         <FORM kindOf="standard">mapafcay a adada</FORM>
         <PHON kindOf="standard">mapafʦaj a a[ɬ|ɮ]a[ɬ|ɮ]a</PHON>
         <TRANSL xml:lang="zho">惡運，倒霉</TRANSL>
+    </S>
+    <S id="F-L11699-r01" original_root="pafcay" root_id="F-L11699-r01" standard_root="pafcay">
+        <FORM kindOf="original">pafcay</FORM>
+        <FORM kindOf="standard">pafcay</FORM>
+        <PHON kindOf="standard">pafʦaj</PHON>
     </S>
     <S id="F-L11700-01">
         <FORM kindOf="original" notes="printed p.382 l.24">pafcod</FORM>
@@ -3199,11 +3513,16 @@
         <PHON kindOf="standard">pafr[o|u]t</PHON>
         <TRANSL xml:lang="zho">強迫某人做…</TRANSL>
     </S>
-    <S id="F-L11721-01">
-        <FORM kindOf="original" notes="printed p.383 l.13; root: pagagric">mipagagric</FORM>
+    <S id="F-L11721-01" original_root="pagagric" root_id="F-L11721-r01" standard_root="pangangric">
+        <FORM kindOf="original" notes="printed p.383 l.13">mipagagric</FORM>
         <FORM kindOf="standard">mipangangric</FORM>
         <PHON kindOf="standard">mipaŋaŋriʦ</PHON>
         <TRANSL xml:lang="zho">牙齒咬得咯咯響</TRANSL>
+    </S>
+    <S id="F-L11721-r01" original_root="pagagric" root_id="F-L11721-r01" standard_root="pangangric">
+        <FORM kindOf="original">pagagric</FORM>
+        <FORM kindOf="standard">pangangric</FORM>
+        <PHON kindOf="standard">paŋaŋriʦ</PHON>
     </S>
     <S id="F-L11730-01">
         <FORM kindOf="original" notes="printed p.383 l.22">pagiwgiw</FORM>
@@ -3323,10 +3642,11 @@
         <TRANSL xml:lang="zho" ver="alt">發表演說，發表講話</TRANSL>
     </S>
     <S id="F-L12234-01">
-        <FORM kindOf="original" notes="printed p.400 l.14">papokaw</FORM>
+        <FORM kindOf="original" notes="printed p.400 l.14; printed p.375 l.42–p.376 l.07; listed under paca’dog to taloodan">papokaw</FORM>
         <FORM kindOf="standard">papokaw</FORM>
         <PHON kindOf="standard">pap[o|u]kaw</PHON>
         <TRANSL xml:lang="zho">放馱鞍</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">給…裝馱鞍</TRANSL>
     </S>
     <S id="F-L12236-01">
         <FORM kindOf="original" notes="printed p.400 l.16">papokpokan</FORM>
@@ -3348,12 +3668,6 @@
         <PHON kindOf="standard">papsapsaj</PHON>
         <TRANSL xml:lang="zho">易碎</TRANSL>
     </S>
-    <S id="F-L12257-02">
-        <FORM kindOf="original" notes="printed p.400 l.39">parawas</FORM>
-        <FORM kindOf="standard">parawas</FORM>
-        <PHON kindOf="standard">parawas</PHON>
-        <TRANSL xml:lang="zho">誇大</TRANSL>
-    </S>
     <S id="F-L12258-03">
         <FORM kindOf="original" notes="printed p.400 l.40; listed under parakar">micokar</FORM>
         <FORM kindOf="standard">micokar</FORM>
@@ -3361,7 +3675,7 @@
         <TRANSL xml:lang="zho">踢打</TRANSL>
     </S>
     <S id="F-L12276-01">
-        <FORM kindOf="original" notes="printed p.401 l.23">parawas</FORM>
+        <FORM kindOf="original" notes="printed p.401 l.23; printed p.400 l.39">parawas</FORM>
         <FORM kindOf="standard">parawas</FORM>
         <PHON kindOf="standard">parawas</PHON>
         <TRANSL xml:lang="zho">誇大</TRANSL>
@@ -3391,11 +3705,16 @@
         <PHON kindOf="standard">pasasaŋaj</PHON>
         <TRANSL xml:lang="zho">大蜥蝪</TRANSL>
     </S>
-    <S id="F-L12355-01">
-        <FORM kindOf="original" notes="printed p.404 l.10">pasasitef</FORM>
+    <S id="F-L12355-01" original_root="sasitef" root_id="F-L12355-r01" standard_root="sasitef">
+        <FORM kindOf="original" notes="printed p.404 l.10; printed p.486 l.29">pasasitef</FORM>
         <FORM kindOf="standard">pasasitef</FORM>
         <PHON kindOf="standard">pasasitəf</PHON>
         <TRANSL xml:lang="zho">使平坦，平整</TRANSL>
+    </S>
+    <S id="F-L12355-r01" original_root="sasitef" root_id="F-L12355-r01" standard_root="sasitef">
+        <FORM kindOf="original">sasitef</FORM>
+        <FORM kindOf="standard">sasitef</FORM>
+        <PHON kindOf="standard">sasitəf</PHON>
     </S>
     <S id="F-L12357-01">
         <FORM kindOf="original" notes="printed p.404 l.12">pasasorot</FORM>
@@ -3442,17 +3761,22 @@
         <TRANSL xml:lang="zho">多嘴</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">長舌婦</TRANSL>
     </S>
-    <S id="F-L12465-01">
-        <FORM kindOf="original" notes="printed p.407 l.39">patatorod</FORM>
+    <S id="F-L12465-01" original_root="torod" root_id="unmarked-L12569-r01" standard_root="torod">
+        <FORM kindOf="original" notes="printed p.407 l.39; printed p.584 l.19">patatorod</FORM>
         <FORM kindOf="standard">patatorod</FORM>
         <PHON kindOf="standard">patat[o|u]r[o|u][ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">腳手架</TRANSL>
     </S>
-    <S id="F-L12537-01">
-        <FORM kindOf="original" notes="printed p.410 l.15; root: patlal">patlal to sowal</FORM>
+    <S id="F-L12537-01" original_root="patlal" root_id="F-L12537-r01" standard_root="patlal">
+        <FORM kindOf="original" notes="printed p.410 l.15">patlal to sowal</FORM>
         <FORM kindOf="standard">patlal to sowal</FORM>
         <PHON kindOf="standard">patɾaɾ t[o|u] s[o|u]waɾ</PHON>
         <TRANSL xml:lang="zho">誇大</TRANSL>
+    </S>
+    <S id="F-L12537-r01" original_root="patlal" root_id="F-L12537-r01" standard_root="patlal">
+        <FORM kindOf="original">patlal</FORM>
+        <FORM kindOf="standard">patlal</FORM>
+        <PHON kindOf="standard">patɾaɾ</PHON>
     </S>
     <S id="F-L12551-01">
         <FORM kindOf="original" notes="printed p.410 l.34">patofos</FORM>
@@ -3460,11 +3784,16 @@
         <PHON kindOf="standard">pat[o|u]f[o|u]s</PHON>
         <TRANSL xml:lang="zho">懲處，責罰</TRANSL>
     </S>
-    <S id="F-L12568-01">
-        <FORM kindOf="original" notes="printed p.411 l.18; root: patoroc">mapatoroc</FORM>
+    <S id="F-L12568-01" original_root="patoroc" root_id="F-L12568-r01" standard_root="patoroc">
+        <FORM kindOf="original" notes="printed p.411 l.18">mapatoroc</FORM>
         <FORM kindOf="standard">mapatoroc</FORM>
         <PHON kindOf="standard">mapat[o|u]r[o|u]ʦ</PHON>
         <TRANSL xml:lang="zho">落後，延誤，遲到</TRANSL>
+    </S>
+    <S id="F-L12568-r01" original_root="patoroc" root_id="F-L12568-r01" standard_root="patoroc">
+        <FORM kindOf="original">patoroc</FORM>
+        <FORM kindOf="standard">patoroc</FORM>
+        <PHON kindOf="standard">pat[o|u]r[o|u]ʦ</PHON>
     </S>
     <S id="F-L12608-01">
         <FORM kindOf="original" notes="printed p.412 l.38">payapay</FORM>
@@ -3481,13 +3810,13 @@
         <TRANSL xml:lang="zho">魚，魚苗</TRANSL>
     </S>
     <S id="F-L12642-02">
-        <FORM kindOf="original" notes="printed p.414 l.10; root: pcel">pceray</FORM>
+        <FORM kindOf="original" notes="printed p.414 l.10">pceray</FORM>
         <FORM kindOf="standard">pceray</FORM>
         <PHON kindOf="standard">pʦəraj</PHON>
         <TRANSL xml:lang="zho">矮的</TRANSL>
     </S>
-    <S id="F-L12682-01">
-        <FORM kindOf="original" notes="printed p.415 l.33; root: pes">mipes</FORM>
+    <S id="F-L12682-01" original_root="pes" root_id="unmarked-L12681-r01" standard_root="pes">
+        <FORM kindOf="original" notes="printed p.415 l.33">mipes</FORM>
         <FORM kindOf="standard">mipes</FORM>
         <PHON kindOf="standard">mipəs</PHON>
         <TRANSL xml:lang="zho">用為病人的巫術</TRANSL>
@@ -3510,11 +3839,12 @@
         <PHON kindOf="standard">piʡ[ɬ|ɮ]aʦ</PHON>
         <TRANSL xml:lang="zho">懸崖</TRANSL>
     </S>
-    <S id="F-L12760-01">
-        <FORM kindOf="original" notes="printed p.418 l.15">pikagkagan</FORM>
+    <S id="F-L12760-01" original_root="kagkag" root_id="unmarked-L06070-01" standard_root="kangkang">
+        <FORM kindOf="original" notes="printed p.418 l.15; printed p.197 l.25">pikagkagan</FORM>
         <FORM kindOf="standard">pikangkangan</FORM>
         <PHON kindOf="standard">pikaŋkaŋan</PHON>
         <TRANSL xml:lang="zho">鐘</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">犁鏵用為鐘</TRANSL>
     </S>
     <S id="F-L12762-01">
         <FORM kindOf="original" notes="printed p.418 l.17">pikawayay</FORM>
@@ -3522,8 +3852,8 @@
         <PHON kindOf="standard">pikawajaj</PHON>
         <TRANSL xml:lang="zho">螽斯</TRANSL>
     </S>
-    <S id="F-L12766-01">
-        <FORM kindOf="original" notes="printed p.418 l.22; root: piked">pipikedan to mihca</FORM>
+    <S id="F-L12766-01" original_root="piked" root_id="unmarked-L12763-r01" standard_root="piked">
+        <FORM kindOf="original" notes="printed p.418 l.22">pipikedan to mihca</FORM>
         <FORM kindOf="standard">pipikedan to mihca</FORM>
         <PHON kindOf="standard">pipikə[ɬ|ɮ]an t[o|u] miħʦa</PHON>
         <TRANSL xml:lang="zho">新年，元旦</TRANSL>
@@ -3549,17 +3879,27 @@
         <PHON kindOf="standard">piʡɾ[o|u]kan</PHON>
         <TRANSL xml:lang="zho">喉嚨</TRANSL>
     </S>
-    <S id="F-L12857-01">
-        <FORM kindOf="original" notes="printed p.421 l.22; root: piparisoget">mipiparisoget</FORM>
+    <S id="F-L12857-01" original_root="piparisoget" root_id="F-L12857-r01" standard_root="piparisonget">
+        <FORM kindOf="original" notes="printed p.421 l.22">mipiparisoget</FORM>
         <FORM kindOf="standard">mipiparisonget</FORM>
         <PHON kindOf="standard">mipiparis[o|u]ŋət</PHON>
         <TRANSL xml:lang="zho">擤鼻涕</TRANSL>
     </S>
-    <S id="F-L12865-01">
-        <FORM kindOf="original" notes="printed p.421 l.31; root: pipikdan">pipikdan to mihca</FORM>
+    <S id="F-L12857-r01" original_root="piparisoget" root_id="F-L12857-r01" standard_root="piparisonget">
+        <FORM kindOf="original">piparisoget</FORM>
+        <FORM kindOf="standard">piparisonget</FORM>
+        <PHON kindOf="standard">piparis[o|u]ŋət</PHON>
+    </S>
+    <S id="F-L12865-01" original_root="pipikdan" root_id="F-L12865-r01" standard_root="pipikdan">
+        <FORM kindOf="original" notes="printed p.421 l.31">pipikdan to mihca</FORM>
         <FORM kindOf="standard">pipikdan to mihca</FORM>
         <PHON kindOf="standard">pipik[ɬ|ɮ]an t[o|u] miħʦa</PHON>
         <TRANSL xml:lang="zho">新年</TRANSL>
+    </S>
+    <S id="F-L12865-r01" original_root="pipikdan" root_id="F-L12865-r01" standard_root="pipikdan">
+        <FORM kindOf="original">pipikdan</FORM>
+        <FORM kindOf="standard">pipikdan</FORM>
+        <PHON kindOf="standard">pipik[ɬ|ɮ]an</PHON>
     </S>
     <S id="F-L12873-01">
         <FORM kindOf="original" notes="printed p.421 l.39">pirit</FORM>
@@ -3567,11 +3907,16 @@
         <PHON kindOf="standard">pirit</PHON>
         <TRANSL xml:lang="zho">鍋</TRANSL>
     </S>
-    <S id="F-L12934-01">
-        <FORM kindOf="original" notes="printed p.423 l.35; root: piyac">mapiyac</FORM>
+    <S id="F-L12934-01" original_root="piyac" root_id="F-L12934-r01" standard_root="piyac">
+        <FORM kindOf="original" notes="printed p.423 l.35">mapiyac</FORM>
         <FORM kindOf="standard">mapiyac</FORM>
         <PHON kindOf="standard">mapijaʦ</PHON>
         <TRANSL xml:lang="zho">變成</TRANSL>
+    </S>
+    <S id="F-L12934-r01" original_root="piyac" root_id="F-L12934-r01" standard_root="piyac">
+        <FORM kindOf="original">piyac</FORM>
+        <FORM kindOf="standard">piyac</FORM>
+        <PHON kindOf="standard">pijaʦ</PHON>
     </S>
     <S id="F-L12954-01">
         <FORM kindOf="original" notes="printed p.424 l.22">plac</FORM>
@@ -3579,11 +3924,16 @@
         <PHON kindOf="standard">pɾaʦ</PHON>
         <TRANSL xml:lang="zho">被扯破的</TRANSL>
     </S>
-    <S id="F-L12958-01">
-        <FORM kindOf="original" notes="printed p.424 l.26; root: plaplat">misaplaplat</FORM>
+    <S id="F-L12958-01" original_root="plaplat" root_id="F-L12958-r01" standard_root="plaplat">
+        <FORM kindOf="original" notes="printed p.424 l.26">misaplaplat</FORM>
         <FORM kindOf="standard">misaplaplat</FORM>
         <PHON kindOf="standard">misapɾapɾat</PHON>
         <TRANSL xml:lang="zho">斷續的火</TRANSL>
+    </S>
+    <S id="F-L12958-r01" original_root="plaplat" root_id="F-L12958-r01" standard_root="plaplat">
+        <FORM kindOf="original">plaplat</FORM>
+        <FORM kindOf="standard">plaplat</FORM>
+        <PHON kindOf="standard">pɾapɾat</PHON>
     </S>
     <S id="F-L12968-01">
         <FORM kindOf="original" notes="printed p.424 l.41">plik</FORM>
@@ -3597,7 +3947,7 @@
         <PHON kindOf="standard">pnaj</PHON>
         <TRANSL xml:lang="zho">破布</TRANSL>
     </S>
-    <S id="F-L12994-01">
+    <S id="F-L12994-01" original_root="pno'" root_id="F-L12994-01" standard_root="pno'">
         <FORM kindOf="original" notes="printed p.425 l.33">pno'</FORM>
         <FORM kindOf="standard">pno'</FORM>
         <PHON kindOf="standard">pn[o|u]ʡ</PHON>
@@ -3650,7 +4000,7 @@
         <TRANSL xml:lang="zho">睡覺，躺著</TRANSL>
     </S>
     <S id="F-L13134-01">
-        <FORM kindOf="original" notes="printed p.430 l.29; sense 1">poni'</FORM>
+        <FORM kindOf="original" notes="printed p.430 l.29">poni'</FORM>
         <FORM kindOf="standard">poni'</FORM>
         <PHON kindOf="standard">p[o|u]niʡ</PHON>
         <TRANSL xml:lang="zho">風化，分解</TRANSL>
@@ -3693,11 +4043,16 @@
         <TRANSL xml:lang="zho">打破，弄破</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">折斷，拉斷</TRANSL>
     </S>
-    <S id="F-L13259-01">
-        <FORM kindOf="original" notes="printed p.435 l.19; root: racaficafi">maracaficafi</FORM>
+    <S id="F-L13259-01" original_root="racaficafi" root_id="F-L13259-r01" standard_root="racaficafi">
+        <FORM kindOf="original" notes="printed p.435 l.19">maracaficafi</FORM>
         <FORM kindOf="standard">maracaficafi</FORM>
         <PHON kindOf="standard">maraʦafiʦafi</PHON>
         <TRANSL xml:lang="zho">競爭</TRANSL>
+    </S>
+    <S id="F-L13259-r01" original_root="racaficafi" root_id="F-L13259-r01" standard_root="racaficafi">
+        <FORM kindOf="original">racaficafi</FORM>
+        <FORM kindOf="standard">racaficafi</FORM>
+        <PHON kindOf="standard">raʦafiʦafi</PHON>
     </S>
     <S id="F-L13260-01">
         <FORM kindOf="original" notes="printed p.435 l.20">raciakay</FORM>
@@ -3717,12 +4072,17 @@
         <PHON kindOf="standard">ra[ɬ|ɮ][o|u]j</PHON>
         <TRANSL xml:lang="zho">把…從水拉起來的</TRANSL>
     </S>
-    <S id="F-L13291-01">
-        <FORM kindOf="original" notes="printed p.436 l.21; root: ra’eda’ed">masara'eda'ed</FORM>
+    <S id="F-L13291-01" original_root="ra'eda'ed" root_id="F-L13291-r01" standard_root="ra'eda'ed">
+        <FORM kindOf="original" notes="printed p.436 l.21">masara'eda'ed</FORM>
         <FORM kindOf="standard">masara'eda'ed</FORM>
         <PHON kindOf="standard">masaraʡə[ɬ|ɮ]aʡə[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">每一種擱板</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">存放物品的吊架</TRANSL>
+    </S>
+    <S id="F-L13291-r01" original_root="ra'eda'ed" root_id="F-L13291-r01" standard_root="ra'eda'ed">
+        <FORM kindOf="original">ra'eda'ed</FORM>
+        <FORM kindOf="standard">ra'eda'ed</FORM>
+        <PHON kindOf="standard">raʡə[ɬ|ɮ]aʡə[ɬ|ɮ]</PHON>
     </S>
     <S id="F-L13307-01">
         <FORM kindOf="original" notes="printed p.437 l.10">ragat</FORM>
@@ -3743,33 +4103,38 @@
         <PHON kindOf="standard">raħfar</PHON>
         <TRANSL xml:lang="zho">滿月</TRANSL>
     </S>
-    <S id="F-L13339-01">
-        <FORM kindOf="original" notes="printed p.438 l.15; root: rakan">marakan</FORM>
+    <S id="F-L13339-01" original_root="rakan" root_id="F-L13339-r01" standard_root="rakan">
+        <FORM kindOf="original" notes="printed p.438 l.15">marakan</FORM>
         <FORM kindOf="standard">marakan</FORM>
         <PHON kindOf="standard">marakan</PHON>
         <TRANSL xml:lang="zho">有損傷的皮</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">赤足走路，不習慣</TRANSL>
     </S>
-    <S id="F-L13341-01">
+    <S id="F-L13339-r01" original_root="rakan" root_id="F-L13339-r01" standard_root="rakan">
+        <FORM kindOf="original">rakan</FORM>
+        <FORM kindOf="standard">rakan</FORM>
+        <PHON kindOf="standard">rakan</PHON>
+    </S>
+    <S id="F-L13341-01" original_root="rakar" root_id="F-L13341-01" standard_root="rakar">
         <FORM kindOf="original" notes="printed p.438 l.17">rakar</FORM>
         <FORM kindOf="standard">rakar</FORM>
         <PHON kindOf="standard">rakar</PHON>
         <TRANSL xml:lang="zho">大魚筌，魚籠</TRANSL>
     </S>
-    <S id="F-L13448-01">
-        <FORM kindOf="original" notes="printed p.442 l.18; root: rarem">mararem</FORM>
+    <S id="F-L13448-01" original_root="rarem" root_id="unmarked-L13444-01" standard_root="rarem">
+        <FORM kindOf="original" notes="printed p.442 l.18">mararem</FORM>
         <FORM kindOf="standard">mararem</FORM>
         <PHON kindOf="standard">mararəm</PHON>
         <TRANSL xml:lang="zho">同樣的</TRANSL>
     </S>
-    <S id="F-L13450-02">
-        <FORM kindOf="original" notes="printed p.442 l.20; root: rari’ag">marari'ag</FORM>
+    <S id="F-L13450-02" original_root="rari'ag" root_id="unmarked-L13450-r01" standard_root="rari'ang">
+        <FORM kindOf="original" notes="printed p.442 l.20">marari'ag</FORM>
         <FORM kindOf="standard">marari'ang</FORM>
         <PHON kindOf="standard">marariʡaŋ</PHON>
         <TRANSL xml:lang="zho">戲</TRANSL>
     </S>
-    <S id="F-L13456-01">
-        <FORM kindOf="original" notes="printed p.442 l.27; root: rarid">pakararid</FORM>
+    <S id="F-L13456-01" original_root="rarid" root_id="unmarked-L13452-01" standard_root="rarid">
+        <FORM kindOf="original" notes="printed p.442 l.27">pakararid</FORM>
         <FORM kindOf="standard">pakararid</FORM>
         <PHON kindOf="standard">pakarari[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">增加，增多</TRANSL>
@@ -3787,11 +4152,16 @@
         <TRANSL xml:lang="zho">帳篷，茅舍</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">在田地的草屋</TRANSL>
     </S>
-    <S id="F-L13523-01">
-        <FORM kindOf="original" notes="printed p.444 l.40; root: raway">miraway</FORM>
+    <S id="F-L13523-01" original_root="raway" root_id="F-L13523-r01" standard_root="raway">
+        <FORM kindOf="original" notes="printed p.444 l.40">miraway</FORM>
         <FORM kindOf="standard">miraway</FORM>
         <PHON kindOf="standard">mirawaj</PHON>
         <TRANSL xml:lang="zho">拉開想打架的人</TRANSL>
+    </S>
+    <S id="F-L13523-r01" original_root="raway" root_id="F-L13523-r01" standard_root="raway">
+        <FORM kindOf="original">raway</FORM>
+        <FORM kindOf="standard">raway</FORM>
+        <PHON kindOf="standard">rawaj</PHON>
     </S>
     <S id="F-L13535-01">
         <FORM kindOf="original" notes="printed p.445 l.21">rayalay</FORM>
@@ -3805,18 +4175,28 @@
         <PHON kindOf="standard">rajaraj</PHON>
         <TRANSL xml:lang="zho">中間人</TRANSL>
     </S>
-    <S id="F-L13556-01">
-        <FORM kindOf="original" notes="printed p.446 l.08; root: rcinocinowas">marcinocinowas</FORM>
+    <S id="F-L13556-01" original_root="rcinocinowas" root_id="F-L13556-r01" standard_root="rcinocinowas">
+        <FORM kindOf="original" notes="printed p.446 l.08">marcinocinowas</FORM>
         <FORM kindOf="standard">marcinocinowas</FORM>
         <PHON kindOf="standard">marʦin[o|u]ʦin[o|u]was</PHON>
         <TRANSL xml:lang="zho">散的，分散的</TRANSL>
     </S>
-    <S id="F-L13568-01">
-        <FORM kindOf="original" notes="printed p.446 l.25; root: rdifah">mardifah</FORM>
+    <S id="F-L13556-r01" original_root="rcinocinowas" root_id="F-L13556-r01" standard_root="rcinocinowas">
+        <FORM kindOf="original">rcinocinowas</FORM>
+        <FORM kindOf="standard">rcinocinowas</FORM>
+        <PHON kindOf="standard">rʦin[o|u]ʦin[o|u]was</PHON>
+    </S>
+    <S id="F-L13568-01" original_root="rdifah" root_id="F-L13568-r01" standard_root="rdifah">
+        <FORM kindOf="original" notes="printed p.446 l.25">mardifah</FORM>
         <FORM kindOf="standard">mardifah</FORM>
         <PHON kindOf="standard">mar[ɬ|ɮ]ifaħ</PHON>
         <TRANSL xml:lang="zho">協助</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">競爭</TRANSL>
+    </S>
+    <S id="F-L13568-r01" original_root="rdifah" root_id="F-L13568-r01" standard_root="rdifah">
+        <FORM kindOf="original">rdifah</FORM>
+        <FORM kindOf="standard">rdifah</FORM>
+        <PHON kindOf="standard">r[ɬ|ɮ]ifaħ</PHON>
     </S>
     <S id="F-L13589-01">
         <FORM kindOf="original" notes="printed p.447 l.29">rfok</FORM>
@@ -3832,12 +4212,17 @@
         <FORM kindOf="standard" ver="alt">singara'</FORM>
         <TRANSL xml:lang="zho">取水 ，</TRANSL>
     </S>
-    <S id="F-L13626-01">
-        <FORM kindOf="original" notes="printed p.448 l.37; root: rigawit">mirigawit</FORM>
+    <S id="F-L13626-01" original_root="rigawit" root_id="F-L13626-r01" standard_root="ringawit">
+        <FORM kindOf="original" notes="printed p.448 l.37">mirigawit</FORM>
         <FORM kindOf="standard">miringawit</FORM>
         <PHON kindOf="standard">miriŋawit</PHON>
         <TRANSL xml:lang="zho">用小勾抓某東西</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">鉤形的東西</TRANSL>
+    </S>
+    <S id="F-L13626-r01" original_root="rigawit" root_id="F-L13626-r01" standard_root="ringawit">
+        <FORM kindOf="original">rigawit</FORM>
+        <FORM kindOf="standard">ringawit</FORM>
+        <PHON kindOf="standard">riŋawit</PHON>
     </S>
     <S id="F-L13640-01">
         <FORM kindOf="original" notes="printed p.449 l.15">rigoy</FORM>
@@ -3870,23 +4255,28 @@
         <TRANSL xml:lang="zho">一塊，一片</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">全部的一部分</TRANSL>
     </S>
-    <S id="F-L13694-04">
-        <FORM kindOf="original" notes="printed p.451 l.15–p.451 l.16; root: rimood">marimood</FORM>
+    <S id="F-L13694-04" original_root="rimood" root_id="F-L13694-r01" standard_root="rimood">
+        <FORM kindOf="original" notes="printed p.451 l.15–p.451 l.16">marimood</FORM>
         <FORM kindOf="standard">marimood</FORM>
         <PHON kindOf="standard">marim[o|u][o|u][ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">使變硬的</TRANSL>
     </S>
-    <S id="F-L13694-05">
-        <FORM kindOf="original" notes="printed p.451 l.15–p.451 l.16; root: rimood">limolo</FORM>
+    <S id="F-L13694-05" original_root="rimood" root_id="F-L13694-r01" standard_root="rimood">
+        <FORM kindOf="original" notes="printed p.451 l.15–p.451 l.16">limolo</FORM>
         <FORM kindOf="standard">limolo</FORM>
         <PHON kindOf="standard">ɾim[o|u]ɾ[o|u]</PHON>
         <TRANSL xml:lang="zho">使變硬的</TRANSL>
     </S>
-    <S id="F-L13694-06">
-        <FORM kindOf="original" notes="printed p.451 l.15–p.451 l.16; root: rimood">'arawraw</FORM>
+    <S id="F-L13694-06" original_root="rimood" root_id="F-L13694-r01" standard_root="rimood">
+        <FORM kindOf="original" notes="printed p.451 l.15–p.451 l.16">'arawraw</FORM>
         <FORM kindOf="standard">'arawraw</FORM>
         <PHON kindOf="standard">ʡarawraw</PHON>
         <TRANSL xml:lang="zho">使變硬的</TRANSL>
+    </S>
+    <S id="F-L13694-r01" original_root="rimood" root_id="F-L13694-r01" standard_root="rimood">
+        <FORM kindOf="original">rimood</FORM>
+        <FORM kindOf="standard">rimood</FORM>
+        <PHON kindOf="standard">rim[o|u][o|u][ɬ|ɮ]</PHON>
     </S>
     <S id="F-L13702-01">
         <FORM kindOf="original" notes="printed p.451 l.25">rinafo</FORM>
@@ -3894,23 +4284,33 @@
         <PHON kindOf="standard">rinaf[o|u]</PHON>
         <TRANSL xml:lang="zho">犁溝</TRANSL>
     </S>
-    <S id="F-L13716-01">
-        <FORM kindOf="original" notes="printed p.451 l.42; root: ripa’">kararipa'pa'an</FORM>
+    <S id="F-L13716-01" original_root="ripa'" root_id="unmarked-L13711-01" standard_root="ripa'">
+        <FORM kindOf="original" notes="printed p.451 l.42">kararipa'pa'an</FORM>
         <FORM kindOf="standard">kararipa'pa'an</FORM>
         <PHON kindOf="standard">kararipaʡpaʡan</PHON>
         <TRANSL xml:lang="zho">頓足的</TRANSL>
     </S>
-    <S id="F-L13726-01">
-        <FORM kindOf="original" notes="printed p.452 l.16; root: rirad">marirad</FORM>
+    <S id="F-L13726-01" original_root="rirad" root_id="F-L13726-r01" standard_root="rirad">
+        <FORM kindOf="original" notes="printed p.452 l.16">marirad</FORM>
         <FORM kindOf="standard">marirad</FORM>
         <PHON kindOf="standard">marira[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">啞嗓了</TRANSL>
     </S>
-    <S id="F-L13727-01">
-        <FORM kindOf="original" notes="printed p.452 l.17; root: rirayay">marirayay</FORM>
+    <S id="F-L13726-r01" original_root="rirad" root_id="F-L13726-r01" standard_root="rirad">
+        <FORM kindOf="original">rirad</FORM>
+        <FORM kindOf="standard">rirad</FORM>
+        <PHON kindOf="standard">rira[ɬ|ɮ]</PHON>
+    </S>
+    <S id="F-L13727-01" original_root="rirayay" root_id="F-L13727-r01" standard_root="rirayay">
+        <FORM kindOf="original" notes="printed p.452 l.17">marirayay</FORM>
         <FORM kindOf="standard">marirayay</FORM>
         <PHON kindOf="standard">marirajaj</PHON>
         <TRANSL xml:lang="zho">自高自大的</TRANSL>
+    </S>
+    <S id="F-L13727-r01" original_root="rirayay" root_id="F-L13727-r01" standard_root="rirayay">
+        <FORM kindOf="original">rirayay</FORM>
+        <FORM kindOf="standard">rirayay</FORM>
+        <PHON kindOf="standard">rirajaj</PHON>
     </S>
     <S id="F-L13736-01">
         <FORM kindOf="original" notes="printed p.452 l.26–p.452 l.27">ririh</FORM>
@@ -3918,20 +4318,25 @@
         <PHON kindOf="standard">ririħ</PHON>
         <TRANSL xml:lang="zho">皮炎，瘦皮骨</TRANSL>
     </S>
-    <S id="F-L13738-01">
+    <S id="F-L13738-01" original_root="ririk" root_id="F-L13738-01" standard_root="ririk">
         <FORM kindOf="original" notes="printed p.452 l.29">ririk</FORM>
         <FORM kindOf="standard">ririk</FORM>
         <PHON kindOf="standard">ririk</PHON>
         <TRANSL xml:lang="zho">蜻蜓</TRANSL>
     </S>
-    <S id="F-L13739-01">
-        <FORM kindOf="original" notes="printed p.452 l.30; root: risay">masarisay</FORM>
+    <S id="F-L13739-01" original_root="risay" root_id="F-L13739-r01" standard_root="risay">
+        <FORM kindOf="original" notes="printed p.452 l.30">masarisay</FORM>
         <FORM kindOf="standard">masarisay</FORM>
         <PHON kindOf="standard">masarisaj</PHON>
         <TRANSL xml:lang="zho">排長行</TRANSL>
     </S>
-    <S id="F-L13743-01">
-        <FORM kindOf="original" notes="printed p.452 l.35–p.452 l.36; root: risris">mirisris</FORM>
+    <S id="F-L13739-r01" original_root="risay" root_id="F-L13739-r01" standard_root="risay">
+        <FORM kindOf="original">risay</FORM>
+        <FORM kindOf="standard">risay</FORM>
+        <PHON kindOf="standard">risaj</PHON>
+    </S>
+    <S id="F-L13743-01" original_root="risris" root_id="unmarked-L13742-r01" standard_root="risris">
+        <FORM kindOf="original" notes="printed p.452 l.35–p.452 l.36">mirisris</FORM>
         <FORM kindOf="standard">mirisris</FORM>
         <PHON kindOf="standard">mirisris</PHON>
         <TRANSL xml:lang="zho">鋤，拔出</TRANSL>
@@ -3953,17 +4358,27 @@
         <TRANSL xml:lang="zho" ver="alt">蟲冬眼</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">不出門蟄居家中</TRANSL>
     </S>
-    <S id="F-L13802-01">
-        <FORM kindOf="original" notes="printed p.454 l.36; root: rna’">marna'</FORM>
+    <S id="F-L13802-01" original_root="rna'" root_id="F-L13802-r01" standard_root="rna'">
+        <FORM kindOf="original" notes="printed p.454 l.36">marna'</FORM>
         <FORM kindOf="standard">marna'</FORM>
         <PHON kindOf="standard">marnaʡ</PHON>
         <TRANSL xml:lang="zho">化膿的傷口</TRANSL>
     </S>
-    <S id="F-L13803-01">
-        <FORM kindOf="original" notes="printed p.454 l.37; root: rnac">marnac</FORM>
+    <S id="F-L13802-r01" original_root="rna'" root_id="F-L13802-r01" standard_root="rna'">
+        <FORM kindOf="original">rna'</FORM>
+        <FORM kindOf="standard">rna'</FORM>
+        <PHON kindOf="standard">rnaʡ</PHON>
+    </S>
+    <S id="F-L13803-01" original_root="rnac" root_id="F-L13803-r01" standard_root="rnac">
+        <FORM kindOf="original" notes="printed p.454 l.37">marnac</FORM>
         <FORM kindOf="standard">marnac</FORM>
         <PHON kindOf="standard">marnaʦ</PHON>
         <TRANSL xml:lang="zho">懷孕女人的需要</TRANSL>
+    </S>
+    <S id="F-L13803-r01" original_root="rnac" root_id="F-L13803-r01" standard_root="rnac">
+        <FORM kindOf="original">rnac</FORM>
+        <FORM kindOf="standard">rnac</FORM>
+        <PHON kindOf="standard">rnaʦ</PHON>
     </S>
     <S id="F-L13808-01">
         <FORM kindOf="original" notes="printed p.455 l.09">rnem</FORM>
@@ -3971,17 +4386,22 @@
         <PHON kindOf="standard">rnəm</PHON>
         <TRANSL xml:lang="zho">深陷</TRANSL>
     </S>
-    <S id="F-L13820-01">
-        <FORM kindOf="original" notes="printed p.455 l.25; root: rocek">mirocek</FORM>
+    <S id="F-L13820-01" original_root="rocek" root_id="unmarked-L13816-r01" standard_root="rocek">
+        <FORM kindOf="original" notes="printed p.455 l.25">mirocek</FORM>
         <FORM kindOf="standard">mirocek</FORM>
         <PHON kindOf="standard">mir[o|u]ʦək</PHON>
         <TRANSL xml:lang="zho">不斷地，不停地</TRANSL>
     </S>
-    <S id="F-L13832-01">
-        <FORM kindOf="original" notes="printed p.455 l.39; root: radah">marodah</FORM>
+    <S id="F-L13832-01" original_root="rodah" root_id="F-L13832-r01" standard_root="rodah">
+        <FORM kindOf="original" notes="printed p.455 l.39">marodah</FORM>
         <FORM kindOf="standard">marodah</FORM>
         <PHON kindOf="standard">mar[o|u][ɬ|ɮ]aħ</PHON>
         <TRANSL xml:lang="zho">自焚舌頭</TRANSL>
+    </S>
+    <S id="F-L13832-r01" original_root="rodah" root_id="F-L13832-r01" standard_root="rodah">
+        <FORM kindOf="original">rodah</FORM>
+        <FORM kindOf="standard">rodah</FORM>
+        <PHON kindOf="standard">r[o|u][ɬ|ɮ]aħ</PHON>
     </S>
     <S id="F-L13843-01">
         <FORM kindOf="original" notes="printed p.456 l.16">rofrof</FORM>
@@ -3991,8 +4411,8 @@
         <TRANSL xml:lang="zho" ver="alt">殼倉</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">岩洞</TRANSL>
     </S>
-    <S id="F-L13872-02">
-        <FORM kindOf="original" notes="printed p.457 l.16–p.457 l.19; root: rokrok">marokrok</FORM>
+    <S id="F-L13872-02" original_root="rokrok" root_id="unmarked-L13872-r01" standard_root="rokrok">
+        <FORM kindOf="original" notes="printed p.457 l.16–p.457 l.19">marokrok</FORM>
         <FORM kindOf="standard">marokrok</FORM>
         <PHON kindOf="standard">mar[o|u]kr[o|u]k</PHON>
         <TRANSL xml:lang="zho">風的聲音</TRANSL>
@@ -4009,17 +4429,22 @@
         <PHON kindOf="standard">ʡr[o|u]r</PHON>
         <TRANSL xml:lang="zho">斷承</TRANSL>
     </S>
-    <S id="F-L13934-01">
-        <FORM kindOf="original" notes="printed p.459 l.32; root: rotay">marotay</FORM>
+    <S id="F-L13934-01" original_root="rotay" root_id="F-L13934-r01" standard_root="rotay">
+        <FORM kindOf="original" notes="printed p.459 l.32">marotay</FORM>
         <FORM kindOf="standard">marotay</FORM>
         <PHON kindOf="standard">mar[o|u]taj</PHON>
         <TRANSL xml:lang="zho">精疲力盡的人</TRANSL>
     </S>
     <S id="F-L13934-02">
-        <FORM kindOf="original" notes="printed p.459 l.32; root: rotay; listed under marotay">lotay</FORM>
+        <FORM kindOf="original" notes="printed p.459 l.32; listed under marotay">lotay</FORM>
         <FORM kindOf="standard">lotay</FORM>
         <PHON kindOf="standard">ɾ[o|u]taj</PHON>
         <TRANSL xml:lang="zho">精疲力盡的人</TRANSL>
+    </S>
+    <S id="F-L13934-r01" original_root="rotay" root_id="F-L13934-r01" standard_root="rotay">
+        <FORM kindOf="original">rotay</FORM>
+        <FORM kindOf="standard">rotay</FORM>
+        <PHON kindOf="standard">r[o|u]taj</PHON>
     </S>
     <S id="F-L13940-01">
         <FORM kindOf="original" notes="printed p.459 l.39">royaroy</FORM>
@@ -4027,11 +4452,16 @@
         <PHON kindOf="standard">r[o|u]jar[o|u]j</PHON>
         <TRANSL xml:lang="zho">長的</TRANSL>
     </S>
-    <S id="F-L13942-01">
-        <FORM kindOf="original" notes="printed p.459 l.41; root: royayaw">maroyayaw</FORM>
+    <S id="F-L13942-01" original_root="royayaw" root_id="F-L13942-r01" standard_root="royayaw">
+        <FORM kindOf="original" notes="printed p.459 l.41">maroyayaw</FORM>
         <FORM kindOf="standard">maroyayaw</FORM>
         <PHON kindOf="standard">mar[o|u]jajaw</PHON>
         <TRANSL xml:lang="zho">向旁邊俯身的</TRANSL>
+    </S>
+    <S id="F-L13942-r01" original_root="royayaw" root_id="F-L13942-r01" standard_root="royayaw">
+        <FORM kindOf="original">royayaw</FORM>
+        <FORM kindOf="standard">royayaw</FORM>
+        <PHON kindOf="standard">r[o|u]jajaw</PHON>
     </S>
     <S id="F-L13996-01">
         <FORM kindOf="original" notes="printed p.462 l.21">saatin</FORM>
@@ -4045,12 +4475,6 @@
         <PHON kindOf="standard">saʦəkʦək n[o|u] ʡajam</PHON>
         <TRANSL xml:lang="zho">鳥嘴，喙</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">打捶具</TRANSL>
-    </S>
-    <S id="F-L14023-01">
-        <FORM kindOf="original" notes="printed p.463 l.16; root: sadasoh">misadasoh</FORM>
-        <FORM kindOf="standard">misadasoh</FORM>
-        <PHON kindOf="standard">misa[ɬ|ɮ]as[o|u]ħ</PHON>
-        <TRANSL xml:lang="zho">說謊</TRANSL>
     </S>
     <S id="F-L14055-01">
         <FORM kindOf="original" notes="printed p.464 l.14">sadosdos</FORM>
@@ -4070,17 +4494,27 @@
         <PHON kindOf="standard">safak</PHON>
         <TRANSL xml:lang="zho">潰瘍</TRANSL>
     </S>
-    <S id="F-L14088-01">
-        <FORM kindOf="original" notes="printed p.465 l.20; root: safat">malasafat</FORM>
+    <S id="F-L14088-01" original_root="safat" root_id="F-L14088-r01" standard_root="safat">
+        <FORM kindOf="original" notes="printed p.465 l.20">malasafat</FORM>
         <FORM kindOf="standard">malasafat</FORM>
         <PHON kindOf="standard">maɾasafat</PHON>
         <TRANSL xml:lang="zho">失去勇氣的</TRANSL>
     </S>
-    <S id="F-L14095-01">
-        <FORM kindOf="original" notes="printed p.465 l.27; root: safer">masafer</FORM>
+    <S id="F-L14088-r01" original_root="safat" root_id="F-L14088-r01" standard_root="safat">
+        <FORM kindOf="original">safat</FORM>
+        <FORM kindOf="standard">safat</FORM>
+        <PHON kindOf="standard">safat</PHON>
+    </S>
+    <S id="F-L14095-01" original_root="safer" root_id="F-L14095-r01" standard_root="safer">
+        <FORM kindOf="original" notes="printed p.465 l.27">masafer</FORM>
         <FORM kindOf="standard">masafer</FORM>
         <PHON kindOf="standard">masafər</PHON>
         <TRANSL xml:lang="zho">焦急地等待</TRANSL>
+    </S>
+    <S id="F-L14095-r01" original_root="safer" root_id="F-L14095-r01" standard_root="safer">
+        <FORM kindOf="original">safer</FORM>
+        <FORM kindOf="standard">safer</FORM>
+        <PHON kindOf="standard">safər</PHON>
     </S>
     <S id="F-L14130-01">
         <FORM kindOf="original" notes="printed p.466 l.30">safrokfrok</FORM>
@@ -4100,11 +4534,16 @@
         <PHON kindOf="standard">saŋ[o|u]ɾiŋ[o|u]ɾ n[o|u] ɾ[o|u]nan</PHON>
         <TRANSL xml:lang="zho">舵</TRANSL>
     </S>
-    <S id="F-L14189-01">
-        <FORM kindOf="original" notes="printed p.468 l.28; root: sa’ifagat">misa'ifagat</FORM>
+    <S id="F-L14189-01" original_root="sa'ifagat" root_id="F-L14189-r01" standard_root="sa'ifangat">
+        <FORM kindOf="original" notes="printed p.468 l.28">misa'ifagat</FORM>
         <FORM kindOf="standard">misa'ifangat</FORM>
         <PHON kindOf="standard">misaʡifaŋat</PHON>
         <TRANSL xml:lang="zho">出汗</TRANSL>
+    </S>
+    <S id="F-L14189-r01" original_root="sa'ifagat" root_id="F-L14189-r01" standard_root="sa'ifangat">
+        <FORM kindOf="original">sa'ifagat</FORM>
+        <FORM kindOf="standard">sa'ifangat</FORM>
+        <PHON kindOf="standard">saʡifaŋat</PHON>
     </S>
     <S id="F-L14268-01">
         <FORM kindOf="original" notes="printed p.471 l.10">sakinkin</FORM>
@@ -4112,8 +4551,8 @@
         <PHON kindOf="standard">sakinkin</PHON>
         <TRANSL xml:lang="zho">鈴，鈴鐺</TRANSL>
     </S>
-    <S id="F-L14276-02">
-        <FORM kindOf="original" notes="printed p.471 l.20; root: sakmot; listed under misakmot">samsam</FORM>
+    <S id="F-L14276-02" original_root="samsam" root_id="F-L14276-02" standard_root="samsam">
+        <FORM kindOf="original" notes="printed p.471 l.20; listed under misakmot">samsam</FORM>
         <FORM kindOf="standard">samsam</FORM>
         <PHON kindOf="standard">samsam</PHON>
         <TRANSL xml:lang="zho">惹討厭</TRANSL>
@@ -4175,23 +4614,22 @@
         <PHON kindOf="standard">sawħin</PHON>
         <TRANSL xml:lang="zho">酒的容器</TRANSL>
     </S>
-    <S id="F-L14509-01">
-        <FORM kindOf="original" notes="printed p.479 l.20; root: sapa">misasapasapa</FORM>
+    <S id="F-L14509-01" original_root="sapa" root_id="F-L14509-r01" standard_root="sapa">
+        <FORM kindOf="original" notes="printed p.479 l.20">misasapasapa</FORM>
         <FORM kindOf="standard">misasapasapa</FORM>
         <PHON kindOf="standard">misasapasapa</PHON>
         <TRANSL xml:lang="zho">猶豫</TRANSL>
+    </S>
+    <S id="F-L14509-r01" original_root="sapa" root_id="F-L14509-r01" standard_root="sapa">
+        <FORM kindOf="original">sapa</FORM>
+        <FORM kindOf="standard">sapa</FORM>
+        <PHON kindOf="standard">sapa</PHON>
     </S>
     <S id="F-L14525-01">
         <FORM kindOf="original" notes="printed p.479 l.37">sapakelec</FORM>
         <FORM kindOf="standard">sapakelec</FORM>
         <PHON kindOf="standard">sapakəɾəʦ</PHON>
         <TRANSL xml:lang="zho">法律，戒律</TRANSL>
-    </S>
-    <S id="F-L14582-01">
-        <FORM kindOf="original" notes="printed p.481 l.29; root: sapic">misapic</FORM>
-        <FORM kindOf="standard">misapic</FORM>
-        <PHON kindOf="standard">misapiʦ</PHON>
-        <TRANSL xml:lang="zho">說謊</TRANSL>
     </S>
     <S id="F-L14645-01">
         <FORM kindOf="original" notes="printed p.483 l.25–p.483 l.26">saradek</FORM>
@@ -4243,12 +4681,6 @@
         <PHON kindOf="standard">sasiʡsiʡ</PHON>
         <TRANSL xml:lang="zho">用手投水</TRANSL>
     </S>
-    <S id="F-L14747-01">
-        <FORM kindOf="original" notes="printed p.486 l.29; root: sasitef">pasasitef</FORM>
-        <FORM kindOf="standard">pasasitef</FORM>
-        <PHON kindOf="standard">pasasitəf</PHON>
-        <TRANSL xml:lang="zho">使平坦，平整</TRANSL>
-    </S>
     <S id="F-L14756-01">
         <FORM kindOf="original" notes="printed p.486 l.38">sasoaroc</FORM>
         <FORM kindOf="standard">sasoaroc</FORM>
@@ -4267,11 +4699,17 @@
         <PHON kindOf="standard">sas[o|u]raratan</PHON>
         <TRANSL xml:lang="zho">(阿美)公同的房屋</TRANSL>
     </S>
-    <S id="F-L14789-01">
-        <FORM kindOf="original" notes="printed p.487 l.39">satakad</FORM>
+    <S id="F-L14789-01" original_root="takad" root_id="F-L14789-r01" standard_root="takad">
+        <FORM kindOf="original" notes="printed p.487 l.39; printed p.527 l.33">satakad</FORM>
         <FORM kindOf="standard">satakad</FORM>
         <PHON kindOf="standard">sataka[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">為避免工作，獨居</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">為躲避一個工作，離群索居</TRANSL>
+    </S>
+    <S id="F-L14789-r01" original_root="takad" root_id="F-L14789-r01" standard_root="takad">
+        <FORM kindOf="original">takad</FORM>
+        <FORM kindOf="standard">takad</FORM>
+        <PHON kindOf="standard">taka[ɬ|ɮ]</PHON>
     </S>
     <S id="F-L14810-01">
         <FORM kindOf="original" notes="printed p.488 l.25">sa'tian</FORM>
@@ -4285,26 +4723,37 @@
         <PHON kindOf="standard">satim[o|u][o|u]j</PHON>
         <TRANSL xml:lang="zho">織布機</TRANSL>
     </S>
-    <S id="F-L14839-01">
-        <FORM kindOf="original" notes="printed p.489 l.20">satotoh</FORM>
+    <S id="F-L14839-01" original_root="totoh" root_id="F-L14839-r01" standard_root="totoh">
+        <FORM kindOf="original" notes="printed p.489 l.20; printed p.586 l.29">satotoh</FORM>
         <FORM kindOf="standard">satotoh</FORM>
         <PHON kindOf="standard">sat[o|u]t[o|u]ħ</PHON>
         <TRANSL xml:lang="zho">指，食指</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">食指</TRANSL>
     </S>
-    <S id="F-L14875-03">
-        <FORM kindOf="original" notes="printed p.490 l.31; root: saya">masaya</FORM>
+    <S id="F-L14839-r01" original_root="totoh" root_id="F-L14839-r01" standard_root="totoh">
+        <FORM kindOf="original">totoh</FORM>
+        <FORM kindOf="standard">totoh</FORM>
+        <PHON kindOf="standard">t[o|u]t[o|u]ħ</PHON>
+    </S>
+    <S id="F-L14875-03" original_root="saya" root_id="unmarked-L14875-r01" standard_root="saya">
+        <FORM kindOf="original" notes="printed p.490 l.31">masaya</FORM>
         <FORM kindOf="original" ver="alt">mapasaya</FORM>
         <FORM kindOf="standard">masaya</FORM>
         <PHON kindOf="standard">masaja</PHON>
         <FORM kindOf="standard" ver="alt">mapasaya</FORM>
         <TRANSL xml:lang="zho">拉長</TRANSL>
     </S>
-    <S id="F-L14877-01">
-        <FORM kindOf="original" notes="printed p.490 l.34; root: sayaya">masayaya</FORM>
+    <S id="F-L14877-01" original_root="sayaya" root_id="F-L14877-r01" standard_root="sayaya">
+        <FORM kindOf="original" notes="printed p.490 l.34">masayaya</FORM>
         <FORM kindOf="standard">masayaya</FORM>
         <PHON kindOf="standard">masajaja</PHON>
         <TRANSL xml:lang="zho">害怕，怕死了</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">心裡恐懼</TRANSL>
+    </S>
+    <S id="F-L14877-r01" original_root="sayaya" root_id="F-L14877-r01" standard_root="sayaya">
+        <FORM kindOf="original">sayaya</FORM>
+        <FORM kindOf="standard">sayaya</FORM>
+        <PHON kindOf="standard">sajaja</PHON>
     </S>
     <S id="F-L14881-03">
         <FORM kindOf="original" notes="printed p.490 l.38">pala</FORM>
@@ -4374,13 +4823,18 @@
         <TRANSL xml:lang="zho">一種樹的名字</TRANSL>
         <TRANSL xml:lang="lat" notes="scientific name">Liquidambar formosana</TRANSL>
     </S>
-    <S id="F-L14983-01">
-        <FORM kindOf="original" notes="printed p.494 l.25; root: si’er">masi'er</FORM>
+    <S id="F-L14983-01" original_root="si'er" root_id="F-L14983-r01" standard_root="si'er">
+        <FORM kindOf="original" notes="printed p.494 l.25">masi'er</FORM>
         <FORM kindOf="standard">masi'er</FORM>
         <PHON kindOf="standard">masiʡər</PHON>
         <TRANSL xml:lang="zho">弱的</TRANSL>
     </S>
-    <S id="F-L14992-01">
+    <S id="F-L14983-r01" original_root="si'er" root_id="F-L14983-r01" standard_root="si'er">
+        <FORM kindOf="original">si'er</FORM>
+        <FORM kindOf="standard">si'er</FORM>
+        <PHON kindOf="standard">siʡər</PHON>
+    </S>
+    <S id="F-L14992-01" original_root="sifat" root_id="F-L14992-01" standard_root="sifat">
         <FORM kindOf="original" notes="printed p.494 l.34">sifat</FORM>
         <FORM kindOf="standard">sifat</FORM>
         <PHON kindOf="standard">sifat</PHON>
@@ -4441,8 +4895,8 @@
         <PHON kindOf="standard">sinaa[ɬ|ɮ]a</PHON>
         <TRANSL xml:lang="zho">憐憫</TRANSL>
     </S>
-    <S id="F-L15104-01">
-        <FORM kindOf="original" notes="printed p.498 l.32; root: sinafel">dateg</FORM>
+    <S id="F-L15104-01" original_root="sinafel" root_id="unmarked-L03718-01" standard_root="sinafel">
+        <FORM kindOf="original" notes="printed p.498 l.32">dateg</FORM>
         <FORM kindOf="standard">dateng</FORM>
         <PHON kindOf="standard">[ɬ|ɮ]atəŋ</PHON>
         <TRANSL xml:lang="zho">菜餚</TRANSL>
@@ -4454,9 +4908,9 @@
         <TRANSL xml:lang="zho">紅色的衣服</TRANSL>
     </S>
     <S id="F-L15168-01">
-        <FORM kindOf="original" notes="printed p.500 l.35">sirogmag</FORM>
-        <FORM kindOf="standard">sirongmang</FORM>
-        <PHON kindOf="standard">sir[o|u]ŋmaŋ</PHON>
+        <FORM kindOf="original" notes="printed p.500 l.35">siromag</FORM>
+        <FORM kindOf="standard">siromang</FORM>
+        <PHON kindOf="standard">sir[o|u]maŋ</PHON>
         <TRANSL xml:lang="zho">鰻魚</TRANSL>
     </S>
     <S id="F-L15182-01">
@@ -4471,11 +4925,16 @@
         <PHON kindOf="standard">sisɾaʡ</PHON>
         <TRANSL xml:lang="zho">打鼾聲</TRANSL>
     </S>
-    <S id="F-L15194-01">
-        <FORM kindOf="original" notes="printed p.501 l.26; root: sitiwid">misitiwid</FORM>
+    <S id="F-L15194-01" original_root="sitiwid" root_id="F-L15194-r01" standard_root="sitiwid">
+        <FORM kindOf="original" notes="printed p.501 l.26">misitiwid</FORM>
         <FORM kindOf="standard">misitiwid</FORM>
         <PHON kindOf="standard">misitiwi[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">不公正的</TRANSL>
+    </S>
+    <S id="F-L15194-r01" original_root="sitiwid" root_id="F-L15194-r01" standard_root="sitiwid">
+        <FORM kindOf="original">sitiwid</FORM>
+        <FORM kindOf="standard">sitiwid</FORM>
+        <PHON kindOf="standard">sitiwi[ɬ|ɮ]</PHON>
     </S>
     <S id="F-L15197-01">
         <FORM kindOf="original" notes="printed p.501 l.29">sitnac</FORM>
@@ -4504,13 +4963,13 @@
         <TRANSL xml:lang="zho">有抽筋</TRANSL>
     </S>
     <S id="F-L15296-01">
-        <FORM kindOf="original" notes="printed p.504 l.38">smilic</FORM>
-        <FORM kindOf="standard">smilic</FORM>
-        <PHON kindOf="standard">smiɾiʦ</PHON>
+        <FORM kindOf="original" notes="printed p.504 l.38">smlic</FORM>
+        <FORM kindOf="standard">smlic</FORM>
+        <PHON kindOf="standard">smɾiʦ</PHON>
         <TRANSL xml:lang="zho">滑時跌倒，滑溜</TRANSL>
     </S>
-    <S id="F-L15325-02">
-        <FORM kindOf="original" notes="printed p.505 l.37; root: so’ayaw">misaso'ayaw</FORM>
+    <S id="F-L15325-02" original_root="so'ayaw" root_id="unmarked-L15325-r01" standard_root="so'ayaw">
+        <FORM kindOf="original" notes="printed p.505 l.37">misaso'ayaw</FORM>
         <FORM kindOf="standard">misaso'ayaw</FORM>
         <PHON kindOf="standard">misas[o|u]ʡajaw</PHON>
         <TRANSL xml:lang="zho">悄聲說話</TRANSL>
@@ -4527,12 +4986,17 @@
         <PHON kindOf="standard">s[o|u]ŋətan</PHON>
         <TRANSL xml:lang="zho">鼻子</TRANSL>
     </S>
-    <S id="F-L15388-01">
-        <FORM kindOf="original" notes="printed p.507 l.41; root: soked">masoked</FORM>
+    <S id="F-L15388-01" original_root="soked" root_id="F-L15388-r01" standard_root="soked">
+        <FORM kindOf="original" notes="printed p.507 l.41">masoked</FORM>
         <FORM kindOf="standard">masoked</FORM>
         <PHON kindOf="standard">mas[o|u]kə[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">洗過後縮</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">縮收</TRANSL>
+    </S>
+    <S id="F-L15388-r01" original_root="soked" root_id="F-L15388-r01" standard_root="soked">
+        <FORM kindOf="original">soked</FORM>
+        <FORM kindOf="standard">soked</FORM>
+        <PHON kindOf="standard">s[o|u]kə[ɬ|ɮ]</PHON>
     </S>
     <S id="F-L15389-01">
         <FORM kindOf="original" notes="printed p.507 l.42">sokel</FORM>
@@ -4540,22 +5004,16 @@
         <PHON kindOf="standard">s[o|u]kəɾ</PHON>
         <TRANSL xml:lang="zho">皺紋</TRANSL>
     </S>
-    <S id="F-L15429-02">
-        <FORM kindOf="original" notes="printed p.509 l.21; root: solot">sasolot</FORM>
+    <S id="F-L15429-02" original_root="solot" root_id="F-L15430-01" standard_root="solot">
+        <FORM kindOf="original" notes="printed p.509 l.21">sasolot</FORM>
         <FORM kindOf="standard">sasolot</FORM>
         <PHON kindOf="standard">sas[o|u]ɾ[o|u]t</PHON>
         <TRANSL xml:lang="zho">罰金</TRANSL>
     </S>
-    <S id="F-L15430-01">
-        <FORM kindOf="original" notes="printed p.509 l.22">solot</FORM>
+    <S id="F-L15430-01" original_root="solot" root_id="F-L15430-01" standard_root="solot">
+        <FORM kindOf="original" notes="printed p.509 l.22; = misasosolot to hanhan">solot</FORM>
         <FORM kindOf="standard">solot</FORM>
         <PHON kindOf="standard">s[o|u]ɾ[o|u]t</PHON>
-    </S>
-    <S id="F-L15430-02">
-        <FORM kindOf="original" notes="printed p.509 l.22; listed under solot">misasosolot to hanhan</FORM>
-        <FORM kindOf="standard">misasosolot to hanhan</FORM>
-        <PHON kindOf="standard">misas[o|u]s[o|u]ɾ[o|u]t t[o|u] ħanħan</PHON>
-        <TRANSL xml:lang="zho">死，死亡</TRANSL>
     </S>
     <S id="F-L15430-03">
         <FORM kindOf="original" notes="printed p.509 l.22; listed under solot">midpoc</FORM>
@@ -4569,8 +5027,8 @@
         <PHON kindOf="standard">s[o|u]mawa[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">離職</TRANSL>
     </S>
-    <S id="F-L15445-01">
-        <FORM kindOf="original" notes="printed p.510 l.07; root: son">mison</FORM>
+    <S id="F-L15445-01" original_root="son" root_id="unmarked-L15445-r01" standard_root="son">
+        <FORM kindOf="original" notes="printed p.510 l.07">mison</FORM>
         <FORM kindOf="standard">mison</FORM>
         <PHON kindOf="standard">mis[o|u]n</PHON>
         <TRANSL xml:lang="zho">沸騰前的水響</TRANSL>
@@ -4586,6 +5044,12 @@
         <FORM kindOf="standard">spel</FORM>
         <PHON kindOf="standard">spəɾ</PHON>
         <TRANSL xml:lang="zho">堤</TRANSL>
+    </S>
+    <S id="F-L15564-s115-01">
+        <FORM kindOf="original" notes="printed p.514 l.13; restored from the scan (marked blank in the 2020 proofreading DB)">spiporo</FORM>
+        <FORM kindOf="standard">spiporo</FORM>
+        <PHON kindOf="standard">spip[o|u]r[o|u]</PHON>
+        <TRANSL xml:lang="zho">分開</TRANSL>
     </S>
     <S id="F-L15565-01">
         <FORM kindOf="original" notes="printed p.514 l.14">spo</FORM>
@@ -4657,7 +5121,7 @@
         <TRANSL xml:lang="zho" ver="alt">深鋤</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">挖除</TRANSL>
     </S>
-    <S id="F-L15737-01">
+    <S id="F-L15737-01" original_root="tafi" root_id="F-L15737-01" standard_root="tafi">
         <FORM kindOf="original" notes="printed p.521 l.38">tafi</FORM>
         <FORM kindOf="standard">tafi</FORM>
         <PHON kindOf="standard">tafi</PHON>
@@ -4681,13 +5145,18 @@
         <PHON kindOf="standard">tafraʦ</PHON>
         <TRANSL xml:lang="zho">皮膚病</TRANSL>
     </S>
-    <S id="F-L15772-01">
-        <FORM kindOf="original" notes="printed p.523 l.08; root: tagal">makatagal</FORM>
+    <S id="F-L15772-01" original_root="tagal" root_id="F-L15772-r01" standard_root="tangal">
+        <FORM kindOf="original" notes="printed p.523 l.08">makatagal</FORM>
         <FORM kindOf="original" ver="alt">makata'gad</FORM>
         <FORM kindOf="standard">makatangal</FORM>
         <PHON kindOf="standard">makataŋaɾ</PHON>
         <FORM kindOf="standard" ver="alt">makata'ngad</FORM>
         <TRANSL xml:lang="zho">黎明</TRANSL>
+    </S>
+    <S id="F-L15772-r01" original_root="tagal" root_id="F-L15772-r01" standard_root="tangal">
+        <FORM kindOf="original">tagal</FORM>
+        <FORM kindOf="standard">tangal</FORM>
+        <PHON kindOf="standard">taŋaɾ</PHON>
     </S>
     <S id="F-L15775-01">
         <FORM kindOf="original" notes="printed p.523 l.12">tagar</FORM>
@@ -4702,30 +5171,19 @@
         <TRANSL xml:lang="zho">自撞，碰撞</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">撞擊</TRANSL>
     </S>
-    <S id="F-L15846-01">
-        <FORM kindOf="original" notes="printed p.525 l.31">tahcfaay</FORM>
+    <S id="F-L15846-01" original_root="cfa" root_id="unmarked-L01518-r01" standard_root="cfa">
+        <FORM kindOf="original" notes="printed p.525 l.31; printed p.051 l.14">tahcfaay</FORM>
         <FORM kindOf="standard">tahcfaay</FORM>
         <PHON kindOf="standard">taħʦfaaj</PHON>
         <TRANSL xml:lang="zho">犯罪的，有罪的</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">有罪的</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">犯罪的</TRANSL>
     </S>
     <S id="F-L15861-01">
         <FORM kindOf="original" notes="printed p.526 l.19">tahkaray</FORM>
         <FORM kindOf="standard">tahkaray</FORM>
         <PHON kindOf="standard">taħkaraj</PHON>
         <TRANSL xml:lang="zho">蟾蜍</TRANSL>
-    </S>
-    <S id="F-L15895-01">
-        <FORM kindOf="original" notes="printed p.527 l.24; root: ta’irag">misata'irag</FORM>
-        <FORM kindOf="standard">misata'irang</FORM>
-        <PHON kindOf="standard">misataʡiraŋ</PHON>
-        <TRANSL xml:lang="zho">恨自己的罪</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">懊悔，後悔</TRANSL>
-    </S>
-    <S id="F-L15904-01">
-        <FORM kindOf="original" notes="printed p.527 l.33; root: takad">satakad</FORM>
-        <FORM kindOf="standard">satakad</FORM>
-        <PHON kindOf="standard">sataka[ɬ|ɮ]</PHON>
-        <TRANSL xml:lang="zho">為躲避一個工作，離群索居</TRANSL>
     </S>
     <S id="F-L15906-01">
         <FORM kindOf="original" notes="printed p.527 l.35">takagkagan</FORM>
@@ -4772,11 +5230,16 @@
         <PHON kindOf="standard">tak[o|u]ɾiɾ</PHON>
         <TRANSL xml:lang="zho">兔子</TRANSL>
     </S>
-    <S id="F-L15997-01">
-        <FORM kindOf="original" notes="printed p.531 l.15; root: taladot">talahnot</FORM>
+    <S id="F-L15997-01" original_root="taladot" root_id="F-L15997-r01" standard_root="taladot">
+        <FORM kindOf="original" notes="printed p.531 l.15">talahnot</FORM>
         <FORM kindOf="standard">talahnot</FORM>
         <PHON kindOf="standard">taɾaħn[o|u]t</PHON>
         <TRANSL xml:lang="zho">陷入流沙或泥潭的</TRANSL>
+    </S>
+    <S id="F-L15997-r01" original_root="taladot" root_id="F-L15997-r01" standard_root="taladot">
+        <FORM kindOf="original">taladot</FORM>
+        <FORM kindOf="standard">taladot</FORM>
+        <PHON kindOf="standard">taɾa[ɬ|ɮ][o|u]t</PHON>
     </S>
     <S id="F-L16072-01">
         <FORM kindOf="original" notes="printed p.533 l.32">talin</FORM>
@@ -4808,13 +5271,6 @@
         <FORM kindOf="standard">tamiya</FORM>
         <PHON kindOf="standard">tamija</PHON>
         <TRANSL xml:lang="zho">點名</TRANSL>
-    </S>
-    <S id="F-L16149-01">
-        <FORM kindOf="original" notes="printed p.536 l.22; root: tamlac">misatamlac</FORM>
-        <FORM kindOf="standard">misatamlac</FORM>
-        <PHON kindOf="standard">misatamɾaʦ</PHON>
-        <TRANSL xml:lang="zho">淨禮</TRANSL>
-        <TRANSL xml:lang="zho" ver="alt">洗身(手)禮</TRANSL>
     </S>
     <S id="F-L16189-01">
         <FORM kindOf="original" notes="printed p.538 l.11">tanen</FORM>
@@ -4861,7 +5317,7 @@
         <TRANSL xml:lang="zho">腹瀉</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">腹痛</TRANSL>
     </S>
-    <S id="F-L16349-03">
+    <S id="F-L16349-03" original_root="tared" root_id="F-L16349-03" standard_root="tared">
         <FORM kindOf="original" notes="printed p.543 l.19">tared</FORM>
         <FORM kindOf="standard">tared</FORM>
         <PHON kindOf="standard">tarə[ɬ|ɮ]</PHON>
@@ -4891,11 +5347,16 @@
         <PHON kindOf="standard">tar[o|u]ħ</PHON>
         <TRANSL xml:lang="zho">划槳，划船</TRANSL>
     </S>
-    <S id="F-L16410-01">
-        <FORM kindOf="original" notes="printed p.545 l.29; root: ta’ta’">mita'ta'</FORM>
+    <S id="F-L16410-01" original_root="ta'ta'" root_id="F-L16410-r01" standard_root="ta'ta'">
+        <FORM kindOf="original" notes="printed p.545 l.29">mita'ta'</FORM>
         <FORM kindOf="standard">mita'ta'</FORM>
         <PHON kindOf="standard">mitaʡtaʡ</PHON>
         <TRANSL xml:lang="zho">用刀砍傷</TRANSL>
+    </S>
+    <S id="F-L16410-r01" original_root="ta'ta'" root_id="F-L16410-r01" standard_root="ta'ta'">
+        <FORM kindOf="original">ta'ta'</FORM>
+        <FORM kindOf="standard">ta'ta'</FORM>
+        <PHON kindOf="standard">taʡtaʡ</PHON>
     </S>
     <S id="F-L16436-01">
         <FORM kindOf="original" notes="printed p.546 l.21">tata'isan</FORM>
@@ -4935,18 +5396,23 @@
         <PHON kindOf="standard">tatɾ[o|u]ŋ</PHON>
         <TRANSL xml:lang="lat" notes="scientific name">Abelmoschus moschatus</TRANSL>
     </S>
-    <S id="F-L16553-01">
-        <FORM kindOf="original" notes="printed p.550 l.06–p.550 l.07; root: tatorod">matatorod</FORM>
+    <S id="F-L16553-01" original_root="tatorod" root_id="F-L16553-r01" standard_root="tatorod">
+        <FORM kindOf="original" notes="printed p.550 l.06–p.550 l.07">matatorod</FORM>
         <FORM kindOf="standard">matatorod</FORM>
         <PHON kindOf="standard">matat[o|u]r[o|u][ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">轉交的，轉送的</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">輪流</TRANSL>
     </S>
     <S id="F-L16553-02">
-        <FORM kindOf="original" notes="printed p.550 l.06–p.550 l.07; root: tatorod; listed under matatorod">matatorotorod</FORM>
+        <FORM kindOf="original" notes="printed p.550 l.06–p.550 l.07; listed under matatorod">matatorotorod</FORM>
         <FORM kindOf="standard">matatorotorod</FORM>
         <PHON kindOf="standard">matat[o|u]r[o|u]t[o|u]r[o|u][ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">排隊傳遞東西</TRANSL>
+    </S>
+    <S id="F-L16553-r01" original_root="tatorod" root_id="F-L16553-r01" standard_root="tatorod">
+        <FORM kindOf="original">tatorod</FORM>
+        <FORM kindOf="standard">tatorod</FORM>
+        <PHON kindOf="standard">tat[o|u]r[o|u][ɬ|ɮ]</PHON>
     </S>
     <S id="F-L16594-01">
         <FORM kindOf="original" notes="printed p.551 l.21–p.551 l.22">tayatay</FORM>
@@ -4987,8 +5453,8 @@
         <PHON kindOf="standard">tiħaŋ</PHON>
         <TRANSL xml:lang="zho">叫喊為使動物害怕</TRANSL>
     </S>
-    <S id="F-L16796-02">
-        <FORM kindOf="original" notes="printed p.558 l.25; root: tikeray">mitikeray</FORM>
+    <S id="F-L16796-02" original_root="tikeray" root_id="unmarked-L16796-r01" standard_root="tikeray">
+        <FORM kindOf="original" notes="printed p.558 l.25">mitikeray</FORM>
         <FORM kindOf="standard">mitikeray</FORM>
         <PHON kindOf="standard">mitikəraj</PHON>
         <TRANSL xml:lang="zho">提高</TRANSL>
@@ -5012,11 +5478,16 @@
         <PHON kindOf="standard">tinaʡasan</PHON>
         <TRANSL xml:lang="zho">稻穗</TRANSL>
     </S>
-    <S id="F-L16864-01">
-        <FORM kindOf="original" notes="printed p.560 l.37; root: tinan">matinan o pihinen</FORM>
+    <S id="F-L16864-01" original_root="tinan" root_id="F-L16864-r01" standard_root="tinan">
+        <FORM kindOf="original" notes="printed p.560 l.37">matinan o pihinen</FORM>
         <FORM kindOf="standard">matinan o pihinen</FORM>
         <PHON kindOf="standard">matinan [o|u] piħinən</PHON>
         <TRANSL xml:lang="zho">估價</TRANSL>
+    </S>
+    <S id="F-L16864-r01" original_root="tinan" root_id="F-L16864-r01" standard_root="tinan">
+        <FORM kindOf="original">tinan</FORM>
+        <FORM kindOf="standard">tinan</FORM>
+        <PHON kindOf="standard">tinan</PHON>
     </S>
     <S id="F-L16896-01">
         <FORM kindOf="original" notes="printed p.561 l.35">tipo'</FORM>
@@ -5024,11 +5495,16 @@
         <PHON kindOf="standard">tip[o|u]ʡ</PHON>
         <TRANSL xml:lang="zho">選擇</TRANSL>
     </S>
-    <S id="F-L16916-01">
-        <FORM kindOf="original" notes="printed p.562 l.25; root: tirep">mitirep</FORM>
+    <S id="F-L16916-01" original_root="tirep" root_id="F-L16916-r01" standard_root="tirep">
+        <FORM kindOf="original" notes="printed p.562 l.25">mitirep</FORM>
         <FORM kindOf="standard">mitirep</FORM>
         <PHON kindOf="standard">mitirəp</PHON>
         <TRANSL xml:lang="zho">吸走，揩乾</TRANSL>
+    </S>
+    <S id="F-L16916-r01" original_root="tirep" root_id="F-L16916-r01" standard_root="tirep">
+        <FORM kindOf="original">tirep</FORM>
+        <FORM kindOf="standard">tirep</FORM>
+        <PHON kindOf="standard">tirəp</PHON>
     </S>
     <S id="F-L16924-01">
         <FORM kindOf="original" notes="printed p.562 l.36">tirkod</FORM>
@@ -5036,8 +5512,8 @@
         <PHON kindOf="standard">tirk[o|u][ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">短樁，支柱(用為床)</TRANSL>
     </S>
-    <S id="F-L16957-01">
-        <FORM kindOf="original" notes="printed p.563 l.35; root: titi’">matiti'</FORM>
+    <S id="F-L16957-01" original_root="titi'" root_id="unmarked-L16958-r01" standard_root="titi'">
+        <FORM kindOf="original" notes="printed p.563 l.35">matiti'</FORM>
         <FORM kindOf="standard">matiti'</FORM>
         <PHON kindOf="standard">matitiʡ</PHON>
         <TRANSL xml:lang="zho">顫抖的話</TRANSL>
@@ -5048,21 +5524,21 @@
         <PHON kindOf="standard">titiʦ</PHON>
         <TRANSL xml:lang="zho">禁食</TRANSL>
     </S>
-    <S id="F-L16969-01">
-        <FORM kindOf="original" notes="printed p.564 l.13; root: tiwid">matatiwid</FORM>
+    <S id="F-L16969-01" original_root="tiwid" root_id="unmarked-L16965-01" standard_root="tiwid">
+        <FORM kindOf="original" notes="printed p.564 l.13">matatiwid</FORM>
         <FORM kindOf="standard">matatiwid</FORM>
         <PHON kindOf="standard">matatiwi[ɬ|ɮ]</PHON>
         <TRANSL xml:lang="zho">不公平的份</TRANSL>
     </S>
-    <S id="F-L17008-01">
-        <FORM kindOf="original" notes="printed p.565 l.31; root: tkel">misatkel</FORM>
+    <S id="F-L17008-01" original_root="tkel" root_id="T-L10521-r01" standard_root="tkel">
+        <FORM kindOf="original" notes="printed p.565 l.31">misatkel</FORM>
         <FORM kindOf="standard">misatkel</FORM>
         <PHON kindOf="standard">misatkəɾ</PHON>
         <TRANSL xml:lang="zho">禁食</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">小齋</TRANSL>
     </S>
-    <S id="F-L17008-03">
-        <FORM kindOf="original" notes="printed p.565 l.31; root: tkel; listed under misatkel">patkel</FORM>
+    <S id="F-L17008-03" original_root="tkel" root_id="unmarked-L17007-01" standard_root="tkel">
+        <FORM kindOf="original" notes="printed p.565 l.31; listed under misatkel">patkel</FORM>
         <FORM kindOf="standard">patkel</FORM>
         <PHON kindOf="standard">patkəɾ</PHON>
         <TRANSL xml:lang="zho">不要吃飯</TRANSL>
@@ -5073,7 +5549,7 @@
         <PHON kindOf="standard">ʡtkiw</PHON>
         <TRANSL xml:lang="zho">辣椒</TRANSL>
     </S>
-    <S id="F-L17032-01">
+    <S id="F-L17032-01" original_root="tko" root_id="F-L17032-01" standard_root="tko">
         <FORM kindOf="original" notes="printed p.566 l.23">tko</FORM>
         <FORM kindOf="standard">tko</FORM>
         <PHON kindOf="standard">tk[o|u]</PHON>
@@ -5105,17 +5581,22 @@
         <TRANSL xml:lang="zho">平滑的</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">光滑的</TRANSL>
     </S>
-    <S id="F-L17128-01">
-        <FORM kindOf="original" notes="printed p.569 l.35; root: tnac">citnac</FORM>
+    <S id="F-L17128-01" original_root="tnac" root_id="unmarked-L17129-r01" standard_root="tnac">
+        <FORM kindOf="original" notes="printed p.569 l.35">citnac</FORM>
         <FORM kindOf="standard">citnac</FORM>
         <PHON kindOf="standard">ʦitnaʦ</PHON>
         <TRANSL xml:lang="zho">燒得很旺的</TRANSL>
     </S>
-    <S id="F-L17171-01">
-        <FORM kindOf="original" notes="printed p.571 l.19; root: toah">ci toah</FORM>
+    <S id="F-L17171-01" original_root="toah" root_id="F-L17171-r01" standard_root="toah">
+        <FORM kindOf="original" notes="printed p.571 l.19">ci toah</FORM>
         <FORM kindOf="standard">ci toah</FORM>
         <PHON kindOf="standard">ʦi t[o|u]aħ</PHON>
         <TRANSL xml:lang="zho">樹膠</TRANSL>
+    </S>
+    <S id="F-L17171-r01" original_root="toah" root_id="F-L17171-r01" standard_root="toah">
+        <FORM kindOf="original">toah</FORM>
+        <FORM kindOf="standard">toah</FORM>
+        <PHON kindOf="standard">t[o|u]aħ</PHON>
     </S>
     <S id="F-L17190-02">
         <FORM kindOf="original" notes="printed p.571 l.42">todal</FORM>
@@ -5186,18 +5667,28 @@
         <PHON kindOf="standard">t[o|u]ʡər</PHON>
         <TRANSL xml:lang="zho">無患的</TRANSL>
     </S>
-    <S id="F-L17290-01">
-        <FORM kindOf="original" notes="printed p.575 l.22; root: tokararan">pitokararan</FORM>
+    <S id="F-L17290-01" original_root="tokararan" root_id="F-L17290-r01" standard_root="tokararan">
+        <FORM kindOf="original" notes="printed p.575 l.22">pitokararan</FORM>
         <FORM kindOf="standard">pitokararan</FORM>
         <PHON kindOf="standard">pit[o|u]kararan</PHON>
         <TRANSL xml:lang="zho">忠實的</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">確信的</TRANSL>
     </S>
-    <S id="F-L17297-01">
-        <FORM kindOf="original" notes="printed p.575 l.31; root: toker">satoker</FORM>
+    <S id="F-L17290-r01" original_root="tokararan" root_id="F-L17290-r01" standard_root="tokararan">
+        <FORM kindOf="original">tokararan</FORM>
+        <FORM kindOf="standard">tokararan</FORM>
+        <PHON kindOf="standard">t[o|u]kararan</PHON>
+    </S>
+    <S id="F-L17297-01" original_root="toker" root_id="F-L17297-r01" standard_root="toker">
+        <FORM kindOf="original" notes="printed p.575 l.31">satoker</FORM>
         <FORM kindOf="standard">satoker</FORM>
         <PHON kindOf="standard">sat[o|u]kər</PHON>
         <TRANSL xml:lang="zho">撓鉤</TRANSL>
+    </S>
+    <S id="F-L17297-r01" original_root="toker" root_id="F-L17297-r01" standard_root="toker">
+        <FORM kindOf="original">toker</FORM>
+        <FORM kindOf="standard">toker</FORM>
+        <PHON kindOf="standard">t[o|u]kər</PHON>
     </S>
     <S id="F-L17300-01">
         <FORM kindOf="original" notes="printed p.575 l.35">tokic</FORM>
@@ -5220,7 +5711,7 @@
         <TRANSL xml:lang="zho" ver="alt">織軸[紡]</TRANSL>
     </S>
     <S id="F-L17397-02">
-        <FORM kindOf="original" notes="printed p.579 l.11–p.579 l.14; sense 2">tohman</FORM>
+        <FORM kindOf="original" notes="printed p.579 l.11–p.579 l.14">tohman</FORM>
         <FORM kindOf="standard">tohman</FORM>
         <PHON kindOf="standard">t[o|u]ħman</PHON>
         <TRANSL xml:lang="zho">黑暗</TRANSL>
@@ -5239,7 +5730,7 @@
         <PHON kindOf="standard">t[o|u]mnək</PHON>
         <TRANSL xml:lang="zho">沉沒</TRANSL>
     </S>
-    <S id="F-L17442-01">
+    <S id="F-L17442-01" original_root="tomtom" root_id="F-L17442-01" standard_root="tomtom">
         <FORM kindOf="original" notes="printed p.580 l.30–p.580 l.31">tomtom</FORM>
         <FORM kindOf="standard">tomtom</FORM>
         <PHON kindOf="standard">t[o|u]mt[o|u]m</PHON>
@@ -5252,12 +5743,17 @@
         <PHON kindOf="standard">t[o|u]nat[o|u]n</PHON>
         <TRANSL xml:lang="zho">陷入的在流沙：挫傷 ，打腫的 ( 青腫)</TRANSL>
     </S>
-    <S id="F-L17471-01">
-        <FORM kindOf="original" notes="printed p.581 l.29; root: tonoh">matonoh</FORM>
+    <S id="F-L17471-01" original_root="tonoh" root_id="F-L17471-r01" standard_root="tonoh">
+        <FORM kindOf="original" notes="printed p.581 l.29">matonoh</FORM>
         <FORM kindOf="standard">matonoh</FORM>
         <PHON kindOf="standard">mat[o|u]n[o|u]ħ</PHON>
         <TRANSL xml:lang="zho">崩塌，坍塌</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">陷落</TRANSL>
+    </S>
+    <S id="F-L17471-r01" original_root="tonoh" root_id="F-L17471-r01" standard_root="tonoh">
+        <FORM kindOf="original">tonoh</FORM>
+        <FORM kindOf="standard">tonoh</FORM>
+        <PHON kindOf="standard">t[o|u]n[o|u]ħ</PHON>
     </S>
     <S id="F-L17474-01">
         <FORM kindOf="original" notes="printed p.581 l.32">tonrep</FORM>
@@ -5283,12 +5779,6 @@
         <FORM kindOf="standard">torang</FORM>
         <PHON kindOf="standard">t[o|u]raŋ</PHON>
         <TRANSL xml:lang="zho">增加，增大</TRANSL>
-    </S>
-    <S id="F-L17544-01">
-        <FORM kindOf="original" notes="printed p.584 l.19; root: torod">patatorod</FORM>
-        <FORM kindOf="standard">patatorod</FORM>
-        <PHON kindOf="standard">patat[o|u]r[o|u][ɬ|ɮ]</PHON>
-        <TRANSL xml:lang="zho">腳手架</TRANSL>
     </S>
     <S id="F-L17546-01">
         <FORM kindOf="original" notes="printed p.584 l.21">torohiyac</FORM>
@@ -5321,23 +5811,22 @@
         <PHON kindOf="standard">mipit[o|u]s[o|u]ɾ</PHON>
         <TRANSL xml:lang="zho">跪下</TRANSL>
     </S>
-    <S id="F-L17609-01">
-        <FORM kindOf="original" notes="printed p.586 l.29; root: totoh">satotoh</FORM>
-        <FORM kindOf="standard">satotoh</FORM>
-        <PHON kindOf="standard">sat[o|u]t[o|u]ħ</PHON>
-        <TRANSL xml:lang="zho">食指</TRANSL>
-    </S>
-    <S id="F-L17615-01">
-        <FORM kindOf="original" notes="printed p.586 l.35; root: towa’">mitowa'</FORM>
+    <S id="F-L17615-01" original_root="towa'" root_id="unmarked-L17168-03" standard_root="towa'">
+        <FORM kindOf="original" notes="printed p.586 l.35">mitowa'</FORM>
         <FORM kindOf="standard">mitowa'</FORM>
         <PHON kindOf="standard">mit[o|u]waʡ</PHON>
         <TRANSL xml:lang="zho">張嘴，開口</TRANSL>
     </S>
-    <S id="F-L17620-01">
-        <FORM kindOf="original" notes="printed p.586 l.40; root: towatowal">mistowatowal</FORM>
+    <S id="F-L17620-01" original_root="towatowal" root_id="F-L17620-r01" standard_root="towatowal">
+        <FORM kindOf="original" notes="printed p.586 l.40">mistowatowal</FORM>
         <FORM kindOf="standard">mistowatowal</FORM>
         <PHON kindOf="standard">mist[o|u]wat[o|u]waɾ</PHON>
         <TRANSL xml:lang="zho">流浪，漂泊</TRANSL>
+    </S>
+    <S id="F-L17620-r01" original_root="towatowal" root_id="F-L17620-r01" standard_root="towatowal">
+        <FORM kindOf="original">towatowal</FORM>
+        <FORM kindOf="standard">towatowal</FORM>
+        <PHON kindOf="standard">t[o|u]wat[o|u]waɾ</PHON>
     </S>
     <S id="F-L17649-01">
         <FORM kindOf="original" notes="printed p.587 l.36">tpog</FORM>
@@ -5346,7 +5835,7 @@
         <TRANSL xml:lang="zho">木桶</TRANSL>
     </S>
     <S id="F-L17655-02">
-        <FORM kindOf="original" notes="printed p.588 l.08; root: trak">tra'</FORM>
+        <FORM kindOf="original" notes="printed p.588 l.08">tra'</FORM>
         <FORM kindOf="standard">tra'</FORM>
         <PHON kindOf="standard">traʡ</PHON>
         <TRANSL xml:lang="zho">落下來的，掉下來的</TRANSL>
@@ -5359,18 +5848,28 @@
         <TRANSL xml:lang="zho">開耕地</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">開一條路</TRANSL>
     </S>
-    <S id="F-L17691-01">
-        <FORM kindOf="original" notes="printed p.589 l.26; root: twed">masasitwed amadiw</FORM>
+    <S id="F-L17691-01" original_root="twed" root_id="F-L17691-r01" standard_root="twed">
+        <FORM kindOf="original" notes="printed p.589 l.26">masasitwed amadiw</FORM>
         <FORM kindOf="standard">masasitwed amadiw</FORM>
         <PHON kindOf="standard">masasitwə[ɬ|ɮ] ama[ɬ|ɮ]iw</PHON>
         <TRANSL xml:lang="zho">交錯的歌唱</TRANSL>
     </S>
-    <S id="F-L17713-01">
-        <FORM kindOf="original" notes="printed p.590 l.33; root: waday">miwaday</FORM>
+    <S id="F-L17691-r01" original_root="twed" root_id="F-L17691-r01" standard_root="twed">
+        <FORM kindOf="original">twed</FORM>
+        <FORM kindOf="standard">twed</FORM>
+        <PHON kindOf="standard">twə[ɬ|ɮ]</PHON>
+    </S>
+    <S id="F-L17713-01" original_root="waday" root_id="F-L17713-r01" standard_root="waday">
+        <FORM kindOf="original" notes="printed p.590 l.33">miwaday</FORM>
         <FORM kindOf="standard">miwaday</FORM>
         <PHON kindOf="standard">miwa[ɬ|ɮ]aj</PHON>
         <TRANSL xml:lang="zho">拉開</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">評判者，裁判者</TRANSL>
+    </S>
+    <S id="F-L17713-r01" original_root="waday" root_id="F-L17713-r01" standard_root="waday">
+        <FORM kindOf="original">waday</FORM>
+        <FORM kindOf="standard">waday</FORM>
+        <PHON kindOf="standard">wa[ɬ|ɮ]aj</PHON>
     </S>
     <S id="F-L17734-01">
         <FORM kindOf="original" notes="printed p.591 l.24">wa'ig</FORM>
@@ -5403,17 +5902,22 @@
         <PHON kindOf="standard">ʡj[o|u]t</PHON>
         <TRANSL xml:lang="zho">打旋的水</TRANSL>
     </S>
-    <S id="F-L17915-01">
-        <FORM kindOf="original" notes="printed p.598 l.28; root: yoyag">mayoyag</FORM>
+    <S id="F-L17915-01" original_root="yoyag" root_id="unmarked-L17914-r01" standard_root="yoyang">
+        <FORM kindOf="original" notes="printed p.598 l.28">mayoyag</FORM>
         <FORM kindOf="standard">mayoyang</FORM>
         <PHON kindOf="standard">maj[o|u]jaŋ</PHON>
         <TRANSL xml:lang="zho">發怒</TRANSL>
         <TRANSL xml:lang="zho" ver="alt">侮辱</TRANSL>
     </S>
-    <S id="F-L17916-s1-01">
-        <FORM kindOf="original" notes="printed p.598 l.29–p.598 l.30; root: ’yo’yo">mi'yo'yo</FORM>
+    <S id="F-L17916-s1-01" original_root="'yo'yo" root_id="F-L17916-s1-r01" standard_root="'yo'yo">
+        <FORM kindOf="original" notes="printed p.598 l.29–p.598 l.30">mi'yo'yo</FORM>
         <FORM kindOf="standard">mi'yo'yo</FORM>
         <PHON kindOf="standard">miʡj[o|u]ʡj[o|u]</PHON>
         <TRANSL xml:lang="zho">重新豎直一倨傾斜的房屋</TRANSL>
+    </S>
+    <S id="F-L17916-s1-r01" original_root="'yo'yo" root_id="F-L17916-s1-r01" standard_root="'yo'yo">
+        <FORM kindOf="original">'yo'yo</FORM>
+        <FORM kindOf="standard">'yo'yo</FORM>
+        <PHON kindOf="standard">ʡj[o|u]ʡj[o|u]</PHON>
     </S>
 </TEXT>

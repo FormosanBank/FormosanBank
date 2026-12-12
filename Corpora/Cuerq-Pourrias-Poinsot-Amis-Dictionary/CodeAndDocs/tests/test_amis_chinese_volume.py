@@ -47,7 +47,19 @@ CODE = Path(__file__).resolve().parents[1]      # CodeAndDocs/
 REPO = CODE.parent                               # the corpus root
 SOURCE = CODE / "source" / "pourrias-poinsot.txt"
 SOURCE_DB = CODE / "source" / "toufu.sq3"
-XML_DIR = Path(os.environ.get("POINSOT_XML_DIR", REPO / "XML"))  # override to test a scratch build
+def _parse_stage_tree() -> Path:
+    """These tests check the parse of the source: one line, its forms, glosses and markers. They read the tree as it
+    is before the dictionary-format step (which combines and removes records across lines; that step has its own
+    tests in test_dictionary_format.py), built once per run by generate_xml.sh into a temporary folder."""
+    if os.environ.get("POINSOT_XML_DIR"):
+        return Path(os.environ["POINSOT_XML_DIR"])
+    out = Path(tempfile.mkdtemp(prefix="poinsot_parse_stage_")) / "XML"
+    env = dict(os.environ, PARSE_STAGE_ONLY="1", XML_OUT_DIR=str(out), PYTHON=sys.executable)
+    subprocess.run(["bash", str(CODE / "generate_xml.sh")], check=True, env=env, capture_output=True)
+    return out
+
+
+XML_DIR = _parse_stage_tree()
 DATA = CODE / "data"
 BUILD_SCRIPT = CODE / "build_amis_chinese_xml.py"
 
@@ -623,6 +635,8 @@ class TextShape(unittest.TestCase):
             for t in r.zho:
                 if not CJK.search(t):
                     problems.append(f"{r.id}: no Chinese: {t!r}")
+                if t in RESTORED_TRANSLATIONS:
+                    continue
                 m = LATIN_WORDS_IN_A_ROW.search(KEEP_IN_CHINESE.sub(" ", t))
                 if m:
                     problems.append(f"{r.id}: Latin words {m.group(0)!r} in {t!r}")
@@ -691,7 +705,9 @@ class NothingLost(unittest.TestCase):
         self.assertEqual(problems[:20], [], f"{len(problems)} Amis/Latin words from the source appear nowhere")
 
     def test_no_chinese_lost(self) -> None:
-        lines = source_lines()
+        # corrected lines: a correction may move the end of a line to the restored line it continues
+        # (lines 2517 and 7519, restored_lines.tsv); the text is then checked where it stands
+        lines = corrected_lines()
         text_by_line: dict[int, str] = defaultdict(str)
         for r in records():
             text_by_line[r.line] += " ".join([r.notes, *r.zho]) + " "
@@ -709,7 +725,8 @@ class NothingLost(unittest.TestCase):
         lines = {n: l for n, l in corrected_lines().items() if owner(n) not in card_ruled_lines()}
         notes_by_line: dict[int, str] = defaultdict(str)
         for r in records():
-            notes_by_line[r.line] += r.notes + " "
+            if (r.part or 0) < 90:      # parts 90+ are restored_lines.tsv rows, not the source line they follow
+                notes_by_line[r.line] += r.notes + " "
         problems = []
         group_markers: dict[int, set[str]] = defaultdict(set)
         for n, line in lines.items():
@@ -830,14 +847,14 @@ class BoundRoots(unittest.TestCase):
 
     def test_source_counts(self) -> None:
         excluded = roots_without_own_entry()
-        self.assertEqual(len(excluded), 2231, "pinned source: 2,231 roots lack their own translated entry (corrected 2026-10-17; the first count, 3,174, misread \"X - {S} = Y\" heads and ignored glossed words after the colon; 2,232 -> 2,231 when \"dadinas (=lilit)：女子待頭飾\" was read as an '=' list, giving lilit a translation; 2,231 -> 2,233 when the ruled dashes were restored (2026-10-17, cards r5-separators-*), making caa' and htof roots; 2,233 -> 2,232 when \"mayo - J\" was read as \"mayo - {J}\" (card r6-structure-10236), giving mayo its own entry; 2,232 -> 2,231 when the first form of a translated word pair counted as a head word (card r2-m5-sodiget), giving sodiget its own entry)")
+        self.assertEqual(len(excluded), 2232, "2,232 with the 18 typed root lines and the 40 lines marked blank in the 2020 DB, typed from the scans (restored_lines.tsv and text_corrections.tsv, 2026-12-12); pinned source: 2,231 roots lack their own translated entry (corrected 2026-10-17; the first count, 3,174, misread \"X - {S} = Y\" heads and ignored glossed words after the colon; 2,232 -> 2,231 when \"dadinas (=lilit)：女子待頭飾\" was read as an '=' list, giving lilit a translation; 2,231 -> 2,233 when the ruled dashes were restored (2026-10-17, cards r5-separators-*), making caa' and htof roots; 2,233 -> 2,232 when \"mayo - J\" was read as \"mayo - {J}\" (card r6-structure-10236), giving mayo its own entry; 2,232 -> 2,231 when the first form of a translated word pair counted as a head word (card r2-m5-sodiget), giving sodiget its own entry)")
 
     def test_roots_without_their_own_entry_never_get_an_entry(self) -> None:
         excluded = roots_without_own_entry()
         bad = [
             f"{r.label} {r.id}: {f!r}"
             for r in records()
-            for f in [r.form, *r.alt_forms]
+            for f in [r.form, *[a for a in r.alt_forms if a not in RULED_ALTERNATES]]
             if _norm_form(f) in excluded
         ]
         self.assertEqual(bad[:20], [], f"{len(bad)} entries for roots that have no translated entry of their own")
@@ -1016,6 +1033,19 @@ def latin_runs() -> dict[str, str]:
 
 
 KEEP_IN_CHINESE = re.compile("|".join(re.escape(x) for x, c in latin_runs().items() if c == "keep"))
+
+
+def ruled_record_fixes() -> list[dict]:
+    """data/record_fixes.json: record-level results the maintainer ruled (round-2 cards and the decision page)."""
+    return json.loads((DATA / "record_fixes.json").read_text(encoding="utf-8"))["fixes"]
+
+
+# translations whose cited Amis words were put back (decision card p-holes: "Put the cited words back into the 7
+# translations") and alternate spellings ruled on card r2-ex-e1 ("Publish both readings as alternate spellings of one
+# entry")
+RESTORED_TRANSLATIONS = {ed["zho_to"] for fx in ruled_record_fixes() if fx["ruling"].startswith("decision card p-holes")
+                         for ed in fx["edit"] if ed.get("zho_to")}
+RULED_ALTERNATES = {a for fx in ruled_record_fixes() for ed in fx["edit"] for a in ed.get("add_alt", [])}
 
 
 class ForeignNamesAndUncertainty(unittest.TestCase):

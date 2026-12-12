@@ -1,0 +1,964 @@
+{
+ "about": "Record-level fixes the maintainer ruled (round-2 extraction cards and decision-page cards p-holes and p2-refs, 2026-12-11). Applied by build_amis_chinese_xml.apply_record_fixes after the card rulings. Each fix names its source line; 'remove' and 'edit' name a record by [file label, kind, form] and must each match exactly one record of that line, and every Chinese text named in zho_from and every note named must be there, or the build stops.",
+ "fixes": [
+  {
+   "line": 4775,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "“Maala no ccay"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "maala no 'alomanay"
+    ]
+   ],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "haglac"
+     ],
+     "drop_notes": [
+      "gloss in source: malcad ko ni nialaan, caay pihaglac ko sa'ayaway”"
+     ]
+    }
+   ],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L04775-e02",
+     "form": "“Maala no ccay, maala no 'alomanay；malcad ko ni nialaan, caay pihaglac ko sa'ayaway”",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 7294,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "makirec kona wawa"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "caay kalahad"
+    ]
+   ],
+   "edit": [],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L07294-e01",
+     "form": "makirec kona wawa, caay kalahad",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 8150,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "o maan ko tapag iso"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "iro lagat saca a mapo'i"
+    ]
+   ],
+   "edit": [],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L08150-e01",
+     "form": "o maan ko tapag iso, iro lagat saca a mapo'i",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 8364,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "iso-zy o ina ko sasomowal"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "a malalo ari ko faloco' no safa ako"
+    ]
+   ],
+   "edit": [],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L08364-e01",
+     "form": "iso-zy o ina ko sasomowal, a malalo ari ko faloco' no safa ako",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 9625,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "papiko’koen ko waco"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "talaen ita itini"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "ko’koenkya ayam"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "komaen to pinawali"
+    ]
+   ],
+   "edit": [],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L09625-e01",
+     "form": "papiko’koen ko waco, talaen ita itini",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    },
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L09625-e02",
+     "form": "ko’koenkya ayam, komaen to pinawali",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 10636,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "malakapah to"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "misamola’"
+    ]
+   ],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "examples",
+      "mola’ay iho"
+     ],
+     "form": "malakapah to, misamola’ - mola’ay iho"
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 14876,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "“Tapagaw"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "sayalen ko marorayay”"
+    ]
+   ],
+   "edit": [],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L14876-e02",
+     "form": "“Tapagaw, sayalen ko marorayay”",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 16878,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "moraraw kako"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "tintin han no ina kako a mipalo"
+    ]
+   ],
+   "edit": [],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L16878-e01",
+     "form": "moraraw kako, tintin han no ina kako a mipalo",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 17143,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "mahrek to cigra itini a komaen"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "tayra hca"
+    ],
+    [
+     "unmarked",
+     "examples",
+     "roma a mitnep"
+    ]
+   ],
+   "edit": [
+    {
+     "record": [
+      "S",
+      "examples",
+      "roma a mitnep"
+     ],
+     "form": "mahrek to cigra itini a komaen, tayra hca - roma a mitnep"
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 17845,
+   "ruling": "round-2 card r2-ex-e2, 2026-12-11: \"These are just sentences with commas in them. One example record is what's required. You can tell because the illustrated headword only appears on one side of the comma. So kirec, tintin, and wili have definitions and example sentences. lagat is a root, and \"milagat a mipalo\" is a multiword headword with a definition, followed by an example sentence.\"",
+   "remove": [
+    [
+     "unmarked",
+     "headwords",
+     "mawili to ko cidal"
+    ],
+    [
+     "unmarked",
+     "headwords",
+     "kalomowawad a matayal"
+    ]
+   ],
+   "edit": [],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L17845-e01",
+     "form": "mawili to ko cidal, kalomowawad a matayal",
+     "zho": [],
+     "notes": [
+      "no translation in the source"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 2656,
+   "ruling": "round-2 card r2-ex-e1, 2026-12-11: \"Publish both readings as alternate spellings of one entry\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "dat dat"
+     ],
+     "form": "datdat",
+     "add_alt": [
+      "datadat"
+     ],
+     "drop_notes": [
+      "printed in parentheses: (a)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 16174,
+   "ruling": "round-2 card r2-ex-e1, 2026-12-11: \"Publish both readings as alternate spellings of one entry\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "mah tanam"
+     ],
+     "form": "mahtanam",
+     "add_alt": [
+      "mahatanam"
+     ],
+     "drop_notes": [
+      "printed in parentheses: (a)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 16176,
+   "ruling": "round-2 card r2-ex-e1, 2026-12-11: \"Publish both readings as alternate spellings of one entry\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "mih tanam"
+     ],
+     "form": "mihtanam",
+     "add_alt": [
+      "mihatanam"
+     ],
+     "drop_notes": [
+      "printed in parentheses: (a)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 17776,
+   "ruling": "round-2 card r2-ex-e1, 2026-12-11: \"Publish both readings as alternate spellings of one entry\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "mi sawarawara"
+     ],
+     "form": "misawarawara",
+     "add_alt": [
+      "mipasawarawara"
+     ],
+     "drop_notes": [
+      "printed in parentheses: (pa)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 4077,
+   "ruling": "round-2 card r2-ex-e4, 2026-12-11: \"Rejoin each phrase with its own translation\"",
+   "remove": [
+    [
+     "unmarked",
+     "examples",
+     "a sra"
+    ]
+   ],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "mafohokay (nafohokan)"
+     ],
+     "form": "mafohokay (nafohokan) a sra",
+     "zho_from": "不毛之地",
+     "zho_to": "不能再用的地，無主財產的地"
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 4283,
+   "ruling": "round-2 card r2-ex-e4, 2026-12-11: \"Rejoin each phrase with its own translation\"",
+   "remove": [
+    [
+     "unmarked",
+     "examples",
+     "i tatapagan no kadafo"
+    ]
+   ],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "patayra to kakaenan (toron)"
+     ],
+     "form": "patayra to kakaenan (toron) i tatapagan no kadafo",
+     "zho_from": "提食物",
+     "zho_to": "家長有時候提食物(糯米糕)送到女婿(兒媳)的家"
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 10795,
+   "ruling": "round-2 card r2-ex-e5, 2026-12-11: \"There are two entries. Why not publish both: samtek mitgil {N}：慧心的，持重的人 / na：前綴 (它是介系詞和連接詞的用法)， … - 可以同時用 na 和 to - …\"",
+   "remove": [
+    [
+     "N",
+     "headwords",
+     "Na"
+    ]
+   ],
+   "edit": [
+    {
+     "record": [
+      "N",
+      "headwords",
+      "samtek mitgil"
+     ],
+     "zho_from": "- 可以同時用 na 和 to",
+     "zho_to": null
+    },
+    {
+     "record": [
+      "N",
+      "headwords",
+      "na"
+     ],
+     "add_zho": [
+      "可以同時用 na 和 to",
+      "Na 也表示動詞的前後連結關係和後面的動詞，例"
+     ],
+     "drop_notes": [
+      "root: mtek",
+      "listed under samtek mitgil"
+     ],
+     "origin": "head",
+     "line_root": "",
+     "line_head": "na"
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 5238,
+   "ruling": "decision card p-holes, 2026-12-11: \"Put the cited words back into the 7 translations\" (the translations read as printed)",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "hiwa"
+     ],
+     "zho_from": "呢 (光復鄉特別綴詞 如: ？什麼呢？)",
+     "zho_to": "呢 (光復鄉特別綴詞 如: o maan hiwa？什麼呢？)",
+     "drop_zho_notes": [
+      "source text: o maan hiwa"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 5311,
+   "ruling": "decision card p-holes, 2026-12-11: \"Put the cited words back into the 7 translations\" (the translations read as printed)",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "ho hna"
+     ],
+     "zho_from": "命令式後的嘆號：如同\"haw\"，可是\" \"加強命令式",
+     "zho_to": "命令式後的嘆號：如同\"haw\"，可是\"ho hna\"加強命令式",
+     "drop_zho_notes": [
+      "source text: ho hna"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 5869,
+   "ruling": "decision card p-holes, 2026-12-11: \"Put the cited words back into the 7 translations\" (the translations read as printed)",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "ci ka"
+     ],
+     "zho_from": "外號：隨著\"ka\"的名字和\"ci\"在\"ka\"前面是用為外號： , , , , ,",
+     "zho_to": "外號：隨著\"ka\"的名字和\"ci\"在\"ka\"前面是用為外號：ci Kaogto, ci Katiyad, ci Kafotol, ci Kapaga, ci Kapoti', ci Kaapa",
+     "drop_zho_notes": [
+      "source text: ci Kaogto",
+      "source text: ci Katiyad",
+      "source text: ci Kafotol",
+      "source text: ci Kapaga",
+      "source text: ci Kapoti'",
+      "source text: ci Kaapa"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 13154,
+   "ruling": "decision card p-holes, 2026-12-11: \"Put the cited words back into the 7 translations\" (the translations read as printed)",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "po’ot"
+     ],
+     "zho_from": "他們在青年團不是最高的一組 - 在其他地方他們有別的名宇，如: lakig, , )",
+     "zho_to": "他們在青年團不是最高的一組 - 在其他地方他們有別的名宇，如: lakig, ci kacaway, ci frasay)",
+     "drop_zho_notes": [
+      "source text: ci kacaway",
+      "source text: ci frasay"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 14574,
+   "ruling": "decision card p-holes, 2026-12-11: \"Put the cited words back into the 7 translations\" (the translations read as printed)",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "sapi"
+     ],
+     "zho_from": "補語從句：\"說\"和\"想\"動詞的補語從句，要是將來時，從 …開始",
+     "zho_to": "補語從句：\"說\"和\"想\"動詞的補語從句，要是將來時，從 to sapi…開始",
+     "drop_zho_notes": [
+      "source text: to sapi"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 11145,
+   "ruling": "decision card p-holes, 2026-12-11: \"Put the cited words back into the 7 translations\" (the translations read as printed)",
+   "remove": [
+    [
+     "unmarked",
+     "examples",
+     "“O Hibray a tamdaw cagra saw？ O noranan to kako"
+    ]
+   ],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "nora"
+     ],
+     "zho_from": "？ ” “他們是\"希伯來\"人嗎？我也是",
+     "zho_to": null
+    },
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "nora"
+     ],
+     "zho_from": "他們是\"以色列\"人嗎？我也是”",
+     "zho_to": null
+    }
+   ],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L11145-e02",
+     "form": "“O Hibray a tamdaw cagra saw？ O noranan to kako；o Israel a tamdaw saw？ O noranan kako”",
+     "zho": [
+      "“他們是\"希伯來\"人嗎？我也是；他們是\"以色列\"人嗎？我也是”"
+     ],
+     "notes": [
+      "source: 林下 11,22"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 15478,
+   "ruling": "decision card p-holes, 2026-12-11: \"Put the cited words back into the 7 translations\" (the translations read as printed)",
+   "remove": [
+    [
+     "unmarked",
+     "examples",
+     "“Liyasen nagra kako o tatapagan no ma’oripay a nanom"
+    ]
+   ],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "pisopedan"
+     ],
+     "zho_from": ", ” “他們流棄我一活水的泉源",
+     "zho_to": null
+    },
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "pisopedan"
+     ],
+     "zho_from": "他們控掘不能蓄水的水池”",
+     "zho_to": null
+    }
+   ],
+   "add": [
+    {
+     "label": "unmarked",
+     "kind": "examples",
+     "id": "unmarked-L15478-e01",
+     "form": "“Liyasen nagra kako o tatapagan no ma’oripay a nanom；saga’en nagra ko pisopedan to nanom, to caay ko mamasoped ko nanom a molsa’ay”",
+     "zho": [
+      "“他們流棄我一活水的泉源；他們控掘不能蓄水的水池”"
+     ],
+     "notes": [
+      "source: 耶 2,13"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 8967,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "F",
+      "headwords",
+      "li’li’"
+     ],
+     "zho_from": "瘭疽 = mafotos (糖尿病的一種病症)",
+     "zho_to": "瘭疽",
+     "add_notes": [
+      "= mafotos (糖尿病的一種病症)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 8461,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "S",
+      "headwords",
+      "milisaot"
+     ],
+     "zho_from": "放蕩 = misaloya：亂花錢",
+     "zho_to": "放蕩",
+     "add_notes": [
+      "= misaloya：亂花錢"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 257,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "ahowid"
+     ],
+     "zho_from": "感謝 ( = aray 亦通用)",
+     "zho_to": "感謝",
+     "add_notes": [
+      "= aray 亦通用"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 8531,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "latag"
+     ],
+     "zho_from": "量器，計量單位 = sato (升斗)",
+     "zho_to": "量器，計量單位",
+     "add_notes": [
+      "= sato (升斗)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 8531,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "tpeg"
+     ],
+     "zho_from": "量器，計量單位 = sato (升斗)",
+     "zho_to": "量器，計量單位",
+     "add_notes": [
+      "= sato (升斗)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 11669,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "Padokapoh"
+     ],
+     "zho_from": "花蓮縣瑞穗鄉富源村 = Pailasen (富民)",
+     "zho_to": "花蓮縣瑞穗鄉富源村",
+     "add_notes": [
+      "= Pailasen (富民)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 12180,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "paoror"
+     ],
+     "zho_from": "唆使別人做不正當的事 = paoor",
+     "zho_to": "唆使別人做不正當的事",
+     "add_notes": [
+      "= paoor"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 13083,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "Pokpok"
+     ],
+     "zho_from": "花蓮市仁里村 = Sasarad (古稱南埔)",
+     "zho_to": "花蓮市仁里村",
+     "add_notes": [
+      "= Sasarad (古稱南埔)"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 15395,
+   "ruling": "decision card p2-refs, 2026-12-11: \"move the 12 to the FORM's notes\"",
+   "remove": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "soko"
+     ],
+     "zho_from": "倉庫，糧倉( = ariri)，車庫",
+     "zho_to": "倉庫，糧倉，車庫",
+     "add_notes": [
+      "= ariri"
+     ]
+    }
+   ],
+   "add": []
+  },
+  {
+   "line": 11616,
+   "ruling": "chat 2026-12-12, on three misprints in the book's Chinese: \"correct and write a note on them saying they were corrected\"",
+   "remove": [],
+   "add": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "padagan"
+     ],
+     "zho_from": "籃",
+     "zho_to": "籃",
+     "add_zho_notes": [
+      "corrected; printed 藍"
+     ]
+    },
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "kakonoyan"
+     ],
+     "zho_from": "籃",
+     "zho_to": "籃",
+     "add_zho_notes": [
+      "corrected; printed 藍"
+     ]
+    },
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "takoyodan"
+     ],
+     "zho_from": "籃",
+     "zho_to": "籃",
+     "add_zho_notes": [
+      "corrected; printed 藍"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 11630,
+   "ruling": "chat 2026-12-12, on three misprints in the book's Chinese: \"correct and write a note on them saying they were corrected\"",
+   "remove": [],
+   "add": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "padatkes"
+     ],
+     "zho_from": "很不客氣，很不尊崇",
+     "zho_to": "很不客氣，很不尊崇",
+     "add_zho_notes": [
+      "corrected; printed 很不可氣"
+     ]
+    }
+   ]
+  },
+  {
+   "line": 14903,
+   "ruling": "chat 2026-12-12, on three misprints in the book's Chinese: \"correct and write a note on them saying they were corrected\"",
+   "remove": [],
+   "add": [],
+   "edit": [
+    {
+     "record": [
+      "unmarked",
+      "headwords",
+      "sdig"
+     ],
+     "zho_from": "像聲：跌倒工具柄的聲音",
+     "zho_to": "像聲：跌倒工具柄的聲音",
+     "add_zho_notes": [
+      "corrected; printed 趺倒"
+     ]
+    }
+   ]
+  }
+ ]
+}
