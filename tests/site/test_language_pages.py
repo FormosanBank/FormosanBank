@@ -43,24 +43,83 @@ def test_growth_series_extends_last_state_to_today():
     assert series[-1].date > series[-2].date
 
 
-def _plot_area(svg: str) -> tuple[float, float]:
+def _size_in_inches(svg: str) -> tuple[float, float]:
     root = ET.fromstring(svg)
-    ns = {"s": "http://www.w3.org/2000/svg"}
-    # matplotlib writes the axes background as the first path in <g id="patch_2">
-    patch = root.find(".//s:g[@id='patch_2']/s:path", ns)
-    numbers = [float(n) for n in re.findall(r"-?\d+(?:\.\d+)?", patch.get("d"))]
-    xs, ys = numbers[0::2], numbers[1::2]
-    return max(xs) - min(xs), max(ys) - min(ys)
+    return (float(root.get("width").removesuffix("pt")) / 72, float(root.get("height").removesuffix("pt")) / 72)
 
 
-def test_figure_plot_area_is_twice_as_tall_as_wide_and_log_scaled():
+def test_language_figure_is_wide_and_log_scaled():
+    # Maintainer, 2026-12-12: "Wide (6.4 × 4.0 in)", replacing the tall shape of 2026-10-18.
     svg = lp.render_growth_svg(lp.growth_series(HISTORY, language="Amis"), "Amis: words over time")
-    width, height = _plot_area(svg)
-    assert height / width == pytest.approx(2.0, rel=0.01)
+    assert _size_in_inches(svg) == pytest.approx((6.4, 4.0), abs=0.01)
     for label in ("Total words", "Transcribed words", "Segmented words", "Glossed words"):
         assert label in svg
+    assert "Translated into Mandarin" not in svg
     # log axis: matplotlib labels decade ticks 10^1, 10^2, 10^3
     assert "<!-- $\\mathdefault{10^{2}}$ -->" in svg and "<!-- $\\mathdefault{10^{3}}$ -->" in svg
+
+
+def test_main_figure_adds_mandarin_and_ends_each_line_in_its_value():
+    series = lp.growth_series(HISTORY)
+    assert [p.values["zho_transl_count"] for p in series][:2] == [100, 150]
+    svg = lp.render_growth_svg(series, "All FormosanBank data", main=True)
+    assert _size_in_inches(svg) == pytest.approx((6.4, 4.0), abs=0.01)
+    for label in ("Total words", "Translated into Mandarin", "Transcribed words", "Segmented words", "Glossed words"):
+        assert label in svg
+    # end-of-line values: 1157 total words at c2 -> "1.2k"; 150 Mandarin -> "150"
+    assert "<!-- 1.2k -->" in svg and "<!-- 150 -->" in svg
+
+
+DICT_HISTORY = [
+    {"date": "2026-12-11T00:00:00+00:00", "commit": "d1", "language": "Paiwan", "dialect": "Central",
+     "headwords": "10", "unique_spellings": "9"},
+    {"date": "2026-12-11T00:00:00+00:00", "commit": "d1", "language": "Paiwan", "dialect": "",
+     "headwords": "10", "unique_spellings": "9"},
+    {"date": "2026-12-12T00:00:00+00:00", "commit": "d2", "language": "Amis", "dialect": "Coastal",
+     "headwords": "300", "unique_spellings": "250"},
+    {"date": "2026-12-12T00:00:00+00:00", "commit": "d2", "language": "Amis", "dialect": "unknown",
+     "headwords": "400", "unique_spellings": "390"},
+    {"date": "2026-12-12T00:00:00+00:00", "commit": "d2", "language": "Amis", "dialect": "Xiuguluan",
+     "headwords": "50", "unique_spellings": "50"},
+    {"date": "2026-12-12T00:00:00+00:00", "commit": "d2", "language": "Amis", "dialect": "",
+     "headwords": "750", "unique_spellings": "600"},
+    {"date": "2026-12-12T00:00:00+00:00", "commit": "d2", "language": "Paiwan", "dialect": "Central",
+     "headwords": "10", "unique_spellings": "9"},
+    {"date": "2026-12-12T00:00:00+00:00", "commit": "d2", "language": "Paiwan", "dialect": "",
+     "headwords": "10", "unique_spellings": "9"},
+]
+
+
+def test_dictionary_series_sums_the_pooled_language_rows():
+    all_points = lp.dictionary_series(DICT_HISTORY)
+    assert [(p.values["headwords"], p.values["unique_spellings"]) for p in all_points][:2] == [(10, 9), (760, 609)]
+    amis = lp.dictionary_series(DICT_HISTORY, language="Amis")
+    assert [p.values["headwords"] for p in amis][:2] == [0, 750]
+
+
+def test_dictionary_bars_group_by_language_with_unknown_last():
+    assert lp.dictionary_bars(DICT_HISTORY) == [
+        ("Amis · Coastal", 300, 250), ("Amis · Xiuguluan", 50, 50), ("Amis · unknown", 400, 390),
+        ("Paiwan · Central", 10, 9),
+    ]
+    assert lp.dictionary_bars(DICT_HISTORY, language="Paiwan") == [("Central", 10, 9)]
+    assert lp.dictionary_bars([], language="Amis") == []
+
+
+def test_dictionary_figures_are_written_only_where_there_are_dictionaries(tmp_path):
+    markdown = lp.dictionary_figures_markdown(tmp_path, DICT_HISTORY, language="Amis",
+                                              prefix="amis-", heading="## Dictionaries")
+    assert markdown.startswith("## Dictionaries\n")
+    assert "](figures/amis-dictionaries.svg)" in markdown and "](figures/amis-dictionaries-growth.svg)" in markdown
+    bars = (tmp_path / "amis-dictionaries.svg").read_text(encoding="utf-8")
+    growth = (tmp_path / "amis-dictionaries-growth.svg").read_text(encoding="utf-8")
+    for svg in (bars, growth):
+        assert "Headwords (entries with a definition)" in svg and "Unique spellings (standard)" in svg
+        assert "Glossed words" not in svg and "Segmented words" not in svg
+    assert _size_in_inches(growth) == pytest.approx((6.4, 4.0), abs=0.01)
+    assert lp.dictionary_figures_markdown(tmp_path, DICT_HISTORY, language="Thao",
+                                          prefix="thao-", heading="## Dictionaries") == ""
+    assert not (tmp_path / "thao-dictionaries.svg").exists()
 
 
 def test_figure_survives_all_zero_series():

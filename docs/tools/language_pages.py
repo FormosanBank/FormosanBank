@@ -8,12 +8,20 @@ Generated when the site is built, never committed:
   without a dialect are "unknown"), the corpora with data for it, and a growth
   figure;
 * growth figures for the corpora index page: all data, and all data except
-  the Wikipedias corpus.
+  the Wikipedias corpus;
+* dictionary figures (headwords and unique spellings, by dialect and over
+  time) for the corpora index page and for each language with dictionaries.
 
 Current numbers come from ``statistics/*_corpora_stats.csv`` (via site_stats);
 growth over time from ``statistics/language_history.csv`` (written by
-QC/language_history.py). Figures: x = time, y = words on a log scale, plot area
-twice as tall as it is wide (maintainer, 2026-10-18), four lines.
+QC/language_history.py); dictionary counts from
+``statistics/dictionary_history.csv`` (written by QC/dictionary_history.py).
+
+Figures (maintainer, 2026-12-12, statistics decision page): wide, 6.4 x 4.0
+inches, so that two sit side by side on a laptop screen; log scales. The
+corpora index page's growth figures follow the October 2026 talk figure he
+picked for that page, with a segmented-words line added. Dictionary figures
+show only headwords and unique spellings.
 """
 
 from __future__ import annotations
@@ -42,6 +50,30 @@ SERIES_STYLES = (
     {"linewidth": 5.0, "alpha": 0.45},
     {"linewidth": 1.6},
 )
+# The corpora index page's two growth figures: the talk figure's lines plus
+# segmented words, each line ending in its current value.
+MAIN_SERIES = (
+    ("words", "Total words"),
+    ("zho_transl_count", "Translated into Mandarin"),
+    ("transcribed_words", "Transcribed words"),
+    ("segmented_words", "Segmented words"),
+    ("glossed_words", "Glossed words"),
+)
+MAIN_COLORS = ("#1F2A44", "#B5123A", "#2F6DB5", "#C98A00", "#2E8B57")
+MAIN_STYLES = (
+    {"linewidth": 2.6},
+    {"linewidth": 2.0},
+    {"linewidth": 2.0},
+    {"linewidth": 4.5, "alpha": 0.55, "zorder": 2},
+    {"linewidth": 1.8},
+)
+DICTIONARY_SERIES = (
+    ("headwords", "Headwords (entries with a definition)"),
+    ("unique_spellings", "Unique spellings (standard)"),
+)
+DICTIONARY_COLORS = ("#1F2A44", "#C98A00")
+FIGURE_SIZE = (6.4, 4.0)  # inches; maintainer, 2026-12-12: "Wide (6.4 × 4.0 in)"
+ALL_DIALECTS = ""  # dictionary_history.csv: the dialect of a language's pooled row
 EXCLUDED_FROM_SECOND_FIGURE = frozenset({"Wikipedias"})
 LANGUAGES_DIR = "languages"
 GLOSS_DICTIONARIES = Path(__file__).resolve().parents[2] / "Glossing" / "GlossDictionaries"
@@ -100,27 +132,31 @@ def growth_series(
     language: str | None = None,
     exclude_corpora: frozenset[str] = frozenset(),
 ) -> list[Point]:
-    """One point per commit: the four counts summed over the selected rows.
+    """One point per commit: the counts summed over the selected rows.
 
     Every commit in the history gets a point (a language absent at a commit
     counts zero), so lines don't interpolate across commits that removed data.
     """
+    fields = [f for f, _ in MAIN_SERIES]
     order: list[str] = []
     dates: dict[str, str] = {}
-    sums: dict[str, dict[str, int]] = defaultdict(lambda: dict.fromkeys(f for f, _ in SERIES))
+    sums: dict[str, dict[str, int]] = {}
     for row in history:
         commit = row["commit"]
         if commit not in dates:
             order.append(commit)
             dates[commit] = row["date"]
-            sums[commit] = {f: 0 for f, _ in SERIES}
+            sums[commit] = {f: 0 for f in fields}
         if language is not None and row["language"] != language:
             continue
         if row["corpus"] in exclude_corpora:
             continue
-        for field, _label in SERIES:
-            sums[commit][field] += int(row[field])
-    points = [Point(dt.datetime.fromisoformat(dates[c]), sums[c]) for c in order]
+        for field in fields:
+            sums[commit][field] += int(row.get(field) or 0)
+    return _carry_to_today([Point(dt.datetime.fromisoformat(dates[c]), sums[c]) for c in order])
+
+
+def _carry_to_today(points: list[Point]) -> list[Point]:
     if points:
         # Steps are drawn from each change to the next; carry the last state to
         # today so the most recent change is visible.
@@ -131,46 +167,282 @@ def growth_series(
     return points
 
 
-def render_growth_svg(series: list[Point], title: str, labels: dict[str, str] | None = None) -> str:
-    """The growth figure as SVG text: log y axis, plot area height = 2 x width.
+def _human(value, _position=None) -> str:
+    """1234567 -> 1.2M; 23000 -> 23k."""
+    if value <= 0:
+        return "0"
+    for size, suffix in ((1e9, "B"), (1e6, "M"), (1e3, "k")):
+        if value >= size:
+            q = value / size
+            return f"{q:.0f}{suffix}" if q >= 10 or q == int(q) else f"{q:.1f}{suffix}"
+    return f"{value:.0f}"
 
-    ``labels`` translates the axis label ("ylabel") and the series names
-    (keyed by their English names); translated editions pass it.
-    """
-    labels = labels or {}
+
+def _pyplot():
     import matplotlib
 
     matplotlib.use("Agg")
-    import matplotlib.dates as mdates
     import matplotlib.pyplot as plt
 
     matplotlib.rcParams["svg.hashsalt"] = "formosanbank"
-    fig, ax = plt.subplots(figsize=(5.2, 9.4))
-    ax.set_box_aspect(2)  # plot area: height / width = 2
-    plotted = 0
-    for (field, label), color, style in zip(SERIES, SERIES_COLORS, SERIES_STYLES):
-        xs = [p.date for p in series]
-        # log scale: a zero has no position, so it is a gap in the line
-        ys = [p.values[field] if p.values[field] > 0 else float("nan") for p in series]
-        if any(y == y for y in ys):  # at least one non-NaN
-            ax.plot(xs, ys, label=labels.get(label, label), color=color, drawstyle="steps-post", **style)
-            plotted += 1
-    ax.set_yscale("log")
-    ax.set_title(title, fontsize=12)
-    ax.set_ylabel(labels.get("ylabel", "Words (log scale)"))
-    ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=(1, 7)))
-    ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y-%m"))
-    for tick in ax.get_xticklabels():
-        tick.set_rotation(45)
-        tick.set_horizontalalignment("right")
-    ax.grid(True, which="major", color="#d8dee4", linewidth=0.6)
-    if plotted:
-        ax.legend(loc="upper left", fontsize=9, frameon=False)
+    return matplotlib, plt
+
+
+def _svg(fig, plt) -> str:
     fig.tight_layout()
     buffer = io.StringIO()
     fig.savefig(buffer, format="svg", metadata={"Date": None})
     plt.close(fig)
     return buffer.getvalue()
+
+
+def _end_labels(ax, ends: list[tuple[object, float, str]]) -> None:
+    """Write each line's last value beside its end, nudged apart so none overlap.
+
+    ``ends``: (x, y, colour) per line. Positions are spread in log space, at
+    least a fixed share of the axis's decades apart.
+    """
+    import math
+
+    if not ends:
+        return
+    low, high = ax.get_ylim()
+    gap = 0.065 * (math.log10(high) - math.log10(low))
+    placed: list[float] = []
+    for x, y, colour in sorted(ends, key=lambda end: end[1]):
+        position = math.log10(y)
+        if placed and position - placed[-1] < gap:
+            position = placed[-1] + gap
+        placed.append(position)
+        ax.annotate(_human(y), (x, 10 ** position), xytext=(4, 0), textcoords="offset points",
+                    va="center", color=colour, fontsize=9.5, fontweight="bold", annotation_clip=False)
+
+
+def _decade_floor(ax, values: list[float]) -> None:
+    """Start a log y axis at the decade below the smallest value, so it has a labelled tick there."""
+    import math
+
+    positive = [v for v in values if v > 0]
+    if positive:
+        ax.set_ylim(bottom=10 ** math.floor(math.log10(min(positive))))
+
+
+def _log_axis(axis) -> None:
+    from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter
+
+    axis.set_major_locator(LogLocator(base=10))
+    axis.set_major_formatter(FuncFormatter(_human))
+    axis.set_minor_formatter(NullFormatter())
+
+
+def render_growth_svg(
+    series: list[Point], title: str, labels: dict[str, str] | None = None, *, main: bool = False
+) -> str:
+    """The growth figure as SVG text: wide, log y axis.
+
+    ``main`` draws the corpora index page's version (MAIN_SERIES, each line
+    ending in its current value); otherwise the language pages' four lines.
+    ``labels`` translates the axis label ("ylabel") and the series names
+    (keyed by their English names); translated editions pass it.
+    """
+    labels = labels or {}
+    matplotlib, plt = _pyplot()
+    import matplotlib.dates as mdates
+
+    if main:
+        spec = zip(MAIN_SERIES, MAIN_COLORS, MAIN_STYLES)
+        style = {"font.family": "STIXGeneral", "mathtext.fontset": "stix",
+                 "axes.spines.top": False, "axes.spines.right": False}
+    else:
+        spec = zip(SERIES, SERIES_COLORS, SERIES_STYLES)
+        style = {}
+    with matplotlib.rc_context(style):
+        fig, ax = plt.subplots(figsize=FIGURE_SIZE)
+        plotted = 0
+        ends: list[tuple[object, float, str]] = []
+        values: list[float] = []
+        for (field, label), color, line_style in spec:
+            xs = [p.date for p in series]
+            # log scale: a zero has no position, so it is a gap in the line
+            ys = [p.values[field] if p.values[field] > 0 else float("nan") for p in series]
+            if any(y == y for y in ys):  # at least one non-NaN
+                ax.plot(xs, ys, label=labels.get(label, label), color=color, drawstyle="steps-post", **line_style)
+                plotted += 1
+                values += [y for y in ys if y == y]
+                if ys[-1] == ys[-1]:
+                    ends.append((xs[-1], ys[-1], color))
+        ax.set_yscale("log")
+        if main:
+            _log_axis(ax.yaxis)
+            _decade_floor(ax, values)
+            _end_labels(ax, ends)
+            ax.grid(True, axis="y", which="major", color="#e5e5e5")
+        else:
+            ax.grid(True, which="major", color="#d8dee4", linewidth=0.6)
+        ax.set_title(title, fontsize=12.5 if main else 12)
+        ax.set_ylabel(labels.get("ylabel", "Words (log scale)"))
+        ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=(1, 7)))
+        ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y-%m"))
+        for tick in ax.get_xticklabels():
+            tick.set_rotation(45)
+            tick.set_horizontalalignment("right")
+        if plotted:
+            ax.legend(loc="lower right" if main else "upper left", fontsize=8.5 if main else 9, frameon=False)
+        return _svg(fig, plt)
+
+
+# ---------- dictionaries ----------
+
+def load_dictionary_history(path: Path) -> list[dict]:
+    """Rows of statistics/dictionary_history.csv; [] when there is none yet."""
+    return load_history(path)
+
+
+def dictionary_series(history: list[dict], *, language: str | None = None) -> list[Point]:
+    """One point per commit: headwords and unique spellings, from the pooled rows.
+
+    With no ``language``, the sum over languages of each language's pooled row
+    (a spelling is unique within its language). A commit before the language
+    had a dictionary counts zero.
+    """
+    order: list[str] = []
+    dates: dict[str, str] = {}
+    sums: dict[str, dict[str, int]] = {}
+    for row in history:
+        commit = row["commit"]
+        if commit not in dates:
+            order.append(commit)
+            dates[commit] = row["date"]
+            sums[commit] = {f: 0 for f, _ in DICTIONARY_SERIES}
+        if row["dialect"] != ALL_DIALECTS or (language is not None and row["language"] != language):
+            continue
+        for field, _label in DICTIONARY_SERIES:
+            sums[commit][field] += int(row[field])
+    return _carry_to_today([Point(dt.datetime.fromisoformat(dates[c]), sums[c]) for c in order])
+
+
+def dictionary_bars(history: list[dict], *, language: str | None = None) -> list[tuple[str, int, int]]:
+    """(label, headwords, unique spellings) per dialect at the latest commit.
+
+    With no ``language``: every language and dialect, labelled
+    "Language · dialect", grouped by language (most headwords first),
+    "unknown" last within a language. With a language: its dialects.
+    """
+    if not history:
+        return []
+    last = history[-1]["commit"]
+    rows = [r for r in history if r["commit"] == last and r["dialect"] != ALL_DIALECTS
+            and (language is None or r["language"] == language)]
+    totals: dict[str, int] = defaultdict(int)
+    for r in rows:
+        totals[r["language"]] += int(r["headwords"])
+    rows.sort(key=lambda r: (-totals[r["language"]], r["language"], r["dialect"] == "unknown",
+                             -int(r["headwords"]), r["dialect"]))
+    return [
+        (r["dialect"] if language else f"{r['language']} · {r['dialect']}",
+         int(r["headwords"]), int(r["unique_spellings"]))
+        for r in rows
+    ]
+
+
+def render_dictionary_bars_svg(bars: list[tuple[str, int, int]], title: str) -> str:
+    """Paired horizontal bars, log x axis: headwords and unique spellings per dialect."""
+    matplotlib, plt = _pyplot()
+    height = max(2.2, 0.26 * len(bars) + 1.3)
+    fig, ax = plt.subplots(figsize=(FIGURE_SIZE[0], height))
+    width = 0.4
+    positions = list(range(len(bars)))
+    for offset, index, (_field, label), color, text_color in (
+        (-width / 2, 1, DICTIONARY_SERIES[0], DICTIONARY_COLORS[0], "#222222"),
+        (width / 2, 2, DICTIONARY_SERIES[1], DICTIONARY_COLORS[1], "#7a5600"),
+    ):
+        values = [bar[index] for bar in bars]
+        ax.barh([y + offset for y in positions], values, width, color=color, label=label)
+        for y, value in zip(positions, values):
+            ax.text(value * 1.12, y + offset, f"{value:,}", va="center", fontsize=7.5, color=text_color)
+    ax.set_yticks(positions, [bar[0] for bar in bars])
+    ax.invert_yaxis()
+    ax.set_xscale("log")
+    ax.set_xlim(50, max(bar[1] for bar in bars) * 8)
+    _log_axis(ax.xaxis)
+    ax.set_xlabel("Entries (log scale)")
+    ax.set_title(title, fontsize=12)
+    ax.grid(True, axis="x", color="#eeeeee")
+    ax.set_axisbelow(True)
+    ax.legend(loc="lower right", frameon=False, fontsize=8.5)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    return _svg(fig, plt)
+
+
+def render_dictionary_growth_svg(series: list[Point], title: str) -> str:
+    """Headwords and unique spellings over time, log y axis."""
+    matplotlib, plt = _pyplot()
+    import matplotlib.dates as mdates
+
+    fig, ax = plt.subplots(figsize=FIGURE_SIZE)
+    # Start at the first commit with a dictionary; before it every count is zero.
+    first = next((i for i, p in enumerate(series) if p.values["headwords"] > 0), None)
+    shown = series[first:] if first is not None else []
+    ends: list[tuple[object, float, str]] = []
+    values: list[float] = []
+    for (field, label), color, linewidth in zip(DICTIONARY_SERIES, DICTIONARY_COLORS, (2.6, 2.0)):
+        xs = [p.date for p in shown]
+        ys = [p.values[field] if p.values[field] > 0 else float("nan") for p in shown]
+        if any(y == y for y in ys):
+            ax.plot(xs, ys, label=label, color=color, linewidth=linewidth, drawstyle="steps-post")
+            values += [y for y in ys if y == y]
+            ends.append((xs[-1], ys[-1], color))
+    ax.set_yscale("log")
+    _log_axis(ax.yaxis)
+    _decade_floor(ax, values)
+    _end_labels(ax, ends)
+    locator = mdates.AutoDateLocator()
+    ax.xaxis.set_major_locator(locator)
+    ax.xaxis.set_major_formatter(mdates.ConciseDateFormatter(locator))
+    ax.set_ylabel("Entries (log scale)")
+    ax.set_title(title, fontsize=12)
+    ax.grid(True, axis="y", color="#e5e5e5")
+    if shown:
+        ax.legend(loc="lower right", frameon=False, fontsize=8.5)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    return _svg(fig, plt)
+
+
+DICTIONARY_NOTE = (
+    "Dictionaries and word lists. A headword is an entry with a definition; unique spellings counts "
+    "each standard spelling once within a language (on the bars, once within a dialect, so a "
+    "language's bars can add up to more than its total). Log scales; each step of the second figure "
+    "is a change to the published corpus on `main`."
+)
+
+
+def dictionary_figures_markdown(
+    figures_dir: Path, history: list[dict], *, language: str | None, prefix: str, heading: str
+) -> str:
+    """Write the two dictionary figures; return the Markdown that shows them ("" if none)."""
+    bars = dictionary_bars(history, language=language)
+    if not bars:
+        return ""
+    name = language or "All languages"
+    by = "dialect" if language else "language and dialect"
+    figures_dir.mkdir(parents=True, exist_ok=True)
+    (figures_dir / f"{prefix}dictionaries.svg").write_text(
+        render_dictionary_bars_svg(bars, f"{name}: dictionary entries by {by}"), encoding="utf-8"
+    )
+    (figures_dir / f"{prefix}dictionaries-growth.svg").write_text(
+        render_dictionary_growth_svg(dictionary_series(history, language=language), f"{name}: dictionaries over time"),
+        encoding="utf-8",
+    )
+    return (
+        f"{heading}\n\n{DICTIONARY_NOTE}\n\n"
+        '<div class="fb-figure-pair" markdown>\n\n'
+        f"![{name}: dictionary headwords and unique spellings by {by}, log scale](figures/{prefix}dictionaries.svg)\n"
+        f"![{name}: dictionary headwords and unique spellings over time, log scale]"
+        f"(figures/{prefix}dictionaries-growth.svg)\n\n"
+        "</div>\n"
+    )
 
 
 def site_stats_relative(page) -> str:
@@ -184,6 +456,7 @@ def language_page(
     corpus_pages: list,
     figure_name: str,
     multi: set[str],
+    dictionaries: str = "",
 ) -> str:
     rows = [row for row in stats_rows if row["language_name"] == language]
     totals = site_stats.aggregate(rows, lambda _row: language)[language]
@@ -229,6 +502,8 @@ def language_page(
         "A line starts where its count first rises above zero.",
         "",
     ]
+    if dictionaries:
+        lines.append(dictionaries)
     return "\n".join(lines)
 
 
@@ -251,7 +526,8 @@ def languages_index(stats_rows: list[dict], names: list[str]) -> str:
 
 
 def write_language_pages(
-    staging: Path, stats_rows: list[dict], history: list[dict], corpus_pages: list
+    staging: Path, stats_rows: list[dict], history: list[dict], corpus_pages: list,
+    dictionary_history: list[dict] | None = None,
 ) -> list[str]:
     """Write the language pages and figures into the English staging tree.
 
@@ -269,36 +545,49 @@ def write_language_pages(
             render_growth_svg(growth_series(history, language=name), f"{name}: words over time"),
             encoding="utf-8",
         )
+        dictionaries = dictionary_figures_markdown(
+            out / "figures", dictionary_history or [], language=name,
+            prefix=f"{language_slug(name)}-", heading="## Dictionaries",
+        )
         (out / f"{language_slug(name)}.md").write_text(
-            language_page(name, stats_rows, history, corpus_pages, figure, multi), encoding="utf-8"
+            language_page(name, stats_rows, history, corpus_pages, figure, multi, dictionaries),
+            encoding="utf-8",
         )
     (out / "README.md").write_text(languages_index(stats_rows, names), encoding="utf-8")
     return names
 
 
-def write_main_figures(figures_dir: Path, history: list[dict]) -> str:
-    """Write the two corpus-wide figures; return the Markdown that shows them."""
+def write_main_figures(
+    figures_dir: Path, history: list[dict], dictionary_history: list[dict] | None = None
+) -> str:
+    """Write the corpus-wide figures; return the Markdown that shows them."""
     figures_dir.mkdir(parents=True, exist_ok=True)
     (figures_dir / "growth-all.svg").write_text(
-        render_growth_svg(growth_series(history), "All FormosanBank data"), encoding="utf-8"
+        render_growth_svg(growth_series(history), "All FormosanBank data", main=True), encoding="utf-8"
     )
     (figures_dir / "growth-without-wikipedias.svg").write_text(
         render_growth_svg(
             growth_series(history, exclude_corpora=EXCLUDED_FROM_SECOND_FIGURE),
             "All data except Wikipedias",
+            main=True,
         ),
         encoding="utf-8",
     )
-    return (
+    growth = (
         "#### Growth over time\n\n"
         "Words over time, log scale; each step is a change to the published corpus on `main`, "
         "counted with today's counting rules. The second figure leaves out the Wikipedias corpus.\n\n"
         '<div class="fb-figure-pair" markdown>\n\n'
-        "![All FormosanBank data: total, transcribed, segmented and glossed words over time](figures/growth-all.svg)\n"
-        "![FormosanBank data except Wikipedias: total, transcribed, segmented and glossed words over time]"
-        "(figures/growth-without-wikipedias.svg)\n\n"
+        "![All FormosanBank data: total, Mandarin-translated, transcribed, segmented and glossed words "
+        "over time](figures/growth-all.svg)\n"
+        "![FormosanBank data except Wikipedias: total, Mandarin-translated, transcribed, segmented and "
+        "glossed words over time](figures/growth-without-wikipedias.svg)\n\n"
         "</div>\n"
     )
+    dictionaries = dictionary_figures_markdown(
+        figures_dir, dictionary_history or [], language=None, prefix="", heading="#### Dictionaries"
+    )
+    return growth + ("\n" + dictionaries if dictionaries else "")
 
 
 LANGUAGES_NAV_ANCHOR = "* [Corpora](the-bank-architecture/corpora/README.md)"

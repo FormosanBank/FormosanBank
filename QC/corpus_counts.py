@@ -333,3 +333,35 @@ def collect_tree_records(root) -> tuple[list[dict], list[dict]]:
         records.extend(r)
         parse_errors.extend(e)
     return records, parse_errors
+
+
+def dictionary_headwords(root) -> list[str] | None:
+    """The headword spellings of one dictionary file, or None if it is not one.
+
+    Rules (maintainer, 2026-12-12, on the statistics decision page):
+      - A file is a dictionary when its TEXT carries ``dictionary="yes"``.
+      - A headword is an S with a TRANSL child (an entry with a definition).
+        An S without one, such as the record of a root the source names but
+        never defines, is not counted.
+      - A headword's spelling is the text of its base standard FORM, else its
+        base original FORM, stripped. "Unique headwords" are distinct
+        spellings, compared exactly.
+
+    Returns one spelling per headword, in document order (duplicates kept, so
+    ``len`` is the headword count and ``set`` gives the unique spellings).
+    """
+    if root.get("dictionary") != "yes":
+        return None
+    spellings = []
+    for sentence in root.iter("S"):
+        if sentence.find("TRANSL") is None:
+            continue
+        text = ""
+        for kind in ("standard", "original"):
+            form = find_base_form(sentence, kind)
+            if form is not None:
+                text = "".join(form.itertext()).strip()
+                if text:
+                    break
+        spellings.append(text)
+    return spellings

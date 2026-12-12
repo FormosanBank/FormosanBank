@@ -52,7 +52,8 @@ def labels() -> list[str]:
     out: list[str] = []
     out += [h.lstrip("#").strip() for h in readme_layout.REQUIRED_HEADINGS]
     out += [_strip_indent(label) for label, _value, _fmt in site_stats.ROW_DEFS]
-    out += [label for _field, label in language_pages.SERIES]
+    # MAIN_SERIES: the language pages' lines plus the corpora index page's Mandarin line.
+    out += [label for _field, label in language_pages.MAIN_SERIES]
     out += list(SECTION_LABELS)
     out += [LANGUAGE_INTRO, LANGUAGE_INTRO_ONE, LANGUAGE_INTRO_TAIL, DIALECTS_NOTE,
             CORPUS_WORDS, GROWTH_CAPTION, FIGURE_TITLE, FIGURE_ALT, FULL_PAGE_IN_ENGLISH,

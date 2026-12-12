@@ -84,6 +84,11 @@ jobs:
         run: |
           python3 QC/language_history.py extend --csv statistics/language_history.csv
 
+      - name: Extend dictionary history (documentation site dictionary figures)
+        run: |
+          # Builds the whole file from git history when it is missing.
+          python3 QC/dictionary_history.py extend --csv statistics/dictionary_history.csv
+
       - name: Add metrics summary
         run: cat corpus-metrics/corpus_metrics.md >> "$GITHUB_STEP_SUMMARY"
 
@@ -110,6 +115,7 @@ jobs:
             statistics/corpus_mandarin_words_over_time.png \
             statistics/corpus_glossed_words_over_time.png \
             statistics/language_history.csv \
+            statistics/dictionary_history.csv \
             statistics/corpora_stats_sources.csv \
             statistics/*_corpora_stats.csv
           if git diff --cached --quiet; then

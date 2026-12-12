@@ -24,11 +24,13 @@ Welcome to FormosanBank, a large-scale data-driven project dedicated to the pres
 
 The Taiwanese indigenous languages are possessed of a remarkable number of corpora, particularly by comparison to other "under-resourced" languages. However, these materials are typically difficult to find, in a bewildering variety of formats, and rarely in machine-readable formats. Thus, while in aggregate a substantial corpus exists, in practice researchers and technology developers are restricted in what they can actually use.
 
-The goal of FormosanBank is to eliminate this bottleneck, providing researchers, technology developers, educators, and community members with a central repository of critical linguistic data. Similar to CHILDES or Pangloss, FormosanBank is a corpus of corpora. Data [from different sources](https://ai4commsci.gitbook.io/formosanbank/the-bank-architecture/corpora) are compiled and standardized. FormosanBank is also [FAIR](https://www.nature.com/articles/sdata201618): Findable, Accessible, Interoperable, and Reusable.
+The goal of FormosanBank is to eliminate this bottleneck, providing researchers, technology developers, educators, and community members with a central repository of critical linguistic data. Similar to CHILDES or Pangloss, FormosanBank is a corpus of corpora. Data [from different sources](the-bank-architecture/corpora/README.md) are compiled and standardized. FormosanBank is also [FAIR](https://www.nature.com/articles/sdata201618): Findable, Accessible, Interoperable, and Reusable.
 
-Currently, the corpus covers 17 languages, including 16 extant languages and one dormant language. In total, the current public corpus includes about 8.2 million words and 703 hours of audio. Much of it is translated into Mandarin, English, or both. A smaller portion includes morphosyntactic glosses. A detailed, generated breakdown can be found [here](https://ai4commsci.gitbook.io/formosanbank/the-bank-architecture/corpora).
+<!-- WELCOME TOTALS START -->The current numbers of languages, words and hours of audio are filled in when the site is built.<!-- WELCOME TOTALS END --> Much of it is translated into Mandarin, English, or both. A smaller portion includes morphosyntactic glosses. A detailed, generated breakdown can be found [here](the-bank-architecture/corpora/README.md).
 
-Learn more about the goals of FormosanBank and how it differs from other corpus projects [here](https://ai4commsci.gitbook.io/formosanbank/background/formosanbank).
+<!-- WELCOME FIGURES START --><!-- WELCOME FIGURES END -->
+
+Learn more about the goals of FormosanBank and how it differs from other corpus projects [here](background/formosanbank.md).
 
 ## Rules of the Road
 
