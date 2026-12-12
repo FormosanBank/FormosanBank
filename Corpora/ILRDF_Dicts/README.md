@@ -67,31 +67,31 @@ published from its 2024 scrape.
 | | Sentences | Dictionaries |
 |---|---:|---:|
 | Files | 16 | 16 |
-| `S` records | 184,119 | 139,579 |
-| Translations (`TRANSL`) | 187,314 | 164,849 |
-| `AUDIO` in an `S` (at most one per `S`) | 130,763 | — |
+| `S` records | 184,106 | 139,997 |
+| Translations (`TRANSL`) | 187,301 | 163,829 |
+| `AUDIO` in an `S` (at most one per `S`) | 130,755 | — |
 | untranscribed `AUDIO` (direct child of `TEXT`) | 1,438 | — |
-| Variant readings (`FORM kindOf="original" ver="alt"`) | 2,024 | 134 |
+| Variant readings (`FORM kindOf="original" ver="alt"`) | 2,024 | 494 |
 
 | Language | `S` (sentences) | under a main id | new (GUID id) | of which 2024-only | `AUDIO` in an `S` | untranscribed `AUDIO` | headword entries |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Amis | 9,037 | 5,615 | 3,422 | 4 | 6,560 | 32 | 8,444 |
-| Atayal | 9,191 | 6,410 | 2,781 | 89 | 6,885 | 172 | 6,496 |
-| Bunun | 12,368 | 9,022 | 3,346 | 6 | 10,444 | 59 | 7,564 |
-| Kanakanavu | 8,837 | 5,647 | 3,190 | 537 | 6,609 | 160 | 4,415 |
-| Kavalan | 10,647 | 8,384 | 2,263 | 138 | 9,287 | 62 | 7,291 |
-| Paiwan | 7,837 | 5,424 | 2,413 | 3 | 5,812 | 81 | 6,625 |
-| Puyuma | 9,631 | 7,279 | 2,352 | 36 | 8,208 | 134 | 8,636 |
-| Rukai | 15,236 | 10,474 | 4,762 | 2 | 12,958 | 13 | 12,997 |
-| Saaroa | 7,161 | 4,156 | 3,005 | 209 | 4,837 | 130 | 6,092 |
-| Saisiyat | 9,339 | 6,211 | 3,128 | 38 | 7,600 | 93 | 6,268 |
-| Sakizaya | 8,495 | 5,565 | 2,930 | 1 | 6,766 | 118 | 7,078 |
-| Seediq | 7,660 | 5,495 | 2,165 | 29 | 6,115 | 43 | 5,977 |
-| Thao | 9,860 | 6,660 | 3,200 | 22 | 7,658 | 127 | 5,165 |
-| Truku | 29,718 | 4,762 | 24,956 | 6 | 5,810 | 24 | 32,892 |
-| Tsou | 7,186 | 2,956 | 4,230 | 116 | 4,885 | 149 | 5,768 |
-| Yami | 21,916 | 19,158 | 2,758 | 15 | 20,329 | 41 | 7,871 |
-| **Total** | **184,119** | **113,218** | **70,901** | **1,251** | **130,763** | **1,438** | **139,579** |
+| Amis | 9,037 | 5,615 | 3,422 | 4 | 6,560 | 32 | 8,440 |
+| Atayal | 9,191 | 6,410 | 2,781 | 89 | 6,885 | 172 | 6,520 |
+| Bunun | 12,367 | 9,022 | 3,345 | 6 | 10,444 | 59 | 7,512 |
+| Kanakanavu | 8,837 | 5,647 | 3,190 | 537 | 6,609 | 160 | 4,707 |
+| Kavalan | 10,647 | 8,384 | 2,263 | 138 | 9,287 | 62 | 7,297 |
+| Paiwan | 7,837 | 5,424 | 2,413 | 3 | 5,812 | 81 | 6,619 |
+| Puyuma | 9,631 | 7,279 | 2,352 | 36 | 8,208 | 134 | 8,659 |
+| Rukai | 15,236 | 10,474 | 4,762 | 2 | 12,958 | 13 | 13,011 |
+| Saaroa | 7,161 | 4,156 | 3,005 | 209 | 4,837 | 130 | 6,192 |
+| Saisiyat | 9,339 | 6,211 | 3,128 | 38 | 7,600 | 93 | 6,283 |
+| Sakizaya | 8,495 | 5,565 | 2,930 | 1 | 6,766 | 118 | 7,099 |
+| Seediq | 7,659 | 5,495 | 2,164 | 29 | 6,115 | 43 | 6,010 |
+| Thao | 9,854 | 6,656 | 3,198 | 22 | 7,653 | 127 | 5,619 |
+| Truku | 29,718 | 4,762 | 24,956 | 6 | 5,810 | 24 | 32,895 |
+| Tsou | 7,181 | 2,954 | 4,227 | 116 | 4,882 | 149 | 5,775 |
+| Yami | 21,916 | 19,158 | 2,758 | 15 | 20,329 | 41 | 7,359 |
+| **Total** | **184,106** | **113,212** | **70,894** | **1,251** | **130,755** | **1,438** | **139,997** |
 
 "Under a main id" includes the `-opt` records split from a main sentence
 (alternatives, and one `S` per recording); "2024-only" sentences are
@@ -237,6 +237,28 @@ The online dictionary's current [copyright statement](https://e-dictionary.ilrdf
 * **1,438 recordings are published without a transcription**, as `AUDIO` directly under `TEXT`, with `AUDIO/@source` naming the example it belongs to.
 * **13 sentences have no recording**, because every recording the source has for them is broken or could not be downloaded.
 
+#### Headword files
+
+* **Roots.** An entry's root is the one ILRDF's data names; no word was segmented to find one. 203 headwords had listed roots that ended in a number. This number did not reliably suggest a distinct root -- the words in question had meanings plausibly related to the already-listed root. Thus, they were deleted.
+* **Voice.** `voice` on an original FORM is ILRDF's own focus label for that word, written as the source has it; two labels on one definition are joined by a period. ILRDF publishes no definition of its labels. The standard FORM's `voice` is derived from it by the shared conversion table `Glossing/ConversionTables/ILRDF_Dicts.tsv`: 主事 is AV, 受事 is PV, 處所 is LV, and 受惠, 工具 and 受益 are OV. The other six labels are not standardized, because it is not known what they mark in each language; they stay on the original FORM only. Of the 13,327 entries with a label, 12,352 have a standard voice. Where a definition pairs an unstandardized label with a standardized one, the standard FORM keeps the unstandardized label as the source writes it, in the source's order: `使役.PV` 120, `AV.使役` 83, `AV.互相` 10, `PV.使役` 3. Thao has no OV, so its one 工具 stays as written (`LV.工具`). The 975 entries without a standard voice have only unstandardized labels. How often each label is written, by language:
+
+| Label | Standard voice | Total | By language |
+|---|---|---|---|
+| 主事 | AV | 7,198 | Atayal 1,824; Bunun 2,050; Kavalan 546; Saaroa 418; Saisiyat 47; Sakizaya 197; Thao 298; Tsou 1,818 |
+| 受事 | PV | 3,522 | Amis 4; Atayal 1,020; Bunun 473; Kavalan 671; Puyuma 1; Saaroa 306; Saisiyat 32; Sakizaya 144; Thao 345; Tsou 526 |
+| 處所 | LV | 1,207 | Atayal 271; Bunun 316; Saisiyat 29; Sakizaya 21; Thao 199; Tsou 371 |
+| 工具 | OV (Thao: not standardized) | 265 | Atayal 130; Bunun 111; Saisiyat 14; Sakizaya 9; Thao 1 |
+| 受惠 | OV | 189 | Atayal 189 |
+| 受益 | OV | 19 | Bunun 19 |
+| 使役 | not standardized | 724 | Bunun 188; Kavalan 461; Saaroa 16; Sakizaya 59 |
+| 指示 | not standardized | 320 | Tsou 320 |
+| 成果 | not standardized | 73 | Bunun 73 |
+| 互相 | not standardized | 63 | Bunun 63 |
+| 時間 | not standardized | 8 | Bunun 8 |
+| 原因 | not standardized | 3 | Bunun 3 |
+
+* **Bound forms.** 1,478 entries are tagged `bound="yes"`: forms the source writes with a hyphen at an edge. 596 of them are roots the source names but gives no entry, so they have no translation. 61 are affixes that other entries name as their root; an affix that no entry names as its root has no entry.
+
 #### Phonology and the standard tier
 
 **Derived tiers** come from the shared FormosanBank tools: the `standard` FORM from `standardize.py`, the IPA `PHON` from `add_phonology.py`. The original tier is assumed to be written in the 2005 official orthography (Ortho113) for all sixteen languages, so both PHON tiers are generated from the same table.
@@ -343,12 +365,14 @@ The steps, in order:
 5. `one_recording_per_s.py` — one `S` per distinct recording.
 6. `QC/cleaning/clean_xml.py`.
 7. `tidy_edge_spaces.py` — spaces next to punctuation at the edges of a form.
-8. `QC/utilities/standardize.py --remove_accents --ortho-path Orthographies/Ortho113`.
-9. `QC/utilities/add_phonology.py --orthography Ortho113`.
+8. `dictionary_format.py` — headword files: roots, voice, merged entries, bound forms.
+9. `QC/utilities/standardize.py --remove_accents --ortho-path Orthographies/Ortho113`.
+10. `QC/glossing/apply_gloss_standard.py --voice-attribute-only` — headword files: the standard FORM's voice.
+11. `QC/utilities/add_phonology.py --orthography Ortho113`.
 
-`generate_xml.sh` itself prints these as ten steps ("1/10" to "10/10"),
+`generate_xml.sh` itself prints these as twelve steps ("1/12" to "12/12"),
 because it counts rendering `manual_edits.xml` and applying it separately.
-The next section follows the script's ten steps.
+The next section follows the script's twelve steps.
 
 ### What each step does
 
@@ -358,7 +382,7 @@ differ; nothing stops on it (POL-052). It makes an empty temporary folder for
 step 7 and deletes it on exit. Every corpus script is run from
 `CodeAndDocs/`.
 
-#### Step 1/10: `generate_xml.py generate` (sentence files)
+#### Step 1/12: `generate_xml.py generate` (sentence files)
 
 - Reads `source_data/source_manifest.json` and, for each of the 16 languages,
   its gzipped API snapshot under `source_data/snapshots/`; it stops if the
@@ -410,7 +434,7 @@ step 7 and deletes it on exit. Every corpus script is run from
   It stops if an override or exclusion was never used, or if one recording
   URL belongs to sentences with different texts.
 
-#### Step 2/10: `generate_dictionary.py` (headword files)
+#### Step 2/12: `generate_dictionary.py` (headword files)
 
 For each language, takes every published headword of the snapshot, normalized
 as above, merges headwords with identical text (id `<Language>_d` + the lowest
@@ -423,7 +447,7 @@ and a headword left with no sense is not published. The `TEXT` attributes are
 the sentence file's, with `_dictionary` added to the `id`. Writes
 `XML/<Language>/<Language>_dictionary.xml`.
 
-#### Step 3/10: `build_manual_edits.py --xml-dir XML`
+#### Step 3/12: `build_manual_edits.py --xml-dir XML`
 
 Reads `source_data/source_repairs.json`, ignores the `withdraw` repair
 (handled in step 1), finds every `S` whose original FORM is exactly a repair's
@@ -432,12 +456,12 @@ with an error if a repair finds no target. It runs before the split (step 5)
 because the split rewrites the text a repair matches on (one Thao record is
 both repaired and split).
 
-#### Step 4/10: `QC/cleaning/apply_manual_edits.py --corpora_path XML`
+#### Step 4/12: `QC/cleaning/apply_manual_edits.py --corpora_path XML`
 
 The shared tool re-applies the records in `manual_edits.xml` to the original
 tier (POL-030) and regenerates the changelog `manual_edits.md`.
 
-#### Step 5/10: `split_alternatives.py --apply --xml-dir XML --report docs/split_report.csv`
+#### Step 5/12: `split_alternatives.py --apply --xml-dir XML --report docs/split_report.csv`
 
 Runs over the sentence and headword files. A sentence with `S/@source` (a
 2024-only sentence) is left untouched. A sentence named in
@@ -473,14 +497,14 @@ audio, with `AUDIO/@source` "ILRDF example <id>; its source text prints
 alternatives". A record with no readable fragment is deleted. Every rewritten,
 dropped and ruled record is written to `docs/split_report.csv`.
 
-#### Step 6/10: `one_recording_per_s.py --xml-dir XML --report docs/recording_split_ids.csv`
+#### Step 6/12: `one_recording_per_s.py --xml-dir XML --report docs/recording_split_ids.csv`
 
 In the sentence files only, replaces each `S` that still holds more than one
 `AUDIO` by one copy per recording (same FORMs and TRANSLs, one `AUDIO` each),
 ids `<id>`, `<id>-opt`, `<id>-opt3` …; it stops if such an id already exists.
 The added ids are written to `docs/recording_split_ids.csv`.
 
-#### Step 7/10: `QC/cleaning/clean_xml.py --corpora_path XML --reference_dir <empty folder>`
+#### Step 7/12: `QC/cleaning/clean_xml.py --corpora_path XML --reference_dir <empty folder>`
 
 The shared cleaner: replaces non-breaking spaces, NFC-normalizes, unescapes
 HTML entities and normalizes punctuation and spacing in every non-standard
@@ -490,7 +514,7 @@ FORM (this is where full-width `？！．` become ASCII), and cleans the
 (glottal) correction of the original tier does not run for this corpus. Its
 warnings file is deleted at the end of the build.
 
-#### Step 8/10: `tidy_edge_spaces.py --xml-dir XML --report docs/edge_space_report.csv`
+#### Step 8/12: `tidy_edge_spaces.py --xml-dir XML --report docs/edge_space_report.csv`
 
 On every original FORM (base and `ver="alt"`, sentence and headword files)
 applies, in this order: remove a stray leading period; remove the space after
@@ -499,7 +523,71 @@ that ends the text; remove the space before sentence-final `.` `?` `!`;
 remove the space before closing punctuation at the end. Writes every changed
 form, with the rules that fired, to `docs/edge_space_report.csv`.
 
-#### Step 9/10: `QC/utilities/standardize.py --corpora_path XML --remove_accents --ortho-path Orthographies/Ortho113`
+#### Step 9/12: `dictionary_format.py --xml-dir XML --report docs/dictionary_format_report.csv`
+
+Headword files only. It runs after the two cleaning steps because its tables
+name each record by the text those steps leave on the original tier. In order:
+
+1. **Yami bracketed companions.** A source headword such as `nginom (ji)` is
+   the word `nginom` in the form used with `ji`. The record of the companion
+   word is dropped. Where the dictionary also has the plain word, the
+   bracketed word's translations join that entry, each with the note
+   `with ji`; otherwise the word keeps its own entry with that note on its
+   FORM.
+2. **Affixes.** The entries in `dictionary_format/affix_removals.tsv` are
+   dropped: affixes get no entry. The affixes in
+   `dictionary_format/affixes_kept_as_roots.tsv` are the exception: other
+   entries name them as their root, so they keep their entry, tagged
+   `bound="yes"`, and are their own root.
+3. **Merged entries.** The entries in `dictionary_format/glottal_merges.tsv`
+   (spellings that differ only by `'` or `^`, meanings very close) and
+   `dictionary_format/same_spelled_merges.tsv` become one entry: the spelling
+   ILRDF counts as more frequent is the FORM, another spelling is a FORM with
+   `ver="alt"`, and the translations are joined without repeats.
+4. **Voice.** The source's focus label of a definition is written as `voice`
+   on the original FORM of a one-word entry; two labels on one definition
+   are joined by a period in the source's order. An entry whose definitions
+   carry different labels becomes one record per label (ids `<id>`,
+   `<id>-f2`, …), and its definitions with no label a record with no voice.
+5. **Roots.** `S/@original_root` is the source's root (`derivativeRoot`); a
+   number at its end is dropped; `X(Y)` is two roots. `S/@root_id` is the
+   entry of that spelling: exactly, else ignoring capitals (never Kavalan `R`
+   or Saisiyat `S`) and the marks `-` `<>`. A root that differs from an entry
+   by `'` or `^` is that entry's only where the pair is listed in
+   `dictionary_format/glottal_root_links.tsv` (pairs read for meaning one by
+   one); otherwise it is a root of its own. A root
+   with no entry gets a record with a FORM and no translation. An entry for
+   which the source names no root is its own root when other entries name
+   it as their root, and has no root attributes otherwise. Where an entry of exactly
+   the root's spelling exists, it is the one named, capitals included. A root
+   that is an entry split by focus label (step 4) names every record of that
+   entry: the spelling once per record in `original_root`, their ids in the
+   same order in `root_id`. A word split off a headword that held two words
+   (`-opt` ids) takes the headword's root only if the root is part of the
+   word; otherwise it has no root attributes.
+6. **Record decisions.** The rows of `dictionary_format/record_edits.tsv`,
+   each naming a record's id, its FORM and the translation it expects: a
+   translation that is not one is removed or corrected; an editor's remark is
+   taken out of a translation or a headword; a reference in brackets after a
+   definition, and a definition that only says which words a root is the
+   root of, move to the FORM's `notes`; a multi-word headword loses its
+   final punctuation; a record of the sentence file that is a word leaves it
+   or becomes an entry (rows with `sentences` in the first column act on
+   `XML/<Language>/<Language>.xml`). When a sentence-file record that is a
+   word leaves the file because the same word is already an entry, its
+   recording goes to that entry (`dictionary_format/recordings_moved_to_entries.tsv`,
+   six rows naming the entry, its translation and the recording). Eight headword
+   entries carry a recording (Thao 5, Tsou 3); the `AUDIO` counts in the tables
+   above are those of the sentence files.
+7. **Bound forms.** An entry whose FORM begins or ends with a hyphen, or is
+   wholly in angle brackets, is tagged `bound="yes"`. The file is marked
+   `dictionary="yes"`.
+
+Every table row names a record's id and the text it expects; the step stops
+if a row no longer matches. What it did to each record is written to
+`docs/dictionary_format_report.csv`. `S/@standard_root` is written by step 10.
+
+#### Step 10/12: `QC/utilities/standardize.py --corpora_path XML --remove_accents --ortho-path Orthographies/Ortho113`
 
 Creates the `standard` FORM of every sentence and headword by copying the
 original (variant FORMs get matching standard variants), removes null units
@@ -508,12 +596,20 @@ orthography attests. No letter conversion is applied. `--ortho-path` is used
 only for the check of whether a hyphen is a letter. Its warnings file is
 deleted at the end of the build.
 
-#### Step 10/10: `QC/utilities/add_phonology.py --corpora_path XML --orthography Ortho113`
+#### Step 11/12: `QC/glossing/apply_gloss_standard.py --voice-attribute-only --write`, once per headword file
+
+Writes `voice` on the standard FORM of each headword entry from the original
+FORM's label, through `Glossing/ConversionTables/ILRDF_Dicts.tsv` (the rules
+file it also needs is `CodeAndDocs/dictionary_format/voice.rules.tsv`). A
+label the table does not convert gets no standard voice. Sentence files are
+not touched.
+
+#### Step 12/12: `QC/utilities/add_phonology.py --corpora_path XML --orthography Ortho113`
 
 Generates the original and standard `PHON` from the Ortho113 tables, the IPA
 column chosen by each file's `dialect`.
 
-#### After step 10
+#### After step 12
 
 Deletes `cleaner_warnings.csv`, `html_entities.log` and
 `standardize_warnings.csv` from `XML/` (POL-033: review output, not corpus
@@ -528,6 +624,9 @@ prints the commit and the XML digest.
 | `validate.sh` | id audit + corpus tests |
 | `generate_xml.py` | sentences; also the `ledger` and `audit` modes |
 | `generate_dictionary.py` | headword entries |
+| `dictionary_format.py` | headword files: roots, voice, merged entries, affixes, bound forms |
+| `dictionary_format/*.tsv` | the reviewed tables that step reads: affixes removed or kept as bound roots, entries merged, root corrections, roots linked to an entry across `'` or `^`, record decisions |
+| `qc_settings.json` | per-corpus validator settings, each with its reason: a root is matched to its entry without regard to capitals, and without regard to `'` and `^` |
 | `split_alternatives.py` | source-side alternatives and the per-sentence rulings |
 | `build_manual_edits.py` | renders `manual_edits.xml` from the repair table |
 | `match_main_ids.py` | one-off: matched main's sentences to the 2026 source; wrote `main_id_ledger.csv` |

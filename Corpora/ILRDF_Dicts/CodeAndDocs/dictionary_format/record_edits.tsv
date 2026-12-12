@@ -1,0 +1,263 @@
+file	language	id	action	form	expect	value	ruling
+sentences	Tsou	Tsou_235	remove_record	pasʉaʉlʉ	箭竹		"round 3 note: ""These should exit the sentence file""; round 4: ""Remove the sentence record"""
+sentences	Tsou	Tsou_815	remove_record	maisica	像那個(近)		"round 3 note: ""These should exit the sentence file""; round 4: ""Remove the sentence record"""
+sentences	Tsou	Tsou_698fe765-e10a-f011-bd65-00155db40116	remove_record	lema'cohio.	專於教授；指老師		"round 3 note: ""These should exit the sentence file""; round 4: ""Remove the sentence record"""
+sentences	Thao	Thao_ed777f58-e70a-f011-bd65-00155db40116	remove_record	tipuquan	骨片縫製		"round 3 note: ""These should exit the sentence file""; round 4: ""Remove the sentence record"""
+sentences	Thao	Thao_3814	remove_record	shaunatazaihun	到你那裡		"round 3 note: ""These should exit the sentence file""; round 4: ""Remove the sentence record"""
+sentences	Thao	Thao_2213	remove_record	mapakanshihala	摔角。		"round 3 note: ""These should exit the sentence file""; round 4: ""Remove the sentence record"""
+sentences	Thao	Thao_3674	sentence_to_entry	paytunakiza	被我斬斷了		"round 3 note: ""These should exit the sentence file""; round 4: ""Make it a new entry"""
+sentences	Thao	Thao_2532	sentence_to_entry	matansharapiza	黃昏天將暗時		"round 3 note: ""These should exit the sentence file""; round 4: ""Make it a new entry"""
+sentences	Bunun	Bunun_50ca1a99-c70a-f011-bd65-00155db40116	remove_record	Pun40.	已經四十年了。		"round 4: ""Remove the record"""
+sentences	Seediq	Seediq_2269d0cc-f40a-f011-bd65-00155db40116	remove_record	同397	山洞住了一隻又大又黑的熊。		"round 4: ""Remove the record"""
+dictionary	Bunun	Bunun_d89628abe-6b09-f011-bd64-00155db40116	remove_translation	luduncia	.		"round 4: ""Remove that translation"""
+dictionary	Bunun	Bunun_db95f8abe-6b09-f011-bd64-00155db40116	remove_translation	namahtu	.		"round 4: ""Remove that translation"""
+dictionary	Paiwan	Paiwan_daf17d272-6909-f011-bd64-00155db40116	remove_translation	tjaptjap	.		"round 4: ""Remove that translation"""
+dictionary	Paiwan	Paiwan_dfa17d272-6909-f011-bd64-00155db40116	remove_translation	undu	.		"round 4: ""Remove that translation"""
+dictionary	Paiwan	Paiwan_d98f1e860-6909-f011-bd64-00155db40116	remove_translation	palic	palic2		"round 4: ""Remove that translation"""
+dictionary	Sakizaya	Sakizaya_da749ab13-e309-f011-bd64-00155db40116	remove_translation	misengel	misengel		"round 4: ""Remove that translation"""
+dictionary	Sakizaya	Sakizaya_d543fab13-e309-f011-bd64-00155db40116	remove_translation	sawni	sawni		"round 4: ""Remove that translation"""
+dictionary	Truku	Truku_d6f479d42-e209-f011-bd64-00155db40116	remove_translation	mhhalig	mhhalig		"round 4: ""Remove that translation"""
+dictionary	Kavalan	Kavalan_d2ca71ace-e009-f011-bd64-00155db40116	remove_translation	ussiq	ㄧ		"round 4: ""Remove that translation"""
+dictionary	Yami	Yami_db5f443fd-df09-f011-bd64-00155db40116	remove_translation	asa	ㄧ		"round 4: ""Remove that translation"""
+dictionary	Bunun	Bunun_ded5373d0-6b09-f011-bd64-00155db40116	replace_translation	kalauki	kalauki	eng|karaoke	"chat 2026-12-11: ""ahh, translate as karaoke."""
+dictionary	Truku	Truku_d51cd6372-e209-f011-bd64-00155db40116	remove_translation	ʉ	？		"round 4: ""Keep the entry with no translation"""
+dictionary	Atayal	Atayal_dc73aa89f-6709-f011-bd64-00155db40116	remove_alternate	qhya'	mqhya'		"open-questions page: ""Remove mqhya' from the alternates of qhya' (it has its own entry)"""
+dictionary	Saisiyat	Saisiyat_d5f4b7a95-df09-f011-bd64-00155db40116	strip_from_translation	hakamatortoroe'	當老師（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d89bd8989-df09-f011-bd64-00155db40116	strip_from_translation	hayza'	有（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dfdbd8989-df09-f011-bd64-00155db40116	strip_from_translation	hinkosiza:	轉向（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dbe09828f-df09-f011-bd64-00155db40116	strip_from_translation	hoSoe'an	床底（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd909828f-df09-f011-bd64-00155db40116	strip_from_translation	i	連語（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d054c7a95-df09-f011-bd64-00155db40116	strip_from_translation	kabih	旁邊（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d990d828f-df09-f011-bd64-00155db40116	strip_from_translation	kapaSket	頭飾（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd4487a95-df09-f011-bd64-00155db40116	strip_from_translation	kapa'onhaelan	朋友；同學（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd04b7a95-df09-f011-bd64-00155db40116	strip_from_translation	katal'izaeh	裝飾品（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d8d0a828f-df09-f011-bd64-00155db40116	strip_from_translation	kati'aelae'an	前面（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d9b4e7a95-df09-f011-bd64-00155db40116	strip_from_translation	ka'ina'an	母親；媽媽（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d5c4c7a95-df09-f011-bd64-00155db40116	strip_from_translation	kitoyae'an	餓的樣子（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d16c08989-df09-f011-bd64-00155db40116	strip_from_translation	korkoring	孩子；小孩（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d45c28989-df09-f011-bd64-00155db40116	strip_from_translation	mae'iyaeh	人（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d23c28989-df09-f011-bd64-00155db40116	strip_from_translation	ma'onhael	一起（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_da4c28989-df09-f011-bd64-00155db40116	strip_from_translation	minSa'la'	先行（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dbfc28989-df09-f011-bd64-00155db40116	strip_from_translation	miriri:i'	站（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d59c48989-df09-f011-bd64-00155db40116	strip_from_translation	paSraya'	砍（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd54b7a95-df09-f011-bd64-00155db40116	strip_from_translation	pakhinghingha'an	一半；一樣（平均）（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d8dc38989-df09-f011-bd64-00155db40116	strip_from_translation	pakpaka'alo'an	非常可憐的樣子（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_deec38989-df09-f011-bd64-00155db40116	strip_from_translation	pangrang	鳳梨（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd9c48989-df09-f011-bd64-00155db40116	strip_from_translation	pa'aewhay	壞；不好（使動）（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d5d4d7a95-df09-f011-bd64-00155db40116	strip_from_translation	pinaehrahrangan	談過的；約定好的（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d2fc58989-df09-f011-bd64-00155db40116	strip_from_translation	pinatiyay	田裡（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d5c507a95-df09-f011-bd64-00155db40116	strip_from_translation	pisozan	有汗毛的樣子（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d5dc58989-df09-f011-bd64-00155db40116	strip_from_translation	pit'aza'	播種祭（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dfdc58989-df09-f011-bd64-00155db40116	strip_from_translation	ra:ma'	雨傘（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d314d7a95-df09-f011-bd64-00155db40116	strip_from_translation	ritinSiya'	腳踏車；單車（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d94c68989-df09-f011-bd64-00155db40116	strip_from_translation	sawki'	披草刀（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd602828f-df09-f011-bd64-00155db40116	strip_from_translation	soma'oe'	贈送（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_def02828f-df09-f011-bd64-00155db40116	strip_from_translation	sowiti'	一點；一些（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d0e06828f-df09-f011-bd64-00155db40116	strip_from_translation	taew'an	家（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dc84d7a95-df09-f011-bd64-00155db40116	strip_from_translation	takonre're'	來壓住（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d044d7a95-df09-f011-bd64-00155db40116	strip_from_translation	tepeSani	吐口水（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d044d7a95-df09-f011-bd64-00155db40116	strip_from_translation	tepeSani	吐出（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_da806828f-df09-f011-bd64-00155db40116	strip_from_translation	ti'a'	針（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_db14f7a95-df09-f011-bd64-00155db40116	strip_from_translation	wa'ae'	水鹿（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d8107828f-df09-f011-bd64-00155db40116	strip_from_translation	yako	我（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d884a7a95-df09-f011-bd64-00155db40116	strip_from_translation	'aSkani	被放入（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d874a7a95-df09-f011-bd64-00155db40116	strip_from_translation	'aS'aSay	浪費（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d8f08828f-df09-f011-bd64-00155db40116	strip_from_translation	'aehae'	一（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d9108828f-df09-f011-bd64-00155db40116	strip_from_translation	'aehis	酸（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d9208828f-df09-f011-bd64-00155db40116	strip_from_translation	'aehoe'	狗（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d814a7a95-df09-f011-bd64-00155db40116	strip_from_translation	'aelaw	魚（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d894a7a95-df09-f011-bd64-00155db40116	strip_from_translation	'aewhay	壞；不好（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_da34d7a95-df09-f011-bd64-00155db40116	strip_from_translation	'aewlang	棵；株（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d9f08828f-df09-f011-bd64-00155db40116	strip_from_translation	'aewpir	地瓜；甘薯（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_da308828f-df09-f011-bd64-00155db40116	strip_from_translation	'ae'ay	腳（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_db707828f-df09-f011-bd64-00155db40116	strip_from_translation	'akoey	多（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd34a7a95-df09-f011-bd64-00155db40116	strip_from_translation	'aloloS	覆蓋（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_de607828f-df09-f011-bd64-00155db40116	strip_from_translation	'al'alihan	近（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_de907828f-df09-f011-bd64-00155db40116	strip_from_translation	'al'alingo'	未成熟（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_de907828f-df09-f011-bd64-00155db40116	strip_from_translation	'al'alingo'	幼果；雛果（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_df807828f-df09-f011-bd64-00155db40116	strip_from_translation	'ampowa'	為什麼（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_df807828f-df09-f011-bd64-00155db40116	strip_from_translation	'ampowa'	怎麼；為什麼（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d0508828f-df09-f011-bd64-00155db40116	strip_from_translation	'angiS	兇；狠（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d1008828f-df09-f011-bd64-00155db40116	strip_from_translation	'araSen	帶（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d9409828f-df09-f011-bd64-00155db40116	strip_from_translation	'a'amar	犁田的工具（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d034d7a95-df09-f011-bd64-00155db40116	strip_from_translation	'elngihan	黑色（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d034d7a95-df09-f011-bd64-00155db40116	strip_from_translation	'elngihan	黑（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd10c828f-df09-f011-bd64-00155db40116	strip_from_translation	'i:zo'	裡面（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd208828f-df09-f011-bd64-00155db40116	strip_from_translation	'ila'ino'	去哪裡（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_ddd08828f-df09-f011-bd64-00155db40116	strip_from_translation	'ima	…的（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_daa4d7a95-df09-f011-bd64-00155db40116	strip_from_translation	'inaSkan	放置（完成式）（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dfd4b7a95-df09-f011-bd64-00155db40116	strip_from_translation	'inalibih	帶回的；帶回（完成）（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dea08828f-df09-f011-bd64-00155db40116	strip_from_translation	'inaraS	帶（完成）（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d5a4c7a95-df09-f011-bd64-00155db40116	strip_from_translation	'inaro'	長（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_def08828f-df09-f011-bd64-00155db40116	strip_from_translation	'inay	來自（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d1809828f-df09-f011-bd64-00155db40116	strip_from_translation	'ino:ol	留（完成）（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d0f09828f-df09-f011-bd64-00155db40116	strip_from_translation	'inokay	沒有（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d1e09828f-df09-f011-bd64-00155db40116	strip_from_translation	'insa'an	待會兒；等一下（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_db8497a95-df09-f011-bd64-00155db40116	strip_from_translation	'isahini	現在（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d5d09828f-df09-f011-bd64-00155db40116	strip_from_translation	'itoSan	短（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d6a09828f-df09-f011-bd64-00155db40116	strip_from_translation	'iyahinboe'	尿急；想尿尿（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d6c09828f-df09-f011-bd64-00155db40116	strip_from_translation	'iyakin	我（受格）（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d554b7a95-df09-f011-bd64-00155db40116	strip_from_translation	'iyangen	搓撚成線（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d554b7a95-df09-f011-bd64-00155db40116	strip_from_translation	'iyangen	搓成線（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d724d7a95-df09-f011-bd64-00155db40116	strip_from_translation	'iyapiyak	壓扁（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d014c7a95-df09-f011-bd64-00155db40116	strip_from_translation	'iyawazwaz	半夜（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dc80c828f-df09-f011-bd64-00155db40116	strip_from_translation	'iyo'	藥（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d8c0b828f-df09-f011-bd64-00155db40116	strip_from_translation	'izi'	別；不（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dca0c828f-df09-f011-bd64-00155db40116	strip_from_translation	'i'ini'	還未（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d1c0e828f-df09-f011-bd64-00155db40116	strip_from_translation	'oeboeh	羽毛（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_de00a828f-df09-f011-bd64-00155db40116	strip_from_translation	'oem'oemaehan	山上；山林（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d510e828f-df09-f011-bd64-00155db40116	strip_from_translation	'oes'oeso'an	山上（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d510e828f-df09-f011-bd64-00155db40116	strip_from_translation	'oes'oeso'an	芒草叢；山上（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dc70d828f-df09-f011-bd64-00155db40116	strip_from_translation	'okay	沒有（否定詞）（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dc04e7a95-df09-f011-bd64-00155db40116	strip_from_translation	'oka'	不是（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dc04e7a95-df09-f011-bd64-00155db40116	strip_from_translation	'oka'	沒有（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dcc0d828f-df09-f011-bd64-00155db40116	strip_from_translation	'okik	沒有；不（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd20d828f-df09-f011-bd64-00155db40116	strip_from_translation	'ol'olae'an	小（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d320f828f-df09-f011-bd64-00155db40116	strip_from_translation	'oma:ih	叫喚（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_de20a828f-df09-f011-bd64-00155db40116	strip_from_translation	'omahowiS	介意；傷心（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_ddf4a7a95-df09-f011-bd64-00155db40116	strip_from_translation	'omalep	狩獵（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dd90d828f-df09-f011-bd64-00155db40116	strip_from_translation	'omam'amoeh	趕快（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_dda0d828f-df09-f011-bd64-00155db40116	strip_from_translation	'omangang	罵（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_de20d828f-df09-f011-bd64-00155db40116	strip_from_translation	'omaySi'	懷孕（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d580e828f-df09-f011-bd64-00155db40116	strip_from_translation	'omazip	削（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d5f0c828f-df09-f011-bd64-00155db40116	strip_from_translation	'omoral	下雨（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d120e828f-df09-f011-bd64-00155db40116	strip_from_translation	'oyaeh	也；還（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d110e828f-df09-f011-bd64-00155db40116	strip_from_translation	'oya'	媽媽；母親（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d110e828f-df09-f011-bd64-00155db40116	strip_from_translation	'oya'	媽媽（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Saisiyat	Saisiyat_d170e828f-df09-f011-bd64-00155db40116	strip_from_translation	'o'owa'	嬰兒；娃娃（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d1a06b30d-e309-f011-bd64-00155db40116	strip_from_translation	a macilal	出太陽（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d4f08b30d-e309-f011-bd64-00155db40116	strip_from_translation	a palekal	舉辦（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d44f7b20d-e309-f011-bd64-00155db40116	strip_from_translation	adidi'	小、一點點（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d0841ab13-e309-f011-bd64-00155db40116	strip_from_translation	adidi'ay	小的（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d8ef7b20d-e309-f011-bd64-00155db40116	strip_from_translation	asu'ay	好吃的（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d90f7b20d-e309-f011-bd64-00155db40116	strip_from_translation	asu'en	好吃（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d9ef9b20d-e309-f011-bd64-00155db40116	strip_from_translation	buyu'	山（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_df908b30d-e309-f011-bd64-00155db40116	strip_from_translation	dibu	巢（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d1141ab13-e309-f011-bd64-00155db40116	strip_from_translation	i enal	在平地/在平原（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_dc4fab20d-e309-f011-bd64-00155db40116	strip_from_translation	kakabi'an	房間、床、（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d01fdb20d-e309-f011-bd64-00155db40116	strip_from_translation	kamu	語言（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d493fab13-e309-f011-bd64-00155db40116	strip_from_translation	kilang	樹（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d0a41ab13-e309-f011-bd64-00155db40116	strip_from_translation	laluma'an	親戚（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_dbb04b30d-e309-f011-bd64-00155db40116	strip_from_translation	lumeni'ay	黑色的（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_dc5fab20d-e309-f011-bd64-00155db40116	strip_from_translation	mabi'	睡覺（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d1341ab13-e309-f011-bd64-00155db40116	strip_from_translation	milami'	採菜（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d1041ab13-e309-f011-bd64-00155db40116	strip_from_translation	misalami'	煮菜（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d1c06b30d-e309-f011-bd64-00155db40116	strip_from_translation	misiwsiw	吹口哨（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d7504b30d-e309-f011-bd64-00155db40116	strip_from_translation	niyazu'	部落（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d4307b30d-e309-f011-bd64-00155db40116	strip_from_translation	sakamua may	說說看 （重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_db206b30d-e309-f011-bd64-00155db40116	strip_from_translation	sakapahen	去...好（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_dff06b30d-e309-f011-bd64-00155db40116	strip_from_translation	sizumaay	隨便的（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d033fab13-e309-f011-bd64-00155db40116	strip_from_translation	tabuyu'	去上山（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d3e41ab13-e309-f011-bd64-00155db40116	strip_from_translation	takini'	小刀（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_db402b30d-e309-f011-bd64-00155db40116	strip_from_translation	tatenga'ay	真的（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Sakizaya	Sakizaya_d8006b30d-e309-f011-bd64-00155db40116	strip_from_translation	ti'kuk	蛋（重複的詞彙）	（重複的詞彙）	round 2: strip the remark; round 3: confirmed
+dictionary	Kanakanavu	Kanakanavu_dec6f0258-e509-f011-bd64-00155db40116	reference_to_note	marupacʉ	老鼠（tongingi的另一種說法）	（tongingi的另一種說法）	round 3: references in brackets: move to the FORM's note
+dictionary	Kanakanavu	Kanakanavu_d882b0a52-e509-f011-bd64-00155db40116	reference_to_note	siarapici	或剪的工具；用以（來） 割；剪（與siarapici相同）	（與siarapici相同）	round 3: references in brackets: move to the FORM's note
+dictionary	Kanakanavu	Kanakanavu_dc5220a52-e509-f011-bd64-00155db40116	reference_to_note	tamu	祖父母的總稱或泛指已過世的長輩（百步蛇也稱tamu）	（百步蛇也稱tamu）	round 3: references in brackets: move to the FORM's note
+dictionary	Saisiyat	Saisiyat_d5703828f-df09-f011-bd64-00155db40116	reference_to_note	Sa'	說（同 koSa'）	（同 koSa'）	round 3: references in brackets: move to the FORM's note
+dictionary	Saisiyat	Saisiyat_d0ebd8989-df09-f011-bd64-00155db40116	reference_to_note	bo:ay	給（同be:ay）	（同be:ay）	round 3: references in brackets: move to the FORM's note
+dictionary	Saisiyat	Saisiyat_d6bc18989-df09-f011-bd64-00155db40116	reference_to_note	kamanra:an	男生（同kamanmanra:an）	（同kamanmanra:an）	round 3: references in brackets: move to the FORM's note
+dictionary	Saisiyat	Saisiyat_d39c48989-df09-f011-bd64-00155db40116	reference_to_note	pas'el	生長（同pase'el）	（同pase'el）	round 3: references in brackets: move to the FORM's note
+dictionary	Saisiyat	Saisiyat_d7d06828f-df09-f011-bd64-00155db40116	reference_to_note	tinosas'i:	外號（同tawsas'i:）	（同tawsas'i:）	round 3: references in brackets: move to the FORM's note
+dictionary	Saisiyat	Saisiyat_d8a07828f-df09-f011-bd64-00155db40116	reference_to_note	ya:o	我（同yako）	（同yako）	round 3: references in brackets: move to the FORM's note
+dictionary	Saisiyat	Saisiyat_d7908828f-df09-f011-bd64-00155db40116	reference_to_note	'a'leb	門（同'a'eleb ）	（同'a'eleb ）	round 3: references in brackets: move to the FORM's note
+dictionary	Thao	Thao_d03cdac6c-e009-f011-bd64-00155db40116	reference_to_note	isai	在那裡（isahai的縮略）	（isahai的縮略）	round 3: references in brackets: move to the FORM's note
+dictionary	Thao	Thao_d0bbfac6c-e009-f011-bd64-00155db40116	reference_to_note	lhituzak	被我接起來 （lhituzik 亦可）	（lhituzik 亦可）	round 3: references in brackets: move to the FORM's note
+dictionary	Thao	Thao_d9b82b466-e009-f011-bd64-00155db40116	reference_to_note	makitdishlum	逐漸變綠（同katdishlum）	（同katdishlum）	round 3: references in brackets: move to the FORM's note
+dictionary	Thao	Thao_d317cb466-e009-f011-bd64-00155db40116	reference_to_note	makunasahai	跑向那裡（與makunasai相同）	（與makunasai相同）	round 3: references in brackets: move to the FORM's note
+dictionary	Thao	Thao_d8bbfac6c-e009-f011-bd64-00155db40116	reference_to_note	matamuqmuq	胡亂寫，亂寫字（與matamamuqmuq同義）	（與matamamuqmuq同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Thao	Thao_dbf78b466-e009-f011-bd64-00155db40116	reference_to_note	ma'iu	麻油（來自閩南話的外來語，亦即芝麻油，係用芝麻提鍊的食用油脂，邵語為lhanaz a lhimash）	（來自閩南話的外來語，亦即芝麻油，係用芝麻提鍊的食用油脂，邵語為lhanaz a lhimash）	round 3: references in brackets: move to the FORM's note
+dictionary	Thao	Thao_dd283b466-e009-f011-bd64-00155db40116	reference_to_note	mika'ina	像媽媽（亦作maka'ina）	（亦作maka'ina）	round 3: references in brackets: move to the FORM's note
+dictionary	Thao	Thao_dbd79b466-e009-f011-bd64-00155db40116	reference_to_note	pakashuruz	植物名稱，牛頓棕（得名於根著牢固，很難拔除，只要拔幾株就肚子餓了，語根shuruz為＂餓＂的語根）	（得名於根著牢固，很難拔除，只要拔幾株就肚子餓了，語根shuruz為＂餓＂的語根）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_ddef2a43c-e209-f011-bd64-00155db40116	reference_to_note	asaw	與；因為…所以（yaasa為同義詞）	（yaasa為同義詞）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_df4f2a43c-e209-f011-bd64-00155db40116	reference_to_note	baax	收割後整地（已收的農作連根拔起，為使再種的作物成長），與；因為…所以（yaasa為同義詞）	（yaasa為同義詞）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_d0bf4a43c-e209-f011-bd64-00155db40116	reference_to_note	brbar	螻蛄蟲吃稻米根的聲音（與garsun同義）	（與garsun同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_db2f5a43c-e209-f011-bd64-00155db40116	reference_to_note	cih	一點點（是cicih的縮寫）	（是cicih的縮寫）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_db2f5a43c-e209-f011-bd64-00155db40116	reference_to_note	cih	少許（與cicih， cipiq， ciming， bilaq， biciq， piciq， cipuq同義同用）。	（與cicih， cipiq， ciming， bilaq， biciq， piciq， cipuq同義同用）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_d17f6a43c-e209-f011-bd64-00155db40116	reference_to_note	csiyus	炒菜（與ptsiyus同義）	（與ptsiyus同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_dfcf7a43c-e209-f011-bd64-00155db40116	reference_to_note	dhug	鎖住、固定、綁緊（tmdhug同用）	（tmdhug同用）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_dfec47960-e209-f011-bd64-00155db40116	reference_to_note	niya	他的（與nhiya同義）	（與nhiya同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_da2949548-e209-f011-bd64-00155db40116	reference_to_note	qrung	盾牌（與qruy同義）	（與qruy同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_df6ce8d4e-e209-f011-bd64-00155db40116	reference_to_note	rinah	反而更（與rndah同義）	（與rndah同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_d96d38d4e-e209-f011-bd64-00155db40116	reference_to_note	rngur	堆積大石頭（是ngrngur的字根）	（是ngrngur的字根）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_dd4c87960-e209-f011-bd64-00155db40116	reference_to_note	skaya	飛（與skiya同義）	（與skiya同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_db4899548-e209-f011-bd64-00155db40116	reference_to_note	tluling	腳趾（與tduling同義）	（與tduling同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_dd1929548-e209-f011-bd64-00155db40116	reference_to_note	tmurak	黃瓜（作物名，與tbuwir同義）	（作物名，與tbuwir同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_dc2939548-e209-f011-bd64-00155db40116	reference_to_note	tngay	滿（與thngay同義）	（與thngay同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_da1ce8d4e-e209-f011-bd64-00155db40116	reference_to_note	tradaw	男子帥氣樣（與tlabing同義）	（與tlabing同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_d3ad18d4e-e209-f011-bd64-00155db40116	reference_to_note	tuhuy	和好（與tghuy同義）	（與tghuy同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_dbed18d4e-e209-f011-bd64-00155db40116	reference_to_note	tuus	專吃衣、木頭、稻米的蛀蟲（與tgus同義）	（與tgus同義）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_dc7d28d4e-e209-f011-bd64-00155db40116	reference_to_note	utux	剛死的人（過世的人即稱utux）	（過世的人即稱utux）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_d40d48d4e-e209-f011-bd64-00155db40116	reference_to_note	yaha	等一會兒（nlbu yahan＂等一會兒＂的縮寫）	（nlbu yahan＂等一會兒＂的縮寫）	round 3: references in brackets: move to the FORM's note
+dictionary	Truku	Truku_d4df4a43c-e209-f011-bd64-00155db40116	translation_to_note	brbiq	是＂mgbrbiqn嘶叫＂；＂mnegbrbiq愛哭＂；＂mqmbrbiq想怒吸＂；＂nbrbiq大聲嚷嚷＂；＂pnbrbiq使…號啕大哭＂；＂smbrbiq哭號＂的詞根。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d8bfba43c-e209-f011-bd64-00155db40116	translation_to_note	elay	是＂kmneelay用腳尖走路＂；＂skeelay靜悄悄的＂；＂skneelay輕輕的＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d7f8a9548-e209-f011-bd64-00155db40116	translation_to_note	gila	是＂sgila因…耽誤＂；＂sglaan讓…耽誤＂；＂sglai使…耽誤＂；＂mgila耽誤；延誤＂；＂tggila拖拖拉拉＂的詞根。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dbad28d4e-e209-f011-bd64-00155db40116	translation_to_note	hibung	是＂embrhibung黃色＂；＂mgrhibung變黃色＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dbed28d4e-e209-f011-bd64-00155db40116	translation_to_note	hika	是＂hiya ka就在那裡＂的縮寫（語）		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dc2d28d4e-e209-f011-bd64-00155db40116	translation_to_note	hina	是＂hiya那裡＂的縮寫		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dd67e8854-e209-f011-bd64-00155db40116	translation_to_note	huping	是＂sprhuping肉桂味＂；＂prhuping山肉桂＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dda7e8854-e209-f011-bd64-00155db40116	translation_to_note	huril	是＂hmuril鈴鐺＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_de27f8854-e209-f011-bd64-00155db40116	translation_to_note	jiyal	是＂tjiyal捕捉、釣到＂、＂ptjiyal善於釣＂、＂ptlayaw設陷阱＂、＂tmgjial戰爭＂、＂tnjiyal被捕捉、釣到＂的詞根。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d2d808854-e209-f011-bd64-00155db40116	translation_to_note	kahing	是＂skahing沙卡亨＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d12818854-e209-f011-bd64-00155db40116	translation_to_note	kala	是＂mgkala超越＂、＂mnkala上來了＂、＂pgkala使…上來＂、＂pnklai要讓…上來＂的詞根。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d94818854-e209-f011-bd64-00155db40116	translation_to_note	kaxa	是＂mkaxa後天＂、＂pkaxa延誤、費時＂＂pxaan使…久等＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dc4818854-e209-f011-bd64-00155db40116	translation_to_note	kayuh	是＂kmayuh一些＂、＂kyuhan已擦傷＂、＂tgkayuh被擦傷＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d04f5a43c-e209-f011-bd64-00155db40116	translation_to_note	kil	是＂klkilan腳搖動＂、＂kmlkil跺腳＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d05f5a43c-e209-f011-bd64-00155db40116	translation_to_note	kila	是＂smkila適應＂、＂sklaan適應的地方＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d24f5a43c-e209-f011-bd64-00155db40116	translation_to_note	kkak	是＂kmgkak摸黑找東西＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d2ef5a43c-e209-f011-bd64-00155db40116	translation_to_note	kkaw	是＂kmgkaw騷癢＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d0bf6a43c-e209-f011-bd64-00155db40116	translation_to_note	klan	是＂mklan固執＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d24faa43c-e209-f011-bd64-00155db40116	translation_to_note	kraya	是＂準備…＂、＂pskryai做記號＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dd8faa43c-e209-f011-bd64-00155db40116	translation_to_note	ku	＂yaku我＂的縮寫		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d29fba43c-e209-f011-bd64-00155db40116	translation_to_note	kuruy	是＂kmeuruy觀察＂、＂kruyi要觀察＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d76fba43c-e209-f011-bd64-00155db40116	translation_to_note	kuwir	是＂bkuwir捻紗團＂、＂ptkwiraw讓…捲起紗＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_df2fba43c-e209-f011-bd64-00155db40116	translation_to_note	las	是＂lmlslas發出撕裂聲＂、＂lslas撕裂聲＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_da93d9d42-e209-f011-bd64-00155db40116	translation_to_note	mama	為＂knegmama很遲鈍＂；＂mgmama遲鈍＂；＂pnegmama遲鈍的＂的詞根。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dc2889548-e209-f011-bd64-00155db40116	translation_to_note	miyak	為＂empmiyak要忙家務事＂；＂mmiyak忙家務事＂；＂mnegmiyak在忙家務事＂的詞根。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dcd889548-e209-f011-bd64-00155db40116	translation_to_note	mkay	為＂mmkay整理家事＂；＂empmkay要整理家事＂；＂npmkay應該做家事＂的詞根。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dfbd4805a-e209-f011-bd64-00155db40116	translation_to_note	mux	為＂tmeemux交配＂的詞根（單用在人性交方面，較粗俗用語）。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d3bd5805a-e209-f011-bd64-00155db40116	translation_to_note	nais	是＂empnasi一下子＂；＂mnais很快速＂；＂pnais一會兒＂；＂pneysun要很快＂；＂tgpnais很快的＂詞根。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d3cd5805a-e209-f011-bd64-00155db40116	translation_to_note	nak	是＂nanak自己＂的縮寫		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d25c67960-e209-f011-bd64-00155db40116	translation_to_note	padaw	是＂spadaw不可靠的人＂的詞根（無意義詞）。		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_df88e9548-e209-f011-bd64-00155db40116	translation_to_note	qlalu	是＂msqlalu浮在水面上＂；＂sqlalu會浮在水面上＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dfd8e9548-e209-f011-bd64-00155db40116	translation_to_note	qlit	是＂psqlit使溢滿＂；＂sqqlit溢滿狀＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d44969548-e209-f011-bd64-00155db40116	translation_to_note	raki	是＂smraki哄孩子睡覺＂；＂snraki捕活物的餌＂；＂tmraki放置誘餌；引誘＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d03979548-e209-f011-bd64-00155db40116	translation_to_note	raqil	是＂mqraqil辛苦＂；＂mtnraqil兩者相剋＂；＂msqraqil用皮遮蓋＂；＂smraqil慫恿＂；＂tmraqil虐待＂的字根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dfdd38d4e-e209-f011-bd64-00155db40116	translation_to_note	rpaw	是＂pgrpaw黎明＂ ；＂emprpaw要黎明了＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dd8cd805a-e209-f011-bd64-00155db40116	translation_to_note	ruma	是＂mgtruma下面的人＂；＂mktruma南部人＂；＂truma下面＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_dd6cf805a-e209-f011-bd64-00155db40116	translation_to_note	ruwas	是＂mtruwas離開；分開＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d27d0805a-e209-f011-bd64-00155db40116	translation_to_note	sahu	是＂pgsahu毒害＂；＂spgsahu以…毒害＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d67d1805a-e209-f011-bd64-00155db40116	translation_to_note	saya	是＂msaya先將水煮沸＂；＂spsaya因…先將水煮沸＂；＂ssaya蜻蜓＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d70d1805a-e209-f011-bd64-00155db40116	translation_to_note	sban	是＂crsban很蔭涼＂；＂rsban蔭涼處＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d3fc77960-e209-f011-bd64-00155db40116	translation_to_note	si	是＂ksi就這樣＂的縮寫		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d58c87960-e209-f011-bd64-00155db40116	translation_to_note	siyak	是＂embsiyak搶著吃＂；＂sbsiyak搶著吃（衝出）的原因＂；＂tksiyak衝出懸崖＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d3ff8a43c-e209-f011-bd64-00155db40116	translation_to_note	sngut	是＂gmsngut求情（請求）＂；＂sksngut喜歡請求＂的詞根		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_db23c9d42-e209-f011-bd64-00155db40116	translation_to_note	sun	是＂ksun這麼做＂的縮寫		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Truku	Truku_d39d18d4e-e209-f011-bd64-00155db40116	translation_to_note	tuh	是＂mutuh切斷＂、＂putuh斷＂的縮寫		"round 3: Truku ""is the root of"" statements: to the FORM's notes, no translation"
+dictionary	Atayal	Atayal_d693853e1-6709-f011-bd64-00155db40116	set_form	qmuzi 掛	懸掛（祈使）	qmuzi|	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_dae01d914-df09-f011-bd64-00155db40116	set_form	atuhcu miyafo ci 'oyona tmopsx (建議音譯'uaiciapu)	外交部	atuhcu miyafo ci 'oyona tmopsx|建議音譯 'uaiciapu	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_daf01d914-df09-f011-bd64-00155db40116	set_form	atuhucu mi'ayumonʉ ci 'oyona tmopsʉ (建議音譯neicʉngpu	內政部	atuhucu mi'ayumonʉ ci 'oyona tmopsʉ|建議音譯 neicʉngpu	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_db001d914-df09-f011-bd64-00155db40116	set_form	chaicxngpu (音譯)	財政部	chaicxngpu|音譯	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_db101d914-df09-f011-bd64-00155db40116	set_form	cingcipu (音譯)	經濟部	cingcipu|音譯	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_d21fed814-df09-f011-bd64-00155db40116	set_form	kaosukonglu (音譯)	高速公路	kaosukonglu|音譯	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_d1e02d914-df09-f011-bd64-00155db40116	set_form	kuofangpu (音譯)	國防部	kuofangpu|音譯	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_d4805d914-df09-f011-bd64-00155db40116	set_form	hexm'ʉ (重複寫第二次)	農作物	hexm'ʉ|	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_d1701d914-df09-f011-bd64-00155db40116	set_form	pechipi to (兩字要分開)	鄰靠著；依附著	pechipi to|	"round 3, a Chinese comment inside the headword: ""Accept suggestion"""
+dictionary	Tsou	Tsou_df903d914-df09-f011-bd64-00155db40116	remove_record	'oyonatmopsʉ (重複)	這個單字重複要刪除		"round 3: ""since we don't have a definition, exclude entry."""
+dictionary	Sakizaya	Sakizaya_d4707b30d-e309-f011-bd64-00155db40116	remove_record	a mabi'	睡覺（重複的句子）		"round 3, editor's remarks: merge into amabi' (same word written with a space): ""Accept suggestion"""
+dictionary	Amis	Amis_d5ede4b11-6509-f011-bd64-00155db40116	set_form	ano o ma:an to......	不論	ano o ma:an to|	"round 3: ""Keep them as entries but remove the punctuation at the end"""
+dictionary	Amis	Amis_d858c530b-6509-f011-bd64-00155db40116	set_form	kalaeno no…	某物之下	kalaeno no|	"round 3: ""Keep them as entries but remove the punctuation at the end"""
+dictionary	Puyuma	Puyuma_de6d027bc-6d09-f011-bd64-00155db40116	set_form	makadare dra...	某物之下	makadare dra|	"round 3: ""Keep them as entries but remove the punctuation at the end"""
+dictionary	Truku	Truku_d761c7166-e209-f011-bd64-00155db40116	set_form	iq wa!	好的	iq wa|	"round 3: ""Keep them as entries but remove the punctuation at the end"""
+dictionary	Yami	Yami_df2af4bf7-df09-f011-bd64-00155db40116	set_form	teyrahem no…	某物之下	teyrahem no|	"round 3: ""Keep them as entries but remove the punctuation at the end"""
+sentences	Thao	Thao_163a8752-e70a-f011-bd65-00155db40116	remove_record	kmufulh tafuq	蓋屋頂		round 3, entries that are also a sentence record: keep the entry, remove the sentence record
+sentences	Tsou	Tsou_6893e765-e10a-f011-bd65-00155db40116	remove_record	aasvʉtʉ yaahioa ci oko no tmopsʉ	一面工作一面讀書		round 3, entries that are also a sentence record: keep the entry, remove the sentence record
+sentences	Tsou	Tsou_6c94e765-e10a-f011-bd65-00155db40116	remove_record	atuhca aiti ci tposx	必需要修的課程		round 3, entries that are also a sentence record: keep the entry, remove the sentence record
+dictionary	Amis	Amis_d5a8d530b-6509-f011-bd64-00155db40116	remove_record	ko, ci	主格標記（各族用語）		"round 4, the three Amis marker entries: ""Remove the three combined records"""
+dictionary	Amis	Amis_dd48e530b-6509-f011-bd64-00155db40116	remove_record	no, ni	屬格標記（各族用語）		"round 4, the three Amis marker entries: ""Remove the three combined records"""
+dictionary	Amis	Amis_d8793530b-6509-f011-bd64-00155db40116	remove_record	to, i	受格標記（各族用語）		"round 4, the three Amis marker entries: ""Remove the three combined records"""
+dictionary	Paiwan	Paiwan_d6161ca78-6909-f011-bd64-00155db40116-opt	remove_record	kingiin	議員		"round 2: ""kingiin: drop the kingiin entry."""
+dictionary	Paiwan	Paiwan_d2261ca78-6909-f011-bd64-00155db40116	remove_record	keisacukiuku (借詞)	警察局		"round 2: ""keisacukiuku - 警察局 <- Note: loanword""; the entry keisacukiuku 警察局 already exists, so the repeat goes (""When the repeat is exact, take only one."")"
+dictionary	Paiwan	Paiwan_d8412d272-6909-f011-bd64-00155db40116	add_form_note	keisacukiuku	警察局	借詞	"round 2: ""keisacukiuku - 警察局 <- Note: loanword"""
+dictionary	Tsou	Tsou_d35b5e00e-df09-f011-bd64-00155db40116	replace_translation	bʉnʉvhʉ no masʉecʉ	梅子 （t'ocngoyx鄒語專用梅子）	zho|梅子	"round 2: ""bʉnʉvhʉ no masʉecʉ - 梅子"""
+dictionary	Tsou	Tsou_d35b5e00e-df09-f011-bd64-00155db40116-opt	replace_translation	t'ocngoyx	梅子 （t'ocngoyx鄒語專用梅子）	zho|鄒語專用梅子	"round 2: ""tʼocngoyx - 鄒語專用梅子"""
