@@ -97,6 +97,7 @@ PL."
 
 - **Roots.** A dictionary record that has a root names it in `original_root` (and `standard_root`) and the id of the root's own record in `root_id`. A line printed under a margin heading has that heading as its root. A heading the book cross-lists under another root (`naw : djanaw`) has that root; cross-listed under several roots, it lists them all, separated by commas. Any other heading is its own root where another record has it as its root (2,946 records), and has no root attributes where none does (1,345). A root the book prints with no definition, or only as the left side of a cross-listing, has a record with a FORM and no TRANSL.
 - **Numbered homograph headings.** `abar (1)` and `abar (2)` are both `original_root="abar"`; `root_id` says which one a line is printed under.
+- **Morphemes come from Ferrell's hyphens and infix marks, and are not glossed.** Every record has a W tier; a word gets Ms only where Ferrell marks its morpheme boundaries, so a word without Ms may still have several morphemes. The book glosses whole entries, not morphemes, so neither the Ms nor the Ws of a dictionary record have a TRANSL (the record's translation is on the S).
 - **Affixes have no record.** The book's affix headings (`ka-`, `-an`, `/m/`) and the affixes cited in the grammar sketch are left out. A short bound form glossed in plain words (`ru-` "to do habitually", `ke-` "to eat, consume, drink") is left out where it was judged an affix and kept where it was judged a bound root; the list is `CodeAndDocs/source/affix_rulings.tsv`. A bound form that is kept (`ki-` "get, obtain (thing)", `-maza` "here") carries `bound="yes"` on its record. A word printed under an affix heading has no root, unless the line itself prints one in parentheses.
 - **How far a source mark inside a definition reaches.** The book does not say. This corpus reads a mark as covering every sense after it, up to the next mark. 29 definitions have an unmarked sense after a marked one: in `to grab someone, grapple with; W to grapple to the ground; rape`, both "to grapple to the ground" and "rape" are in the W record. The unmarked sense may in fact be Ferrell's own Kulalao.
 - **Cross-listings with the longer word at the margin** (`mapu : apu (to chew betelnut)`, 60 lines): the margin word is not the record's root and gets no record. No other record has one of these as its root, so they have no root attributes.
@@ -177,9 +178,9 @@ stops if a row no longer matches.
    - Sense numbers are removed: `(1) a; (2) b` becomes two translations of one
      record (141 definitions); a single leftover number is dropped (66).
    - A focus mark (`to eat [AF]`) is taken out of the translation and written
-     as the FORM's `voice` attribute (37 dictionary entries, 23 words of the
-     sketch's gloss lines). For a phrase it is a note on the FORM
-     (`voice: AF`, 2 phrases).
+     as the `voice` attribute of the word's W FORM (37 dictionary entries, 23
+     words of the sketch's gloss lines). For a phrase it is a note on the
+     record's FORM (`voice: AF`, 2 phrases).
    - A bracketed pointer to another entry (`cf. X`, `= X`, `see X`) is moved
      from the translation to the FORM's `notes` (574). A line that prints only
      a pointer has no translation (160).
@@ -222,6 +223,24 @@ stops if a row no longer matches.
    entries. Every record of the dictionary files whose form has a hyphen at
    either edge, or is an infix alone, gets `bound="yes"`.
 
+   *Words and morphemes.*
+   - Every record has a W tier, one W per word of its form (15,046 W in
+     13,349 records). A token with no letter (`...`) is not a word.
+   - A word Ferrell writes with morpheme boundaries gets an M tier from them
+     (7,626 words, 19,024 M): `ri-adam-an` gives `ri`, `adam`, `an`; an infix
+     gives the host with `-` where the infix goes, then the infix:
+     `s<m>an-adam` gives `s-an`, `-m-`, `adam`. In 7 words Ferrell writes a
+     single consonant between hyphens (`q<m>uzi-m-uzip`); it is a morpheme of
+     its own here (`q-uzi`, `-m-`, `m`, `uzip`).
+   - A word with no boundary marks has no M: Ferrell does not say it is a
+     single morpheme. Neither does a bound form that is one morpheme
+     (`-anan`, `ki-`, `<ar>`: 57 words).
+   - 16 records have no W tier because a word holds optional material or a
+     slash (`ki-san(e)-paveli`, `ḍ/alemḍem`, `ḍusa (a) puluq`), which a W
+     FORM may not contain.
+   - W and M ids are the record's id plus `.W1`, `.M1`; the words of the
+     sketch's glossed sentences keep their ids (`_W1`).
+
    *Roots* (`original_root`, `root_id`).
    - A sub-entry's root is its heading. A heading that is the root of another
      record is its own root (2,946); a heading that is the root of no other
@@ -244,7 +263,8 @@ stops if a row no longer matches.
 
    *The grammar sketch* (1,536 items).
    - Its phrases and sentences are `Ferrell_Sketch_Sentences.xml` (117); 27
-     have the word-by-word gloss line the sketch prints.
+     have the word-by-word gloss line the sketch prints, as glosses of their
+     W tier. The others have a W tier without glosses.
    - Its glossed single words join the Central dictionary file: 156 that
      repeat an entry's form and translation are dropped; 321 add their
      translation to the entry with the same form
@@ -262,9 +282,11 @@ stops if a row no longer matches.
 2. **`QC/cleaning/clean_xml.py`**: the shared cleaning. Its report is kept out
    of `XML/`.
 3. **`QC/utilities/standardize.py --tsv_path Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv --segmented-without-m-tier`**:
-   writes the standard FORM of every record (`ts` to `c`, `ḍ` to `dr`, `ɫ` to
-   `lj`, `?` to `'`, stress accents removed) and derives `standard_root` from
-   `original_root`.
+   writes the standard FORM of every record, word and morpheme (`ts` to `c`,
+   `ḍ` to `dr`, `ɫ` to `lj`, `?` to `'`, stress accents removed) and derives
+   `standard_root` from `original_root`. The record's standard FORM has no
+   morpheme boundaries (`s<m>an-adam` becomes `smanadam`); the W and M
+   standard FORMs keep them.
 4. **`QC/glossing/apply_gloss_standard.py --voice-attribute-only`** with
    `Glossing/ConversionTables/Ferrell-Paiwan-Dictionary.tsv`: writes the
    standard FORM's `voice` from the original's (AF to AV, OF to PV, RF to LV,

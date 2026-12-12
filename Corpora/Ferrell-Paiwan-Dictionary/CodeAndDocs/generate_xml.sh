@@ -4,6 +4,7 @@
 # built in a staging directory and installed only when every step has succeeded.
 #
 #   1. generate_xml.py                 transcription tables -> original-tier XML
+#                                      (W tier for every record, M tier from Ferrell's marks)
 #   2. QC/cleaning/clean_xml.py        (report kept out of XML/, POL-033)
 #   3. QC/utilities/standardize.py     --tsv_path Paiwan_Ferrell_113.tsv --segmented-without-m-tier
 #                                      (also derives standard_root from original_root, POL-065)

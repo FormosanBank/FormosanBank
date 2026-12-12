@@ -8,7 +8,8 @@ Inputs (both in CodeAndDocs/source/, the only build inputs):
   ferrell_sketch.jsonl     the Paiwan material of the grammar sketch (printed pp. 1-48)
 
 Outputs (XML/Paiwan/): original tier only. The standard tier, the standard root and PHON are
-added afterwards by the shared FormosanBank tools (see generate_xml.sh).
+added afterwards by the shared FormosanBank tools (see generate_xml.sh). Every record has a W tier
+(one W per word); a word gets an M tier from Ferrell's own morpheme marks (see morphemes()).
 
   One dictionary file per FormosanBank dialect label; every FORM and TRANSL says which of Ferrell's
   sources it is from in `subdialect` (maintainer, 2026-11-30):
@@ -85,6 +86,80 @@ def nfc(s: str) -> str:
 def infix_to_angle(form: str) -> str:
     """Ferrell writes an infix between slashes (k/m/an); FormosanBank's notation is k<m>an."""
     return INFIX.sub(lambda m: "".join(f"<{seg}>" for seg in m.group(1).strip("/").split("/")), form)
+
+
+def word_forms(form: str) -> list[str]:
+    """The words of a FORM, for its W tier: whitespace-separated, without the punctuation at their
+    edges (`ɫa,` -> `ɫa`). A token with no letter (`...`, the `(. . .)` of a frame) is not a word.
+    `?` is Ferrell's glottal letter and stays."""
+    words = []
+    for tok in form.split():
+        w = tok.strip(",.;:!\"")
+        if re.search(r"[^\W\d_?]", w):
+            words.append(w)
+    return words
+
+
+def morphemes(word: str) -> list[str]:
+    """The M FORMs of one word, from Ferrell's own segmentation marks (maintainer, 2026-12-12:
+    "I don't know why Ms weren't being created, but they should be").
+
+    `-` separates morphemes and is not kept on them (`ri-adam-an` -> ri, adam, an). An infix
+    (`s<m>an`) follows POL-014: the host is one morpheme with `-` at the infixation point and the
+    infix is `-m-` (`s<m>an-adam` -> s-an, -m-, adam). A clitic keeps its `=` (POL-015).
+    A word that yields fewer than two morphemes gets no M: a single M would assert that the word
+    is monomorphemic, which Ferrell does not say (POL-057). So does a word whose notation is not
+    plain segmentation (optional material `aɫ(a)`, a stray slash): it is listed in the report.
+    """
+    if not re.search(r"[-=<>]", word):
+        return []
+    if re.search(r"[()/]", word):
+        LISTS["words with segmentation marks but other notation too (no M tier written)"].append(word)
+        return []
+    out: list[str] = []
+    for piece in re.split(r"-|(?==)", word):
+        if not piece:
+            continue
+        infixes = re.findall(r"<([^<>]+)>", piece)
+        host = re.sub(r"(?:<[^<>]+>)+", "-", piece)
+        if re.search(r"[^\W\d_?]", host.replace("-", "").replace("=", "")) or "?" in host:
+            out.append(host)
+        out.extend(f"-{x}-" for x in infixes)
+    if len(out) < 2:
+        return []
+    return out
+
+
+def gets_w_tier(words: list[str]) -> bool:
+    return bool(words) and not any(re.search(r"[()/]", w) for w in words)
+
+
+def write_words(parts: list[str], sid: str, words: list[str], sub: str, voice: str = "",
+                indent: str = "    ") -> None:
+    """A W per word, with Ms where the word is segmented. `voice` goes on the W's FORM (POL-066).
+
+    Ids are `<S id>.W1` and `<W id>.M1`: `_W1` is already the ending of record ids here (Ferrell's
+    dialect label W), and no record id contains a dot.
+    A record with a word that carries Ferrell's optional material `(e)` or a stray slash gets no W
+    tier: a W FORM may not hold parentheses or slashes (V121), and rewriting the word would invent
+    a form. Such records are listed in the report."""
+    if not gets_w_tier(words):
+        LISTS["records with parentheses or a slash in a word (no W tier written)"].append(sid + ": " + " ".join(words))
+        return
+    for wi, w in enumerate(words, 1):
+        wid = f"{sid}.W{wi}"
+        parts.append(f"{indent}<W id={quoteattr(wid)}>\n")
+        parts.append(f'{indent}  <FORM kindOf="original"{sub}{voice}>{escape(w)}</FORM>\n')
+        ms = morphemes(w)
+        for mi, m in enumerate(ms, 1):
+            parts.append(f"{indent}  <M id={quoteattr(f'{wid}.M{mi}')}>\n")
+            parts.append(f'{indent}    <FORM kindOf="original"{sub}>{escape(m)}</FORM>\n')
+            parts.append(f"{indent}  </M>\n")
+        parts.append(f"{indent}</W>\n")
+        REPORT["W written"] += 1
+        if ms:
+            REPORT["W with an M tier (segmented by Ferrell's marks)"] += 1
+            REPORT["M written"] += len(ms)
 
 
 def split_alternatives(form: str) -> list[str]:
@@ -986,10 +1061,14 @@ def write_dictionary(entries: list[Entry], out_dir: Path) -> None:
                     all_notes.append(f"voice: {e.voice}")
             notes = f' notes={quoteattr("; ".join(all_notes))}' if all_notes else ""
             single = " " not in e.form.strip()
+            # POL-066: the voice of a single-word entry is on its W's FORM; on the S's FORM only
+            # where the record has no W tier
             voice = f" voice={quoteattr(e.voice)}" if e.voice and single else ""
+            words = word_forms(e.form)
+            s_voice = "" if gets_w_tier(words) else voice
             # POL-067: only in a file whose dialect has several subdialects (maintainer, 2026-12-01)
             sub = f" subdialect={quoteattr(e.sub)}" if key in CONFIG["subdialect_files"] else ""
-            parts.append(f'    <FORM kindOf="original"{sub}{voice}{notes}>{escape(e.form)}</FORM>\n')
+            parts.append(f'    <FORM kindOf="original"{sub}{s_voice}{notes}>{escape(e.form)}</FORM>\n')
             for a in e.alts:
                 parts.append(f'    <FORM kindOf="original" ver="alt"{sub}>{escape(a)}</FORM>\n')
             for i, (g, tnote) in enumerate([(g, "") for g in e.glosses] + e.extra_transl):
@@ -999,6 +1078,9 @@ def write_dictionary(entries: list[Entry], out_dir: Path) -> None:
                 REPORT["dictionary entries with a focus mark (voice written)"] += 1
             elif e.voice:
                 LISTS["phrases with a focus mark (no voice written: the mark is not on one word)"].append(e.id + ": " + e.form)
+            # Every record gets a W tier (one W per word), so no file is partly word-segmented (POL-041);
+            # the Ms come from Ferrell's own marks (see morphemes()).
+            write_words(parts, e.sid, words, sub, voice)
             parts.append("  </S>\n")
         parts.append("</TEXT>\n")
         (out_dir / c["file"]).write_text("".join(parts), encoding="utf-8")
@@ -1033,7 +1115,9 @@ def write_sketch(items: list[dict], out_dir: Path) -> None:
             pv = focus_of(it.get("transl", "")) if not it.get("gloss_line") and not sv else ""
             if pv:      # a phrase: the mark goes into the FORM's note, out of the translation
                 hom = f' notes={quoteattr((("Homograph " + it["homonym"] + " of " + form + "; ") if it.get("homonym") else "") + "voice: " + pv)}'
-            parts.append(f'    <FORM kindOf="original"{sub}{" voice=" + quoteattr(sv) if sv else ""}{hom}>{escape(form)}</FORM>\n')
+            # A single word's voice is on its W's FORM (POL-066), on the S's FORM only without a W tier.
+            s_voice = f" voice={quoteattr(sv)}" if sv and not gets_w_tier(word_forms(form)) else ""
+            parts.append(f'    <FORM kindOf="original"{sub}{s_voice}{hom}>{escape(form)}</FORM>\n')
             transl = [nfc(t) for t in re.split(r"\s+~\s+", it.get("transl", "")) if nfc(t)]
             if sv or pv:
                 transl = [t for t in (strip_focus(t) for t in transl) if t]
@@ -1050,15 +1134,28 @@ def write_sketch(items: list[dict], out_dir: Path) -> None:
                     parts.append(f'      <FORM kindOf="original"{sub}{" voice=" + quoteattr(v) if v else ""}>{escape(w)}</FORM>\n')
                     if nfc(g):
                         parts.append(f'      <TRANSL xml:lang="eng"{sub}>{escape(nfc(g))}</TRANSL>\n')
+                    ms = morphemes(w)
+                    for mi, m in enumerate(ms, 1):
+                        parts.append(f"      <M id={quoteattr(f'{sid}_W{wi}.M{mi}')}>\n")
+                        parts.append(f'        <FORM kindOf="original"{sub}>{escape(m)}</FORM>\n')
+                        parts.append("      </M>\n")
                     parts.append("    </W>\n")
+                    REPORT["W written"] += 1
+                    if ms:
+                        REPORT["W with an M tier (segmented by Ferrell's marks)"] += 1
+                        REPORT["M written"] += len(ms)
                 REPORT["sketch sentences with a word-by-word gloss tier"] += 1
-            elif gl:
-                REPORT["sketch gloss lines not matching the word count (no W tier written)"] += 1
-                LISTS["sketch gloss lines not matching"].append(it["id"])
-            elif sv:
-                REPORT["sketch words with a focus mark (voice written)"] += 1
-            elif focus_of(it.get("transl", "")):
-                LISTS["phrases with a focus mark (no voice written: the mark is not on one word)"].append(it["id"] + ": " + form)
+            else:
+                # No word-by-word gloss: still one W per word, so the file is not partly
+                # word-segmented (POL-041), with Ms from Ferrell's marks.
+                if gl:
+                    REPORT["sketch gloss lines not matching the word count (W tier written without glosses)"] += 1
+                    LISTS["sketch gloss lines not matching"].append(it["id"])
+                write_words(parts, sid, word_forms(form), sub, f" voice={quoteattr(sv)}" if sv else "")
+                if sv:
+                    REPORT["sketch words with a focus mark (voice written)"] += 1
+                elif focus_of(it.get("transl", "")):
+                    LISTS["phrases with a focus mark (no voice written: the mark is not on one word)"].append(it["id"] + ": " + form)
             parts.append("  </S>\n")
         parts.append("</TEXT>\n")
         (out_dir / c["file"]).write_text("".join(parts), encoding="utf-8")
