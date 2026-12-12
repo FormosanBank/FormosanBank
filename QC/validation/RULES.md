@@ -63,7 +63,7 @@ the validator names on its `Details:` line, never to the terminal.
 | V168 | `root_not_in_form` | SOFT | file | in a dictionary="yes" file, a root in S/@original_root that is not a substring of the entry's original FORM once hyphens, stress accents and infixes in angle brackets are removed. The message says whether it is within one letter of a substring. |
 | V169 | `entry_with_several_roots` | SOFT | file | in a dictionary="yes" file, an entry whose S/@original_root lists several roots, separated by commas. A few are expected; many are worth a look. |
 | V170 | `affix_markup_needs_bound` | HARD | file | In a dictionary="yes" file, an entry whose original FORM begins or ends with a hyphen, or is wholly in angle brackets, carries bound="yes" (POL-065). Affixes get no entry; a bound form that has one is tagged. |
-| V171 | `homograph_as_root` | HARD | file | In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, or has another word as its root (POL-065). |
+| V171 | `homograph_as_root` | HARD | file | In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, has another word as its root, or has no root (POL-065). |
 
 ## `validate_text.py` — text and typography
 

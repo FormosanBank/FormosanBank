@@ -600,8 +600,12 @@ its `TEXT`, and each entry names its root in three optional `S` attributes:
   headword's id. If the source prints the root with no entry of its own, the
   root still gets an `S`, with a FORM and no TRANSL.
 - **A root's own entry may have a root that points elsewhere.** An entry the
-  source gives no root is its own root: its `original_root` and `standard_root`
-  are its own FORMs and its `root_id` is its own id.
+  source gives no root to but which is the root of other entries is its own
+  root: its `original_root` and `standard_root` are its own FORMs and its
+  `root_id` is its own id. An entry the source gives no root to and which is
+  the root of no other entry has no root attributes. Maintainer (2026-12-11):
+  *"An entry the source gives no root to but which is the root of other entires
+  is its own root."*
 - **Several roots** for one word are listed in each attribute, separated by
   commas, in the same order.
 - **Homographs are not each other's root.** Entries with the same form
