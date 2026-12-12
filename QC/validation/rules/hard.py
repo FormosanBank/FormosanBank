@@ -1252,6 +1252,75 @@ def v145_degenerate_all_single_M_tier(
     )]
 
 
+# V172: how much segmentation markup in the original tier means "this file is segmented".
+# Measured on main 8bf8ab5bf, original S FORMs of sentences with no M, words = whitespace chunks
+# with a letter, a word "marked" when it has `-` or `=` between letters or an infix in `<...>`:
+# files of corpora that are not segmented (ePark, Presidential_Apologies, Wikipedias; 6,689 files
+# with 100+ words) reach at most 23.5% (ePark Wanshan Rukai, whose spelling writes clitics with a
+# hyphen; the highest Wikipedia file, syllable-hyphenated loan names, is 21.7%), while most files of
+# segmented corpora with no M tier run 25-76% (Ferrell, Siraya_Gospels, Sato-Pazeh-Songs).
+# The margin is small: two Siraya chapters (24.3%, 24.7%) and the MontgomeryTexts files (13-18%)
+# are under the line.
+# Files under 100 words are not judged: one hyphenated name is 1 word in 3.
+V172_MIN_WORDS = 100
+V172_MIN_SHARE = 0.25
+_V172_LETTER = r"[^\W\d_]"
+_V172_MARKED = re.compile(
+    rf"{_V172_LETTER}[-=]{_V172_LETTER}|{_V172_LETTER}=|={_V172_LETTER}|<{_V172_LETTER}+>")
+
+
+def v172_segmented_original_needs_M_tier(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """V172 HARD: frequent segmentation in the original tier with no M tier.
+
+    Maintainer (2026-12-12): "add a validator for that for the CI (frequent
+    segmentation in the original tier should lead to Ms). Why frequent? Because
+    obviously we don't mean just the occasional hyphenation!"
+
+    Counted over the sentences that have no M (a sentence with Ms already has
+    its segmentation in the M tier): the share of words of their original
+    base FORM that carry a morpheme boundary (`-` or `=` between letters, an
+    infix in `<...>`). The file is flagged when it has at least
+    V172_MIN_WORDS such words and the share is at least V172_MIN_SHARE; the
+    measurements behind the two numbers are above their definitions.
+    File-scoped, like V145 and V148: one hyphenated word is not segmentation,
+    a file full of them is. HARD is the severity the maintainer's "for the CI"
+    was read as.
+    """
+    words = marked = 0
+    examples: list[str] = []
+    for s in tree.iter("S"):
+        if s.find(".//M") is not None:
+            continue
+        text = _original_base_form(s)
+        for tok in text.split():
+            if not re.search(_V172_LETTER, tok):
+                continue
+            words += 1
+            if _V172_MARKED.search(tok):
+                marked += 1
+                if len(examples) < 3:
+                    examples.append(tok)
+    if words < V172_MIN_WORDS or marked / words < V172_MIN_SHARE:
+        return []
+    return [Finding(
+        rule_id="V172",
+        severity=Severity.HARD,
+        message=(
+            f"V172 HARD: {marked} of {words} words ({100 * marked / words:.0f}%) in the "
+            f"original FORMs of sentences with no M tier carry morpheme boundaries "
+            f"(e.g. {', '.join(examples)}); a file segmented this often needs an M tier"
+        ),
+        path=path,
+        count=marked,
+        language=_tree_language(tree, path, index),
+        character="",
+    )]
+
+
 def v160_copyright_present(
     tree: etree._ElementTree,
     path: Path,
@@ -1699,6 +1768,7 @@ def v166_voice_attribute(
 
 RULES: list = [
     v145_degenerate_all_single_M_tier,  # POL-023/POL-057, HARD since 2026-10-17
+    v172_segmented_original_needs_M_tier,  # maintainer 2026-12-12
     v000_schema_validation,
     v001_root_must_be_TEXT,
     v013_S_must_have_original_FORM,
