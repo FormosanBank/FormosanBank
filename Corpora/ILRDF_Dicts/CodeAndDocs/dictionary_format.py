@@ -90,6 +90,11 @@ def match_key(text: str, language: str) -> str:
     return fold_case(strip_markup(fold_quote(text)), language)
 
 
+def is_phrase(text: str) -> bool:
+    """A root of several words (a set phrase): never a root."""
+    return " " in (text or "").strip()
+
+
 def source_roots(raw: str) -> list[str]:
     """The roots a derivativeRoot value names: comma list, `X(Y)` is two roots, a final number is dropped."""
     roots: list[str] = []
@@ -413,6 +418,11 @@ class Language:
                 self.counts["root: taken from root_overrides.tsv"] += 1
             targets: list[tuple[str, ET.Element]] = []
             unresolved = ""
+            # A multi-word phrase is never a root: such a root is not written.
+            phrases = [r for r in roots if is_phrase(r)]
+            for root in phrases:
+                self.note("root: a multi-word phrase, never a root; not written", s, root)
+            roots = [r for r in roots if not is_phrase(r)]
             for root in roots:
                 if match_key(root, self.language) in self.removed_affixes and not lookup(exact, root):
                     self.note("root: names a removed affix, not written", s, root)
@@ -466,7 +476,11 @@ class Language:
             if not targets and s.get("_split"):
                 self.note("root: split-off word, the headword's root is not part of it; no root written", s, " ".join(roots))
                 continue
+            if not targets and phrases:
+                continue
             if not targets:
+                if is_phrase(own[0]):
+                    continue
                 targets = [(own[0], s)]
                 self.counts["root: none in the source (own root)"] += 1
             elif len(targets) > 1:
@@ -627,7 +641,12 @@ class Language:
         for s in self.root.findall("S"):
             if s.get("root_id") != s.get("id"):
                 continue
-            if s.get("id") in named:
+            if is_phrase(s.get("original_root") or ""):
+                # A multi-word phrase is never a root, not even its own.
+                del s.attrib["original_root"]
+                del s.attrib["root_id"]
+                self.counts["root: a multi-word entry, never its own root (no root attributes)"] += 1
+            elif s.get("id") in named:
                 self.counts["root: its own root (the root of other entries)"] += 1
             elif s.find("TRANSL") is None:
                 self.counts["root: root-only record (its own root)"] += 1
@@ -673,11 +692,24 @@ def main() -> int:
     manifest = json.loads((SOURCE_DATA / "source_manifest.json").read_text(encoding="utf-8"))
     report: list[dict] = []
     total: collections.Counter[str] = collections.Counter()
+    dictionary_ids: set[str] = set()
+    jobs = []
     for language in LANGUAGES:
         job = Language(language, args.xml_dir, manifest, report)
         job.run()
+        jobs.append(job)
+        dictionary_ids.update(s.get("id") for s in job.root.findall("S"))
         total.update(job.counts)
         print(f"{language}: {len(job.root.findall('S'))} records")
+    # Every root is a record of a dictionary file of this corpus, never of a sentence file,
+    # and never a multi-word phrase.
+    for job in jobs:
+        for s in job.root.findall("S"):
+            for target in filter(None, (s.get("root_id") or "").split(",")):
+                if target not in dictionary_ids:
+                    raise SystemExit(f"{s.get('id')}: root_id {target!r} is not a record of a dictionary file")
+            if any(is_phrase(r) for r in (s.get("original_root") or "").split(",")):
+                raise SystemExit(f"{s.get('id')}: original_root {s.get('original_root')!r} is a multi-word phrase")
     for action, count in sorted(total.items()):
         print(f"  {count:7d}  {action}")
     args.report.parent.mkdir(parents=True, exist_ok=True)

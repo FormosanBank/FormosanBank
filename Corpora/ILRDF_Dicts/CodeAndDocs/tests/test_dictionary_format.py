@@ -128,3 +128,20 @@ def test_each_moved_recording_names_its_entry_the_text_it_expects_and_a_removed_
     assert all(row[c].strip() for row in rows for c in ("language", "entry_id", "entry_form", "entry_translation", "file", "url", "ruling"))
     assert all((row["language"], row["from_sentence_id"]) in removed for row in rows)
     assert len({row["file"] for row in rows}) == len(rows)
+
+
+def test_a_multi_word_phrase_is_never_a_root():
+    import collections
+    import xml.etree.ElementTree as ET
+    assert df.is_phrase("naqah sediq") and not df.is_phrase("qhya'") and not df.is_phrase(" kan ")
+    job = df.Language.__new__(df.Language)
+    job.counts = collections.Counter()
+    job.root = ET.fromstring(
+        '<TEXT>'
+        '<S id="p" original_root="Ruru Tanah Ngucun" root_id="p"><FORM kindOf="original">Ruru Tanah Ngucun</FORM>'
+        '<TRANSL>place</TRANSL></S>'
+        '<S id="r" original_root="Ruru Tanah Ngucun" root_id="p"><FORM kindOf="original">rusuq</FORM><TRANSL>bottle</TRANSL></S>'
+        '</TEXT>')
+    # even when another entry names it, a multi-word entry is not its own root
+    job.own_roots()
+    assert job.root.find("S[@id='p']").get("root_id") is None
