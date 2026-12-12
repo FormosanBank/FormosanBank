@@ -67,7 +67,7 @@ published from its 2024 scrape.
 | | Sentences | Dictionaries |
 |---|---:|---:|
 | Files | 16 | 16 |
-| `S` records | 184,106 | 139,997 |
+| `S` records | 184,106 | 139,993 |
 | Translations (`TRANSL`) | 187,301 | 163,829 |
 | `AUDIO` in an `S` (at most one per `S`) | 130,755 | — |
 | untranscribed `AUDIO` (direct child of `TEXT`) | 1,438 | — |
@@ -78,7 +78,7 @@ published from its 2024 scrape.
 | Amis | 9,037 | 5,615 | 3,422 | 4 | 6,560 | 32 | 8,440 |
 | Atayal | 9,191 | 6,410 | 2,781 | 89 | 6,885 | 172 | 6,520 |
 | Bunun | 12,367 | 9,022 | 3,345 | 6 | 10,444 | 59 | 7,512 |
-| Kanakanavu | 8,837 | 5,647 | 3,190 | 537 | 6,609 | 160 | 4,707 |
+| Kanakanavu | 8,837 | 5,647 | 3,190 | 537 | 6,609 | 160 | 4,706 |
 | Kavalan | 10,647 | 8,384 | 2,263 | 138 | 9,287 | 62 | 7,297 |
 | Paiwan | 7,837 | 5,424 | 2,413 | 3 | 5,812 | 81 | 6,619 |
 | Puyuma | 9,631 | 7,279 | 2,352 | 36 | 8,208 | 134 | 8,659 |
@@ -86,12 +86,12 @@ published from its 2024 scrape.
 | Saaroa | 7,161 | 4,156 | 3,005 | 209 | 4,837 | 130 | 6,192 |
 | Saisiyat | 9,339 | 6,211 | 3,128 | 38 | 7,600 | 93 | 6,283 |
 | Sakizaya | 8,495 | 5,565 | 2,930 | 1 | 6,766 | 118 | 7,099 |
-| Seediq | 7,659 | 5,495 | 2,164 | 29 | 6,115 | 43 | 6,010 |
+| Seediq | 7,659 | 5,495 | 2,164 | 29 | 6,115 | 43 | 6,007 |
 | Thao | 9,854 | 6,656 | 3,198 | 22 | 7,653 | 127 | 5,619 |
 | Truku | 29,718 | 4,762 | 24,956 | 6 | 5,810 | 24 | 32,895 |
 | Tsou | 7,181 | 2,954 | 4,227 | 116 | 4,882 | 149 | 5,775 |
 | Yami | 21,916 | 19,158 | 2,758 | 15 | 20,329 | 41 | 7,359 |
-| **Total** | **184,106** | **113,212** | **70,894** | **1,251** | **130,755** | **1,438** | **139,997** |
+| **Total** | **184,106** | **113,212** | **70,894** | **1,251** | **130,755** | **1,438** | **139,993** |
 
 "Under a main id" includes the `-opt` records split from a main sentence
 (alternatives, and one `S` per recording); "2024-only" sentences are
@@ -564,7 +564,10 @@ name each record by the text those steps leave on the original tier. In order:
    entry: the spelling once per record in `original_root`, their ids in the
    same order in `root_id`. A word split off a headword that held two words
    (`-opt` ids) takes the headword's root only if the root is part of the
-   word; otherwise it has no root attributes.
+   word; otherwise it has no root attributes. A multi-word phrase is never a
+   root: an entry whose source root is a phrase has no root attributes, no
+   record is made for the phrase, and a multi-word entry is never its own
+   root. Every root is a record of one of the corpus's dictionary files.
 6. **Record decisions.** The rows of `dictionary_format/record_edits.tsv`,
    each naming a record's id, its FORM and the translation it expects: a
    translation that is not one is removed or corrected; an editor's remark is
