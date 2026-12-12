@@ -30,6 +30,16 @@ on:
 jobs:
   corpus-metrics:
     runs-on: ubuntu-latest
+    # One run per ref at a time. Two merges close together used to start two
+    # runs that rewrote the same generated files; the second run's rebase then
+    # conflicted on the history CSVs and growth PNGs and its statistics were
+    # dropped (#425 and #429, merged 13 seconds apart on 2026-12-12). A second
+    # run now queues behind the first. GitHub keeps at most one pending run per
+    # group, which is enough because each run checks out the tip of main (below),
+    # not the commit that triggered it.
+    concurrency:
+      group: corpus-metrics-${{ github.ref }}
+      cancel-in-progress: false
     permissions:
       contents: write
     steps:
@@ -37,6 +47,11 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          # On main, start from the current tip, which includes the previous
+          # run's statistics commit; starting from the triggering commit would
+          # leave this run's statistics commit to conflict with it. Pull
+          # requests keep the default.
+          ref: ${{ github.event_name != 'pull_request' && github.ref || '' }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -117,8 +132,11 @@ jobs:
           # the Amis-Pa-Verbs stats CSV was lost this way to a merge that
           # landed 15 seconds after the one that started this job.
           #
-          # Rebasing is safe here because the commit only ever touches
-          # generated files under statistics/, which this job owns.
+          # Rebasing is safe against commits that are not this job's: the
+          # statistics commit only touches generated files under statistics/,
+          # which other commits do not touch. It is not safe against another run of
+          # this job, which writes the same files; the concurrency group above
+          # keeps a second run from overlapping this one.
           for attempt in 1 2 3; do
             if git push; then
               exit 0
