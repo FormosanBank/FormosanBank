@@ -86,8 +86,8 @@ value alone — the permission behind it is documented here and nowhere else.
 ## The word list and its roots
 
 The `entries` file is a word list (`dictionary="yes"` on `<TEXT>`).
-Each `<S>` is one word with its definition, and names the root Blust files it
-under:
+Each `<S>` is one word with its definition. An entry Blust files under a root,
+and an entry that is the root of others, names its root:
 
 ```xml
 <S id="blust-entry-p0280-s011" source="printed p. 280; entry 'acay'; sense 6; bound root marked with bars"
@@ -111,12 +111,15 @@ under:
     cross-reference to its root (*ag-qulha* → `qulha:2`), and has the root the
     cross-reference names.
 
-  A word that heads an entry of its own with no cross-reference is its own
-  root (*Abish*, *lahu-lahu*): its `root_id` is its own id. Blust never files
-  a root under another root, so every root's own record is its own root.
+  A word that heads an entry of its own with no cross-reference is filed
+  under no root. If other entries name it as their root, it is its own root
+  and its `root_id` is its own id (1,354 entries, *ina* "mother"). If no
+  entry names it, it has none of the three attributes (776 entries,
+  *Abish*). Blust never files a root under another root.
   One root's entry has a second sense spelt like the root itself (*ina*
-  "mother"; *ina* + a name, "aunt"): that sense is its own root too, because
-  two entries with the same spelling are never each other's root.
+  "mother"; *ina* + a name, "aunt"): that sense is not filed under the
+  first, because two entries with the same spelling are never each other's
+  root, and it is the root of nothing, so it has no root attributes.
 - **Every root has an `<S>`.** A root with no entry of its own gets a record
   with a FORM and no translation, whose id ends `-rNNN`
   (`blust-entry-p0280-r001`, *acay*): 565 records. 563 are bound roots, which
@@ -168,7 +171,7 @@ under:
 
 **Two of Blust's glosses are corrected on the standard tier.** In text 2, Blust glosses *izaháy* as "was-seen" twice (sentences 25 and 26), which seems very unlikely given its structure and how it is glossed elsewhere ("that", "those", "there"). In context it is almost certainly "those", and it is corrected to "those" on the standard gloss tier. One of those "was-seen"s (sentence 26) appears to belong to the preceding word *riqazan*, which Blust glosses "(when)"; that seems unlikely given the word's construction and that it is glossed "seen" elsewhere, so on the standard tier *riqazan* is glossed "was-seen". The original tier keeps Blust's glosses as printed.
 
-**One name is moved out of the entry it is printed under.** On p. 448 the book prints *Kansuaz* "male name (brother of Kilash)" as sub-sense 1a of the herb *kandash*. Every other personal name in the dictionary is a headword of its own, so here *Kansuaz* is its own root, not a form of *kandash*.
+**One name is moved out of the entry it is printed under.** On p. 448 the book prints *Kansuaz* "male name (brother of Kilash)" as sub-sense 1a of the herb *kandash*. Every other personal name in the dictionary is a headword of its own, so here *Kansuaz* is an entry with no root, not a form of *kandash*.
 
 **One record stands for two entries *Pita*.** The book has *Pita* 2 "male name (son of Qaitan)" and *Pita* 3 "a dog name (for male or female dogs)" (p. 725). The English for a name is the name, so both would be the same record; one is published, and its notes give both uses.
 
@@ -436,7 +439,9 @@ folder, in this order:
    aside file>`** (corpus-local): moves the 565 root records into the entries
    file for their page, ahead of that page's entries, and writes `root_id` on
    every S of the word list: the first surviving own line of its root, or the
-   record made for it. The root records are kept out of steps 7-9 because two
+   record made for it. An entry that would be its own root and that no other
+   entry names as its root then loses `original_root`, `standard_root` and
+   `root_id`. The root records are kept out of steps 7-9 because two
    numbered roots with no definition are the same FORM with the same absent
    translation, and step 8 would keep one record for both.
 10. **`QC/glossing/apply_gloss_standard.py --path <each examples file>
