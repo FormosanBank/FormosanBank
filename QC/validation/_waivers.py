@@ -70,9 +70,16 @@ TODO_REASON = "TODO"
 #: looks the same, and only a human reading the source can tell them apart
 #: (first case: Wild-Lehmann Kanakanavu, moo_2013_narration_2).
 #:
+#: V172 (frequent segmentation in the original tier with no M tier) was added
+#: on 2026-12-12, with the rule itself. It counts hyphens, and a hyphen can be
+#: the source's spelling or a syllable divider rather than a morpheme boundary;
+#: only a human reading the source can tell (first cases: Siraya_Gospels,
+#: Sato-Pazeh-Songs). The maintainer chose to waive both, inside the PR that
+#: adds the rule.
+#:
 #: Adding an id here is a policy decision, not a convenience. Do it in a PR
 #: that says which rule and why.
-WAIVABLE_RULES = frozenset({"V129", "V145"})
+WAIVABLE_RULES = frozenset({"V129", "V145", "V172"})
 
 
 class WaiverError(ValueError):

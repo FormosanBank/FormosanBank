@@ -1386,13 +1386,17 @@ Four constraints, and they are the entry:
   `(rule, file, location)`.
 - **No wildcards.** Exact `(rule_id, file, location)` only.
 - **Only judgement rules may be waived** — `WAIVABLE_RULES` in
-  `QC/validation/_waivers.py`, today `{V129, V145}`. A structural finding (schema,
+  `QC/validation/_waivers.py`, today `{V129, V145, V172}`. A structural finding (schema,
   ids, tier relationships) states a fact about the XML that is fixable by
   definition, so a waiver there is always the wrong tool. Adding an id to
   that set is a policy decision made in its own pull request.
   V145 is waivable because it stays HARD and each waiver covers one file and
   states its reason (maintainer, 2026-11-07: *"add V145 to the waivable
-  rules"*).
+  rules"*). V172 (frequent hyphens with no M tier) is waivable because a
+  hyphen can be the source's spelling or a syllable divider; it was made
+  waivable inside the pull request that adds it (maintainer, 2026-12-12,
+  asked whether to do it there or in a separate pull request: *"Inside the
+  V172 PR"*).
 
 `python QC/validation/waivers.py propose --csv <findings.csv>` appends the
 mechanical half (rule, file, location) as `TODO` rows for a human to justify;
