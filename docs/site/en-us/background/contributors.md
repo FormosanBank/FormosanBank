@@ -25,6 +25,7 @@ The following have contributed data to FormosanBank. Note that in some cases, th
 * Robert Early
 * Yedda Palemeq
 * Lowking Nowbucyang
+* Akiw
 
 ***
 
