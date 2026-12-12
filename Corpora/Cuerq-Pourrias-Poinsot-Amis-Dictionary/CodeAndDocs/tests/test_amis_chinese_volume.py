@@ -725,7 +725,8 @@ class NothingLost(unittest.TestCase):
         lines = {n: l for n, l in corrected_lines().items() if owner(n) not in card_ruled_lines()}
         notes_by_line: dict[int, str] = defaultdict(str)
         for r in records():
-            notes_by_line[r.line] += r.notes + " "
+            if (r.part or 0) < 90:      # parts 90+ are restored_lines.tsv rows, not the source line they follow
+                notes_by_line[r.line] += r.notes + " "
         problems = []
         group_markers: dict[int, set[str]] = defaultdict(set)
         for n, line in lines.items():
@@ -846,7 +847,7 @@ class BoundRoots(unittest.TestCase):
 
     def test_source_counts(self) -> None:
         excluded = roots_without_own_entry()
-        self.assertEqual(len(excluded), 2231, "pinned source: 2,231 roots lack their own translated entry (corrected 2026-10-17; the first count, 3,174, misread \"X - {S} = Y\" heads and ignored glossed words after the colon; 2,232 -> 2,231 when \"dadinas (=lilit)：女子待頭飾\" was read as an '=' list, giving lilit a translation; 2,231 -> 2,233 when the ruled dashes were restored (2026-10-17, cards r5-separators-*), making caa' and htof roots; 2,233 -> 2,232 when \"mayo - J\" was read as \"mayo - {J}\" (card r6-structure-10236), giving mayo its own entry; 2,232 -> 2,231 when the first form of a translated word pair counted as a head word (card r2-m5-sodiget), giving sodiget its own entry)")
+        self.assertEqual(len(excluded), 2235, "2,235 with the 18 lines typed from the scans (restored_lines.tsv, 2026-12-12); pinned source: 2,231 roots lack their own translated entry (corrected 2026-10-17; the first count, 3,174, misread \"X - {S} = Y\" heads and ignored glossed words after the colon; 2,232 -> 2,231 when \"dadinas (=lilit)：女子待頭飾\" was read as an '=' list, giving lilit a translation; 2,231 -> 2,233 when the ruled dashes were restored (2026-10-17, cards r5-separators-*), making caa' and htof roots; 2,233 -> 2,232 when \"mayo - J\" was read as \"mayo - {J}\" (card r6-structure-10236), giving mayo its own entry; 2,232 -> 2,231 when the first form of a translated word pair counted as a head word (card r2-m5-sodiget), giving sodiget its own entry)")
 
     def test_roots_without_their_own_entry_never_get_an_entry(self) -> None:
         excluded = roots_without_own_entry()

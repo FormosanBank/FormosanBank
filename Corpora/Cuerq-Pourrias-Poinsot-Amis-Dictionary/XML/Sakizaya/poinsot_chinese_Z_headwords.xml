@@ -116,6 +116,13 @@
         <PHON kindOf="standard">aiza</PHON>
         <TRANSL xml:lang="zho">今天</TRANSL>
     </S>
+    <S id="Z-L00274-s103-01">
+        <FORM kindOf="original" notes="printed p.013 l.11; restored from the scan (marked blank in the 2020 proofreading DB)">ajiih</FORM>
+        <FORM kindOf="standard">ajiih</FORM>
+        <PHON kindOf="standard">ajiiħ</PHON>
+        <TRANSL xml:lang="zho">觀察</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">看</TRANSL>
+    </S>
     <S id="Z-L00288-01">
         <FORM kindOf="original" notes="printed p.013 l.27">akenek</FORM>
         <FORM kindOf="standard">akenek</FORM>
@@ -679,6 +686,12 @@
         <PHON kindOf="standard">dŋi</PHON>
         <TRANSL xml:lang="zho">燈</TRANSL>
     </S>
+    <S id="Z-L02753-s105-01">
+        <FORM kindOf="original" notes="printed p.090 l.30; restored from the scan (marked blank in the 2020 proofreading DB)">dico</FORM>
+        <FORM kindOf="standard">dicu</FORM>
+        <PHON kindOf="standard">diʦu</PHON>
+        <TRANSL xml:lang="zho">稻粒皮</TRANSL>
+    </S>
     <S id="Z-L02768-01" original_root="digat" root_id="Z-L02768-r01" standard_root="dingat">
         <FORM kindOf="original" notes="printed p.091 l.11">madigat</FORM>
         <FORM kindOf="standard">madingat</FORM>
@@ -1206,16 +1219,11 @@
         <FORM kindOf="standard">hkal</FORM>
         <PHON kindOf="standard">ħka[r|ɾ]</PHON>
     </S>
-    <S id="Z-L05269-01" original_root="hlat ko'orad" root_id="Z-L05269-r01" standard_root="hlat ku'ulad">
+    <S id="Z-L05269-01">
         <FORM kindOf="original" notes="printed p.172 l.08">mahlat ko'orad</FORM>
         <FORM kindOf="standard">mahlat ku'ulad</FORM>
         <PHON kindOf="standard">maħ[r|ɾ]at ku[ʔ|ʡ]u[r|ɾ]ad</PHON>
         <TRANSL xml:lang="zho">雨停止</TRANSL>
-    </S>
-    <S id="Z-L05269-r01" original_root="hlat ko'orad" root_id="Z-L05269-r01" standard_root="hlat ku'ulad">
-        <FORM kindOf="original">hlat ko'orad</FORM>
-        <FORM kindOf="standard">hlat ku'ulad</FORM>
-        <PHON kindOf="standard">ħ[r|ɾ]at ku[ʔ|ʡ]u[r|ɾ]ad</PHON>
     </S>
     <S id="Z-L05291-01">
         <FORM kindOf="original" notes="printed p.172 l.31">hmek</FORM>
@@ -1264,16 +1272,11 @@
         <FORM kindOf="standard">huung</FORM>
         <PHON kindOf="standard">ħuuŋ</PHON>
     </S>
-    <S id="Z-L05411-01" original_root="hoy a hoy" root_id="Z-L05411-r01" standard_root="huy a huy">
+    <S id="Z-L05411-01">
         <FORM kindOf="original" notes="printed p.176 l.19">mahoy a hoy</FORM>
         <FORM kindOf="standard">mahuy a huy</FORM>
         <PHON kindOf="standard">maħuj a ħuj</PHON>
         <TRANSL xml:lang="zho">彎曲的</TRANSL>
-    </S>
-    <S id="Z-L05411-r01" original_root="hoy a hoy" root_id="Z-L05411-r01" standard_root="huy a huy">
-        <FORM kindOf="original">hoy a hoy</FORM>
-        <FORM kindOf="standard">huy a huy</FORM>
-        <PHON kindOf="standard">ħuj a ħuj</PHON>
     </S>
     <S id="Z-L05417-01">
         <FORM kindOf="original" notes="printed p.176 l.25">hpi'hpi'</FORM>
@@ -2733,11 +2736,18 @@
         <PHON kindOf="standard">munanabaw</PHON>
         <TRANSL xml:lang="zho">漂浮</TRANSL>
     </S>
-    <S id="Z-L10707-01">
-        <FORM kindOf="original" notes="printed p.346 l.37">moneg</FORM>
+    <S id="Z-L10707-01" original_root="neg" root_id="Z-L10707-r01" standard_root="neng">
+        <FORM kindOf="original" notes="printed p.346 l.37; printed p.356 l.18; restored from the scan (marked blank in the 2020 proofreading DB)">moneg</FORM>
         <FORM kindOf="standard">muneng</FORM>
         <PHON kindOf="standard">munəŋ</PHON>
         <TRANSL xml:lang="zho">坐，坐下來</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">停留</TRANSL>
+        <TRANSL xml:lang="zho" ver="alt">坐下來</TRANSL>
+    </S>
+    <S id="Z-L10707-r01" original_root="neg" root_id="Z-L10707-r01" standard_root="neng">
+        <FORM kindOf="original">neg</FORM>
+        <FORM kindOf="standard">neng</FORM>
+        <PHON kindOf="standard">nəŋ</PHON>
     </S>
     <S id="Z-L10726-01">
         <FORM kindOf="original" notes="printed p.347 l.22">morariw</FORM>

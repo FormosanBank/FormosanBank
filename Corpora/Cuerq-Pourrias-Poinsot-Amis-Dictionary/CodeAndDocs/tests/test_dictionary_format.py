@@ -124,6 +124,17 @@ def test_step06_equivalent_merges_into_the_same_spelled_entry_with_roughly_the_s
     assert [z for z, _ in out["unmarked-L00070-01"].zho] == ["滑條車；雪橇", "雪橇；滑條車"]
 
 
+def test_step06_identical_one_character_definitions_count_as_roughly_the_same():
+    # 2026-12-12: "Yes, identical one-character definitions should merge." (final punctuation aside)
+    out, _ = run([rec("L00060-01", "pacona", ["槳"]), rec("L00060-02", "sa'iwas", ["槳。"], "equiv", head="pacona"),
+                  rec("L00070-01", "sa'iwas", ["槳"])])
+    assert "unmarked-L00060-02" not in out
+    # one shared character that is not the whole definition still does not merge
+    out, _ = run([rec("L00060-01", "pacona", ["槳"]), rec("L00060-02", "sa'iwas", ["槳"], "equiv", head="pacona"),
+                  rec("L00070-01", "sa'iwas", ["船槳"])])
+    assert "unmarked-L00060-02" in out
+
+
 def test_step06_equivalent_with_a_root_merges_into_the_entry_of_the_same_spelling_and_root():
     out, _ = run([rec("L00500-01", "pa'araw", ["出示"], "direct", "'araw"), rec("L00501-02", "pa'araw", ["給看"], "equiv", "'araw", "x")])
     assert "unmarked-L00501-02" not in out and [z for z, _ in out["unmarked-L00500-01"].zho] == ["出示", "給看"]
@@ -195,6 +206,14 @@ def test_step13_without_an_unmarked_entry_the_record_goes_to_the_first_file_in_s
 def test_step13_file_dialects_are_the_builds():
     import build_amis_chinese_xml as B
     assert D.FILE_DIALECT == B.FILE_DIALECT and set(D.FILE_ORDER) == set(B.LABELS)
+
+
+def test_a_phrase_of_several_words_is_never_a_root():
+    # 2026-12-12: "multiword phrases shouldn't be roots"
+    out, report = run([rec("L00080-01", "ao ao", ["喂喂"]), rec("L00081-01", "paao ao", ["呼喚"], "direct", "ao ao")])
+    assert out["unmarked-L00081-01"].root_ids == [] and out["unmarked-L00080-01"].root_ids == []
+    assert not [s for s, r in out.items() if r.form == "ao ao" and s.split("-")[-1].startswith("r")]
+    assert any(r["action"].startswith("the book names a phrase") for r in report)
 
 
 def test_final_question_mark_goes_only_from_a_head_word_of_several_words():

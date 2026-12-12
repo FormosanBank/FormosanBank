@@ -25,7 +25,9 @@ made in thirteen steps, each a function below:
   12  step 7 again
   13  a root still unmapped gets a record with a form and no translation, one per spelling in each dialect
 
-An entry that names no root and is the root of nothing has no root attributes.
+An entry that names no root and is the root of nothing has no root attributes. A phrase of several words is never a root: an entry
+whose book root is one has no root attributes, and an entry of several words is never its own root. Every root_id
+is checked to point to a head-word (dictionary) record.
 
 "Roughly the same definition" (a third): the two share more than one Chinese character, and the shared characters
 are at least a third of the characters of the shorter definition. "Overlap by a fifth": they share a character, and
@@ -91,10 +93,19 @@ def strength(a, b) -> float:
     return len(x & y) / min(len(x), len(y)) if x and y else 0.0
 
 
+def definition(rec) -> frozenset[str]:
+    """The record's definitions, each without its final punctuation."""
+    return frozenset(t for t in (re.sub(r"[\s。.，,；;：:！!？?、]+$", "", z) for z, _ in rec.zho) if t)
+
+
 def roughly_same(a, b) -> bool:
+    """More than one shared Chinese character, at least a third of the shorter definition; or the same definition
+    (2026-12-12: "Yes, identical one-character definitions should merge.")."""
     x, y = characters(a), characters(b)
     shared = x & y
-    return bool(x and y) and len(shared) > 1 and len(shared) >= 0.33 * min(len(x), len(y))
+    if bool(x and y) and len(shared) > 1 and len(shared) >= 0.33 * min(len(x), len(y)):
+        return True
+    return bool(definition(a)) and definition(a) == definition(b)
 
 
 def share_content(a, b) -> bool:
@@ -285,11 +296,23 @@ def step1(heads: list, run: Run) -> None:
             run.counts["01 head words" + (" numbered by the book" if rec.numbered else "")] += 1
 
 
+def phrase(root: str) -> bool:
+    """A root of several words. 2026-12-12: "multiword phrases shouldn't be roots"."""
+    return bool(re.search(r"\s", root.strip()))
+
+
+def named_root(rec, root: str, run: Run) -> list[str]:
+    if phrase(root):
+        run.log("the book names a phrase of several words as the root: no root", rec, root)
+        return []
+    return [root]
+
+
 def step2(derived: list, run: Run) -> list:
     """Returns the derived forms that are spelled like an entry (for steps 3 to 5)."""
     rest = []
     for rec in derived:
-        rec.named = [spell(rec.line_root)]
+        rec.named = named_root(rec, spell(rec.line_root), run)
         if run.exact(rec) or run.near(rec):
             rest.append(rec)
         else:
@@ -345,15 +368,15 @@ def try_equivalent(rec, run: Run, step: str) -> bool:
     return False
 
 
-def equivalent_root(rec) -> None:
+def equivalent_root(rec, run: Run) -> None:
     root = spell(rec.line_root)
-    rec.named = [root] if root and bare(root) in bare(rec.form) and root != spell(rec.form) else []
+    rec.named = named_root(rec, root, run) if root and bare(root) in bare(rec.form) and root != spell(rec.form) else []
 
 
 def step6(equivalents: list, run: Run) -> list:
     aside = []
     for rec in equivalents:
-        equivalent_root(rec)
+        equivalent_root(rec, run)
         if not try_equivalent(rec, run, "06"):
             aside.append(rec)
             run.counts["06 equivalents set aside"] += 1
@@ -390,7 +413,7 @@ def step7(links: dict, by_id: dict, run: Run, step: str) -> None:
                     links[root]["used"] = True
                     run.counts[f"{step} root linked to a head word spelled slightly differently"] += 1
             rec.targets[k] = target
-            if target is not None and not target.named and not getattr(target, "own_root", False):
+            if target is not None and not target.named and not getattr(target, "own_root", False) and not phrase(target.form):
                 target.own_root = True
                 run.counts[f"{step} entry that is a root and names none: its own root"] += 1
 
@@ -529,6 +552,10 @@ def apply(records: list) -> tuple[list, list[dict]]:
     if missing:
         raise ValueError(f"near_root_links.tsv: no entry names the root(s) {sorted(missing)}")
     kept = {id(r) for r in run.entries}
+    dictionary_ids = {r.sid for r in run.entries} | {r.sid for r in new}
+    stray = [(r.sid, i) for r in [*run.entries, *new] for i in r.root_ids if i not in dictionary_ids]
+    if stray:
+        raise ValueError(f"root_id outside the head-word (dictionary) files: {stray[:10]}")
     run.report.append({"action": "COUNTS", "id": "", "file": "", "form": "", "detail": "; ".join(f"{k}: {v}" for k, v in sorted(run.counts.items()))})
     return [r for r in records if r.kind != "headwords" or id(r) in kept] + new, run.report
 
