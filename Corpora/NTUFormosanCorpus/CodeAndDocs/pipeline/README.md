@@ -191,7 +191,8 @@ three rules are maintainer rulings, recorded in the decision log.
   is no longer published as an English gloss (ruling 2026-10-14: "drop").
 - **Per-cell decisions** (`gloss_cell_decisions.tsv`): the maintainer's answers
   on the review page that set a word's cells (which cell is English, a label in
-  both slots, a sentence's glosses removed), applied after the shift repairs and
+  both slots, a sentence's glosses removed) and typing errors in a single cell
+  (`AʉX` for `AUX`), applied after the shift repairs and
   pinned to the value each cell must hold. All three builders apply them (the
   Grammar builder since round 6 of the review page).
 - **A stray punctuation token** in the sentence form (`chuanzhe .`) is joined to
