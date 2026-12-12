@@ -1563,7 +1563,7 @@ def v171_homograph_as_root(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, or has another word as its root (POL-065)."""
+    """In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, has another word as its root, or has no root (POL-065)."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
@@ -1587,7 +1587,7 @@ def v171_homograph_as_root(
                     rule_id="V171",
                     severity=Severity.HARD,
                     message=(f"root_id {root_id!r} is another entry with the same form {own_form!r}; "
-                             f"homographs are their own root or have another word as root (POL-065)"),
+                             f"homographs are their own root, have another word as root, or have no root (POL-065)"),
                     path=path,
                     location=f"S[@id={own_id!r}]",
                 ))

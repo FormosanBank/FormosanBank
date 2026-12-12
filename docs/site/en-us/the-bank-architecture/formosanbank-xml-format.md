@@ -119,7 +119,7 @@ A file that is a word list or dictionary list is marked `dictionary="yes"` on `<
 
 * `original_root`: the root as the source spells it, in the same orthography as the `original` FORM.
 * `standard_root`: the same root in the standard orthography, like the `standard` FORM. It is derived from `original_root`, never written by hand.
-* `root_id`: the `id` of the `<S>` that is the root's own entry. Every root has one: a root the source prints with no definition gets an `<S>` with a FORM and no TRANSL. An entry the source files under no other root is its own root (its own forms and its own id). Several roots are separated by commas in all three attributes.
+* `root_id`: the `id` of the `<S>` that is the root's own entry. Every root has one: a root the source prints with no definition gets an `<S>` with a FORM and no TRANSL. An entry the source files under no other root, but which is the root of other entries, is its own root (its own forms and its own id); one that is the root of no other entry has no root attributes. Several roots are separated by commas in all three attributes.
 * `bound`: `yes` on an entry that is a bound form, one that does not occur as a word by itself (a bound root, for example). An entry whose FORM begins or ends with a hyphen, or is wholly in angle brackets, must carry it.
 
 ```xml

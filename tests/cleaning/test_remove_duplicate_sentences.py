@@ -261,3 +261,12 @@ def test_dictionary_roots_with_no_definition_are_never_removed(tmp_path):
     plan = rds.plan_removals(str(tmp_path), scope="corpus")
     # the two roots stay; of the two definition-less entries under r1, one goes
     assert [sid for _f, sid, _kf, _ks in plan] == ["e2"]
+
+
+def test_definition_less_entries_with_no_root_attributes_are_never_removed(tmp_path):
+    """POL-065: an entry that is the root of nothing has no root attributes and is still an entry."""
+    bare = lambda sid: f'<S id="{sid}"><FORM kindOf="original">utu</FORM><FORM kindOf="standard">utu</FORM></S>'
+    path = tmp_path / "d.xml"
+    path.write_text('<TEXT id="T1" xml:lang="ssf" citation="x" BibTeX_citation="x" copyright="x" '
+                    f'dictionary="yes">{bare("n1")}{bare("n2")}</TEXT>', encoding="utf-8")
+    assert rds.plan_removals(str(tmp_path), scope="corpus") == []

@@ -14,7 +14,7 @@ IRR	520	KEEP	IRR	Leipzig-listed/composed or registry code
 UV	510	CONVERT	PV	r5 ruling: ILCAA UV → PV		
 NEG	392	KEEP	NEG	Leipzig-listed/composed or registry code		
 NEUT	390	UNDECIDED			documented code; definition in ScopingReview	
-AGT	330	UNDECIDED				
+AGT	330	CONVERT	GEN	maintainer 2026-12-11 (pronoun-decisions page QHzHonG9s7w9Zf3ufGrp3c, card xnb_agt) chose "Ask the glossing stream to map AGT → GEN in ILCAA's conversion table instead (changes published data)"	ILCAA Table 2 (PDF 20): agentive and genitive bound forms identical except 3rd person (=kiai vs -ini); the AGT-tagged forms are GEN in NTU and Song 791 of 803 times	
 STA	244	CONVERT	STAT	v3 ruling		
 DUR	230	KEEP	DUR	Leipzig-listed/composed or registry code		
 1INCL	200	CONVERT	1PL.INCL	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p3b: chose "Periods: 1PL.INCL / 1PL.EXCL (Recommended)"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)	proposed → 1PL.INCL? (documented meaning; batch approval pending)	
@@ -102,7 +102,7 @@ TE	2	UNDECIDED
 ESE	2	UNDECIDED				
 KULI	2	UNDECIDED				
 SUPFV	2	UNDECIDED				
-3AGT	2	UNDECIDED				
+3AGT	2	CONVERT	3.GEN	maintainer 2026-12-11 (chat): "yes, map 3AGT to 3.GEN on that branch"	ILCAA's 3rd-person agentive =kiai, written 3.AGT 76 times elsewhere in ILCAA (3AGT once, in text 021 S0036); with AGT -> GEN this follows 3.AGT -> 3.GEN	
 RIA	2	UNDECIDED				
 II	2	UNDECIDED				
 SIKI	2	UNDECIDED				
