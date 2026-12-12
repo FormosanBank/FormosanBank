@@ -36,6 +36,8 @@ HW="$CODEDOCS/headwords"
 "$PY" "$BANK/QC/utilities/standardize.py" --tsv_path "$CONVERSION" \
     --target_column Coastal --corpora_path "$STAGE/XML"
 "$PY" "$BANK/QC/utilities/add_phonology.py" --orthography Church --corpora_path "$STAGE/XML"
+# Records the duplicate remover would delete although their original spelling differs become alternative FORMs.
+"$PY" "$CODEDOCS/spelling_variants.py" --path "$STAGE/XML" --bank "$BANK"
 "$PY" "$BANK/QC/cleaning/remove_duplicate_sentences.py" by_path --path "$STAGE/XML" --apply
 
 "$PY" - "$BANK" "$STAGE/provenance.json" "$CODEDOCS/provenance.json" <<'PY'
