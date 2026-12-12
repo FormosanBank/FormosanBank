@@ -1,6 +1,6 @@
 # Safolu Amis Dictionary
 
-The Safolu Amis Dictionary is a collection of 50,327 Amis example sentences with Mandarin (Chinese) translations and 42,571 headword entries, drawn from the dictionary compiled by Safolu Kacaw Lalanges / Tsai Chung-Han (蔡中涵). The data comes from the generated JSON of the [g0v Amis Moedict](https://github.com/g0v/amis-moedict) project (`docs/s`; see [amis.moedict.tw](https://amis.moedict.tw/)), checked against the dictionary's printed text.
+The Safolu Amis Dictionary is a collection of 49,878 Amis example sentences with Mandarin (Chinese) translations and 42,930 headword entries, drawn from the dictionary compiled by Safolu Kacaw Lalanges / Tsai Chung-Han (蔡中涵). The data comes from the generated JSON of the [g0v Amis Moedict](https://github.com/g0v/amis-moedict) project (`docs/s`; see [amis.moedict.tw](https://amis.moedict.tw/)), checked against the dictionary's printed text.
 Safolu Kacaw Lalanges (Tsai Chung-Han) dictionary examples, distributed by
 the g0v Amis Moedict project. Virginia Fey and Poinsot are separate corpora.
 
@@ -23,11 +23,12 @@ classification of each of the 49,000-plus examples. The evidence is in
 Each sentence carries the source text (`original` tier), a copy in the FormosanBank standard orthography (`standard` tier, Ortho113), and an IPA transcription of each. The corpus stops at the sentence level: it has no audio and no word or morpheme segmentation, because the dictionary's examples carry none.
 No source W/M annotation or audio.
 
-Each headword entry is one `S` per headword: the headword (original and standard `FORM`, `PHON`) and one Chinese
-`TRANSL` per sense, senses after the first as `ver="alt"` (POL-025). A part-of-speech or borrowing label printed
-with a sense is on that `TRANSL`'s `notes` (e.g. `notes="語氣助詞"`, `notes="日語借詞"`); the headword's stem and
-reduplication tag, as the dictionary prints them after the headword, are on the `FORM`'s `notes`
-(`Tag: [疊 2] | Stem: 'aca`). Words spelled alike get one `S` each where the dictionary prints them as separate
+The headword file is a dictionary file (`dictionary="yes"` on its `TEXT`). Each headword entry is one `S` per
+headword: the headword (original and standard `FORM`, `PHON`) and one Chinese `TRANSL` per sense, senses after the
+first as `ver="alt"`. A part-of-speech or borrowing label printed with a sense is on that `TRANSL`'s `notes` (e.g.
+`notes="語氣助詞"`, `notes="日語借詞"`); the reduplication tag the dictionary prints after the headword is on the
+`FORM`'s `notes` (`Tag: [疊 2]`). The stem the dictionary prints after the headword is the entry's root
+(`original_root`, `standard_root`, `root_id`); see "Roots" under "Notes and caveats". Words spelled alike get one `S` each where the dictionary prints them as separate
 entries or with different capitalisation (`faridaw` 小米 / `Faridaw` 平埔人).
 
 [The source manifest](CodeAndDocs/source_manifest.json) identifies the pinned
@@ -52,7 +53,7 @@ excluded and recorded; some yield two sentences), and 158 example sentences that
 definition field ([CodeAndDocs/definition_examples.json](CodeAndDocs/definition_examples.json)). 153 pairs of
 sentences with the same standard text but different translations are then combined
 ([CodeAndDocs/same_sentence_merges.tsv](CodeAndDocs/same_sentence_merges.tsv)), and shared dictionary dedup
-removes 122 exact duplicates, leaving **50,327 sentences**. Published ids stay fixed, except the 153 retired by
+removes 122 exact duplicates. The dictionary-format step takes 449 one-word and miswritten records out of the sentence file (see "Notes and caveats"), leaving **49,878 sentences**. Published ids stay fixed, except the 153 retired by
 those combinations (the `drop_id` column); a second
 reading of a source example keeps the base id and adds `-opt`, `-opt3`, etc.
 
@@ -109,6 +110,33 @@ the signature or grant date.
   which ones, so the XML does not either.
 - The source history includes both PDF-to-TXT and DOCX conversion. A clean JSON
   file does not establish that it is free of earlier extraction errors.
+- **Roots.** The dictionary's stem for a headword is its root. Every root points to a record: the headword of that
+  spelling, or, where the dictionary has no headword spelled like the stem, a record with the stem and no
+  translation. A headword the dictionary gives no stem is its own root when other entries name it as their stem, and
+  has no root otherwise. Capitals count: *cawi'* is not the place name *Cawi'*.
+
+  | Entries in the headword file | Count |
+  | --- | --- |
+  | stem is a headword | 32,683 |
+  | stem differs from a headword only by `'` or `^`, judged the same word, and points to it | 362 |
+  | stem has no headword of its own and points to a record with no translation | 1,129 |
+  | its own stem | 46 |
+  | its own root because other entries name it | 4,179 |
+  | no root: the stem is spelled like two or three headwords, and the dictionary does not say which | 557 |
+  | no root: the stem has a space inside it and matches no headword | 10 |
+  | no root: no stem, and the stem of no other entry | 3,564 |
+  | records with no translation, made for a stem | 434 |
+
+  The 557 keep the stem in the `FORM`'s note. The check of the root against its entry ignores `'` and `^`
+  ([CodeAndDocs/qc_settings.json](CodeAndDocs/qc_settings.json)), because the dictionary writes some stems without
+  the glottal letter their headword has.
+- **Headwords that differ only by `'` or `^`** are one entry where their meanings are the same (220 entries merged
+  into others): the less-used spelling is an alternative `FORM`, and the translations are combined without repeating
+  one ([dictionary_format/glottal_merges.tsv](CodeAndDocs/dictionary_format/glottal_merges.tsv)).
+- **One-word records of the sentence file.** A word with a gloss that the dictionary lists among another headword's
+  examples is a headword entry: 157 become entries, 256 are left out because their headword has the meaning, and 37
+  add their meaning to their headword
+  ([dictionary_format/one_word_records.tsv](CodeAndDocs/dictionary_format/one_word_records.tsv)).
 - 57 items appeared to Claude to have had single definitions split into two. These have been repaired, but not all
   have been checked by a human. See a list at
   [CodeAndDocs/headwords/repaired_breaks_unchecked.tsv](CodeAndDocs/headwords/repaired_breaks_unchecked.tsv).
@@ -126,7 +154,7 @@ The build reads a committed snapshot of the source (49,419 example fields at `g0
 * **Example sentences in the definition field.** 158 example sentences that the source has in a headword's definition field are added as `S50338`–`S50495`; where the source document broke one across paragraphs it is rebuilt from the pieces. Three more are already published with a different translation; theirs is added to the published sentence as `ver="alt"` (POL-025: S02224, S19851, S20552).
 * **Headword entries** from a committed snapshot of the headword fields (editors' version `4cb82539d`), with the decisions listed under "Headword entries" below.
 * **The same sentence with different translations** (153 pairs, [same_sentence_merges.tsv](CodeAndDocs/same_sentence_merges.tsv)): two real translations become one sentence with the second as `ver="alt"` (131; where the two print the Amis differently, the second spelling is kept as an alternative `FORM`); a typo is deleted (2); a translation that is a strict substring of the other is deleted (17); a sentence with no translation is deleted (3). Maintainer: "two real translations -> use the ver="alt" option", "A typo variant -> delete the typo", "delete the fragment", "delete the one with the empty translation".
-* **Duplicates** are removed only when both the standard text and the translations are identical (122 example sentences, 28 headword entries).
+* **Duplicates** are removed only when both the standard text and the translations are identical (122 example sentences, 31 headword entries).
 
 The [README](https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/Safolu-Amis-Dictionary/README.md) gives the details, the full list of decisions, and how to reproduce the corpus.
 (This page is that README; the details follow.)
@@ -229,6 +257,14 @@ In order (`CodeAndDocs/generate_xml.sh`), all inside a temporary staging folder
    `^`, converts full-width punctuation to ASCII in FORM (Chinese translations
    keep their punctuation), collapses whitespace and trims repeated `!`, `?`
    and `-`.
+   Then [`dictionary_format.py`](CodeAndDocs/dictionary_format.py) puts the headword file into the dictionary
+   format, with the decisions in [`CodeAndDocs/dictionary_format/`](CodeAndDocs/dictionary_format/): record fixes
+   (two letter descriptions removed from the sentence file, two records holding several words split, two
+   definitions moved to the untranslated example they translate, labels and references moved from translations to
+   notes, nine affix entries removed, one stray space in a headword removed); the one-word records above; the
+   merges above; and the roots, from each entry's stem, with a record with no translation for a stem that has no
+   headword. Every row names the record and the text it expects; a row that no longer matches stops the build.
+   It marks the headword file `dictionary="yes"`.
 4. `QC/utilities/standardize.py` with `Orthographies/ConversionTables/Amis_Church_113.tsv`,
    column `Coastal`, makes the standard tier (it also turns `u` into `o` and
    `g` into `ng`).
@@ -245,7 +281,7 @@ In order (`CodeAndDocs/generate_xml.sh`), all inside a temporary staging folder
    Run as `by_path --path <staging>/XML --apply` (defaults `--scope file`,
    `--tier standard`): it compares the base standard FORM (never a `ver="alt"`
    one) plus all translations, keeps the first sentence by id and deletes the
-   rest (122 example sentences and 28 headword entries in this build; the headword entries removed have the same
+   rest (122 example sentences and 31 headword entries in this build; the headword entries removed have the same
    standard headword and the same senses as another, e.g. `pusi` / `posi` 貓).
 7. An inline Python step writes `provenance.json` with the FormosanBank
    checkout's `git rev-parse HEAD` (without Git metadata it keeps the previous
