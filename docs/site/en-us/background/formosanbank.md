@@ -8,7 +8,7 @@ FormosanBank is a corpus of Corpora. That is, like Pangloss or CHILDES, it is or
 
 Within each corpus, there is an `XML` folder, which contains one or more XML files, potentially organized into subfolders. Each XML file has a header that contains critical information about the data in that file, including what the target language is, what the source is, what citation to use, and so on. 
 
-Each file contains text in one or more target languages. It may also include translations and morphosyntactic glosses. If there is associated audio, the XML indicates which audio files go with which segments of the text. The XML format is explained [here](https://ai4commsci.gitbook.io/formosanbank/the-bank-architecture/formosanbank-xml-format).
+Each file contains text in one or more target languages. It may also include translations and morphosyntactic glosses. If there is associated audio, the XML indicates which audio files go with which segments of the text. The XML format is explained [here](../the-bank-architecture/formosanbank-xml-format.md).
 
 Most audio is distributed through Hugging Face. Each corpus whose audio is hosted there has a `download_audio_data.sh` script. Some small corpora keep audio directly in the repository instead. In the root of FormosanBank, `run_audio_downloads.sh` runs every available corpus download script.
 

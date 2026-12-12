@@ -33,7 +33,10 @@ GROWTH_CAPTION = (
     "A line starts where its count first rises above zero."
 )
 FIGURE_TITLE = "{language}: words over time"
-FIGURE_ALT = "Growth of {language} in FormosanBank: total, transcribed, segmented and glossed words over time, log scale"
+FIGURE_ALT = (
+    "Growth of {language} in FormosanBank: total, Mandarin-translated, transcribed, segmented and glossed "
+    "words over time, log scale"
+)
 FULL_PAGE_IN_ENGLISH = "The complete, current version of this page is in English:"
 
 SECTION_LABELS = (
@@ -52,7 +55,7 @@ def labels() -> list[str]:
     out: list[str] = []
     out += [h.lstrip("#").strip() for h in readme_layout.REQUIRED_HEADINGS]
     out += [_strip_indent(label) for label, _value, _fmt in site_stats.ROW_DEFS]
-    # MAIN_SERIES: the language pages' lines plus the corpora index page's Mandarin line.
+    # MAIN_SERIES: the lines of every word-growth figure.
     out += [label for _field, label in language_pages.MAIN_SERIES]
     out += list(SECTION_LABELS)
     out += [LANGUAGE_INTRO, LANGUAGE_INTRO_ONE, LANGUAGE_INTRO_TAIL, DIALECTS_NOTE,

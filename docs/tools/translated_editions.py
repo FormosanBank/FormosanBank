@@ -95,16 +95,11 @@ def expand_templates(units: list[str], approved: dict[str, str]) -> dict[str, st
     return out
 
 
-def figure_labels(
-    approved: dict[str, str], title_label: str, *, main: bool = False, **values
-) -> dict[str, str] | None:
-    """Translated figure text, or None unless every piece of it is approved.
-
-    ``main``: the corpora index page's figures, which have the Mandarin line too.
-    """
+def figure_labels(approved: dict[str, str], title_label: str, **values) -> dict[str, str] | None:
+    """Translated figure text, or None unless every piece of it is approved."""
     t = site_labels.translator(approved)
     pieces = {"title": t(title_label, **values), "ylabel": t("Words (log scale)")}
-    for _field, label in (language_pages.MAIN_SERIES if main else language_pages.SERIES):
+    for _field, label in language_pages.MAIN_SERIES:
         pieces[label] = t(label)
     return pieces if all(v is not None for v in pieces.values()) else None
 
@@ -191,8 +186,7 @@ def _translate_figures(markdown, path, staging_en, staging_ed, approved, history
         title_label = site_labels.FIGURE_TITLE if language else (
             "All data except Wikipedias" if "without-wikipedias" in src else "All FormosanBank data")
         values = {"language": approved.get(language, "")} if language else {}
-        main = language is None
-        labels = figure_labels(approved, title_label, main=main, **values)
+        labels = figure_labels(approved, title_label, **values)
         if alt_text is None or labels is None:
             return ""
         kwargs = {"language": language} if language else (
@@ -201,7 +195,10 @@ def _translate_figures(markdown, path, staging_en, staging_ed, approved, history
         figure_path = staging_ed / PurePosixPath(path).parent / src
         figure_path.parent.mkdir(parents=True, exist_ok=True)
         figure_path.write_text(
-            language_pages.render_growth_svg(series, labels["title"], labels, main=main), encoding="utf-8"
+            language_pages.render_growth_svg(
+                series, labels["title"], labels, legend="clear" if language else "lower right"
+            ),
+            encoding="utf-8",
         )
         return f"![{alt_text}]({src})"
 

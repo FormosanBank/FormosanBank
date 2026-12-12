@@ -42,9 +42,9 @@ FormosanBank is accessible through the [GitHub repository](https://github.com/Fo
 
 The repository comes with many useful utility scripts, which are documented in these pages.
 
-We strongly recommend you carefully read the documentation before using any data. For instance, not understanding the [XML format](https://ai4commsci.gitbook.io/formosanbank/the-bank-architecture/formosanbank-xml-format) is likely to lead to wildly inaccurate results. (This has happened.) Similarly, while we have standardized what we can, there are non-trivial differences across corpora that you should be aware of, and which are documented on each corpus page.
+We strongly recommend you carefully read the documentation before using any data. For instance, not understanding the [XML format](the-bank-architecture/formosanbank-xml-format.md) is likely to lead to wildly inaccurate results. (This has happened.) Similarly, while we have standardized what we can, there are non-trivial differences across corpora that you should be aware of, and which are documented on each corpus page.
 
-A good place to start is the [overview page](https://ai4commsci.gitbook.io/formosanbank/background/formosanbank).
+A good place to start is the [overview page](background/formosanbank.md).
 
 ## Participants and Contributors
 

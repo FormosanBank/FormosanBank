@@ -19,9 +19,12 @@ QC/language_history.py); dictionary counts from
 
 Figures (maintainer, 2026-12-12, statistics decision page): wide, 6.4 x 4.0
 inches, so that two sit side by side on a laptop screen; log scales. The
-corpora index page's growth figures follow the October 2026 talk figure he
-picked for that page, with a segmented-words line added. Dictionary figures
-show only headwords and unique spellings.
+corpora index page's growth figures follow the October 2026 talk figure the
+maintainer picked for that page, with a segmented-words line added; the
+language pages' growth figures use the same style, with the legend moved to
+where it covers no line or value (round 3 of the same page: "Corpora-page style on every
+language page (with the legend moved)"). Dictionary figures show only
+headwords and unique spellings.
 """
 
 from __future__ import annotations
@@ -35,23 +38,10 @@ from pathlib import Path
 
 import site_stats
 
-SERIES = (
-    ("words", "Total words"),
-    ("transcribed_words", "Transcribed words"),
-    ("segmented_words", "Segmented words"),
-    ("glossed_words", "Glossed words"),
-)
-SERIES_COLORS = ("#2b5f8a", "#c0702b", "#3b8f5a", "#8a4f9e")
-# Segmented and glossed counts are often equal; segmented is drawn as a wide,
-# light band under the glossed line so neither hides the other.
-SERIES_STYLES = (
-    {"linewidth": 1.8},
-    {"linewidth": 1.8},
-    {"linewidth": 5.0, "alpha": 0.45},
-    {"linewidth": 1.6},
-)
-# The corpora index page's two growth figures: the talk figure's lines plus
-# segmented words, each line ending in its current value.
+# Every word-growth figure (the corpora index page's two and each language's):
+# the talk figure's lines plus segmented words, each line ending in its current
+# value. Segmented and glossed counts are often equal; segmented is drawn as a
+# wide, light band under the glossed line so neither hides the other.
 MAIN_SERIES = (
     ("words", "Total words"),
     ("zho_transl_count", "Translated into Mandarin"),
@@ -219,12 +209,20 @@ def _end_labels(ax, ends: list[tuple[object, float, str]]) -> None:
 
 
 def _decade_floor(ax, values: list[float]) -> None:
-    """Start a log y axis at the decade below the smallest value, so it has a labelled tick there."""
+    """Start a log y axis at the decade below the smallest value, so it has a labelled tick there.
+
+    When the smallest value is less than 25% above that decade, its line would
+    lie on the bottom axis line, so the axis starts one decade lower.
+    """
     import math
 
     positive = [v for v in values if v > 0]
     if positive:
-        ax.set_ylim(bottom=10 ** math.floor(math.log10(min(positive))))
+        low = min(positive)
+        floor = 10 ** math.floor(math.log10(low))
+        if low < floor * 1.25:
+            floor /= 10
+        ax.set_ylim(bottom=floor)
 
 
 def _log_axis(axis) -> None:
@@ -235,13 +233,76 @@ def _log_axis(axis) -> None:
     axis.set_minor_formatter(NullFormatter())
 
 
-def render_growth_svg(
-    series: list[Point], title: str, labels: dict[str, str] | None = None, *, main: bool = False
-) -> str:
-    """The growth figure as SVG text: wide, log y axis.
+# Where a language page's legend may go, in order of preference; the first
+# that covers no line and no end value is used.
+LEGEND_PLACES = (
+    "lower right", "upper left", "lower left", "upper right",
+    "center left", "center right", "lower center", "upper center", "center",
+)
+LEGEND_CLEARANCE_PX = 6  # space kept between the legend and any line or value
 
-    ``main`` draws the corpora index page's version (MAIN_SERIES, each line
-    ending in its current value); otherwise the language pages' four lines.
+
+def _step_segments(ax) -> list[tuple[float, float, float, float]]:
+    """Every drawn line's horizontal and vertical pieces, in display pixels.
+
+    The lines are drawn with drawstyle="steps-post": from each point the line
+    runs flat to the next date, then straight up or down to the next value.
+    A piece touching a missing value (a zero on the log axis) is not drawn.
+    """
+    import math
+
+    pieces = []
+    for line in ax.get_lines():
+        points = ax.transData.transform(line.get_xydata())
+        for (x0, y0), (x1, y1) in zip(points, points[1:]):
+            if any(math.isnan(v) for v in (x0, y0, x1, y1)):
+                continue
+            pieces.append((x0, y0, x1, y0))  # flat
+            pieces.append((x1, y0, x1, y1))  # up or down
+    return pieces
+
+
+def _covers(box, piece) -> bool:
+    """Whether a horizontal or vertical piece passes through the box."""
+    x0, y0, x1, y1 = piece
+    return (min(x0, x1) <= box.x1 and max(x0, x1) >= box.x0
+            and min(y0, y1) <= box.y1 and max(y0, y1) >= box.y0)
+
+
+def _legend_is_clear(fig, ax, legend) -> bool:
+    """Whether the legend covers no line and no end-of-line value."""
+    renderer = fig.canvas.get_renderer()
+    box = legend.get_window_extent(renderer).padded(LEGEND_CLEARANCE_PX)
+    if any(_covers(box, piece) for piece in _step_segments(ax)):
+        return False
+    return not any(box.overlaps(text.get_window_extent(renderer)) for text in ax.texts)
+
+
+def _place_legend_clear(fig, ax, **options):
+    """Put the legend at the first place in LEGEND_PLACES where it covers nothing.
+
+    When every place inside the plot covers something, the legend goes below
+    the plot, outside it.
+    """
+    fig.tight_layout()
+    for place in LEGEND_PLACES:
+        legend = ax.legend(loc=place, **options)
+        fig.canvas.draw()
+        if _legend_is_clear(fig, ax, legend):
+            return legend
+        legend.remove()
+    return ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.28), ncol=3, **options)
+
+
+def render_growth_svg(
+    series: list[Point], title: str, labels: dict[str, str] | None = None, *, legend: str = "lower right"
+) -> str:
+    """A word-growth figure as SVG text: wide, log y axis, MAIN_SERIES lines,
+    each line ending in its current value.
+
+    ``legend``: a matplotlib legend location (the corpora index page's figures
+    use "lower right"), or "clear" for the first place in LEGEND_PLACES that
+    covers no line and no value (the language pages).
     ``labels`` translates the axis label ("ylabel") and the series names
     (keyed by their English names); translated editions pass it.
     """
@@ -249,19 +310,14 @@ def render_growth_svg(
     matplotlib, plt = _pyplot()
     import matplotlib.dates as mdates
 
-    if main:
-        spec = zip(MAIN_SERIES, MAIN_COLORS, MAIN_STYLES)
-        style = {"font.family": "STIXGeneral", "mathtext.fontset": "stix",
-                 "axes.spines.top": False, "axes.spines.right": False}
-    else:
-        spec = zip(SERIES, SERIES_COLORS, SERIES_STYLES)
-        style = {}
+    style = {"font.family": "STIXGeneral", "mathtext.fontset": "stix",
+             "axes.spines.top": False, "axes.spines.right": False}
     with matplotlib.rc_context(style):
         fig, ax = plt.subplots(figsize=FIGURE_SIZE)
         plotted = 0
         ends: list[tuple[object, float, str]] = []
         values: list[float] = []
-        for (field, label), color, line_style in spec:
+        for (field, label), color, line_style in zip(MAIN_SERIES, MAIN_COLORS, MAIN_STYLES):
             xs = [p.date for p in series]
             # log scale: a zero has no position, so it is a gap in the line
             ys = [p.values[field] if p.values[field] > 0 else float("nan") for p in series]
@@ -272,14 +328,11 @@ def render_growth_svg(
                 if ys[-1] == ys[-1]:
                     ends.append((xs[-1], ys[-1], color))
         ax.set_yscale("log")
-        if main:
-            _log_axis(ax.yaxis)
-            _decade_floor(ax, values)
-            _end_labels(ax, ends)
-            ax.grid(True, axis="y", which="major", color="#e5e5e5")
-        else:
-            ax.grid(True, which="major", color="#d8dee4", linewidth=0.6)
-        ax.set_title(title, fontsize=12.5 if main else 12)
+        _log_axis(ax.yaxis)
+        _decade_floor(ax, values)
+        _end_labels(ax, ends)
+        ax.grid(True, axis="y", which="major", color="#e5e5e5")
+        ax.set_title(title, fontsize=12.5)
         ax.set_ylabel(labels.get("ylabel", "Words (log scale)"))
         ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=(1, 7)))
         ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y-%m"))
@@ -287,7 +340,10 @@ def render_growth_svg(
             tick.set_rotation(45)
             tick.set_horizontalalignment("right")
         if plotted:
-            ax.legend(loc="lower right" if main else "upper left", fontsize=8.5 if main else 9, frameon=False)
+            if legend == "clear":
+                _place_legend_clear(fig, ax, fontsize=8.5, frameon=False)
+            else:
+                ax.legend(loc=legend, fontsize=8.5, frameon=False)
         return _svg(fig, plt)
 
 
@@ -495,8 +551,8 @@ def language_page(
         "",
         "## Growth over time",
         "",
-        f"![Growth of {language} in FormosanBank: total, transcribed, segmented and glossed "
-        f"words over time, log scale](figures/{figure_name})",
+        f"![Growth of {language} in FormosanBank: total, Mandarin-translated, transcribed, segmented "
+        f"and glossed words over time, log scale](figures/{figure_name})",
         "",
         "Each step is a change to the published corpus on `main`, counted with today's counting rules. "
         "A line starts where its count first rises above zero.",
@@ -542,7 +598,7 @@ def write_language_pages(
     for name in names:
         figure = f"{language_slug(name)}-growth.svg"
         (out / "figures" / figure).write_text(
-            render_growth_svg(growth_series(history, language=name), f"{name}: words over time"),
+            render_growth_svg(growth_series(history, language=name), f"{name}: words over time", legend="clear"),
             encoding="utf-8",
         )
         dictionaries = dictionary_figures_markdown(
@@ -563,13 +619,12 @@ def write_main_figures(
     """Write the corpus-wide figures; return the Markdown that shows them."""
     figures_dir.mkdir(parents=True, exist_ok=True)
     (figures_dir / "growth-all.svg").write_text(
-        render_growth_svg(growth_series(history), "All FormosanBank data", main=True), encoding="utf-8"
+        render_growth_svg(growth_series(history), "All FormosanBank data"), encoding="utf-8"
     )
     (figures_dir / "growth-without-wikipedias.svg").write_text(
         render_growth_svg(
             growth_series(history, exclude_corpora=EXCLUDED_FROM_SECOND_FIGURE),
             "All data except Wikipedias",
-            main=True,
         ),
         encoding="utf-8",
     )

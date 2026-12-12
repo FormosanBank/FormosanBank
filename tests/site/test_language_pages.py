@@ -1,4 +1,4 @@
-"""language_pages: per-language pages and the tall, log-scale growth figures."""
+"""language_pages: per-language pages and the wide, log-scale growth figures."""
 
 import re
 import xml.etree.ElementTree as ET
@@ -48,21 +48,89 @@ def _size_in_inches(svg: str) -> tuple[float, float]:
     return (float(root.get("width").removesuffix("pt")) / 72, float(root.get("height").removesuffix("pt")) / 72)
 
 
-def test_language_figure_is_wide_and_log_scaled():
-    # Maintainer, 2026-12-12: "Wide (6.4 × 4.0 in)", replacing the tall shape of 2026-10-18.
-    svg = lp.render_growth_svg(lp.growth_series(HISTORY, language="Amis"), "Amis: words over time")
+def test_language_figure_is_wide_and_in_the_corpora_page_style():
+    # Maintainer, 2026-12-12: "Wide (6.4 × 4.0 in)", replacing the tall shape of 2026-10-18;
+    # round 3: "Corpora-page style on every language page (with the legend moved)".
+    svg = lp.render_growth_svg(lp.growth_series(HISTORY, language="Amis"), "Amis: words over time", legend="clear")
     assert _size_in_inches(svg) == pytest.approx((6.4, 4.0), abs=0.01)
-    for label in ("Total words", "Transcribed words", "Segmented words", "Glossed words"):
+    for label in ("Total words", "Translated into Mandarin", "Transcribed words", "Segmented words", "Glossed words"):
         assert label in svg
-    assert "Translated into Mandarin" not in svg
-    # log axis: matplotlib labels decade ticks 10^1, 10^2, 10^3
-    assert "<!-- $\\mathdefault{10^{2}}$ -->" in svg and "<!-- $\\mathdefault{10^{3}}$ -->" in svg
+    # log axis labelled 10, 100, 1k (not 10^1, 10^2, 10^3), lines end in their values
+    assert "<!-- 1k -->" in svg and "mathdefault" not in svg
+    assert "<!-- 40 -->" in svg  # transcribed words at the last commit
+
+
+def test_language_page_alt_text_is_the_translatable_label(rows):
+    # translated editions find the language figure by this exact alt text
+    import site_labels
+
+    text = lp.language_page("Amis", rows, HISTORY, [], "amis-growth.svg", set())
+    assert f"![{site_labels.FIGURE_ALT.format(language='Amis')}](figures/amis-growth.svg)" in text
+
+
+def _capture_figure(monkeypatch):
+    figures = []
+
+    def keep(fig, plt):
+        fig.tight_layout()
+        fig.canvas.draw()
+        figures.append(fig)
+        return "<svg/>"
+
+    monkeypatch.setattr(lp, "_svg", keep)
+    return figures
+
+
+def _drawn_points(ax, per_piece=200):
+    """Points along every drawn line (flat then vertical pieces), in display pixels."""
+    import numpy as np
+
+    out = []
+    for line in ax.get_lines():
+        xy = ax.transData.transform(line.get_xydata())
+        for (x0, y0), (x1, y1) in zip(xy, xy[1:]):
+            if np.isnan([x0, y0, x1, y1]).any():
+                continue
+            t = np.linspace(0, 1, per_piece)
+            out += list(zip(x0 + (x1 - x0) * t, np.full_like(t, y0)))
+            out += list(zip(np.full_like(t, x1), y0 + (y1 - y0) * t))
+    return out
+
+
+def _flat_low_history():
+    # Total words flat near the top; glossed words flat along the bottom for the whole
+    # period: the bottom corners are covered, so "lower right" cannot be used.
+    rows = []
+    for i, date in enumerate(("2025-01-01", "2025-04-01", "2025-07-01", "2025-10-01", "2026-01-01")):
+        rows.append({"date": f"{date}T00:00:00+00:00", "commit": f"c{i}", "corpus": "A", "language": "Amis",
+                     "dialect": "", "words": "100000", "transcribed_words": "0", "segmented_words": "10",
+                     "glossed_words": "10", "zho_transl_count": "0", "eng_transl_count": "0"})
+    return rows
+
+
+def test_language_legend_moves_off_the_lines(monkeypatch):
+    figures = _capture_figure(monkeypatch)
+    lp.render_growth_svg(lp.growth_series(_flat_low_history(), language="Amis"), "Amis", legend="clear")
+    ax = figures[0].axes[0]
+    legend = ax.get_legend()
+    renderer = figures[0].canvas.get_renderer()
+    box = legend.get_window_extent(renderer)
+    assert legend._loc != 4  # 4 = "lower right", which the low flat line covers
+    inside = [(x, y) for x, y in _drawn_points(ax) if box.x0 <= x <= box.x1 and box.y0 <= y <= box.y1]
+    assert inside == []
+    assert not any(box.overlaps(t.get_window_extent(renderer)) for t in ax.texts)
+
+
+def test_corpora_figures_keep_the_legend_lower_right(monkeypatch):
+    figures = _capture_figure(monkeypatch)
+    lp.render_growth_svg(lp.growth_series(_flat_low_history()), "All FormosanBank data")
+    assert figures[0].axes[0].get_legend()._loc == 4  # "lower right", as approved for that page
 
 
 def test_main_figure_adds_mandarin_and_ends_each_line_in_its_value():
     series = lp.growth_series(HISTORY)
     assert [p.values["zho_transl_count"] for p in series][:2] == [100, 150]
-    svg = lp.render_growth_svg(series, "All FormosanBank data", main=True)
+    svg = lp.render_growth_svg(series, "All FormosanBank data")
     assert _size_in_inches(svg) == pytest.approx((6.4, 4.0), abs=0.01)
     for label in ("Total words", "Translated into Mandarin", "Transcribed words", "Segmented words", "Glossed words"):
         assert label in svg
@@ -162,3 +230,14 @@ def test_real_stats_give_one_page_per_language(tmp_path):
     for name in names:
         assert (tmp_path / "languages" / f"{lp.language_slug(name)}.md").is_file()
         assert (tmp_path / "languages" / "figures" / f"{lp.language_slug(name)}-growth.svg").is_file()
+
+
+def test_axis_starts_a_decade_lower_when_a_line_would_lie_on_it(monkeypatch):
+    # Tsou on 2026-12-12: glossed words 10,049 would sit on an axis starting at 10k.
+    figures = _capture_figure(monkeypatch)
+    rows = [dict(row, glossed_words="10049", segmented_words="10049", words="90000") for row in _flat_low_history()]
+    lp.render_growth_svg(lp.growth_series(rows, language="Amis"), "Tsou-like", legend="clear")
+    assert figures[0].axes[0].get_ylim()[0] == pytest.approx(1000)
+    rows = [dict(row, glossed_words="13000", segmented_words="13000", words="90000") for row in _flat_low_history()]
+    lp.render_growth_svg(lp.growth_series(rows, language="Amis"), "30% above", legend="clear")
+    assert figures[1].axes[0].get_ylim()[0] == pytest.approx(10000)
