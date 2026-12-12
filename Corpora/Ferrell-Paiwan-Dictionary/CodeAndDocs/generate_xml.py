@@ -21,9 +21,10 @@ added afterwards by the shared FormosanBank tools (see generate_xml.sh).
   The single words the grammar sketch cites go into Ferrell_Dictionary_Central.xml: as a further
   translation of the entry with the same form, or as an entry of their own (maintainer, 2026-11-30).
 
-Roots (maintainer, 2026-12-01): every dictionary record names its root in `original_root` and the
+Roots (maintainer, 2026-12-01): a dictionary record names its root in `original_root` and the
 S id of the root's own record in `root_id`. A root the book prints without a definition still gets a
-record (a FORM and no TRANSL). A record the book files under no other root is its own root. Affixes
+record (a FORM and no TRANSL). A record the book files under no other root is its own root only when
+it is the root of another record, and has no root attributes otherwise (maintainer, 2026-12-11). Affixes
 get no record (maintainer, 2026-11-30: "Affixes do not get entries").
 
 How a printed line becomes records is described rule by rule in the README ("Notation").
@@ -593,7 +594,8 @@ def assign_roots(entries: list[Entry]) -> list[Entry]:
     - A cross-listing `x : y` gives the record made from that line the root x. Where y also has an
       entry of its own, that entry's root is x too; cross-listed under several roots, it lists them
       all. Not where x contains y (`mapu : apu`): there the margin word is the longer one.
-    - A heading the book files under no other root is its own root.
+    - A heading the book files under no other root is its own root for now; merge_sketch_words, the
+      last step, removes that from every record that is the root of no other (maintainer, 2026-12-11).
     - A root with no record of its own (only the left side of a cross-listing) gets one, with no TRANSL.
     - Lines under an affix heading have no root unless the line prints one in parentheses
       (maintainer, 2026-11-30: "Use the root the line prints in parentheses, none otherwise").
@@ -908,6 +910,18 @@ def merge_sketch_words(items: list[dict], entries: list[Entry]) -> list[Entry]:
     out = [e for e in entries if e in alive]
     for e in out:
         e.roots = [replaced.get(id(r), r) for r in e.roots]
+    # An entry the book gives no root to is its own root only when it is the root of another entry
+    # (maintainer, 2026-12-11: "An entry the source gives no root to but which is the root of other
+    # entires is its own root."); otherwise it has no root attributes.
+    named = {id(r) for e in out for r in e.roots if r is not e}
+    for e in out:
+        if len(e.roots) == 1 and e.roots[0] is e and id(e) not in named:
+            e.roots = []
+            what = ("cross-listing whose margin word contains the word listed" if e.is_cross
+                    else "line with the same form as its heading" if e.level > 0 else "heading")
+            REPORT[f"own root and the root of no other entry, so no root attributes ({what})"] += 1
+        elif len(e.roots) == 1 and e.roots[0] is e:
+            REPORT["own root: the root of another entry"] += 1
     return out + new
 
 
