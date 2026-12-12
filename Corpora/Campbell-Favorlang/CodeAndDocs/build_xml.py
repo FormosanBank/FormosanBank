@@ -39,6 +39,9 @@ SERMON_REVIEW_TSV = ROOT / "CodeAndDocs/sermon_review.tsv"
 RECORD_SPLITS_TSV = ROOT / "CodeAndDocs/record_splits.tsv"
 DIPLOMATIC_DIACRITICS_TSV = ROOT / "CodeAndDocs/diplomatic_diacritics.tsv"
 SUMMARY_MD = ROOT / "CodeAndDocs/extraction_summary.md"
+# Dutch column (printed pp. 1-75), read line by line from the page scans:
+# one row per record, built from dutch_page_lines.tsv (the line-level reading).
+DUTCH_TSV = ROOT / "CodeAndDocs/dutch_translations.tsv"
 STANDARD_JOIN_TOKENS = ROOT / "CodeAndDocs/standard_join_tokens.txt"
 STANDARD_BOUNDARY_OVERRIDES = (
     ROOT / "CodeAndDocs/standard_boundary_overrides.tsv"
@@ -3190,8 +3193,108 @@ def write_rejected() -> None:
         writer.writerows(rows)
 
 
+# Misprints in the Dutch column that are corrected in the published Dutch.
+# dutch_translations.tsv keeps the book's text; every other misprint is kept.
+DUTCH_MISPRINTS = (
+    # record id, as printed, corrected, printed page
+    ("book_title", "GEBRNIKKE", "GEBRUIKKE", 1),
+    ("section_03_item_08", "sulr", "sult", 5),
+    ("section_10_item_07_stranger", "rechveerdige", "rechtveerdige", 13),
+    ("section_10_item_08_stranger", "gespeus", "gespens", 13),
+    ("section_10_item_37_favorlanger", "aren.", "jaren.", 19),
+    ("section_10_item_40_favorlanger", "baschreven", "beschreven", 19),
+    ("section_10_item_61_stranger", "dienstharige", "dienstbarige", 25),
+)
+
+
+def whole_word(text: str) -> re.Pattern[str]:
+    return re.compile(rf"(?<!\w){re.escape(text)}(?!\w)")
+
+
+def load_dutch() -> dict[str, str]:
+    """Dutch translation per record id; empty when the table is absent."""
+    if not DUTCH_TSV.exists():
+        return {}
+    with DUTCH_TSV.open(encoding="utf-8", newline="") as handle:
+        dutch = {
+            row["record_id"]: canonicalize_policy_text(row["dutch"])
+            for row in csv.DictReader(handle, delimiter="\t")
+            if row["dutch"].strip()
+        }
+    for record_id, printed, corrected, page in DUTCH_MISPRINTS:
+        text = dutch[record_id]
+        if len(whole_word(printed).findall(text)) == 1:
+            dutch[record_id] = whole_word(printed).sub(corrected, text)
+        elif len(whole_word(corrected).findall(text)) != 1:
+            raise SystemExit(
+                f"{record_id} (p. {page}): {printed!r} not found once in the Dutch"
+            )
+    return dutch
+
+
+# The book's title block (printed p. 1): Dutch and Favorlang in the columns,
+# English in the footer. Kept in capitals as printed.
+BOOK_TITLE = Record(
+    record_id="book_title",
+    section=0,
+    section_title="Book title",
+    part="book_title",
+    label="title",
+    printed_page_start=1,
+    printed_page_end=1,
+    pdf_object_page_start=33,
+    pdf_object_page_end=33,
+    form="TUJPONO ATIL INOIPATTIL LALLUM ATILLAIJAN O TERNERN.",
+    translation=(
+        "ARTICLES OF FAITH FOR THE USE OF THE SCHOOLS IN THE DISTRICT "
+        "OF FAVORLANG."
+    ),
+    notes="Printed title block of the Articles",
+)
+
+# A word split across a page break is completed at the foot of the page by a
+# catchword (the first word of the next page), which the scrape read into the
+# Favorlang text, so the word's second half appears twice. Checked on the scans.
+CATCHWORD_REPEATS = (
+    # record id, as scraped, as printed, where
+    ("section_05_evening_prayer", "kakossi kossi;", "kakossi;", "p. 7-8"),
+    (
+        "section_06_prayer_before_meals",
+        "taulaulan lan oa",
+        "taulaulan oa",
+        "p. 8-9",
+    ),
+    ("section_13_item_42", "Ta Ta Pontius", "Ta Pontius", "p. 50-51"),
+    ("section_13_item_66", "tummoach moach i joa", "tummoach i joa", "p. 58-59"),
+)
+
+
+def finish_records(records: list[Record]) -> list[Record]:
+    """Add the title record and drop repeated catchwords; safe to rerun."""
+    by_id = {record.record_id: record for record in records}
+    for record_id, scraped, printed, where in CATCHWORD_REPEATS:
+        form = by_id[record_id].form
+        if form.count(scraped) == 1:
+            by_id[record_id] = replace(
+                by_id[record_id], form=form.replace(scraped, printed)
+            )
+        elif printed not in form:
+            raise SystemExit(
+                f"{record_id} ({where}): neither {scraped!r} nor {printed!r} found"
+            )
+    finished = [by_id[record.record_id] for record in records]
+    if BOOK_TITLE.record_id not in by_id:
+        finished.insert(0, BOOK_TITLE)
+    return finished
+
+
 def write_xml(records: list[Record]) -> None:
     XML_PATH.parent.mkdir(parents=True, exist_ok=True)
+    dutch = load_dutch()
+    known = {record.record_id for record in records}
+    unknown = sorted(set(dutch) - known)
+    if unknown:
+        raise SystemExit(f"{DUTCH_TSV.name} names unknown records: {unknown}")
     root = ET.Element(
         "TEXT",
         {
@@ -3222,6 +3325,13 @@ def write_xml(records: list[Record]) -> None:
                 {f"{{{XML_NS}}}lang": "eng"},
             )
             translation.text = record.translation
+        if record.record_id in dutch:
+            dutch_translation = ET.SubElement(
+                sentence,
+                "TRANSL",
+                {f"{{{XML_NS}}}lang": "nld"},
+            )
+            dutch_translation.text = dutch[record.record_id]
 
     tree = ET.ElementTree(root)
     ET.indent(tree, space="    ")
@@ -3322,7 +3432,7 @@ def main() -> None:
     )
     args = parser.parse_args()
     if args.from_ledger:
-        records = load_accepted()
+        records = finish_records(load_accepted())
         write_xml(records)
         print(f"Wrote {len(records)} reviewed records to {XML_PATH}")
         return
@@ -3340,7 +3450,7 @@ def main() -> None:
     write_record_splits(splits)
     write_source_corrections(corrections)
     write_rejected()
-    write_xml(records)
+    write_xml(finish_records(records))
     write_summary(
         records,
         corrections,

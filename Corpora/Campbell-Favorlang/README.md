@@ -2,9 +2,8 @@
 
 This corpus contains the Favorlang material in William Campbell's 1896
 edition of *The Articles of Christian Instruction in Favorlang-Formosan*. It
-has 1,049 Favorlang (`bzg`) sentences and 365 English translations. The corpus
-contains 1,049 Favorlang (`bzg`) sentences, including 684 sermon sentences, and
-365 English translations.
+has 1,050 Favorlang (`bzg`) sentences, including 684 sermon sentences, with
+366 English and 366 Dutch translations.
 
 ## Languages and dialects
 
@@ -60,10 +59,15 @@ public-domain status, when, and where the evidence is are not recorded here.
 ## Notes and caveats
 
 - FormosanBank has no standard orthography for Babuza-Favorlang, so each sentence has only the original spelling: no standard tier and no PHON.
-- Only 365 of the 1,049 sentences have an English translation: the sermons
-  are printed without one.
-- The Dutch column is not published: the source alignment audit says the
-  available Fraktur OCR is not reliable enough for a source-faithful tier.
+- Only 366 of the 1,050 sentences have English and Dutch translations: the
+  sermons are printed with neither.
+- The Dutch (`TRANSL xml:lang="nld"`) keeps the book's spelling, including
+  apparent misprints (for example `Gy aapt` for `Hy aapt`, p. 24), except
+  seven obvious ones that are corrected (for example `sulr` → `sult`, p. 5;
+  the list is `DUTCH_MISPRINTS` in `CodeAndDocs/build_xml.py`). The long s is
+  written `s`; item numbers and speaker names (`3. Fav.`, `Vre.`) are left out,
+  as in the Favorlang and English; the ordinals `1en.`-`6en.` inside answers
+  are kept. A word hyphenated at a line end is joined without the hyphen.
 
 ## Reproduction and processing
 
@@ -102,15 +106,22 @@ one check, stopping at the first error (`set -euo pipefail`).
 [CodeAndDocs/build_xml.py](CodeAndDocs/build_xml.py) with `--from-ledger`
 reads only
 [CodeAndDocs/extracted_records.tsv](CodeAndDocs/extracted_records.tsv), the
-reviewed-record ledger (1,049 rows, one per sentence). Before writing anything
+reviewed-record ledger (1,049 rows, one per sentence), and
+[CodeAndDocs/dutch_translations.tsv](CodeAndDocs/dutch_translations.tsv). Before writing anything
 it checks that the ledger still has exactly 1,049 rows with distinct
 `record_id`s, and that each row's `has_translation`, `form_chars` and
 `translation_chars` columns still match its `translation` and `form` text; any
 mismatch stops the build.
 
+Two small tables in the script are then applied to the ledger's records:
+`BOOK_TITLE` adds the book's title block (printed page 1) as the first sentence,
+`book_title`; `CATCHWORD_REPEATS` removes four page-foot catchwords that the
+scrape read into the Favorlang text (for example `Ta Ta Pontius` → `Ta
+Pontius`, printed pages 50-51). Both are skipped if already applied.
+
 It then writes one `<TEXT>` (id `campbell_1896_favorlang_christian_instruction`,
 `xml:lang="bzg"`, `dialect="Favorlang"`, `copyright="public domain"`, and the
-citation and BibTeX fixed in the script) and one `<S>` per ledger row, in
+citation and BibTeX fixed in the script) and one `<S>` per record, in
 ledger order:
 
 - `S/@id` is the ledger's `record_id` (for example
@@ -121,7 +132,16 @@ ledger order:
   `printed_pages_75-78;pdf_object_pages_107-110;section_15;section_15_first_sermon_sentence_001;sermon_sentence;label_sentence_001`).
 - `FORM kindOf="original"` is the ledger's `form` column.
 - `TRANSL xml:lang="eng"` is the ledger's `translation` column, written only
-  when it is non-empty (365 rows).
+  when it is non-empty (366 sentences).
+- `TRANSL xml:lang="nld"` is the record's `dutch` column in
+  `dutch_translations.tsv` (366 sentences), which holds the text as printed,
+  with the seven misprints in the script's `DUTCH_MISPRINTS` table corrected.
+  The build stops if that file names a record that does not exist, or if a
+  listed misprint is not found. Each Dutch row lists the page lines it was
+  joined from (`source_lines`, e.g. `pdf33:8; pdf33:9`); the line-by-line
+  reading of the Dutch column, with each line's confidence and the uncertain
+  words, is
+  [CodeAndDocs/dutch_page_lines.tsv](CodeAndDocs/dutch_page_lines.tsv).
 
 The ledger also has a `standard` column; the ledger build does not write it to
 the XML. `sermon_review.tsv` is not read in this mode: its decisions are
