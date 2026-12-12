@@ -663,7 +663,9 @@ the same steps as the entry's standard FORM. The rules, all for
 - V165 (HARD): a root attribute or `bound` outside a `dictionary="yes"` file;
   a `standard_root` or `root_id` with no `original_root`.
 - V167 (HARD): the root exists. Every id in `root_id` is the id of an `S` in
-  the same corpus (any file under the corpus's `XML/` folder), that `S`'s
+  a dictionary file of the same corpus (any file with `dictionary="yes"` under
+  the corpus's `XML/` folder; a record in a file of sentences or phrases is
+  never a root, and never counts as the root's exact spelling), that `S`'s
   original FORM is the matching root in `original_root`, and the two lists
   have the same length. The root and the FORM are compared without
   segmentation markup (`-`, `<`, `>`); capitals count. A corpus whose source

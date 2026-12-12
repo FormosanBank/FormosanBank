@@ -110,7 +110,7 @@ def test_root_rules_silent_on_a_well_formed_dictionary(tmp_path):
 
 def test_V167_fires_when_the_root_has_no_entry(tmp_path):
     found = _corpus_findings(tmp_path, central=_entry("c1", "ma-kan", "kan", "nowhere"))
-    assert any("not the id of any S" in m for m in found["V167"])
+    assert any("not the id of an entry in a dictionary file" in m for m in found["V167"])
 
 
 def test_V167_fires_when_root_id_names_an_entry_with_another_form(tmp_path):
@@ -128,12 +128,22 @@ def test_V167_fires_when_the_two_lists_differ_in_length(tmp_path):
     assert any("names 2 root(s) and root_id 1" in m for m in found["V167"])
 
 
-def test_V167_accepts_a_root_in_a_file_that_is_not_a_dictionary(tmp_path):
-    """A multi-word heading is in the phrase file; the lines under it still name it."""
+def test_V167_fires_on_a_root_in_a_file_that_is_not_a_dictionary(tmp_path):
+    """A record in a phrase or sentence file is not an entry and is never a root."""
     found = _corpus_findings(
         tmp_path, central=_entry("c1", "ɫ&lt;m&gt;aku-a", "ɫaku a", "p1"),
         phrases='<S id="p1"><FORM kindOf="original">ɫaku a</FORM><FORM kindOf="standard">ljaku a</FORM></S>')
-    assert "V167" not in found
+    assert any("not the id of an entry in a dictionary file" in m for m in found["V167"]), found.get("V167")
+
+
+def test_V167_a_sentence_with_the_roots_spelling_does_not_override_a_link(tmp_path):
+    """Safolu: root 'efer links to the entry ^efer; a one-word example sentence 'efer is not an entry."""
+    _settings(tmp_path, GLOTTAL)
+    found = _corpus_findings(
+        tmp_path,
+        central=_entry("c1", "^efer", "^efer", "c1") + _entry("c2", "pa'efer", "'efer", "c1"),
+        phrases='<S id="p1"><FORM kindOf="original">\'efer</FORM><FORM kindOf="standard">\'efer</FORM></S>')
+    assert "V167" not in found, found.get("V167")
 
 
 def test_V167_accepts_a_root_spelled_as_a_variant_form(tmp_path):
