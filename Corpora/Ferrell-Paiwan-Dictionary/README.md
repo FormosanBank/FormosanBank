@@ -234,6 +234,8 @@ stops if a row no longer matches.
      as its root (6).
    - These 66 records are the root of no other record, so they have no root
      attributes.
+   - A phrase is never a root: the lines under the multi-word heading
+     `ɫaku a` have no root (3 records).
    - A line under an affix heading has no root (125), unless the line prints
      one in parentheses (10).
    - A word printed under an affix heading and again under its root is one

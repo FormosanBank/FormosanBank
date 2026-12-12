@@ -910,6 +910,12 @@ def merge_sketch_words(items: list[dict], entries: list[Entry]) -> list[Entry]:
     out = [e for e in entries if e in alive]
     for e in out:
         e.roots = [replaced.get(id(r), r) for r in e.roots]
+    # A phrase is never a root (maintainer, 2026-12-12: "multiword phrases shouldn't be roots"): a line
+    # printed under a multi-word margin heading (`ɫaku a`) has no root.
+    for e in out:
+        if any(" " in r.form.strip() for r in e.roots):
+            REPORT["root is a multi-word heading, so no root"] += 1
+            e.roots = [r for r in e.roots if " " not in r.form.strip()]
     # An entry the book gives no root to is its own root only when it is the root of another entry
     # (maintainer, 2026-12-11: "An entry the source gives no root to but which is the root of other
     # entires is its own root."); otherwise it has no root attributes.
