@@ -4,8 +4,9 @@ icon: arrows-split-up-and-left
 
 # Expanded double-duty glosses
 
-**Last updated: 2026-11-30.** This page is written by hand, **not** kept up to date
-automatically; the counts below were measured on that date and may be stale. (The
+**Last updated: 2026-12-12.** This page is written by hand, **not** kept up to date
+automatically; the counts below were measured between 2026-11-30 and that date and
+may be stale. (The
 site build does verify that every expansion rule in the conversion tables has an
 entry on this page, so a missing *family* fails the build — but nothing re-checks
 the *numbers*.) The conversion rules themselves (in
@@ -29,6 +30,11 @@ So Kanakanavu *apa-kʉnʉ* "CAUS + eat" (no voice elsewhere in the word) becomes
 carries `PV`. The conversion engine enforces this mechanically: these rules carry the
 `+novoice` condition, which passes only when the word bears no voice code in any of
 its original glosses (voice fused into a lexical gloss, like "eat(AV)", counts).
+
+When two double-duty morphemes are both bare on one word, only one of them supplies
+the voice: the one whose expansion is listed first in the corpus's rules file. The
+one case in the bank today is a perfective plus a causative in Kanakanavu; see
+[the causatives section](#bare-causatives-causav) below.
 
 ## The expansions
 
@@ -60,9 +66,21 @@ A causative prefix with no other voice marking heads an actor-voice verb.
 Voice-marked causatives — *pa-…-en*, *pa-…-an*, *Si-pa-* — keep plain `CAUS`, per the
 bare-only rule above.
 
+{% hint style="danger" %}
+**A causative next to a bare perfective stays plain `CAUS`.** When a Kanakanavu word
+has both a bare perfective (*ni-*, ⟨in⟩) and a bare causative, the perfective supplies
+the voice and the causative does not: *ni-pa-pa-cʉvʉrʉ* "PFV + RED + CAUS + grow" is
+`PFV.PV + RED + CAUS + grow`, not `… + CAUS.AV + …`. This follows the reference
+grammar, which glosses *ni-pa-ara-kuracʉ* "made (her mother) angry" as
+完成貌.受事焦點-使動-變-生氣: perfective-and-patient-voice, then a plain causative.
+29 words have this shape (NTUFormosanCorpus 19, ILCAA-Kanakanavu-Texts 7,
+Song-Kanakanavu-Grammar 3). They count under `PFV.PV` above, not in the
+causative table below.
+{% endhint %}
+
 | Language | Morphemes | Source glosses | Corpora | Words |
 | --- | --- | --- | --- | --- |
-| Kanakanavu | *pa-/po-/pu-* and the *ap-* family | CAU(S), 使役, 使動, 使 | NTUFormosanCorpus (135), ILCAA-Kanakanavu-Texts (69), Song-Kanakanavu-Grammar (25), Wild-Lehmann-Kanakanavu (9) | **238** |
+| Kanakanavu | *pa-/po-/pu-* and the *ap-* family | CAU(S), 使役, 使動, 使 | NTUFormosanCorpus (116), ILCAA-Kanakanavu-Texts (62), Song-Kanakanavu-Grammar (22), Wild-Lehmann-Kanakanavu (9) | **209** |
 | Sakizaya | *pa-*, *pi-* | CAUS, 使役, 使動 | NTUFormosanCorpus (114), Sakizaya-Affixes (11) | **125** |
 | Amis | *pa-* | CAU(S), 使役 | NTUFormosanCorpus (82), Amis-Pa-Verbs (8) | **90** |
 | Saisiyat | *pa-*, *pak-* | CAUS, 使役 | NTUFormosanCorpus | **39** |

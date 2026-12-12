@@ -60,7 +60,9 @@ language AND its form is one that often appears voice-glossed, replace the self-
 ``ATOM&<pattern>  CONTEXT-CONVERT→<CODE>`` patterns may join several conditions with ``&`` (all must hold). Besides a
 morpheme form, ``^X``/``X$`` and ``+bound``: ``+free`` = the word is a single morpheme; ``+novoice`` = the word carries
 no voice code in any original gloss, voice fused into a lexical gloss included (maintainer 2026-11-30: "Approved — add
-+novoice and run stage 2"); ``>A|B`` = the NEXT word in the
++novoice and run stage 2"); when +novoice rules with different voice-bearing targets would both fire on one word,
+the target listed first in the rules file wins and the others see a voiced word (maintainer 2026-12-12: "Do the
+engine fix, it's approved."); ``>A|B`` = the NEXT word in the
 same sentence has atom A or B in its original gloss; ``!>X|Y`` = it has none of them (maintainer, 2026-11-24, Paiwan a
 page q1: "NLK before a voice-marked word for sure."), e.g. HPS ``c&+free&>af|pf|lf|if&!>nom  CONTEXT-CONVERT→LNK``.
 ``--redo-changed`` re-derives EXISTING standard glosses: one is replaced only if it is exactly what this tool
@@ -377,6 +379,8 @@ def convert_gloss(gloss: str, table: Table, rules: Rules, language: str,
             for rule_atom, pattern, target, rule_lang in rules.context_rules:
                 if rule_atom == atom and (rule_lang is None or rule_lang == language) \
                         and context_matches(pattern, context_forms):
+                    if "+novoice" in pattern and _novoice_blocked(target, context_forms):
+                        continue
                     return target
             # No diagnostic form: fall through to the table (maintainer card
             # Q5, 2026-11-15). A table row with an empty standard still keeps
@@ -422,6 +426,46 @@ def convert_gloss(gloss: str, table: Table, rules: Rules, language: str,
     if new:
         text = rule7_voice(text, table)
     return text, False, note
+
+
+NOVOICE_TARGET = "#novoice-target:"
+
+
+def _has_voice_code(target: str) -> bool:
+    return any(p in VOICES for p in target.split("."))
+
+
+def _novoice_blocked(target: str, context_forms) -> bool:
+    """A +novoice rule with a voice-bearing target is skipped when another target won the word."""
+    winners = [c for c in context_forms if c.startswith(NOVOICE_TARGET)]
+    return bool(winners) and _has_voice_code(target) and NOVOICE_TARGET + target not in winners
+
+
+def _novoice_winner(elements, table, rules, language, cores) -> str | None:
+    """The voice-bearing +novoice target that gives a voiceless word its voice, when more than one could.
+
+    Each +novoice rule tests the word as it was before any of them fired, so two of them (a bare perfective and a
+    bare causative) could both add a voice to one word. Maintainer 2026-12-12, "Do the engine fix, it's approved.":
+    the first voice-bearing target in rules-file order that fires on the word wins, and rules with other
+    voice-bearing targets then see a voiced word (Kanakanavu ni-pa-ara-kuracʉ, 語法概論 9-3b p.95, is
+    完成貌.受事焦點-使動-…: PFV.PV + plain CAUS). Rules with the same target (one per gloss language) fire together.
+    """
+    targets = []
+    for _atom, pattern, target, rule_lang in rules.context_rules:
+        if "+novoice" in pattern and (rule_lang is None or rule_lang == language) \
+                and _has_voice_code(target) and target not in targets:
+            targets.append(target)
+    if len(targets) < 2:
+        return None
+    texts = ["".join(t.itertext()).strip() for el in elements for t in el.findall("TRANSL")
+             if t.get("kindOf") != "standard" and t.get(XMLLANG) in GLOSS_LANGS]
+    texts = [x for x in texts if x]
+    unexpanded = [convert_gloss(x, table, rules, language, frozenset(cores - {"#novoice"}))[0] for x in texts]
+    for target in targets:
+        only = frozenset(cores | {NOVOICE_TARGET + target})
+        if [convert_gloss(x, table, rules, language, only)[0] for x in texts] != unexpanded:
+            return target
+    return None
 
 
 def _word_has_voice(elements, table, rules, language, context, new=False) -> bool:
@@ -551,6 +595,9 @@ def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
                 if not _word_has_voice([word] + morphs, table, rules, language,
                                        frozenset(cores), new=True):
                     cores.add("#novoice")
+                    winner = _novoice_winner([word] + morphs, table, rules, language, cores)
+                    if winner:
+                        cores.add(NOVOICE_TARGET + winner)
             context = frozenset(cores)
         else:
             context = frozenset()
