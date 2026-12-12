@@ -29,6 +29,33 @@ modified (POL-036, POL-062).
 - **A dot does not mean one morpheme.** Where a source labels a whole word
   without segmenting it (Blust's Thao dictionary), the word's codes are
   dot-joined in its word-level gloss, however many affixes carry them.
+- **Person codes without a number mean different things in different
+  languages.** Most standard tiers write person and number together (`3SG`,
+  `1PL.EXCL`). Two languages also have a bare person code:
+  - **Paiwan** (One Hundred Paiwan Texts): singular is assumed unless a plural
+    morpheme is present. *ti-madju* `NOM-3` is "he/she"; *ti-a-madju*
+    `NOM-PL-3` (with plural *a*) is "they". All four Paiwan grammars we use
+    list *timadju, nimadju, tjaimadju* as third person singular and
+    *tiamadju, niamadju, tjaiamadju* as plural (the 來義 reference grammar
+    表5.2, Ng 2024 Table 50.6, Chang 2006 Table 7.4, Whitehorn's sketch in One
+    Hundred Paiwan Texts); they describe Central and Northern Paiwan.
+  - **Kanakanavu** (ILCAA-Kanakanavu-Texts, Wild-Lehmann-Kanakanavu): a bare
+    `3` covers singular and plural. Zeitoun (2024) finds no number
+    distinction in the third person; 宋麗梅's 語法概論 distinguishes singular
+    and plural for some forms (*=in*/*=ni*, *nguain*/*nguani*) but not for
+    *=kee* or *'inia*.
+
+  Do not read a bare `3` as singular in any other language. (Maintainer
+  2026-12-12, HPS bound-pronoun page: "our docs on glossing should say
+  prominently that in Paiwan, singular is assumed unless a plural morpheme is
+  added. Worth checking if that's true for other languages."; this text
+  approved on the same page, round 3.)
+- **Person-number usually comes before case**: `1SG.GEN`, `1PL.INCL.NOM`,
+  `2SG.POSS`. One Hundred Paiwan Texts was switched to this order on
+  2026-12-12 (maintainer, HPS bound-pronoun page round 3: chose "Person-number
+  first, and also flip HPS's existing 737 nominatives (NOM.1SG → 1SG.NOM)").
+  Two corpora still write some codes case first, as their sources do; see
+  `OutstandingIssues.md`.
 
 ## Voice on forms with no voice affix (Leipzig Rule 7)
 
@@ -61,6 +88,12 @@ as they are".
   (pieces since 2026-11-28, maintainer: "Approve the shared-tool change; rebuild HPS (2 word glosses change)":
   `go<perf>-(place)-nom` → `go<PFV>-PN-NMLZ`); the pattern is literal, not a regular expression. In use: HundredPaiwanStories `(name)` and `(place)` → `PN` ("A: standard tier → PN; original
   unchanged"); YeddaPalemeqBlog `ligature (LIG)` → `LNK` ("LNK, as ruled on 2026-11-11 (no new code)").
+- A rule can be limited to dialects with the condition `+dialect=A|B`: on a context rule
+  (`I&ku&+free&+dialect=Central|Northern  CONTEXT-CONVERT→…`) or as the only condition on a whole-gloss line
+  (`my&+dialect=Central|Northern  WHOLE-GLOSS→…`). It holds when the sentence's `dialect` attribute (or, if the
+  sentence has none, the TEXT's) is one of those listed; text without a dialect never matches. Use it for a ruling
+  that rests on grammars of some dialects only (maintainer, 2026-12-12: "please apply these rules ONLY to dialects
+  where we have a grammar for that dialect that justifies them"; the tool change: "Agreed.").
 - `validate_text` rule V122 (parentheses and slashes) skips these brackets (maintainer, 2026-11-16: "exempt any
   gloss registered gloss code (including Leipzig codes) found inside parentheses when there is also other content
   in the gloss"): in a word or morpheme gloss, a parenthesis whose content is only codes from

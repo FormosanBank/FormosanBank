@@ -6,6 +6,16 @@ the bottom with their ruling.
 
 ## Open
 
+- **Case before person in two corpora** (found 2026-12-12 while switching One Hundred Paiwan Texts to person-number
+  first). Most standard tiers write person-number before case (`1SG.GEN` and similar: about 29,900 genitive, 19,400
+  nominative, 1,700 possessive). Two corpora keep their source's case-first order: Wild-Lehmann-Kanakanavu, 116 standard
+  glosses (`POSS.3` 47, `POSS.1SG` 14, `mother-POSS.3` 10, `spouse-POSS.3` 9, `child-POSS.3` 6, `POSS.1:SG` 4, …), and
+  NTUFormosanCorpus, 16 (`OBL.3PL` 8, `GEN.3SG` 8). Not ruled: whether to flip them too.
+- **HPS short nominative pronouns *ke*, *tje*** (2026-12-12, HPS bound-pronoun page WCePgX2z1LgZfq84wZh9d6, card 4). Seven
+  words (*ke* ×5 in text 079, *tje* ×2 in 092S52), all right after *sa* / *sa-na*, stay `1SG` / `1PL.INCL` without a case.
+  Only Whitehorn's sketch (HPS appendix) lists them, as "subject/topic in sa phrase"; whether his sketch counts as the
+  grammar for Northern Paiwan is the maintainer's call.
+
 - **ILRDF Thao 工具** (2026-12-11, ILRDF open questions page 7PFkJYDWr2CoepSkPeWmA2, card "Thao: is there an
   “other voice” (OV)?"). One entry of the ILRDF Thao dictionary, *flhuflhuqan* 洗…的地方／工具, carries the source labels
   處所 + 工具. 工具 converts to OV in the other ILRDF languages; for Thao it is left as the source writes it. Unclear
@@ -30,7 +40,8 @@ the bottom with their ruling.
   labels is in Resolved). Kept as the source wrote them, undecided:
   - bare *you*, number not stated (HPS, Wakelin 41, NTU, …): "you (number not stated) -> undecided, goes on todo";
   - possessive pronouns (*my, your(s), his, our(INCL), their*; 我的, 你的, 他的 …): "These all go on undecided list, keep
-    their original forms.";
+    their original forms."; except One Hundred Paiwan Texts' *my, your(s), your(p), our(inc), our(exc)*, now
+    `1SG.POSS` etc. (2026-12-12, see Resolved);
   - Wakelin *her* (30): object or possessive, not decidable without reading each;
   - Wakelin *you(pl)*: Wakelin's rules record "( ) in data, probable discrepancy" for parentheses, so "(pl)" may not be
     a number marker;
@@ -247,7 +258,7 @@ the bottom with their ruling.
   standardization to convert to use period notation (他.GEN) during standardization"). Open: keep the source's
   brackets for non-voice codes, or write them with periods everywhere (we.INCL, 1P.INCL)?
   For pronoun clusivity this is settled (2026-11-27, pronoun glosses page round 2, "Periods: 1PL.INCL / 1PL.EXCL"):
-  HPS we(INCL) is now 1PL.INCL; HPS our(INCL) (possessive, kept as written) and the other non-voice codes remain open.
+  HPS we(INCL) is now 1PL.INCL; HPS our(INCL) is now 1PL.INCL.POSS (2026-12-12); the other non-voice codes remain open.
 - **Affixes glossed as themselves in words with no voice code** (2026-11-17, maintainer on the unvoiced-verbs
   audit, round 10: "Leave as glossed; list them (with the tables) in OutstandingIssues for the source
   maintainers"). 994 words carry no voice code anywhere but contain a morpheme glossed as itself (e.g. Sakizaya
@@ -298,6 +309,14 @@ the bottom with their ruling.
   'this sweet potato (topic)' with *a icu* as two words, unglossed.
 
 ## Resolved
+
+- **HPS bound pronouns: possessive, genitive and nominative labels** (maintainer 2026-12-12, HPS bound-pronoun page
+  WCePgX2z1LgZfq84wZh9d6, rounds 1–3; his words are quoted in the rules file's basis column). Possessives *my, your(s),
+  your(p), our(inc), our(exc)* → `1SG.POSS`, `2SG.POSS`, `2PL.POSS`, `1PL.INCL.POSS`, `1PL.EXCL.POSS` in every dialect
+  (377 words); *ku* "I" → `1SG.GEN` (52) and *tja* / *nia* "we" → `1PL.INCL.GEN` / `1PL.EXCL.GEN` (77) only in
+  Central and Northern texts and only before a word with a non-AV affix (pf, lf, if, perf) that is not nominalized; the
+  737 nominative pronouns now person-number first (`NOM.1SG` → `1SG.NOM`). Uses the new `+dialect=` rule condition of
+  `apply_gloss_standard.py`.
 
 - **Leftover Chinese 格 codes, round 1** (maintainer 2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug; his choice
   on each card is quoted in the row's basis). NTU: 呼格 → VOC (Kanakanavu, Saisiyat, Sakizaya), 工具格/工格 → INS (Atayal),

@@ -28,3 +28,4 @@ compl	96	UNDECIDED			documented code; definition in ScopingReview
 excl	10	UNDECIDED			documented code; definition in ScopingReview	
 inc	862	CONVERT	INCL	maintainer 2026-11-16 (unvoiced-verbs audit round 8, hps_inc_code_r8): "INCL (Leipzig; nothing to register)"	only in we(inc)/our(inc) and variants	
 exc	502	CONVERT	EXCL	maintainer 2026-11-16 (unvoiced-verbs audit round 8, hps_exc_r8): "Yes, exc → EXCL (Leipzig)"	only in we(exc)/our(exc) and variants; bare 'excl' is a different item	
+we	1460	CONVERT	1PL	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p3b: chose "Periods: 1PL.INCL / 1PL.EXCL (Recommended)"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat). Split out of the former we.inc / we.exc ATOMS rules (2026-12-12) so a rule on inc / exc can add case after clusivity (1PL.INCL.GEN); output unchanged	only in we(inc)/we(exc)	

@@ -9,6 +9,10 @@ Two kinds of check, per corpus, on the published XML:
                 original forms."), bare "you" (card p4 "you (number not stated) -> undecided"), self-glosses that only
                 look like English pronouns (NTU "HE" = Tsou -he, "ME" = Kanakanavu me-, "US" = 美國; "I" glossing a
                 morpheme i), and 其他 'other'.
+One Hundred Paiwan Texts changed on 2026-12-12 (HPS bound-pronoun page WCePgX2z1LgZfq84wZh9d6): its possessives are
+person-number + POSS in every dialect (round 1 "apply"; chat: "I'd like to use the Leipzig code for possessive, if any";
+round 3 "Every dialect, 377"), and person-number comes before case (round 3: "Person-number first, and also flip HPS's
+existing 737 nominatives (NOM.1SG → 1SG.NOM)"); so possessive words and case-first codes are now old spellings there.
 Written before the conversion was applied (the maintainer: "When applying to things already standardized (if any),
 please write some tests first to make sure the splash radius is exactly as expected.").
 """
@@ -38,7 +42,9 @@ OLD = {
     "ILCAA-Kanakanavu-Texts": [atom("1INCL", "1EXCL", "1.EXCL")],
     "Wild-Lehmann-Kanakanavu": [atom("1PI", "1PE")],
     "Naomi-Tsukida-Correlative-Clauses-Seediq": [atom("1PLIN", "1PLEX")],
-    "HundredPaiwanStories": [atom("I", "3rd.pers"), re.compile(r"\bwe\((?:INCL|EXCL|inc|exc)\)|\byou\((?:s|p)\)")],
+    "HundredPaiwanStories": [atom("I", "3rd.pers", "my"), re.compile(r"\bwe\((?:INCL|EXCL|inc|exc)\)|\byou\((?:s|p)\)"),
+                             re.compile(r"\byour\((?:s|p)\)|\bour\((?:INCL|EXCL|inc|exc)\)"),   # possessives, 2026-12-12
+                             re.compile(SEP + r"(?:NOM|GEN|OBL|POSS)\.[123]")],                  # case first, 2026-12-12
     "WakelinTexts": [atom("I", "i", "me", "he", "him", "she", "they", "them", "we", "us")],
     "Li-Conjunction-Thao": [atom("I", "we", "you.pl")],
     "Song-Kanakanavu-Grammar": [ZH_OLD, atom("排除", "排除式", "包含式")],
@@ -48,8 +54,7 @@ OLD = {
     "Sakizaya-Affixes": [ZH_OLD, atom("包含式")],
 }
 KEPT = {   # (pattern, why) -- each must still occur in the standard tier
-    "HundredPaiwanStories": [(atom("my"), "possessive (p5)"), (re.compile(r"\byour\((?:s|p)\)"), "possessive (p5)"),
-                             (atom("you"), "bare you (p4)"), (re.compile(r"\bour\((?:INCL|EXCL)\)"), "possessive (p5)")],
+    "HundredPaiwanStories": [(atom("you"), "bare you (p4)")],
     "WakelinTexts": [(atom("his", "my", "their"), "possessive (p5)"), (atom("her"), "her: object or possessive"),
                      (atom("you"), "bare you (p4)")],
     "NTUFormosanCorpus": [(atom("HE", "ME", "US"), "self-glosses, not pronouns"), (atom("I"), "I glossing a morpheme i"),
@@ -89,3 +94,29 @@ def test_ruled_exceptions_are_still_there(corpus):
     gl = [s for s, _ in standard_glosses(corpus)]
     for pat, why in KEPT[corpus]:
         assert any(pat.search(s) for s in gl), f"{corpus}: nothing left matching {pat.pattern} ({why})"
+
+
+# One Hundred Paiwan Texts, 2026-12-12: exactly these word-level standard glosses, and the genitive labels only in
+# Central and Northern texts (maintainer: "please apply these rules ONLY to dialects where we have a grammar for that
+# dialect that justifies them"). Counts from the rebuild on 2026-12-12.
+HPS_EXPECTED = {
+    "1SG.POSS": 95, "2SG.POSS": 84, "2PL.POSS": 48, "1PL.INCL.POSS": 104, "1PL.EXCL.POSS": 46,
+    "1SG.GEN": 52, "1PL.INCL.GEN": 62, "1PL.EXCL.GEN": 15,
+}
+
+
+def test_hps_bound_pronoun_labels_counts_and_dialects():
+    found, bad = {k: 0 for k in HPS_EXPECTED}, []
+    for f in sorted((REPO / "Corpora" / "HundredPaiwanStories" / "XML").rglob("*.xml")):
+        root = ET.parse(f).getroot()
+        for s in root.iter("S"):
+            dialect = s.get("dialect") or root.get("dialect")
+            for w in s.iter("W"):
+                for t in w.findall("TRANSL"):
+                    text = "".join(t.itertext())
+                    if t.get("kindOf") == "standard" and text in found:
+                        found[text] += 1
+                        if text.endswith(".GEN") and dialect not in ("Central", "Northern"):
+                            bad.append((f.name, w.get("id"), text, dialect))
+    assert found == HPS_EXPECTED
+    assert bad == []

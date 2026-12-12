@@ -54,20 +54,22 @@ ACCEPTED_GAP_MORPHEME = "M=078S4W19M0c"
 # No S.FORM.original entry: the source's only parenthesised material in a
 # sentence FORM was the "(?)" annotation, now moved to a notes attribute by
 # scripts/apply_manual_corrections.py before standardize.py runs.
-# The standard gloss tier (apply_gloss_standard.py) copies the source's
+# The standard gloss tier (apply_gloss_standard.py) copied (until 2026-12-12) the source's
 # parenthesised possessive pronouns -- your(s), our(INCL) -- and adds Rule 7
 # voice parentheses -- say(AV), leave(AV). Since 2026-11-27 the personal
 # pronouns are person-number labels (you(s) -> 2SG, we(inc) -> 1PL.INCL;
 # pronoun glosses page NSfDfqWnj1j6R3vhD2ei3x), so 1,816 fewer parentheses on
 # each standard tier. Since 2026-11-28 a (name)/(place) piece of a longer word gloss is PN too
 # (go<perf>-(place)-nom -> go<PFV>-PN-NMLZ, (name)-(name) -> PN-PN; PERF/NMLZ page card hps_pieces),
-# so 6 fewer parentheses on the word standard tier.
+# so 6 fewer parentheses on the word standard tier. Since 2026-12-12 the possessive pronouns are
+# person-number + POSS (your(s) -> 2SG.POSS, our(inc) -> 1PL.INCL.POSS; HPS bound-pronoun page
+# WCePgX2z1LgZfq84wZh9d6), so 564 fewer parentheses on each standard tier (282 words x 2): none are
+# left on the word standard tier.
 EXPECTED_V122_TIERS = {
     "M.TRANSL.original": 3790,
-    "M.TRANSL.standard": 2124,
+    "M.TRANSL.standard": 1560,
     "S.TRANSL.unspecified": 346,  # 448 before the 52 reviewed brackets left the English (2026-12-10)
     "W.TRANSL.original": 3790,
-    "W.TRANSL.standard": 564,
 }
 INFIX_FORM = re.compile(r"^-[^-]+-$")
 INTERNAL_DASH = re.compile(r"(?<=[^-])-(?=[^-])")
