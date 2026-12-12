@@ -32,10 +32,9 @@ carries `PV`. The conversion engine enforces this mechanically: these rules carr
 its original glosses (voice fused into a lexical gloss, like "eat(AV)", counts).
 
 When two double-duty morphemes are both bare on one word, only one of them supplies
-the voice: the one whose expansion is listed first in the corpus's rules file. In
-Kanakanavu that is the perfective, so *ni-pa-pa-cʉvʉrʉ* "PFV + CAUS + grow" becomes
-`PFV.PV + CAUS + grow`, matching the reference grammar's own gloss of
-*ni-pa-ara-kuracʉ* as 完成貌.受事焦點-使動-變-生氣.
+the voice: the one whose expansion is listed first in the corpus's rules file. The
+one case in the bank today is a perfective plus a causative in Kanakanavu; see
+[the causatives section](#bare-causatives-causav) below.
 
 ## The expansions
 
@@ -66,6 +65,18 @@ source gloss and is **excluded** — it stays plain `PFV`.
 A causative prefix with no other voice marking heads an actor-voice verb.
 Voice-marked causatives — *pa-…-en*, *pa-…-an*, *Si-pa-* — keep plain `CAUS`, per the
 bare-only rule above.
+
+{% hint style="danger" %}
+**A causative next to a bare perfective stays plain `CAUS`.** When a Kanakanavu word
+has both a bare perfective (*ni-*, ⟨in⟩) and a bare causative, the perfective supplies
+the voice and the causative does not: *ni-pa-pa-cʉvʉrʉ* "PFV + RED + CAUS + grow" is
+`PFV.PV + RED + CAUS + grow`, not `… + CAUS.AV + …`. This follows the reference
+grammar, which glosses *ni-pa-ara-kuracʉ* "made (her mother) angry" as
+完成貌.受事焦點-使動-變-生氣: perfective-and-patient-voice, then a plain causative.
+29 words have this shape (NTUFormosanCorpus 19, ILCAA-Kanakanavu-Texts 7,
+Song-Kanakanavu-Grammar 3). They count under `PFV.PV` above, not in the
+causative table below.
+{% endhint %}
 
 | Language | Morphemes | Source glosses | Corpora | Words |
 | --- | --- | --- | --- | --- |
