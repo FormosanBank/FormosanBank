@@ -116,3 +116,15 @@ def test_an_entry_is_its_own_root_only_when_another_entry_names_it():
     assert got["b"] == ("kan", "a")
     assert got["c"] == (None, None)          # the root of nothing: no root attributes
     assert got["d"] == ("tu-", "d")          # a record with no translation keeps its own root
+
+
+def test_each_moved_recording_names_its_entry_the_text_it_expects_and_a_removed_sentence():
+    with (df.TABLES / "recordings_moved_to_entries.tsv").open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle, delimiter="\t"))
+    with (df.TABLES / "record_edits.tsv").open(encoding="utf-8", newline="") as handle:
+        removed = {(r["language"], r["id"]) for r in csv.DictReader(handle, delimiter="\t")
+                   if r["file"] == "sentences" and r["action"] == "remove_record"}
+    assert len(rows) == 6
+    assert all(row[c].strip() for row in rows for c in ("language", "entry_id", "entry_form", "entry_translation", "file", "url", "ruling"))
+    assert all((row["language"], row["from_sentence_id"]) in removed for row in rows)
+    assert len({row["file"] for row in rows}) == len(rows)

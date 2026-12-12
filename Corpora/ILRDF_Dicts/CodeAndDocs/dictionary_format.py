@@ -134,6 +134,7 @@ class Language:
                     by_name[normalize_source_form(word.get("name"))].append(word)
         self.by_name = by_name
         self.removed_affixes: set[str] = set()
+        self.removed_sentence_audio: dict[str, list[dict]] = {}
         self.sentences_changed = False
         self.annotate()
 
@@ -515,6 +516,8 @@ class Language:
                 raise SystemExit(f"record_edits.tsv: {row['id']} ({row['form']}) has no translation {expect!r}")
             transl = next((t for t in s.findall("TRANSL") if (t.text or "") == expect), None)
             if action == "remove_record":
+                if row["file"] == "sentences":
+                    self.removed_sentence_audio[row["id"]] = [dict(a.attrib) for a in s.findall("AUDIO")]
                 parent.remove(s)
                 del pool[row["id"]]
                 self.sentences_changed |= row["file"] == "sentences"
@@ -586,6 +589,30 @@ class Language:
             if s.get("root_id") and any(i not in index for i in ids):
                 raise SystemExit(f"record_edits.tsv removed a record that {s.get('id')} names as its root: {s.get('root_id')}")
 
+    def recordings_to_entries(self) -> None:
+        """A sentence record removed because its word is already an entry gives
+        its recording to that entry (recordings_moved_to_entries.tsv). Each row
+        names the entry and the text it expects, and the recording exactly as
+        the removed record carried it."""
+        rows = [r for r in table("recordings_moved_to_entries.tsv") if r["language"] == self.language]
+        index = self.by_id()
+        for row in rows:
+            s = index.get(row["entry_id"])
+            if s is None or fold_quote(base_form(s).text or "") != fold_quote(row["entry_form"]):
+                raise SystemExit(f"recordings_moved_to_entries.tsv: {row['entry_id']} is not {row['entry_form']!r} in the build")
+            if row["entry_translation"] not in [t.text or "" for t in s.findall("TRANSL")]:
+                raise SystemExit(f"recordings_moved_to_entries.tsv: {row['entry_id']} has no translation {row['entry_translation']!r}")
+            if s.find("AUDIO") is not None:
+                raise SystemExit(f"recordings_moved_to_entries.tsv: {row['entry_id']} already has a recording")
+            wanted = {k: row[k] for k in ("url", "file", "start", "end") if row[k]}
+            if self.removed_sentence_audio.get(row["from_sentence_id"]) != [wanted]:
+                raise SystemExit(f"recordings_moved_to_entries.tsv: {row['from_sentence_id']} was not removed with the recording {wanted}")
+            audio = ET.SubElement(s, "AUDIO")
+            for key in ("url", "file", "start", "end"):
+                if row[key]:
+                    audio.set(key, row[key])
+            self.note("recording: moved from a removed sentence record to the entry", s, row["file"])
+
     # -- 7. own roots ------------------------------------------------------
     def own_roots(self) -> None:
         """An entry the source gives no root to is its own root only when another
@@ -617,6 +644,7 @@ class Language:
         self.voice()
         self.roots()
         self.record_edits()
+        self.recordings_to_entries()
         self.own_roots()
         # A form the source writes with a hyphen at an edge, or wholly in angle
         # brackets, is a bound form that kept its entry (the affixes are gone).

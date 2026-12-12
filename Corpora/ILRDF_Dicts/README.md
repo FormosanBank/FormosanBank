@@ -573,7 +573,12 @@ name each record by the text those steps leave on the original tier. In order:
    root of, move to the FORM's `notes`; a multi-word headword loses its
    final punctuation; a record of the sentence file that is a word leaves it
    or becomes an entry (rows with `sentences` in the first column act on
-   `XML/<Language>/<Language>.xml`).
+   `XML/<Language>/<Language>.xml`). When a sentence-file record that is a
+   word leaves the file because the same word is already an entry, its
+   recording goes to that entry (`dictionary_format/recordings_moved_to_entries.tsv`,
+   six rows naming the entry, its translation and the recording). Eight headword
+   entries carry a recording (Thao 5, Tsou 3); the `AUDIO` counts in the tables
+   above are those of the sentence files.
 7. **Bound forms.** An entry whose FORM begins or ends with a hyphen, or is
    wholly in angle brackets, is tagged `bound="yes"`. The file is marked
    `dictionary="yes"`.
