@@ -120,3 +120,22 @@ def test_hps_bound_pronoun_labels_counts_and_dialects():
                             bad.append((f.name, w.get("id"), text, dialect))
     assert found == HPS_EXPECTED
     assert bad == []
+
+
+def test_hps_short_nominatives_ke_tje():
+    """Round 4 (2026-12-12): "Yes: label these 7 as 1SG.NOM / 1PL.INCL.NOM" -- ke x5 in 079, tje x2 in 092S52; every
+    other ke / tje keeps person-number only."""
+    nom, other = [], []
+    for f in sorted((REPO / "Corpora" / "HundredPaiwanStories" / "XML").rglob("*.xml")):
+        for s in ET.parse(f).getroot().iter("S"):
+            for w in s.iter("W"):
+                form = (w.findtext("FORM") or "").lower()
+                orig = [t.text for t in w.findall("TRANSL") if t.get("kindOf") == "original"]
+                if form not in ("ke", "tje") or not orig or orig[0] not in ("I", "we(inc)"):
+                    continue          # e.g. 092S52's other tje, glossed "do.at", is not the pronoun
+                std = [t.text for t in w.findall("TRANSL") if t.get("kindOf") == "standard"]
+                (nom if std and std[0].endswith(".NOM") else other).append((s.get("id"), form, std[0] if std else None))
+    assert sorted(nom) == [("079S67", "ke", "1SG.NOM"), ("079S69", "ke", "1SG.NOM"), ("079S72", "ke", "1SG.NOM"),
+                           ("079S75", "ke", "1SG.NOM"), ("079S78", "ke", "1SG.NOM"),
+                           ("092S52", "tje", "1PL.INCL.NOM"), ("092S52", "tje", "1PL.INCL.NOM")]
+    assert all(std in ("1SG", "1PL.INCL") for _, _, std in other), other

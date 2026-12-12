@@ -139,10 +139,14 @@ Labelled:
 | *ku*, *su*, *nu*, *tja*, *nia* as possessors | my, your(s), your(p), our(inc), our(exc) | `1SG.POSS`, `2SG.POSS`, `2PL.POSS`, `1PL.INCL.POSS`, `1PL.EXCL.POSS` | 377 | every text: the source itself says possessive |
 | *aken*, *sun*, *itjen*/*tjen*, *amen*, *mun* | f.I, f.you(s), f.we(inc), f.we(exc), f.you(p) | `1SG.NOM`, `2SG.NOM`, `1PL.INCL.NOM`, `1PL.EXCL.NOM`, `2PL.NOM` | 737 | every text: the source's `f` is the nominative |
 | *ku*, *tja*, *nia* | I, we(inc), we(exc) | `1SG.GEN`, `1PL.INCL.GEN`, `1PL.EXCL.GEN` | 129 | Central and Northern texts only, and only right before a word with a non-actor-voice affix (the source's pf, lf, if or perf) that is not nominalized |
+| *ke*, *tje* | I, we(inc) | `1SG.NOM`, `1PL.INCL.NOM` | 7 | Northern texts 079 and 092 (Vaɫulu), right after *sa* / *sa-na* "and (then)" |
 
-The last row is the doer of a non-actor-voice verb, which the grammars of
-Central Paiwan (the 來義 reference grammar 排灣語語法概論, Ng 2024, Ferrell
-1982) and of Northern Paiwan (Chang 2006) mark genitive.
+The *ku*, *tja*, *nia* row is the doer of a non-actor-voice verb, which the
+grammars of Central Paiwan (the 來義 reference grammar 排灣語語法概論, Ng 2024,
+Ferrell 1982) and of Northern Paiwan (Chang 2006) mark genitive. The *ke*,
+*tje* row rests on Whitehorn's sketch in the appendix, which describes the
+north-west (his informant was from Vaɫulu, a Northern village here) and lists
+*ke-*, *ce-* (= *tje*) as "subject/topic in sa phrase".
 
 Left as person-number only (`1SG`, `1PL.INCL`, `2SG`, …):
 
@@ -153,8 +157,8 @@ Left as person-number only (`1SG`, `1PL.INCL`, `2SG`, …):
   word. In these positions they can be the subject rather than the doer.
 - *su* "you(s)" and *nu* "you(p)": 111 words. They were not part of the
   decision; Ng (2024) reports *su*/*nu* as nominative after a first-person doer.
-- The short forms *ke*, *tje*, *ne*, *tji*: 18 words. Only Whitehorn's sketch
-  in the appendix lists *ke* and *tje* ("subject/topic in sa phrase").
+- The other short forms: *tje* before a patient-voice word (4: 092S19, 094S2
+  ×3), *ne* (3) and *tji* (4), 11 words.
 - Nominative pronouns the source glosses without `f`: 8 words.
 
 Third person is a bare `3`: *ti-madju* `NOM-3`, *ni-madju* `GEN-3`. In Paiwan

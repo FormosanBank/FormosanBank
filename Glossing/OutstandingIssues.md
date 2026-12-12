@@ -11,11 +11,6 @@ the bottom with their ruling.
   nominative, 1,700 possessive). Two corpora keep their source's case-first order: Wild-Lehmann-Kanakanavu, 116 standard
   glosses (`POSS.3` 47, `POSS.1SG` 14, `mother-POSS.3` 10, `spouse-POSS.3` 9, `child-POSS.3` 6, `POSS.1:SG` 4, …), and
   NTUFormosanCorpus, 16 (`OBL.3PL` 8, `GEN.3SG` 8). Not ruled: whether to flip them too.
-- **HPS short nominative pronouns *ke*, *tje*** (2026-12-12, HPS bound-pronoun page WCePgX2z1LgZfq84wZh9d6, card 4). Seven
-  words (*ke* ×5 in text 079, *tje* ×2 in 092S52), all right after *sa* / *sa-na*, stay `1SG` / `1PL.INCL` without a case.
-  Only Whitehorn's sketch (HPS appendix) lists them, as "subject/topic in sa phrase"; whether his sketch counts as the
-  grammar for Northern Paiwan is the maintainer's call.
-
 - **ILRDF Thao 工具** (2026-12-11, ILRDF open questions page 7PFkJYDWr2CoepSkPeWmA2, card "Thao: is there an
   “other voice” (OV)?"). One entry of the ILRDF Thao dictionary, *flhuflhuqan* 洗…的地方／工具, carries the source labels
   處所 + 工具. 工具 converts to OV in the other ILRDF languages; for Thao it is left as the source writes it. Unclear
@@ -315,8 +310,9 @@ the bottom with their ruling.
   your(p), our(inc), our(exc)* → `1SG.POSS`, `2SG.POSS`, `2PL.POSS`, `1PL.INCL.POSS`, `1PL.EXCL.POSS` in every dialect
   (377 words); *ku* "I" → `1SG.GEN` (52) and *tja* / *nia* "we" → `1PL.INCL.GEN` / `1PL.EXCL.GEN` (77) only in
   Central and Northern texts and only before a word with a non-AV affix (pf, lf, if, perf) that is not nominalized; the
-  737 nominative pronouns now person-number first (`NOM.1SG` → `1SG.NOM`). Uses the new `+dialect=` rule condition of
-  `apply_gloss_standard.py`.
+  737 nominative pronouns now person-number first (`NOM.1SG` → `1SG.NOM`); *ke* ×5 (text 079) and *tje* ×2 (092S52)
+  → `1SG.NOM` / `1PL.INCL.NOM`, on Whitehorn's sketch (round 4: "Yes: label these 7 as 1SG.NOM / 1PL.INCL.NOM").
+  Uses the new `+dialect=` rule condition of `apply_gloss_standard.py`.
 
 - **Leftover Chinese 格 codes, round 1** (maintainer 2026-11-29, leftover 格 codes page ALVq6XwwvoVVG26vseAuug; his choice
   on each card is quoted in the row's basis). NTU: 呼格 → VOC (Kanakanavu, Saisiyat, Sakizaya), 工具格/工格 → INS (Atayal),
