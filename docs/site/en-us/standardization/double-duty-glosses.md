@@ -4,8 +4,9 @@ icon: arrows-split-up-and-left
 
 # Expanded double-duty glosses
 
-**Last updated: 2026-11-30.** This page is written by hand, **not** kept up to date
-automatically; the counts below were measured on that date and may be stale. (The
+**Last updated: 2026-12-12.** This page is written by hand, **not** kept up to date
+automatically; the counts below were measured between 2026-11-30 and that date and
+may be stale. (The
 site build does verify that every expansion rule in the conversion tables has an
 entry on this page, so a missing *family* fails the build — but nothing re-checks
 the *numbers*.) The conversion rules themselves (in
@@ -29,6 +30,12 @@ So Kanakanavu *apa-kʉnʉ* "CAUS + eat" (no voice elsewhere in the word) becomes
 carries `PV`. The conversion engine enforces this mechanically: these rules carry the
 `+novoice` condition, which passes only when the word bears no voice code in any of
 its original glosses (voice fused into a lexical gloss, like "eat(AV)", counts).
+
+When two double-duty morphemes are both bare on one word, only one of them supplies
+the voice: the one whose expansion is listed first in the corpus's rules file. In
+Kanakanavu that is the perfective, so *ni-pa-pa-cʉvʉrʉ* "PFV + CAUS + grow" becomes
+`PFV.PV + CAUS + grow`, matching the reference grammar's own gloss of
+*ni-pa-ara-kuracʉ* as 完成貌.受事焦點-使動-變-生氣.
 
 ## The expansions
 
@@ -62,7 +69,7 @@ bare-only rule above.
 
 | Language | Morphemes | Source glosses | Corpora | Words |
 | --- | --- | --- | --- | --- |
-| Kanakanavu | *pa-/po-/pu-* and the *ap-* family | CAU(S), 使役, 使動, 使 | NTUFormosanCorpus (135), ILCAA-Kanakanavu-Texts (69), Song-Kanakanavu-Grammar (25), Wild-Lehmann-Kanakanavu (9) | **238** |
+| Kanakanavu | *pa-/po-/pu-* and the *ap-* family | CAU(S), 使役, 使動, 使 | NTUFormosanCorpus (116), ILCAA-Kanakanavu-Texts (62), Song-Kanakanavu-Grammar (22), Wild-Lehmann-Kanakanavu (9) | **209** |
 | Sakizaya | *pa-*, *pi-* | CAUS, 使役, 使動 | NTUFormosanCorpus (114), Sakizaya-Affixes (11) | **125** |
 | Amis | *pa-* | CAU(S), 使役 | NTUFormosanCorpus (82), Amis-Pa-Verbs (8) | **90** |
 | Saisiyat | *pa-*, *pak-* | CAUS, 使役 | NTUFormosanCorpus | **39** |
