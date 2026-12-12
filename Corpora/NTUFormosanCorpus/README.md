@@ -370,6 +370,12 @@ All three builders apply `pipeline/gloss_shift_repairs.tsv` (rows with status
 pinned to the source record it expects, so a changed source stops the build. The
 [pipeline README](CodeAndDocs/pipeline/README.md) describes these tables and the
 word- and morpheme-tier rules.
+`pipeline/gloss_cell_decisions.tsv` also corrects typing errors in a gloss
+cell before the tiers are built, so the correction is in the original tier and
+standardization starts from it. NTU's source glosses Tsou `i-si`
+(`None-1_S_169`) `AʉX.NAF-3SG.GEN`, with the Tsou letter `ʉ` typed for `U` (its
+Chinese gloss is `助動詞.非主焦-3SG.屬格`, auxiliary); the build writes
+`AUX.NAF-3SG.GEN`, and `AUX.NAF` on its first morpheme `i`.
 
 **Phase B, repairs.** Grammar runs, in this order:
 

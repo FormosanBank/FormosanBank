@@ -95,11 +95,11 @@ PL."
 
 ## Notes and caveats
 
-- **Roots.** Every dictionary record names its root in `original_root` (and `standard_root`) and the id of the root's own record in `root_id`. A line printed under a margin heading has that heading as its root. A heading is its own root, unless the book cross-lists it under another root (`naw : djanaw`), in which case that is its root; cross-listed under several roots, it lists them all, separated by commas. A root the book prints with no definition, or only as the left side of a cross-listing, has a record with a FORM and no TRANSL.
+- **Roots.** A dictionary record that has a root names it in `original_root` (and `standard_root`) and the id of the root's own record in `root_id`. A line printed under a margin heading has that heading as its root. A heading the book cross-lists under another root (`naw : djanaw`) has that root; cross-listed under several roots, it lists them all, separated by commas. Any other heading is its own root where another record has it as its root (2,946 records), and has no root attributes where none does (1,345). A root the book prints with no definition, or only as the left side of a cross-listing, has a record with a FORM and no TRANSL.
 - **Numbered homograph headings.** `abar (1)` and `abar (2)` are both `original_root="abar"`; `root_id` says which one a line is printed under.
 - **Affixes have no record.** The book's affix headings (`ka-`, `-an`, `/m/`) and the affixes cited in the grammar sketch are left out. A short bound form glossed in plain words (`ru-` "to do habitually", `ke-` "to eat, consume, drink") is left out where it was judged an affix and kept where it was judged a bound root; the list is `CodeAndDocs/source/affix_rulings.tsv`. A bound form that is kept (`ki-` "get, obtain (thing)", `-maza` "here") carries `bound="yes"` on its record. A word printed under an affix heading has no root, unless the line itself prints one in parentheses.
 - **How far a source mark inside a definition reaches.** The book does not say. This corpus reads a mark as covering every sense after it, up to the next mark. 29 definitions have an unmarked sense after a marked one: in `to grab someone, grapple with; W to grapple to the ground; rape`, both "to grapple to the ground" and "rape" are in the W record. The unmarked sense may in fact be Ferrell's own Kulalao.
-- **Cross-listings with the longer word at the margin** (`mapu : apu (to chew betelnut)`, 60 lines): the record made from the line is its own root, and the margin word gets no record.
+- **Cross-listings with the longer word at the margin** (`mapu : apu (to chew betelnut)`, 60 lines): the margin word is not the record's root and gets no record. No other record has one of these as its root, so they have no root attributes.
 - **One headword is written without its printed punctuation:** the book prints `tju !` ("I don't believe you!; You're lying!"); the entry is `tju` (`headword_rulings.tsv`).
 - **One headword has its infix notation corrected:** the book prints `ts/maɫeqiɫ-an` ("to be stubborn, hard-headed", p. 306) with one slash, where an infix is written between two; the entry is `ts<m>aɫeqiɫ-an`, with the printed form in its note (`headword_rulings.tsv`).
 - **The W forms are in Whitehorn's cross-dialect spelling.** Whitehorn wrote one spelling for all dialects: by his own account he took "the commonest combination - i.e. velar (k) and uvular (q) - ... as standard", and "where the north-west dialects have the fricative in final position, other dialects have the continuant". So a W form, and the PHON generated from it, shows that standard spelling (q, final w) and not how his north-western speakers pronounced the word (glottal stop, final v). The conversion to the standard orthography changes Ferrell's letters only and does not undo this.
@@ -223,12 +223,19 @@ stops if a row no longer matches.
    either edge, or is an infix alone, gets `bound="yes"`.
 
    *Roots* (`original_root`, `root_id`).
-   - A sub-entry's root is its heading. A heading is its own root.
+   - A sub-entry's root is its heading. A heading that is the root of another
+     record is its own root (2,946); a heading that is the root of no other
+     record has no root attributes (1,345).
    - The record made from a cross-listing `x : y` has root `x`; so does `y`'s
      own entry, where it has one. Cross-listed under several roots, an entry
      lists them all (71 records). Where the margin word is the longer one
-     (`mapu : apu`, 60 lines), the record is its own root.
-   - A line with the same spelling as its heading is its own root (6).
+     (`mapu : apu`, 60 lines), the margin word is not the record's root.
+   - A line with the same spelling as its heading does not have the heading
+     as its root (6).
+   - These 66 records are the root of no other record, so they have no root
+     attributes.
+   - A phrase is never a root: the lines under the multi-word heading
+     `ɫaku a` have no root (3 records).
    - A line under an affix heading has no root (125), unless the line prints
      one in parentheses (10).
    - A word printed under an affix heading and again under its root is one

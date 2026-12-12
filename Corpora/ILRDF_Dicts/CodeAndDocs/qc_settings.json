@@ -1,0 +1,8 @@
+{
+  "V167_root_match_ignores_capitals": {
+    "reason": "ILRDF writes some headwords with a capital (in Truku, 33 ordinary words such as Brah, Hlama, Idas) while the entries built on them name the root in lower case, so a root is matched to its entry without regard to capitals."
+  },
+  "V167_root_match_ignores_glottal_marks": {
+    "reason": "ILRDF writes some roots with and some without a glottal stop (' or ^); where the maintainer judged the root and an entry to be the same word, the root is matched to that entry without regard to those letters."
+  }
+}

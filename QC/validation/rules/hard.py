@@ -1344,18 +1344,22 @@ def _base_original_form(elem: etree._Element) -> str:
 
 @lru_cache(maxsize=8)
 def _corpus_entry_forms(xml_root: str) -> dict[str, frozenset[str]]:
-    """S id -> its original FORMs (base and variants), over every XML file of one corpus.
+    """S id -> its original FORMs (base and variants), over every dictionary file of one corpus.
 
     V167 needs the other files of the corpus: a dictionary published as one file
     per dialect files a word of one dialect under a root that is in another
-    file. The corpus is the nearest ancestor folder named ``XML`` (POL-059), or
-    the file's own folder when there is none.
+    file. Only dictionary="yes" files count: a record in a file of example
+    sentences or phrases is not an entry and is never a root. The corpus is the
+    nearest ancestor folder named ``XML`` (POL-059), or the file's own folder
+    when there is none.
     """
     forms: dict[str, frozenset[str]] = {}
     for xml_path in sorted(Path(xml_root).rglob("*.xml")):
         try:
             other = etree.parse(str(xml_path))
         except (etree.XMLSyntaxError, OSError):
+            continue
+        if other.getroot().get("dictionary") != "yes":
             continue
         for s in other.getroot().iter("S"):
             sid = s.get("id")
@@ -1467,6 +1471,8 @@ def _corpus_ids_by_form(xml_root: str) -> dict[tuple[str, str], tuple[str, ...]]
             other = etree.parse(str(xml_path)).getroot()
         except (etree.XMLSyntaxError, OSError):
             continue
+        if other.get("dictionary") != "yes":
+            continue
         language = _file_language(other)
         for s in other.iter("S"):
             sid = s.get("id")
@@ -1487,7 +1493,7 @@ def v167_root_exists(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept; a corpus whose CodeAndDocs/qc_settings.json sets V167_root_match_ignores_capitals or V167_root_match_ignores_glottal_marks also passes a root that differs from its entry only in capitals or only in the glottal marks ' and ^, unless another entry of the same language has the root's exact spelling (POL-065)."""
+    """In a dictionary="yes" file, every root has an entry: each id in S/@root_id is the id of an S in a dictionary="yes" file of the same corpus whose original FORM is the matching root in S/@original_root, compared without segmentation markup (- < >) and with capitals kept; a corpus whose CodeAndDocs/qc_settings.json sets V167_root_match_ignores_capitals or V167_root_match_ignores_glottal_marks also passes a root that differs from its entry only in capitals or only in the glottal marks ' and ^, unless another entry (in a dictionary file) of the same language has the root's exact spelling; a root never has a space (several roots are separated by commas) (POL-065)."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
@@ -1522,7 +1528,9 @@ def v167_root_exists(
             continue
         roots = _split_roots(unicodedata.normalize("NFC", s.get("original_root")))
         ids = _split_roots(s.get("root_id"))
-        problems: list[str] = []
+        problems: list[str] = [
+            f"the root {root_form!r} has a space: a multi-word phrase is never a root"
+            for root_form in roots if any(char.isspace() for char in root_form)]
         if not ids:
             problems.append("original_root without root_id: every root has an S of its own")
         elif len(ids) != len(roots):
@@ -1532,7 +1540,7 @@ def v167_root_exists(
                 forms = _corpus_entry_forms(xml_root)
             for root_form, root_id in zip(roots, ids):
                 if root_id not in forms:
-                    problems.append(f"root_id {root_id!r} is not the id of any S in this corpus")
+                    problems.append(f"root_id {root_id!r} is not the id of an entry in a dictionary file of this corpus")
                 elif root_form not in forms[root_id] and _without_segmentation_marks(root_form) not in {
                         _without_segmentation_marks(form) for form in forms[root_id]}:
                     if settings_on and loose(root_form) in {loose(form) for form in forms[root_id]}:
@@ -1563,7 +1571,7 @@ def v171_homograph_as_root(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, or has another word as its root (POL-065)."""
+    """In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, has another word as its root, or has no root (POL-065)."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
@@ -1587,7 +1595,7 @@ def v171_homograph_as_root(
                     rule_id="V171",
                     severity=Severity.HARD,
                     message=(f"root_id {root_id!r} is another entry with the same form {own_form!r}; "
-                             f"homographs are their own root or have another word as root (POL-065)"),
+                             f"homographs are their own root, have another word as root, or have no root (POL-065)"),
                     path=path,
                     location=f"S[@id={own_id!r}]",
                 ))
