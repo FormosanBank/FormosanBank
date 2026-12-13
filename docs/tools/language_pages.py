@@ -70,6 +70,19 @@ ALL_DATA_NOTES = (
     ("2026-10-18T00:00:00+00:00",
      "Wikipedias: 490 duplicate copies\nof articles removed (−1.3M words\nthat had been counted twice)"),
 )
+# The same change on each language page it affected (English site only).
+# Words are those in the removed copies (corpus_counts rules); Seediq's page
+# fell by less because the same change restored cut-off Seediq text.
+LANGUAGE_NOTES = {
+    language: (("2026-10-18T00:00:00+00:00", text),)
+    for language, text in {
+        "Amis": "Wikipedias: 108 duplicate copies\nof articles removed (−1.13M words\nthat had been counted twice)",
+        "Atayal": "Wikipedias: 81 duplicate copies\nof articles removed (−26k words\nthat had been counted twice)",
+        "Paiwan": "Wikipedias: 17 duplicate copies\nof articles removed (−7k words\nthat had been counted twice)",
+        "Sakizaya": "Wikipedias: 194 duplicate copies\nof articles removed (−82k words\nthat had been counted twice)",
+        "Seediq": "Wikipedias: 90 duplicate copies\nof articles removed (−65k words\nthat had been counted twice);\n9k words of cut-off text restored",
+    }.items()
+}
 LANGUAGES_DIR = "languages"
 GLOSS_DICTIONARIES = Path(__file__).resolve().parents[2] / "Glossing" / "GlossDictionaries"
 
@@ -299,6 +312,42 @@ def _place_legend_clear(fig, ax, **options):
     return ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.28), ncol=3, **options)
 
 
+NOTE_HEIGHTS = (0.56, 0.46, 0.66, 0.36, 0.76, 0.26, 0.86)  # tried in order, axes fraction
+NOTE_CLEARANCE_PX = 10  # more than the legend's: lines are measured at their centre, not their width
+
+
+def _draw_notes(fig, ax, notes, *, bottom: float) -> None:
+    """Each note: a dashed vertical line from ``bottom`` (axes fraction) to the
+    top, and its text to the left, at the first of NOTE_HEIGHTS where the text
+    covers no line and no end value.
+
+    The line is drawn in data units, as an unlabelled line, so that
+    _place_legend_clear (which reads ax.get_lines()) keeps the legend off it.
+    """
+    if not notes:
+        return
+    fig.tight_layout()
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    segments = _step_segments(ax)  # the data lines only, before any note line
+    taken = [t.get_window_extent(renderer) for t in ax.texts]
+    ylim = ax.get_ylim()
+    to_data = ax.transData.inverted()
+    for date, text in notes:
+        when = dt.datetime.fromisoformat(date)
+        label = ax.text(when, NOTE_HEIGHTS[0], text + " ", transform=ax.get_xaxis_transform(),
+                        ha="right", va="center", fontsize=7.5, color="#555555")
+        for height in NOTE_HEIGHTS:
+            label.set_y(height)
+            box = label.get_window_extent(renderer).padded(NOTE_CLEARANCE_PX)
+            if not any(_covers(box, p) for p in segments) and not any(box.overlaps(t) for t in taken):
+                break
+        taken.append(label.get_window_extent(renderer))
+        low = to_data.transform(ax.transAxes.transform((0, bottom)))[1]
+        ax.plot([when, when], [low, ylim[1]], color="#777777", linestyle="--", linewidth=0.8)
+    ax.set_ylim(ylim)
+
+
 def render_growth_svg(
     series: list[Point],
     title: str,
@@ -343,12 +392,7 @@ def render_growth_svg(
         _log_axis(ax.yaxis)
         _decade_floor(ax, values)
         _end_labels(ax, ends)
-        for date, text in notes:
-            when = dt.datetime.fromisoformat(date)
-            # ymin: stop above the lower-right legend
-            ax.axvline(when, ymin=0.36, color="#777777", linestyle="--", linewidth=0.8)
-            ax.text(when, 0.56, text + " ", transform=ax.get_xaxis_transform(),
-                    ha="right", va="center", fontsize=7.5, color="#555555")
+        _draw_notes(fig, ax, notes, bottom=0 if legend == "clear" else 0.36)
         ax.grid(True, axis="y", which="major", color="#e5e5e5")
         ax.set_title(title, fontsize=12.5)
         ax.set_ylabel(labels.get("ylabel", "Words (log scale)"))
@@ -616,7 +660,10 @@ def write_language_pages(
     for name in names:
         figure = f"{language_slug(name)}-growth.svg"
         (out / "figures" / figure).write_text(
-            render_growth_svg(growth_series(history, language=name), f"{name}: words over time", legend="clear"),
+            render_growth_svg(
+                growth_series(history, language=name), f"{name}: words over time", legend="clear",
+                notes=LANGUAGE_NOTES.get(name, ()),
+            ),
             encoding="utf-8",
         )
         dictionaries = dictionary_figures_markdown(
