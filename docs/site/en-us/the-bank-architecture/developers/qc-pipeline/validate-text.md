@@ -16,7 +16,7 @@ It is **stage 2** of the QC pipeline and consolidates two retired single-purpose
 
 The runner uses the same shape as `validate_xml.py`: walk a target (path/corpus/language), parse each `.xml` once with `lxml`, and apply the rules in [QC/validation/rules/text.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/rules/text.py). All `text.py` rules are per-file (there are no cross-file text rules). A parse failure is itself a HARD `V000` finding.
 
-Tiers read: `FORM` (distinguishing `kindOf="original"` vs `kindOf="standard"`) and `TRANSL`. Many rules are scoped deliberately — for example several only inspect the `S`-level **standard** FORM (the project's canonical surface text), while the non-ASCII check skips the `original` tier entirely because that tier is source-faithful by policy and legitimately carries annotation characters. Results flow through the shared `Finding`/`Severity` framework ([_finding.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_finding.py)) and reporter ([_report.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_report.py)): **HARD** drives exit 1, **SOFT** is informational only. SOFT rows pin each occurrence to its `S`/`W`/`M` id and source line in the CSV. See the [QC Pipeline overview](README.md) for the severity framework.
+Tiers read: `FORM` (distinguishing `kindOf="original"` vs `kindOf="standard"`) and `TRANSL`. Many rules are scoped deliberately — for example several only inspect the `S`-level **standard** FORM (the project's canonical surface text), while the non-ASCII check skips the `original` tier entirely because that tier is source-faithful by policy and legitimately carries annotation characters. Results flow through the shared `Finding`/`Severity` framework ([_finding.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_finding.py)) and reporter ([_report.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_report.py)): **HARD** drives exit 1, **SOFT** is informational only. SOFT rows pin each occurrence to its `S`/`W`/`M` id and source line in the CSV. See the [Utility functions overview](README.md) for the severity framework.
 
 ### HARD rules (drive exit code)
 
@@ -103,7 +103,7 @@ Run `validate_text.py` **after** [validate_xml.py](validate-xml.md) passes — i
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [validate_xml.py](validate-xml.md)
 - [validate_glosses.py](validate-glosses.md)
 - [standardize.py](standardize.md)

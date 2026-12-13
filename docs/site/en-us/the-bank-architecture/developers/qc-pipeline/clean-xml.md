@@ -80,5 +80,5 @@ Prerequisites: XSD-valid XML (run [validate_xml.py](validate-xml.md) first). The
 - [standardize.py](standardize.md)
 - [orthography_detector.py](orthography-detector.md)
 - [Manual edits](manual-edits.md) — replayed just before this step
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [Running an Audit](../running-an-audit.md)

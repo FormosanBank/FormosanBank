@@ -75,5 +75,5 @@ Run during corpus QC/cleaning, after the bulk text cleaning, when a corpus's sen
 - [clean_xml.py](clean-xml.md)
 - [validate_text.py](validate-text.md)
 - [validate_glosses.py](validate-glosses.md) — W/M-level glosses, which this script deliberately leaves alone
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [Running an Audit](../running-an-audit.md)

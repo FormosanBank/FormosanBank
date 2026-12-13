@@ -62,4 +62,4 @@ For a corpus of clips cut from a source recording: after any rebuild that change
 - [validate_hf_audio.py](validate-hf-audio.md) — the check this repairs
 - [Hugging Face audio parity](../repository-contracts/hugging-face-audio-parity.md) — why parity is enforced both ways
 - [Audio duration stats](audio-duration-stats.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)

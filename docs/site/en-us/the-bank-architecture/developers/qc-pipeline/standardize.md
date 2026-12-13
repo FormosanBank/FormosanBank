@@ -153,7 +153,7 @@ Early in the pipeline, immediately after [validate_xml.py](validate-xml.md) and 
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [add_phonology.py](add-phonology.md)
 - [orthography_extract.py](orthography-extract.md)
 - [validate_text.py](validate-text.md)

@@ -61,4 +61,4 @@ Optional, run when you suspect overlap between corpora — e.g. before publishin
 - [validate_duplicate_sentences.py](validate-duplicate-sentences.md) — the within-corpus equivalent
 - [remove_duplicate_sentences.py](remove-duplicate-sentences.md)
 - [sample_sentences.py](sample-sentences.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)

@@ -18,7 +18,7 @@ The runner walks the selected target (file, directory, corpus, or language), par
 
 Tiers read: `S` and its `FORM[@kindOf="original"]` (preferred for word counting), `W` and its preferred FORM (original > any FORM), `M` and its FORM/TRANSL children. Two rules (`V068`, `V060`'s sibling `V141` which lives in `validate_text.py`) use the letter-skeleton "reconstruction" helper in [rules/_reconstruct.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/rules/_reconstruct.py): it compares casefolded Unicode-letter multisets so infixes/circumfixes reconstruct perfectly and only genuine misalignment (children belonging to a different parent) drops the similarity below the `0.6` default threshold.
 
-The module holds a **mix of HARD and SOFT severities** (unlike `rules/hard.py`/`rules/soft.py`, which are split by severity). Results flow through the shared `Finding`/`Severity` framework ([_finding.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_finding.py)) and reporter ([_report.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_report.py)): **HARD** drives exit 1, **SOFT** is informational. See the [QC Pipeline overview](README.md) for the severity framework.
+The module holds a **mix of HARD and SOFT severities** (unlike `rules/hard.py`/`rules/soft.py`, which are split by severity). Results flow through the shared `Finding`/`Severity` framework ([_finding.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_finding.py)) and reporter ([_report.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_report.py)): **HARD** drives exit 1, **SOFT** is informational. See the [Utility functions overview](README.md) for the severity framework.
 
 ### Rules
 
@@ -87,7 +87,7 @@ Run `validate_glosses.py` **last** in the validator sequence, and **only for cor
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [validate_xml.py](validate-xml.md)
 - [validate_text.py](validate-text.md)
 - [validate_dialect.py](validate-dialect.md)

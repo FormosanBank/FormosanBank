@@ -90,4 +90,4 @@ Run it after the XML validates and after the corpus's audio has been downloaded 
 - [audio_quality_triage](audio-quality-triage.md) — deeper, human-in-the-loop audio review.
 - [audio_duration_stats](audio-duration-stats.md) — duration statistics for reporting.
 - [Porting a Corpus In](../porting-a-corpus.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)

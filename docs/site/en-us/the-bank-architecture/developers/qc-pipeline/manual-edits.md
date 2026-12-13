@@ -91,5 +91,5 @@ python QC/cleaning/apply_manual_edits.py --corpora_path Corpora/<Name>/XML
 - [clean_xml.py](clean-xml.md) — the next cleaning step
 - [validate_text.py](validate-text.md) · [validate_glosses.py](validate-glosses.md) — the findings that usually motivate a hand edit
 - [standardize.py](standardize.md) · [add_phonology.py](add-phonology.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [Porting a Corpus In](../porting-a-corpus.md)

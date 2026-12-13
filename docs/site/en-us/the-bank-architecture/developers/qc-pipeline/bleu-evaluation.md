@@ -61,4 +61,4 @@ Prints the number of text blocks found, then per-language BLEU lines (FormosanBa
 ## Related
 
 - [Formosan MT Toolkit](../formosan-mt-toolkit.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)

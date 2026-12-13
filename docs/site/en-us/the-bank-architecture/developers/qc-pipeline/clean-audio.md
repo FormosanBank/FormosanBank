@@ -72,5 +72,5 @@ Run after [validate_audio.py](validate-audio.md) has produced a `broken_audio.cs
 - [validate_audio.py](validate-audio.md) — produces the `broken_audio.csv` this script consumes
 - [audio-quality-triage.py](audio-quality-triage.md)
 - [audio_duration_stats](audio-duration-stats.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [Running an Audit](../running-an-audit.md)

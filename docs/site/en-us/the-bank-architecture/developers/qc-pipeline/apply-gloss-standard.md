@@ -46,7 +46,7 @@ python QC/glossing/apply_gloss_standard.py --path <XML dir> \
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [Gloss standardization](../../../standardization/glossing.md)
 - [validate_glosses.py](validate-glosses.md)
 - [standardize.py](standardize.md)

@@ -66,7 +66,7 @@ Run it whenever you want a human sanity check on dialect labeling — typically 
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [validate_xml.py](validate-xml.md)
 - [validate_text.py](validate-text.md)
 - [dialect_detector](dialect-detector.md)

@@ -69,7 +69,7 @@ CI runs it on every push to `main` touching `Corpora/` or the counting scripts. 
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [get_corpus_stats.py](get-corpus-stats.md) — produces the per-corpus CSVs this aggregates
 - [Token counting & counting rules](token-counting.md) — `corpus_counts.py` source of truth
 - [Audio duration stats](audio-duration-stats.md)

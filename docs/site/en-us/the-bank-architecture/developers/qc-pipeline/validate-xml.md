@@ -16,7 +16,7 @@ It is **stage 1** of the QC pipeline. Nothing downstream (text checks, orthograp
 
 The runner walks a target (a path, a corpus, or a language), parses each `.xml` once with `lxml`, and applies the rules registered in [QC/validation/rules/hard.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/rules/hard.py) and [rules/soft.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/rules/soft.py). (`rules/warn.py` is registered but currently empty.) It runs in two passes: pass 1 applies per-file rules; pass 2 builds a `CorpusIndex` (collecting every `TEXT/@id` and `xml:lang` in the target plus every `TEXT/@id` in published `Corpora/`) and then applies the cross-file rules. A file that fails to parse is itself a HARD finding (`V000`, "XML parse error").
 
-Every rule returns `Finding` objects (see [QC/validation/_finding.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_finding.py)) carrying a severity. The shared reporter ([QC/validation/_report.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_report.py)) turns them into a per-rule terminal summary and one findings CSV. **HARD** findings drive the exit code (exit 1); **SOFT** findings are informational only and never change the exit code; **WARN** is reserved but unused here. See the [QC Pipeline overview](README.md) for the Finding/Severity framework.
+Every rule returns `Finding` objects (see [QC/validation/_finding.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_finding.py)) carrying a severity. The shared reporter ([QC/validation/_report.py](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/_report.py)) turns them into a per-rule terminal summary and one findings CSV. **HARD** findings drive the exit code (exit 1); **SOFT** findings are informational only and never change the exit code; **WARN** is reserved but unused here. See the [Utility functions overview](README.md) for the Finding/Severity framework.
 
 Tiers and attributes read: the document root `TEXT` (and its `xml:lang`, `dialect`, `id`, `audio` attributes); `FORM` elements and their `kindOf` (`original` vs `standard`); `PHON` and its `kindOf`; `TRANSL` and its `xml:lang`/`kindOf`/`ver`; `W` and `M` segmentation elements; and `AUDIO` with its `start`/`end`/`file`.
 
@@ -106,7 +106,7 @@ Next steps after a clean run: [validate_text.py](validate-text.md) for text-cont
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [validate_text.py](validate-text.md)
 - [validate_dialect.py](validate-dialect.md)
 - [validate_glosses.py](validate-glosses.md)
