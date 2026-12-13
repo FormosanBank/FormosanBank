@@ -1,24 +1,31 @@
+"""Model objects for the three tasks, their training, persistence and prediction.
+
+The classifier itself is ``ngram.NgramClassifier``. This module wraps it with
+what the rest of the bank needs: a per-task model file, the ``unknown``
+threshold calibrated on held-out folds, the language-code resolution, and
+``ensure_model``, which trains a model on the spot when none is on disk
+(maintainer, 2026-12-13: "have the utility automatically retrain if there is no
+local model").
+"""
 from __future__ import annotations
 
 import json
 import warnings
-from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
-import numpy as np
-
 from QC.validation._dialect_inventory import ISO_TO_LANGUAGE
-from QC.utilities.dialect_detector import features as F
 from QC.utilities.dialect_detector import candidates as C
-from QC.utilities.dialect_detector.combiner import fit_combiner, predict_proba
-from QC.utilities.dialect_detector.data import extract_standard_text, iter_labeled_documents
-from QC.utilities.dialect_detector.graphemes import (
-    alphabet_of, load_letter_inventories, tokenize_graphemes,
-)
+from QC.utilities.dialect_detector.data import all_docs, extract_standard_text, iter_labeled_documents
+from QC.utilities.dialect_detector.ngram import NgramClassifier
+from QC.utilities.dialect_detector.tokenize import all_letter_marks, letter_marks
 
-COMPONENTS = ["orthography", "char", "bigram", "word"]
+COMPONENTS = ["char", "word"]
 DEFAULT_UNKNOWN_THRESHOLD = 0.50
+DEFAULT_DELTA = 0.01          # maintainer 2026-12-13 ("OK, let's do that, then.")
+DEFAULT_CHAR_N = 2
+DEFAULT_WORD_N = 2
+TASKS = ("dialect", "language", "fine")
 
 IN_SCOPE_LANGS = ["ami", "tay", "bnn", "pwn", "pyu", "dru", "trv"]
 
@@ -29,220 +36,185 @@ def language_name_for(lang_code: str) -> str | None:
     return ISO_TO_LANGUAGE.get(lang_code)
 
 
+def model_path(models_dir: Path, task: str, language_name: str | None = None) -> Path:
+    """Where a model lives: ``<Language>.json.gz`` for the dialect task,
+    ``language.json.gz`` / ``fine.json.gz`` for the language tasks."""
+    if task == "dialect":
+        if not language_name:
+            raise ValueError("the dialect task needs a language name")
+        return Path(models_dir) / f"{language_name}.json.gz"
+    if task in TASKS:
+        return Path(models_dir) / f"{task}.json.gz"
+    raise ValueError(f"unknown task {task!r}")
+
+
 @dataclass
 class DialectModel:
-    lang_code: str
-    language_name: str
-    dialects: list[str]                       # fixed order = combiner row order
-    inventories: dict[str, frozenset[str]]
-    alphabet: frozenset[str]
-    support_count: dict[str, int]
-    uni: dict[str, Counter]                    # per-dialect profiles
-    bi: dict[str, Counter]
-    words: dict[str, Counter]
-    uni_total: dict[str, int]
-    bi_total: dict[str, int]
-    word_total: dict[str, int]
-    uni_vocab: int
-    bi_vocab: int
-    word_vocab: int
-    weights: list[float]
-    bias: list[float]
+    """One trained model: the classes it ranks and the classifier behind them."""
+    task: str                          # "dialect" | "language" | "fine"
+    classes: list[str]
+    classifier: NgramClassifier
+    lang_code: str | None = None       # dialect task only
+    language_name: str | None = None   # dialect task only
     threshold: float = DEFAULT_UNKNOWN_THRESHOLD
     components: list[str] = field(default_factory=lambda: list(COMPONENTS))
 
-    def _score_matrix(self, text: str) -> np.ndarray:
-        graphemes = tokenize_graphemes(text, self.alphabet)
-        uni, bi, words = F.extract_counts(graphemes, text)
-        rows = []
-        n = len(self.dialects)
-        for d in self.dialects:
-            o, _, _ = F.orthography_score(uni, self.inventories.get(d, frozenset()),
-                                          self.support_count, n)
-            c = F.log_prob_score(uni, self.uni[d], self.uni_total[d], self.uni_vocab)
-            b = F.log_prob_score(bi, self.bi[d], self.bi_total[d], self.bi_vocab)
-            w = F.log_prob_score(words, self.words[d], self.word_total[d], self.word_vocab)
-            rows.append([o, c, b, w])
-        return np.asarray(rows, dtype=float)
+    @property
+    def dialects(self) -> list[str]:   # name kept for callers of the previous detector
+        return self.classes
 
     def score_text(self, text: str) -> list[tuple[str, float, dict[str, float]]]:
-        """Return [(dialect, probability, {component: score}), ...] best-first."""
-        X = self._score_matrix(text)
-        p = predict_proba(np.asarray(self.weights), np.asarray(self.bias), X)
-        out = [
-            (d, float(p[i]), dict(zip(self.components, X[i].tolist())))
-            for i, d in enumerate(self.dialects)
-        ]
-        out.sort(key=lambda r: (-r[1], r[0]))
-        return out
+        """Return [(class, probability, {component: score}), ...] best-first."""
+        return self.classifier.rank_text(text)
 
 
-def _prune(counter: Counter, top_n: int) -> Counter:
-    return Counter(dict(counter.most_common(top_n)))
+def _fit(task, classes_docs, delta, marks, char_n, word_n, lang_code=None, name=None) -> DialectModel | None:
+    labels = [l for l, _ in classes_docs]
+    if len(set(labels)) < 2:
+        return None
+    clf = NgramClassifier.fit([t for _, t in classes_docs], labels, char_n, word_n, delta, marks=marks)
+    return DialectModel(task=task, classes=clf.classes, classifier=clf,
+                        lang_code=lang_code, language_name=name)
 
 
-def build_model(
-    lang_code: str,
-    corpora_path: Path,
-    orthographies_path: Path,
-    top_n: int = 2000,
-) -> DialectModel | None:
+def fit_model_from_docs(lang_code: str, name: str, docs: list, orthographies_path: Path | None = None,
+                        delta: float = DEFAULT_DELTA, char_n: int = DEFAULT_CHAR_N,
+                        word_n: int = DEFAULT_WORD_N) -> DialectModel | None:
+    """Fit a dialect model from an explicit list of LabeledDoc (the cross-validation
+    path). Word tokenisation uses the marks that are letters in this language's
+    Ortho113 table; None if fewer than two dialects have data."""
+    marks = letter_marks(Path(orthographies_path) / f"{name}.tsv") if orthographies_path else None
+    return _fit("dialect", [(d.dialect, d.text) for d in docs], delta, marks, char_n, word_n, lang_code, name)
+
+
+def build_model(lang_code: str, corpora_path: Path, orthographies_path: Path,
+                delta: float = DEFAULT_DELTA, char_n: int = DEFAULT_CHAR_N,
+                word_n: int = DEFAULT_WORD_N) -> DialectModel | None:
+    """Dialect model for one language from every labelled training document."""
     name = language_name_for(lang_code)
-    if name is None:
-        return None
-    inventories = load_letter_inventories(name, orthographies_path)
-    if not inventories:
-        return None
-    cands = C.candidate_dialects(lang_code)
-    if len(cands) < 2:
+    if name is None or len(C.candidate_dialects(lang_code)) < 2:
         return None
     kept, dropped = iter_labeled_documents(corpora_path, lang_code)
     if dropped:
         warnings.warn(
             f"{lang_code}: {len(dropped)} document(s) skipped with dialect labels "
             f"that map to no candidate: {sorted({d.dialect for d in dropped})}",
-            RuntimeWarning,
-            stacklevel=2,
+            RuntimeWarning, stacklevel=2,
         )
-    return fit_model_from_docs(lang_code, name, inventories, kept, top_n=top_n)
+    return fit_model_from_docs(lang_code, name, kept, orthographies_path, delta, char_n, word_n)
 
 
-def fit_model_from_docs(
-    lang_code: str,
-    name: str,
-    inventories: dict[str, frozenset[str]],
-    docs: list,
-    top_n: int = 2000,
-) -> DialectModel | None:
-    """Fit a DialectModel from an explicit list of LabeledDoc.
+def language_task_docs(docs, task: str) -> list[tuple[str, str, object]]:
+    """(label, text, doc) for the language tasks. ``language`` uses every
+    document; ``fine`` only those with a dialect label that is not excluded from
+    dialect training."""
+    if task == "language":
+        return [(d.language, d.text, d) for d in docs]
+    if task == "fine":
+        return [(d.fine_label, d.text, d) for d in docs if d.fine_label is not None]
+    raise ValueError(task)
 
-    Shared by build_model (full corpus) and cross_validate (per-fold training
-    subset). `present` is the set of dialects actually attested in `docs`;
-    returns None if fewer than two dialects have data.
-    """
-    present = sorted({doc.dialect for doc in docs})
-    if len(present) < 2:
-        return None
 
-    alphabet = alphabet_of(inventories)
-    support_count: dict[str, int] = defaultdict(int)
-    for d in present:
-        for g in inventories.get(d, frozenset()):
-            support_count[g] += 1
-
-    uni = {d: Counter() for d in present}
-    bi = {d: Counter() for d in present}
-    words = {d: Counter() for d in present}
-    for doc in docs:
-        if doc.dialect not in uni:
-            continue
-        g = tokenize_graphemes(doc.text, alphabet)
-        u, b, w = F.extract_counts(g, doc.text)
-        uni[doc.dialect] += u
-        bi[doc.dialect] += b
-        words[doc.dialect] += w
-
-    # Vocab sizes are the smoothing denominators, so they must reflect the FULL
-    # observed vocabulary, not the per-dialect top_n-pruned profiles (pruning
-    # would understate the vocab and inflate unseen-token probabilities). The
-    # per-dialect *totals* below ARE post-prune; the denominator is therefore
-    # slightly underestimated, but the bias is symmetric across dialects and
-    # does not affect relative rankings.
-    uni_vocab = len({k for c in uni.values() for k in c}) or 1
-    bi_vocab = len({k for c in bi.values() for k in c}) or 1
-    word_vocab = len({k for c in words.values() for k in c}) or 1
-
-    uni = {d: _prune(c, top_n) for d, c in uni.items()}
-    bi = {d: _prune(c, top_n) for d, c in bi.items()}
-    words = {d: _prune(c, top_n) for d, c in words.items()}
-    uni_total = {d: sum(c.values()) for d, c in uni.items()}
-    bi_total = {d: sum(c.values()) for d, c in bi.items()}
-    word_total = {d: sum(c.values()) for d, c in words.items()}
-
-    model = DialectModel(
-        lang_code=lang_code, language_name=name, dialects=present,
-        inventories={d: inventories.get(d, frozenset()) for d in present},
-        alphabet=alphabet, support_count=dict(support_count),
-        uni=uni, bi=bi, words=words,
-        uni_total=uni_total, bi_total=bi_total, word_total=word_total,
-        uni_vocab=uni_vocab, bi_vocab=bi_vocab, word_vocab=word_vocab,
-        weights=[0.0] * len(COMPONENTS), bias=[0.0] * len(present),
-    )
-
-    Xs, ys = [], []
-    index = {d: i for i, d in enumerate(present)}
-    for doc in docs:
-        if doc.dialect not in index:
-            continue
-        Xs.append(model._score_matrix(doc.text))
-        ys.append(index[doc.dialect])
-    w, bias = fit_combiner(Xs, ys, n_dialects=len(present), l2=1.0)
-    model.weights = w.tolist()
-    model.bias = bias.tolist()
-    return model
+def build_language_model(task: str, corpora_path: Path, orthographies_path: Path,
+                         delta: float = DEFAULT_DELTA, char_n: int = DEFAULT_CHAR_N,
+                         word_n: int = DEFAULT_WORD_N, docs=None) -> DialectModel | None:
+    """``language`` (17 classes, dialects collapsed) or ``fine`` (language/dialect
+    pairs). The language is unknown at prediction time, so word tokenisation
+    uses the union of every orthography's marks."""
+    if docs is None:
+        docs = all_docs(corpora_path)
+    rows = language_task_docs(docs, task)
+    marks = all_letter_marks(orthographies_path)
+    return _fit(task, [(l, t) for l, t, _ in rows], delta, marks, char_n, word_n)
 
 
 def save_model(model: DialectModel, path: Path) -> None:
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
-    payload = {
-        "lang_code": model.lang_code,
-        "language_name": model.language_name,
-        "dialects": model.dialects,
-        "inventories": {d: sorted(s) for d, s in model.inventories.items()},
-        "alphabet": sorted(model.alphabet),
-        "support_count": model.support_count,
-        "uni": {d: dict(c) for d, c in model.uni.items()},
-        "bi": {d: dict(c) for d, c in model.bi.items()},
-        "words": {d: dict(c) for d, c in model.words.items()},
-        "uni_total": model.uni_total, "bi_total": model.bi_total,
-        "word_total": model.word_total,
-        "uni_vocab": model.uni_vocab, "bi_vocab": model.bi_vocab,
-        "word_vocab": model.word_vocab,
-        "weights": model.weights, "bias": model.bias,
+    model.classifier.save(Path(path), extra={"meta": {
+        "task": model.task, "lang_code": model.lang_code, "language_name": model.language_name,
         "threshold": model.threshold, "components": model.components,
-    }
-    Path(path).write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    }})
 
 
 def load_model(path: Path) -> DialectModel:
-    d = json.loads(Path(path).read_text(encoding="utf-8"))
-    return DialectModel(
-        lang_code=d["lang_code"], language_name=d["language_name"],
-        dialects=d["dialects"],
-        inventories={k: frozenset(v) for k, v in d["inventories"].items()},
-        alphabet=frozenset(d["alphabet"]), support_count=d["support_count"],
-        uni={k: Counter(v) for k, v in d["uni"].items()},
-        bi={k: Counter(v) for k, v in d["bi"].items()},
-        words={k: Counter(v) for k, v in d["words"].items()},
-        uni_total=d["uni_total"], bi_total=d["bi_total"], word_total=d["word_total"],
-        uni_vocab=d["uni_vocab"], bi_vocab=d["bi_vocab"], word_vocab=d["word_vocab"],
-        weights=d["weights"], bias=d["bias"],
-        threshold=d.get("threshold", DEFAULT_UNKNOWN_THRESHOLD),
-        components=d.get("components", list(COMPONENTS)),
-    )
+    payload = NgramClassifier.read_payload(path)
+    clf = NgramClassifier.from_payload(payload)
+    meta = payload.get("meta", {})
+    return DialectModel(task=meta.get("task", "dialect"), classes=clf.classes, classifier=clf,
+                        lang_code=meta.get("lang_code"), language_name=meta.get("language_name"),
+                        threshold=meta.get("threshold", DEFAULT_UNKNOWN_THRESHOLD),
+                        components=meta.get("components", list(COMPONENTS)))
 
 
-def train_all(corpora_path, orthographies_path, models_dir, top_n=2000,
+def _calibrated(model: DialectModel, records, precision_floor: float) -> DialectModel:
+    from QC.utilities.dialect_detector.evaluate import calibrate_threshold
+    if records:
+        model.threshold = calibrate_threshold(records, precision_floor)
+    return model
+
+
+def train_all(corpora_path, orthographies_path, models_dir, tasks=("dialect",),
+              delta=DEFAULT_DELTA, char_n=DEFAULT_CHAR_N, word_n=DEFAULT_WORD_N,
               calibrate=True, precision_floor=0.95, k=5) -> list[str]:
-    """Build and persist one model per in-scope language. When `calibrate`,
-    set each model's `unknown` threshold from a held-out cross-validation so the
-    committed model commits as much as it can while keeping accuracy-on-committed
-    >= precision_floor."""
-    from QC.utilities.dialect_detector.evaluate import (
-        calibrate_threshold, cross_validate,
-    )
-    trained = []
-    for lc in IN_SCOPE_LANGS:
-        model = build_model(lc, corpora_path, orthographies_path, top_n=top_n)
-        if model is None:
-            continue
-        if calibrate:
-            cv = cross_validate(lc, corpora_path, orthographies_path, k=k, top_n=top_n)
-            if cv and cv["records"]:
-                model.threshold = calibrate_threshold(cv["records"], precision_floor)
-        save_model(model, Path(models_dir) / f"{model.language_name}.json")
-        trained.append(lc)
+    """Build and persist models. When `calibrate`, each model's `unknown`
+    threshold comes from a held-out cross-validation so the model commits as
+    much as it can while keeping accuracy-on-committed >= precision_floor."""
+    from QC.utilities.dialect_detector.evaluate import cross_validate, cross_validate_language
+    trained: list[str] = []
+    if "dialect" in tasks:
+        for lc in IN_SCOPE_LANGS:
+            model = build_model(lc, corpora_path, orthographies_path, delta, char_n, word_n)
+            if model is None:
+                continue
+            if calibrate:
+                cv = cross_validate(lc, corpora_path, orthographies_path, k=k, delta=delta,
+                                    char_n=char_n, word_n=word_n)
+                if cv:
+                    _calibrated(model, cv["records"], precision_floor)
+            save_model(model, model_path(models_dir, "dialect", model.language_name))
+            trained.append(lc)
+    lang_tasks = [t for t in tasks if t in ("language", "fine")]
+    if lang_tasks:
+        docs = all_docs(corpora_path)
+        for task in lang_tasks:
+            model = build_language_model(task, corpora_path, orthographies_path, delta, char_n, word_n, docs=docs)
+            if model is None:
+                continue
+            if calibrate:
+                cv = cross_validate_language(docs, task, orthographies_path, k=k, delta=delta,
+                                             char_n=char_n, word_n=word_n)
+                _calibrated(model, cv["records"], precision_floor)
+            save_model(model, model_path(models_dir, task))
+            trained.append(task)
     return trained
+
+
+def ensure_model(task: str, models_dir: Path, corpora_path: Path, orthographies_path: Path,
+                 language_name: str | None = None, lang_code: str | None = None,
+                 delta: float = DEFAULT_DELTA, quiet: bool = False) -> DialectModel | None:
+    """Load the model for `task` (and language, for the dialect task); when the
+    file is missing, train it now, save it, and return it. None when there is
+    nothing to train (out-of-scope language, fewer than two classes)."""
+    path = model_path(models_dir, task, language_name)
+    if path.exists():
+        try:
+            return load_model(path)
+        except (OSError, json.JSONDecodeError, KeyError, EOFError) as exc:
+            if not quiet:
+                print(f"could not load {path} ({exc}); retraining")
+    if not quiet:
+        print(f"no model at {path}; training it now (this takes a minute or two)")
+    if task == "dialect":
+        model = build_model(lang_code, corpora_path, orthographies_path, delta)
+        if model is None:
+            return None
+        from QC.utilities.dialect_detector.evaluate import cross_validate
+        cv = cross_validate(lang_code, corpora_path, orthographies_path, delta=delta)
+        if cv:
+            _calibrated(model, cv["records"], 0.95)
+        save_model(model, path)
+        return model
+    train_all(corpora_path, orthographies_path, models_dir, tasks=(task,), delta=delta)
+    return load_model(path) if path.exists() else None
 
 
 @dataclass(frozen=True)

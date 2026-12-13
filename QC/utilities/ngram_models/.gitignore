@@ -1,4 +1,0 @@
-# Trained n-gram models are rebuilt locally with `python -m QC.utilities.ngram_detector train`
-# (about two minutes); at 58 MB they are not committed.
-*
-!.gitignore

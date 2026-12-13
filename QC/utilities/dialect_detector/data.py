@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
 
-from QC.corpus_counts import is_reproduction_path
+from QC.corpus_counts import LANG_CODE_TO_NAME, is_reproduction_path, resolve_language
 from QC.utilities.dialect_detector import candidates
 from QC.xml_forms import iter_base_forms
 
@@ -104,3 +104,55 @@ def iter_labeled_documents(
             stacklevel=2,
         )
     return kept, dropped
+
+
+# ---------------------------------------------------------------------------
+# every document, for the language tasks
+# ---------------------------------------------------------------------------
+
+@dataclass(frozen=True)
+class Doc:
+    """One TEXT file for the language tasks. `dialect_excluded` marks files that
+    training_exclusions.tsv keeps out of dialect training (NTU Paiwan ASR, whose
+    dialect attribute is the speaker's); the ``language`` task still uses them
+    (maintainer 2026-12-13: it "can and should be used for language
+    classification, where we lump across dialects"), the ``fine`` task does not."""
+    path: Path
+    language: str          # resolved language name (Truku split out of trv)
+    dialect: str | None    # reconciled dialect, or None when missing/unknown
+    text: str
+    dialect_excluded: bool = False
+
+    @property
+    def fine_label(self) -> str | None:
+        if self.dialect is None or self.dialect_excluded:
+            return None
+        return f"{self.language}/{self.dialect}"
+
+
+def all_docs(corpora_path: Path, exclusions: list[str] | None = None) -> list[Doc]:
+    """Every TEXT with a standard tier whose xml:lang is in languages.csv.
+    Language follows the bank-wide rule (trv + dialect Truku -> Truku)."""
+    corpora_path = Path(corpora_path)
+    if exclusions is None:
+        exclusions = load_training_exclusions()
+    out: list[Doc] = []
+    for p, root in _iter_text_roots(corpora_path):
+        lc = xml_lang(root)
+        if lc not in LANG_CODE_TO_NAME:
+            continue
+        text = extract_standard_text(root)
+        if not text:
+            continue
+        rel = p.relative_to(corpora_path).as_posix()
+        excluded = any(fnmatch.fnmatchcase(rel, pat) for pat in exclusions)
+        raw = (root.get("dialect") or "").strip()
+        language = resolve_language(lc, raw) or LANG_CODE_TO_NAME[lc]
+        dialect: str | None
+        if raw in _UNLABELED:
+            dialect = None
+        else:
+            cands = candidates.candidate_dialects(lc)
+            dialect = (candidates.reconcile_label(raw, cands) if cands else raw) or raw
+        out.append(Doc(p, language, dialect, text, excluded))
+    return out

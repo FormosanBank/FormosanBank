@@ -1,5 +1,8 @@
 """Interpolated n-gram class models, one view for characters and one for words.
 
+The classifier behind every task of the dialect detector (dialect within a
+language, language, language/dialect pair); model.py wraps it.
+
 For a class c and a view (characters or words) with maximum order n, the
 probability of a token t after its context h is the Jelinek-Mercer mixture
 
@@ -32,7 +35,7 @@ from pathlib import Path
 import numpy as np
 import scipy.sparse as sp
 
-from QC.utilities.ngram_detector.tokenize import WORD_SEP, char_tokens, word_tokens
+from QC.utilities.dialect_detector.tokenize import WORD_SEP, char_tokens, word_regex, word_tokens
 
 MIN_HELDOUT_DOCS = 4   # a class with fewer documents contributes nothing to EM
 
@@ -62,10 +65,12 @@ class View:
     """One tokenisation view: its growing vocabulary and the structural arrays
     (order, context, suffix) the probability computation needs."""
 
-    def __init__(self, name: str, n: int, sep: str):
+    def __init__(self, name: str, n: int, sep: str, marks: str | None = None):
         self.name = name
         self.n = n
         self.sep = sep
+        self.marks = marks                  # None = union of all orthographies' marks
+        self._word_re = word_regex(marks)
         self.vocab: dict[str, int] = {}
         self.types: list[str] = []
         self._order = np.zeros(0, dtype=np.int8)
@@ -74,7 +79,7 @@ class View:
 
     # ---- tokens -> matrix -------------------------------------------------
     def tokens_of(self, text: str) -> list[str]:
-        words = word_tokens(text)
+        words = word_tokens(text, self._word_re)
         return char_tokens(words) if self.sep == "" else words
 
     def matrix(self, texts: list[str]) -> sp.csr_matrix:
@@ -240,7 +245,8 @@ class NgramClassifier:
     classes: list[str]
     char_n: int = 2
     word_n: int = 2
-    delta: float = 1.0
+    delta: float = 0.01
+    marks: str | None = None   # punctuation marks that count as letters; None = union
     char_view: View = field(default=None)   # type: ignore[assignment]
     word_view: View = field(default=None)   # type: ignore[assignment]
     char_counts: dict[str, object] = field(default_factory=dict)   # class -> 1xV sparse counts
@@ -254,22 +260,23 @@ class NgramClassifier:
     # ---- fitting -------------------------------------------------------------
     @classmethod
     def fit(cls, texts: list[str], labels: list[str], char_n: int = 2, word_n: int = 2,
-            delta: float = 1.0, char_view: View | None = None, word_view: View | None = None,
+            delta: float = 0.01, marks: str | None = None,
+            char_view: View | None = None, word_view: View | None = None,
             Xc: sp.csr_matrix | None = None, Xw: sp.csr_matrix | None = None) -> "NgramClassifier":
         """Fit from documents. Pass pre-built views and matrices (rows = texts)
         to avoid re-tokenising, as cross-validation does."""
         classes = sorted(set(labels))
         if char_view is None:
-            char_view = View("char", char_n, "")
+            char_view = View("char", char_n, "", marks)
             Xc = char_view.matrix(texts)
         if word_view is None:
-            word_view = View("word", word_n, WORD_SEP)
+            word_view = View("word", word_n, WORD_SEP, marks)
             Xw = word_view.matrix(texts)
         assert Xc is not None and Xw is not None
         y = np.asarray([classes.index(l) for l in labels])
         rows_by_class = {k: np.flatnonzero(y == k) for k in range(len(classes))}
         m = cls(classes=classes, char_n=char_view.n, word_n=word_view.n, delta=delta,
-                char_view=char_view, word_view=word_view)
+                marks=char_view.marks, char_view=char_view, word_view=word_view)
         m.class_docs = {c: int(len(rows_by_class[k])) for k, c in enumerate(classes)}
         for view, X, counts_out, attr in ((char_view, Xc, m.char_counts, "char"),
                                           (word_view, Xw, m.word_counts, "word")):
@@ -324,7 +331,8 @@ class NgramClassifier:
         return rows
 
     # ---- persistence ---------------------------------------------------------
-    def save(self, path: Path) -> None:
+    def save(self, path: Path, extra: dict | None = None) -> None:
+        """Write the model as gzipped JSON; `extra` keys (e.g. "meta") ride along."""
         def view_payload(view: View, counts: dict[str, object]) -> dict:
             per_class = {}
             for c, cnt in counts.items():
@@ -334,23 +342,34 @@ class NgramClassifier:
             return {"n": view.n, "types": view.types, "counts": per_class}
         payload = {
             "classes": self.classes, "delta": self.delta, "class_docs": self.class_docs,
+            "marks": self.marks,
             "char": view_payload(self.char_view, self.char_counts),
             "word": view_payload(self.word_view, self.word_counts),
             "char_v1": self.char_v1, "word_v1": self.word_v1,
             "char_lambdas": self.char_lambdas.tolist(), "word_lambdas": self.word_lambdas.tolist(),
         }
+        payload.update(extra or {})
         path = Path(path)
         path.parent.mkdir(parents=True, exist_ok=True)
         with gzip.open(path, "wt", encoding="utf-8") as fh:
             json.dump(payload, fh, ensure_ascii=False)
 
+    @staticmethod
+    def read_payload(path: Path) -> dict:
+        with gzip.open(Path(path), "rt", encoding="utf-8") as fh:
+            return json.load(fh)
+
     @classmethod
     def load(cls, path: Path) -> "NgramClassifier":
-        with gzip.open(Path(path), "rt", encoding="utf-8") as fh:
-            d = json.load(fh)
+        return cls.from_payload(cls.read_payload(path))
+
+    @classmethod
+    def from_payload(cls, d: dict) -> "NgramClassifier":
+
+        marks = d.get("marks")
 
         def view_from(name: str, sep: str, p: dict) -> tuple[View, dict[str, np.ndarray]]:
-            v = View(name, p["n"], sep)
+            v = View(name, p["n"], sep, marks)
             v.types = list(p["types"])
             v.vocab = {t: i for i, t in enumerate(v.types)}
             v._refresh_index()
@@ -363,7 +382,7 @@ class NgramClassifier:
 
         cv, cc = view_from("char", "", d["char"])
         wv, wc = view_from("word", WORD_SEP, d["word"])
-        return cls(classes=d["classes"], char_n=cv.n, word_n=wv.n, delta=d["delta"],
+        return cls(classes=d["classes"], char_n=cv.n, word_n=wv.n, delta=d["delta"], marks=marks,
                    char_view=cv, word_view=wv, char_counts=cc, word_counts=wc,
                    char_v1=d["char_v1"], word_v1=d["word_v1"],
                    char_lambdas=np.asarray(d["char_lambdas"]), word_lambdas=np.asarray(d["word_lambdas"]),

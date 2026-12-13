@@ -12,7 +12,7 @@ A build declares its dialect and its source orthography in two or three places (
 
 ## How it works
 
-- **Dialect.** For each XML file with a trained model for its language (`QC/utilities/dialect_models/`: Amis, Atayal, Bunun, Paiwan, Puyuma, Rukai, Seediq/Truku as of October 2026) it runs [dialect_detector](dialect-detector.md) on the standard tier and counts `(xml:lang, declared, detected)` triples. `unknown` means the detector was below its commitment threshold; `(no verdict)` means no model or no standard tier.
+- **Dialect.** For each XML file of an in-scope language (Amis, Atayal, Bunun, Paiwan, Puyuma, Rukai, Seediq/Truku) it runs [dialect_detector](dialect-detector.md) on the standard tier, training the language's model under `QC/utilities/dialect_models/` first if it is missing, and counts `(xml:lang, declared, detected)` triples. `unknown` means the detector was below its commitment threshold; `(no verdict)` means no model or no standard tier.
 - **Orthography.** It reads the declared source orthography from `--generate-xml` (`--orthography <name>`, or the `<Source>` part of a `<Lang>_<Source>_113.tsv` conversion table; `94` is Ortho94) unless `--declared-orthography` is given, then runs [orthography_detector.py](orthography-detector.md) twice: original tier against the declaration, standard tier against `Ortho113`, files pooled per declared dialect. Each row shows the best match, its score, the unexpected-letter percentage and the two runners-up.
 
 ## Usage

@@ -1,0 +1,4 @@
+# Models are trained on demand (`python -m QC.utilities.dialect_detector train`, or the first
+# `predict`/`declared_vs_detected` call that needs one) and are not committed.
+*
+!.gitignore

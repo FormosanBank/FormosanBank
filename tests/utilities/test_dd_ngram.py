@@ -3,14 +3,29 @@ import random
 import numpy as np
 import pytest
 
-from QC.utilities.ngram_detector.evaluate import fold_assignment, summarise
-from QC.utilities.ngram_detector.model import NgramClassifier, View, ngram_type_counts
-from QC.utilities.ngram_detector.tokenize import char_tokens, word_tokens
+from QC.utilities.dialect_detector.ngram import NgramClassifier, View, ngram_type_counts
+from QC.utilities.dialect_detector.tokenize import char_tokens, letter_marks, word_regex, word_tokens
 
 
 def test_word_tokens_keep_orthographic_punctuation_and_casefold():
-    assert word_tokens("Ma'ulah Kaku n_gasal a:e ka-ta") == ["ma'ulah", "kaku", "n_gasal", "a:e", "ka-ta"]
+    # union of every orthography's marks (the language detector's setting)
+    assert word_tokens("Ma'ulah Kaku n_gasal a:e ka-ta kmala. ^cay") == \
+        ["ma'ulah", "kaku", "n_gasal", "a:e", "ka-ta", "kmala", "^cay"]
     assert word_tokens("tao, tao. tao!") == ["tao", "tao", "tao"]
+
+
+def test_word_tokens_use_only_the_languages_own_marks():
+    paiwan = word_regex("'")                      # Paiwan: apostrophe only (underscore is always \w)
+    assert word_tokens("ka'ka n_gasal a:e ^cay", paiwan) == ["ka'ka", "n_gasal", "a", "e", "cay"]
+    thao = word_regex("'-.")                      # Thao: l.h / t.h and hyphen, inside words only
+    assert word_tokens("kmala. l.hu-tan ta-", thao) == ["kmala", "l.hu-tan", "ta"]
+
+
+def test_letter_marks_read_from_an_ortho113_table(tmp_path):
+    t = tmp_path / "X.tsv"
+    t.write_text("letter\tA\n'\t'\nn_g\tn_g\na\ta\n", encoding="utf-8")
+    assert letter_marks(t) == "'_"
+    assert letter_marks(tmp_path / "missing.tsv") == ""
 
 
 def test_char_tokens_mark_word_boundaries():
@@ -77,18 +92,3 @@ def test_save_load_roundtrip(tmp_path):
     assert m2.classes == m.classes and np.allclose(m2.char_lambdas, m.char_lambdas)
 
 
-def test_fold_assignment_is_round_robin_per_label_by_path():
-    labels = ["A", "A", "A", "B", "B"]
-    paths = ["a3", "a1", "a2", "b2", "b1"]
-    folds = fold_assignment(labels, paths, k=2)
-    # A sorted by path: a1->0, a2->1, a3->0 ; B: b1->0, b2->1
-    assert folds.tolist() == [0, 0, 1, 1, 0]
-
-
-def test_summarise_calibrates_threshold_and_metrics():
-    s = summarise(["A", "A", "B", "B"], ["A", "B", "B", "B"], [0.9, 0.6, 0.8, 0.7])
-    assert s["n"] == 4 and s["top1"] == 0.75
-    assert s["metrics"]["accuracy"] == 0.75
-    # the one wrong answer has the lowest confidence, so the threshold can exclude just it
-    assert s["threshold"] == pytest.approx(0.7)
-    assert s["coverage"] == 0.75 and s["accuracy_committed"] == 1.0

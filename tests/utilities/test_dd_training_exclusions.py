@@ -38,16 +38,12 @@ def test_the_shipped_list_parses_and_every_row_has_a_reason():
 
 
 @pytest.mark.skipif(not NTU.exists(), reason="NTU_Paiwan_ASR not present")
-def test_patterns_match_exactly_the_ntu_read_speech():
-    # The builder writes an _untranscribed.xml stub beside every spontaneous
-    # recording and none beside read speech, so "no stub" defines read speech.
-    transcribed = [p for p in NTU.rglob("*.xml") if not p.name.endswith("_untranscribed.xml")]
-    read = {p.relative_to(CORP).as_posix() for p in transcribed
-            if not p.with_name(p.stem + "_untranscribed.xml").exists()}
+def test_patterns_match_every_ntu_asr_file():
+    # Maintainer 2026-12-13: NTU ASR is excluded from dialect training as a whole
+    # (its dialect attribute is the speaker's, not the text's); it stays in the
+    # language-detection training set, which does not apply this list.
+    files = {p.relative_to(CORP).as_posix() for p in NTU.rglob("*.xml")}
     pats = [p for p in load_training_exclusions() if p.startswith("NTU_Paiwan_ASR/")]
-    matched = {p.relative_to(CORP).as_posix() for p in transcribed
-               if any(fnmatch.fnmatchcase(p.relative_to(CORP).as_posix(), pat) for pat in pats)}
-    assert read, "no read speech found; has the corpus layout changed?"
-    assert matched == read, (sorted(matched - read)[:10], sorted(read - matched)[:10])
-    for pat in pats:  # no dead rows
-        assert any(fnmatch.fnmatchcase(r, pat) for r in read), pat
+    matched = {f for f in files if any(fnmatch.fnmatchcase(f, pat) for pat in pats)}
+    assert files, "no NTU_Paiwan_ASR files found; has the corpus layout changed?"
+    assert matched == files, sorted(files - matched)[:10]
