@@ -623,6 +623,7 @@ def assemble_english_sources(repository_root: Path, staging: Path) -> None:
     import gloss_dictionary
     import language_pages
     import site_stats
+    import welcome_page
 
     double_duty_check.check_double_duty_page(repository_root)
 
@@ -663,8 +664,19 @@ def assemble_english_sources(repository_root: Path, staging: Path) -> None:
 
     gloss_dictionary.write_gloss_dictionary(staging)
     history = language_pages.load_history(repository_root / "statistics" / "language_history.csv")
-    languages = language_pages.write_language_pages(staging, stats, history, pages)
-    figures = language_pages.write_main_figures(staging / CORPORA_PAGE_DIR / "figures", history)
+    dictionary_history = language_pages.load_dictionary_history(
+        repository_root / "statistics" / "dictionary_history.csv"
+    )
+    languages = language_pages.write_language_pages(staging, stats, history, pages, dictionary_history)
+    figures = language_pages.write_main_figures(
+        staging / CORPORA_PAGE_DIR / "figures", history, dictionary_history
+    )
+
+    welcome_path = staging / "README.md"
+    welcome_path.write_text(
+        welcome_page.fill_welcome(welcome_path.read_text(encoding="utf-8"), stats, staging),
+        encoding="utf-8",
+    )
 
     summary_path = staging / "SUMMARY.md"
     summary = corpora_nav(summary_path.read_text(encoding="utf-8"), pages)

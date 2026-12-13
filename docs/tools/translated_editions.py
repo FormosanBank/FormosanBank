@@ -99,7 +99,7 @@ def figure_labels(approved: dict[str, str], title_label: str, **values) -> dict[
     """Translated figure text, or None unless every piece of it is approved."""
     t = site_labels.translator(approved)
     pieces = {"title": t(title_label, **values), "ylabel": t("Words (log scale)")}
-    for _field, label in language_pages.SERIES:
+    for _field, label in language_pages.MAIN_SERIES:
         pieces[label] = t(label)
     return pieces if all(v is not None for v in pieces.values()) else None
 
@@ -157,16 +157,27 @@ def _url_of(path: str) -> str:
     return "/".join(parts) + ("/" if parts else "")
 
 
+# The word-growth figures: the corpora index page's two and each language's
+# "<slug>-growth.svg" (not the dictionary figures, "…dictionaries-growth.svg").
+GROWTH_FIGURE = re.compile(
+    r"(?:^|/)(?:growth-all|growth-without-wikipedias|(?![^/]*dictionaries-growth)[^/]+-growth)\.svg$"
+)
 IMAGE_LINE = re.compile(r"^!\[(?P<alt>[^\]]*)\]\((?P<src>figures/[^)]+\.svg)\)\s*$", re.M)
 
 
 def _translate_figures(markdown, path, staging_en, staging_ed, approved, history) -> str:
-    """Replace growth-figure images with translated versions, or drop them."""
+    """Replace growth-figure images with translated versions, or drop them.
+
+    Only the growth figures can be redrawn here; any other generated figure
+    (dictionaries, the Welcome page's) is dropped from the translated page.
+    """
 
     def replace(match: re.Match) -> str:
         alt = match.group("alt")
         alt_text = approved.get(alt) or expand_templates([alt], approved).get(alt)
         src = match.group("src")
+        if not GROWTH_FIGURE.search(src):
+            return ""
         language = None
         if PurePosixPath(path).parts[0] == language_pages.LANGUAGES_DIR:
             for label in site_labels.labels():
@@ -183,7 +194,12 @@ def _translate_figures(markdown, path, staging_en, staging_ed, approved, history
         series = language_pages.growth_series(history, **kwargs)
         figure_path = staging_ed / PurePosixPath(path).parent / src
         figure_path.parent.mkdir(parents=True, exist_ok=True)
-        figure_path.write_text(language_pages.render_growth_svg(series, labels["title"], labels), encoding="utf-8")
+        figure_path.write_text(
+            language_pages.render_growth_svg(
+                series, labels["title"], labels, legend="clear" if language else "lower right"
+            ),
+            encoding="utf-8",
+        )
         return f"![{alt_text}]({src})"
 
     return IMAGE_LINE.sub(replace, markdown)
