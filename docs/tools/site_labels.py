@@ -43,7 +43,7 @@ SECTION_LABELS = (
     "Statistics", "Dialects", "Corpora", "Growth over time", "Languages",
     "Corpus Statistics", "By language", "By dialect", "Language", "Words",
     "All FormosanBank data", "All data except Wikipedias", "Words (log scale)",
-    "Background", "The Bank Architecture", "Additional Resources",
+    "Background", "The Data", "The Bank Architecture", "Additional Resources",
 )
 
 

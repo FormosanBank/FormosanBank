@@ -577,7 +577,7 @@ def _after_title(text: str, insertion: str) -> str:
 
 
 CORPORA_NAV_ENTRY = re.compile(
-    r"(?m)^(?P<indent>\s*)\* \[[^\]]+\]\(the-bank-architecture/corpora/README\.md\)\s*$"
+    r"(?m)^(?P<indent>[ \t]*)\* \[[^\]]+\]\(the-bank-architecture/corpora/README\.md\)[ \t]*$"
 )
 
 
