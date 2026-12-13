@@ -44,8 +44,8 @@ trap cleanup EXIT
 # Build against the live FormosanBank checkout. The bank's model is that
 # shared tooling improves and corpora are regenerated against it, so this
 # deliberately does not pin a commit or verify tooling blobs;
-# data/provenance.json records what the published output was built
-# against, and nothing reads it.
+# CodeAndDocs/provenance.json records what the published output was built
+# against (a --write build rewrites it below), and nothing reads it.
 BANK=${PAIWAN_FORMOSANBANK_ROOT:-$(cd "$CORPUS_ROOT/../.." && pwd)}
 if [[ ! -d "$BANK/QC" ]]; then
     echo "Not a FormosanBank checkout: $BANK" >&2
@@ -347,6 +347,22 @@ if [[ "$MODE" == "--check" ]]; then
 else
     mkdir -p "$PUBLISHED_XML" "$CODE_ROOT/reports/rebuild" "$CODE_ROOT/reports/qc"
     rsync -a --delete "$BUILD_ROOT/XML/" "$PUBLISHED_XML/"
+    # POL-052: record the FormosanBank commit this build used. Provenance
+    # only -- nothing reads it, and the build never checks it.
+    "$PYTHON_BIN" - "$CODE_ROOT/provenance.json" "$(git -C "$BANK" rev-parse HEAD)" <<'PY'
+import datetime
+import json
+import sys
+
+path, commit = sys.argv[1], sys.argv[2]
+record = {
+    "_note": "The FormosanBank commit this corpus was built against. Provenance only — the build does not read this file, and does not depend on that commit being reachable: the previously published skeleton it reconciles against is committed as data/baseline_*.tsv.",
+    "formosanbank_commit": commit,
+    "built": datetime.date.today().isoformat(),
+}
+with open(path, "w", encoding="utf-8") as handle:
+    handle.write(json.dumps(record, ensure_ascii=False, indent=2) + "\n")
+PY
     rsync -a --delete "$BUILD_ROOT/reports/rebuild/" "$CODE_ROOT/reports/rebuild/"
     cp "$BUILD_ROOT/reports/qc/qc-summary.md" "$CODE_ROOT/reports/qc/qc-summary.md"
     cp "$BUILD_ROOT/reports/qc/soft_findings_review.json" \
