@@ -81,17 +81,3 @@ Welcome to the FormosanBank Corpora section! Here, you’ll find comprehensive d
 ***
 
 <!-- CORPUS STATS END -->
-
-
-### Coming Soon
-
-In addition to the wide range of corpora already incorporated into FormosanBank, there is a large number of further corpora that permission to include in FormosanBank has been obtained and they are being processed at the moment. Below are some of these corpora:
-
-* The Sedik Language of Formosa by Erin Asai (Seediq)
-* Chang's Kavalan reference grammar (Kavalan)
-* Poinsot Amis Dictionary (Amis)
-* Moedict Amis (Amis)
-* ​hala saku la (videos - Atayal)
-* ​hala saku la (text - Atayal)
-* Tung's Descriptive study of Tsou (Tsou)
-* Jeng (1992) Topic and focus in Bunun (Bunun)

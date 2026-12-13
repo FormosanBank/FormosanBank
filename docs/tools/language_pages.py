@@ -652,7 +652,7 @@ def languages_nav(summary: str, names: list[str]) -> str:
     """Add a Languages entry (with one sub-entry per language) before Corpora."""
     import re
 
-    match = re.search(r"(?m)^(?P<indent>\s*)\* \[[^\]]+\]\(the-bank-architecture/corpora/README\.md\)", summary)
+    match = re.search(r"(?m)^(?P<indent>[ \t]*)\* \[[^\]]+\]\(the-bank-architecture/corpora/README\.md\)", summary)
     if not match:
         raise ValueError("SUMMARY.md has no Corpora entry to put Languages beside")
     indent = match.group("indent")
