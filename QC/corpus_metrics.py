@@ -993,6 +993,13 @@ HISTORY_SERIES = (
         "to_y": None,
         "fmt": format_short,
         "caption": None,
+        # Dated notes drawn on the figure as a dashed line with a label.
+        "notes": (
+            {
+                "date": "2026-10-18T00:00:00+00:00",
+                "text": "Wikipedias: 490 duplicate copies of\narticles removed (−1.3M tokens\nthat had been counted twice)",
+            },
+        ),
     },
     {
         "column": "transcribed_audio_seconds",
@@ -1073,6 +1080,19 @@ def plot_series(rows: list[dict[str, Any]], output_dir: Path, spec: dict[str, An
         ax.spines[spine].set_visible(False)
     ax.spines["left"].set_color(PLOT_GRID)
     ax.spines["bottom"].set_color(PLOT_GRID)
+    for note in spec.get("notes", ()):
+        note_date = dt.datetime.fromisoformat(note["date"])
+        ax.axvline(note_date, color=PLOT_MUTED, linestyle="--", linewidth=1)
+        ax.text(
+            note_date,
+            0.45,
+            note["text"] + " ",
+            transform=ax.get_xaxis_transform(),
+            ha="right",
+            va="center",
+            fontsize=9,
+            color=PLOT_MUTED,
+        )
     ax.annotate(
         fmt(values[-1]),
         xy=(dates[-1], values[-1]),
