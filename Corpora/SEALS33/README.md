@@ -229,7 +229,7 @@ protect source coverage, reconstructed forms, published identities and the
 scoped validation exception.
 
 The comparison tools require exact directory names. Validation uses a temporary
-view of the existing `Saisiyat/default` and `Seediq/Default` reference inventories
+view of the existing `Saisiyat/default` and `Seediq/default` reference inventories
 for the corpus's registered dialect labels. The Seediq comparison remains a
 generic, low-quality reference because the source dialect is unknown; this
 does not assign a named dialect or alter the shared reference files.

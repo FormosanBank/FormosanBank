@@ -22,7 +22,7 @@ done
 REFERENCE_VIEW="$OUTPUT_DIR/reference-view"
 mkdir -p "$REFERENCE_VIEW/Saisiyat" "$REFERENCE_VIEW/Seediq" || exit 2
 ln -s "$FB/QC/validation/reference/Saisiyat/default" "$REFERENCE_VIEW/Saisiyat/Saisiyat" || exit 2
-ln -s "$FB/QC/validation/reference/Seediq/Default" "$REFERENCE_VIEW/Seediq/unknown" || exit 2
+ln -s "$FB/QC/validation/reference/Seediq/default" "$REFERENCE_VIEW/Seediq/unknown" || exit 2
 failed=0
 run() {
     local label="$1"
