@@ -6,6 +6,16 @@ Foundation (ILRDF). This corpus holds its learning materials, sentences, word li
 and short texts, with Mandarin (and for some subcorpora English) translations and audio,
 in 42 dialects of 16 Formosan languages.
 
+**Two kinds of audio in the nine-level materials.** In
+`jiu_jie_jiao_cai_nine_level_materials`, sentences and words were recorded separately.
+Each sentence has its own recording on the sentence (`S/AUDIO`, 18,943 recordings), and
+almost every word has its own recording of that word spoken on its own (`W/AUDIO`,
+125,493 recordings, median length 1.5 seconds). The word recordings are not cut out of
+the sentence recordings, and a word that occurs several times has a different recording
+each time. Depending on whether short, one-word recordings are useful for your work, you
+may want to extract both kinds, or only the sentence recordings. FormosanBank's audio
+statistics count both.
+
 This repository contains code and data for processing and structuring the ePark dataset into the [FormosanBank XML format](https://ai4commsci.gitbook.io/formosanbank/the-bank-architecture/formosanbank-xml-format). The dataset includes various Formosan dialects and is organized to assist in linguistic research and language preservation.
 
 ## Languages and dialects
