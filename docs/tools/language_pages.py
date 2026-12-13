@@ -65,6 +65,11 @@ DICTIONARY_COLORS = ("#1F2A44", "#C98A00")
 FIGURE_SIZE = (6.4, 4.0)  # inches; maintainer, 2026-12-12: "Wide (6.4 × 4.0 in)"
 ALL_DIALECTS = ""  # dictionary_history.csv: the dialect of a language's pooled row
 EXCLUDED_FROM_SECOND_FIGURE = frozenset({"Wikipedias"})
+# Dated notes on the "All FormosanBank data" figure (English site only).
+ALL_DATA_NOTES = (
+    ("2026-10-18T00:00:00+00:00",
+     "Wikipedias: 490 duplicate copies\nof articles removed (−1.3M words\nthat had been counted twice)"),
+)
 LANGUAGES_DIR = "languages"
 GLOSS_DICTIONARIES = Path(__file__).resolve().parents[2] / "Glossing" / "GlossDictionaries"
 
@@ -295,7 +300,12 @@ def _place_legend_clear(fig, ax, **options):
 
 
 def render_growth_svg(
-    series: list[Point], title: str, labels: dict[str, str] | None = None, *, legend: str = "lower right"
+    series: list[Point],
+    title: str,
+    labels: dict[str, str] | None = None,
+    *,
+    legend: str = "lower right",
+    notes: tuple[tuple[str, str], ...] = (),
 ) -> str:
     """A word-growth figure as SVG text: wide, log y axis, MAIN_SERIES lines,
     each line ending in its current value.
@@ -305,6 +315,8 @@ def render_growth_svg(
     covers no line and no value (the language pages).
     ``labels`` translates the axis label ("ylabel") and the series names
     (keyed by their English names); translated editions pass it.
+    ``notes``: (ISO date, text) pairs, each drawn as a dashed vertical line
+    with its text to the left. English only: translated editions pass none.
     """
     labels = labels or {}
     matplotlib, plt = _pyplot()
@@ -331,6 +343,12 @@ def render_growth_svg(
         _log_axis(ax.yaxis)
         _decade_floor(ax, values)
         _end_labels(ax, ends)
+        for date, text in notes:
+            when = dt.datetime.fromisoformat(date)
+            # ymin: stop above the lower-right legend
+            ax.axvline(when, ymin=0.36, color="#777777", linestyle="--", linewidth=0.8)
+            ax.text(when, 0.56, text + " ", transform=ax.get_xaxis_transform(),
+                    ha="right", va="center", fontsize=7.5, color="#555555")
         ax.grid(True, axis="y", which="major", color="#e5e5e5")
         ax.set_title(title, fontsize=12.5)
         ax.set_ylabel(labels.get("ylabel", "Words (log scale)"))
@@ -619,7 +637,8 @@ def write_main_figures(
     """Write the corpus-wide figures; return the Markdown that shows them."""
     figures_dir.mkdir(parents=True, exist_ok=True)
     (figures_dir / "growth-all.svg").write_text(
-        render_growth_svg(growth_series(history), "All FormosanBank data"), encoding="utf-8"
+        render_growth_svg(growth_series(history), "All FormosanBank data", notes=ALL_DATA_NOTES),
+        encoding="utf-8",
     )
     (figures_dir / "growth-without-wikipedias.svg").write_text(
         render_growth_svg(
