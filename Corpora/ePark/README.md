@@ -10,11 +10,22 @@ This repository contains code and data for processing and structuring the ePark 
 
 ## Languages and dialects
 
-The published XML has 436 files: one file per dialect in each of 11 subcorpora
+The published XML has 646 files. Each of the 11 subcorpora has one file per dialect
 (42 files in each of 10 subcorpora, and 16 in `hui_ben_ping_tai_picture_book_platform`,
-which covers one dialect of each language). Files sit at
+which covers one dialect of each language), 436 files in all. Files sit at
 `XML/<subcorpus>/<Language>/<Dialect>_<Language>.xml`, or
 `XML/<subcorpus>/<Language>/<Language>.xml` for languages with a single dialect.
+
+Five lesson subcorpora (`sheng_huo_hui_hua_pian_daily_conversation`,
+`yue_du_shu_xie_pian_reading_writing`, `wen_hua_pian_cultural_section`,
+`ju_xing_pian_guo_zhong_sentence_patterns_junior_high` and
+`ju_xing_pian_gao_zhong_sentence_patterns_senior_high`) also have, beside each lesson
+file, a word-list file holding the words ePark lists as that lesson's vocabulary:
+`<Dialect>_<Language>_vocabulary.xml` (or `<Language>_vocabulary.xml`), 210 files.
+These word-list files and the 42 files of `xue_xi_ci_biao_learning_vocabulary`
+carry `dictionary="yes"` on their `<TEXT>`. A word-list entry that is an affix
+(written with a leading or trailing hyphen, such as Kavalan `si-`) carries
+`bound="yes"` on its `S`.
 Every `<TEXT>` carries `xml:lang` (ISO 639-3) and a `dialect` attribute:
 
 | Language | `xml:lang` | `dialect` values |
@@ -169,6 +180,7 @@ several open relative paths (`Final_XML`, `Final_audio`) and
 - **update_audio.py**: script to update the XML files and remove the <AUDIO> tags associated with audio files that weren't downloaded successfully
 - **update_xml_ids.py**: update the id attribute in the <TEXT> tags in XML files to ensure the ids are unique
 - **learning_vocabulary_audio_urls.py**: normalizes the learning-vocabulary provider's former audio route during generation and reproducibly migrates published XML links.
+- **split_word_lists.py**: marks the word-list files and moves each lesson's vocabulary into a word-list file of its own (step 14).
 
 Other files in `CodeAndDocs/` that no step below runs: `check_word_count_mismatches.py`
 and `fix_word_segmentation.py` (find and fix sentences whose `W` count does not
@@ -540,6 +552,33 @@ values still use the retired `https://ilrdc.tw/tow/2022/audio/word/` route, and
 with `--apply` rewrites them to `https://web.klokah.tw/vocabulary/audio/word/`
 (`--check` exits 1 if any retired URL remains). It refuses any vocabulary URL of an
 unexpected shape.
+
+#### 14. Separate the word lists
+
+```
+python split_word_lists.py --xml-dir ../XML
+```
+
+`split_word_lists.py` works on the published XML (or on `Final_XML` with
+`--xml-dir`). It:
+
+- marks every file of `xue_xi_ci_biao_learning_vocabulary` with `dictionary="yes"`;
+- in the five lesson subcorpora listed under "Languages and dialects", moves the rows
+  that the source itself marks as vocabulary out of the lesson file into
+  `<file name>_vocabulary.xml` beside it. For `sheng_huo_hui_hua_pian_daily_conversation`,
+  `yue_du_shu_xie_pian_reading_writing` and `wen_hua_pian_cultural_section` a row is
+  vocabulary when its line in the source CSV (`ePark_2/<section>/<edition> <name>.csv`;
+  the `S` id is the line number) links a word recording (a URL containing `/word/` or
+  ending `_V<n>.mp3`). For the two `ju_xing_pian` subcorpora a row is vocabulary when
+  its source item (`ePark_3/<section>/xml/<edition>/<file>.xml`) has `typeId` 1, "word".
+  The new file copies the lesson file's `TEXT` attributes, adds `_vocabulary` to its
+  id and carries `dictionary="yes"`; the moved records keep their ids and content;
+- gives `bound="yes"` to a word-list entry whose original `FORM` begins or ends with a
+  hyphen or is wholly in angle brackets.
+
+It keeps each file's XML declaration, final line break and spelling of `"` as
+`&quot;`, so a record that does not move is unchanged byte for byte. A second run
+changes nothing.
 
 #### Not produced by any script here
 

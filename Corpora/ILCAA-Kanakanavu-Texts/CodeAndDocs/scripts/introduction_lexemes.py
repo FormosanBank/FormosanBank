@@ -58,6 +58,7 @@ def build_trees(records: list[dict], attributes: dict) -> dict[str, etree._Eleme
                 **attributes, "id": text_id, XML_LANG: record["language"],
                 "dialect": file.split("/")[0],
                 "source": f"Kanakanavu Texts (2026), supplementary examples; source transcription group {record['profile']}.",
+                "dictionary": "yes",
             })
         sentence = append_sentence(trees[file], sid, f"PDF page {record['page']}; {record['id']}", record, record["notes"])
         if record.get("source_phon"):

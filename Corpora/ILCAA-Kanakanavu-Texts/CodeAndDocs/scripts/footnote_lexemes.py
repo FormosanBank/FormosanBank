@@ -58,6 +58,7 @@ def write_xml(folder: Path, records_path: Path, notes: list[dict], attributes: d
         **attributes,
         "id": TEXT_ID,
         "source": "Kanakanavu Texts (2026), explanatory footnotes; each S identifies its PDF page and note.",
+        "dictionary": "yes",
     })
     for record, note in load_records(records_path, notes):
         append_sentence(root, f"{TEXT_ID}_{record['id']}",

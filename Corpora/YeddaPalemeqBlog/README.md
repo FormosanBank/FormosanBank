@@ -14,10 +14,12 @@ gloss tier. See "Notes and caveats" below before using either tier.
 
 - Language: Paiwan, ISO 639-3 `pwn`
 - Dialect: Southern
-- XML: `XML/Paiwan/Paiwan_Yedda_Blog.xml`
+- XML: `XML/Paiwan/Paiwan_Yedda_Blog.xml` (the blog's sentences) and
+  `XML/Paiwan/Paiwan_Yedda_Blog_Dictionary.xml` (26 forms the author glosses only
+  in her notes)
 
-The corpus is one XML file. Its `TEXT` element declares `xml:lang="pwn"` and
-`dialect="Southern"`.
+Both `TEXT` elements declare `xml:lang="pwn"` and `dialect="Southern"`. The
+dictionary file is a word list and its `TEXT` also carries `dictionary="yes"`.
 
 ## Source
 

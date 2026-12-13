@@ -9,7 +9,8 @@ Language `xnb` (Kanakanavu); dialect `Kanakanavu`; orthography Ortho113.
 Both files, `XML/Kanakanavu/Song_2018_Kanakanavu_Grammar.xml` and
 `XML/Kanakanavu/Song_2018_Kanakanavu_Grammar_Dictionary.xml`, carry
 `xml:lang="xnb"` and `dialect="Kanakanavu"` on their `<TEXT>` element. All
-translations and glosses are Mandarin (`xml:lang="zho"`).
+translations and glosses are Mandarin (`xml:lang="zho"`). The dictionary file is
+a word list and its `<TEXT>` also carries `dictionary="yes"`.
 
 ## Source
 

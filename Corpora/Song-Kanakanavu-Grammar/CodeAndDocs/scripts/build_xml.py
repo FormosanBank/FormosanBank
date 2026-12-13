@@ -354,6 +354,8 @@ def build_dictionary() -> None:
             f"207-220; source PDF sha256 {EXPECTED_PDF_SHA256}."
         ),
     )
+    # Appendix 2A is a word list, not example sentences.
+    root.set("dictionary", "yes")
     planned = []
     for row in rows:
         decision = split.get(row["entry_id"])

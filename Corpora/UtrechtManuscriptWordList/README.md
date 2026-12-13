@@ -8,7 +8,7 @@ This corpus contains 1,061 Siraya lexical records from Christopher Joby's correc
 
 **Dialect:** Siraya
 
-The corpus is one file, `XML/Siraya/Utrecht_Manuscript.xml`, whose `<TEXT>` declares `xml:lang="fos"` and `dialect="Siraya"`. The Siraya forms are the sentence-level `FORM`s; the translations are Dutch (`TRANSL xml:lang="nld"`) and English (`TRANSL xml:lang="eng"`).
+The corpus is one file, `XML/Siraya/Utrecht_Manuscript.xml`, whose `<TEXT>` declares `xml:lang="fos"` and `dialect="Siraya"`, and `dictionary="yes"` because it is a word list. The Siraya forms are the sentence-level `FORM`s; the translations are Dutch (`TRANSL xml:lang="nld"`) and English (`TRANSL xml:lang="eng"`).
 
 ## Source
 

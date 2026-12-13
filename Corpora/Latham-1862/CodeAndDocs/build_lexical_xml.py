@@ -173,6 +173,8 @@ def write_xml_file(
         "{http://www.w3.org/XML/1998/namespace}lang",
         first.language_code,
     )
+    # Latham's tables are word lists, not example sentences.
+    root.set("dictionary", "yes")
     for entry in entries:
         sentence = etree.SubElement(
             root,
