@@ -16,7 +16,7 @@ Before a new corpus is QC'd and published into FormosanBank, its **preprocessing
 - The corpus **dev repo** as a sibling directory (e.g. `../Formosan-<Name>/`) containing the built XML (commonly under `XML/`, sometimes `Final_XML/`) and the ingestion scripts that produced it.
 - The corpus's language, so you can find the right reference data under [`QC/validation/reference/<Language>/`](https://github.com/FormosanBank/FormosanBank/tree/main/QC/validation/reference) and `Orthographies/Ortho113/<Language>.tsv`.
 
-Read [FormosanBank's `CLAUDE.md`](https://github.com/FormosanBank/FormosanBank/blob/main/CLAUDE.md) and the [QC Pipeline overview](qc-pipeline/README.md) first — they define the conventions an audit checks against.
+Read [FormosanBank's `CLAUDE.md`](https://github.com/FormosanBank/FormosanBank/blob/main/CLAUDE.md) and the [Utility functions overview](qc-pipeline/README.md) first — they define the conventions an audit checks against.
 
 ## The scope: anything that touches the data
 
@@ -39,7 +39,7 @@ Read the dev repo's `README` and every scrape/parse/build script. Produce a plai
 
 ### 2. Map each transformation to our pipeline
 
-For each step, classify it: (i) our pipeline already does this (and how it differs), (ii) it's a no-op for us, or (iii) it conflicts with a convention (cite which). Pay special attention to anything touching the **original** tier and to `W`-tier segmentation markers, which must survive. As a reference, FormosanBank's own tooling runs in two passes — a cleaning & standardization build (`apply_manual_edits` → `clean_xml` → orthography detection (human) → `standardize` → `add_phonology`) followed by a read-only validation pass — both laid out in the [QC Pipeline overview](qc-pipeline/README.md).
+For each step, classify it: (i) our pipeline already does this (and how it differs), (ii) it's a no-op for us, or (iii) it conflicts with a convention (cite which). Pay special attention to anything touching the **original** tier and to `W`-tier segmentation markers, which must survive. As a reference, FormosanBank's own tooling runs in two passes — a cleaning & standardization build (`apply_manual_edits` → `clean_xml` → orthography detection (human) → `standardize` → `add_phonology`) followed by a read-only validation pass — both laid out in the [Utility functions overview](qc-pipeline/README.md).
 
 ### 3. Run the validators on the built XML
 
@@ -107,6 +107,6 @@ Write a per-repo report (the skill saves it at `claudeplans/audit-<Repo>.md`): w
 
 ## Related
 
-- [QC Pipeline overview](qc-pipeline/README.md)
+- [Utility functions overview](qc-pipeline/README.md)
 - [Porting a Corpus In](porting-a-corpus.md)
 - [Using the Claude Skills](using-the-claude-skills.md)

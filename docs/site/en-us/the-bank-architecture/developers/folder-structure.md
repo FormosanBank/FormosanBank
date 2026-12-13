@@ -81,4 +81,4 @@ Do not assume that XML or audio basenames are globally unique. Keep the corpus d
 * [Porting a Corpus In](porting-a-corpus.md) describes how a finished development repository becomes this published layout.
 * [FormosanBank XML Format](../formosanbank-xml-format.md) defines the file structure inside `XML/`.
 * [Hugging Face](huggingface.md) explains the audio download scripts.
-* [QC Pipeline](qc-pipeline/README.md) documents the recursive validators and statistics tools.
+* [Utility functions](qc-pipeline/README.md) documents the recursive validators and statistics tools.

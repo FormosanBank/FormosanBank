@@ -89,6 +89,17 @@ python QC/validation/validate_xml.py by_path --path Corpora/<Name>/XML --no-exit
 
 `--no-exit-on-hard` lets you inspect findings rather than aborting on the first one; HARD findings still appear on stderr. Spot-check file counts and total size against the source.
 
+**Is the text what the labels say it is?** A wrong `xml:lang`, `dialect` or source-orthography declaration produces a corpus that validates cleanly, so check the declarations against the text itself before publishing. [declared_vs_detected.py](qc-pipeline/declared-vs-detected.md) compares the declared dialect and source orthography with what the dialect detector and the orthography detector find; the [language detector](qc-pipeline/language-detector.md) checks `xml:lang`:
+
+```bash
+python QC/validation/declared_vs_detected.py --xml Corpora/<Name>/XML \
+    --generate-xml Corpora/<Name>/CodeAndDocs/generate_xml.sh
+PYTHONPATH=. python -m QC.utilities.dialect_detector predict --task language \
+    --path Corpora/<Name>/XML --top 1
+```
+
+Every file whose guessed language differs from its `xml:lang` is a question to settle before the pull request (the usual benign causes: a Wikipedia-stub-sized text, Seediq vs Truku, Southern Amis vs Sakizaya). The detectors are statistical and never gate anything; the human decides.
+
 **Privacy-leak check.** This is `P001` of the port-readiness run on the ported copy with `--source`. Two layers:
 
 1. **Hard error.** The ported copy contains a directory whose name begins with `Private`, or a file whose bytes equal a non-empty file under the dev repo's `Private*` directories, regardless of filename: private content leaked. Abort the port, surface the pair, and revert (`rm -r Corpora/<Name>/`).

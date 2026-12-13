@@ -65,4 +65,4 @@ There is one today: **`V070`** is claimed by both `validate_xml.py`'s `phon_plac
 | [`rules/gloss.py`](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/rules/gloss.py) | `validate_glosses.py` | Word- and morpheme-tier glossing |
 | [`rules/gloss_scrape.py`](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/rules/gloss_scrape.py) | `audit_gloss_scrape.py` | Scrape-against-source audit (`G` ids) |
 
-Adding a rule means adding the function to its module's `RULES` list and regenerating the catalogue. The [QC Pipeline overview](README.md) explains, under *The Finding / Severity framework*, what a rule returns.
+Adding a rule means adding the function to its module's `RULES` list and regenerating the catalogue. The [Utility functions overview](README.md) explains, under *The Finding / Severity framework*, what a rule returns.

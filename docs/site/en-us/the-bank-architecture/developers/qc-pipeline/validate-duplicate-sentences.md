@@ -82,4 +82,4 @@ Run it during corpus QC after the XML validates structurally, and before treatin
 - [remove_duplicate_sentences.py](remove-duplicate-sentences.md) — removes duplicate sentences from XML.
 - [validate_xml.py](validate-xml.md) — run first to ensure the XML is structurally valid.
 - [Running an Audit](../running-an-audit.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)

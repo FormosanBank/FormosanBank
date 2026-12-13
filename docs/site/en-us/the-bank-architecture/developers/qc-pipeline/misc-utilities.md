@@ -37,7 +37,7 @@ python QC/utilities/upload_to_hf.py --path . --audio-dir Final_audio --dry-run
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [Audio duration stats](audio-duration-stats.md) — `audio_durations.csv` seconds
 - [sync_hf_audio.py](sync-hf-audio.md) — repair a published dataset of clips cut from a recording
 - [Porting a Corpus In](../porting-a-corpus.md)

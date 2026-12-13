@@ -80,7 +80,7 @@ In the QC pipeline this runs **after** the standard tier exists (create it with 
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [validate_orthography.py](validate-orthography.md)
 - [validate_vocabulary.py](validate-vocabulary.md)
 - [standardize.py](standardize.md)

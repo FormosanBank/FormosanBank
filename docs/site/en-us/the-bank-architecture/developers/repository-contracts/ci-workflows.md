@@ -63,7 +63,7 @@ A pipeline's exit status is its **last** command's, so the step reported `tee`'s
 
 ## How to change it correctly
 
-**Reproduce locally before pushing.** Every workflow runs a script you can run yourself; the [QC Pipeline](../qc-pipeline/README.md) page for that script gives the invocation. `--no-exit-on-hard` lets you read findings without failing your shell.
+**Reproduce locally before pushing.** Every workflow runs a script you can run yourself; the [Utility functions](../qc-pipeline/README.md) page for that script gives the invocation. `--no-exit-on-hard` lets you read findings without failing your shell.
 
 **If you add a blocking check**, say so in a header comment, and state what is *not* gated. The existing headers are the reason this page could be written at all.
 

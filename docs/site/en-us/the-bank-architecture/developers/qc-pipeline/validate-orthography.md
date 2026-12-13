@@ -101,4 +101,4 @@ Run it in the orthography-checking stage of the pipeline, after a `standard` tie
 - [orthography_extract.py](orthography-extract.md) — produces the `orthographic_info` profiles this script consumes.
 - [validate_vocabulary.py](validate-vocabulary.md) — sibling check on high-frequency words.
 - [Running an Audit](../running-an-audit.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)

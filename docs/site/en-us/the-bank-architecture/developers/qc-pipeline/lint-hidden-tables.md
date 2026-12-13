@@ -38,5 +38,5 @@ During a dev-repo audit, and whenever a build script grows a dictionary of sente
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [Running an Audit](../running-an-audit.md)

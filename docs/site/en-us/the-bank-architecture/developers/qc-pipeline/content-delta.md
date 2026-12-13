@@ -60,4 +60,4 @@ CI runs it on every pull request that touches `Corpora/*/XML/` (the `content-com
 
 - [CI workflows](../repository-contracts/ci-workflows.md)
 - [validate_port_readiness.py](validate-port-readiness.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)

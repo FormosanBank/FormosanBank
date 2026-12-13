@@ -6,7 +6,7 @@ icon: robot
 
 The QC and corpus-lifecycle work described in [Running an Audit](running-an-audit.md) and [Porting a Corpus In](porting-a-corpus.md) is also packaged as a set of **Claude Code skills** that live in the FormosanBank repo under [`.claude/skills/`](https://github.com/FormosanBank/FormosanBank/tree/main/.claude/skills). They are checked into version control, so anyone with [Claude Code](https://claude.com/claude-code) and a clone of the repo can use them — you don't need to be the original maintainer.
 
-Each skill is a guided recipe: it gathers the inputs it needs, runs the QC scripts in the right order, and — crucially — **pauses for human judgment** at the points where a decision can't be automated (which orthography a corpus uses, whether a finding is a real bug, which files to port). The skills don't replace the underlying scripts documented in the [QC Pipeline](qc-pipeline/README.md) section; they orchestrate them.
+Each skill is a guided recipe: it gathers the inputs it needs, runs the QC scripts in the right order, and — crucially — **pauses for human judgment** at the points where a decision can't be automated (which orthography a corpus uses, whether a finding is a real bug, which files to port). The skills don't replace the underlying scripts documented in the [Utility functions](qc-pipeline/README.md) section; they orchestrate them.
 
 ## How to invoke a skill
 
@@ -48,7 +48,7 @@ The guided version of [Running an Audit](running-an-audit.md). Reads a dev repo'
 
 ### `port-corpus-in`
 
-The guided version of [Porting a Corpus In](porting-a-corpus.md). Refuses a dev repo without the published build shape (one `generate_xml.sh`, self-contained, provenance written, a source-accounting test), moves a QC'd corpus into `Corpora/<Name>/` with the standard layout, enforces the `Private/` no-leak invariant (including a content-hash check after the copy), then runs the gate GitHub will run — the three validators compared against `main`, the static build-shape tests, the build itself with a clean-tree check, the corpus's own tests, and for a re-port the content-delta check with an audit page that traces every change to a decision — and registers the corpus page on this site (its README is the page; one row in `docs/site/corpus_pages.csv`). It checks the age of the language's attestation dictionary and asks, rather than refreshing it. It **surfaces decisions rather than guessing** — corpus name, which XML to copy, README handling, the corpus page's slug and menu label, how to populate audio seconds — and never commits.
+The guided version of [Porting a Corpus In](porting-a-corpus.md). Refuses a dev repo without the published build shape (one `generate_xml.sh`, self-contained, provenance written, a source-accounting test), moves a QC'd corpus into `Corpora/<Name>/` with the standard layout, enforces the `Private/` no-leak invariant (including a content-hash check after the copy), then runs the gate GitHub will run — the three validators compared against `main`, the static build-shape tests, the build itself with a clean-tree check, the corpus's own tests, and for a re-port the content-delta check with an audit page that traces every change to a decision — checks that the text is what the labels say ([declared_vs_detected.py](qc-pipeline/declared-vs-detected.md) for dialect and source orthography, the [language detector](qc-pipeline/language-detector.md) for `xml:lang`), and registers the corpus page on this site (its README is the page; one row in `docs/site/corpus_pages.csv`). It checks the age of the language's attestation dictionary and asks, rather than refreshing it. It **surfaces decisions rather than guessing** — corpus name, which XML to copy, README handling, the corpus page's slug and menu label, how to populate audio seconds — and never commits.
 
 ### `sample-sentences-for-expert-review`
 
@@ -62,10 +62,10 @@ Wraps [refresh_audio_stats.py](qc-pipeline/audio-duration-stats.md) to recompute
 
 - **Not committers for corpus changes.** You commit those working-tree edits and open the PRs. `setup-new-dev-repo` only creates the new repository's initial scaffold commit.
 - **Not fix-it tools.** `run-qc-pipeline` and `audit-dev-repo` *report*; you decide what to fix, and fixes happen in the dev repo's reproduction scripts so regeneration preserves them.
-- **Not a substitute for understanding the scripts.** When a skill does something surprising, the per-script pages in the [QC Pipeline](qc-pipeline/README.md) section are the ground truth.
+- **Not a substitute for understanding the scripts.** When a skill does something surprising, the per-script pages in the [Utility functions](qc-pipeline/README.md) section are the ground truth.
 
 ## Related
 
-- [QC Pipeline overview](qc-pipeline/README.md)
+- [Utility functions overview](qc-pipeline/README.md)
 - [Running an Audit](running-an-audit.md)
 - [Porting a Corpus In](porting-a-corpus.md)

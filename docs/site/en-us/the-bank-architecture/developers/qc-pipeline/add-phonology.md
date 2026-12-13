@@ -87,7 +87,7 @@ After the standard tier exists (see [standardize.py](standardize.md)) and after 
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [standardize.py](standardize.md)
 - [orthography_detector.py](orthography-detector.md)
 - [validate_xml.py](validate-xml.md)

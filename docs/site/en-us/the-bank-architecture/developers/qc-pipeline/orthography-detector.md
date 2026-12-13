@@ -66,7 +66,7 @@ This is the **human-judgment step** of the pipeline: run it on the original tier
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [standardize.py](standardize.md)
 - [add_phonology.py](add-phonology.md)
 - [orthography_extract.py](orthography-extract.md)

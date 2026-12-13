@@ -58,7 +58,7 @@ Run after porting or changing a corpus's XML, or whenever you need fresh per-cor
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [corpus_metrics.py](corpus-metrics.md) — aggregates these CSVs
 - [Token counting & counting rules](token-counting.md) — `corpus_counts.py` source of truth
 - [Audio duration stats](audio-duration-stats.md) — `audio_durations.csv` and refresh tooling

@@ -260,10 +260,43 @@ source orthography (`--orthography` / the conversion table in
 ```
 
 Quote the three tables in the Phase 6 summary. A row marked MISMATCH is not
-a blocker by itself (the detectors are statistical, the dialect models cover
-seven languages, and a corpus can legitimately mix sources), but it is a
-question for the operator before the PR is opened, never something to fix
-silently.
+a blocker by itself (the detectors are statistical, the dialect detector
+covers the seven multi-dialect languages, and a corpus can legitimately mix
+sources), but it is a question for the operator before the PR is opened,
+never something to fix silently. The dialect detector is the n-gram
+classifier in `QC/utilities/dialect_detector/` (character and word n-gram
+models per dialect, scored on the standard tier); its model for the language
+is trained on first use into the gitignored `QC/utilities/dialect_models/`,
+so the first run on a machine takes a minute or two longer.
+
+**Is the text in the language the labels say?** (maintainer, 2026-12-13: the
+port skill "should also use, as part of validation, the language detector to
+confirm that the data is what we think it is"). `declared_vs_detected.py`
+checks the dialect; the same package's `language` task checks `xml:lang`
+against the text, for every one of the 17 languages:
+
+```bash
+mkdir -p "<formosanbank_path>/logs"   # gitignored
+PYTHONPATH="<formosanbank_path>" <python> -m QC.utilities.dialect_detector predict \
+  --task language --path "<formosanbank_path>/Corpora/<corpus_name>/XML" --top 1 \
+  > "<formosanbank_path>/logs/<corpus_name>_language_check.log"
+# one line per (declared xml:lang, guessed language) pair, with its file count:
+grep -E "^Task:|guess:|no standard tier" "<formosanbank_path>/logs/<corpus_name>_language_check.log" | paste - - \
+  | sed -E 's/.*xml:lang=([a-z]+)\).*(guess: [A-Za-z]+|no standard tier).*/\1  \2/' | sort | uniq -c
+```
+
+Every line is a question answered: the guessed language must be the one the
+code names (`trv` is Seediq *or* Truku, so both guesses agree with it; see
+`languages.csv` for the code → name map), `unknown` means the detector would
+not commit, `no standard tier` means the file had nothing to score. Quote the
+tally in the Phase 6 summary and name every file whose guess disagrees with
+its `xml:lang`, with the detector's top-3 for that file (re-run `predict` on
+the file with `--top 3`). The known benign disagreements are a text of a few
+words, Seediq ↔ Truku and Southern Amis → Sakizaya; anything else is a
+question for the operator before the PR is opened. For a language the
+dialect task does not cover, `--task fine` gives the language *and* dialect
+guess in one step. The detector is statistical and never a gate: it raises
+the question, the operator decides.
 
 **Waivers are a tool to know, not a step.** `Corpora/<corpus_name>/CodeAndDocs/qc_waivers.tsv`
 (POL-054) records a HARD finding the maintainer has ruled waived, so CI stops
@@ -435,6 +468,7 @@ Print:
 - Spot-check results
 - Cross-corpus duplicate check: match count per language + CSV path(s), or why it was skipped
 - Declared vs detected: the three tables from `declared_vs_detected.py`, every MISMATCH row called out
+- Language check: the (xml:lang, guessed language) tally from the language detector, every disagreeing file named with its top-3
 - Audio parity (if has_audio): the `validate_hf_audio.py --corpus` result line (local and, once the dataset is public, online)
 - Documentation site: registered as `<slug>` in `docs/site/corpus_pages.csv`; `build_site.py` result line
 - Stats table from `<corpus_name>_corpora_stats.csv` (audio columns pending if the audio-durations step was skipped).
