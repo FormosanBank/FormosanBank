@@ -49,12 +49,13 @@ Favorlang-Formosan*. London: Kegan Paul, Trench, Trubner & Co.
 
 ## License
 
-Public domain. The source is public domain. The XML records this as
-`copyright="public domain"`.
+**License:** public domain
+**Rights source:** Joshua Hartshorne, 2026-12-13; evidence: ask maintainer
 
-The FormosanBank rights block (the `**License:**` and `**Rights source:**`
-lines, POL-044) has not been filled in for this corpus yet: who confirmed the
-public-domain status, when, and where the evidence is are not recorded here.
+This preserves the corpus's existing public-domain designation.
+Campbell's edition was published in London in 1896 by Kegan Paul,
+Trench, Trubner & Co.; the copy used is Internet Archive item
+`cu31924026424675`. The XML records this as `copyright="public domain"`.
 
 ## Notes and caveats
 
@@ -87,19 +88,15 @@ place. Pass a FormosanBank root as the first argument, or set
 `PYTHON` to choose the interpreter; otherwise the script uses that
 FormosanBank root's `.venv/bin/python`, falling back to `python3`.
 
-This corpus does not yet have a `CodeAndDocs/provenance.json` (POL-052; it is
-listed in `provenance_pending.txt`). The published files were refreshed from
-private development commit `c07eb523f180dc1fd76887f9ad7221f1be8b2d57` and
-revalidated on 2026-08-22 against FormosanBank tooling commit
-`3a3c47c220520113f747e6a2d441494000e13c4b`, then retagged from `fos`/Siraya to
-`bzg`/Favorlang on port to match `languages.csv` and `Corpora/Latham-1862`.
-The corpus and publication metadata were revalidated on 22 August 2026 against
-the current FormosanBank tooling and completed sermon-review evidence.
+The FormosanBank commit the published XML was built against is recorded in
+[CodeAndDocs/provenance.json](CodeAndDocs/provenance.json) (POL-052), which the
+script writes at the end of each build. The build always uses the checkout it
+is given and never checks that record.
 
 ### What each step does
 
-[CodeAndDocs/generate_xml.sh](CodeAndDocs/generate_xml.sh) runs two steps and
-one check, stopping at the first error (`set -euo pipefail`).
+[CodeAndDocs/generate_xml.sh](CodeAndDocs/generate_xml.sh) runs two steps, one
+check and a provenance record, stopping at the first error (`set -euo pipefail`).
 
 #### 1. `build_xml.py --from-ledger`
 
@@ -176,5 +173,11 @@ Warnings go to `XML/cleaner_warnings.csv` (no `--warnings_dir` is passed).
 
 If `XML/cleaner_warnings.csv` or `XML/standardize_warnings.csv` exists after
 cleaning, the script prints `Unexpected warning sidecar` and exits with an
-error, so a published rebuild never carries a warning file. Otherwise it prints
-`Rebuilt Campbell Favorlang XML from the reviewed record ledger.`
+error, so a published rebuild never carries a warning file.
+
+#### 4. Provenance
+
+The script writes the FormosanBank checkout's `HEAD` commit and the date to
+[CodeAndDocs/provenance.json](CodeAndDocs/provenance.json). If that checkout is
+not a git repository it prints a note and leaves the file as it was. Then it
+prints `Rebuilt Campbell Favorlang XML from the reviewed record ledger.`
