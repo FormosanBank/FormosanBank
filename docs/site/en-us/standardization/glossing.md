@@ -30,14 +30,14 @@ The standard gloss tier differs from the original glosses in different ways, and
 
 One change is one gloss code changed on one morpheme (or on a word that is not split into morphemes), in one gloss language. Corpora that gloss in both English and Chinese count each language separately. A code changed twice (for example by the conversion table and then by a correction) counts once per step.
 
-Altogether, **156,213** changes in **19** corpora.
+Altogether, **155,968** changes in **19** corpora.
 
 | Kind | What it means | Changes | Share |
 | --- | --- | ---: | ---: |
-| Standardization | The same category under the project's code: a different name, spelling or language for one category (`AF` → `AV`, 主事焦點 → `AV`, *he*/*she* → `3SG`), or a formatting change. | 139,074 | 89.0% |
+| Standardization | The same category under the project's code: a different name, spelling or language for one category (`AF` → `AV`, 主事焦點 → `AV`, *he*/*she* → `3SG`), or a formatting change. | 139,074 | 89.2% |
 | Collapsing | Two or more categories the source keeps apart become one standard code, so a distinction the source made is no longer visible in the standard tier (it is still in the original tier). | 9,436 | 6.0% |
 | Splitting | One source label becomes different standard codes depending on the word it is on. | 796 | 0.5% |
-| Elaboration | A code is added that the source did not write, for example the voice a morpheme also marks (see [Expanded double-duty glosses](double-duty-glosses.md)). | 4,155 | 2.7% |
+| Elaboration | A code is added that the source did not write, for example the voice a morpheme also marks (see [Expanded double-duty glosses](double-duty-glosses.md)). | 3,910 | 2.5% |
 | Reanalysis | The category itself is re-identified, on an explicit ruling (for example Kavalan 處所焦點 → `PV`). | 1,333 | 0.9% |
 | Typo correction | The source gloss was a slip and the standard tier corrects it (how slips are recognized is listed below). | 1,412 | 0.9% |
 | Not classified | A change none of the tests could sort. | 7 | 0.0% |
@@ -120,7 +120,7 @@ The five most frequent source label → standard code changes of each kind (coun
 
 | Corpus | Standardization | Collapsing | Splitting | Elaboration | Reanalysis | Typo correction | Not classified | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [100 Paiwan Texts](../the-bank-architecture/corpora/HundredPaiwanTexts.md) | 13,959 | 647 | 671 | 1,329 | 0 | 0 | 0 | 16,606 |
+| [100 Paiwan Texts](../the-bank-architecture/corpora/HundredPaiwanTexts.md) | 13,959 | 647 | 671 | 1,084 | 0 | 0 | 0 | 16,361 |
 | [Akiw (2012) Sakizaya Affixes](../the-bank-architecture/corpora/sakizaya-affixes.md) | 894 | 0 | 0 | 11 | 0 | 0 | 0 | 905 |
 | [Asai et al. (2026) Kanakanavu Texts](../the-bank-architecture/corpora/ilcaa-kanakanavu-texts.md) | 795 | 165 | 0 | 385 | 0 | 8 | 0 | 1,353 |
 | [Blust (2003) Thao Dictionary](../the-bank-architecture/corpora/blust-thao-dictionary.md) | 69 | 0 | 0 | 5 | 0 | 71 | 0 | 145 |
@@ -139,7 +139,7 @@ The five most frequent source label → standard code changes of each kind (coun
 | [Wild-Lehmann (2018) Kanakanavu Texts](../the-bank-architecture/corpora/wild-lehmann-kanakanavu.md) | 53 | 2 | 0 | 14 | 0 | 8 | 0 | 77 |
 | [Wu: Amis Pa-Verbs](../the-bank-architecture/corpora/wu-amis-pa-verbs.md) | 131 | 0 | 0 | 8 | 0 | 1 | 0 | 140 |
 | [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) | 0 | 0 | 0 | 0 | 0 | 54 | 0 | 54 |
-| **All** | **139,074** | **9,436** | **796** | **4,155** | **1,333** | **1,412** | **7** | **156,213** |
+| **All** | **139,074** | **9,436** | **796** | **3,910** | **1,333** | **1,412** | **7** | **155,968** |
 
 ### How typos were recognized
 

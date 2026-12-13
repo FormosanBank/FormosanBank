@@ -11,7 +11,7 @@ First match wins:
  typo            C1 slip rows; C2a/C2b rare-for-the-item tests; C3 code left out; C4 recorded corrections/rulings;
                  C5 original-tier repairs in born-digital corpora that change the gloss (moves/re-cuts excluded)
  reanalysis      ruled list (NTU Bunun 狀態->DUR; Kanakanavu REC/重現/再現->MULT; Kavalan LF/處焦/處所焦點->PV)
- elaboration     a piece added
+ elaboration     a piece added (not POSS on a my / our word: card 4, 2026-12-13, "One standardization")
  standardization pronoun translation words; F->V (AF->AV, PF->PV ...); a Chinese label -> a Latin code unless
                  the Chinese labels themselves collapse (next line); self-gloss -> code; whole-gloss; format
  collapsing      OV rule (2+ categories -> OV); morpheme test < 50% (>=5 occurrences); the converted label is
@@ -52,6 +52,7 @@ SLIP_ROWS = {"CaU", "NMLLZ", "NMA", "NMLZㄇㄩ", "名物話", "FUF", "FU", "RLZ
              "煮格", "謝格", "SGyg格", "數格", "主性格", "F主格", "SG主格", "格"}
 REANALYSIS = {('bnn', '狀態', 'DUR'), ('xnb', 'REC', 'MULT'), ('xnb', '重現', 'MULT'), ('xnb', '再現', 'MULT'),
               ('ckv', 'LF', 'PV'), ('ckv', '處焦', 'PV'), ('ckv', '處所焦點', 'PV')}
+POSS_WORDS = {'my', 'our'}  # card 4 (2026-12-13): my / our -> ...POSS counts once, as standardization
 PRONOUN_STD = [{'he', 'she'}, {'他', '她'}, {'I', 'me', 'i'}, {'they', 'them'}, {'we', 'us'}]
 OV_CAT = {}
 for cat, labs in {'instrument': 'IF IV IS 工焦 工具焦 工具焦點 公教', 'beneficiary': 'BF BV 予焦 與焦 受惠焦 受惠焦點',
@@ -324,6 +325,11 @@ for path in sorted(RUN.glob('*.json.gz')):
                 emit(u, 2, s, t, 'typo', "C4 recorded: Tsou 'o rule (\"These are errors in NTU, almost certainly.\")", m); continue
             if corpus == 'NTUFormosanCorpus' and L == 'bnn' and t == 'OBL' and (s in ('ACC', '受格') or s_orig in ('ACC', '受格')):
                 emit(u, 2, s, t, 'typo', 'C4 ruled: "Typo. We\'re assuming that ACC doesn\'t really exist in Bunun."', m); continue
+            if not s and t == 'POSS' and POSS_WORDS & set(po):
+                # maintainer 2026-12-13, open-questions page card 4, chose "One standardization" for
+                # "my / our -> ...POSS": the word already says possessive, so POSS is not an added piece.
+                # The my -> 1SG (our -> 1PL) row is the one standardization; no elaboration row.
+                continue
             if not s:
                 if left_out(u, t): emit(u, 2, s, t, 'typo', 'C3 left out (>=90% of the item\'s other occurrences carry it)', m)
                 else: emit(u, 2, s, t, 'elaboration', 'code added', m)

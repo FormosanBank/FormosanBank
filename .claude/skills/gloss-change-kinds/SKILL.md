@@ -74,7 +74,9 @@ First match wins, in this order (`classify.py`, the step-1 and step-2 loops):
    assuming that ACC doesn't really exist in Bunun."); C5 original-tier repairs.
 2. **Reanalysis**: the ruled list `REANALYSIS` (NTU Bunun 狀態→DUR; Kanakanavu REC/重現/再現→MULT; Kavalan
    LF/處焦/處所焦點→PV; he chose the option "Keep as run: NTU reanalysis, Kavalan-Chang standardization").
-3. **Elaboration**: a piece added ("if we added .AV, then it's by definition an elaboration").
+3. **Elaboration**: a piece added ("if we added .AV, then it's by definition an elaboration"). Except `POSS`
+   on a *my* / *our* word (100 Paiwan Texts *my* → `1SG.POSS`): he chose "One standardization" (2026-12-13), so
+   only the *my* → `1SG` row is counted (`POSS_WORDS`).
 4. **Standardization**: pronoun translation words; "Replacing an "F" with a "V" is always standardization.";
    "Replacing Chinese with a latin gloss code is standardization UNLESS it meets the criteria for being a typo";
    self-gloss → code ("<um>-><AV> is standardization").
