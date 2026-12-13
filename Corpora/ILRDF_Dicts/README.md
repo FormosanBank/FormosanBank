@@ -239,7 +239,7 @@ The online dictionary's current [copyright statement](https://e-dictionary.ilrdf
 
 #### Headword files
 
-* **Roots.** An entry's root is the one ILRDF's data names; no word was segmented to find one. 203 headwords had listed roots that ended in a number. This number did not reliably suggest a distinct root -- the words in question had meanings plausibly related to the already-listed root. Thus, they were deleted.
+* **Roots.** An entry's root is the one ILRDF's data names; no word was segmented to find one. 203 headwords had listed roots that ended in a number. This number did not reliably suggest a distinct root -- the words in question had meanings plausibly related to the already-listed root. Thus, they were deleted. In Seediq, 8 headwords listed as their root a different word for the same thing, not a word they are built on (*kucu* 'shoe' listed *ramil*); those 8 roots are not written. They are listed in [`root_removals.tsv`](CodeAndDocs/dictionary_format/root_removals.tsv). In Kanakanavu, 13 roots that have no entry of their own are spelled in the source both with and without a glottal stop (`vura'ʉ-` and `vuraʉ-`, both under words for 'hit'). Each pair is one root: the entries that name either spelling point to one record, and each entry's `original_root` keeps the spelling the source gives it. The pairs are listed in [`glottal_root_only_links.tsv`](CodeAndDocs/dictionary_format/glottal_root_only_links.tsv) and the last row of [`glottal_root_links.tsv`](CodeAndDocs/dictionary_format/glottal_root_links.tsv).
 * **Voice.** `voice` on an original FORM is ILRDF's own focus label for that word, written as the source has it; two labels on one definition are joined by a period. ILRDF publishes no definition of its labels. The standard FORM's `voice` is derived from it by the shared conversion table `Glossing/ConversionTables/ILRDF_Dicts.tsv`: 主事 is AV, 受事 is PV, 處所 is LV, and 受惠, 工具 and 受益 are OV. The other six labels are not standardized, because it is not known what they mark in each language; they stay on the original FORM only. Of the 13,327 entries with a label, 12,352 have a standard voice. Where a definition pairs an unstandardized label with a standardized one, the standard FORM keeps the unstandardized label as the source writes it, in the source's order: `使役.PV` 120, `AV.使役` 83, `AV.互相` 10, `PV.使役` 3. Thao has no OV, so its one 工具 stays as written (`LV.工具`). The 975 entries without a standard voice have only unstandardized labels. How often each label is written, by language:
 
 | Label | Standard voice | Total | By language |
@@ -257,7 +257,7 @@ The online dictionary's current [copyright statement](https://e-dictionary.ilrdf
 | 時間 | not standardized | 8 | Bunun 8 |
 | 原因 | not standardized | 3 | Bunun 3 |
 
-* **Bound forms.** 1,478 entries are tagged `bound="yes"`: forms the source writes with a hyphen at an edge. 596 of them are roots the source names but gives no entry, so they have no translation. 61 are affixes that other entries name as their root; an affix that no entry names as its root has no entry.
+* **Bound forms.** 1,466 entries are tagged `bound="yes"`: forms the source writes with a hyphen at an edge. 584 of them are roots the source names but gives no entry, so they have no translation. 61 are affixes that other entries name as their root; an affix that no entry names as its root has no entry.
 
 #### Phonology and the standard tier
 
@@ -555,7 +555,10 @@ name each record by the text those steps leave on the original tier. In order:
    or Saisiyat `S`) and the marks `-` `<>`. A root that differs from an entry
    by `'` or `^` is that entry's only where the pair is listed in
    `dictionary_format/glottal_root_links.tsv` (pairs read for meaning one by
-   one); otherwise it is a root of its own. A root
+   one); two such roots with no entry are one root where the pair is listed in
+   `dictionary_format/glottal_root_only_links.tsv`; otherwise it is a root of
+   its own. A root listed for the entry in `dictionary_format/root_removals.tsv`
+   is not written. A root
    with no entry gets a record with a FORM and no translation. An entry for
    which the source names no root is its own root when other entries name
    it as their root, and has no root attributes otherwise. Where an entry of exactly
