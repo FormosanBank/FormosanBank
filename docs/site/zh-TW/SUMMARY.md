@@ -9,10 +9,8 @@
 * [FormosanBank](bei-jing/formosanbank.md)
 * [貢獻者](bei-jing/gong-xian-zhe.md)
 
-## 語料庫架構
+## 資料
 
-* [FormosanBank的XML格式](yu-liao-ku-jia-gou/formosanbank-de-xml-ge-shi.md)
-* [臺灣南島語方言](yu-liao-ku-jia-gou/tai-wan-nan-dao-yu-fang-yan.md)
 * [語料庫](yu-liao-ku-jia-gou/yu-liao-ku/README.md)
   * [族語E樂園](yu-liao-ku-jia-gou/yu-liao-ku/zu-yuele-yuan.md)
   * [原語會族語線上辭典](yu-liao-ku-jia-gou/yu-liao-ku/yuan-yu-hui-zu-yu-xian-shang-ci-dian.md)
@@ -21,6 +19,11 @@
   * [國立臺灣大學排灣語自動語音辨識](yu-liao-ku-jia-gou/yu-liao-ku/guo-li-tai-wan-da-xue-pai-wan-yu-zi-dong-yu-yin-bian-shi.md)
   * [Virginia Fey阿美語辭典](yu-liao-ku-jia-gou/yu-liao-ku/virginia-feyamei-yu-ci-dian.md)
   * [排灣故事](yu-liao-ku-jia-gou/yu-liao-ku/pai-wan-gu-shi.md)
+
+## 語料庫架構
+
+* [FormosanBank的XML格式](yu-liao-ku-jia-gou/formosanbank-de-xml-ge-shi.md)
+* [臺灣南島語方言](yu-liao-ku-jia-gou/tai-wan-nan-dao-yu-fang-yan.md)
 
 ## 其他资源
 
