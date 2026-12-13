@@ -5,5 +5,4 @@
 # shrinks: delete a line in the PR that fixes the README. A new or re-ported
 # corpus is never added.
 
-Campbell-Favorlang rights
 Whitehorn_Collection rights

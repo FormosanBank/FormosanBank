@@ -60,7 +60,7 @@ The following independent source locations were visually checked against rendere
 - English footer extraction is restricted to the detected footer on each physical page; Dutch and Favorlang body OCR are not accepted as English translation.
 - Standalone footer letters are excluded.
 - Digits and source punctuation are retained.
-- Dutch is not emitted as an alternate translation: the available Fraktur OCR is not reliable enough for a source-faithful tier.
+- Dutch is not taken from the OCR, which is not reliable enough for the Fraktur column. It was read line by line from the page scans (`CodeAndDocs/dutch_page_lines.tsv`) and is added at XML-writing time from `CodeAndDocs/dutch_translations.tsv`.
 - `CodeAndDocs/diplomatic_diacritics.tsv` records 1951 source-backed diacritic restorations. Each entry is supported by multi-scale raster consensus, repeated-form corroboration, or a rendered source crop.
 - `CodeAndDocs/source_checks.tsv` records 29 independent source-to-XML checks across the original and translation tiers, spanning printed pages 1-101.
 - `CodeAndDocs/diacritic_review_queue.tsv` records 68 one-scale or conflicting candidates that were deliberately not applied without independent support.
