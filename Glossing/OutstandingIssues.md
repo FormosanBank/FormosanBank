@@ -6,6 +6,7 @@ the bottom with their ruling.
 
 ## Open
 
+- **"become" affixes outside Kanakanavu ara-, and Bunun *min* on a word that already has a voice gloss** (2026-12-13). Maintainer (chat, relayed by the Lemmatization session): "Affixes, circumfixes, and infixes that are glossed as "become" can be standardized to COS. But we should avoid turning headwords into COS." and "Agreed that NTU's min is glossed COS.AV." Applied: Kanakanavu *ara* in ILCAA-Kanakanavu-Texts and Song-Kanakanavu-Grammar, and NTU Bunun *min* where the word has no other voice gloss (90 of 94). Not applied, awaiting his choice: 79 other morphemes in affix position glossed become / 變成 / 變 (Kanakanavu ala, ari, araa, tu, pita, a 22; Rukai 23; Amis 20; Sakizaya 6; Atayal 3; Kavalan 3; Seediq 1; Truku 1), and the 2 Bunun *min* whose word already carries a voice gloss (m-al-min-ataz, m = AF; min glossed 主焦 / become).
 - **Case before person in two corpora** (found 2026-12-12 while switching One Hundred Paiwan Texts to person-number
   first). Most standard tiers write person-number before case (`1SG.GEN` and similar: about 29,900 genitive, 19,400
   nominative, 1,700 possessive). Two corpora keep their source's case-first order: Wild-Lehmann-Kanakanavu, 116 standard
