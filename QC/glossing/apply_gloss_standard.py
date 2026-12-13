@@ -51,7 +51,8 @@ without these lines converts exactly as before.
 A rules file may also declare ``<exact gloss>  WHOLE-GLOSS→<CODE>``: a gloss (or gloss segment) that is exactly
 ``<exact gloss>`` (after stripping outer whitespace) becomes ``<CODE>`` (maintainer, 2026-11-16, unvoiced-verbs audit
 whole_gloss_rule_r8: "Yes"), e.g. Yedda ``ligature (LIG)`` -> LNK, HPS ``(name)`` -> PN. The pattern is literal text,
-not a regular expression, and nothing but an exact match converts.
+not a regular expression, and nothing but an exact match converts. ``<exact gloss>&+dialect=A|B  WHOLE-GLOSS→<CODE>``
+converts only in text of those dialects (see ``+dialect`` below); no other condition is accepted on a WHOLE-GLOSS line.
 A rules file may declare ``<form>@<Language>  TWIN-VOICE``: on a morpheme of that language whose original FORM is
 <form> (affix marks removed), when one gloss language's new standard only repeats the form (``<m>``) and the other
 language's standard is a voice code and nothing else (``<AV>``), the voice code replaces the self-gloss (maintainer,
@@ -64,7 +65,10 @@ no voice code in any original gloss, voice fused into a lexical gloss included (
 the target listed first in the rules file wins and the others see a voiced word (maintainer 2026-12-12: "Do the
 engine fix, it's approved."); ``>A|B`` = the NEXT word in the
 same sentence has atom A or B in its original gloss; ``!>X|Y`` = it has none of them (maintainer, 2026-11-24, Paiwan a
-page q1: "NLK before a voice-marked word for sure."), e.g. HPS ``c&+free&>af|pf|lf|if&!>nom  CONTEXT-CONVERT→LNK``.
+page q1: "NLK before a voice-marked word for sure."), e.g. HPS ``c&+free&>af|pf|lf|if&!>nom  CONTEXT-CONVERT→LNK``;
+``+dialect=A|B`` = the word's S has dialect A or B (the TEXT's dialect when the S has none; no dialect never matches),
+so a rule can be limited to the dialects whose grammars justify it (maintainer 2026-12-12, HPS bound-pronoun page
+card A: "Agreed.").
 ``--redo-changed`` re-derives EXISTING standard glosses: one is replaced only if it is exactly what this tool
 produced before these rules (so hand-made standards stay untouched) and the new rules change it.
 
@@ -104,6 +108,7 @@ ISO_TO_LANGUAGE = {
 
 
 VOICES = ("AV", "PV", "LV", "OV")
+DIALECT_MARK = "#dialect:"   # context mark: the word's dialect, for +dialect=A|B
 LEXICAL = re.compile(r"[a-z\u3400-\u9fff]")
 RULE7_GROUP = re.compile(r"(?<=\S)[(（]([^()（）]+)[)）]")
 RULE7_GROUP_SPACED = re.compile(r"\s*[(（]([^()（）]+)[)）]")
@@ -199,6 +204,10 @@ def context_matches(pattern: str, context_forms) -> bool:
     if pattern == "+free":
         # Reserved: the word is a single morpheme (the complement of +bound).
         return "#multi" not in context_forms
+    if pattern.startswith("+dialect="):
+        # Reserved: the word's sentence (or, failing that, its TEXT) has one of these dialect attributes
+        # (maintainer 2026-12-12, HPS bound-pronoun page card A: "Agreed."). No dialect: never matches.
+        return any(DIALECT_MARK + d in context_forms for d in pattern[len("+dialect="):].split("|"))
     if pattern.startswith("!>"):
         # Reserved: the NEXT word's original gloss has none of these atoms.
         return not any("#next:" + a in context_forms for a in pattern[2:].split("|"))
@@ -260,6 +269,8 @@ class Rules:
         self.infix_gloss_brackets = False
         self.add_rules: dict[tuple[str, str], str] = {}     # (word stem, morpheme gloss) -> voice
         self.whole_gloss: dict[str, str] = {}               # exact whole gloss -> standard
+        # exact whole gloss -> [(dialects, standard)]: WHOLE-GLOSS lines limited by +dialect=A|B
+        self.whole_gloss_limited: dict[str, list[tuple[frozenset, str]]] = {}
         self.atom_runs: list[tuple[tuple[str, ...], str | None]] = []   # ATOMS→X / ATOMS-KEEP (None)
         self.twin_voice: set[tuple[str, str]] = set()      # (form core, language) for TWIN-VOICE
         with open(path, newline="", encoding="utf-8") as handle:
@@ -280,7 +291,18 @@ class Rules:
                     continue
                 whole = re.fullmatch(r"WHOLE-GLOSS→(\S+)", repl)
                 if whole:
-                    self.whole_gloss[pat.strip()] = whole.group(1)
+                    gloss_text, *conditions = pat.split("&")
+                    if not conditions:
+                        self.whole_gloss[gloss_text.strip()] = whole.group(1)
+                        continue
+                    # "<gloss>&+dialect=A|B": only in text of those dialects (maintainer 2026-12-12, HPS
+                    # bound-pronoun page card A: "Agreed."). No other condition on a whole-gloss rule.
+                    if len(conditions) != 1 or not conditions[0].strip().startswith("+dialect="):
+                        raise SystemExit(f"{path}: a WHOLE-GLOSS rule takes no condition but one "
+                                         f"+dialect=A|B: {pat!r}")
+                    dialects = frozenset(conditions[0].strip()[len("+dialect="):].split("|"))
+                    self.whole_gloss_limited.setdefault(gloss_text.strip(), []).append(
+                        (dialects, whole.group(1)))
                     continue
                 if repl == "RULE7-PARENS":
                     self.rule7_parens = True
@@ -326,11 +348,22 @@ class Rules:
         # RULE7-PARENS mask in convert_gloss.
         self.embedded_res = [re.compile(p) for p in embedded]
         self.context_atoms = {a for a, _f, _t, _l in self.context_rules}
+        # Words need a context (cores) when any rule can test one: context rules, or dialect-limited whole glosses.
+        self.needs_context = bool(self.context_rules or self.whole_gloss_limited)
         self.atom_runs_sorted = sorted(self.atom_runs, key=lambda r: -len(r[0]))
         sep = "|".join(self.separators) or r"\."
         self.split_re = re.compile(f"({sep})")
         self.residue_re = re.compile(f"[{re.escape(self.residue_chars)}]") \
             if self.residue_chars else None
+
+    def whole_for(self, text: str, context_forms) -> str | None:
+        """The WHOLE-GLOSS code for an exact gloss text: a dialect-limited line whose dialect is the word's, else
+        an unlimited line, else None."""
+        text = text.strip()
+        for dialects, code in self.whole_gloss_limited.get(text, ()):
+            if any(DIALECT_MARK + d in context_forms for d in dialects):
+                return code
+        return self.whole_gloss.get(text)
 
 
 def convert_gloss(gloss: str, table: Table, rules: Rules, language: str,
@@ -346,15 +379,16 @@ def convert_gloss(gloss: str, table: Table, rules: Rules, language: str,
     RULE7-PARENS code-only groups after a gloss (masked; with -SPACED, also
     after whitespace, which is dropped); the residue check on what is left;
     conversion; the voice restyle."""
-    if gloss.strip() in rules.whole_gloss:
-        return rules.whole_gloss[gloss.strip()], False, ""
+    whole = rules.whole_for(gloss, context_forms)
+    if whole is not None:
+        return whole, False, ""
     original = gloss
-    if rules.whole_gloss:
+    if rules.whole_gloss or rules.whole_gloss_limited:
         # A WHOLE-GLOSS text that is exactly one piece between separators converts too, before the residue check
         # (maintainer 2026-11-28, PERF/NMLZ page card hps_pieces: "Approve the shared-tool change; rebuild HPS
         # (2 word glosses change)"): HPS go<perf>-(place)-nom -> go<PFV>-PN-NMLZ, (name)-(name) -> PN-PN.
         parts = rules.split_re.split(gloss)
-        gloss = "".join(rules.whole_gloss.get(p.strip(), p) if i % 2 == 0 else p for i, p in enumerate(parts))
+        gloss = "".join((rules.whole_for(p, context_forms) or p) if i % 2 == 0 else p for i, p in enumerate(parts))
     note = ""
     for cre in rules.embedded_res:   # 他（屬格） → 他.屬格 (before the Rule 7 mask)
         gloss = cre.sub(lambda m: "." + m.group(1), gloss)
@@ -557,6 +591,12 @@ def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
         ws = parent.findall("W")
         for a, b in zip(ws, ws[1:]):
             next_word[id(a)] = b
+    word_dialect = {}
+    for sentence in root.iter("S"):
+        dialect = sentence.get("dialect") or root.get("dialect")
+        if dialect:
+            for w in sentence.iter("W"):
+                word_dialect[id(w)] = dialect
     for sentence in root.iter("S"):
         # POL-066: a single-word entry with no W tier carries voice on its own FORM
         if sentence.find("W") is None:
@@ -566,8 +606,10 @@ def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
         if voice_only:
             continue
         morphs = word.findall("M")
-        if rules.context_rules:
+        if rules.needs_context:
             cores = set()
+            if id(word) in word_dialect:
+                cores.add(DIALECT_MARK + word_dialect[id(word)])
             for i, m in enumerate(morphs):
                 for f in m.findall("FORM"):
                     if not f.text:

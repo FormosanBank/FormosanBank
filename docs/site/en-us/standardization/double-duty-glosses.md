@@ -4,7 +4,7 @@ icon: arrows-split-up-and-left
 
 # Expanded double-duty glosses
 
-**Last updated: 2026-12-12.** This page is written by hand, **not** kept up to date
+**Last updated: 2026-12-13.** This page is written by hand, **not** kept up to date
 automatically; the counts below were measured between 2026-11-30 and that date and
 may be stale. (The
 site build does verify that every expansion rule in the conversion tables has an
@@ -106,6 +106,22 @@ verbs do not.
 | Language | Rule | Corpus | Words |
 | --- | --- | --- | --- |
 | Thao | *ma-* glossed bare `F` (future) → `FUT.AV`, plus the lexicalized futures *malhinuna*, *mataqaz*. Applies only to this corpus's glossing. | Blust-Thao-Dictionary | **118**† |
+
+### Case on pronouns (HPS) → `1SG.GEN`, `INCL.GEN`, `EXCL.GEN`, `1SG.NOM`, `INCL.NOM`
+
+These add **case**, not voice, to Paiwan pronouns that the source glosses by person
+alone. The rule writes the case after the person-number (`INCL.GEN` on the
+clusivity atom of *we(inc)* gives `1PL.INCL.GEN`). Only Central and Northern texts,
+where a grammar of that dialect supports the label; which pronouns were left
+unlabelled, and why, is in the corpus README.
+
+| Language | Rule | Corpus | Words |
+| --- | --- | --- | --- |
+| Paiwan | *ku* glossed I, right before a word with a non-actor-voice affix (pf, lf, if, perf) that is not nominalized → `1SG.GEN` | HundredPaiwanStories | **52** |
+| Paiwan | *tja* glossed we(inc), same position → `INCL.GEN` (`1PL.INCL.GEN`) | HundredPaiwanStories | **62** |
+| Paiwan | *nia* glossed we(exc), same position → `EXCL.GEN` (`1PL.EXCL.GEN`) | HundredPaiwanStories | **15** |
+| Paiwan | *ke* glossed I after *sa* / *sa-na* (Northern; Whitehorn's sketch) → `1SG.NOM` | HundredPaiwanStories | **5** |
+| Paiwan | *tje* glossed we(inc) after *sa* / *sa-na*, not before a non-actor-voice word (Northern) → `INCL.NOM` (`1PL.INCL.NOM`) | HundredPaiwanStories | **2** |
 
 ## What is deliberately *not* expanded
 

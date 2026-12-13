@@ -1256,3 +1256,74 @@ def test_voice_attribute_cluster_is_converted_code_by_code(tmp_path):
     out = _run_voice(d, t, r, "--voice-attribute-only")
     assert _voices(d) == {"w1": "AV/LV", "w2": "AV.LV", "w3": "AV/FIL", "w4": "使役.LV", "w5": None, "w6": None}
     assert "voice_attribute_standardized=4" in out and "voice_attribute_unmapped=2" in out
+
+
+# ---- +dialect=A|B (maintainer 2026-12-12, HPS bound-pronoun page card A: "Agreed." to a shared-tool change adding
+# "a +dialect=Central|Northern condition on rule lines"): a rule fires only in text whose dialect is listed ----
+
+DIALECT_TABLE = [
+    ("I", "10", "CONVERT", "1SG", "ruling", "", ""),
+]
+DIALECT_RULES = [
+    (r"\.", "KEEP-SEPARATOR", "period"),
+    ("-", "KEEP-SEPARATOR", "hyphen"),
+    (r"[()\[\]（）]", "INVESTIGATE", "parentheses are residue"),
+    ("I&ku&+free&+dialect=Central|Northern", "CONTEXT-CONVERT→1SG.GEN", "dialect-limited context rule"),
+    ("my&+dialect=Central|Northern", "WHOLE-GLOSS→1SG.POSS", "dialect-limited whole-gloss rule"),
+    ("our(inc)", "WHOLE-GLOSS→1PL.INCL.POSS", "whole-gloss rule with no condition"),
+]
+
+
+def make_dialect_corpus(tmp_path, files, rules=DIALECT_RULES):
+    """files: {name: (TEXT dialect or None, S dialect or None)}; each file holds ku 'I', ku 'my', tja 'our(inc)'."""
+    d = tmp_path / "XML"
+    d.mkdir(parents=True, exist_ok=True)
+    for name, (text_dialect, s_dialect) in files.items():
+        td = f' dialect="{text_dialect}"' if text_dialect else ""
+        sd = f' dialect="{s_dialect}"' if s_dialect else ""
+        (d / name).write_text(
+            f'<TEXT xml:lang="pwn"{td} id="t1"><S id="s1"{sd}><FORM kindOf="original">x</FORM>'
+            + _w("w1", "ku", "I") + _w("w2", "ku", "my") + _w("w3", "tja", "our(inc)")
+            + "</S></TEXT>", encoding="utf-8")
+    t, r = tmp_path / "table.tsv", tmp_path / "rules.tsv"
+    for path, head, rows in ((t, ["source_code", "count", "status", "standard", "basis", "notes",
+                                  "language_overrides"], DIALECT_TABLE),
+                             (r, ["pattern", "replacement", "description"], rules)):
+        with open(path, "w", newline="", encoding="utf-8") as h:
+            w = csv.writer(h, delimiter="\t", lineterminator="\n")
+            w.writerow(head)
+            w.writerows(rows)
+    return d, t, r
+
+
+def standards_of(path):
+    root = ET.parse(path).getroot()
+    return {m.get("id"): [tr.text for tr in m.findall("TRANSL") if tr.get("kindOf") == "standard"]
+            for m in root.iter("M")}
+
+
+def test_dialect_condition_limits_context_and_whole_gloss_rules(tmp_path):
+    d, t, r = make_dialect_corpus(tmp_path, {"central.xml": ("Central", None), "northern.xml": ("Northern", None),
+                                             "southern.xml": ("Southern", None), "none.xml": (None, None)})
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    for name in ("central.xml", "northern.xml"):
+        assert standards_of(d / name) == {"w1m1": ["1SG.GEN"], "w2m1": ["1SG.POSS"], "w3m1": ["1PL.INCL.POSS"]}, name
+    for name in ("southern.xml", "none.xml"):     # not listed / no dialect at all: the limited rules do not fire
+        assert standards_of(d / name) == {"w1m1": ["1SG"], "w2m1": ["my"], "w3m1": ["1PL.INCL.POSS"]}, name
+
+
+def test_dialect_on_the_sentence_overrides_the_text(tmp_path):
+    d, t, r = make_dialect_corpus(tmp_path, {"a.xml": ("Southern", "Northern"), "b.xml": ("Central", "Eastern")})
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    assert standards_of(d / "a.xml")["w1m1"] == ["1SG.GEN"]
+    assert standards_of(d / "b.xml")["w1m1"] == ["1SG"]
+
+
+def test_whole_gloss_accepts_only_a_dialect_condition(tmp_path):
+    d, t, r = make_dialect_corpus(tmp_path, {"a.xml": ("Central", None)},
+                                  rules=DIALECT_RULES + [("your(s)&+free", "WHOLE-GLOSS→2SG.POSS", "not allowed")])
+    p = run(d, t, r)
+    assert p.returncode != 0
+    assert "WHOLE-GLOSS" in (p.stderr + p.stdout) and "+dialect" in (p.stderr + p.stdout)
