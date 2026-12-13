@@ -243,6 +243,12 @@ languages:
       - corpus: Wikipedias
         basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
         evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
+      - corpus: ILRDF_LittlePrinceTalkingLeaf
+        scope: both books (The Little Prince, The Talking Leaf)
+        basis: >-
+          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
+          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
+        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ---------------------------------------------------------------- Atayal
   - language: Atayal
@@ -304,6 +310,12 @@ languages:
       - corpus: Wikipedias
         basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
         evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
+      - corpus: ILRDF_LittlePrinceTalkingLeaf
+        scope: both books (The Little Prince, The Talking Leaf)
+        basis: >-
+          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
+          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
+        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ---------------------------------------------------------------- Seediq
   - language: Seediq
@@ -382,6 +394,12 @@ languages:
       - corpus: Wikipedias
         basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
         evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
+      - corpus: ILRDF_LittlePrinceTalkingLeaf
+        scope: both books (The Little Prince, The Talking Leaf)
+        basis: >-
+          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
+          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
+        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ----------------------------------------------------------------- Bunun
   - language: Bunun
@@ -424,6 +442,13 @@ languages:
           - corpus: Presidential_Apologies
             basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
             evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+    unassigned:
+      - corpus: ILRDF_LittlePrinceTalkingLeaf
+        scope: both books (The Little Prince, The Talking Leaf)
+        basis: >-
+          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
+          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
+        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ---------------------------------------------------------------- Paiwan
   - language: Paiwan
@@ -745,6 +770,12 @@ languages:
       - corpus: Wikipedias
         basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
         evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
+      - corpus: ILRDF_LittlePrinceTalkingLeaf
+        scope: both books (The Little Prince, The Talking Leaf)
+        basis: >-
+          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
+          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
+        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ----------------------------------------------------------------- Rukai
   - language: Rukai
@@ -815,6 +846,13 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 32 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+    unassigned:
+      - corpus: ILRDF_LittlePrinceTalkingLeaf
+        scope: both books (The Little Prince, The Talking Leaf)
+        basis: >-
+          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
+          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
+        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ---------------------------------------------------------------- Puyuma
   - language: Puyuma
@@ -850,6 +888,13 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 41 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+    unassigned:
+      - corpus: ILRDF_LittlePrinceTalkingLeaf
+        scope: both books (The Little Prince, The Talking Leaf)
+        basis: >-
+          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
+          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
+        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ----------------------------------------------------------------- Pazeh
   - language: Pazeh
