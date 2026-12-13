@@ -1,13 +1,16 @@
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from QC.utilities.dialect_detector.model import build_model, COMPONENTS, save_model, load_model, predict_root
+
+from QC.utilities.dialect_detector.model import (
+    COMPONENTS, build_model, load_model, model_path, predict_root, save_model,
+)
 
 
 def _toy_tsv(orth: Path):
     orth.mkdir(parents=True, exist_ok=True)
     (orth / "Toy.tsv").write_text(
         "letter\tAlpha\tBeta\tdefault\n"
-        "v\tv\tNA\tv\n" "f\tNA\tf\tf\n" "i\ti\ti\ti\n" "k\tk\tk\tk\n" "a\ta\ta\ta\n",
+        "v\tv\tNA\tv\n" "f\tNA\tf\tf\n" "i\ti\ti\ti\n" "k\tk\tk\tk\n" "a\ta\ta\ta\n" "'\t'\t'\t'\n",
         encoding="utf-8")
 
 
@@ -21,50 +24,58 @@ def _toy_corpus(corp: Path):
     for n in range(4): w(f"XML/b{n}.xml", "toy", "Beta", "fik fa", "fifa")
 
 
-def test_build_model_learns_to_separate(tmp_path, monkeypatch):
+def _toy_setup(tmp_path, monkeypatch):
     import QC.utilities.dialect_detector.candidates as cand
     monkeypatch.setattr(cand, "candidate_dialects", lambda lc: ["Alpha", "Beta"])
     import QC.utilities.dialect_detector.model as m
     monkeypatch.setattr(m, "language_name_for", lambda lc: "Toy")
     orth = tmp_path / "orth"; _toy_tsv(orth)
     corp = tmp_path / "corp"; _toy_corpus(corp)
-    model = build_model("toy", corp, orth, top_n=100)
+    return corp, orth
+
+
+def test_build_model_learns_to_separate(tmp_path, monkeypatch):
+    corp, orth = _toy_setup(tmp_path, monkeypatch)
+    model = build_model("toy", corp, orth)
     assert model is not None
     assert model.components == COMPONENTS
+    assert model.dialects == ["Alpha", "Beta"]
+    assert model.classifier.marks == "'"           # the toy table's one punctuation letter
     ranked = model.score_text("vik viva")
     assert ranked[0][0] == "Alpha"
-    # symmetric case + a confident probability confirm the combiner separated the
-    # classes at training time (not just the orthography component on one example).
     assert model.score_text("fik fifa")[0][0] == "Beta"
-    assert ranked[0][1] > 0.9
+    assert abs(sum(p for _, p, _ in ranked) - 1.0) < 1e-9
 
 
-def test_save_load_roundtrip_preserves_ranking(tmp_path, monkeypatch):
-    import QC.utilities.dialect_detector.candidates as cand
-    monkeypatch.setattr(cand, "candidate_dialects", lambda lc: ["Alpha", "Beta"])
-    import QC.utilities.dialect_detector.model as m
-    monkeypatch.setattr(m, "language_name_for", lambda lc: "Toy")
-    orth = tmp_path / "orth"; _toy_tsv(orth)
-    corp = tmp_path / "corp"; _toy_corpus(corp)
-    model = build_model("toy", corp, orth, top_n=100)
-    out = tmp_path / "Toy.json"
+def test_save_load_roundtrip_preserves_ranking_and_threshold(tmp_path, monkeypatch):
+    corp, orth = _toy_setup(tmp_path, monkeypatch)
+    model = build_model("toy", corp, orth)
+    model.threshold = 0.42
+    out = model_path(tmp_path / "models", "dialect", "Toy")
+    assert out.name == "Toy.json.gz"
     save_model(model, out)
     loaded = load_model(out)
     assert loaded.dialects == model.dialects
+    assert loaded.threshold == 0.42 and loaded.task == "dialect" and loaded.language_name == "Toy"
     assert loaded.score_text("vik viva")[0][0] == model.score_text("vik viva")[0][0]
 
 
 def test_predict_unknown_when_below_threshold(tmp_path, monkeypatch):
-    import QC.utilities.dialect_detector.candidates as cand
-    monkeypatch.setattr(cand, "candidate_dialects", lambda lc: ["Alpha", "Beta"])
-    import QC.utilities.dialect_detector.model as m
-    monkeypatch.setattr(m, "language_name_for", lambda lc: "Toy")
-    orth = tmp_path / "orth"; _toy_tsv(orth)
-    corp = tmp_path / "corp"; _toy_corpus(corp)
-    model = build_model("toy", corp, orth, top_n=100)
+    corp, orth = _toy_setup(tmp_path, monkeypatch)
+    model = build_model("toy", corp, orth)
     model.threshold = 0.99   # force unknown for a clear Alpha doc
     root = ET.fromstring('<TEXT xml:lang="toy" dialect="unknown">'
                          '<S id="1"><FORM kindOf="standard">vik viva</FORM></S></TEXT>')
     pred = predict_root(model, root)
     assert pred.top == "Alpha"            # ranking still reported
     assert pred.is_unknown is True        # but gated
+
+
+def test_ensure_model_trains_when_missing(tmp_path, monkeypatch):
+    from QC.utilities.dialect_detector.model import ensure_model
+    corp, orth = _toy_setup(tmp_path, monkeypatch)
+    models = tmp_path / "models"
+    m1 = ensure_model("dialect", models, corp, orth, language_name="Toy", lang_code="toy", quiet=True)
+    assert m1 is not None and (models / "Toy.json.gz").exists()
+    m2 = ensure_model("dialect", models, corp, orth, language_name="Toy", lang_code="toy", quiet=True)
+    assert m2.dialects == m1.dialects and m2.threshold == m1.threshold

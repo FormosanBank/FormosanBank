@@ -1,12 +1,23 @@
+"""Held-out evaluation: stratified round-robin folds, forced-choice accuracy,
+macro-F1 from the confusion matrix, and the ``unknown``-threshold calibration
+(coverage at >= 0.95 accuracy on the documents the model commits to)."""
 from __future__ import annotations
 
+import time
 import warnings
-from pathlib import Path
 from collections import defaultdict
+from pathlib import Path
+
+import numpy as np
+
 from QC.utilities.dialect_detector.data import iter_labeled_documents
+from QC.utilities.dialect_detector.ngram import NgramClassifier, View
+from QC.utilities.dialect_detector.tokenize import WORD_SEP, all_letter_marks, letter_marks
 
 
 def evaluate_language(lang_code: str, model, corpora_path: Path) -> dict:
+    """Apparent (train = test) accuracy of a dialect model. Optimistic; use
+    cross_validate for honest numbers."""
     kept, dropped = iter_labeled_documents(corpora_path, lang_code)
     if dropped:
         warnings.warn(
@@ -75,9 +86,7 @@ def calibrate_threshold(records, precision_floor: float = 0.95) -> float:
     precision_floor (ties broken toward the lower threshold = more coverage). If
     no threshold reaches the floor at any coverage, falls back to the threshold
     that maximises accuracy-on-committed, tie-broken toward a HIGHER threshold
-    (fewer, more-confident commits) — i.e. when the precision floor is
-    unreachable the detector stays selective rather than emitting low-precision
-    guesses.
+    (fewer, more-confident commits).
     """
     if not records:
         return 0.5
@@ -105,8 +114,7 @@ def calibrate_threshold(records, precision_floor: float = 0.95) -> float:
 
 def _fold_assignment(kept, present, k):
     """Per-dialect round-robin fold labels (deterministic by path)."""
-    from collections import defaultdict as _dd
-    by_dialect = _dd(list)
+    by_dialect = defaultdict(list)
     for doc in kept:
         by_dialect[doc.dialect].append(doc)
     labeled = []  # (doc, fold)
@@ -116,55 +124,122 @@ def _fold_assignment(kept, present, k):
     return labeled
 
 
-def cross_validate(lang_code, corpora_path, orthographies_path, k: int = 5,
-                   top_n: int = 2000) -> dict | None:
-    """Honest held-out evaluation: stratified per-dialect K-fold, refitting the
-    profiles AND combiner on each fold's training split (no test leakage).
+def fold_assignment(labels: list[str], paths: list, k: int) -> np.ndarray:
+    """Per-label round-robin folds, deterministic by path (the same rule as
+    _fold_assignment, for the language tasks)."""
+    folds = np.zeros(len(labels), dtype=np.int64)
+    by_label: dict[str, list[int]] = defaultdict(list)
+    for i, l in enumerate(labels):
+        by_label[l].append(i)
+    for l in sorted(by_label):
+        for j, i in enumerate(sorted(by_label[l], key=lambda i: str(paths[i]))):
+            folds[i] = j % k
+    return folds
 
-    Returns {language, n, top1, confusion, records}, where `records` is a list
-    of (top_prob, is_correct) for threshold calibration. None if the language is
-    out of scope or has <2 attested dialects.
-    """
-    from QC.utilities.dialect_detector.model import (
-        fit_model_from_docs, language_name_for,
-    )
-    from QC.utilities.dialect_detector.graphemes import load_letter_inventories
+
+def summarise(true: list[str], pred: list[str], prob: list[float], precision_floor: float = 0.95) -> dict:
+    """Confusion, metrics, and the calibrated threshold with its coverage."""
+    confusion: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    for t, p in zip(true, pred):
+        confusion[t][p] += 1
+    conf = {k: dict(v) for k, v in confusion.items()}
+    records = [(pr, t == p) for t, p, pr in zip(true, pred, prob)]
+    thr = calibrate_threshold(records, precision_floor) if records else 0.5
+    committed = [c for pr, c in records if pr >= thr]
+    return {
+        "n": len(true),
+        "top1": sum(1 for t, p in zip(true, pred) if t == p) / len(true) if true else 0.0,
+        "metrics": metrics_from_confusion(conf),
+        "confusion": conf,
+        "threshold": thr,
+        "coverage": len(committed) / len(records) if records else 0.0,
+        "accuracy_committed": sum(committed) / len(committed) if committed else 0.0,
+        "records": records,
+    }
+
+
+def _featurise(texts, char_n, word_n, marks):
+    cv = View("char", char_n, "", marks)
+    wv = View("word", word_n, WORD_SEP, marks)
+    return cv, wv, cv.matrix(texts), wv.matrix(texts)
+
+
+def _run_folds(texts, labels, paths, folds, k, char_n, word_n, delta, marks, extra=None):
+    cv, wv, Xc, Xw = _featurise(texts, char_n, word_n, marks)
+    rows = []
+    for f in range(k):
+        tr = np.flatnonzero(folds != f)
+        te = np.flatnonzero(folds == f)
+        if len(te) == 0 or len({labels[i] for i in tr}) < 2:
+            continue
+        clf = NgramClassifier.fit([""] * len(tr), [labels[i] for i in tr], char_n, word_n, delta,
+                                  marks=marks, char_view=cv, word_view=wv, Xc=Xc[tr], Xw=Xw[tr])
+        s = clf.score_matrices(Xc[te], Xw[te])
+        for j, i in enumerate(te):
+            kk = int(np.argmax(s["proba"][j]))
+            row = {"path": str(paths[i]), "true": labels[i], "fold": int(f),
+                   "pred": clf.classes[kk], "prob": float(s["proba"][j, kk])}
+            if extra:
+                row.update(extra(i))
+            rows.append(row)
+    return rows
+
+
+def cross_validate(lang_code, corpora_path, orthographies_path, k: int = 5,
+                   delta: float = 0.01, char_n: int = 2, word_n: int = 2) -> dict | None:
+    """Honest held-out evaluation of the dialect task: stratified per-dialect
+    K-fold, refitting on each fold's training split. Returns {language, n,
+    top1, metrics, confusion, threshold, coverage, accuracy_committed,
+    records, rows}; `records` is a list of (top_prob, is_correct) for threshold
+    calibration and `rows` has one entry per document. None if the language is
+    out of scope or has fewer than two attested dialects."""
+    from QC.utilities.dialect_detector.model import language_name_for
 
     name = language_name_for(lang_code)
     if name is None:
-        return None
-    inventories = load_letter_inventories(name, orthographies_path)
-    if not inventories:
         return None
     kept, _dropped = iter_labeled_documents(corpora_path, lang_code)
     present = sorted({d.dialect for d in kept})
     if len(present) < 2:
         return None
     labeled = _fold_assignment(kept, present, k)
+    docs = [d for d, _ in labeled]
+    folds = np.asarray([f for _, f in labeled])
+    marks = letter_marks(Path(orthographies_path) / f"{name}.tsv")
+    t0 = time.time()
+    rows = _run_folds([d.text for d in docs], [d.dialect for d in docs], [d.path for d in docs],
+                      folds, k, char_n, word_n, delta, marks)
+    out = summarise([r["true"] for r in rows], [r["pred"] for r in rows], [r["prob"] for r in rows])
+    out.update({"language": name, "lang_code": lang_code, "k": k, "classes": present,
+                "config": {"char_n": char_n, "word_n": word_n, "delta": delta, "marks": marks},
+                "seconds": round(time.time() - t0, 1), "rows": rows})
+    return out
 
-    confusion: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
-    records: list[tuple[float, bool]] = []
-    for f in range(k):
-        train = [doc for doc, fold in labeled if fold != f]
-        test = [doc for doc, fold in labeled if fold == f]
-        if not test:
-            continue
-        model = fit_model_from_docs(lang_code, name, inventories, train, top_n=top_n)
-        if model is None:
-            continue
-        for doc in test:
-            ranked = model.score_text(doc.text)
-            if not ranked:
-                continue
-            pred, prob, _ = ranked[0]
-            confusion[doc.dialect][pred] += 1
-            records.append((prob, pred == doc.dialect))
-    n = len(records)
-    top1 = sum(1 for _, c in records if c) / n if n else 0.0
-    return {
-        "language": name,
-        "n": n,
-        "top1": top1,
-        "confusion": {kk: dict(vv) for kk, vv in confusion.items()},
-        "records": records,
-    }
+
+def cross_validate_language(docs, task: str, orthographies_path: Path, k: int = 5,
+                            delta: float = 0.01, char_n: int = 2, word_n: int = 2) -> dict:
+    """Held-out evaluation of the ``language`` or ``fine`` task over `docs`
+    (from data.all_docs). For ``fine`` the result also carries
+    ``as_language``: the same predictions with the dialect dropped, so the two
+    tasks can be compared on the language question."""
+    from QC.utilities.dialect_detector.model import language_task_docs
+
+    rows_in = language_task_docs(docs, task)
+    labels = [l for l, _, _ in rows_in]
+    texts = [t for _, t, _ in rows_in]
+    paths = [d.path for _, _, d in rows_in]
+    langs = [d.language for _, _, d in rows_in]
+    folds = fold_assignment(labels, paths, k)
+    marks = all_letter_marks(orthographies_path)
+    t0 = time.time()
+    rows = _run_folds(texts, labels, paths, folds, k, char_n, word_n, delta, marks,
+                      extra=lambda i: {"language": langs[i]})
+    out = summarise([r["true"] for r in rows], [r["pred"] for r in rows], [r["prob"] for r in rows])
+    out.update({"task": task, "k": k, "classes": sorted(set(labels)),
+                "config": {"char_n": char_n, "word_n": word_n, "delta": delta, "marks": marks},
+                "seconds": round(time.time() - t0, 1), "rows": rows})
+    if task == "fine":
+        out["as_language"] = summarise([r["language"] for r in rows],
+                                       [r["pred"].split("/")[0] for r in rows],
+                                       [r["prob"] for r in rows])
+    return out

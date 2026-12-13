@@ -11,7 +11,7 @@ Two declarations are made about every corpus, and both fail silently when wrong:
 This script sets each declaration beside what the two detectors say about the
 text, one table per question, so a port audit can quote it:
 
-  dialect      QC/utilities/dialect_detector, per file on the standard tier,
+  dialect      QC/utilities/dialect_detector (n-gram models, trained on demand), per file on the standard tier,
                against TEXT/@dialect (languages with a trained model only)
   orthography  QC/utilities/orthography_detector on the ORIGINAL tier, files
                pooled per declared dialect, against the declared source
@@ -147,13 +147,13 @@ def _model_predictor(models_dir: Path):
         if name is None:
             return None
         if name not in cache:
-            path = models_dir / f"{name}.json"
-            cache[name] = None
-            if path.exists():
-                try:
-                    cache[name] = M.load_model(path)
-                except (json.JSONDecodeError, KeyError, OSError):
-                    cache[name] = None
+            # loads <models_dir>/<Language>.json.gz, training it first if absent
+            try:
+                cache[name] = M.ensure_model("dialect", models_dir, REPO_ROOT / "Corpora",
+                                             DEFAULT_ORTHOGRAPHIES / STANDARD_TARGET,
+                                             language_name=name, lang_code=xml_lang(root), quiet=True)
+            except (json.JSONDecodeError, KeyError, OSError):
+                cache[name] = None
         model = cache[name]
         if model is None:
             return None
