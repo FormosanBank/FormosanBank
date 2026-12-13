@@ -9,10 +9,8 @@
 * [FormosanBank](background/formosanbank.md)
 * [mareka pusaladjan](background/mareka-pusaladjan.md)
 
-## The Bank Architecture
+## The Data
 
-* [FormosanBank XML Format](the-bank-architecture/formosanbank-xml-format.md)
-* [Formosan Dialects](the-bank-architecture/formosan-dialects.md)
 * [Corpora](the-bank-architecture/corpora/README.md)
   * [ePark](the-bank-architecture/corpora/epark.md)
   * [ILRDF Dictionaries](the-bank-architecture/corpora/ilrdf-dictionaries.md)
@@ -22,6 +20,11 @@
   * [NTU Paiwan ASR](the-bank-architecture/corpora/ntu-paiwan-asr.md)
   * [Virginia Fey's Amis Dictionary](the-bank-architecture/corpora/virginia-feys-amis-dictionary.md)
   * [Paiwan Stories](the-bank-architecture/corpora/paiwan-stories.md)
+
+## The Bank Architecture
+
+* [FormosanBank XML Format](the-bank-architecture/formosanbank-xml-format.md)
+* [Formosan Dialects](the-bank-architecture/formosan-dialects.md)
 
 ## Additional Resources
 
