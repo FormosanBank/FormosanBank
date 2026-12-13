@@ -374,6 +374,17 @@ class Language:
     def roots(self) -> None:
         overrides = {fold_quote(r["form"]): [fold_quote(r["root"])] for r in table("root_overrides.tsv")
                      if r["language"] == self.language}
+        # A root the source names that is another word for the same thing, not the word's root (root_removals.tsv).
+        not_roots = collections.defaultdict(set)
+        for r in table("root_removals.tsv"):
+            if r["language"] == self.language:
+                not_roots[fold_quote(r["form"])].add(fold_quote(r["root"]))
+        self.unused_removals = {(f, r) for f, rs in not_roots.items() for r in rs}
+        # Two roots with no entry of their own that differ only by a glottal-stop letter and were read as one root
+        # (glottal_root_only_links.tsv): entries naming `root` point at the record of `kept_root`.
+        same_root = {fold_quote(r["root"]): fold_quote(r["kept_root"]) for r in table("glottal_root_only_links.tsv")
+                     if r["language"] == self.language}
+        self.unused_same_root = set(same_root)
         exact = collections.defaultdict(list)
         folded = collections.defaultdict(list)
         # A root that differs from an entry by a glottal-stop letter (' or ^) is that entry's
@@ -423,6 +434,10 @@ class Language:
             for root in phrases:
                 self.note("root: a multi-word phrase, never a root; not written", s, root)
             roots = [r for r in roots if not is_phrase(r)]
+            for root in [r for r in roots if r in not_roots.get(own[0], ())]:
+                self.note("root: another word for the same thing, not a root; not written (root_removals.tsv)", s, root)
+                self.unused_removals.discard((own[0], root))
+            roots = [r for r in roots if r not in not_roots.get(own[0], ())]
             for root in roots:
                 if match_key(root, self.language) in self.removed_affixes and not lookup(exact, root):
                     self.note("root: names a removed affix, not written", s, root)
@@ -456,16 +471,24 @@ class Language:
                         unresolved = f"{root}: {len(candidates)} entries ({kind})"
                     break
                 else:
-                    record = created.get(root)
+                    kept = same_root.get(root, root)
+                    if kept != root:
+                        self.unused_same_root.discard(root)
+                        if lookup(exact, kept) and kept not in created:
+                            raise SystemExit(f"glottal_root_only_links.tsv: {kept!r} is an entry, not a root-only record")
+                        self.note("root matched differing by ' or ^, listed in glottal_root_only_links.tsv", s, f"{root} -> {kept}")
+                    record = created.get(kept)
                     if record is None:
-                        digest = hashlib.sha1(f"{self.language}\t{root}".encode("utf-8")).hexdigest()[:16]
+                        digest = hashlib.sha1(f"{self.language}\t{kept}".encode("utf-8")).hexdigest()[:16]
                         record = ET.Element("S", {"id": f"{self.language}_droot-{digest}", "_roots": "[]"})
-                        ET.SubElement(record, "FORM", {"kindOf": "original"}).text = root
+                        ET.SubElement(record, "FORM", {"kindOf": "original"}).text = kept
                         self.root.append(record)
-                        created[root] = record
+                        created[kept] = record
                         register(record)
-                        kind = "written with a hyphen" if root != strip_markup(root) else "ordinary spelling"
+                        kind = "written with a hyphen" if kept != strip_markup(kept) else "ordinary spelling"
                         self.note(f"root-only record added ({kind})", record, f"first named by {own[0]}")
+                    if any(t is record for _, t in targets):
+                        continue            # the entry names both spellings of the one root
                     targets.append((root, record))
                     self.counts["root: points to a root-only record"] += 1
                 if unresolved:
@@ -491,6 +514,10 @@ class Language:
             text = forms_of(record)[0]
             record.set("original_root", text)
             record.set("root_id", record.get("id"))
+        if self.unused_same_root:
+            raise SystemExit(f"glottal_root_only_links.tsv: no {self.language} entry names {sorted(self.unused_same_root)}")
+        if self.unused_removals:
+            raise SystemExit(f"root_removals.tsv: no {self.language} entry names {sorted(self.unused_removals)}")
         if self.unused_links:
             raise SystemExit(f"glottal_root_links.tsv: no {self.language} entry names the root(s) {sorted(self.unused_links)}")
 

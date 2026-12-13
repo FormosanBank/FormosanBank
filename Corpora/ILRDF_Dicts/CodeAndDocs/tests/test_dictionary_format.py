@@ -44,7 +44,9 @@ def test_every_table_row_names_an_id_and_the_text_it_expects():
                           ("same_spelled_merges.tsv", ("ids", "form")),
                           ("affixes_kept_as_roots.tsv", ("id", "form", "named_as_root", "ruling")),
                           ("glottal_root_links.tsv", ("root", "entry_id", "entry_form", "entry_translation", "ruling")),
-                          ("root_overrides.tsv", ("form", "root"))):
+                          ("root_overrides.tsv", ("form", "root")),
+                          ("root_removals.tsv", ("language", "form", "root", "ruling")),
+                          ("glottal_root_only_links.tsv", ("language", "root", "kept_root", "ruling"))):
         with (df.TABLES / name).open(encoding="utf-8", newline="") as handle:
             rows = list(csv.DictReader(handle, delimiter="\t"))
         assert rows, name
