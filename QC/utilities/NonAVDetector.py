@@ -304,9 +304,11 @@ def bunun_obl_as_gen(sents):
                 _map_glosses(w, fix)
 
 
-def prepare(sents, forms):
-    """In place: undo the voice-derived HPS ku genitives, add .GEN to the listed pronoun forms, Bunun OBL -> GEN."""
-    strip_hps_ku(sents)
+def prepare(sents, forms, strip_ku=True):
+    """In place: undo the voice-derived HPS ku genitives (training only), add .GEN to the listed pronoun forms,
+    Bunun OBL -> GEN."""
+    if strip_ku:
+        strip_hps_ku(sents)
     add_gen(sents, forms)
     bunun_obl_as_gen(sents)
 
@@ -898,7 +900,9 @@ def glossed_voice(w):
 def detect(rows, root, model):
     sents = load_listed_files(root, rows)
     forms = {L: set(v) for L, v in model["genitive_forms"].items()}
-    prepare(sents, forms)
+    # Maintainer 2026-12-14: "When actually classifying for real, shouldn't we use what we know? THat is, if it is
+    # (after our standardization) glossed as GEN, it really ought to be considered GEN!" The HPS ku fix is for training.
+    prepare(sents, forms, strip_ku=False)
     found = mark_verbs(sents, rows)
     names = language_names()
     out = []

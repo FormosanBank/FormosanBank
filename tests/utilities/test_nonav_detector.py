@@ -112,3 +112,16 @@ def test_stored_model_matches_the_documentation_page():
     page = N.DOC_PATH.read_text(encoding="utf-8")
     for name, body in N.doc_tables(model).items():
         assert f"<!-- nonav:{name}:start -->\n{body}\n<!-- nonav:{name}:end -->" in page, name
+
+
+def test_hps_ku_genitive_is_read_as_glossed_when_detecting(tmp_path):
+    """Training reads HundredPaiwanStories ku 1SG.GEN as 1SG (the glossers chose GEN from the verb's voice); detection
+    reads it as glossed. Maintainer 2026-12-14: "if it is (after our standardization) glossed as GEN, it really ought
+    to be considered GEN!\""""
+    rel = _file(tmp_path, "Corpora/HundredPaiwanStories/XML/Paiwan/s.xml", "pwn",
+                [("P1", [("P1W1", "ku", "1SG.GEN"), ("P1W2", "kin-a-an", "PFV-eat-LV")])])
+    model = {"genitive_forms": {}, "languages": {"pwn": {"hard": ["A"], "soft": ["A"]}}}
+    out = N.detect(_rows((rel, "P1W2")), tmp_path, model)
+    assert (out[0]["hard"], out[0]["tests_fired"]) == (1, "A")
+    sents = N.load_listed_files(tmp_path, _rows((rel, "P1W2")))
+    assert N.strip_hps_ku(sents) == 1   # what training does to the same sentence
