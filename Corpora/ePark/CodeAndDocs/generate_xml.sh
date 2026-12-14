@@ -84,6 +84,9 @@ step "10 question-mark spacing (fix_question_mark_spacing.py)"
 step "10b alternatives in sentences; punctuation-only words dropped; space before ; : ! ? , (resolve_alternatives.py)"
 "$PY" resolve_alternatives.py --xml-dir Final_XML --report "$REPORTS/10b_resolve_alternatives.tsv"
 
+step "10c nine-level sentences whose word rows are other words: word rows dropped (drop_mismatched_words.py)"
+"$PY" drop_mismatched_words.py --xml-dir Final_XML --report "$REPORTS/10c_drop_mismatched_words.tsv"
+
 step "11 standard tier and PHON (standardize_and_phonology.py)"
 "$PY" standardize_and_phonology.py --xml-dir Final_XML --formosanbank "$FB" --reports "$REPORTS/standardize" \
     --restores standard_restores.tsv glottal_pairs.tsv --python "$PY" > "$REPORTS/11_standardize_and_phonology.log"
