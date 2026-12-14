@@ -13,7 +13,19 @@ Two children's books in parallel translation, each sentence paired with the same
 
 One XML file per book and language: `XML/<Language>/<Book>_<Language>.xml` (`LittlePrince`, `TalkingLeaf`), 30 files.
 
-The source does not record dialects. Files in the multi-dialect languages (Amis, Atayal, Bunun, Paiwan, Puyuma, Rukai, Seediq) carry `dialect="unknown"`; the single-dialect languages carry the language name (`Kanakanavu`, `Kavalan`, `Saaroa`, `Saisiyat`, `Sakizaya`, `Tsou`, `Yami`), and Truku carries `dialect="Truku"` with `xml:lang="trv"` (the code shared with Seediq; the Seediq files are `trv` with `dialect="unknown"`).
+The source pages do not record dialects; ILRDF named them for us (2026-12-14). Each file's `dialect` is FormosanBank's name for the dialect ILRDF gave:
+
+| Language | The Little Prince | The Talking Leaf |
+|---|---|---|
+| Amis | Xiuguluan (ILRDF: Siukulan) | Southern (ILRDF: Nanshi) |
+| Atayal | Sekolik (ILRDF: Squliq) | Sekolik (ILRDF: Squliq) |
+| Bunun | Junqun (ILRDF: Isbukun) | Junqun (ILRDF: Isbukun) |
+| Paiwan | `unknown` (ILRDF has no record of it) | Central |
+| Puyuma | Nanwang | Xiqun (ILRDF: Ulivelivek, Chulu) |
+| Rukai | Wutai (ILRDF: Budai) | Wutai (ILRDF: Budai) |
+| Seediq | Tegudaya (ILRDF: Tgdaya) | Tegudaya (ILRDF: Tgdaya) |
+
+The single-dialect languages carry the language name (`Kanakanavu`, `Kavalan`, `Saaroa`, `Saisiyat`, `Sakizaya`, `Tsou`, `Yami`), and Truku carries `dialect="Truku"` with `xml:lang="trv"` (the code shared with Seediq; the Seediq files are `trv` with the Tegudaya dialect).
 
 ## Source
 
@@ -76,7 +88,7 @@ The files in `CodeAndDocs/`:
 | `generate_xml.sh` | The one entry point (POL-047): builds in a staging folder, installs into `XML/`, writes `provenance.json` |
 | `generate_xml.py` | Reads the two JSON files and the decision tables and writes the original tier (FORM `kindOf="original"` and the Mandarin TRANSL) |
 | `decisions/source_decisions.tsv` | The maintainer's per-sentence decisions (leave out a sentence, drop a translation, delete or replace a string, move a string into FORM/@notes, join a source line break, renumber a sentence, add another row's Mandarin), each with the source text it expects, the reason and the ruling; the build stops if the source no longer matches |
-| `decisions/dialect_assignments.tsv` | TEXT/@dialect for any file where the maintainer approved one (none at present: header only) |
+| `decisions/dialect_assignments.tsv` | TEXT/@dialect for each file whose dialect ILRDF named (13 of the 14 multi-dialect files; Little Prince Paiwan has none) |
 | `decisions/standard_keep_parentheses.tsv` | Chinese parenthetical groups that stay in the standard tier (the number units `(億)` and `(萬)` in Talking Leaf Saisiyat S3), each with the count it expects and the ruling |
 | `scripts/copy_notes_to_standard.py` | Gives the standard FORM the original FORM's `notes` |
 | `scripts/remove_standard_cjk_annotations.py` | Removes Chinese-only parenthetical glosses from the standard tier and rewrites its IPA; copied from `Corpora/Presidential_Apologies/CodeAndDocs/scripts/`, with an added `--keep` table |
@@ -100,7 +112,7 @@ The files in `CodeAndDocs/`:
 3. `clean_xml.py`: the shared cleaner. In this corpus it turns typographic apostrophes and quotes into ASCII (3,667 `’` → `'`), full-width punctuation into ASCII, every dash into `-`, `!!` into `!`, and in the Mandarin makes `＂` the only double quote.
 4. `standardize.py --copy`: the standard tier is a copy of the original tier. Both books write the official orthography (Ortho113). Tsou runs with `--tsv_path Orthographies/ConversionTables/Tsou_113_113.tsv` instead, which converts `x` typed for `ʉ` and removes accents; its two files have neither, so their standard tier is still an exact copy.
    - 4a. `scripts/copy_notes_to_standard.py`: the standard FORM of Tsou S31 gets the same `notes`.
-5. `add_phonology.py --orthography Ortho113`: IPA for both tiers. Files with `dialect="unknown"` use each Ortho113 table's `default` column.
+5. `add_phonology.py --orthography Ortho113`: IPA for both tiers. The dialect selects the Ortho113 table column; Little Prince Paiwan, whose dialect is `unknown`, uses the `default` column.
    - 5a. `scripts/remove_standard_cjk_annotations.py --formosanbank-root <FB>`: removes the Chinese-only parenthetical glosses from the standard tier and rewrites the IPA without them. A group counts only if it holds a Chinese character and no Latin letter, so mixed glosses such as `(State of Tennessee田納西州)` stay. `--keep decisions/standard_keep_parentheses.tsv` spares the number units `(億)` and `(萬)` in Talking Leaf Saisiyat S3 (`3(億)7 siyen ban(萬)`, 370 million), which are part of the number, not glosses.
 
 **POL-047 deviation:** two corpus-local steps run after the shared ones. `copy_notes_to_standard.py` runs after `standardize.py`, because `--copy` writes only the FORM's text and the Tsou note belongs on both tiers. `remove_standard_cjk_annotations.py` runs after `add_phonology.py`, because it rewrites the standard IPA; it is the script Presidential_Apologies uses for the same purpose.

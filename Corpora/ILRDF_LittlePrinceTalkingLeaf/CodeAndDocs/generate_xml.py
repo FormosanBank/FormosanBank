@@ -10,11 +10,11 @@ the build reads only the JSON.
 
 Output: XML/<Language>/<Book>_<Language>.xml, one TEXT per book and language.
   - TEXT/@xml:lang from the source's iso639_3; TEXT/@dialect comes from
-    decisions/dialect_assignments.tsv where the maintainer approved one (none
-    at present); otherwise it is the language name for single-dialect
-    languages, Truku for Truku (language identity, xml:lang trv), and
-    "unknown" for the multi-dialect languages: the source does not say which
-    dialect each translation is in.
+    decisions/dialect_assignments.tsv (ILRDF named the dialects, 2026-12-14);
+    otherwise it is the language name for single-dialect languages, Truku for
+    Truku (language identity, xml:lang trv), and "unknown" for a multi-dialect
+    language and book with no row there (Little Prince Paiwan: ILRDF did not
+    name its dialect). The source itself does not record dialects.
   - S/@id is the source's sentence number within the language (1-based), so
     sentence N is the same sentence in every language. The Little Prince also
     gets S id="0": the book's title in that language (the source's title_ab),
