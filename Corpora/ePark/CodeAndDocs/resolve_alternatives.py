@@ -36,9 +36,15 @@ The maintainer's words behind each part (decision page "ePark re-port: build que
    - "Nguhuw Ruma(Te'ang)": the bracket leaves the text and becomes notes="Te'ang" on the
      sentence's and the word's original FORM (r4-teang).
    - the others: x and y are different words, so one S per option as in part 2.
+   - two sentences print "x(y)" with no bracket in any word row; they are split the same
+     way (r5-br-alt: "Split both, like the other bracket alternatives"): BRACKET_ONLY_IN_S.
+   Copies after the first carry no word recordings: each unchanged word's recording stays
+   on the first copy only (r5-wclips: "Only in the first copy").
 
 4. Whitespace before ; : ! ? , in a sentence's original FORM is removed, but not before
-   "…" (r4-space: "Remove the space before ; : ! ? , and keep it before …").
+   "…" (r4-space: "Remove the space before ; : ! ? , and keep it before …"). Where the
+   source put the space after the word instead of after the mark ("tu ;isu"), the space
+   moves after the mark ("tu; isu"; r5-glue: "Move the space after the mark").
 
 Every change is printed as a count; --report writes each one as a TSV row.
 """
@@ -65,6 +71,14 @@ OPTIONAL_A = re.compile(r'^\(a\)(\w\S*)$')
 PAREN_W = re.compile(r'^(.*?)(\s?)\(([^()]+)\)$')        # "A(B)", "A (B)", "(B)"
 TEANG = ("Nguhuw Ruma(Te'ang)", "Nguhuw Ruma", "Te'ang")
 SPACE_BEFORE = re.compile(r'\s+(?=[;:!?,])')
+GLUED = re.compile(r'(\S)\s+([;:!?,])(?=[^\s;:!?,.…"”」）)])')     # "tu ;isu": space on the wrong side
+# r5-br-alt: sentences whose "x(y)" is in the sentence only. Value: what the word rows need
+# so that the ordinary bracket handling applies -- ('own-row', w_id) marks the row that
+# holds y; ('in-row', w_id) is the row holding x, which gains "(y)".
+BRACKET_ONLY_IN_S = {
+    (NINE + '/Bunun/Junqun_Bunun.xml', '577'): ('own-row', '577-583', 'tamahudas'),
+    (NINE + '/Puyuma/Jianhe_Puyuma.xml', '326'): ('in-row', '326-329', 'takesiyan'),
+}
 EDGE = '.,!?;:"“”'
 
 
@@ -248,7 +262,7 @@ def build_option(s, i, n, rel, leftover, log, paren_words):
             if toks:
                 wf.text = apply_slashes(wt, i)
                 add_alts(w, variant_alts(apply_slashes_keep_variants(wt, i)))
-        if changes:
+        if changes or i:
             wa = w.find('AUDIO')
             if wa is not None:
                 w.remove(wa)
@@ -267,6 +281,28 @@ def apply_slashes_keep_variants(text, i):
         if kind == 'different':
             out = out.replace(tok, lead + pick(parts, i) + trail, 1)
     return out
+
+
+def bracket_only_in_s(s, rel, log):
+    """Put the sentence's "x(y)" into the word rows (BRACKET_ONLY_IN_S)."""
+    spec = BRACKET_ONLY_IN_S.get((rel, s.get('id')))
+    if not spec:
+        return
+    kind, wid, y = spec
+    w = [x for x in s.findall('W') if x.get('id') == wid]
+    if len(w) != 1:
+        sys.exit(f'{rel} S {s.get("id")}: no single word row {wid}')
+    wf = base_form(w[0])
+    old = wf.text
+    if kind == 'own-row':
+        if old != y:
+            sys.exit(f'{rel} S {s.get("id")}: word row {wid} reads {old!r}, expected {y!r}')
+        wf.text = f'({y})'
+    else:
+        if f'{old}({y})' not in (base_form(s).text or ''):
+            sys.exit(f'{rel} S {s.get("id")}: {old}({y}) not in the sentence')
+        wf.text = f'{old}({y})'
+    log.append((rel, s.get('id'), wid, 'word: bracket only in the sentence, put in the word row', old, wf.text))
 
 
 def resolve_sentence(s, rel, root, leftover, log, counts):
@@ -424,12 +460,15 @@ def main():
             if rel.startswith(NINE):
                 resolve_teang(s, rel, log)
                 resolve_optional_a(s, rel, log)
+                bracket_only_in_s(s, rel, log)
             resolve_sentence(s, rel, root, leftover, log, counts)
         for s in root.iter('S'):
             for f in s.findall('FORM'):
                 if f.get('kindOf') == 'original' and f.text and SPACE_BEFORE.search(f.text):
                     old = f.text
-                    f.text = SPACE_BEFORE.sub('', old)
+                    if GLUED.search(old):
+                        log.append((rel, s.get('id'), '', 'sentence: space moved after ; : ! ? ,', old, GLUED.sub(r'\1\2 ', old)))
+                    f.text = SPACE_BEFORE.sub('', GLUED.sub(r'\1\2 ', old))
                     log.append((rel, s.get('id'), '', 'sentence: space before ; : ! ? , removed', old, f.text))
                     counts['sentences: space before ; : ! ? , removed'] += 1
         counts['recordings -> untranscribed'] += leftover.count
