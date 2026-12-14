@@ -955,6 +955,26 @@ def print_table(rows, fh=sys.stdout):
 # ---------------------------------------------------------------------------------------------------------------------
 # Retraining
 # ---------------------------------------------------------------------------------------------------------------------
+def skip_untrained(sents, verb_rows, root):
+    """Training reads only sentences with a standard-tier gloss in the files load_corpora reads. A listed word that is in
+    its file but outside that data cannot be a training word: drop it and say how many, per file. A word that is not in
+    its file at all (or a file that does not exist) still stops the run, so a wrong row is caught."""
+    have = {(s["file"], w["id"]) for s in sents for w in s["words"]}
+    rest = [r for r in verb_rows if (r["path"], r["w_id"]) not in have]
+    if not rest:
+        return verb_rows
+    inside = {(s["file"], w["id"]) for s in load_listed_files(root, rest) for w in s["words"]}
+    missing = sorted({(r["path"], r["w_id"]) for r in rest} - inside)
+    if missing:
+        sys.exit(f"{len(missing)} listed word(s) not found:\n  " + "\n  ".join(f"{p} {i}" for p, i in missing))
+    trained_files = {s["file"] for s in sents}
+    per = collections.Counter(r["path"] for r in rest)
+    lines = [f"    {p}  {n}  ({'in sentences with no standard-tier gloss' if p in trained_files else 'no sentence of this file is training data: none has a standard-tier gloss, or the file is not a published XML'})"
+             for p, n in sorted(per.items())]
+    print(f"--retrain: {len(rest)} listed word(s) skipped, not in the training data:\n" + "\n".join(lines), file=sys.stderr)
+    return [r for r in verb_rows if (r["path"], r["w_id"]) in have]
+
+
 def train(root, verb_rows=None):
     sents = load_corpora(root)
     strip_hps_ku(sents)
@@ -962,6 +982,7 @@ def train(root, verb_rows=None):
     add_gen(sents, {L: set(v) for L, v in forms.items()})
     bunun_obl_as_gen(sents)
     if verb_rows is not None:
+        verb_rows = skip_untrained(sents, verb_rows, root)
         mark_verbs(sents, verb_rows)
     rows = score_corpus(sents)
     langs = choose(rows)

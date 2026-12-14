@@ -56,7 +56,7 @@ The stored model was chosen with a verb list: the twelve comprehensive verb list
 
 Thao has voice labels but is not covered: its genitive is fused with the PV/LV suffix, and its standard glosses carry no GEN or NOM label, so no test can fire. Rukai's standard glosses have no voice labels.
 
-`--retrain --verbs` stops if a listed word is in a sentence with no standard-tier glosses (such words cannot be training words). Leave those rows out of the CSV; for the lists above that is the 367 rows from the Yedda Palemeq blog.
+`--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
 Trained on FormosanBank 044b0758c (2026-12-14); verbs: verb list.

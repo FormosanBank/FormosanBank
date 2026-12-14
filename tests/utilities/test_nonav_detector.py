@@ -125,3 +125,27 @@ def test_hps_ku_genitive_is_read_as_glossed_when_detecting(tmp_path):
     assert (out[0]["hard"], out[0]["tests_fired"]) == (1, "A")
     sents = N.load_listed_files(tmp_path, _rows((rel, "P1W2")))
     assert N.strip_hps_ku(sents) == 1   # what training does to the same sentence
+
+
+def _unglossed_file(root):
+    """A Seediq file whose second sentence has words but no standard-tier gloss (like the Yedda Palemeq blog)."""
+    rel = "Corpora/Toy2/XML/Seediq/part.xml"
+    p = root / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text('<?xml version="1.0" encoding="UTF-8"?><TEXT id="t" xml:lang="trv"><S id="G1">' + _w("G1W1", "kita-an", "see-LV")
+                 + '</S><S id="G2"><W id="G2W1"><FORM kindOf="standard">kita-an</FORM></W></S></TEXT>', encoding="utf-8")
+    return rel
+
+
+def test_retrain_skips_listed_words_outside_the_training_data(root, capsys):
+    rel = _unglossed_file(root)
+    model = N.train(root, _rows((SEEDIQ, "S1W1"), (rel, "G1W1"), (rel, "G2W1")))
+    assert "1 listed word(s) skipped" in capsys.readouterr().err
+    assert model["trained_on"]["verbs"] == "verb list"
+
+
+def test_retrain_still_stops_on_a_word_missing_from_its_file(root):
+    rel = _unglossed_file(root)
+    with pytest.raises(SystemExit) as e:
+        N.train(root, _rows((SEEDIQ, "S1W1"), (rel, "G9W9")))
+    assert "1 listed word(s) not found" in str(e.value) and "G9W9" in str(e.value)
