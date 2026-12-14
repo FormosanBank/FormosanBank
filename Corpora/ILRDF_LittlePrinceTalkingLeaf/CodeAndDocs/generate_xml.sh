@@ -35,8 +35,8 @@ mkdir -p "$STAGE/XML"
 # 3. The shared cleaner (dashes, quotes, null glyphs, entities — POL-010/011/012).
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$STAGE/XML" --warnings_dir "$STAGE/reports"
 
-# 4. The standard tier: --copy for every file but Tsou and Little Prince Puyuma. Both books write
-#    Ortho113 (maintainer, 2026-12-12, round-1 card 1: "Ortho113 for all 30").
+# 4. The standard tier: --copy for every file but Tsou and the three Ortho94 files
+#    (4-ortho94). The rest are Ortho113 (maintainer, 2026-12-12, round-1 card 1: "Ortho113 for all 30").
 #    Tsou goes through the shared Tsou_113_113.tsv, which converts x typed for
 #    ʉ and removes accents (maintainer ruling, 2026-12-14: "Add Tsou_113_113.tsv
 #    (x → ʉ) as a shared table ...; the Tsou builds whose source is Ortho113
@@ -52,13 +52,20 @@ mkdir -p "$STAGE/reports"
 for warnings in "$STAGE/XML"/*/standardize_warnings.csv; do
   [ -f "$warnings" ] && mv "$warnings" "$STAGE/reports/"
 done
-#    4-puyuma. Another exception: The Little Prince in Puyuma (Nanwang) is written
-#    in Ortho94, which spells the dialect's ɮ as lr where Ortho113 writes ll. Its
-#    standard tier is converted with the shared table (maintainer, 2026-12-14:
-#    "Convert it"; the detector scores Ortho94 96.1 against Ortho113 93.0).
-LP_PUYUMA="$STAGE/XML/Puyuma/LittlePrince_Puyuma.xml"
-"$PY" "$FB/QC/utilities/standardize.py" --corpora_path "$LP_PUYUMA" \
-    --tsv_path "$FB/Orthographies/ConversionTables/Puyuma_94_113.tsv"
+#    4-ortho94. Three files are written in Ortho94, not Ortho113; their standard
+#    tier goes through the shared <Language>_94_113.tsv:
+#      Puyuma/LittlePrince_Puyuma (Nanwang: lr -> ll). Maintainer, 2026-12-14:
+#        "Convert it" (detector: Ortho94 96.1, Ortho113 93.0).
+#      Amis/LittlePrince_Amis (Xiuguluan: u -> o). Maintainer, 2026-12-14:
+#        "Amis Little Prince: Ortho94".
+#      Kavalan/TalkingLeaf_Kavalan (the table is empty: the standard tier is unchanged).
+#        Maintainer, 2026-12-14: "Kavalan Talking Leaf: Ortho94".
+#    Every other file is Ortho113 (maintainer, 2026-12-14: "For everything else, Ortho113").
+ORTHO94_FILES="Puyuma/LittlePrince_Puyuma Amis/LittlePrince_Amis Kavalan/TalkingLeaf_Kavalan"
+for f in $ORTHO94_FILES; do
+  "$PY" "$FB/QC/utilities/standardize.py" --corpora_path "$STAGE/XML/$f.xml" \
+      --tsv_path "$FB/Orthographies/ConversionTables/${f%%/*}_94_113.tsv"
+done
 #    4a. (corpus-local) the standard FORM gets the original FORM's notes too
 #    (the Tsou translator's note; round-1 card 4: "in both tiers").
 "$PY" "$HERE/scripts/copy_notes_to_standard.py" --xml-dir "$STAGE/XML"
@@ -66,10 +73,11 @@ LP_PUYUMA="$STAGE/XML/Puyuma/LittlePrince_Puyuma.xml"
 # 5. Phonology for both tiers, from the registered orthography profiles.
 "$PY" "$FB/QC/utilities/add_phonology.py" --corpora_path "$STAGE/XML" \
     --orthography Ortho113
-#    5-puyuma. The same book's original tier is Ortho94, so its original-tier IPA
-#    is made from Ortho94 (the standard tier's IPA still comes from Ortho113).
-"$PY" "$FB/QC/utilities/add_phonology.py" --corpora_path "$LP_PUYUMA" \
-    --orthography Ortho94
+#    5-ortho94. The same three files: their original-tier IPA is made from
+#    Ortho94 (the standard tier's IPA still comes from Ortho113).
+for f in $ORTHO94_FILES; do
+  "$PY" "$FB/QC/utilities/add_phonology.py" --corpora_path "$STAGE/XML/$f.xml" --orthography Ortho94
+done
 
 # 5a. (corpus-local, after phonology) Chinese glosses in parentheses, e.g.
 #     lien-he-kuo(聯合國), stay in the original tier and leave the standard tier;
