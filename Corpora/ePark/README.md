@@ -572,7 +572,9 @@ python split_word_lists.py --xml-dir ../XML
   ending `_V<n>.mp3`). For the two `ju_xing_pian` subcorpora a row is vocabulary when
   its source item (`ePark_3/<section>/xml/<edition>/<file>.xml`) has `typeId` 1, "word".
   The new file copies the lesson file's `TEXT` attributes, adds `_vocabulary` to its
-  id and carries `dictionary="yes"`; the moved records keep their ids and content;
+  id and carries `dictionary="yes"`; the moved records keep their ids and content,
+  and their recordings sit in a `<file name>_vocabulary/` folder on Hugging Face (and
+  under `Audio/` after download), beside the lesson file's folder;
 - gives `bound="yes"` to a word-list entry whose original `FORM` begins or ends with a
   hyphen or is wholly in angle brackets.
 
