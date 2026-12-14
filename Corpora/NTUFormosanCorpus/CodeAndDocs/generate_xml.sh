@@ -61,6 +61,9 @@ step "Appendix 2 of each grammar is a word list: move it to <Lang>_wordlist.xml 
 step "Recordings NTU gives to two words: off the wrong record, kept as untranscribed (misattributed_audio.tsv)"
 "$PY" "$CODEDOCS/pipeline/move_misattributed_audio.py" --xml_dir "$CORPUS/XML"
 
+step "Recordings that belong to no sentence -> <name>_untranscribed.xml (untranscribed_companions.py; maintainer, 2026-12-14: \"they should be in different files\")"
+"$PY" "$CODEDOCS/untranscribed_companions.py" --xml-dir "$CORPUS/XML" --keep-attached
+
 # POL-052: record the tools commit. A note, never a gate.
 commit="$(git -C "$BANK" rev-parse HEAD 2>/dev/null || true)"
 if [[ -z "$commit" ]]; then

@@ -71,8 +71,8 @@ NTU gives two Sakizaya recordings to two different words each: `Sakizaya_A2-10-1
 to *misipu* 擦拭 and *misiwasiw* 篩, and `Sakizaya_A2-14-28.mp3` to *sasipu* 橡皮擦 and
 *sepat a bataan* 四十. By the numbering of the files, each belongs to the first word of
 its pair, *misipu* and *sepat a bataan*, which keep it. *misiwasiw* and *sasipu* have no
-audio, and the two recordings are also listed as untranscribed audio (directly under
-`TEXT`) in `Sakizaya_wordlist.xml`
+audio, and the two recordings are also listed as untranscribed audio in
+`Sakizaya_wordlist_untranscribed.xml`
 ([CodeAndDocs/pipeline/misattributed_audio.tsv](CodeAndDocs/pipeline/misattributed_audio.tsv)).
 
 Only the Grammar and Stories subcorpora have audio: the repository's
@@ -332,7 +332,12 @@ repair chain.
    `pipeline/misattributed_audio.tsv` off the record NTU wrongly gives it to and lists
    it directly under the file's `TEXT` as untranscribed audio (two Sakizaya recordings;
    see "Public audio").
-8. Reads the checkout's commit (`git rev-parse HEAD`). If
+8. Runs `untranscribed_companions.py --keep-attached`, which moves every recording
+   directly under a `TEXT` into `<name>_untranscribed.xml` beside the file (an `AUDIO`
+   under `TEXT` reads as a recording of the whole file): the same `TEXT` start tag with
+   `_untranscribed` added to its id, holding only the `AUDIO` elements. Today that is
+   the two Sakizaya recordings, into `Grammar/Sakizaya/Sakizaya_wordlist_untranscribed.xml`.
+9. Reads the checkout's commit (`git rev-parse HEAD`). If
    [CodeAndDocs/provenance.json](CodeAndDocs/provenance.json) does not already name
    it, rewrites that file with the commit and today's date (UTC). Nothing compares
    against it.

@@ -171,8 +171,10 @@ class TestBuiltXml(unittest.TestCase):
                 if r["outcome"].startswith("main's recording replaced")]
         self.assertGreater(len(rows), 0)
         missing = []
+        # Untranscribed recordings live in <Language>_untranscribed.xml (maintainer,
+        # 2026-12-14: "they should be in different files").
         for r in rows:
-            root = ET.parse(XML_DIR / r["language"] / f"{r['language']}.xml").getroot()
+            root = ET.parse(XML_DIR / r["language"] / f"{r['language']}_untranscribed.xml").getroot()
             if r["file"] not in {a.get("file") for a in root.findall("AUDIO")}:
                 missing.append(r["file"])
         self.assertEqual(missing[:20], [])
