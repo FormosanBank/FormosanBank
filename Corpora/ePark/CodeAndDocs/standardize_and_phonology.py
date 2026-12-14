@@ -17,10 +17,17 @@ Which conversion table each file takes (README "8. Standardize XML, Part 2"), wi
 PHON: original PHON from the file's source orthography (Ortho94 where a _94_113 table is used, Ortho113Liberal
 for 113lib Amis, Ortho113 otherwise); standard PHON is always Ortho113 (add_phonology.py's own rule).
 
-Between the two passes, standard_restores.tsv puts back words the conversion tables wrongly respell (the standard
-FORM is otherwise never edited by hand): each row must match exactly once.
+Between the two passes, two tables edit the standard FORM (which is otherwise never edited by hand); each row must
+match exactly once:
+- standard_restores.tsv puts back words the conversion tables wrongly respell;
+- glottal_pairs.tsv gives a nine-level sentence and its word row the same spelling where they differ only by a
+  glottal stop and the language's dictionaries give only one of the two (maintainer, 2026-12-13, card r9-a: "If
+  there is a dictionary for that language and if it provides only one spelling of the word, use that spelling in
+  both the S and W. Make these replacements on Standard (not original) using some tsv mechanism"; card r10-a2:
+  "Change the 10 true glottal-stop pairs through a table in ePark's CodeAndDocs (no shared change)").
 
-    python standardize_and_phonology.py --xml-dir Final_XML --formosanbank <root> --restores standard_restores.tsv
+    python standardize_and_phonology.py --xml-dir Final_XML --formosanbank <root> \
+        --restores standard_restores.tsv glottal_pairs.tsv
 """
 import argparse, csv, os, subprocess, sys, collections
 from pathlib import Path
@@ -53,19 +60,24 @@ def plan_for(rel):
     return ('copy', None), 'Ortho113'
 
 
-def restore(xml_dir, table):
+def restore(xml_dir, tables):
+    """Apply standard-tier replacement tables: path, s_id, [w_id], from, to, ruling. An empty or missing w_id means
+    the sentence's standard FORM, otherwise that word's. `from` must occur exactly once in that FORM."""
     from lxml import etree
-    rows = list(csv.DictReader(open(table, encoding='utf-8', newline=''), delimiter='\t', quoting=csv.QUOTE_NONE))
-    for r in rows:
-        p = xml_dir / r['path']
-        tree = etree.parse(str(p))
-        hits = [s for s in tree.getroot().iter('S') if s.get('id') == r['s_id']]
-        f = hits[0].find("FORM[@kindOf='standard']") if len(hits) == 1 else None
-        if f is None or (f.text or '').count(r['from']) != 1:
-            sys.exit(f'standard restore does not apply once: {r}')
-        f.text = f.text.replace(r['from'], r['to'])
-        tree.write(str(p), encoding='utf-8', xml_declaration=True)
-    print(f'standard restores applied: {len(rows)}')
+    for table in tables:
+        rows = list(csv.DictReader(open(table, encoding='utf-8', newline=''), delimiter='\t', quoting=csv.QUOTE_NONE))
+        for r in rows:
+            p = xml_dir / r['path']
+            tree = etree.parse(str(p))
+            hits = [s for s in tree.getroot().iter('S') if s.get('id') == r['s_id']]
+            if len(hits) == 1 and r.get('w_id'):
+                hits = [w for w in hits[0].findall('W') if w.get('id') == r['w_id']]
+            f = hits[0].find("FORM[@kindOf='standard']") if len(hits) == 1 else None
+            if f is None or (f.text or '').count(r['from']) != 1:
+                sys.exit(f'{table}: standard-tier row does not apply once: {r}')
+            f.text = f.text.replace(r['from'], r['to'])
+            tree.write(str(p), encoding='utf-8', xml_declaration=True)
+        print(f'{table}: {len(rows)} standard-tier rows applied')
 
 
 def main():
@@ -74,7 +86,8 @@ def main():
     ap.add_argument('--formosanbank', required=True, type=Path)
     ap.add_argument('--reports', required=True, type=Path, help='where standardize_warnings.csv files are moved')
     ap.add_argument('--python', default=sys.executable)
-    ap.add_argument('--restores', type=Path, required=True)
+    ap.add_argument('--restores', type=Path, nargs='+', required=True,
+                    help='standard-tier replacement tables, applied in order between the two passes')
     ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
     fb = a.formosanbank

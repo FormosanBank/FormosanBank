@@ -80,7 +80,7 @@ step "10 question-mark spacing (fix_question_mark_spacing.py)"
 
 step "11 standard tier and PHON (standardize_and_phonology.py)"
 "$PY" standardize_and_phonology.py --xml-dir Final_XML --formosanbank "$FB" --reports "$REPORTS/standardize" \
-    --restores standard_restores.tsv --python "$PY" > "$REPORTS/11_standardize_and_phonology.log"
+    --restores standard_restores.tsv glottal_pairs.tsv --python "$PY" > "$REPORTS/11_standardize_and_phonology.log"
 
 step "12 drop fully unmapped original PHON (drop_unmapped_phon.py)"
 "$PY" drop_unmapped_phon.py --final_xml_dir Final_XML > "$REPORTS/12_drop_unmapped_phon.log"
