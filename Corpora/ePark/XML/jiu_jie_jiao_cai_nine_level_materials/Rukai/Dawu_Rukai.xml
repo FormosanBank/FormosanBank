@@ -3681,10 +3681,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Dawu_Rukai_455.wav" url="https://web.klokah.tw/ninew/sound/41/03/02-B-2.mp3" start="0" end="3.37"/>
     </S>
     <S id="460">
-        <FORM kindOf="original">makathalralrai madu ki talrailragi madu(lalyali).</FORM>
-        <PHON kindOf="original">makaθaɭaɭai madu ki taɭaiɭagi madulaljali</PHON>
-        <FORM kindOf="standard">makathalralrai madu ki talrailragi madu(lalyali).</FORM>
-        <PHON kindOf="standard">makaθaɭaɭai madu ki taɭaiɭagi madulaljali</PHON>
+        <FORM kindOf="original">makathalralrai madu ki talrailragi madu.</FORM>
+        <PHON kindOf="original">makaθaɭaɭai madu ki taɭaiɭagi madu</PHON>
+        <FORM kindOf="standard">makathalralrai madu ki talrailragi madu.</FORM>
+        <PHON kindOf="standard">makaθaɭaɭai madu ki taɭaiɭagi madu</PHON>
         <TRANSL xml:lang="zho">對朋友要相親相愛。</TRANSL>
         <W id="460-461">
             <FORM kindOf="original">makathalralrai</FORM>
@@ -3719,14 +3719,58 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Dawu_Rukai_460-464.wav" url="https://web.klokah.tw/ninew/sound/41/03/02-C-3-4.mp3" start="0" end="2.06"/>
         </W>
         <W id="460-465">
-            <FORM kindOf="original">madu(lalyali)</FORM>
-            <PHON kindOf="original">madulaljali</PHON>
-            <FORM kindOf="standard">madu(lalyali)</FORM>
-            <PHON kindOf="standard">madulaljali</PHON>
+            <FORM kindOf="original">madu</FORM>
+            <PHON kindOf="original">madu</PHON>
+            <FORM kindOf="standard">madu</FORM>
+            <PHON kindOf="standard">madu</PHON>
             <TRANSL xml:lang="zho">朋友們（女性）</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Dawu_Rukai_460-465.wav" url="https://web.klokah.tw/ninew/sound/41/03/02-C-3-5.mp3" start="0" end="3.5"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Dawu_Rukai_460.wav" url="https://web.klokah.tw/ninew/sound/41/03/02-B-3.mp3" start="0" end="9.89"/>
+    </S>
+    <S id="460-alt">
+        <FORM kindOf="original">makathalralrai madu ki talrailragi lalyali.</FORM>
+        <PHON kindOf="original">makaθaɭaɭai madu ki taɭaiɭagi laljali</PHON>
+        <FORM kindOf="standard">makathalralrai madu ki talrailragi lalyali.</FORM>
+        <PHON kindOf="standard">makaθaɭaɭai madu ki taɭaiɭagi laljali</PHON>
+        <TRANSL xml:lang="zho">對朋友要相親相愛。</TRANSL>
+        <W id="460-461-alt">
+            <FORM kindOf="original">makathalralrai</FORM>
+            <PHON kindOf="original">makaθaɭaɭai</PHON>
+            <FORM kindOf="standard">makathalralrai</FORM>
+            <PHON kindOf="standard">makaθaɭaɭai</PHON>
+            <TRANSL xml:lang="zho">相親相愛</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Dawu_Rukai_460-461.wav" url="https://web.klokah.tw/ninew/sound/41/03/02-C-3-1.mp3" start="0" end="2.35"/>
+        </W>
+        <W id="460-462-alt">
+            <FORM kindOf="original">madu</FORM>
+            <PHON kindOf="original">madu</PHON>
+            <FORM kindOf="standard">madu</FORM>
+            <PHON kindOf="standard">madu</PHON>
+            <TRANSL xml:lang="zho">[祈使語]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Dawu_Rukai_460-462.wav" url="https://web.klokah.tw/ninew/sound/41/03/02-C-3-2.mp3" start="0" end="1.2"/>
+        </W>
+        <W id="460-463-alt">
+            <FORM kindOf="original">ki</FORM>
+            <PHON kindOf="original">ki</PHON>
+            <FORM kindOf="standard">ki</FORM>
+            <PHON kindOf="standard">ki</PHON>
+            <TRANSL xml:lang="zho">[屬]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Dawu_Rukai_460-463.wav" url="https://web.klokah.tw/ninew/sound/41/03/02-C-3-3.mp3" start="0" end="1.25"/>
+        </W>
+        <W id="460-464-alt">
+            <FORM kindOf="original">talrailragi</FORM>
+            <PHON kindOf="original">taɭaiɭagi</PHON>
+            <FORM kindOf="standard">talrailragi</FORM>
+            <PHON kindOf="standard">taɭaiɭagi</PHON>
+            <TRANSL xml:lang="zho">朋友們（男性）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Dawu_Rukai_460-464.wav" url="https://web.klokah.tw/ninew/sound/41/03/02-C-3-4.mp3" start="0" end="2.06"/>
+        </W>
+        <W id="460-465-alt">
+            <FORM kindOf="original">lalyali</FORM>
+            <PHON kindOf="original">laljali</PHON>
+            <FORM kindOf="standard">lalyali</FORM>
+            <PHON kindOf="standard">laljali</PHON>
+            <TRANSL xml:lang="zho">朋友們（女性）</TRANSL>
+        </W>
     </S>
     <S id="466">
         <FORM kindOf="original">kadruwamadu ka kyaukalavalava lu mugakua.</FORM>

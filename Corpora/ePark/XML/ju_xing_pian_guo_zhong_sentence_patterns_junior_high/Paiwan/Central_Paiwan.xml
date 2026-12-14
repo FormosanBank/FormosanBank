@@ -265,10 +265,12 @@
         <AUDIO file="11549.wav" start="0" end="6.55"/>
     </S>
     <S id="18_11550">
-        <FORM kindOf="original">veljevelj azua, ui? ini, pudai/budai azua.</FORM>
-        <PHON kindOf="original">vəʎəvəʎ azua ui ini pudaibudai azua</PHON>
-        <FORM kindOf="standard">veljevelj azua, ui? ini, pudai/budai azua.</FORM>
-        <PHON kindOf="standard">vəʎəvəʎ azua ui ini pudaibudai azua</PHON>
+        <FORM kindOf="original">veljevelj azua, ui? ini, pudai azua.</FORM>
+        <PHON kindOf="original">vəʎəvəʎ azua ui ini pudai azua</PHON>
+        <FORM kindOf="original" ver="alt">veljevelj azua, ui? ini, budai azua.</FORM>
+        <FORM kindOf="standard">veljevelj azua, ui? ini, pudai azua.</FORM>
+        <PHON kindOf="standard">vəʎəvəʎ azua ui ini pudai azua</PHON>
+        <FORM kindOf="standard" ver="alt">veljevelj azua, ui? ini, budai azua.</FORM>
         <TRANSL xml:lang="zho">那是香蕉嗎？不，那是玉米。</TRANSL>
         <AUDIO file="11550.wav" start="0" end="5.05"/>
     </S>
@@ -569,10 +571,10 @@
         <AUDIO file="11541.wav" start="0" end="4.52"/>
     </S>
     <S id="19_11542">
-        <FORM kindOf="original">pai qaqivuu... !</FORM>
-        <PHON kindOf="original">pai qaqivuu </PHON>
-        <FORM kindOf="standard">pai qaqivuu... !</FORM>
-        <PHON kindOf="standard">pai qaqivuu </PHON>
+        <FORM kindOf="original">pai qaqivuu...!</FORM>
+        <PHON kindOf="original">pai qaqivuu</PHON>
+        <FORM kindOf="standard">pai qaqivuu...!</FORM>
+        <PHON kindOf="standard">pai qaqivuu</PHON>
         <TRANSL xml:lang="zho">請說(說說看)！</TRANSL>
         <AUDIO file="11542.wav" start="0" end="5.61"/>
     </S>
@@ -2569,10 +2571,10 @@
         <AUDIO file="1785_1.wav" start="0" end="1.21"/>
     </S>
     <S id="35_1785_2">
-        <FORM kindOf="original">qaqivuu... !</FORM>
-        <PHON kindOf="original">qaqivuu </PHON>
-        <FORM kindOf="standard">qaqivuu... !</FORM>
-        <PHON kindOf="standard">qaqivuu </PHON>
+        <FORM kindOf="original">qaqivuu...!</FORM>
+        <PHON kindOf="original">qaqivuu</PHON>
+        <FORM kindOf="standard">qaqivuu...!</FORM>
+        <PHON kindOf="standard">qaqivuu</PHON>
         <TRANSL xml:lang="zho">請說！[說說看！]</TRANSL>
         <AUDIO file="1785_2.wav" start="0" end="1.34"/>
     </S>

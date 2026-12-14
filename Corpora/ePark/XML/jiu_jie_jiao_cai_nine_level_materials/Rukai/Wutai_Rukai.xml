@@ -1,11 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai" xml:lang="dru" source="九階教材 Wutai_Rukai" audio="diarized" copyright="CC BY-NC-SA 4.0" citation="Indigenous Languages Research and Development Foundation. (2020). 族語E樂園. https://web.klokah.tw/" BibTeX_citation="@misc{ePark, author = {Indigenous Languages Research and Development Foundation}, title = {族語E樂園}, year = {2020}, url = {https://web.klokah.tw/} }" glottocode="buda1252" dialect="Wutai">
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1305-1313.wav" url="https://web.klokah.tw/ninew/sound/14/06/01-C-6-8.mp3" start="0" end="1.02"/>
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1363-1365.wav" url="https://web.klokah.tw/ninew/sound/14/06/03-C-1-2.mp3" start="0" end="1.94"/>
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1376-1378.wav" url="https://web.klokah.tw/ninew/sound/14/06/03-C-3-2.mp3" start="0" end="0.98"/>
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1376-1383.wav" url="https://web.klokah.tw/ninew/sound/14/06/03-C-3-7.mp3" start="0" end="1.3"/>
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1387-1390.wav" url="https://web.klokah.tw/ninew/sound/14/06/03-C-4-3.mp3" start="0" end="1.26"/>
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1401-1403.wav" url="https://web.klokah.tw/ninew/sound/14/06/03-C-6-2.mp3" start="0" end="1.36"/>
     <S id="0">
         <FORM kindOf="original">Sinsi, mwadringadringay su?</FORM>
         <PHON kindOf="original">sinsi mwaɖiŋaɖiŋaj su</PHON>
@@ -3575,10 +3569,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_441.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-B-2.mp3" start="0" end="3.36"/>
     </S>
     <S id="446">
-        <FORM kindOf="original">La makathalralray madu ki talrailragi(laliali) madu.</FORM>
-        <PHON kindOf="original">la makaθaɭaɭaj madu ki taɭaiɭagilaliali madu</PHON>
-        <FORM kindOf="standard">La makathalralray madu ki talrailragi(laliali) madu.</FORM>
-        <PHON kindOf="standard">la makaθaɭaɭaj madu ki taɭaiɭagilaliali madu</PHON>
+        <FORM kindOf="original">La makathalralray madu ki talrailragi madu.</FORM>
+        <PHON kindOf="original">la makaθaɭaɭaj madu ki taɭaiɭagi madu</PHON>
+        <FORM kindOf="standard">La makathalralray madu ki talrailragi madu.</FORM>
+        <PHON kindOf="standard">la makaθaɭaɭaj madu ki taɭaiɭagi madu</PHON>
         <TRANSL xml:lang="zho">對朋友要相親相愛。</TRANSL>
         <W id="446-447">
             <FORM kindOf="original">La</FORM>
@@ -3613,12 +3607,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446-450.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-C-3-4.mp3" start="0" end="1.42"/>
         </W>
         <W id="446-451">
-            <FORM kindOf="original">talrailragi(laliali)</FORM>
-            <PHON kindOf="original">taɭaiɭagilaliali</PHON>
-            <FORM kindOf="standard">talrailragi(laliali)</FORM>
-            <PHON kindOf="standard">taɭaiɭagilaliali</PHON>
+            <FORM kindOf="original">talrailragi</FORM>
+            <PHON kindOf="original">taɭaiɭagi</PHON>
+            <FORM kindOf="standard">talrailragi</FORM>
+            <PHON kindOf="standard">taɭaiɭagi</PHON>
             <TRANSL xml:lang="zho">朋友（男的）</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446-451.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-C-3-5.mp3" start="0" end="1.71"/>
         </W>
         <W id="446-452">
             <FORM kindOf="original">madu</FORM>
@@ -3628,7 +3621,60 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446-452.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-C-3-6.mp3" start="0" end="1.66"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-B-3.mp3" start="0" end="5.26"/>
+    </S>
+    <S id="446-alt">
+        <FORM kindOf="original">La makathalralray madu ki laliali madu.</FORM>
+        <PHON kindOf="original">la makaθaɭaɭaj madu ki laliali madu</PHON>
+        <FORM kindOf="standard">La makathalralray madu ki laliali madu.</FORM>
+        <PHON kindOf="standard">la makaθaɭaɭaj madu ki laliali madu</PHON>
+        <TRANSL xml:lang="zho">對朋友要相親相愛。</TRANSL>
+        <W id="446-447-alt">
+            <FORM kindOf="original">La</FORM>
+            <PHON kindOf="original">la</PHON>
+            <FORM kindOf="standard">La</FORM>
+            <PHON kindOf="standard">la</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446-447.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-C-3-1.mp3" start="0" end="1.42"/>
+        </W>
+        <W id="446-448-alt">
+            <FORM kindOf="original">makathalralray</FORM>
+            <PHON kindOf="original">makaθaɭaɭaj</PHON>
+            <FORM kindOf="standard">makathalralray</FORM>
+            <PHON kindOf="standard">makaθaɭaɭaj</PHON>
+            <TRANSL xml:lang="zho">相親相愛</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446-448.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-C-3-2.mp3" start="0" end="1.71"/>
+        </W>
+        <W id="446-449-alt">
+            <FORM kindOf="original">madu</FORM>
+            <PHON kindOf="original">madu</PHON>
+            <FORM kindOf="standard">madu</FORM>
+            <PHON kindOf="standard">madu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446-449.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-C-3-3.mp3" start="0" end="1.13"/>
+        </W>
+        <W id="446-450-alt">
+            <FORM kindOf="original">ki</FORM>
+            <PHON kindOf="original">ki</PHON>
+            <FORM kindOf="standard">ki</FORM>
+            <PHON kindOf="standard">ki</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446-450.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-C-3-4.mp3" start="0" end="1.42"/>
+        </W>
+        <W id="446-451-alt">
+            <FORM kindOf="original">laliali</FORM>
+            <PHON kindOf="original">laliali</PHON>
+            <FORM kindOf="standard">laliali</FORM>
+            <PHON kindOf="standard">laliali</PHON>
+            <TRANSL xml:lang="zho">朋友（男的）</TRANSL>
+        </W>
+        <W id="446-452-alt">
+            <FORM kindOf="original">madu</FORM>
+            <PHON kindOf="original">madu</PHON>
+            <FORM kindOf="standard">madu</FORM>
+            <PHON kindOf="standard">madu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_446-452.wav" url="https://web.klokah.tw/ninew/sound/14/03/02-C-3-6.mp3" start="0" end="1.66"/>
+        </W>
     </S>
     <S id="453">
         <FORM kindOf="original">Kai madu kiaukalavalava lu mugakuane.</FORM>
@@ -9087,10 +9133,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1129.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-B-1.mp3" start="0" end="4.44"/>
     </S>
     <S id="1135">
-        <FORM kindOf="original">Ku abebelengenga ku lregelrege kay Tayvange yai Tamayama(Yusange).</FORM>
-        <PHON kindOf="original">ku abəbələŋəŋa ku ɭəgəɭəgə kaj tajvaŋə jai tamajamajusaŋə</PHON>
-        <FORM kindOf="standard">Ku abebelengenga ku lregelrege kay Tayvange yai Tamayama(Yusange).</FORM>
-        <PHON kindOf="standard">ku abəbələŋəŋa ku ɭəgəɭəgə kaj tajvaŋə jai tamajamajusaŋə</PHON>
+        <FORM kindOf="original">Ku abebelengenga ku lregelrege kay Tayvange yai Tamayama.</FORM>
+        <PHON kindOf="original">ku abəbələŋəŋa ku ɭəgəɭəgə kaj tajvaŋə jai tamajama</PHON>
+        <FORM kindOf="standard">Ku abebelengenga ku lregelrege kay Tayvange yai Tamayama.</FORM>
+        <PHON kindOf="standard">ku abəbələŋəŋa ku ɭəgəɭəgə kaj tajvaŋə jai tamajama</PHON>
         <TRANSL xml:lang="zho">台灣最高的山是玉山。</TRANSL>
         <W id="1135-1136">
             <FORM kindOf="original">Ku</FORM>
@@ -9149,14 +9195,82 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1142.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-7.mp3" start="0" end="1.52"/>
         </W>
         <W id="1135-1143">
-            <FORM kindOf="original">Tamayama(Yusange)</FORM>
-            <PHON kindOf="original">tamajamajusaŋə</PHON>
-            <FORM kindOf="standard">Tamayama(Yusange)</FORM>
-            <PHON kindOf="standard">tamajamajusaŋə</PHON>
+            <FORM kindOf="original">Tamayama</FORM>
+            <PHON kindOf="original">tamajama</PHON>
+            <FORM kindOf="standard">Tamayama</FORM>
+            <PHON kindOf="standard">tamajama</PHON>
             <TRANSL xml:lang="zho">玉山（地名）</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1143.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-8.mp3" start="0" end="1.65"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-B-2.mp3" start="0" end="6.73"/>
+    </S>
+    <S id="1135-alt">
+        <FORM kindOf="original">Ku abebelengenga ku lregelrege kay Tayvange yai Yusange.</FORM>
+        <PHON kindOf="original">ku abəbələŋəŋa ku ɭəgəɭəgə kaj tajvaŋə jai jusaŋə</PHON>
+        <FORM kindOf="standard">Ku abebelengenga ku lregelrege kay Tayvange yai Yusange.</FORM>
+        <PHON kindOf="standard">ku abəbələŋəŋa ku ɭəgəɭəgə kaj tajvaŋə jai jusaŋə</PHON>
+        <TRANSL xml:lang="zho">台灣最高的山是玉山。</TRANSL>
+        <W id="1135-1136-alt">
+            <FORM kindOf="original">Ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">Ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1136.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-1.mp3" start="0" end="1.06"/>
+        </W>
+        <W id="1135-1137-alt">
+            <FORM kindOf="original">abebelengenga</FORM>
+            <PHON kindOf="original">abəbələŋəŋa</PHON>
+            <FORM kindOf="standard">abebelengenga</FORM>
+            <PHON kindOf="standard">abəbələŋəŋa</PHON>
+            <TRANSL xml:lang="zho">最高的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1137.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-2.mp3" start="0" end="2.22"/>
+        </W>
+        <W id="1135-1138-alt">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1138.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-3.mp3" start="0" end="1.25"/>
+        </W>
+        <W id="1135-1139-alt">
+            <FORM kindOf="original">lregelrege</FORM>
+            <PHON kindOf="original">ɭəgəɭəgə</PHON>
+            <FORM kindOf="standard">lregelrege</FORM>
+            <PHON kindOf="standard">ɭəgəɭəgə</PHON>
+            <TRANSL xml:lang="zho">山</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1139.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-4.mp3" start="0" end="1.42"/>
+        </W>
+        <W id="1135-1140-alt">
+            <FORM kindOf="original">kay</FORM>
+            <PHON kindOf="original">kaj</PHON>
+            <FORM kindOf="standard">kay</FORM>
+            <PHON kindOf="standard">kaj</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1140.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-5.mp3" start="0" end="0.99"/>
+        </W>
+        <W id="1135-1141-alt">
+            <FORM kindOf="original">Tayvange</FORM>
+            <PHON kindOf="original">tajvaŋə</PHON>
+            <FORM kindOf="standard">Tayvange</FORM>
+            <PHON kindOf="standard">tajvaŋə</PHON>
+            <TRANSL xml:lang="zho">台灣</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1141.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-6.mp3" start="0" end="1.59"/>
+        </W>
+        <W id="1135-1142-alt">
+            <FORM kindOf="original">yai</FORM>
+            <PHON kindOf="original">jai</PHON>
+            <FORM kindOf="standard">yai</FORM>
+            <PHON kindOf="standard">jai</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1135-1142.wav" url="https://web.klokah.tw/ninew/sound/14/05/07-C-2-7.mp3" start="0" end="1.52"/>
+        </W>
+        <W id="1135-1143-alt">
+            <FORM kindOf="original">Yusange</FORM>
+            <PHON kindOf="original">jusaŋə</PHON>
+            <FORM kindOf="standard">Yusange</FORM>
+            <PHON kindOf="standard">jusaŋə</PHON>
+            <TRANSL xml:lang="zho">玉山（地名）</TRANSL>
+        </W>
     </S>
     <S id="1144">
         <FORM kindOf="original">Kay cekele ta yakay ku lregelrege?</FORM>
@@ -13408,18 +13522,17 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1676.wav" url="https://web.klokah.tw/ninew/sound/14/06/10-B-5.mp3" start="0" end="4.73"/>
     </S>
     <S id="1683">
-        <FORM kindOf="original">Nunu(Uti), lri langay su ku manemane?</FORM>
-        <PHON kindOf="original">nunuuti ɭi laŋaj su ku manəmanə</PHON>
-        <FORM kindOf="standard">Nunu(Uti), lri langay su ku manemane?</FORM>
-        <PHON kindOf="standard">nunuuti ɭi laŋaj su ku manəmanə</PHON>
+        <FORM kindOf="original">Nunu, lri langay su ku manemane?</FORM>
+        <PHON kindOf="original">nunu ɭi laŋaj su ku manəmanə</PHON>
+        <FORM kindOf="standard">Nunu, lri langay su ku manemane?</FORM>
+        <PHON kindOf="standard">nunu ɭi laŋaj su ku manəmanə</PHON>
         <TRANSL xml:lang="zho">小朋友，你要買什麼？</TRANSL>
         <W id="1683-1684">
-            <FORM kindOf="original">Nunu(Uti)</FORM>
-            <PHON kindOf="original">nunuuti</PHON>
-            <FORM kindOf="standard">Nunu(Uti)</FORM>
-            <PHON kindOf="standard">nunuuti</PHON>
+            <FORM kindOf="original">Nunu</FORM>
+            <PHON kindOf="original">nunu</PHON>
+            <FORM kindOf="standard">Nunu</FORM>
+            <PHON kindOf="standard">nunu</PHON>
             <TRANSL xml:lang="zho">小朋友</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1683-1684.wav" url="https://web.klokah.tw/ninew/sound/14/07/01-C-1-1.mp3" start="0" end="2.56"/>
         </W>
         <W id="1683-1685">
             <FORM kindOf="original">lri</FORM>
@@ -13461,7 +13574,60 @@
             <TRANSL xml:lang="zho">什麼東西</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1683-1689.wav" url="https://web.klokah.tw/ninew/sound/14/07/01-C-1-6.mp3" start="0" end="1.86"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1683.wav" url="https://web.klokah.tw/ninew/sound/14/07/01-B-1.mp3" start="0" end="4.02"/>
+    </S>
+    <S id="1683-alt">
+        <FORM kindOf="original">Uti, lri langay su ku manemane?</FORM>
+        <PHON kindOf="original">uti ɭi laŋaj su ku manəmanə</PHON>
+        <FORM kindOf="standard">Uti, lri langay su ku manemane?</FORM>
+        <PHON kindOf="standard">uti ɭi laŋaj su ku manəmanə</PHON>
+        <TRANSL xml:lang="zho">小朋友，你要買什麼？</TRANSL>
+        <W id="1683-1684-alt">
+            <FORM kindOf="original">Uti</FORM>
+            <PHON kindOf="original">uti</PHON>
+            <FORM kindOf="standard">Uti</FORM>
+            <PHON kindOf="standard">uti</PHON>
+            <TRANSL xml:lang="zho">小朋友</TRANSL>
+        </W>
+        <W id="1683-1685-alt">
+            <FORM kindOf="original">lri</FORM>
+            <PHON kindOf="original">ɭi</PHON>
+            <FORM kindOf="standard">lri</FORM>
+            <PHON kindOf="standard">ɭi</PHON>
+            <TRANSL xml:lang="zho">要</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1683-1685.wav" url="https://web.klokah.tw/ninew/sound/14/07/01-C-1-2.mp3" start="0" end="1.55"/>
+        </W>
+        <W id="1683-1686-alt">
+            <FORM kindOf="original">langay</FORM>
+            <PHON kindOf="original">laŋaj</PHON>
+            <FORM kindOf="standard">langay</FORM>
+            <PHON kindOf="standard">laŋaj</PHON>
+            <TRANSL xml:lang="zho">買</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1683-1686.wav" url="https://web.klokah.tw/ninew/sound/14/07/01-C-1-3.mp3" start="0" end="1.57"/>
+        </W>
+        <W id="1683-1687-alt">
+            <FORM kindOf="original">su</FORM>
+            <PHON kindOf="original">su</PHON>
+            <FORM kindOf="standard">su</FORM>
+            <PHON kindOf="standard">su</PHON>
+            <TRANSL xml:lang="zho">你</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1683-1687.wav" url="https://web.klokah.tw/ninew/sound/14/07/01-C-1-4.mp3" start="0" end="1.44"/>
+        </W>
+        <W id="1683-1688-alt">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1683-1688.wav" url="https://web.klokah.tw/ninew/sound/14/07/01-C-1-5.mp3" start="0" end="1.21"/>
+        </W>
+        <W id="1683-1689-alt">
+            <FORM kindOf="original">manemane</FORM>
+            <PHON kindOf="original">manəmanə</PHON>
+            <FORM kindOf="standard">manemane</FORM>
+            <PHON kindOf="standard">manəmanə</PHON>
+            <TRANSL xml:lang="zho">什麼東西</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Wutai_Rukai_1683-1689.wav" url="https://web.klokah.tw/ninew/sound/14/07/01-C-1-6.mp3" start="0" end="1.86"/>
+        </W>
     </S>
     <S id="1690">
         <FORM kindOf="original">Tawki, lri langadha ku ku cinpi si ciwmingi.</FORM>

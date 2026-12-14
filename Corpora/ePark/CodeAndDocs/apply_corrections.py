@@ -3,7 +3,8 @@
 Columns (tab-separated, header row):
   path      file relative to the XML folder, as the build names it before split_word_lists.py
   s_id      the S id
-  element   FORM:original | TRANSL:zho | TRANSL:eng | S
+  element   FORM:original | TRANSL:zho | TRANSL:eng | S, or W=<word id>/FORM:original or
+            W=<word id>/TRANSL:zho for one word row of the sentence
   action    replace (old -> new, whole text of the element) | delete (the S; old = its original FORM)
   old       the text the build must have there now; a row whose old text is not found stops the build
   new       the replacement (empty for delete)
@@ -19,6 +20,12 @@ XL = '{http://www.w3.org/XML/1998/namespace}lang'
 
 
 def find(s, element):
+    if element.startswith('W='):
+        wid, element = element[2:].split('/', 1)
+        words = [w for w in s.findall('W') if w.get('id') == wid]
+        if len(words) != 1:
+            return []
+        s = words[0]
     tag, kind = element.split(':')
     attr = 'kindOf' if tag == 'FORM' else XL
     hits = [x for x in s.findall(tag) if x.get(attr) == kind]

@@ -1,45 +1,71 @@
 #!/usr/bin/env python3
-"""Resolve the alternatives the source prints inside ePark sentences and words, and drop
-word rows that are only punctuation. Runs on the original tier only, after the audio layer
-(step 8) and before the standard tier exists (step 11): standardize.py mirrors each original
-ver="alt" FORM into the standard tier, and add_phonology reads base FORMs only.
+"""Resolve the alternatives the source prints inside ePark sentences and words, drop word
+rows that are only punctuation, and tidy the space before punctuation. Runs on the original
+tier only, after the audio layer (step 8) and before the standard tier exists (step 11):
+standardize.py mirrors each original ver="alt" FORM into the standard tier, and
+add_phonology reads base FORMs only. Word-list rows are left alone (the vocabulary step
+handles their slashes, r11-split); they are recognised with split_word_lists.py's own tests.
 
-What it does, and the maintainer's words behind each part:
+The maintainer's words behind each part (decision page "ePark re-port: build questions"):
 
-1. Punctuation-only word rows are dropped (card r3-punct, 2026-12-14: "Drop the words.").
-   A dropped word's recording becomes untranscribed audio: an AUDIO directly under TEXT
-   (card r2-d, 2026-12-12: "Drop the word audio only where Ws themselves are dropped. That
-   audio should still be used as untranscribed audio.").
+1. Punctuation-only word rows are dropped (r3-punct, 2026-12-14: "Drop the words."). A
+   dropped word's recording becomes untranscribed audio (r2-d: "That audio should still
+   be used as untranscribed audio."): it is moved to the top of TEXT here, and
+   untranscribed_companions.py later moves it into a file of its own.
 
-2. Slash alternatives "x/y" that the 25% rule calls spelling variants (card r14-alt: "a",
-   the rule ruled for Safolu on 2026-10-16: fewer than 25% of the letters of both forms
-   differ) are resolved in the nine-level materials: the sentence takes the first form
-   (card r3-slash, 2026-12-14: "A but the sentence just takes the first variant (x)"), and
-   the word row takes the first form as its FORM plus each other form as a
-   FORM kindOf="original" ver="alt" (card r3-markup: "Use ver="alt" on both tiers
-   (POL-028)"). Only sentences whose every slash is a spelling variant are resolved here;
-   sentences with a slash between different words are left for the maintainer's answer to
-   round 4.
+2. "x/y" in a sentence. The 25% rule (r14-alt: "a") decides whether x and y are spelling
+   variants (fewer than 25% of the letters of both differ) or different words.
+   - Spelling variants: the sentence takes x (r3-slash: "A but the sentence just takes
+     the first variant (x)"); a word row takes x plus a FORM kindOf="original" ver="alt"
+     y (r3-markup: "Use ver="alt" on both tiers (POL-028)"). A sentence with no word rows
+     carries y as a ver="alt" FORM of its own (r4-noW: "The sentence takes x and carries
+     y as a ver="alt" FORM").
+   - Different words: one S per option (r4-diff: "Reading 1: different words make their
+     own S; recordings become untranscribed TEXT-level audio"), pairing first with first
+     (r4-pair: "First-with-first"). The second S is "<id>-alt", a third "<id>-alt2"; its
+     word rows are "<word id>-alt"/"-alt2". The sentence recording and the recordings of
+     the words that change become untranscribed audio; the other words keep theirs.
+   Applies to the nine-level materials and to the sentences of the other sections
+   (r3-other: "Yes: the same rules as card 1 (and card 2) in this re-port"). A slash
+   between digits (dates, fractions) is not an alternative.
 
-3. "(a)X" word rows (Wanshan Rukai) are variants X and aX (card r3-paren, 2026-12-14:
-   "For (a)X, the variants are X and aX."): the word row takes X plus ver="alt" aX, and the
-   sentence takes X.
+3. "x(y)" word rows in the nine-level materials (r3-paren: "Variable. "Nguhuw
+   Ruma(Te'ang)" the paranthetical is a translation. For (a)X, the variants are X and aX.
+   Others as you suggested."):
+   - "(a)X": X plus ver="alt" aX; the sentence takes X.
+   - "Nguhuw Ruma(Te'ang)": the bracket leaves the text and becomes notes="Te'ang" on the
+     sentence's and the word's original FORM (r4-teang).
+   - the others: x and y are different words, so one S per option as in part 2.
 
-Every change is printed; --report writes them as a TSV.
+4. Whitespace before ; : ! ? , in a sentence's original FORM is removed, but not before
+   "…" (r4-space: "Remove the space before ; : ! ? , and keep it before …").
+
+Every change is printed as a count; --report writes each one as a TSV row.
 """
 import argparse
+import copy
 import csv
 import glob
 import os
 import re
 import sys
 import unicodedata
+from pathlib import Path
 
 from lxml import etree
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import split_word_lists as swl  # noqa: E402
+from epark_dialects import edition_names  # noqa: E402
 
 NINE = 'jiu_jie_jiao_cai_nine_level_materials'
 SLASH_TOKEN = re.compile(r'\S*[^\s/]/[^\s/]\S*')
 OPTIONAL_A = re.compile(r'^\(a\)(\w\S*)$')
+PAREN_W = re.compile(r'^(.*?)(\s?)\(([^()]+)\)$')        # "A(B)", "A (B)", "(B)"
+TEANG = ("Nguhuw Ruma(Te'ang)", "Nguhuw Ruma", "Te'ang")
+SPACE_BEFORE = re.compile(r'\s+(?=[;:!?,])')
+EDGE = '.,!?;:"“”'
 
 
 def has_letter_or_digit(text):
@@ -67,15 +93,24 @@ def is_variant(a, b):
     return bool(la and lb and d < 0.25 * la and d < 0.25 * lb)
 
 
-EDGE = '.,!?;:"“”'
-
-
 def split_token(tok):
     """'kmal/kmayal.' -> ('', ['kmal', 'kmayal'], '.'); punctuation at the edges stays outside."""
     lead = len(tok) - len(tok.lstrip(EDGE))
     trail = len(tok) - len(tok.rstrip(EDGE))
-    core = tok[lead:len(tok) - trail] if trail else tok[lead:]
-    return tok[:lead], [p for p in core.split('/')], tok[len(tok) - trail:] if trail else ''
+    core = tok[lead:len(tok) - trail]
+    return tok[:lead], core.split('/'), tok[len(tok) - trail:]
+
+
+def slash_tokens(text):
+    """Slash alternatives in text: (token, lead, parts, trail, kind). Digits = not an alternative."""
+    out = []
+    for tok in SLASH_TOKEN.findall(text or ''):
+        lead, parts, trail = split_token(tok)
+        if len(parts) < 2 or not all(parts) or any(ch.isdigit() for ch in tok) or '://' in tok or 'www.' in tok:
+            continue
+        kind = 'variant' if all(is_variant(parts[0], p) for p in parts[1:]) else 'different'
+        out.append((tok, lead, parts, trail, kind))
+    return out
 
 
 def base_form(el):
@@ -86,12 +121,12 @@ def base_form(el):
 
 
 def refuse_derived_tiers(el, where):
-    if el.find("FORM[@kindOf='standard']") is not None or el.find('PHON') is not None:
+    if el.find("FORM[@kindOf='standard']") is not None or el.findall('.//PHON'):
         sys.exit(f'{where}: a standard FORM or PHON already exists; this step must run before step 11')
 
 
-def add_alt(word, alts):
-    form = base_form(word)
+def add_alts(el, alts):
+    form = base_form(el)
     anchor = form
     for alt in alts:
         new = etree.Element('FORM', kindOf='original', ver='alt')
@@ -101,48 +136,200 @@ def add_alt(word, alts):
         anchor = new
 
 
-def resolve_sentence_variants(s, rel, log):
-    """Part 2. Returns True if the sentence was resolved."""
+def pick(parts, i):
+    return parts[min(i, len(parts) - 1)]
+
+
+def apply_slashes(text, i):
+    """Text for option i: a variant takes x; a different-word slash takes option i."""
+    out = text
+    for tok, lead, parts, trail, kind in slash_tokens(text):
+        out = out.replace(tok, lead + (parts[0] if kind == 'variant' else pick(parts, i)) + trail, 1)
+    return out
+
+
+def variant_alts(text):
+    """The ver="alt" readings of text's spelling-variant slashes (each other form in turn)."""
+    toks = [t for t in slash_tokens(text) if t[4] == 'variant']
+    if not toks:
+        return []
+    n = max(len(t[2]) for t in toks) - 1
+    alts = []
+    for k in range(1, n + 1):
+        out = text
+        for tok, lead, parts, trail, kind in slash_tokens(text):
+            out = out.replace(tok, lead + (pick(parts, k) if kind == 'variant' else parts[0]) + trail, 1)
+        alts.append(out)
+    return alts
+
+
+class Leftover:
+    """Recordings that no longer belong to any sentence: moved to the top of TEXT."""
+    def __init__(self, root):
+        self.root = root
+        self.count = 0
+
+    def take(self, audio):
+        audio.getparent().remove(audio)
+        first_s = self.root.find('S')
+        audio.tail = '\n    '
+        first_s.addprevious(audio)
+        self.count += 1
+
+
+def paren_options(w_text):
+    """'A(B)' -> ('A', 'B', sep); '(B)' -> ('', 'B', '')."""
+    m = PAREN_W.match(w_text or '')
+    return (m.group(1), m.group(3), m.group(2)) if m else None
+
+
+def build_option(s, i, n, rel, leftover, log, paren_words):
+    """Return a deep copy of S as option i of n (0 = the first)."""
+    new = copy.deepcopy(s)
+    suffix = '' if i == 0 else ('-alt' if i == 1 else f'-alt{i}')
+    new.set('id', s.get('id') + suffix)
+    sform = base_form(new)
+    text = sform.text or ''
+    # sentence text: brackets first, then slashes
+    for w in s.findall('W'):
+        wt = base_form(w).text or ''
+        if w.get('id') not in paren_words:
+            continue
+        a, b, sep = paren_options(wt)
+        group = f'{sep}({b})'
+        if a and (a + group) in text:                    # "nitu balivun(nitu mahlis)"
+            text = text.replace(a + group, a if i == 0 else b, 1)
+        elif not a:                                       # "(ikadalraman)" after its own word row
+            prev = w.getprevious()
+            pa = base_form(prev).text or ''
+            if (pa + group) not in text:
+                sys.exit(f'{rel} S {s.get("id")}: cannot find {pa + group!r} in the sentence')
+            text = text.replace(pa + group, pa if i == 0 else b, 1)
+        else:                                             # the sentence's bracket is wider: "x y z(b c d)"
+            inside = re.search(r'\(([^()]+)\)', text).group(1)
+            k = len(inside.split())
+            words = text[:text.index('(')].split(' ')
+            span = ' '.join(words[-k:])
+            if not text.count('(') == 1:
+                sys.exit(f'{rel} S {s.get("id")}: unexpected brackets in {text!r}')
+            text = text.replace(span + '(' + inside + ')', span if i == 0 else inside, 1)
+    text = apply_slashes(text, i)
+    sform.text = text
+    for alt in reversed([f for f in new.findall('FORM') if f.get('ver') == 'alt']):
+        new.remove(alt)
+    if not new.findall('W'):
+        alts = variant_alts(apply_slashes_keep_variants(base_form(s).text or '', i))
+        add_alts(new, alts)
+    # recordings: the sentence's own
+    a = new.find('AUDIO')
+    if a is not None:
+        new.remove(a)
+    # word rows
+    drop = set()
+    ws = new.findall('W')
+    for j, w in enumerate(ws):
+        wf = base_form(w)
+        wt = wf.text or ''
+        changes = False
+        if w.get('id') in paren_words:
+            a_, b_, _ = paren_options(wt)
+            if not a_ and i == 0:
+                drop.add(j)
+            elif not a_:
+                wf.text = b_
+                drop.add(j - 1)
+            else:
+                wf.text = a_ if i == 0 else b_
+            changes = True
+        else:
+            toks = slash_tokens(wt)
+            if any(t[4] == 'different' for t in toks):
+                changes = True
+            if toks:
+                wf.text = apply_slashes(wt, i)
+                add_alts(w, variant_alts(apply_slashes_keep_variants(wt, i)))
+        if changes:
+            wa = w.find('AUDIO')
+            if wa is not None:
+                w.remove(wa)
+        if i:
+            w.set('id', w.get('id') + suffix)
+    for j in sorted(drop, reverse=True):
+        new.remove(ws[j])
+    log.append((rel, s.get('id'), new.get('id'), f'sentence: option {i + 1} of {n}', base_form(s).text or '', text))
+    return new
+
+
+def apply_slashes_keep_variants(text, i):
+    """Different-word slashes take option i; spelling-variant slashes stay as printed."""
+    out = text
+    for tok, lead, parts, trail, kind in slash_tokens(text):
+        if kind == 'different':
+            out = out.replace(tok, lead + pick(parts, i) + trail, 1)
+    return out
+
+
+def resolve_sentence(s, rel, root, leftover, log, counts):
     sform = base_form(s)
     text = sform.text or ''
-    tokens = SLASH_TOKEN.findall(text)
-    if not tokens:
-        return False
-    for tok in tokens:
-        _, parts, _ = split_token(tok)
-        if len(parts) < 2 or not all(parts) or not all(is_variant(parts[0], p) for p in parts[1:]):
-            return False   # a slash between different words, or not a clean x/y: round 4
+    words = s.findall('W')
+    paren_words = set()
+    if rel.startswith(NINE):
+        for w in words:
+            wt = base_form(w).text or ''
+            if OPTIONAL_A.match(wt) or wt == TEANG[0]:
+                continue
+            if paren_options(wt):
+                paren_words.add(w.get('id'))
+    toks = slash_tokens(text)
+    word_toks = [t for w in words for t in slash_tokens(base_form(w).text)]
+    different = [t for t in toks + word_toks if t[4] == 'different']
+    if not toks and not word_toks and not paren_words:
+        return
     refuse_derived_tiers(s, f'{rel} S {s.get("id")}')
-    new_text = text
-    for tok in tokens:
-        lead, parts, trail = split_token(tok)
-        new_text = new_text.replace(tok, lead + parts[0] + trail, 1)
-    for w in s.findall('W'):
-        wf = base_form(w)
-        wtext = wf.text or ''
-        wtokens = SLASH_TOKEN.findall(wtext)
-        if not wtokens:
-            continue
-        refuse_derived_tiers(w, f'{rel} W {w.get("id")}')
-        nalts = max(len(split_token(t)[1]) for t in wtokens) - 1
-        alts = [wtext] * nalts
-        base = wtext
-        for tok in wtokens:
-            lead, parts, trail = split_token(tok)
-            base = base.replace(tok, lead + parts[0] + trail, 1)
-            for i in range(nalts):
-                pick = parts[i + 1] if i + 1 < len(parts) else parts[0]
-                alts[i] = alts[i].replace(tok, lead + pick + trail, 1)
-        wf.text = base
-        add_alt(w, alts)
-        log.append((rel, s.get('id'), w.get('id'), 'word: slash spelling variant', wtext, base + ' | alt: ' + ' | '.join(alts)))
-    log.append((rel, s.get('id'), '', 'sentence: takes the first form', text, new_text))
-    sform.text = new_text
-    return True
+    if not different and not paren_words:
+        # spelling variants only
+        sform.text = apply_slashes(text, 0)
+        for w in words:
+            wf = base_form(w)
+            wt = wf.text or ''
+            if slash_tokens(wt):
+                wf.text = apply_slashes(wt, 0)
+                alts = variant_alts(wt)
+                add_alts(w, alts)
+                log.append((rel, s.get('id'), w.get('id'), 'word: slash spelling variant', wt, wf.text + ' | alt: ' + ' | '.join(alts)))
+        if not words:
+            alts = variant_alts(text)
+            add_alts(s, alts)
+            log.append((rel, s.get('id'), '', 'sentence without word rows: x, ver="alt" y', text, sform.text + ' | alt: ' + ' | '.join(alts)))
+        else:
+            log.append((rel, s.get('id'), '', 'sentence: takes the first form', text, sform.text))
+        counts['sentences: spelling variants only'] += 1
+        return
+    n = max([len(t[2]) for t in different] + [2 if paren_words else 1])
+    # recordings that leave: the sentence's, and those of the words that change
+    sa = s.find('AUDIO')
+    if sa is not None:
+        leftover.take(sa)
+    for w in words:
+        wt = base_form(w).text or ''
+        if w.get('id') in paren_words or any(t[4] == 'different' for t in slash_tokens(wt)):
+            wa = w.find('AUDIO')
+            if wa is not None:
+                leftover.take(wa)
+    options = [build_option(s, i, n, rel, leftover, log, paren_words) for i in range(n)]
+    parent = s.getparent()
+    idx = parent.index(s)
+    tail = s.tail
+    parent.remove(s)
+    for k, o in enumerate(options):
+        o.tail = tail
+        parent.insert(idx + k, o)
+    counts['sentences split'] += 1
+    counts['sentences made by splitting'] += n
 
 
 def resolve_optional_a(s, rel, log):
-    """Part 3. (a)X word rows."""
     sform = base_form(s)
     for w in s.findall('W'):
         wf = base_form(w)
@@ -153,7 +340,7 @@ def resolve_optional_a(s, rel, log):
         x = m.group(1)
         old_w = wf.text
         wf.text = x
-        add_alt(w, ['a' + x])
+        add_alts(w, ['a' + x])
         log.append((rel, s.get('id'), w.get('id'), 'word: (a)X -> X, ver="alt" aX', old_w, x + ' | alt: a' + x))
         old_s = sform.text or ''
         if old_s.count('(a)') != 1:
@@ -162,29 +349,55 @@ def resolve_optional_a(s, rel, log):
         log.append((rel, s.get('id'), '', 'sentence: (a)X -> X', old_s, sform.text))
 
 
-def drop_punctuation_words(root, rel, log):
-    """Part 1. Returns (words dropped, recordings moved)."""
-    dropped = moved = 0
-    first_s = root.find('S')
+def resolve_teang(s, rel, log):
+    sform = base_form(s)
+    if TEANG[0] not in (sform.text or ''):
+        return
+    old = sform.text
+    sform.text = old.replace(TEANG[0], TEANG[1], 1)
+    sform.set('notes', TEANG[2])
+    log.append((rel, s.get('id'), '', 'sentence: bracketed translation -> notes', old, sform.text + f' | notes="{TEANG[2]}"'))
+    for w in s.findall('W'):
+        wf = base_form(w)
+        if wf.text == TEANG[0]:
+            wf.text = TEANG[1]
+            wf.set('notes', TEANG[2])
+            log.append((rel, s.get('id'), w.get('id'), 'word: bracketed translation -> notes', TEANG[0], TEANG[1] + f' | notes="{TEANG[2]}"'))
+
+
+def drop_punctuation_words(root, rel, leftover, log):
+    dropped = 0
     for s in list(root.iter('S')):
         for w in s.findall('W'):
             if has_letter_or_digit(base_form(w).text):
                 continue
             audio = w.find('AUDIO')
-            if audio is not None:
-                w.remove(audio)
-                audio.tail = first_s.text if first_s is not None and first_s.text else '\n    '
-                first_s.addprevious(audio)
-                moved += 1
             log.append((rel, s.get('id'), w.get('id'), 'word: punctuation only, dropped'
-                        + ('; recording -> TEXT-level AUDIO' if audio is not None else ''),
+                        + ('; recording -> untranscribed' if audio is not None else ''),
                         base_form(w).text or '', ''))
+            if audio is not None:
+                leftover.take(audio)
             prev = w.getprevious()
             if prev is not None:
                 prev.tail = w.tail
             s.remove(w)
             dropped += 1
-    return dropped, moved
+    return dropped
+
+
+def word_list_test(xml_dir, path):
+    """split_word_lists.py's own test: is this S a word-list row?"""
+    section = Path(path).relative_to(xml_dir).parts[0]
+    if section == swl.VOCABULARY:
+        return lambda s: True
+    if section in swl.CSV_SECTIONS:
+        editions = {name.strip('_'): number for number, name in edition_names().items()}
+        rows = swl.csv_word_rows(swl.CSV_SECTIONS[section], swl.edition_of(Path(path), editions))
+        return lambda s: (m := re.match(r'\d+', s.get('id') or '')) is not None and int(m.group()) in rows
+    if section in swl.ITEM_SECTIONS:
+        keys = swl.item_word_keys(swl.ITEM_SECTIONS[section])
+        return lambda s: '_'.join((s.get('id') or '').split('_')[:2]) in keys
+    return lambda s: False
 
 
 def main():
@@ -192,28 +405,41 @@ def main():
     ap.add_argument('--xml-dir', required=True)
     ap.add_argument('--report', help='TSV of every change')
     args = ap.parse_args()
+    xml_dir = Path(args.xml_dir).resolve()
     log = []
-    counts = {'files changed': 0, 'words dropped': 0, 'recordings moved to TEXT': 0,
-              'sentences resolved (spelling variants)': 0}
-    for path in sorted(glob.glob(os.path.join(args.xml_dir, '**', '*.xml'), recursive=True)):
-        rel = os.path.relpath(path, args.xml_dir)
+    counts = {'files changed': 0, 'words dropped': 0, 'recordings -> untranscribed': 0,
+              'sentences: spelling variants only': 0, 'sentences split': 0, 'sentences made by splitting': 0,
+              'sentences: space before ; : ! ? , removed': 0}
+    for path in sorted(glob.glob(str(xml_dir / '**' / '*.xml'), recursive=True)):
+        rel = os.path.relpath(path, xml_dir)
         tree = etree.parse(path)
         root = tree.getroot()
         before = len(log)
-        d, m = drop_punctuation_words(root, rel, log)
-        counts['words dropped'] += d
-        counts['recordings moved to TEXT'] += m
-        if rel.startswith(NINE):
-            for s in root.iter('S'):
-                if resolve_sentence_variants(s, rel, log):
-                    counts['sentences resolved (spelling variants)'] += 1
+        leftover = Leftover(root)
+        counts['words dropped'] += drop_punctuation_words(root, rel, leftover, log)
+        is_word = word_list_test(xml_dir, path)
+        for s in list(root.iter('S')):
+            if is_word(s):
+                continue
+            if rel.startswith(NINE):
+                resolve_teang(s, rel, log)
                 resolve_optional_a(s, rel, log)
+            resolve_sentence(s, rel, root, leftover, log, counts)
+        for s in root.iter('S'):
+            for f in s.findall('FORM'):
+                if f.get('kindOf') == 'original' and f.text and SPACE_BEFORE.search(f.text):
+                    old = f.text
+                    f.text = SPACE_BEFORE.sub('', old)
+                    log.append((rel, s.get('id'), '', 'sentence: space before ; : ! ? , removed', old, f.text))
+                    counts['sentences: space before ; : ! ? , removed'] += 1
+        counts['recordings -> untranscribed'] += leftover.count
         if len(log) > before:
             counts['files changed'] += 1
             tree.write(path, encoding='utf-8', xml_declaration=True)
     kinds = {}
     for row in log:
-        kinds[row[3]] = kinds.get(row[3], 0) + 1
+        k = re.sub(r'option \d+ of \d+', 'option k of n', row[3])
+        kinds[k] = kinds.get(k, 0) + 1
     for k, v in counts.items():
         print(f'{v:7d}  {k}')
     for k, v in sorted(kinds.items()):

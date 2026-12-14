@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="jiu_jie_jiao_cai_nine_level_materials_Yami" xml:lang="tao" source="九階教材 Yami" audio="diarized" copyright="CC BY-NC-SA 4.0" citation="Indigenous Languages Research and Development Foundation. (2020). 族語E樂園. https://web.klokah.tw/" BibTeX_citation="@misc{ePark, author = {Indigenous Languages Research and Development Foundation}, title = {族語E樂園}, year = {2020}, url = {https://web.klokah.tw/} }" glottocode="" dialect="Yami">
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1838-1844.wav" url="https://web.klokah.tw/ninew/sound/29/06/06-C-3-6.mp3" start="0" end="1.47"/>
     <S id="0">
         <FORM kindOf="original">maran kong.</FORM>
         <PHON kindOf="original">maɻan k[o|u]ŋ</PHON>
@@ -8416,10 +8415,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1043.wav" url="https://web.klokah.tw/ninew/sound/29/04/06-B-5.mp3" start="0" end="5.98"/>
     </S>
     <S id="1052">
-        <FORM kindOf="original">ya kapira araw o ya asa ka neyciyo/niciyo?</FORM>
-        <PHON kindOf="original">ja kapiɻa aɻaw [o|u] ja aʂa ka nəjʨij[o|u]niʨij[o|u]</PHON>
-        <FORM kindOf="standard">ya kapira araw o ya asa ka neyciyo/niciyo?</FORM>
-        <PHON kindOf="standard">ja kapiɻa aɻaw [o|u] ja aʂa ka nəjʨij[o|u]niʨij[o|u]</PHON>
+        <FORM kindOf="original">ya kapira araw o ya asa ka neyciyo?</FORM>
+        <PHON kindOf="original">ja kapiɻa aɻaw [o|u] ja aʂa ka nəjʨij[o|u]</PHON>
+        <FORM kindOf="standard">ya kapira araw o ya asa ka neyciyo?</FORM>
+        <PHON kindOf="standard">ja kapiɻa aɻaw [o|u] ja aʂa ka nəjʨij[o|u]</PHON>
         <TRANSL xml:lang="zho">一個禮拜有多少天？</TRANSL>
         <W id="1052-1053">
             <FORM kindOf="original">ya</FORM>
@@ -8478,20 +8477,88 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1059.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-7.mp3" start="0" end="1.49"/>
         </W>
         <W id="1052-1060">
-            <FORM kindOf="original">neyciyo/niciyo</FORM>
-            <PHON kindOf="original">nəjʨij[o|u]niʨij[o|u]</PHON>
-            <FORM kindOf="standard">neyciyo/niciyo</FORM>
-            <PHON kindOf="standard">nəjʨij[o|u]niʨij[o|u]</PHON>
+            <FORM kindOf="original">neyciyo</FORM>
+            <PHON kindOf="original">nəjʨij[o|u]</PHON>
+            <FORM kindOf="standard">neyciyo</FORM>
+            <PHON kindOf="standard">nəjʨij[o|u]</PHON>
             <TRANSL xml:lang="zho">禮拜天</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1060.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-8.mp3" start="0" end="2.16"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-B-1.mp3" start="0" end="3.94"/>
+    </S>
+    <S id="1052-alt">
+        <FORM kindOf="original">ya kapira araw o ya asa ka niciyo?</FORM>
+        <PHON kindOf="original">ja kapiɻa aɻaw [o|u] ja aʂa ka niʨij[o|u]</PHON>
+        <FORM kindOf="standard">ya kapira araw o ya asa ka niciyo?</FORM>
+        <PHON kindOf="standard">ja kapiɻa aɻaw [o|u] ja aʂa ka niʨij[o|u]</PHON>
+        <TRANSL xml:lang="zho">一個禮拜有多少天？</TRANSL>
+        <W id="1052-1053-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1053.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-1.mp3" start="0" end="1.54"/>
+        </W>
+        <W id="1052-1054-alt">
+            <FORM kindOf="original">kapira</FORM>
+            <PHON kindOf="original">kapiɻa</PHON>
+            <FORM kindOf="standard">kapira</FORM>
+            <PHON kindOf="standard">kapiɻa</PHON>
+            <TRANSL xml:lang="zho">多少</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1054.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-2.mp3" start="0" end="2.0"/>
+        </W>
+        <W id="1052-1055-alt">
+            <FORM kindOf="original">araw</FORM>
+            <PHON kindOf="original">aɻaw</PHON>
+            <FORM kindOf="standard">araw</FORM>
+            <PHON kindOf="standard">aɻaw</PHON>
+            <TRANSL xml:lang="zho">日子</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1055.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-3.mp3" start="0" end="1.83"/>
+        </W>
+        <W id="1052-1056-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1056.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-4.mp3" start="0" end="1.52"/>
+        </W>
+        <W id="1052-1057-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1057.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-5.mp3" start="0" end="1.56"/>
+        </W>
+        <W id="1052-1058-alt">
+            <FORM kindOf="original">asa</FORM>
+            <PHON kindOf="original">aʂa</PHON>
+            <FORM kindOf="standard">asa</FORM>
+            <PHON kindOf="standard">aʂa</PHON>
+            <TRANSL xml:lang="zho">一</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1058.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-6.mp3" start="0" end="1.78"/>
+        </W>
+        <W id="1052-1059-alt">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1052-1059.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-1-7.mp3" start="0" end="1.49"/>
+        </W>
+        <W id="1052-1060-alt">
+            <FORM kindOf="original">niciyo</FORM>
+            <PHON kindOf="original">niʨij[o|u]</PHON>
+            <FORM kindOf="standard">niciyo</FORM>
+            <PHON kindOf="standard">niʨij[o|u]</PHON>
+            <TRANSL xml:lang="zho">禮拜天</TRANSL>
+        </W>
     </S>
     <S id="1061">
-        <FORM kindOf="original">ya kapito a araw o ya asa ka neyciyo/niciyo.</FORM>
-        <PHON kindOf="original">ja kapit[o|u] a aɻaw [o|u] ja aʂa ka nəjʨij[o|u]niʨij[o|u]</PHON>
-        <FORM kindOf="standard">ya kapito a araw o ya asa ka neyciyo/niciyo.</FORM>
-        <PHON kindOf="standard">ja kapit[o|u] a aɻaw [o|u] ja aʂa ka nəjʨij[o|u]niʨij[o|u]</PHON>
+        <FORM kindOf="original">ya kapito a araw o ya asa ka neyciyo.</FORM>
+        <PHON kindOf="original">ja kapit[o|u] a aɻaw [o|u] ja aʂa ka nəjʨij[o|u]</PHON>
+        <FORM kindOf="standard">ya kapito a araw o ya asa ka neyciyo.</FORM>
+        <PHON kindOf="standard">ja kapit[o|u] a aɻaw [o|u] ja aʂa ka nəjʨij[o|u]</PHON>
         <TRANSL xml:lang="zho">一個禮拜有七天。</TRANSL>
         <W id="1061-1062">
             <FORM kindOf="original">ya</FORM>
@@ -8558,14 +8625,90 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1069.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-8.mp3" start="0" end="1.52"/>
         </W>
         <W id="1061-1070">
-            <FORM kindOf="original">neyciyo/niciyo</FORM>
-            <PHON kindOf="original">nəjʨij[o|u]niʨij[o|u]</PHON>
-            <FORM kindOf="standard">neyciyo/niciyo</FORM>
-            <PHON kindOf="standard">nəjʨij[o|u]niʨij[o|u]</PHON>
+            <FORM kindOf="original">neyciyo</FORM>
+            <PHON kindOf="original">nəjʨij[o|u]</PHON>
+            <FORM kindOf="standard">neyciyo</FORM>
+            <PHON kindOf="standard">nəjʨij[o|u]</PHON>
             <TRANSL xml:lang="zho">禮拜天</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1070.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-9.mp3" start="0" end="2.12"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-B-2.mp3" start="0" end="4.32"/>
+    </S>
+    <S id="1061-alt">
+        <FORM kindOf="original">ya kapito a araw o ya asa ka niciyo.</FORM>
+        <PHON kindOf="original">ja kapit[o|u] a aɻaw [o|u] ja aʂa ka niʨij[o|u]</PHON>
+        <FORM kindOf="standard">ya kapito a araw o ya asa ka niciyo.</FORM>
+        <PHON kindOf="standard">ja kapit[o|u] a aɻaw [o|u] ja aʂa ka niʨij[o|u]</PHON>
+        <TRANSL xml:lang="zho">一個禮拜有七天。</TRANSL>
+        <W id="1061-1062-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1062.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-1.mp3" start="0" end="1.56"/>
+        </W>
+        <W id="1061-1063-alt">
+            <FORM kindOf="original">kapito</FORM>
+            <PHON kindOf="original">kapit[o|u]</PHON>
+            <FORM kindOf="standard">kapito</FORM>
+            <PHON kindOf="standard">kapit[o|u]</PHON>
+            <TRANSL xml:lang="zho">七</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1063.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-2.mp3" start="0" end="2.0"/>
+        </W>
+        <W id="1061-1064-alt">
+            <FORM kindOf="original">a</FORM>
+            <PHON kindOf="original">a</PHON>
+            <FORM kindOf="standard">a</FORM>
+            <PHON kindOf="standard">a</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1064.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-3.mp3" start="0" end="1.47"/>
+        </W>
+        <W id="1061-1065-alt">
+            <FORM kindOf="original">araw</FORM>
+            <PHON kindOf="original">aɻaw</PHON>
+            <FORM kindOf="standard">araw</FORM>
+            <PHON kindOf="standard">aɻaw</PHON>
+            <TRANSL xml:lang="zho">日子</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1065.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-4.mp3" start="0" end="1.8"/>
+        </W>
+        <W id="1061-1066-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1066.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-5.mp3" start="0" end="1.52"/>
+        </W>
+        <W id="1061-1067-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1067.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-6.mp3" start="0" end="1.59"/>
+        </W>
+        <W id="1061-1068-alt">
+            <FORM kindOf="original">asa</FORM>
+            <PHON kindOf="original">aʂa</PHON>
+            <FORM kindOf="standard">asa</FORM>
+            <PHON kindOf="standard">aʂa</PHON>
+            <TRANSL xml:lang="zho">一</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1068.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-7.mp3" start="0" end="1.8"/>
+        </W>
+        <W id="1061-1069-alt">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1061-1069.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-2-8.mp3" start="0" end="1.52"/>
+        </W>
+        <W id="1061-1070-alt">
+            <FORM kindOf="original">niciyo</FORM>
+            <PHON kindOf="original">niʨij[o|u]</PHON>
+            <FORM kindOf="standard">niciyo</FORM>
+            <PHON kindOf="standard">niʨij[o|u]</PHON>
+            <TRANSL xml:lang="zho">禮拜天</TRANSL>
+        </W>
     </S>
     <S id="1071">
         <FORM kindOf="original">neykapira sicyaraw eya?</FORM>
@@ -8600,18 +8743,17 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1071.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-B-3.mp3" start="0" end="3.29"/>
     </S>
     <S id="1075">
-        <FORM kindOf="original">neyciyo/niciyo sicyaraw eya.</FORM>
-        <PHON kindOf="original">nəjʨij[o|u]niʨij[o|u] ɕiʨjaɻaw əja</PHON>
-        <FORM kindOf="standard">neyciyo/niciyo sicyaraw eya.</FORM>
-        <PHON kindOf="standard">nəjʨij[o|u]niʨij[o|u] ɕiʨjaɻaw əja</PHON>
+        <FORM kindOf="original">neyciyo sicyaraw eya.</FORM>
+        <PHON kindOf="original">nəjʨij[o|u] ɕiʨjaɻaw əja</PHON>
+        <FORM kindOf="standard">neyciyo sicyaraw eya.</FORM>
+        <PHON kindOf="standard">nəjʨij[o|u] ɕiʨjaɻaw əja</PHON>
         <TRANSL xml:lang="zho">今天是禮拜天。</TRANSL>
         <W id="1075-1076">
-            <FORM kindOf="original">neyciyo/niciyo</FORM>
-            <PHON kindOf="original">nəjʨij[o|u]niʨij[o|u]</PHON>
-            <FORM kindOf="standard">neyciyo/niciyo</FORM>
-            <PHON kindOf="standard">nəjʨij[o|u]niʨij[o|u]</PHON>
+            <FORM kindOf="original">neyciyo</FORM>
+            <PHON kindOf="original">nəjʨij[o|u]</PHON>
+            <FORM kindOf="standard">neyciyo</FORM>
+            <PHON kindOf="standard">nəjʨij[o|u]</PHON>
             <TRANSL xml:lang="zho">禮拜天</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1075-1076.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-4-1.mp3" start="0" end="2.21"/>
         </W>
         <W id="1075-1077">
             <FORM kindOf="original">sicyaraw</FORM>
@@ -8629,7 +8771,36 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1075-1078.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-4-3.mp3" start="0" end="1.83"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1075.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-B-4.mp3" start="0" end="3.56"/>
+    </S>
+    <S id="1075-alt">
+        <FORM kindOf="original">niciyo sicyaraw eya.</FORM>
+        <PHON kindOf="original">niʨij[o|u] ɕiʨjaɻaw əja</PHON>
+        <FORM kindOf="standard">niciyo sicyaraw eya.</FORM>
+        <PHON kindOf="standard">niʨij[o|u] ɕiʨjaɻaw əja</PHON>
+        <TRANSL xml:lang="zho">今天是禮拜天。</TRANSL>
+        <W id="1075-1076-alt">
+            <FORM kindOf="original">niciyo</FORM>
+            <PHON kindOf="original">niʨij[o|u]</PHON>
+            <FORM kindOf="standard">niciyo</FORM>
+            <PHON kindOf="standard">niʨij[o|u]</PHON>
+            <TRANSL xml:lang="zho">禮拜天</TRANSL>
+        </W>
+        <W id="1075-1077-alt">
+            <FORM kindOf="original">sicyaraw</FORM>
+            <PHON kindOf="original">ɕiʨjaɻaw</PHON>
+            <FORM kindOf="standard">sicyaraw</FORM>
+            <PHON kindOf="standard">ɕiʨjaɻaw</PHON>
+            <TRANSL xml:lang="zho">今天</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1075-1077.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-4-2.mp3" start="0" end="2.26"/>
+        </W>
+        <W id="1075-1078-alt">
+            <FORM kindOf="original">eya</FORM>
+            <PHON kindOf="original">əja</PHON>
+            <FORM kindOf="standard">eya</FORM>
+            <PHON kindOf="standard">əja</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_1075-1078.wav" url="https://web.klokah.tw/ninew/sound/29/04/07-C-4-3.mp3" start="0" end="1.83"/>
+        </W>
     </S>
     <S id="1079">
         <FORM kindOf="original">namen mangay do kyokay a meynozi.</FORM>
@@ -19169,10 +19340,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2388.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-B-4.mp3" start="0" end="6.32"/>
     </S>
     <S id="2397">
-        <FORM kindOf="original">na papoen do apnezak(pepnezak) na ka toda ngayan do mahep, o na ji meywalami.</FORM>
-        <PHON kindOf="original">na pap[o|u]ən ɖ[o|u] apnərakpəpnərak na ka t[o|u]ɖa ŋajan ɖ[o|u] maɰəp [o|u] na ʥi məjwalami</PHON>
-        <FORM kindOf="standard">na papoen do apnezak(pepnezak) na ka toda ngayan do mahep, o na ji meywalami.</FORM>
-        <PHON kindOf="standard">na pap[o|u]ən ɖ[o|u] apnərakpəpnərak na ka t[o|u]ɖa ŋajan ɖ[o|u] maɰəp [o|u] na ʥi məjwalami</PHON>
+        <FORM kindOf="original">na papoen do apnezak na ka toda ngayan do mahep, o na ji meywalami.</FORM>
+        <PHON kindOf="original">na pap[o|u]ən ɖ[o|u] apnərak na ka t[o|u]ɖa ŋajan ɖ[o|u] maɰəp [o|u] na ʥi məjwalami</PHON>
+        <FORM kindOf="standard">na papoen do apnezak na ka toda ngayan do mahep, o na ji meywalami.</FORM>
+        <PHON kindOf="standard">na pap[o|u]ən ɖ[o|u] apnərak na ka t[o|u]ɖa ŋajan ɖ[o|u] maɰəp [o|u] na ʥi məjwalami</PHON>
         <TRANSL xml:lang="zho">從早上到晚上，她從來不休息。</TRANSL>
         <W id="2397-2398">
             <FORM kindOf="original">na</FORM>
@@ -19199,12 +19370,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2400.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-3.mp3" start="0" end="1.55"/>
         </W>
         <W id="2397-2401">
-            <FORM kindOf="original">apnezak(pepnezak)</FORM>
-            <PHON kindOf="original">apnərakpəpnərak</PHON>
-            <FORM kindOf="standard">apnezak(pepnezak)</FORM>
-            <PHON kindOf="standard">apnərakpəpnərak</PHON>
+            <FORM kindOf="original">apnezak</FORM>
+            <PHON kindOf="original">apnərak</PHON>
+            <FORM kindOf="standard">apnezak</FORM>
+            <PHON kindOf="standard">apnərak</PHON>
             <TRANSL xml:lang="zho">早上</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2401.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-4.mp3" start="0" end="2.2"/>
         </W>
         <W id="2397-2402">
             <FORM kindOf="original">na</FORM>
@@ -19286,7 +19456,124 @@
             <TRANSL xml:lang="zho">休息</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2411.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-14.mp3" start="0" end="2.46"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-B-5.mp3" start="0" end="7.49"/>
+    </S>
+    <S id="2397-alt">
+        <FORM kindOf="original">na papoen do pepnezak na ka toda ngayan do mahep, o na ji meywalami.</FORM>
+        <PHON kindOf="original">na pap[o|u]ən ɖ[o|u] pəpnərak na ka t[o|u]ɖa ŋajan ɖ[o|u] maɰəp [o|u] na ʥi məjwalami</PHON>
+        <FORM kindOf="standard">na papoen do pepnezak na ka toda ngayan do mahep, o na ji meywalami.</FORM>
+        <PHON kindOf="standard">na pap[o|u]ən ɖ[o|u] pəpnərak na ka t[o|u]ɖa ŋajan ɖ[o|u] maɰəp [o|u] na ʥi məjwalami</PHON>
+        <TRANSL xml:lang="zho">從早上到晚上，她從來不休息。</TRANSL>
+        <W id="2397-2398-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2398.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-1.mp3" start="0" end="1.55"/>
+        </W>
+        <W id="2397-2399-alt">
+            <FORM kindOf="original">papoen</FORM>
+            <PHON kindOf="original">pap[o|u]ən</PHON>
+            <FORM kindOf="standard">papoen</FORM>
+            <PHON kindOf="standard">pap[o|u]ən</PHON>
+            <TRANSL xml:lang="zho">從…至</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2399.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-2.mp3" start="0" end="1.91"/>
+        </W>
+        <W id="2397-2400-alt">
+            <FORM kindOf="original">do</FORM>
+            <PHON kindOf="original">ɖ[o|u]</PHON>
+            <FORM kindOf="standard">do</FORM>
+            <PHON kindOf="standard">ɖ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[處]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2400.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-3.mp3" start="0" end="1.55"/>
+        </W>
+        <W id="2397-2401-alt">
+            <FORM kindOf="original">pepnezak</FORM>
+            <PHON kindOf="original">pəpnərak</PHON>
+            <FORM kindOf="standard">pepnezak</FORM>
+            <PHON kindOf="standard">pəpnərak</PHON>
+            <TRANSL xml:lang="zho">早上</TRANSL>
+        </W>
+        <W id="2397-2402-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2402.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-5.mp3" start="0" end="1.52"/>
+        </W>
+        <W id="2397-2403-alt">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[連]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2403.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-6.mp3" start="0" end="1.39"/>
+        </W>
+        <W id="2397-2404-alt">
+            <FORM kindOf="original">toda</FORM>
+            <PHON kindOf="original">t[o|u]ɖa</PHON>
+            <FORM kindOf="standard">toda</FORM>
+            <PHON kindOf="standard">t[o|u]ɖa</PHON>
+            <TRANSL xml:lang="zho">一直</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2404.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-7.mp3" start="0" end="1.75"/>
+        </W>
+        <W id="2397-2405-alt">
+            <FORM kindOf="original">ngayan</FORM>
+            <PHON kindOf="original">ŋajan</PHON>
+            <FORM kindOf="standard">ngayan</FORM>
+            <PHON kindOf="standard">ŋajan</PHON>
+            <TRANSL xml:lang="zho">到</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2405.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-8.mp3" start="0" end="1.88"/>
+        </W>
+        <W id="2397-2406-alt">
+            <FORM kindOf="original">do</FORM>
+            <PHON kindOf="original">ɖ[o|u]</PHON>
+            <FORM kindOf="standard">do</FORM>
+            <PHON kindOf="standard">ɖ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[處]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2406.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-9.mp3" start="0" end="1.57"/>
+        </W>
+        <W id="2397-2407-alt">
+            <FORM kindOf="original">mahep</FORM>
+            <PHON kindOf="original">maɰəp</PHON>
+            <FORM kindOf="standard">mahep</FORM>
+            <PHON kindOf="standard">maɰəp</PHON>
+            <TRANSL xml:lang="zho">晚上</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2407.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-10.mp3" start="0" end="2.09"/>
+        </W>
+        <W id="2397-2408-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2408.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-11.mp3" start="0" end="1.57"/>
+        </W>
+        <W id="2397-2409-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2409.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-12.mp3" start="0" end="1.57"/>
+        </W>
+        <W id="2397-2410-alt">
+            <FORM kindOf="original">ji</FORM>
+            <PHON kindOf="original">ʥi</PHON>
+            <FORM kindOf="standard">ji</FORM>
+            <PHON kindOf="standard">ʥi</PHON>
+            <TRANSL xml:lang="zho">不</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2410.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-13.mp3" start="0" end="1.65"/>
+        </W>
+        <W id="2397-2411-alt">
+            <FORM kindOf="original">meywalami</FORM>
+            <PHON kindOf="original">məjwalami</PHON>
+            <FORM kindOf="standard">meywalami</FORM>
+            <PHON kindOf="standard">məjwalami</PHON>
+            <TRANSL xml:lang="zho">休息</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2397-2411.wav" url="https://web.klokah.tw/ninew/sound/29/07/06-C-5-14.mp3" start="0" end="2.46"/>
+        </W>
     </S>
     <S id="2412">
         <FORM kindOf="original">ya mazikna si ina.</FORM>
@@ -21453,10 +21740,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2672.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-B-5.mp3" start="0" end="3.82"/>
     </S>
     <S id="2682">
-        <FORM kindOf="original">namen meyvahey/mivahay do teylaod no Taywan.</FORM>
-        <PHON kindOf="original">namən məjfaɰəjmifaɰaj ɖ[o|u] təjla[o|u]ɖ n[o|u] tajwan</PHON>
-        <FORM kindOf="standard">namen meyvahey/mivahay do teylaod no Taywan.</FORM>
-        <PHON kindOf="standard">namən məjfaɰəjmifaɰaj ɖ[o|u] təjla[o|u]ɖ n[o|u] tajwan</PHON>
+        <FORM kindOf="original">namen meyvahey do teylaod no Taywan.</FORM>
+        <PHON kindOf="original">namən məjfaɰəj ɖ[o|u] təjla[o|u]ɖ n[o|u] tajwan</PHON>
+        <FORM kindOf="standard">namen meyvahey do teylaod no Taywan.</FORM>
+        <PHON kindOf="standard">namən məjfaɰəj ɖ[o|u] təjla[o|u]ɖ n[o|u] tajwan</PHON>
         <TRANSL xml:lang="zho">我們住在台灣的外海（東南部）。</TRANSL>
         <W id="2682-2683">
             <FORM kindOf="original">namen</FORM>
@@ -21467,12 +21754,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682-2683.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-C-6-1.mp3" start="0" end="1.9"/>
         </W>
         <W id="2682-2684">
-            <FORM kindOf="original">meyvahey/mivahay</FORM>
-            <PHON kindOf="original">məjfaɰəjmifaɰaj</PHON>
-            <FORM kindOf="standard">meyvahey/mivahay</FORM>
-            <PHON kindOf="standard">məjfaɰəjmifaɰaj</PHON>
+            <FORM kindOf="original">meyvahey</FORM>
+            <PHON kindOf="original">məjfaɰəj</PHON>
+            <FORM kindOf="standard">meyvahey</FORM>
+            <PHON kindOf="standard">məjfaɰəj</PHON>
             <TRANSL xml:lang="zho">住</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682-2684.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-C-6-2.mp3" start="0" end="2.14"/>
         </W>
         <W id="2682-2685">
             <FORM kindOf="original">do</FORM>
@@ -21506,7 +21792,60 @@
             <TRANSL xml:lang="zho">台灣</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682-2688.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-C-6-6.mp3" start="0" end="1.85"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-B-6.mp3" start="0" end="5.6"/>
+    </S>
+    <S id="2682-alt">
+        <FORM kindOf="original">namen mivahay do teylaod no Taywan.</FORM>
+        <PHON kindOf="original">namən mifaɰaj ɖ[o|u] təjla[o|u]ɖ n[o|u] tajwan</PHON>
+        <FORM kindOf="standard">namen mivahay do teylaod no Taywan.</FORM>
+        <PHON kindOf="standard">namən mifaɰaj ɖ[o|u] təjla[o|u]ɖ n[o|u] tajwan</PHON>
+        <TRANSL xml:lang="zho">我們住在台灣的外海（東南部）。</TRANSL>
+        <W id="2682-2683-alt">
+            <FORM kindOf="original">namen</FORM>
+            <PHON kindOf="original">namən</PHON>
+            <FORM kindOf="standard">namen</FORM>
+            <PHON kindOf="standard">namən</PHON>
+            <TRANSL xml:lang="zho">我們</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682-2683.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-C-6-1.mp3" start="0" end="1.9"/>
+        </W>
+        <W id="2682-2684-alt">
+            <FORM kindOf="original">mivahay</FORM>
+            <PHON kindOf="original">mifaɰaj</PHON>
+            <FORM kindOf="standard">mivahay</FORM>
+            <PHON kindOf="standard">mifaɰaj</PHON>
+            <TRANSL xml:lang="zho">住</TRANSL>
+        </W>
+        <W id="2682-2685-alt">
+            <FORM kindOf="original">do</FORM>
+            <PHON kindOf="original">ɖ[o|u]</PHON>
+            <FORM kindOf="standard">do</FORM>
+            <PHON kindOf="standard">ɖ[o|u]</PHON>
+            <TRANSL xml:lang="zho">處所</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682-2685.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-C-6-3.mp3" start="0" end="1.71"/>
+        </W>
+        <W id="2682-2686-alt">
+            <FORM kindOf="original">teylaod</FORM>
+            <PHON kindOf="original">təjla[o|u]ɖ</PHON>
+            <FORM kindOf="standard">teylaod</FORM>
+            <PHON kindOf="standard">təjla[o|u]ɖ</PHON>
+            <TRANSL xml:lang="zho">南方</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682-2686.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-C-6-4.mp3" start="0" end="1.97"/>
+        </W>
+        <W id="2682-2687-alt">
+            <FORM kindOf="original">no</FORM>
+            <PHON kindOf="original">n[o|u]</PHON>
+            <FORM kindOf="standard">no</FORM>
+            <PHON kindOf="standard">n[o|u]</PHON>
+            <TRANSL xml:lang="zho">[處]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682-2687.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-C-6-5.mp3" start="0" end="1.66"/>
+        </W>
+        <W id="2682-2688-alt">
+            <FORM kindOf="original">Taywan</FORM>
+            <PHON kindOf="original">tajwan</PHON>
+            <FORM kindOf="standard">Taywan</FORM>
+            <PHON kindOf="standard">tajwan</PHON>
+            <TRANSL xml:lang="zho">台灣</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2682-2688.wav" url="https://web.klokah.tw/ninew/sound/29/08/02-C-6-6.mp3" start="0" end="1.85"/>
+        </W>
     </S>
     <S id="2689">
         <FORM kindOf="original">ya mateneng si akay a mangononong so kavavatanen.</FORM>
@@ -22333,10 +22672,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2785.wav" url="https://web.klokah.tw/ninew/sound/29/08/04-B-3.mp3" start="0" end="4.11"/>
     </S>
     <S id="2792">
-        <FORM kindOf="original">ikongo na ipeykadey no angit/anit?</FORM>
-        <PHON kindOf="original">ik[o|u]ŋ[o|u] na ipəjkaɖəj n[o|u] aŋitanit</PHON>
-        <FORM kindOf="standard">ikongo na ipeykadey no angit/anit?</FORM>
-        <PHON kindOf="standard">ik[o|u]ŋ[o|u] na ipəjkaɖəj n[o|u] aŋitanit</PHON>
+        <FORM kindOf="original">ikongo na ipeykadey no angit?</FORM>
+        <PHON kindOf="original">ik[o|u]ŋ[o|u] na ipəjkaɖəj n[o|u] aŋit</PHON>
+        <FORM kindOf="standard">ikongo na ipeykadey no angit?</FORM>
+        <PHON kindOf="standard">ik[o|u]ŋ[o|u] na ipəjkaɖəj n[o|u] aŋit</PHON>
         <TRANSL xml:lang="zho">天空為什麼會打雷？</TRANSL>
         <W id="2792-2793">
             <FORM kindOf="original">ikongo</FORM>
@@ -22371,14 +22710,58 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2792-2796.wav" url="https://web.klokah.tw/ninew/sound/29/08/04-C-4-4.mp3" start="0" end="1.69"/>
         </W>
         <W id="2792-2797">
-            <FORM kindOf="original">angit/anit</FORM>
-            <PHON kindOf="original">aŋitanit</PHON>
-            <FORM kindOf="standard">angit/anit</FORM>
-            <PHON kindOf="standard">aŋitanit</PHON>
+            <FORM kindOf="original">angit</FORM>
+            <PHON kindOf="original">aŋit</PHON>
+            <FORM kindOf="standard">angit</FORM>
+            <PHON kindOf="standard">aŋit</PHON>
             <TRANSL xml:lang="zho">天空</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2792-2797.wav" url="https://web.klokah.tw/ninew/sound/29/08/04-C-4-5.mp3" start="0" end="2.98"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2792.wav" url="https://web.klokah.tw/ninew/sound/29/08/04-B-4.mp3" start="0" end="8.8"/>
+    </S>
+    <S id="2792-alt">
+        <FORM kindOf="original">ikongo na ipeykadey no anit?</FORM>
+        <PHON kindOf="original">ik[o|u]ŋ[o|u] na ipəjkaɖəj n[o|u] anit</PHON>
+        <FORM kindOf="standard">ikongo na ipeykadey no anit?</FORM>
+        <PHON kindOf="standard">ik[o|u]ŋ[o|u] na ipəjkaɖəj n[o|u] anit</PHON>
+        <TRANSL xml:lang="zho">天空為什麼會打雷？</TRANSL>
+        <W id="2792-2793-alt">
+            <FORM kindOf="original">ikongo</FORM>
+            <PHON kindOf="original">ik[o|u]ŋ[o|u]</PHON>
+            <FORM kindOf="standard">ikongo</FORM>
+            <PHON kindOf="standard">ik[o|u]ŋ[o|u]</PHON>
+            <TRANSL xml:lang="zho">什麼</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2792-2793.wav" url="https://web.klokah.tw/ninew/sound/29/08/04-C-4-1.mp3" start="0" end="1.85"/>
+        </W>
+        <W id="2792-2794-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2792-2794.wav" url="https://web.klokah.tw/ninew/sound/29/08/04-C-4-2.mp3" start="0" end="1.59"/>
+        </W>
+        <W id="2792-2795-alt">
+            <FORM kindOf="original">ipeykadey</FORM>
+            <PHON kindOf="original">ipəjkaɖəj</PHON>
+            <FORM kindOf="standard">ipeykadey</FORM>
+            <PHON kindOf="standard">ipəjkaɖəj</PHON>
+            <TRANSL xml:lang="zho">打雷</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2792-2795.wav" url="https://web.klokah.tw/ninew/sound/29/08/04-C-4-3.mp3" start="0" end="2.41"/>
+        </W>
+        <W id="2792-2796-alt">
+            <FORM kindOf="original">no</FORM>
+            <PHON kindOf="original">n[o|u]</PHON>
+            <FORM kindOf="standard">no</FORM>
+            <PHON kindOf="standard">n[o|u]</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_2792-2796.wav" url="https://web.klokah.tw/ninew/sound/29/08/04-C-4-4.mp3" start="0" end="1.69"/>
+        </W>
+        <W id="2792-2797-alt">
+            <FORM kindOf="original">anit</FORM>
+            <PHON kindOf="original">anit</PHON>
+            <FORM kindOf="standard">anit</FORM>
+            <PHON kindOf="standard">anit</PHON>
+            <TRANSL xml:lang="zho">天空</TRANSL>
+        </W>
     </S>
     <S id="2798">
         <FORM kindOf="original">do anjin o pakakalan so manoyong a peypeypangayan na?</FORM>
@@ -24149,10 +24532,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3015.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-B-1.mp3" start="0" end="2.07"/>
     </S>
     <S id="3019">
-        <FORM kindOf="original">ko masaray siciaraw eya nimakahap so teygami/tigami mo.</FORM>
-        <PHON kindOf="original">k[o|u] maʂaɻaj ɕiʨiaɻaw əja nimakaɰap ʂ[o|u] təjgamitigami m[o|u]</PHON>
-        <FORM kindOf="standard">ko masaray siciaraw eya nimakahap so teygami/tigami mo.</FORM>
-        <PHON kindOf="standard">k[o|u] maʂaɻaj ɕiʨiaɻaw əja nimakaɰap ʂ[o|u] təjgamitigami m[o|u]</PHON>
+        <FORM kindOf="original">ko masaray siciaraw eya nimakahap so teygami mo.</FORM>
+        <PHON kindOf="original">k[o|u] maʂaɻaj ɕiʨiaɻaw əja nimakaɰap ʂ[o|u] təjgami m[o|u]</PHON>
+        <FORM kindOf="standard">ko masaray siciaraw eya nimakahap so teygami mo.</FORM>
+        <PHON kindOf="standard">k[o|u] maʂaɻaj ɕiʨiaɻaw əja nimakaɰap ʂ[o|u] təjgami m[o|u]</PHON>
         <TRANSL xml:lang="zho">今天接到你的信，我非常高興。</TRANSL>
         <W id="3019-3020">
             <FORM kindOf="original">ko</FORM>
@@ -24203,12 +24586,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3025.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-6.mp3" start="0" end="1.78"/>
         </W>
         <W id="3019-3026">
-            <FORM kindOf="original">teygami/tigami</FORM>
-            <PHON kindOf="original">təjgamitigami</PHON>
-            <FORM kindOf="standard">teygami/tigami</FORM>
-            <PHON kindOf="standard">təjgamitigami</PHON>
+            <FORM kindOf="original">teygami</FORM>
+            <PHON kindOf="original">təjgami</PHON>
+            <FORM kindOf="standard">teygami</FORM>
+            <PHON kindOf="standard">təjgami</PHON>
             <TRANSL xml:lang="zho">信件</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3026.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-7.mp3" start="0" end="2.05"/>
         </W>
         <W id="3019-3027">
             <FORM kindOf="original">mo</FORM>
@@ -24218,7 +24600,76 @@
             <TRANSL xml:lang="zho">你</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3027.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-8.mp3" start="0" end="1.83"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-B-2.mp3" start="0" end="6.13"/>
+    </S>
+    <S id="3019-alt">
+        <FORM kindOf="original">ko masaray siciaraw eya nimakahap so tigami mo.</FORM>
+        <PHON kindOf="original">k[o|u] maʂaɻaj ɕiʨiaɻaw əja nimakaɰap ʂ[o|u] tigami m[o|u]</PHON>
+        <FORM kindOf="standard">ko masaray siciaraw eya nimakahap so tigami mo.</FORM>
+        <PHON kindOf="standard">k[o|u] maʂaɻaj ɕiʨiaɻaw əja nimakaɰap ʂ[o|u] tigami m[o|u]</PHON>
+        <TRANSL xml:lang="zho">今天接到你的信，我非常高興。</TRANSL>
+        <W id="3019-3020-alt">
+            <FORM kindOf="original">ko</FORM>
+            <PHON kindOf="original">k[o|u]</PHON>
+            <FORM kindOf="standard">ko</FORM>
+            <PHON kindOf="standard">k[o|u]</PHON>
+            <TRANSL xml:lang="zho">我</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3020.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-1.mp3" start="0" end="1.57"/>
+        </W>
+        <W id="3019-3021-alt">
+            <FORM kindOf="original">masaray</FORM>
+            <PHON kindOf="original">maʂaɻaj</PHON>
+            <FORM kindOf="standard">masaray</FORM>
+            <PHON kindOf="standard">maʂaɻaj</PHON>
+            <TRANSL xml:lang="zho">很高興</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3021.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-2.mp3" start="0" end="2.07"/>
+        </W>
+        <W id="3019-3022-alt">
+            <FORM kindOf="original">siciaraw</FORM>
+            <PHON kindOf="original">ɕiʨiaɻaw</PHON>
+            <FORM kindOf="standard">siciaraw</FORM>
+            <PHON kindOf="standard">ɕiʨiaɻaw</PHON>
+            <TRANSL xml:lang="zho">今天</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3022.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-3.mp3" start="0" end="2.0"/>
+        </W>
+        <W id="3019-3023-alt">
+            <FORM kindOf="original">eya</FORM>
+            <PHON kindOf="original">əja</PHON>
+            <FORM kindOf="standard">eya</FORM>
+            <PHON kindOf="standard">əja</PHON>
+            <TRANSL xml:lang="zho">（指示詞）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3023.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-4.mp3" start="0" end="1.54"/>
+        </W>
+        <W id="3019-3024-alt">
+            <FORM kindOf="original">nimakahap</FORM>
+            <PHON kindOf="original">nimakaɰap</PHON>
+            <FORM kindOf="standard">nimakahap</FORM>
+            <PHON kindOf="standard">nimakaɰap</PHON>
+            <TRANSL xml:lang="zho">拿到</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3024.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-5.mp3" start="0" end="2.19"/>
+        </W>
+        <W id="3019-3025-alt">
+            <FORM kindOf="original">so</FORM>
+            <PHON kindOf="original">ʂ[o|u]</PHON>
+            <FORM kindOf="standard">so</FORM>
+            <PHON kindOf="standard">ʂ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[斜]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3025.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-6.mp3" start="0" end="1.78"/>
+        </W>
+        <W id="3019-3026-alt">
+            <FORM kindOf="original">tigami</FORM>
+            <PHON kindOf="original">tigami</PHON>
+            <FORM kindOf="standard">tigami</FORM>
+            <PHON kindOf="standard">tigami</PHON>
+            <TRANSL xml:lang="zho">信件</TRANSL>
+        </W>
+        <W id="3019-3027-alt">
+            <FORM kindOf="original">mo</FORM>
+            <PHON kindOf="original">m[o|u]</PHON>
+            <FORM kindOf="standard">mo</FORM>
+            <PHON kindOf="standard">m[o|u]</PHON>
+            <TRANSL xml:lang="zho">你</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3019-3027.wav" url="https://web.klokah.tw/ninew/sound/29/08/08-C-2-8.mp3" start="0" end="1.83"/>
+        </W>
     </S>
     <S id="3028">
         <FORM kindOf="original">ko ikakza o nitoro mo jyaken no ka minasavehan a atlo a ka vakong.</FORM>
@@ -24989,10 +25440,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3118.wav" url="https://web.klokah.tw/ninew/sound/29/08/09-B-6.mp3" start="0" end="3.82"/>
     </S>
     <S id="3124">
-        <FORM kindOf="original">ya meyayob/miayob so mowgaraw o mangaingai so teygami/tigami.</FORM>
-        <PHON kindOf="original">ja məjaj[o|u]bmiaj[o|u]b ʂ[o|u] m[o|u]wgaɻaw [o|u] maŋaiŋai ʂ[o|u] təjgamitigami</PHON>
-        <FORM kindOf="standard">ya meyayob/miayob so mowgaraw o mangaingai so teygami/tigami.</FORM>
-        <PHON kindOf="standard">ja məjaj[o|u]bmiaj[o|u]b ʂ[o|u] m[o|u]wgaɻaw [o|u] maŋaiŋai ʂ[o|u] təjgamitigami</PHON>
+        <FORM kindOf="original">ya meyayob so mowgaraw o mangaingai so teygami.</FORM>
+        <PHON kindOf="original">ja məjaj[o|u]b ʂ[o|u] m[o|u]wgaɻaw [o|u] maŋaiŋai ʂ[o|u] təjgami</PHON>
+        <FORM kindOf="standard">ya meyayob so mowgaraw o mangaingai so teygami.</FORM>
+        <PHON kindOf="standard">ja məjaj[o|u]b ʂ[o|u] m[o|u]wgaɻaw [o|u] maŋaiŋai ʂ[o|u] təjgami</PHON>
         <TRANSL xml:lang="zho">郵差穿著綠色的衣服。</TRANSL>
         <W id="3124-3125">
             <FORM kindOf="original">ya</FORM>
@@ -25003,12 +25454,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3125.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-1.mp3" start="0" end="1.57"/>
         </W>
         <W id="3124-3126">
-            <FORM kindOf="original">meyayob/miayob</FORM>
-            <PHON kindOf="original">məjaj[o|u]bmiaj[o|u]b</PHON>
-            <FORM kindOf="standard">meyayob/miayob</FORM>
-            <PHON kindOf="standard">məjaj[o|u]bmiaj[o|u]b</PHON>
+            <FORM kindOf="original">meyayob</FORM>
+            <PHON kindOf="original">məjaj[o|u]b</PHON>
+            <FORM kindOf="standard">meyayob</FORM>
+            <PHON kindOf="standard">məjaj[o|u]b</PHON>
             <TRANSL xml:lang="zho">穿衣服</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3126.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-2.mp3" start="0" end="2.07"/>
         </W>
         <W id="3124-3127">
             <FORM kindOf="original">so</FORM>
@@ -25051,20 +25501,87 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3131.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-7.mp3" start="0" end="1.73"/>
         </W>
         <W id="3124-3132">
-            <FORM kindOf="original">teygami/tigami</FORM>
-            <PHON kindOf="original">təjgamitigami</PHON>
-            <FORM kindOf="standard">teygami/tigami</FORM>
-            <PHON kindOf="standard">təjgamitigami</PHON>
+            <FORM kindOf="original">teygami</FORM>
+            <PHON kindOf="original">təjgami</PHON>
+            <FORM kindOf="standard">teygami</FORM>
+            <PHON kindOf="standard">təjgami</PHON>
             <TRANSL xml:lang="zho">信件</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3132.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-8.mp3" start="0" end="1.9"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-B-1.mp3" start="0" end="4.88"/>
+    </S>
+    <S id="3124-alt">
+        <FORM kindOf="original">ya miayob so mowgaraw o mangaingai so tigami.</FORM>
+        <PHON kindOf="original">ja miaj[o|u]b ʂ[o|u] m[o|u]wgaɻaw [o|u] maŋaiŋai ʂ[o|u] tigami</PHON>
+        <FORM kindOf="standard">ya miayob so mowgaraw o mangaingai so tigami.</FORM>
+        <PHON kindOf="standard">ja miaj[o|u]b ʂ[o|u] m[o|u]wgaɻaw [o|u] maŋaiŋai ʂ[o|u] tigami</PHON>
+        <TRANSL xml:lang="zho">郵差穿著綠色的衣服。</TRANSL>
+        <W id="3124-3125-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">（指示詞）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3125.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-1.mp3" start="0" end="1.57"/>
+        </W>
+        <W id="3124-3126-alt">
+            <FORM kindOf="original">miayob</FORM>
+            <PHON kindOf="original">miaj[o|u]b</PHON>
+            <FORM kindOf="standard">miayob</FORM>
+            <PHON kindOf="standard">miaj[o|u]b</PHON>
+            <TRANSL xml:lang="zho">穿衣服</TRANSL>
+        </W>
+        <W id="3124-3127-alt">
+            <FORM kindOf="original">so</FORM>
+            <PHON kindOf="original">ʂ[o|u]</PHON>
+            <FORM kindOf="standard">so</FORM>
+            <PHON kindOf="standard">ʂ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[斜]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3127.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-3.mp3" start="0" end="1.76"/>
+        </W>
+        <W id="3124-3128-alt">
+            <FORM kindOf="original">mowgaraw</FORM>
+            <PHON kindOf="original">m[o|u]wgaɻaw</PHON>
+            <FORM kindOf="standard">mowgaraw</FORM>
+            <PHON kindOf="standard">m[o|u]wgaɻaw</PHON>
+            <TRANSL xml:lang="zho">綠色</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3128.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-4.mp3" start="0" end="2.14"/>
+        </W>
+        <W id="3124-3129-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3129.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-5.mp3" start="0" end="1.57"/>
+        </W>
+        <W id="3124-3130-alt">
+            <FORM kindOf="original">mangaingai</FORM>
+            <PHON kindOf="original">maŋaiŋai</PHON>
+            <FORM kindOf="standard">mangaingai</FORM>
+            <PHON kindOf="standard">maŋaiŋai</PHON>
+            <TRANSL xml:lang="zho">送信者</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3130.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-6.mp3" start="0" end="2.82"/>
+        </W>
+        <W id="3124-3131-alt">
+            <FORM kindOf="original">so</FORM>
+            <PHON kindOf="original">ʂ[o|u]</PHON>
+            <FORM kindOf="standard">so</FORM>
+            <PHON kindOf="standard">ʂ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[斜]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3124-3131.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-1-7.mp3" start="0" end="1.73"/>
+        </W>
+        <W id="3124-3132-alt">
+            <FORM kindOf="original">tigami</FORM>
+            <PHON kindOf="original">tigami</PHON>
+            <FORM kindOf="standard">tigami</FORM>
+            <PHON kindOf="standard">tigami</PHON>
+            <TRANSL xml:lang="zho">信件</TRANSL>
+        </W>
     </S>
     <S id="3133">
-        <FORM kindOf="original">ya mangday do araraw a ya mangai so teygami/tigami.</FORM>
-        <PHON kindOf="original">ja maŋɖaj ɖ[o|u] aɻaɻaw a ja maŋai ʂ[o|u] təjgamitigami</PHON>
-        <FORM kindOf="standard">ya mangday do araraw a ya mangai so teygami/tigami.</FORM>
-        <PHON kindOf="standard">ja maŋɖaj ɖ[o|u] aɻaɻaw a ja maŋai ʂ[o|u] təjgamitigami</PHON>
+        <FORM kindOf="original">ya mangday do araraw a ya mangai so teygami.</FORM>
+        <PHON kindOf="original">ja maŋɖaj ɖ[o|u] aɻaɻaw a ja maŋai ʂ[o|u] təjgami</PHON>
+        <FORM kindOf="standard">ya mangday do araraw a ya mangai so teygami.</FORM>
+        <PHON kindOf="standard">ja maŋɖaj ɖ[o|u] aɻaɻaw a ja maŋai ʂ[o|u] təjgami</PHON>
         <TRANSL xml:lang="zho">他每天替人們送信來。</TRANSL>
         <W id="3133-3134">
             <FORM kindOf="original">ya</FORM>
@@ -25131,14 +25648,90 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3141.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-8.mp3" start="0" end="1.71"/>
         </W>
         <W id="3133-3142">
-            <FORM kindOf="original">teygami/tigami</FORM>
-            <PHON kindOf="original">təjgamitigami</PHON>
-            <FORM kindOf="standard">teygami/tigami</FORM>
-            <PHON kindOf="standard">təjgamitigami</PHON>
+            <FORM kindOf="original">teygami</FORM>
+            <PHON kindOf="original">təjgami</PHON>
+            <FORM kindOf="standard">teygami</FORM>
+            <PHON kindOf="standard">təjgami</PHON>
             <TRANSL xml:lang="zho">信</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3142.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-9.mp3" start="0" end="1.9"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-B-2.mp3" start="0" end="4.37"/>
+    </S>
+    <S id="3133-alt">
+        <FORM kindOf="original">ya mangday do araraw a ya mangai so tigami.</FORM>
+        <PHON kindOf="original">ja maŋɖaj ɖ[o|u] aɻaɻaw a ja maŋai ʂ[o|u] tigami</PHON>
+        <FORM kindOf="standard">ya mangday do araraw a ya mangai so tigami.</FORM>
+        <PHON kindOf="standard">ja maŋɖaj ɖ[o|u] aɻaɻaw a ja maŋai ʂ[o|u] tigami</PHON>
+        <TRANSL xml:lang="zho">他每天替人們送信來。</TRANSL>
+        <W id="3133-3134-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">（指示詞）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3134.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-1.mp3" start="0" end="1.66"/>
+        </W>
+        <W id="3133-3135-alt">
+            <FORM kindOf="original">mangday</FORM>
+            <PHON kindOf="original">maŋɖaj</PHON>
+            <FORM kindOf="standard">mangday</FORM>
+            <PHON kindOf="standard">maŋɖaj</PHON>
+            <TRANSL xml:lang="zho">每天</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3135.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-2.mp3" start="0" end="1.88"/>
+        </W>
+        <W id="3133-3136-alt">
+            <FORM kindOf="original">do</FORM>
+            <PHON kindOf="original">ɖ[o|u]</PHON>
+            <FORM kindOf="standard">do</FORM>
+            <PHON kindOf="standard">ɖ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[處]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3136.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-3.mp3" start="0" end="1.64"/>
+        </W>
+        <W id="3133-3137-alt">
+            <FORM kindOf="original">araraw</FORM>
+            <PHON kindOf="original">aɻaɻaw</PHON>
+            <FORM kindOf="standard">araraw</FORM>
+            <PHON kindOf="standard">aɻaɻaw</PHON>
+            <TRANSL xml:lang="zho">每天</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3137.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-4.mp3" start="0" end="2.07"/>
+        </W>
+        <W id="3133-3138-alt">
+            <FORM kindOf="original">a</FORM>
+            <PHON kindOf="original">a</PHON>
+            <FORM kindOf="standard">a</FORM>
+            <PHON kindOf="standard">a</PHON>
+            <TRANSL xml:lang="zho">[介]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3138.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-5.mp3" start="0" end="1.45"/>
+        </W>
+        <W id="3133-3139-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">（指示詞）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3139.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-6.mp3" start="0" end="1.66"/>
+        </W>
+        <W id="3133-3140-alt">
+            <FORM kindOf="original">mangai</FORM>
+            <PHON kindOf="original">maŋai</PHON>
+            <FORM kindOf="standard">mangai</FORM>
+            <PHON kindOf="standard">maŋai</PHON>
+            <TRANSL xml:lang="zho">帶來</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3140.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-7.mp3" start="0" end="2.05"/>
+        </W>
+        <W id="3133-3141-alt">
+            <FORM kindOf="original">so</FORM>
+            <PHON kindOf="original">ʂ[o|u]</PHON>
+            <FORM kindOf="standard">so</FORM>
+            <PHON kindOf="standard">ʂ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[斜]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3133-3141.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-2-8.mp3" start="0" end="1.71"/>
+        </W>
+        <W id="3133-3142-alt">
+            <FORM kindOf="original">tigami</FORM>
+            <PHON kindOf="original">tigami</PHON>
+            <FORM kindOf="standard">tigami</FORM>
+            <PHON kindOf="standard">tigami</PHON>
+            <TRANSL xml:lang="zho">信</TRANSL>
+        </W>
     </S>
     <S id="3143">
         <FORM kindOf="original">tana ya piya o kakawan am, tana ya macimoy am,</FORM>
@@ -25229,10 +25822,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3143.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-B-3.mp3" start="0" end="6.61"/>
     </S>
     <S id="3154">
-        <FORM kindOf="original">na teyteyhesahen o teygami/tigami a iangay do micya kavakavahayan.</FORM>
-        <PHON kindOf="original">na təjtəjɰəʂaɰən [o|u] təjgamitigami a iaŋaj ɖ[o|u] miʨja kafakafaɰajan</PHON>
-        <FORM kindOf="standard">na teyteyhesahen o teygami/tigami a iangay do micya kavakavahayan.</FORM>
-        <PHON kindOf="standard">na təjtəjɰəʂaɰən [o|u] təjgamitigami a iaŋaj ɖ[o|u] miʨja kafakafaɰajan</PHON>
+        <FORM kindOf="original">na teyteyhesahen o teygami a iangay do micya kavakavahayan.</FORM>
+        <PHON kindOf="original">na təjtəjɰəʂaɰən [o|u] təjgami a iaŋaj ɖ[o|u] miʨja kafakafaɰajan</PHON>
+        <FORM kindOf="standard">na teyteyhesahen o teygami a iangay do micya kavakavahayan.</FORM>
+        <PHON kindOf="standard">na təjtəjɰəʂaɰən [o|u] təjgami a iaŋaj ɖ[o|u] miʨja kafakafaɰajan</PHON>
         <TRANSL xml:lang="zho">他把信一封一封的送到每個住家。</TRANSL>
         <W id="3154-3155">
             <FORM kindOf="original">na</FORM>
@@ -25259,12 +25852,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3157.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-3.mp3" start="0" end="0.8"/>
         </W>
         <W id="3154-3158">
-            <FORM kindOf="original">teygami/tigami</FORM>
-            <PHON kindOf="original">təjgamitigami</PHON>
-            <FORM kindOf="standard">teygami/tigami</FORM>
-            <PHON kindOf="standard">təjgamitigami</PHON>
+            <FORM kindOf="original">teygami</FORM>
+            <PHON kindOf="original">təjgami</PHON>
+            <FORM kindOf="standard">teygami</FORM>
+            <PHON kindOf="standard">təjgami</PHON>
             <TRANSL xml:lang="zho">信</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3158.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-4.mp3" start="0" end="1.18"/>
         </W>
         <W id="3154-3159">
             <FORM kindOf="original">a</FORM>
@@ -25298,13 +25890,82 @@
             <TRANSL xml:lang="zho">每一家</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3162.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-8.mp3" start="0" end="3.75"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-B-4.mp3" start="0" end="6.53"/>
+    </S>
+    <S id="3154-alt">
+        <FORM kindOf="original">na teyteyhesahen o tigami a iangay do micya kavakavahayan.</FORM>
+        <PHON kindOf="original">na təjtəjɰəʂaɰən [o|u] tigami a iaŋaj ɖ[o|u] miʨja kafakafaɰajan</PHON>
+        <FORM kindOf="standard">na teyteyhesahen o tigami a iangay do micya kavakavahayan.</FORM>
+        <PHON kindOf="standard">na təjtəjɰəʂaɰən [o|u] tigami a iaŋaj ɖ[o|u] miʨja kafakafaɰajan</PHON>
+        <TRANSL xml:lang="zho">他把信一封一封的送到每個住家。</TRANSL>
+        <W id="3154-3155-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3155.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-1.mp3" start="0" end="1.04"/>
+        </W>
+        <W id="3154-3156-alt">
+            <FORM kindOf="original">teyteyhesahen</FORM>
+            <PHON kindOf="original">təjtəjɰəʂaɰən</PHON>
+            <FORM kindOf="standard">teyteyhesahen</FORM>
+            <PHON kindOf="standard">təjtəjɰəʂaɰən</PHON>
+            <TRANSL xml:lang="zho">一一地</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3156.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-2.mp3" start="0" end="1.9"/>
+        </W>
+        <W id="3154-3157-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3157.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-3.mp3" start="0" end="0.8"/>
+        </W>
+        <W id="3154-3158-alt">
+            <FORM kindOf="original">tigami</FORM>
+            <PHON kindOf="original">tigami</PHON>
+            <FORM kindOf="standard">tigami</FORM>
+            <PHON kindOf="standard">tigami</PHON>
+            <TRANSL xml:lang="zho">信</TRANSL>
+        </W>
+        <W id="3154-3159-alt">
+            <FORM kindOf="original">a</FORM>
+            <PHON kindOf="original">a</PHON>
+            <FORM kindOf="standard">a</FORM>
+            <PHON kindOf="standard">a</PHON>
+            <TRANSL xml:lang="zho">[介]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3159.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-5.mp3" start="0" end="0.77"/>
+        </W>
+        <W id="3154-3160-alt">
+            <FORM kindOf="original">iangay</FORM>
+            <PHON kindOf="original">iaŋaj</PHON>
+            <FORM kindOf="standard">iangay</FORM>
+            <PHON kindOf="standard">iaŋaj</PHON>
+            <TRANSL xml:lang="zho">送到</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3160.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-6.mp3" start="0" end="1.25"/>
+        </W>
+        <W id="3154-3161-alt">
+            <FORM kindOf="original">do</FORM>
+            <PHON kindOf="original">ɖ[o|u]</PHON>
+            <FORM kindOf="standard">do</FORM>
+            <PHON kindOf="standard">ɖ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[處]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3161.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-7.mp3" start="0" end="0.8"/>
+        </W>
+        <W id="3154-3162-alt">
+            <FORM kindOf="original">micya kavakavahayan</FORM>
+            <PHON kindOf="original">miʨja kafakafaɰajan</PHON>
+            <FORM kindOf="standard">micya kavakavahayan</FORM>
+            <PHON kindOf="standard">miʨja kafakafaɰajan</PHON>
+            <TRANSL xml:lang="zho">每一家</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3154-3162.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-4-8.mp3" start="0" end="3.75"/>
+        </W>
     </S>
     <S id="3163">
-        <FORM kindOf="original">no da mahap no tao o teygami/tigami am, sira masaray.</FORM>
-        <PHON kindOf="original">n[o|u] ɖa maɰap n[o|u] ta[o|u] [o|u] təjgamitigami am ɕiɻa maʂaɻaj</PHON>
-        <FORM kindOf="standard">no da mahap no tao o teygami/tigami am, sira masaray.</FORM>
-        <PHON kindOf="standard">n[o|u] ɖa maɰap n[o|u] ta[o|u] [o|u] təjgamitigami am ɕiɻa maʂaɻaj</PHON>
+        <FORM kindOf="original">no da mahap no tao o teygami am, sira masaray.</FORM>
+        <PHON kindOf="original">n[o|u] ɖa maɰap n[o|u] ta[o|u] [o|u] təjgami am ɕiɻa maʂaɻaj</PHON>
+        <FORM kindOf="standard">no da mahap no tao o teygami am, sira masaray.</FORM>
+        <PHON kindOf="standard">n[o|u] ɖa maɰap n[o|u] ta[o|u] [o|u] təjgami am ɕiɻa maʂaɻaj</PHON>
         <TRANSL xml:lang="zho">人們若收到了信，都很高興。</TRANSL>
         <W id="3163-3164">
             <FORM kindOf="original">no</FORM>
@@ -25355,12 +26016,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3169.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-6.mp3" start="0" end="0.82"/>
         </W>
         <W id="3163-3170">
-            <FORM kindOf="original">teygami/tigami</FORM>
-            <PHON kindOf="original">təjgamitigami</PHON>
-            <FORM kindOf="standard">teygami/tigami</FORM>
-            <PHON kindOf="standard">təjgamitigami</PHON>
+            <FORM kindOf="original">teygami</FORM>
+            <PHON kindOf="original">təjgami</PHON>
+            <FORM kindOf="standard">teygami</FORM>
+            <PHON kindOf="standard">təjgami</PHON>
             <TRANSL xml:lang="zho">信件</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3170.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-7.mp3" start="0" end="1.25"/>
         </W>
         <W id="3163-3171">
             <FORM kindOf="original">am</FORM>
@@ -25386,13 +26046,98 @@
             <TRANSL xml:lang="zho">高興</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3173.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-10.mp3" start="0" end="1.4"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-B-5.mp3" start="0" end="6.94"/>
+    </S>
+    <S id="3163-alt">
+        <FORM kindOf="original">no da mahap no tao o tigami am, sira masaray.</FORM>
+        <PHON kindOf="original">n[o|u] ɖa maɰap n[o|u] ta[o|u] [o|u] tigami am ɕiɻa maʂaɻaj</PHON>
+        <FORM kindOf="standard">no da mahap no tao o tigami am, sira masaray.</FORM>
+        <PHON kindOf="standard">n[o|u] ɖa maɰap n[o|u] ta[o|u] [o|u] tigami am ɕiɻa maʂaɻaj</PHON>
+        <TRANSL xml:lang="zho">人們若收到了信，都很高興。</TRANSL>
+        <W id="3163-3164-alt">
+            <FORM kindOf="original">no</FORM>
+            <PHON kindOf="original">n[o|u]</PHON>
+            <FORM kindOf="standard">no</FORM>
+            <PHON kindOf="standard">n[o|u]</PHON>
+            <TRANSL xml:lang="zho">若</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3164.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-1.mp3" start="0" end="0.85"/>
+        </W>
+        <W id="3163-3165-alt">
+            <FORM kindOf="original">da</FORM>
+            <PHON kindOf="original">ɖa</PHON>
+            <FORM kindOf="standard">da</FORM>
+            <PHON kindOf="standard">ɖa</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3165.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-2.mp3" start="0" end="0.99"/>
+        </W>
+        <W id="3163-3166-alt">
+            <FORM kindOf="original">mahap</FORM>
+            <PHON kindOf="original">maɰap</PHON>
+            <FORM kindOf="standard">mahap</FORM>
+            <PHON kindOf="standard">maɰap</PHON>
+            <TRANSL xml:lang="zho">收到</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3166.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-3.mp3" start="0" end="0.87"/>
+        </W>
+        <W id="3163-3167-alt">
+            <FORM kindOf="original">no</FORM>
+            <PHON kindOf="original">n[o|u]</PHON>
+            <FORM kindOf="standard">no</FORM>
+            <PHON kindOf="standard">n[o|u]</PHON>
+            <TRANSL xml:lang="zho">[屬]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3167.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-4.mp3" start="0" end="0.85"/>
+        </W>
+        <W id="3163-3168-alt">
+            <FORM kindOf="original">tao</FORM>
+            <PHON kindOf="original">ta[o|u]</PHON>
+            <FORM kindOf="standard">tao</FORM>
+            <PHON kindOf="standard">ta[o|u]</PHON>
+            <TRANSL xml:lang="zho">人</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3168.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-5.mp3" start="0" end="0.99"/>
+        </W>
+        <W id="3163-3169-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3169.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-6.mp3" start="0" end="0.82"/>
+        </W>
+        <W id="3163-3170-alt">
+            <FORM kindOf="original">tigami</FORM>
+            <PHON kindOf="original">tigami</PHON>
+            <FORM kindOf="standard">tigami</FORM>
+            <PHON kindOf="standard">tigami</PHON>
+            <TRANSL xml:lang="zho">信件</TRANSL>
+        </W>
+        <W id="3163-3171-alt">
+            <FORM kindOf="original">am</FORM>
+            <PHON kindOf="original">am</PHON>
+            <FORM kindOf="standard">am</FORM>
+            <PHON kindOf="standard">am</PHON>
+            <TRANSL xml:lang="zho">[助]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3171.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-8.mp3" start="0" end="0.87"/>
+        </W>
+        <W id="3163-3172-alt">
+            <FORM kindOf="original">sira</FORM>
+            <PHON kindOf="original">ɕiɻa</PHON>
+            <FORM kindOf="standard">sira</FORM>
+            <PHON kindOf="standard">ɕiɻa</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3172.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-9.mp3" start="0" end="1.21"/>
+        </W>
+        <W id="3163-3173-alt">
+            <FORM kindOf="original">masaray</FORM>
+            <PHON kindOf="original">maʂaɻaj</PHON>
+            <FORM kindOf="standard">masaray</FORM>
+            <PHON kindOf="standard">maʂaɻaj</PHON>
+            <TRANSL xml:lang="zho">高興</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3163-3173.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-5-10.mp3" start="0" end="1.4"/>
+        </W>
     </S>
     <S id="3174">
-        <FORM kindOf="original">ya masaray o onowned na no ya mapatodatodeh so teygami/tigami.</FORM>
-        <PHON kindOf="original">ja maʂaɻaj [o|u] [o|u]n[o|u]wnəɖ na n[o|u] ja mapat[o|u]ɖat[o|u]ɖəɰ ʂ[o|u] təjgamitigami</PHON>
-        <FORM kindOf="standard">ya masaray o onowned na no ya mapatodatodeh so teygami/tigami.</FORM>
-        <PHON kindOf="standard">ja maʂaɻaj [o|u] [o|u]n[o|u]wnəɖ na n[o|u] ja mapat[o|u]ɖat[o|u]ɖəɰ ʂ[o|u] təjgamitigami</PHON>
+        <FORM kindOf="original">ya masaray o onowned na no ya mapatodatodeh so teygami.</FORM>
+        <PHON kindOf="original">ja maʂaɻaj [o|u] [o|u]n[o|u]wnəɖ na n[o|u] ja mapat[o|u]ɖat[o|u]ɖəɰ ʂ[o|u] təjgami</PHON>
+        <FORM kindOf="standard">ya masaray o onowned na no ya mapatodatodeh so teygami.</FORM>
+        <PHON kindOf="standard">ja maʂaɻaj [o|u] [o|u]n[o|u]wnəɖ na n[o|u] ja mapat[o|u]ɖat[o|u]ɖəɰ ʂ[o|u] təjgami</PHON>
         <TRANSL xml:lang="zho">郵差心裡也很高興。</TRANSL>
         <W id="3174-3175">
             <FORM kindOf="original">ya</FORM>
@@ -25467,14 +26212,98 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3183.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-9.mp3" start="0" end="0.85"/>
         </W>
         <W id="3174-3184">
-            <FORM kindOf="original">teygami/tigami</FORM>
-            <PHON kindOf="original">təjgamitigami</PHON>
-            <FORM kindOf="standard">teygami/tigami</FORM>
-            <PHON kindOf="standard">təjgamitigami</PHON>
+            <FORM kindOf="original">teygami</FORM>
+            <PHON kindOf="original">təjgami</PHON>
+            <FORM kindOf="standard">teygami</FORM>
+            <PHON kindOf="standard">təjgami</PHON>
             <TRANSL xml:lang="zho">信件</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3184.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-10.mp3" start="0" end="1.13"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-B-6.mp3" start="0" end="5.21"/>
+    </S>
+    <S id="3174-alt">
+        <FORM kindOf="original">ya masaray o onowned na no ya mapatodatodeh so tigami.</FORM>
+        <PHON kindOf="original">ja maʂaɻaj [o|u] [o|u]n[o|u]wnəɖ na n[o|u] ja mapat[o|u]ɖat[o|u]ɖəɰ ʂ[o|u] tigami</PHON>
+        <FORM kindOf="standard">ya masaray o onowned na no ya mapatodatodeh so tigami.</FORM>
+        <PHON kindOf="standard">ja maʂaɻaj [o|u] [o|u]n[o|u]wnəɖ na n[o|u] ja mapat[o|u]ɖat[o|u]ɖəɰ ʂ[o|u] tigami</PHON>
+        <TRANSL xml:lang="zho">郵差心裡也很高興。</TRANSL>
+        <W id="3174-3175-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">（指示詞）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3175.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-1.mp3" start="0" end="0.77"/>
+        </W>
+        <W id="3174-3176-alt">
+            <FORM kindOf="original">masaray</FORM>
+            <PHON kindOf="original">maʂaɻaj</PHON>
+            <FORM kindOf="standard">masaray</FORM>
+            <PHON kindOf="standard">maʂaɻaj</PHON>
+            <TRANSL xml:lang="zho">高興</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3176.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-2.mp3" start="0" end="1.28"/>
+        </W>
+        <W id="3174-3177-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3177.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-3.mp3" start="0" end="0.8"/>
+        </W>
+        <W id="3174-3178-alt">
+            <FORM kindOf="original">onowned</FORM>
+            <PHON kindOf="original">[o|u]n[o|u]wnəɖ</PHON>
+            <FORM kindOf="standard">onowned</FORM>
+            <PHON kindOf="standard">[o|u]n[o|u]wnəɖ</PHON>
+            <TRANSL xml:lang="zho">心裡</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3178.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-4.mp3" start="0" end="1.11"/>
+        </W>
+        <W id="3174-3179-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">他的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3179.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-5.mp3" start="0" end="1.04"/>
+        </W>
+        <W id="3174-3180-alt">
+            <FORM kindOf="original">no</FORM>
+            <PHON kindOf="original">n[o|u]</PHON>
+            <FORM kindOf="standard">no</FORM>
+            <PHON kindOf="standard">n[o|u]</PHON>
+            <TRANSL xml:lang="zho">[屬]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3180.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-6.mp3" start="0" end="1.01"/>
+        </W>
+        <W id="3174-3181-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">（指示詞）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3181.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-7.mp3" start="0" end="0.73"/>
+        </W>
+        <W id="3174-3182-alt">
+            <FORM kindOf="original">mapatodatodeh</FORM>
+            <PHON kindOf="original">mapat[o|u]ɖat[o|u]ɖəɰ</PHON>
+            <FORM kindOf="standard">mapatodatodeh</FORM>
+            <PHON kindOf="standard">mapat[o|u]ɖat[o|u]ɖəɰ</PHON>
+            <TRANSL xml:lang="zho">郵差</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3182.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-8.mp3" start="0" end="1.47"/>
+        </W>
+        <W id="3174-3183-alt">
+            <FORM kindOf="original">so</FORM>
+            <PHON kindOf="original">ʂ[o|u]</PHON>
+            <FORM kindOf="standard">so</FORM>
+            <PHON kindOf="standard">ʂ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[斜]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3174-3183.wav" url="https://web.klokah.tw/ninew/sound/29/08/10-C-6-9.mp3" start="0" end="0.85"/>
+        </W>
+        <W id="3174-3184-alt">
+            <FORM kindOf="original">tigami</FORM>
+            <PHON kindOf="original">tigami</PHON>
+            <FORM kindOf="standard">tigami</FORM>
+            <PHON kindOf="standard">tigami</PHON>
+            <TRANSL xml:lang="zho">信件</TRANSL>
+        </W>
     </S>
     <S id="3185">
         <FORM kindOf="original">sira nimeytawaz o keylian namen, da ka vonong sya do zipos namen aka no kagagan namen.</FORM>
@@ -27901,10 +28730,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3479.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-B-3.mp3" start="0" end="5.81"/>
     </S>
     <S id="3488">
-        <FORM kindOf="original">yangay o nizpi do ibingkyok a peyparohen, aka no pangangapan so nizpi, aka no pararan so teygami/tigami.</FORM>
-        <PHON kindOf="original">jaŋaj [o|u] nirpi ɖ[o|u] ibiŋkj[o|u]k a pəjpaɻ[o|u]ɰən aka n[o|u] paŋaŋapan ʂ[o|u] nirpi aka n[o|u] paɻaɻan ʂ[o|u] təjgamitigami</PHON>
-        <FORM kindOf="standard">yangay o nizpi do ibingkyok a peyparohen, aka no pangangapan so nizpi, aka no pararan so teygami/tigami.</FORM>
-        <PHON kindOf="standard">jaŋaj [o|u] nirpi ɖ[o|u] ibiŋkj[o|u]k a pəjpaɻ[o|u]ɰən aka n[o|u] paŋaŋapan ʂ[o|u] nirpi aka n[o|u] paɻaɻan ʂ[o|u] təjgamitigami</PHON>
+        <FORM kindOf="original">yangay o nizpi do ibingkyok a peyparohen, aka no pangangapan so nizpi, aka no pararan so teygami.</FORM>
+        <PHON kindOf="original">jaŋaj [o|u] nirpi ɖ[o|u] ibiŋkj[o|u]k a pəjpaɻ[o|u]ɰən aka n[o|u] paŋaŋapan ʂ[o|u] nirpi aka n[o|u] paɻaɻan ʂ[o|u] təjgami</PHON>
+        <FORM kindOf="standard">yangay o nizpi do ibingkyok a peyparohen, aka no pangangapan so nizpi, aka no pararan so teygami.</FORM>
+        <PHON kindOf="standard">jaŋaj [o|u] nirpi ɖ[o|u] ibiŋkj[o|u]k a pəjpaɻ[o|u]ɰən aka n[o|u] paŋaŋapan ʂ[o|u] nirpi aka n[o|u] paɻaɻan ʂ[o|u] təjgami</PHON>
         <TRANSL xml:lang="zho">拿錢到郵局存、領錢和寄信。</TRANSL>
         <W id="3488-3489">
             <FORM kindOf="original">yangay</FORM>
@@ -28019,14 +28848,138 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3502.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-14.mp3" start="0" end="1.66"/>
         </W>
         <W id="3488-3503">
-            <FORM kindOf="original">teygami/tigami</FORM>
-            <PHON kindOf="original">təjgamitigami</PHON>
-            <FORM kindOf="standard">teygami/tigami</FORM>
-            <PHON kindOf="standard">təjgamitigami</PHON>
+            <FORM kindOf="original">teygami</FORM>
+            <PHON kindOf="original">təjgami</PHON>
+            <FORM kindOf="standard">teygami</FORM>
+            <PHON kindOf="standard">təjgami</PHON>
             <TRANSL xml:lang="zho">信件</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3503.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-15.mp3" start="0" end="1.88"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-B-4.mp3" start="0" end="8.34"/>
+    </S>
+    <S id="3488-alt">
+        <FORM kindOf="original">yangay o nizpi do ibingkyok a peyparohen, aka no pangangapan so nizpi, aka no pararan so tigami.</FORM>
+        <PHON kindOf="original">jaŋaj [o|u] nirpi ɖ[o|u] ibiŋkj[o|u]k a pəjpaɻ[o|u]ɰən aka n[o|u] paŋaŋapan ʂ[o|u] nirpi aka n[o|u] paɻaɻan ʂ[o|u] tigami</PHON>
+        <FORM kindOf="standard">yangay o nizpi do ibingkyok a peyparohen, aka no pangangapan so nizpi, aka no pararan so tigami.</FORM>
+        <PHON kindOf="standard">jaŋaj [o|u] nirpi ɖ[o|u] ibiŋkj[o|u]k a pəjpaɻ[o|u]ɰən aka n[o|u] paŋaŋapan ʂ[o|u] nirpi aka n[o|u] paɻaɻan ʂ[o|u] tigami</PHON>
+        <TRANSL xml:lang="zho">拿錢到郵局存、領錢和寄信。</TRANSL>
+        <W id="3488-3489-alt">
+            <FORM kindOf="original">yangay</FORM>
+            <PHON kindOf="original">jaŋaj</PHON>
+            <FORM kindOf="standard">yangay</FORM>
+            <PHON kindOf="standard">jaŋaj</PHON>
+            <TRANSL xml:lang="zho">拿去</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3489.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-1.mp3" start="0" end="1.73"/>
+        </W>
+        <W id="3488-3490-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3490.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-2.mp3" start="0" end="1.45"/>
+        </W>
+        <W id="3488-3491-alt">
+            <FORM kindOf="original">nizpi</FORM>
+            <PHON kindOf="original">nirpi</PHON>
+            <FORM kindOf="standard">nizpi</FORM>
+            <PHON kindOf="standard">nirpi</PHON>
+            <TRANSL xml:lang="zho">錢</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3491.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-3.mp3" start="0" end="1.85"/>
+        </W>
+        <W id="3488-3492-alt">
+            <FORM kindOf="original">do</FORM>
+            <PHON kindOf="original">ɖ[o|u]</PHON>
+            <FORM kindOf="standard">do</FORM>
+            <PHON kindOf="standard">ɖ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[處]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3492.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-4.mp3" start="0" end="1.57"/>
+        </W>
+        <W id="3488-3493-alt">
+            <FORM kindOf="original">ibingkyok</FORM>
+            <PHON kindOf="original">ibiŋkj[o|u]k</PHON>
+            <FORM kindOf="standard">ibingkyok</FORM>
+            <PHON kindOf="standard">ibiŋkj[o|u]k</PHON>
+            <TRANSL xml:lang="zho">郵局</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3493.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-5.mp3" start="0" end="1.83"/>
+        </W>
+        <W id="3488-3494-alt">
+            <FORM kindOf="original">a</FORM>
+            <PHON kindOf="original">a</PHON>
+            <FORM kindOf="standard">a</FORM>
+            <PHON kindOf="standard">a</PHON>
+            <TRANSL xml:lang="zho">[介]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3494.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-6.mp3" start="0" end="1.45"/>
+        </W>
+        <W id="3488-3495-alt">
+            <FORM kindOf="original">peyparohen</FORM>
+            <PHON kindOf="original">pəjpaɻ[o|u]ɰən</PHON>
+            <FORM kindOf="standard">peyparohen</FORM>
+            <PHON kindOf="standard">pəjpaɻ[o|u]ɰən</PHON>
+            <TRANSL xml:lang="zho">存</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3495.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-7.mp3" start="0" end="2.12"/>
+        </W>
+        <W id="3488-3496-alt">
+            <FORM kindOf="original">aka no</FORM>
+            <PHON kindOf="original">aka n[o|u]</PHON>
+            <FORM kindOf="standard">aka no</FORM>
+            <PHON kindOf="standard">aka n[o|u]</PHON>
+            <TRANSL xml:lang="zho">和</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3496.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-8.mp3" start="0" end="1.81"/>
+        </W>
+        <W id="3488-3497-alt">
+            <FORM kindOf="original">pangangapan</FORM>
+            <PHON kindOf="original">paŋaŋapan</PHON>
+            <FORM kindOf="standard">pangangapan</FORM>
+            <PHON kindOf="standard">paŋaŋapan</PHON>
+            <TRANSL xml:lang="zho">取</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3497.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-9.mp3" start="0" end="2.09"/>
+        </W>
+        <W id="3488-3498-alt">
+            <FORM kindOf="original">so</FORM>
+            <PHON kindOf="original">ʂ[o|u]</PHON>
+            <FORM kindOf="standard">so</FORM>
+            <PHON kindOf="standard">ʂ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[斜]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3498.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-10.mp3" start="0" end="1.61"/>
+        </W>
+        <W id="3488-3499-alt">
+            <FORM kindOf="original">nizpi</FORM>
+            <PHON kindOf="original">nirpi</PHON>
+            <FORM kindOf="standard">nizpi</FORM>
+            <PHON kindOf="standard">nirpi</PHON>
+            <TRANSL xml:lang="zho">錢</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3499.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-11.mp3" start="0" end="1.83"/>
+        </W>
+        <W id="3488-3500-alt">
+            <FORM kindOf="original">aka no</FORM>
+            <PHON kindOf="original">aka n[o|u]</PHON>
+            <FORM kindOf="standard">aka no</FORM>
+            <PHON kindOf="standard">aka n[o|u]</PHON>
+            <TRANSL xml:lang="zho">和</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3500.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-12.mp3" start="0" end="1.81"/>
+        </W>
+        <W id="3488-3501-alt">
+            <FORM kindOf="original">pararan</FORM>
+            <PHON kindOf="original">paɻaɻan</PHON>
+            <FORM kindOf="standard">pararan</FORM>
+            <PHON kindOf="standard">paɻaɻan</PHON>
+            <TRANSL xml:lang="zho">寄</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3501.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-13.mp3" start="0" end="1.88"/>
+        </W>
+        <W id="3488-3502-alt">
+            <FORM kindOf="original">so</FORM>
+            <PHON kindOf="original">ʂ[o|u]</PHON>
+            <FORM kindOf="standard">so</FORM>
+            <PHON kindOf="standard">ʂ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[斜]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3488-3502.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-4-14.mp3" start="0" end="1.66"/>
+        </W>
+        <W id="3488-3503-alt">
+            <FORM kindOf="original">tigami</FORM>
+            <PHON kindOf="original">tigami</PHON>
+            <FORM kindOf="standard">tigami</FORM>
+            <PHON kindOf="standard">tigami</PHON>
+            <TRANSL xml:lang="zho">信件</TRANSL>
+        </W>
     </S>
     <S id="3504">
         <FORM kindOf="original">no meyngen am, apiya kangay do pangavavawan a tomita so ingingnen.</FORM>
@@ -28125,10 +29078,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3504.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-B-5.mp3" start="0" end="5.5"/>
     </S>
     <S id="3516">
-        <FORM kindOf="original">o akman so sya(sia) kasasaowdan siciaikwa ya am, na ipeyciakatkat no apiya kasasaowdan ta.</FORM>
-        <PHON kindOf="original">[o|u] akman ʂ[o|u] ʂjaɕia kaʂaʂa[o|u]wɖan ɕiʨiaikwa ja am na ipəjʨiakatkat n[o|u] apija kaʂaʂa[o|u]wɖan ta</PHON>
-        <FORM kindOf="standard">o akman so sya(sia) kasasaowdan siciaikwa ya am, na ipeyciakatkat no apiya kasasaowdan ta.</FORM>
-        <PHON kindOf="standard">[o|u] akman ʂ[o|u] ʂjaɕia kaʂaʂa[o|u]wɖan ɕiʨiaikwa ja am na ipəjʨiakatkat n[o|u] apija kaʂaʂa[o|u]wɖan ta</PHON>
+        <FORM kindOf="original">o akman so sya kasasaowdan siciaikwa ya am, na ipeyciakatkat no apiya kasasaowdan ta.</FORM>
+        <PHON kindOf="original">[o|u] akman ʂ[o|u] ʂja kaʂaʂa[o|u]wɖan ɕiʨiaikwa ja am na ipəjʨiakatkat n[o|u] apija kaʂaʂa[o|u]wɖan ta</PHON>
+        <FORM kindOf="standard">o akman so sya kasasaowdan siciaikwa ya am, na ipeyciakatkat no apiya kasasaowdan ta.</FORM>
+        <PHON kindOf="standard">[o|u] akman ʂ[o|u] ʂja kaʂaʂa[o|u]wɖan ɕiʨiaikwa ja am na ipəjʨiakatkat n[o|u] apija kaʂaʂa[o|u]wɖan ta</PHON>
         <TRANSL xml:lang="zho">這些現代設施讓我們的生活更好。</TRANSL>
         <W id="3516-3517">
             <FORM kindOf="original">o</FORM>
@@ -28155,12 +29108,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3519.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-3.mp3" start="0" end="0.73"/>
         </W>
         <W id="3516-3520">
-            <FORM kindOf="original">sya(sia)</FORM>
-            <PHON kindOf="original">ʂjaɕia</PHON>
-            <FORM kindOf="standard">sya(sia)</FORM>
-            <PHON kindOf="standard">ʂjaɕia</PHON>
+            <FORM kindOf="original">sya</FORM>
+            <PHON kindOf="original">ʂja</PHON>
+            <FORM kindOf="standard">sya</FORM>
+            <PHON kindOf="standard">ʂja</PHON>
             <TRANSL xml:lang="zho">[代]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3520.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-4.mp3" start="0" end="0.82"/>
         </W>
         <W id="3516-3521">
             <FORM kindOf="original">kasasaowdan</FORM>
@@ -28242,7 +29194,124 @@
             <TRANSL xml:lang="zho">我們</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3530.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-14.mp3" start="0" end="0.51"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-B-6.mp3" start="0" end="6.7"/>
+    </S>
+    <S id="3516-alt">
+        <FORM kindOf="original">o akman so sia kasasaowdan siciaikwa ya am, na ipeyciakatkat no apiya kasasaowdan ta.</FORM>
+        <PHON kindOf="original">[o|u] akman ʂ[o|u] ɕia kaʂaʂa[o|u]wɖan ɕiʨiaikwa ja am na ipəjʨiakatkat n[o|u] apija kaʂaʂa[o|u]wɖan ta</PHON>
+        <FORM kindOf="standard">o akman so sia kasasaowdan siciaikwa ya am, na ipeyciakatkat no apiya kasasaowdan ta.</FORM>
+        <PHON kindOf="standard">[o|u] akman ʂ[o|u] ɕia kaʂaʂa[o|u]wɖan ɕiʨiaikwa ja am na ipəjʨiakatkat n[o|u] apija kaʂaʂa[o|u]wɖan ta</PHON>
+        <TRANSL xml:lang="zho">這些現代設施讓我們的生活更好。</TRANSL>
+        <W id="3516-3517-alt">
+            <FORM kindOf="original">o</FORM>
+            <PHON kindOf="original">[o|u]</PHON>
+            <FORM kindOf="standard">o</FORM>
+            <PHON kindOf="standard">[o|u]</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3517.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-1.mp3" start="0" end="0.7"/>
+        </W>
+        <W id="3516-3518-alt">
+            <FORM kindOf="original">akman</FORM>
+            <PHON kindOf="original">akman</PHON>
+            <FORM kindOf="standard">akman</FORM>
+            <PHON kindOf="standard">akman</PHON>
+            <TRANSL xml:lang="zho">像這些</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3518.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-2.mp3" start="0" end="0.92"/>
+        </W>
+        <W id="3516-3519-alt">
+            <FORM kindOf="original">so</FORM>
+            <PHON kindOf="original">ʂ[o|u]</PHON>
+            <FORM kindOf="standard">so</FORM>
+            <PHON kindOf="standard">ʂ[o|u]</PHON>
+            <TRANSL xml:lang="zho">[斜]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3519.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-3.mp3" start="0" end="0.73"/>
+        </W>
+        <W id="3516-3520-alt">
+            <FORM kindOf="original">sia</FORM>
+            <PHON kindOf="original">ɕia</PHON>
+            <FORM kindOf="standard">sia</FORM>
+            <PHON kindOf="standard">ɕia</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+        </W>
+        <W id="3516-3521-alt">
+            <FORM kindOf="original">kasasaowdan</FORM>
+            <PHON kindOf="original">kaʂaʂa[o|u]wɖan</PHON>
+            <FORM kindOf="standard">kasasaowdan</FORM>
+            <PHON kindOf="standard">kaʂaʂa[o|u]wɖan</PHON>
+            <TRANSL xml:lang="zho">設施</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3521.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-5.mp3" start="0" end="1.3"/>
+        </W>
+        <W id="3516-3522-alt">
+            <FORM kindOf="original">siciaikwa</FORM>
+            <PHON kindOf="original">ɕiʨiaikwa</PHON>
+            <FORM kindOf="standard">siciaikwa</FORM>
+            <PHON kindOf="standard">ɕiʨiaikwa</PHON>
+            <TRANSL xml:lang="zho">現代</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3522.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-6.mp3" start="0" end="1.21"/>
+        </W>
+        <W id="3516-3523-alt">
+            <FORM kindOf="original">ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
+            <TRANSL xml:lang="zho">（指示詞）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3523.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-7.mp3" start="0" end="0.61"/>
+        </W>
+        <W id="3516-3524-alt">
+            <FORM kindOf="original">am</FORM>
+            <PHON kindOf="original">am</PHON>
+            <FORM kindOf="standard">am</FORM>
+            <PHON kindOf="standard">am</PHON>
+            <TRANSL xml:lang="zho">[助]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3524.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-8.mp3" start="0" end="0.61"/>
+        </W>
+        <W id="3516-3525-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[代]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3525.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-9.mp3" start="0" end="0.89"/>
+        </W>
+        <W id="3516-3526-alt">
+            <FORM kindOf="original">ipeyciakatkat</FORM>
+            <PHON kindOf="original">ipəjʨiakatkat</PHON>
+            <FORM kindOf="standard">ipeyciakatkat</FORM>
+            <PHON kindOf="standard">ipəjʨiakatkat</PHON>
+            <TRANSL xml:lang="zho">提升</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3526.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-10.mp3" start="0" end="1.61"/>
+        </W>
+        <W id="3516-3527-alt">
+            <FORM kindOf="original">no</FORM>
+            <PHON kindOf="original">n[o|u]</PHON>
+            <FORM kindOf="standard">no</FORM>
+            <PHON kindOf="standard">n[o|u]</PHON>
+            <TRANSL xml:lang="zho">[屬]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3527.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-11.mp3" start="0" end="0.75"/>
+        </W>
+        <W id="3516-3528-alt">
+            <FORM kindOf="original">apiya</FORM>
+            <PHON kindOf="original">apija</PHON>
+            <FORM kindOf="standard">apiya</FORM>
+            <PHON kindOf="standard">apija</PHON>
+            <TRANSL xml:lang="zho">好</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3528.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-12.mp3" start="0" end="0.94"/>
+        </W>
+        <W id="3516-3529-alt">
+            <FORM kindOf="original">kasasaowdan</FORM>
+            <PHON kindOf="original">kaʂaʂa[o|u]wɖan</PHON>
+            <FORM kindOf="standard">kasasaowdan</FORM>
+            <PHON kindOf="standard">kaʂaʂa[o|u]wɖan</PHON>
+            <TRANSL xml:lang="zho">生活</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3529.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-13.mp3" start="0" end="1.13"/>
+        </W>
+        <W id="3516-3530-alt">
+            <FORM kindOf="original">ta</FORM>
+            <PHON kindOf="original">ta</PHON>
+            <FORM kindOf="standard">ta</FORM>
+            <PHON kindOf="standard">ta</PHON>
+            <TRANSL xml:lang="zho">我們</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Yami_3516-3530.wav" url="https://web.klokah.tw/ninew/sound/29/09/05-C-6-14.mp3" start="0" end="0.51"/>
+        </W>
     </S>
     <S id="3531">
         <FORM kindOf="original">o tao do Taywan am, no mian so asa poo a tao am, adoa ka tao o sancinosto dang.</FORM>

@@ -71,14 +71,14 @@ step "8  audio layer from frozen/audio_layer.tsv.gz (apply_audio_layer.py)"
 "$PY" apply_audio_layer.py --xml-dir Final_XML --table frozen/audio_layer.tsv.gz --corrections corrections.tsv
 
 # README step 7 also runs cleanup_empty_words.py here. It is left out: step 10b drops every punctuation-only word
-# row (card r3-punct), with or without a recording, and keeps the recordings as untranscribed audio.
+# row (card r3-punct), with or without a recording, and step 16b keeps the recordings as untranscribed audio.
 step "9  picture-book recording URLs: sound// -> sound/ (fix_audio_urls.py)"
 "$PY" fix_audio_urls.py --xml-dir Final_XML
 
 step "10 question-mark spacing (fix_question_mark_spacing.py)"
 "$PY" fix_question_mark_spacing.py --final_xml_dir Final_XML > "$REPORTS/10_fix_question_mark_spacing.log"
 
-step "10b alternatives in nine-level sentences; punctuation-only words dropped (resolve_alternatives.py)"
+step "10b alternatives in sentences; punctuation-only words dropped; space before ; : ! ? , (resolve_alternatives.py)"
 "$PY" resolve_alternatives.py --xml-dir Final_XML --report "$REPORTS/10b_resolve_alternatives.tsv"
 
 step "11 standard tier and PHON (standardize_and_phonology.py)"
@@ -101,6 +101,9 @@ step "15 translation annotations (suppress_transl_annotations.py --apply)"
 
 step "16 word lists into their own files (split_word_lists.py)"
 "$PY" split_word_lists.py --xml-dir Final_XML > "$REPORTS/16_split_word_lists.log"
+
+step "16b recordings that belong to no sentence -> <name>_untranscribed.xml (untranscribed_companions.py)"
+"$PY" untranscribed_companions.py --xml-dir Final_XML
 
 # One XML declaration for every file: the minidom writers (ePark1and2.py, update_audio.py) write
 # <?xml version="1.0" ?>, the lxml ones <?xml version='1.0' encoding='UTF-8'?>.

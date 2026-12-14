@@ -1,7 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma" xml:lang="pyu" source="九階教材 Jianhe_Puyuma" audio="diarized" copyright="CC BY-NC-SA 4.0" citation="Indigenous Languages Research and Development Foundation. (2020). 族語E樂園. https://web.klokah.tw/" BibTeX_citation="@misc{ePark, author = {Indigenous Languages Research and Development Foundation}, title = {族語E樂園}, year = {2020}, url = {https://web.klokah.tw/} }" glottocode="" dialect="Jianhe">
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1393-1397.wav" url="https://web.klokah.tw/ninew/sound/04/05/08-C-1-4.mp3" start="0" end="1.75"/>
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2253-2257.wav" url="https://web.klokah.tw/ninew/sound/04/07/07-C-2-4.mp3" start="0" end="0.88"/>
     <S id="0">
         <FORM kindOf="original">sinsi, 'inava u diya? (sinsi, 'inavayan!)</FORM>
         <PHON kindOf="original">sinsi ʔinava u dija sinsi ʔinavajan</PHON>
@@ -1923,10 +1921,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_229.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-B-2.mp3" start="0" end="14.09"/>
     </S>
     <S id="240">
-        <FORM kindOf="original">temakakesi ku i palrivak na takesiyan/kungkwan.</FORM>
-        <PHON kindOf="original">təmakakəsi ku i paɮivak na takəsijankuŋkwan</PHON>
-        <FORM kindOf="standard">temakakesi ku i palrivak na takesiyan/kungkwan.</FORM>
-        <PHON kindOf="standard">təmakakəsi ku i paɮivak na takəsijankuŋkwan</PHON>
+        <FORM kindOf="original">temakakesi ku i palrivak na takesiyan.</FORM>
+        <PHON kindOf="original">təmakakəsi ku i paɮivak na takəsijan</PHON>
+        <FORM kindOf="standard">temakakesi ku i palrivak na takesiyan.</FORM>
+        <PHON kindOf="standard">təmakakəsi ku i paɮivak na takəsijan</PHON>
         <TRANSL xml:lang="zho">我讀國民小學。</TRANSL>
         <W id="240-241">
             <FORM kindOf="original">temakakesi</FORM>
@@ -1969,14 +1967,66 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_240-245.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-C-3-5.mp3" start="0" end="1.39"/>
         </W>
         <W id="240-246">
-            <FORM kindOf="original">takesiyan/kungkwan</FORM>
-            <PHON kindOf="original">takəsijankuŋkwan</PHON>
-            <FORM kindOf="standard">takesiyan/kungkwan</FORM>
-            <PHON kindOf="standard">takəsijankuŋkwan</PHON>
+            <FORM kindOf="original">takesiyan</FORM>
+            <PHON kindOf="original">takəsijan</PHON>
+            <FORM kindOf="standard">takesiyan</FORM>
+            <PHON kindOf="standard">takəsijan</PHON>
             <TRANSL xml:lang="zho">學校</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_240-246.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-C-3-6.mp3" start="0" end="3.22"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_240.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-B-3.mp3" start="0" end="12.68"/>
+    </S>
+    <S id="240-alt">
+        <FORM kindOf="original">temakakesi ku i palrivak na kungkwan.</FORM>
+        <PHON kindOf="original">təmakakəsi ku i paɮivak na kuŋkwan</PHON>
+        <FORM kindOf="standard">temakakesi ku i palrivak na kungkwan.</FORM>
+        <PHON kindOf="standard">təmakakəsi ku i paɮivak na kuŋkwan</PHON>
+        <TRANSL xml:lang="zho">我讀國民小學。</TRANSL>
+        <W id="240-241-alt">
+            <FORM kindOf="original">temakakesi</FORM>
+            <PHON kindOf="original">təmakakəsi</PHON>
+            <FORM kindOf="standard">temakakesi</FORM>
+            <PHON kindOf="standard">təmakakəsi</PHON>
+            <TRANSL xml:lang="zho">讀</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_240-241.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-C-3-1.mp3" start="0" end="2.52"/>
+        </W>
+        <W id="240-242-alt">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">我</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_240-242.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-C-3-2.mp3" start="0" end="1.39"/>
+        </W>
+        <W id="240-243-alt">
+            <FORM kindOf="original">i</FORM>
+            <PHON kindOf="original">i</PHON>
+            <FORM kindOf="standard">i</FORM>
+            <PHON kindOf="standard">i</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_240-243.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-C-3-3.mp3" start="0" end="1.49"/>
+        </W>
+        <W id="240-244-alt">
+            <FORM kindOf="original">palrivak</FORM>
+            <PHON kindOf="original">paɮivak</PHON>
+            <FORM kindOf="standard">palrivak</FORM>
+            <PHON kindOf="standard">paɮivak</PHON>
+            <TRANSL xml:lang="zho">首先</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_240-244.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-C-3-4.mp3" start="0" end="1.73"/>
+        </W>
+        <W id="240-245-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_240-245.wav" url="https://web.klokah.tw/ninew/sound/04/02/01-C-3-5.mp3" start="0" end="1.39"/>
+        </W>
+        <W id="240-246-alt">
+            <FORM kindOf="original">kungkwan</FORM>
+            <PHON kindOf="original">kuŋkwan</PHON>
+            <FORM kindOf="standard">kungkwan</FORM>
+            <PHON kindOf="standard">kuŋkwan</PHON>
+            <TRANSL xml:lang="zho">學校</TRANSL>
+        </W>
     </S>
     <S id="247">
         <FORM kindOf="original">i wadilri na vavayan mu, temakakesi i Yoceyuēn.</FORM>
@@ -3731,10 +3781,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_460.wav" url="https://web.klokah.tw/ninew/sound/04/02/08-B-5.mp3" start="0" end="3.86"/>
     </S>
     <S id="466">
-        <FORM kindOf="original">na runev i lukup mu aeman tu dulram/pinivalrayan?</FORM>
-        <PHON kindOf="original">na runəv i lukup mu aəman tu duɮampinivaɮajan</PHON>
-        <FORM kindOf="standard">na runev i lukup mu aeman tu dulram/pinivalrayan?</FORM>
-        <PHON kindOf="standard">na runəv i lukup mu aəman tu ðuɮampinivaɮajan</PHON>
+        <FORM kindOf="original">na runev i lukup mu aeman tu dulram?</FORM>
+        <PHON kindOf="original">na runəv i lukup mu aəman tu duɮam</PHON>
+        <FORM kindOf="standard">na runev i lukup mu aeman tu dulram?</FORM>
+        <PHON kindOf="standard">na runəv i lukup mu aəman tu ðuɮam</PHON>
         <TRANSL xml:lang="zho">天上的雲是什麼顏色？</TRANSL>
         <W id="466-467">
             <FORM kindOf="original">na</FORM>
@@ -3793,14 +3843,82 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-473.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-7.mp3" start="0" end="1.56"/>
         </W>
         <W id="466-474">
-            <FORM kindOf="original">dulram/pinivalrayan</FORM>
-            <PHON kindOf="original">duɮampinivaɮajan</PHON>
-            <FORM kindOf="standard">dulram/pinivalrayan</FORM>
-            <PHON kindOf="standard">ðuɮampinivaɮajan</PHON>
+            <FORM kindOf="original">dulram</FORM>
+            <PHON kindOf="original">duɮam</PHON>
+            <FORM kindOf="standard">dulram</FORM>
+            <PHON kindOf="standard">ðuɮam</PHON>
             <TRANSL xml:lang="zho">顏色</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-474.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-8.mp3" start="0" end="3.86"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-B-1.mp3" start="0" end="11.46"/>
+    </S>
+    <S id="466-alt">
+        <FORM kindOf="original">na runev i lukup mu aeman tu pinivalrayan?</FORM>
+        <PHON kindOf="original">na runəv i lukup mu aəman tu pinivaɮajan</PHON>
+        <FORM kindOf="standard">na runev i lukup mu aeman tu pinivalrayan?</FORM>
+        <PHON kindOf="standard">na runəv i lukup mu aəman tu pinivaɮajan</PHON>
+        <TRANSL xml:lang="zho">天上的雲是什麼顏色？</TRANSL>
+        <W id="466-467-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-467.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-1.mp3" start="0" end="1.75"/>
+        </W>
+        <W id="466-468-alt">
+            <FORM kindOf="original">runev</FORM>
+            <PHON kindOf="original">runəv</PHON>
+            <FORM kindOf="standard">runev</FORM>
+            <PHON kindOf="standard">runəv</PHON>
+            <TRANSL xml:lang="zho">雲</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-468.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-2.mp3" start="0" end="1.66"/>
+        </W>
+        <W id="466-469-alt">
+            <FORM kindOf="original">i</FORM>
+            <PHON kindOf="original">i</PHON>
+            <FORM kindOf="standard">i</FORM>
+            <PHON kindOf="standard">i</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-469.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-3.mp3" start="0" end="1.39"/>
+        </W>
+        <W id="466-470-alt">
+            <FORM kindOf="original">lukup</FORM>
+            <PHON kindOf="original">lukup</PHON>
+            <FORM kindOf="standard">lukup</FORM>
+            <PHON kindOf="standard">lukup</PHON>
+            <TRANSL xml:lang="zho">天空</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-470.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-4.mp3" start="0" end="1.66"/>
+        </W>
+        <W id="466-471-alt">
+            <FORM kindOf="original">mu</FORM>
+            <PHON kindOf="original">mu</PHON>
+            <FORM kindOf="standard">mu</FORM>
+            <PHON kindOf="standard">mu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-471.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-5.mp3" start="0" end="1.39"/>
+        </W>
+        <W id="466-472-alt">
+            <FORM kindOf="original">aeman</FORM>
+            <PHON kindOf="original">aəman</PHON>
+            <FORM kindOf="standard">aeman</FORM>
+            <PHON kindOf="standard">aəman</PHON>
+            <TRANSL xml:lang="zho">什麼</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-472.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-6.mp3" start="0" end="0.91"/>
+        </W>
+        <W id="466-473-alt">
+            <FORM kindOf="original">tu</FORM>
+            <PHON kindOf="original">tu</PHON>
+            <FORM kindOf="standard">tu</FORM>
+            <PHON kindOf="standard">tu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_466-473.wav" url="https://web.klokah.tw/ninew/sound/04/02/09-C-1-7.mp3" start="0" end="1.56"/>
+        </W>
+        <W id="466-474-alt">
+            <FORM kindOf="original">pinivalrayan</FORM>
+            <PHON kindOf="original">pinivaɮajan</PHON>
+            <FORM kindOf="standard">pinivalrayan</FORM>
+            <PHON kindOf="standard">pinivaɮajan</PHON>
+            <TRANSL xml:lang="zho">顏色</TRANSL>
+        </W>
     </S>
     <S id="475">
         <FORM kindOf="original">na runev i lukup mu vulreci'.</FORM>
@@ -4155,10 +4273,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_513.wav" url="https://web.klokah.tw/ninew/sound/04/02/10-B-5.mp3" start="0" end="5.4"/>
     </S>
     <S id="519">
-        <FORM kindOf="original">kaduwan nangku 'aliyan/anayan/ngidayan.</FORM>
-        <PHON kindOf="original">kaduwan naŋku ʔalijananajanŋidajan</PHON>
-        <FORM kindOf="standard">kaduwan nangku 'aliyan/anayan/ngidayan.</FORM>
-        <PHON kindOf="standard">kaðuwan naŋku [ʔ|ɦ]alijananajanŋiðajan</PHON>
+        <FORM kindOf="original">kaduwan nangku 'aliyan.</FORM>
+        <PHON kindOf="original">kaduwan naŋku ʔalijan</PHON>
+        <FORM kindOf="standard">kaduwan nangku 'aliyan.</FORM>
+        <PHON kindOf="standard">kaðuwan naŋku [ʔ|ɦ]alijan</PHON>
         <TRANSL xml:lang="zho">我有很多朋友。</TRANSL>
         <W id="519-520">
             <FORM kindOf="original">kaduwan</FORM>
@@ -4177,14 +4295,72 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_519-521.wav" url="https://web.klokah.tw/ninew/sound/04/03/01-C-1-2.mp3" start="0" end="1.64"/>
         </W>
         <W id="519-522">
-            <FORM kindOf="original">'aliyan/anayan/ngidayan</FORM>
-            <PHON kindOf="original">ʔalijananajanŋidajan</PHON>
-            <FORM kindOf="standard">'aliyan/anayan/ngidayan</FORM>
-            <PHON kindOf="standard">[ʔ|ɦ]alijananajanŋiðajan</PHON>
+            <FORM kindOf="original">'aliyan</FORM>
+            <PHON kindOf="original">ʔalijan</PHON>
+            <FORM kindOf="standard">'aliyan</FORM>
+            <PHON kindOf="standard">[ʔ|ɦ]alijan</PHON>
             <TRANSL xml:lang="zho">朋友</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_519-522.wav" url="https://web.klokah.tw/ninew/sound/04/03/01-C-1-3.mp3" start="0" end="3.94"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_519.wav" url="https://web.klokah.tw/ninew/sound/04/03/01-B-1.mp3" start="0" end="7.63"/>
+    </S>
+    <S id="519-alt">
+        <FORM kindOf="original">kaduwan nangku anayan.</FORM>
+        <PHON kindOf="original">kaduwan naŋku anajan</PHON>
+        <FORM kindOf="standard">kaduwan nangku anayan.</FORM>
+        <PHON kindOf="standard">kaðuwan naŋku anajan</PHON>
+        <TRANSL xml:lang="zho">我有很多朋友。</TRANSL>
+        <W id="519-520-alt">
+            <FORM kindOf="original">kaduwan</FORM>
+            <PHON kindOf="original">kaduwan</PHON>
+            <FORM kindOf="standard">kaduwan</FORM>
+            <PHON kindOf="standard">kaðuwan</PHON>
+            <TRANSL xml:lang="zho">（人數）多的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_519-520.wav" url="https://web.klokah.tw/ninew/sound/04/03/01-C-1-1.mp3" start="0" end="1.82"/>
+        </W>
+        <W id="519-521-alt">
+            <FORM kindOf="original">nangku</FORM>
+            <PHON kindOf="original">naŋku</PHON>
+            <FORM kindOf="standard">nangku</FORM>
+            <PHON kindOf="standard">naŋku</PHON>
+            <TRANSL xml:lang="zho">我（的）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_519-521.wav" url="https://web.klokah.tw/ninew/sound/04/03/01-C-1-2.mp3" start="0" end="1.64"/>
+        </W>
+        <W id="519-522-alt">
+            <FORM kindOf="original">anayan</FORM>
+            <PHON kindOf="original">anajan</PHON>
+            <FORM kindOf="standard">anayan</FORM>
+            <PHON kindOf="standard">anajan</PHON>
+            <TRANSL xml:lang="zho">朋友</TRANSL>
+        </W>
+    </S>
+    <S id="519-alt2">
+        <FORM kindOf="original">kaduwan nangku ngidayan.</FORM>
+        <PHON kindOf="original">kaduwan naŋku ŋidajan</PHON>
+        <FORM kindOf="standard">kaduwan nangku ngidayan.</FORM>
+        <PHON kindOf="standard">kaðuwan naŋku ŋiðajan</PHON>
+        <TRANSL xml:lang="zho">我有很多朋友。</TRANSL>
+        <W id="519-520-alt2">
+            <FORM kindOf="original">kaduwan</FORM>
+            <PHON kindOf="original">kaduwan</PHON>
+            <FORM kindOf="standard">kaduwan</FORM>
+            <PHON kindOf="standard">kaðuwan</PHON>
+            <TRANSL xml:lang="zho">（人數）多的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_519-520.wav" url="https://web.klokah.tw/ninew/sound/04/03/01-C-1-1.mp3" start="0" end="1.82"/>
+        </W>
+        <W id="519-521-alt2">
+            <FORM kindOf="original">nangku</FORM>
+            <PHON kindOf="original">naŋku</PHON>
+            <FORM kindOf="standard">nangku</FORM>
+            <PHON kindOf="standard">naŋku</PHON>
+            <TRANSL xml:lang="zho">我（的）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_519-521.wav" url="https://web.klokah.tw/ninew/sound/04/03/01-C-1-2.mp3" start="0" end="1.64"/>
+        </W>
+        <W id="519-522-alt2">
+            <FORM kindOf="original">ngidayan</FORM>
+            <PHON kindOf="original">ŋidajan</PHON>
+            <FORM kindOf="standard">ngidayan</FORM>
+            <PHON kindOf="standard">ŋiðajan</PHON>
+            <TRANSL xml:lang="zho">朋友</TRANSL>
+        </W>
     </S>
     <S id="523">
         <FORM kindOf="original">i Capang mu tihasar, i Imuy mu alusu.</FORM>
@@ -4491,10 +4667,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_556.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-B-2.mp3" start="0" end="6.32"/>
     </S>
     <S id="561">
-        <FORM kindOf="original">kasaharu pulralrangi nanu 'aliyan/anayan/ngidayan.</FORM>
-        <PHON kindOf="original">kasaharu puɮaɮaŋi nanu ʔalijananajanŋidajan</PHON>
-        <FORM kindOf="standard">kasaharu pulralrangi nanu 'aliyan/anayan/ngidayan.</FORM>
-        <PHON kindOf="standard">kasaharu puɮaɮaŋi nanu [ʔ|ɦ]alijananajanŋiðajan</PHON>
+        <FORM kindOf="original">kasaharu pulralrangi nanu 'aliyan.</FORM>
+        <PHON kindOf="original">kasaharu puɮaɮaŋi nanu ʔalijan</PHON>
+        <FORM kindOf="standard">kasaharu pulralrangi nanu 'aliyan.</FORM>
+        <PHON kindOf="standard">kasaharu puɮaɮaŋi nanu [ʔ|ɦ]alijan</PHON>
         <TRANSL xml:lang="zho">對朋友要互相友愛、互相幫助。</TRANSL>
         <W id="561-562">
             <FORM kindOf="original">kasaharu</FORM>
@@ -4521,14 +4697,88 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561-564.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-C-3-3.mp3" start="0" end="1.56"/>
         </W>
         <W id="561-565">
-            <FORM kindOf="original">'aliyan/anayan/ngidayan</FORM>
-            <PHON kindOf="original">ʔalijananajanŋidajan</PHON>
-            <FORM kindOf="standard">'aliyan/anayan/ngidayan</FORM>
-            <PHON kindOf="standard">[ʔ|ɦ]alijananajanŋiðajan</PHON>
+            <FORM kindOf="original">'aliyan</FORM>
+            <PHON kindOf="original">ʔalijan</PHON>
+            <FORM kindOf="standard">'aliyan</FORM>
+            <PHON kindOf="standard">[ʔ|ɦ]alijan</PHON>
             <TRANSL xml:lang="zho">朋友</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561-565.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-C-3-4.mp3" start="0" end="3.92"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-B-3.mp3" start="0" end="17.12"/>
+    </S>
+    <S id="561-alt">
+        <FORM kindOf="original">kasaharu pulralrangi nanu anayan.</FORM>
+        <PHON kindOf="original">kasaharu puɮaɮaŋi nanu anajan</PHON>
+        <FORM kindOf="standard">kasaharu pulralrangi nanu anayan.</FORM>
+        <PHON kindOf="standard">kasaharu puɮaɮaŋi nanu anajan</PHON>
+        <TRANSL xml:lang="zho">對朋友要互相友愛、互相幫助。</TRANSL>
+        <W id="561-562-alt">
+            <FORM kindOf="original">kasaharu</FORM>
+            <PHON kindOf="original">kasaharu</PHON>
+            <FORM kindOf="standard">kasaharu</FORM>
+            <PHON kindOf="standard">kasaharu</PHON>
+            <TRANSL xml:lang="zho">要去喜愛</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561-562.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-C-3-1.mp3" start="0" end="2.26"/>
+        </W>
+        <W id="561-563-alt">
+            <FORM kindOf="original">pulralrangi</FORM>
+            <PHON kindOf="original">puɮaɮaŋi</PHON>
+            <FORM kindOf="standard">pulralrangi</FORM>
+            <PHON kindOf="standard">puɮaɮaŋi</PHON>
+            <TRANSL xml:lang="zho">要去幫助</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561-563.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-C-3-2.mp3" start="0" end="2.07"/>
+        </W>
+        <W id="561-564-alt">
+            <FORM kindOf="original">nanu</FORM>
+            <PHON kindOf="original">nanu</PHON>
+            <FORM kindOf="standard">nanu</FORM>
+            <PHON kindOf="standard">nanu</PHON>
+            <TRANSL xml:lang="zho">你（的）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561-564.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-C-3-3.mp3" start="0" end="1.56"/>
+        </W>
+        <W id="561-565-alt">
+            <FORM kindOf="original">anayan</FORM>
+            <PHON kindOf="original">anajan</PHON>
+            <FORM kindOf="standard">anayan</FORM>
+            <PHON kindOf="standard">anajan</PHON>
+            <TRANSL xml:lang="zho">朋友</TRANSL>
+        </W>
+    </S>
+    <S id="561-alt2">
+        <FORM kindOf="original">kasaharu pulralrangi nanu ngidayan.</FORM>
+        <PHON kindOf="original">kasaharu puɮaɮaŋi nanu ŋidajan</PHON>
+        <FORM kindOf="standard">kasaharu pulralrangi nanu ngidayan.</FORM>
+        <PHON kindOf="standard">kasaharu puɮaɮaŋi nanu ŋiðajan</PHON>
+        <TRANSL xml:lang="zho">對朋友要互相友愛、互相幫助。</TRANSL>
+        <W id="561-562-alt2">
+            <FORM kindOf="original">kasaharu</FORM>
+            <PHON kindOf="original">kasaharu</PHON>
+            <FORM kindOf="standard">kasaharu</FORM>
+            <PHON kindOf="standard">kasaharu</PHON>
+            <TRANSL xml:lang="zho">要去喜愛</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561-562.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-C-3-1.mp3" start="0" end="2.26"/>
+        </W>
+        <W id="561-563-alt2">
+            <FORM kindOf="original">pulralrangi</FORM>
+            <PHON kindOf="original">puɮaɮaŋi</PHON>
+            <FORM kindOf="standard">pulralrangi</FORM>
+            <PHON kindOf="standard">puɮaɮaŋi</PHON>
+            <TRANSL xml:lang="zho">要去幫助</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561-563.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-C-3-2.mp3" start="0" end="2.07"/>
+        </W>
+        <W id="561-564-alt2">
+            <FORM kindOf="original">nanu</FORM>
+            <PHON kindOf="original">nanu</PHON>
+            <FORM kindOf="standard">nanu</FORM>
+            <PHON kindOf="standard">nanu</PHON>
+            <TRANSL xml:lang="zho">你（的）</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_561-564.wav" url="https://web.klokah.tw/ninew/sound/04/03/02-C-3-3.mp3" start="0" end="1.56"/>
+        </W>
+        <W id="561-565-alt2">
+            <FORM kindOf="original">ngidayan</FORM>
+            <PHON kindOf="original">ŋidajan</PHON>
+            <FORM kindOf="standard">ngidayan</FORM>
+            <PHON kindOf="standard">ŋiðajan</PHON>
+            <TRANSL xml:lang="zho">朋友</TRANSL>
+        </W>
     </S>
     <S id="566">
         <FORM kindOf="original">amana na piwari mukuwa i takesiyan.</FORM>
@@ -5530,10 +5780,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_687.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-B-3.mp3" start="0" end="3.29"/>
     </S>
     <S id="691">
-        <FORM kindOf="original">ai, salaw vangsar/vulay nu malikasaw ku.</FORM>
-        <PHON kindOf="original">ai salaw vaŋsarvulaj nu malikasaw ku</PHON>
-        <FORM kindOf="standard">ai, salaw vangsar/vulay nu malikasaw ku.</FORM>
-        <PHON kindOf="standard">ai salaw vaŋsarvulaj nu malikasaw ku</PHON>
+        <FORM kindOf="original">ai, salaw vangsar nu malikasaw ku.</FORM>
+        <PHON kindOf="original">ai salaw vaŋsar nu malikasaw ku</PHON>
+        <FORM kindOf="standard">ai, salaw vangsar nu malikasaw ku.</FORM>
+        <PHON kindOf="standard">ai salaw vaŋsar nu malikasaw ku</PHON>
         <TRANSL xml:lang="zho">是的，我跳得非常帥氣（美麗）。</TRANSL>
         <W id="691-692">
             <FORM kindOf="original">ai</FORM>
@@ -5552,12 +5802,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691-693.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-C-4-2.mp3" start="0" end="1.66"/>
         </W>
         <W id="691-694">
-            <FORM kindOf="original">vangsar/vulay</FORM>
-            <PHON kindOf="original">vaŋsarvulaj</PHON>
-            <FORM kindOf="standard">vangsar/vulay</FORM>
-            <PHON kindOf="standard">vaŋsarvulaj</PHON>
+            <FORM kindOf="original">vangsar</FORM>
+            <PHON kindOf="original">vaŋsar</PHON>
+            <FORM kindOf="standard">vangsar</FORM>
+            <PHON kindOf="standard">vaŋsar</PHON>
             <TRANSL xml:lang="zho">帥氣的；漂亮的</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691-694.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-C-4-3.mp3" start="0" end="2.76"/>
         </W>
         <W id="691-695">
             <FORM kindOf="original">nu</FORM>
@@ -5583,7 +5832,60 @@
             <TRANSL xml:lang="zho">我</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691-697.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-C-4-6.mp3" start="0" end="1.39"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-B-4.mp3" start="0" end="11.55"/>
+    </S>
+    <S id="691-alt">
+        <FORM kindOf="original">ai, salaw vulay nu malikasaw ku.</FORM>
+        <PHON kindOf="original">ai salaw vulaj nu malikasaw ku</PHON>
+        <FORM kindOf="standard">ai, salaw vulay nu malikasaw ku.</FORM>
+        <PHON kindOf="standard">ai salaw vulaj nu malikasaw ku</PHON>
+        <TRANSL xml:lang="zho">是的，我跳得非常帥氣（美麗）。</TRANSL>
+        <W id="691-692-alt">
+            <FORM kindOf="original">ai</FORM>
+            <PHON kindOf="original">ai</PHON>
+            <FORM kindOf="standard">ai</FORM>
+            <PHON kindOf="standard">ai</PHON>
+            <TRANSL xml:lang="zho">是的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691-692.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-C-4-1.mp3" start="0" end="1.47"/>
+        </W>
+        <W id="691-693-alt">
+            <FORM kindOf="original">salaw</FORM>
+            <PHON kindOf="original">salaw</PHON>
+            <FORM kindOf="standard">salaw</FORM>
+            <PHON kindOf="standard">salaw</PHON>
+            <TRANSL xml:lang="zho">非常</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691-693.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-C-4-2.mp3" start="0" end="1.66"/>
+        </W>
+        <W id="691-694-alt">
+            <FORM kindOf="original">vulay</FORM>
+            <PHON kindOf="original">vulaj</PHON>
+            <FORM kindOf="standard">vulay</FORM>
+            <PHON kindOf="standard">vulaj</PHON>
+            <TRANSL xml:lang="zho">帥氣的；漂亮的</TRANSL>
+        </W>
+        <W id="691-695-alt">
+            <FORM kindOf="original">nu</FORM>
+            <PHON kindOf="original">nu</PHON>
+            <FORM kindOf="standard">nu</FORM>
+            <PHON kindOf="standard">nu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691-695.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-C-4-4.mp3" start="0" end="1.25"/>
+        </W>
+        <W id="691-696-alt">
+            <FORM kindOf="original">malikasaw</FORM>
+            <PHON kindOf="original">malikasaw</PHON>
+            <FORM kindOf="standard">malikasaw</FORM>
+            <PHON kindOf="standard">malikasaw</PHON>
+            <TRANSL xml:lang="zho">跳舞</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691-696.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-C-4-5.mp3" start="0" end="2.16"/>
+        </W>
+        <W id="691-697-alt">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">我</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_691-697.wav" url="https://web.klokah.tw/ninew/sound/04/03/06-C-4-6.mp3" start="0" end="1.39"/>
+        </W>
     </S>
     <S id="698">
         <FORM kindOf="original">nu kemadu mu, salrangana ta semenay di malikasaw.</FORM>
@@ -6623,10 +6925,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_814.wav" url="https://web.klokah.tw/ninew/sound/04/03/09-B-4.mp3" start="0" end="9.17"/>
     </S>
     <S id="828">
-        <FORM kindOf="original">sayhu ku cumuri cemaucau/zemenga.</FORM>
-        <PHON kindOf="original">sajhu ku ʦumuri ʦəmauʦau*əməŋa</PHON>
-        <FORM kindOf="standard">sayhu ku cumuri cemaucau/zemenga.</FORM>
-        <PHON kindOf="standard">sajhu ku ʦumuri ʦəmauʦau*əməŋa</PHON>
+        <FORM kindOf="original">sayhu ku cumuri cemaucau.</FORM>
+        <PHON kindOf="original">sajhu ku ʦumuri ʦəmauʦau</PHON>
+        <FORM kindOf="standard">sayhu ku cumuri cemaucau.</FORM>
+        <PHON kindOf="standard">sajhu ku ʦumuri ʦəmauʦau</PHON>
         <TRANSL xml:lang="zho">我會畫圖。</TRANSL>
         <W id="828-829">
             <FORM kindOf="original">sayhu</FORM>
@@ -6653,14 +6955,50 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_828-831.wav" url="https://web.klokah.tw/ninew/sound/04/03/10-C-1-3.mp3" start="0" end="1.99"/>
         </W>
         <W id="828-832">
-            <FORM kindOf="original">cemaucau/zemenga</FORM>
-            <PHON kindOf="original">ʦəmauʦau*əməŋa</PHON>
-            <FORM kindOf="standard">cemaucau/zemenga</FORM>
-            <PHON kindOf="standard">ʦəmauʦau*əməŋa</PHON>
+            <FORM kindOf="original">cemaucau</FORM>
+            <PHON kindOf="original">ʦəmauʦau</PHON>
+            <FORM kindOf="standard">cemaucau</FORM>
+            <PHON kindOf="standard">ʦəmauʦau</PHON>
             <TRANSL xml:lang="zho">畫人樣</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_828-832.wav" url="https://web.klokah.tw/ninew/sound/04/03/10-C-1-4.mp3" start="0" end="1.66"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_828.wav" url="https://web.klokah.tw/ninew/sound/04/03/10-B-1.mp3" start="0" end="4.35"/>
+    </S>
+    <S id="828-alt">
+        <FORM kindOf="original">sayhu ku cumuri zemenga.</FORM>
+        <PHON kindOf="original">sajhu ku ʦumuri *əməŋa</PHON>
+        <FORM kindOf="standard">sayhu ku cumuri zemenga.</FORM>
+        <PHON kindOf="standard">sajhu ku ʦumuri *əməŋa</PHON>
+        <TRANSL xml:lang="zho">我會畫圖。</TRANSL>
+        <W id="828-829-alt">
+            <FORM kindOf="original">sayhu</FORM>
+            <PHON kindOf="original">sajhu</PHON>
+            <FORM kindOf="standard">sayhu</FORM>
+            <PHON kindOf="standard">sajhu</PHON>
+            <TRANSL xml:lang="zho">會</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_828-829.wav" url="https://web.klokah.tw/ninew/sound/04/03/10-C-1-1.mp3" start="0" end="1.75"/>
+        </W>
+        <W id="828-830-alt">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">我</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_828-830.wav" url="https://web.klokah.tw/ninew/sound/04/03/10-C-1-2.mp3" start="0" end="1.32"/>
+        </W>
+        <W id="828-831-alt">
+            <FORM kindOf="original">cumuri</FORM>
+            <PHON kindOf="original">ʦumuri</PHON>
+            <FORM kindOf="standard">cumuri</FORM>
+            <PHON kindOf="standard">ʦumuri</PHON>
+            <TRANSL xml:lang="zho">畫</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_828-831.wav" url="https://web.klokah.tw/ninew/sound/04/03/10-C-1-3.mp3" start="0" end="1.99"/>
+        </W>
+        <W id="828-832-alt">
+            <FORM kindOf="original">zemenga</FORM>
+            <PHON kindOf="original">*əməŋa</PHON>
+            <FORM kindOf="standard">zemenga</FORM>
+            <PHON kindOf="standard">*əməŋa</PHON>
+            <TRANSL xml:lang="zho">畫人樣</TRANSL>
+        </W>
     </S>
     <S id="833">
         <FORM kindOf="original">sayhu ku cumuri cemawcau kani nani.</FORM>
@@ -10591,10 +10929,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1317.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-B-1.mp3" start="0" end="3.96"/>
     </S>
     <S id="1324">
-        <FORM kindOf="original">nu kemakawang ta i dadalan mu, temaranapaw/kilrivak ta.</FORM>
-        <PHON kindOf="original">nu kəmakawaŋ ta i dadalan mu təmaranapawkiɮivak ta</PHON>
-        <FORM kindOf="standard">nu kemakawang ta i dadalan mu, temaranapaw/kilrivak ta.</FORM>
-        <PHON kindOf="standard">nu kəmakawaŋ ta i ðaðalan mu təmaranapawkiɮivak ta</PHON>
+        <FORM kindOf="original">nu kemakawang ta i dadalan mu, temaranapaw ta.</FORM>
+        <PHON kindOf="original">nu kəmakawaŋ ta i dadalan mu təmaranapaw ta</PHON>
+        <FORM kindOf="standard">nu kemakawang ta i dadalan mu, temaranapaw ta.</FORM>
+        <PHON kindOf="standard">nu kəmakawaŋ ta i ðaðalan mu təmaranapaw ta</PHON>
         <TRANSL xml:lang="zho">如果走在路上要小心、注意。</TRANSL>
         <W id="1324-1325">
             <FORM kindOf="original">nu</FORM>
@@ -10645,12 +10983,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1330.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-6.mp3" start="0" end="1.35"/>
         </W>
         <W id="1324-1331">
-            <FORM kindOf="original">temaranapaw/kilrivak</FORM>
-            <PHON kindOf="original">təmaranapawkiɮivak</PHON>
-            <FORM kindOf="standard">temaranapaw/kilrivak</FORM>
-            <PHON kindOf="standard">təmaranapawkiɮivak</PHON>
+            <FORM kindOf="original">temaranapaw</FORM>
+            <PHON kindOf="original">təmaranapaw</PHON>
+            <FORM kindOf="standard">temaranapaw</FORM>
+            <PHON kindOf="standard">təmaranapaw</PHON>
             <TRANSL xml:lang="zho">要小心；要注意</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1331.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-7.mp3" start="0" end="3.96"/>
         </W>
         <W id="1324-1332">
             <FORM kindOf="original">ta</FORM>
@@ -10660,7 +10997,76 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1332.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-8.mp3" start="0" end="1.56"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-B-2.mp3" start="0" end="11.91"/>
+    </S>
+    <S id="1324-alt">
+        <FORM kindOf="original">nu kemakawang ta i dadalan mu, kilrivak ta.</FORM>
+        <PHON kindOf="original">nu kəmakawaŋ ta i dadalan mu kiɮivak ta</PHON>
+        <FORM kindOf="standard">nu kemakawang ta i dadalan mu, kilrivak ta.</FORM>
+        <PHON kindOf="standard">nu kəmakawaŋ ta i ðaðalan mu kiɮivak ta</PHON>
+        <TRANSL xml:lang="zho">如果走在路上要小心、注意。</TRANSL>
+        <W id="1324-1325-alt">
+            <FORM kindOf="original">nu</FORM>
+            <PHON kindOf="original">nu</PHON>
+            <FORM kindOf="standard">nu</FORM>
+            <PHON kindOf="standard">nu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1325.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-1.mp3" start="0" end="1.37"/>
+        </W>
+        <W id="1324-1326-alt">
+            <FORM kindOf="original">kemakawang</FORM>
+            <PHON kindOf="original">kəmakawaŋ</PHON>
+            <FORM kindOf="standard">kemakawang</FORM>
+            <PHON kindOf="standard">kəmakawaŋ</PHON>
+            <TRANSL xml:lang="zho">走在</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1326.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-2.mp3" start="0" end="2.59"/>
+        </W>
+        <W id="1324-1327-alt">
+            <FORM kindOf="original">ta</FORM>
+            <PHON kindOf="original">ta</PHON>
+            <FORM kindOf="standard">ta</FORM>
+            <PHON kindOf="standard">ta</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1327.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-3.mp3" start="0" end="1.15"/>
+        </W>
+        <W id="1324-1328-alt">
+            <FORM kindOf="original">i</FORM>
+            <PHON kindOf="original">i</PHON>
+            <FORM kindOf="standard">i</FORM>
+            <PHON kindOf="standard">i</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1328.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-4.mp3" start="0" end="1.15"/>
+        </W>
+        <W id="1324-1329-alt">
+            <FORM kindOf="original">dadalan</FORM>
+            <PHON kindOf="original">dadalan</PHON>
+            <FORM kindOf="standard">dadalan</FORM>
+            <PHON kindOf="standard">ðaðalan</PHON>
+            <TRANSL xml:lang="zho">路</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1329.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-5.mp3" start="0" end="1.85"/>
+        </W>
+        <W id="1324-1330-alt">
+            <FORM kindOf="original">mu</FORM>
+            <PHON kindOf="original">mu</PHON>
+            <FORM kindOf="standard">mu</FORM>
+            <PHON kindOf="standard">mu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1330.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-6.mp3" start="0" end="1.35"/>
+        </W>
+        <W id="1324-1331-alt">
+            <FORM kindOf="original">kilrivak</FORM>
+            <PHON kindOf="original">kiɮivak</PHON>
+            <FORM kindOf="standard">kilrivak</FORM>
+            <PHON kindOf="standard">kiɮivak</PHON>
+            <TRANSL xml:lang="zho">要小心；要注意</TRANSL>
+        </W>
+        <W id="1324-1332-alt">
+            <FORM kindOf="original">ta</FORM>
+            <PHON kindOf="original">ta</PHON>
+            <FORM kindOf="standard">ta</FORM>
+            <PHON kindOf="standard">ta</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1324-1332.wav" url="https://web.klokah.tw/ninew/sound/04/05/06-C-2-8.mp3" start="0" end="1.56"/>
+        </W>
     </S>
     <S id="1333">
         <FORM kindOf="original">nu muwaicas ta da bas mu, muwayar ta muicas.</FORM>
@@ -15084,12 +15490,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1886.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-1.mp3" start="0" end="1.44"/>
         </W>
         <W id="1885-1887">
-            <FORM kindOf="original">nahni/nani</FORM>
-            <PHON kindOf="original">nahninani</PHON>
-            <FORM kindOf="standard">nahni/nani</FORM>
-            <PHON kindOf="standard">nahninani</PHON>
+            <FORM kindOf="original">nahni</FORM>
+            <PHON kindOf="original">nahni</PHON>
+            <FORM kindOf="standard">nahni</FORM>
+            <PHON kindOf="standard">nahni</PHON>
             <TRANSL xml:lang="zho">這些</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1887.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-2.mp3" start="0" end="2.5"/>
         </W>
         <W id="1885-1888">
             <FORM kindOf="original">mu</FORM>
@@ -15147,7 +15552,84 @@
             <TRANSL xml:lang="zho">學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1894.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-9.mp3" start="0" end="1.97"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-B-3.mp3" start="0" end="8.29"/>
+    </S>
+    <S id="1885-alt">
+        <FORM kindOf="original">ai, nahni mu, mau nantu pinaludu kaniyam na kungkuwan.</FORM>
+        <PHON kindOf="original">ai nahni mu mau nantu pinaludu kanijam na kuŋkuwan</PHON>
+        <FORM kindOf="standard">ai, nahni mu, mau nantu pinaludu kaniyam na kungkuwan.</FORM>
+        <PHON kindOf="standard">ai nahni mu mau nantu pinaluðu kanijam na kuŋkuwan</PHON>
+        <TRANSL xml:lang="zho">是的，這些是學校為我們準備的。</TRANSL>
+        <W id="1885-1886-alt">
+            <FORM kindOf="original">ai</FORM>
+            <PHON kindOf="original">ai</PHON>
+            <FORM kindOf="standard">ai</FORM>
+            <PHON kindOf="standard">ai</PHON>
+            <TRANSL xml:lang="zho">是</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1886.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-1.mp3" start="0" end="1.44"/>
+        </W>
+        <W id="1885-1887-alt">
+            <FORM kindOf="original">nani</FORM>
+            <PHON kindOf="original">nani</PHON>
+            <FORM kindOf="standard">nani</FORM>
+            <PHON kindOf="standard">nani</PHON>
+            <TRANSL xml:lang="zho">這些</TRANSL>
+        </W>
+        <W id="1885-1888-alt">
+            <FORM kindOf="original">mu</FORM>
+            <PHON kindOf="original">mu</PHON>
+            <FORM kindOf="standard">mu</FORM>
+            <PHON kindOf="standard">mu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1888.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-3.mp3" start="0" end="1.32"/>
+        </W>
+        <W id="1885-1889-alt">
+            <FORM kindOf="original">mau</FORM>
+            <PHON kindOf="original">mau</PHON>
+            <FORM kindOf="standard">mau</FORM>
+            <PHON kindOf="standard">mau</PHON>
+            <TRANSL xml:lang="zho">是</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1889.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-4.mp3" start="0" end="1.74"/>
+        </W>
+        <W id="1885-1890-alt">
+            <FORM kindOf="original">nantu</FORM>
+            <PHON kindOf="original">nantu</PHON>
+            <FORM kindOf="standard">nantu</FORM>
+            <PHON kindOf="standard">nantu</PHON>
+            <TRANSL xml:lang="zho">他們</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1890.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-5.mp3" start="0" end="1.79"/>
+        </W>
+        <W id="1885-1891-alt">
+            <FORM kindOf="original">pinaludu</FORM>
+            <PHON kindOf="original">pinaludu</PHON>
+            <FORM kindOf="standard">pinaludu</FORM>
+            <PHON kindOf="standard">pinaluðu</PHON>
+            <TRANSL xml:lang="zho">準備</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1891.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-6.mp3" start="0" end="2.27"/>
+        </W>
+        <W id="1885-1892-alt">
+            <FORM kindOf="original">kaniyam</FORM>
+            <PHON kindOf="original">kanijam</PHON>
+            <FORM kindOf="standard">kaniyam</FORM>
+            <PHON kindOf="standard">kanijam</PHON>
+            <TRANSL xml:lang="zho">我們</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1892.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-7.mp3" start="0" end="1.86"/>
+        </W>
+        <W id="1885-1893-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1893.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-8.mp3" start="0" end="1.43"/>
+        </W>
+        <W id="1885-1894-alt">
+            <FORM kindOf="original">kungkuwan</FORM>
+            <PHON kindOf="original">kuŋkuwan</PHON>
+            <FORM kindOf="standard">kungkuwan</FORM>
+            <PHON kindOf="standard">kuŋkuwan</PHON>
+            <TRANSL xml:lang="zho">學校</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_1885-1894.wav" url="https://web.klokah.tw/ninew/sound/04/06/09-C-3-9.mp3" start="0" end="1.97"/>
+        </W>
     </S>
     <S id="1895">
         <FORM kindOf="original">veceker mu?</FORM>
@@ -20908,10 +21390,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2612.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-B-6.mp3" start="0" end="2.62"/>
     </S>
     <S id="2616">
-        <FORM kindOf="original">surimet ta temakesi karuwa cemulreculr data ikasayhuwan(ikadalraman).</FORM>
-        <PHON kindOf="original">surimət ta təmakəsi karuwa ʦəmuɮəʦuɮ data ikasajhuwanikadaɮaman</PHON>
-        <FORM kindOf="standard">surimet ta temakesi karuwa cemulreculr data ikasayhuwan(ikadalraman).</FORM>
-        <PHON kindOf="standard">surimət ta təmakəsi karuwa ʦəmuɮəʦuɮ ðata ikasajhuwanikaðaɮaman</PHON>
+        <FORM kindOf="original">surimet ta temakesi karuwa cemulreculr data ikasayhuwan.</FORM>
+        <PHON kindOf="original">surimət ta təmakəsi karuwa ʦəmuɮəʦuɮ data ikasajhuwan</PHON>
+        <FORM kindOf="standard">surimet ta temakesi karuwa cemulreculr data ikasayhuwan.</FORM>
+        <PHON kindOf="standard">surimət ta təmakəsi karuwa ʦəmuɮəʦuɮ ðata ikasajhuwan</PHON>
         <TRANSL xml:lang="zho">勤讀書可以讓我們增加知識。</TRANSL>
         <W id="2616-2617">
             <FORM kindOf="original">surimet</FORM>
@@ -20969,14 +21451,68 @@
             <TRANSL xml:lang="zho">知識</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2616-2623.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-C-7-7.mp3" start="0" end="1.89"/>
         </W>
-        <W id="2616-2624">
-            <FORM kindOf="original">(ikadalraman)</FORM>
+    </S>
+    <S id="2616-alt">
+        <FORM kindOf="original">surimet ta temakesi karuwa cemulreculr data ikadalraman.</FORM>
+        <PHON kindOf="original">surimət ta təmakəsi karuwa ʦəmuɮəʦuɮ data ikadaɮaman</PHON>
+        <FORM kindOf="standard">surimet ta temakesi karuwa cemulreculr data ikadalraman.</FORM>
+        <PHON kindOf="standard">surimət ta təmakəsi karuwa ʦəmuɮəʦuɮ ðata ikaðaɮaman</PHON>
+        <TRANSL xml:lang="zho">勤讀書可以讓我們增加知識。</TRANSL>
+        <W id="2616-2617-alt">
+            <FORM kindOf="original">surimet</FORM>
+            <PHON kindOf="original">surimət</PHON>
+            <FORM kindOf="standard">surimet</FORM>
+            <PHON kindOf="standard">surimət</PHON>
+            <TRANSL xml:lang="zho">勤奮</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2616-2617.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-C-7-1.mp3" start="0" end="1.3"/>
+        </W>
+        <W id="2616-2618-alt">
+            <FORM kindOf="original">ta</FORM>
+            <PHON kindOf="original">ta</PHON>
+            <FORM kindOf="standard">ta</FORM>
+            <PHON kindOf="standard">ta</PHON>
+            <TRANSL xml:lang="zho">我們</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2616-2618.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-C-7-2.mp3" start="0" end="0.72"/>
+        </W>
+        <W id="2616-2619-alt">
+            <FORM kindOf="original">temakesi</FORM>
+            <PHON kindOf="original">təmakəsi</PHON>
+            <FORM kindOf="standard">temakesi</FORM>
+            <PHON kindOf="standard">təmakəsi</PHON>
+            <TRANSL xml:lang="zho">讀書</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2616-2619.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-C-7-3.mp3" start="0" end="1.46"/>
+        </W>
+        <W id="2616-2620-alt">
+            <FORM kindOf="original">karuwa</FORM>
+            <PHON kindOf="original">karuwa</PHON>
+            <FORM kindOf="standard">karuwa</FORM>
+            <PHON kindOf="standard">karuwa</PHON>
+            <TRANSL xml:lang="zho">就可以</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2616-2620.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-C-7-4.mp3" start="0" end="1.66"/>
+        </W>
+        <W id="2616-2621-alt">
+            <FORM kindOf="original">cemulreculr</FORM>
+            <PHON kindOf="original">ʦəmuɮəʦuɮ</PHON>
+            <FORM kindOf="standard">cemulreculr</FORM>
+            <PHON kindOf="standard">ʦəmuɮəʦuɮ</PHON>
+            <TRANSL xml:lang="zho">增加；延續</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2616-2621.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-C-7-5.mp3" start="0" end="1.67"/>
+        </W>
+        <W id="2616-2622-alt">
+            <FORM kindOf="original">data</FORM>
+            <PHON kindOf="original">data</PHON>
+            <FORM kindOf="standard">data</FORM>
+            <PHON kindOf="standard">ðata</PHON>
+            <TRANSL xml:lang="zho">我們的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2616-2622.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-C-7-6.mp3" start="0" end="1.42"/>
+        </W>
+        <W id="2616-2624-alt">
+            <FORM kindOf="original">ikadalraman</FORM>
             <PHON kindOf="original">ikadaɮaman</PHON>
-            <FORM kindOf="standard">(ikadalraman)</FORM>
+            <FORM kindOf="standard">ikadalraman</FORM>
             <PHON kindOf="standard">ikaðaɮaman</PHON>
             <TRANSL xml:lang="zho">了解的</TRANSL>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_2616.wav" url="https://web.klokah.tw/ninew/sound/04/08/04-B-7.mp3" start="0" end="7.95"/>
     </S>
     <S id="2625">
         <FORM kindOf="original">miyup u lra kanini na valray na "tu inlrangan dinapalran na temuwamuwan"?</FORM>
@@ -26803,10 +27339,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3343.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-B-3.mp3" start="0" end="5.69"/>
     </S>
     <S id="3353">
-        <FORM kindOf="original">marasadu i tokay kani i dekalr datu wavalesan/walivunan, kaduwan na mukedeng na lralrakan.</FORM>
-        <PHON kindOf="original">marasadu i t*kaj kani i dəkaɮ datu wavaləsanwalivunan kaduwan na mukədəŋ na ɮaɮakan</PHON>
-        <FORM kindOf="standard">marasadu i tokay kani i dekalr datu wavalesan/walivunan, kaduwan na mukedeng na lralrakan.</FORM>
-        <PHON kindOf="standard">marasaðu i t*kaj kani i ðəkaɮ ðatu wavaləsanwalivunan kaðuwan na mukəðəŋ na ɮaɮakan</PHON>
+        <FORM kindOf="original">marasadu i tokay kani i dekalr datu wavalesan, kaduwan na mukedeng na lralrakan.</FORM>
+        <PHON kindOf="original">marasadu i t*kaj kani i dəkaɮ datu wavaləsan kaduwan na mukədəŋ na ɮaɮakan</PHON>
+        <FORM kindOf="standard">marasadu i tokay kani i dekalr datu wavalesan, kaduwan na mukedeng na lralrakan.</FORM>
+        <PHON kindOf="standard">marasaðu i t*kaj kani i ðəkaɮ ðatu wavaləsan kaðuwan na mukəðəŋ na ɮaɮakan</PHON>
         <TRANSL xml:lang="zho">都市的工作機會比我們的部落多，很多年輕一輩的人被吸引。</TRANSL>
         <W id="3353-3354">
             <FORM kindOf="original">marasadu</FORM>
@@ -26865,12 +27401,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3360.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-7.mp3" start="0" end="1.84"/>
         </W>
         <W id="3353-3361">
-            <FORM kindOf="original">wavalesan/walivunan</FORM>
-            <PHON kindOf="original">wavaləsanwalivunan</PHON>
-            <FORM kindOf="standard">wavalesan/walivunan</FORM>
-            <PHON kindOf="standard">wavaləsanwalivunan</PHON>
+            <FORM kindOf="original">wavalesan</FORM>
+            <PHON kindOf="original">wavaləsan</PHON>
+            <FORM kindOf="standard">wavalesan</FORM>
+            <PHON kindOf="standard">wavaləsan</PHON>
             <TRANSL xml:lang="zho">工作機會</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3361.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-8.mp3" start="0" end="4.31"/>
         </W>
         <W id="3353-3362">
             <FORM kindOf="original">kaduwan</FORM>
@@ -26912,7 +27447,116 @@
             <TRANSL xml:lang="zho">年輕輩的</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3366.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-13.mp3" start="0" end="2.13"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-B-4.mp3" start="0" end="21.22"/>
+    </S>
+    <S id="3353-alt">
+        <FORM kindOf="original">marasadu i tokay kani i dekalr datu walivunan, kaduwan na mukedeng na lralrakan.</FORM>
+        <PHON kindOf="original">marasadu i t*kaj kani i dəkaɮ datu walivunan kaduwan na mukədəŋ na ɮaɮakan</PHON>
+        <FORM kindOf="standard">marasadu i tokay kani i dekalr datu walivunan, kaduwan na mukedeng na lralrakan.</FORM>
+        <PHON kindOf="standard">marasaðu i t*kaj kani i ðəkaɮ ðatu walivunan kaðuwan na mukəðəŋ na ɮaɮakan</PHON>
+        <TRANSL xml:lang="zho">都市的工作機會比我們的部落多，很多年輕一輩的人被吸引。</TRANSL>
+        <W id="3353-3354-alt">
+            <FORM kindOf="original">marasadu</FORM>
+            <PHON kindOf="original">marasadu</PHON>
+            <FORM kindOf="standard">marasadu</FORM>
+            <PHON kindOf="standard">marasaðu</PHON>
+            <TRANSL xml:lang="zho">比較多</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3354.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-1.mp3" start="0" end="2.15"/>
+        </W>
+        <W id="3353-3355-alt">
+            <FORM kindOf="original">i</FORM>
+            <PHON kindOf="original">i</PHON>
+            <FORM kindOf="standard">i</FORM>
+            <PHON kindOf="standard">i</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3355.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-2.mp3" start="0" end="1.44"/>
+        </W>
+        <W id="3353-3356-alt">
+            <FORM kindOf="original">tokay</FORM>
+            <PHON kindOf="original">t*kaj</PHON>
+            <FORM kindOf="standard">tokay</FORM>
+            <PHON kindOf="standard">t*kaj</PHON>
+            <TRANSL xml:lang="zho">都市</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3356.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-3.mp3" start="0" end="1.78"/>
+        </W>
+        <W id="3353-3357-alt">
+            <FORM kindOf="original">kani</FORM>
+            <PHON kindOf="original">kani</PHON>
+            <FORM kindOf="standard">kani</FORM>
+            <PHON kindOf="standard">kani</PHON>
+            <TRANSL xml:lang="zho">這</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3357.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-4.mp3" start="0" end="1.67"/>
+        </W>
+        <W id="3353-3358-alt">
+            <FORM kindOf="original">i</FORM>
+            <PHON kindOf="original">i</PHON>
+            <FORM kindOf="standard">i</FORM>
+            <PHON kindOf="standard">i</PHON>
+            <TRANSL xml:lang="zho">在</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3358.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-5.mp3" start="0" end="1.54"/>
+        </W>
+        <W id="3353-3359-alt">
+            <FORM kindOf="original">dekalr</FORM>
+            <PHON kindOf="original">dəkaɮ</PHON>
+            <FORM kindOf="standard">dekalr</FORM>
+            <PHON kindOf="standard">ðəkaɮ</PHON>
+            <TRANSL xml:lang="zho">部落</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3359.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-6.mp3" start="0" end="1.84"/>
+        </W>
+        <W id="3353-3360-alt">
+            <FORM kindOf="original">datu</FORM>
+            <PHON kindOf="original">datu</PHON>
+            <FORM kindOf="standard">datu</FORM>
+            <PHON kindOf="standard">ðatu</PHON>
+            <TRANSL xml:lang="zho">他的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3360.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-7.mp3" start="0" end="1.84"/>
+        </W>
+        <W id="3353-3361-alt">
+            <FORM kindOf="original">walivunan</FORM>
+            <PHON kindOf="original">walivunan</PHON>
+            <FORM kindOf="standard">walivunan</FORM>
+            <PHON kindOf="standard">walivunan</PHON>
+            <TRANSL xml:lang="zho">工作機會</TRANSL>
+        </W>
+        <W id="3353-3362-alt">
+            <FORM kindOf="original">kaduwan</FORM>
+            <PHON kindOf="original">kaduwan</PHON>
+            <FORM kindOf="standard">kaduwan</FORM>
+            <PHON kindOf="standard">kaðuwan</PHON>
+            <TRANSL xml:lang="zho">很多人</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3362.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-9.mp3" start="0" end="1.88"/>
+        </W>
+        <W id="3353-3363-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3363.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-10.mp3" start="0" end="1.52"/>
+        </W>
+        <W id="3353-3364-alt">
+            <FORM kindOf="original">mukedeng</FORM>
+            <PHON kindOf="original">mukədəŋ</PHON>
+            <FORM kindOf="standard">mukedeng</FORM>
+            <PHON kindOf="standard">mukəðəŋ</PHON>
+            <TRANSL xml:lang="zho">被吸引；被拉</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3364.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-11.mp3" start="0" end="2.03"/>
+        </W>
+        <W id="3353-3365-alt">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3365.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-12.mp3" start="0" end="1.51"/>
+        </W>
+        <W id="3353-3366-alt">
+            <FORM kindOf="original">lralrakan</FORM>
+            <PHON kindOf="original">ɮaɮakan</PHON>
+            <FORM kindOf="standard">lralrakan</FORM>
+            <PHON kindOf="standard">ɮaɮakan</PHON>
+            <TRANSL xml:lang="zho">年輕輩的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_3353-3366.wav" url="https://web.klokah.tw/ninew/sound/04/09/06-C-4-13.mp3" start="0" end="2.13"/>
+        </W>
     </S>
     <S id="3367">
         <FORM kindOf="original">nadu mu kaadu lra i tokay miruma', kiyakarun, mituruma'an, mialrak.</FORM>

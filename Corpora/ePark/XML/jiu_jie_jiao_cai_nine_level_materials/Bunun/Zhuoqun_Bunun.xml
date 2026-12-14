@@ -1,7 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun" xml:lang="bnn" source="九階教材 Zhuoqun_Bunun" audio="diarized" copyright="CC BY-NC-SA 4.0" citation="Indigenous Languages Research and Development Foundation. (2020). 族語E樂園. https://web.klokah.tw/" BibTeX_citation="@misc{ePark, author = {Indigenous Languages Research and Development Foundation}, title = {族語E樂園}, year = {2020}, url = {https://web.klokah.tw/} }" glottocode="taki1252" dialect="Zhuoqun">
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_2703-2709.wav" url="https://web.klokah.tw/ninew/sound/06/09/06-C-4-6.mp3" start="0" end="1.85"/>
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_2718-2725.wav" url="https://web.klokah.tw/ninew/sound/06/09/06-C-5-7.mp3" start="0" end="1.79"/>
     <S id="0">
         <FORM kindOf="original">Miqumicang. Macialas?</FORM>
         <PHON kindOf="original">miqumiʦaŋ maʨialas</PHON>
@@ -9243,10 +9241,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_1152.wav" url="https://web.klokah.tw/ninew/sound/06/05/10-B-2.mp3" start="0" end="2.61"/>
     </S>
     <S id="1157">
-        <FORM kindOf="original">Altupat madaing ca baungku(timpaq).</FORM>
-        <PHON kindOf="original">altupat madaiŋ ʦa bauŋkutimpaq</PHON>
-        <FORM kindOf="standard">Altupat madaing ca baungku(timpaq).</FORM>
-        <PHON kindOf="standard">altupat madaiŋ ʦa bauŋkutimpaq</PHON>
+        <FORM kindOf="original">Altupat madaing ca baungku.</FORM>
+        <PHON kindOf="original">altupat madaiŋ ʦa bauŋku</PHON>
+        <FORM kindOf="standard">Altupat madaing ca baungku.</FORM>
+        <PHON kindOf="standard">altupat madaiŋ ʦa bauŋku</PHON>
         <TRANSL xml:lang="zho">不管浪有多麼高。</TRANSL>
         <W id="1157-1158">
             <FORM kindOf="original">Altupat</FORM>
@@ -9273,14 +9271,50 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_1157-1160.wav" url="https://web.klokah.tw/ninew/sound/06/05/10-C-3-3.mp3" start="0" end="0.85"/>
         </W>
         <W id="1157-1161">
-            <FORM kindOf="original">baungku(timpaq)</FORM>
-            <PHON kindOf="original">bauŋkutimpaq</PHON>
-            <FORM kindOf="standard">baungku(timpaq)</FORM>
-            <PHON kindOf="standard">bauŋkutimpaq</PHON>
+            <FORM kindOf="original">baungku</FORM>
+            <PHON kindOf="original">bauŋku</PHON>
+            <FORM kindOf="standard">baungku</FORM>
+            <PHON kindOf="standard">bauŋku</PHON>
             <TRANSL xml:lang="zho">浪</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_1157-1161.wav" url="https://web.klokah.tw/ninew/sound/06/05/10-C-3-4.mp3" start="0" end="1.97"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_1157.wav" url="https://web.klokah.tw/ninew/sound/06/05/10-B-3.mp3" start="0" end="6.13"/>
+    </S>
+    <S id="1157-alt">
+        <FORM kindOf="original">Altupat madaing ca timpaq.</FORM>
+        <PHON kindOf="original">altupat madaiŋ ʦa timpaq</PHON>
+        <FORM kindOf="standard">Altupat madaing ca timpaq.</FORM>
+        <PHON kindOf="standard">altupat madaiŋ ʦa timpaq</PHON>
+        <TRANSL xml:lang="zho">不管浪有多麼高。</TRANSL>
+        <W id="1157-1158-alt">
+            <FORM kindOf="original">Altupat</FORM>
+            <PHON kindOf="original">altupat</PHON>
+            <FORM kindOf="standard">Altupat</FORM>
+            <PHON kindOf="standard">altupat</PHON>
+            <TRANSL xml:lang="zho">不管</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_1157-1158.wav" url="https://web.klokah.tw/ninew/sound/06/05/10-C-3-1.mp3" start="0" end="1.16"/>
+        </W>
+        <W id="1157-1159-alt">
+            <FORM kindOf="original">madaing</FORM>
+            <PHON kindOf="original">madaiŋ</PHON>
+            <FORM kindOf="standard">madaing</FORM>
+            <PHON kindOf="standard">madaiŋ</PHON>
+            <TRANSL xml:lang="zho">高</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_1157-1159.wav" url="https://web.klokah.tw/ninew/sound/06/05/10-C-3-2.mp3" start="0" end="0.98"/>
+        </W>
+        <W id="1157-1160-alt">
+            <FORM kindOf="original">ca</FORM>
+            <PHON kindOf="original">ʦa</PHON>
+            <FORM kindOf="standard">ca</FORM>
+            <PHON kindOf="standard">ʦa</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Zhuoqun_Bunun_1157-1160.wav" url="https://web.klokah.tw/ninew/sound/06/05/10-C-3-3.mp3" start="0" end="0.85"/>
+        </W>
+        <W id="1157-1161-alt">
+            <FORM kindOf="original">timpaq</FORM>
+            <PHON kindOf="original">timpaq</PHON>
+            <FORM kindOf="standard">timpaq</FORM>
+            <PHON kindOf="standard">timpaq</PHON>
+            <TRANSL xml:lang="zho">浪</TRANSL>
+        </W>
     </S>
     <S id="1162">
         <FORM kindOf="original">Nii'a cia mapising.</FORM>

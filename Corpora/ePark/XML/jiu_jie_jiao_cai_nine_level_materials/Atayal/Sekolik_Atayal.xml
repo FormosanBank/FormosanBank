@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal" xml:lang="tay" source="九階教材 Sekolik_Atayal" audio="diarized" copyright="CC BY-NC-SA 4.0" citation="Indigenous Languages Research and Development Foundation. (2020). 族語E樂園. https://web.klokah.tw/" BibTeX_citation="@misc{ePark, author = {Indigenous Languages Research and Development Foundation}, title = {族語E樂園}, year = {2020}, url = {https://web.klokah.tw/} }" glottocode="" dialect="Sekolik">
-    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_2229-2233.wav" url="https://web.klokah.tw/ninew/sound/16/07/07-C-3-4.mp3" start="0" end="1.63"/>
     <S id="0">
         <FORM kindOf="original">Sinsiy pcbaq biru, lokah su ga.</FORM>
         <PHON kindOf="original">sinsij pʦ[β|v]aq [β|v]iru lokaħ su ɣa</PHON>
@@ -324,10 +323,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_37.wav" url="https://web.klokah.tw/ninew/sound/16/01/03-B-1.mp3" start="0" end="2.14"/>
     </S>
     <S id="40">
-        <FORM kindOf="original">tlamiy cikay kmal/kmayal.</FORM>
-        <PHON kindOf="original">tlamij ʦikaj kmalkmajal</PHON>
-        <FORM kindOf="standard">tlamiy cikay kmal/kmayal.</FORM>
-        <PHON kindOf="standard">tlamij [ʦ|ʨ]ikaj kmalkmajal</PHON>
+        <FORM kindOf="original">tlamiy cikay kmal.</FORM>
+        <PHON kindOf="original">tlamij ʦikaj kmal</PHON>
+        <FORM kindOf="standard">tlamiy cikay kmal.</FORM>
+        <PHON kindOf="standard">tlamij [ʦ|ʨ]ikaj kmal</PHON>
         <TRANSL xml:lang="zho">請說（說說看）。</TRANSL>
         <W id="40-41">
             <FORM kindOf="original">tlamiy</FORM>
@@ -346,14 +345,42 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_40-42.wav" url="https://web.klokah.tw/ninew/sound/16/01/03-C-2-2.mp3" start="0" end="1.83"/>
         </W>
         <W id="40-43">
-            <FORM kindOf="original">kmal/kmayal</FORM>
-            <PHON kindOf="original">kmalkmajal</PHON>
-            <FORM kindOf="standard">kmal/kmayal</FORM>
-            <PHON kindOf="standard">kmalkmajal</PHON>
+            <FORM kindOf="original">kmal</FORM>
+            <PHON kindOf="original">kmal</PHON>
+            <FORM kindOf="standard">kmal</FORM>
+            <PHON kindOf="standard">kmal</PHON>
             <TRANSL xml:lang="zho">說</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_40-43.wav" url="https://web.klokah.tw/ninew/sound/16/01/03-C-2-3.mp3" start="0" end="3.24"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_40.wav" url="https://web.klokah.tw/ninew/sound/16/01/03-B-2.mp3" start="0" end="7.16"/>
+    </S>
+    <S id="40-alt">
+        <FORM kindOf="original">tlamiy cikay kmayal.</FORM>
+        <PHON kindOf="original">tlamij ʦikaj kmajal</PHON>
+        <FORM kindOf="standard">tlamiy cikay kmayal.</FORM>
+        <PHON kindOf="standard">tlamij [ʦ|ʨ]ikaj kmajal</PHON>
+        <TRANSL xml:lang="zho">請說（說說看）。</TRANSL>
+        <W id="40-41-alt">
+            <FORM kindOf="original">tlamiy</FORM>
+            <PHON kindOf="original">tlamij</PHON>
+            <FORM kindOf="standard">tlamiy</FORM>
+            <PHON kindOf="standard">tlamij</PHON>
+            <TRANSL xml:lang="zho">嘗試</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_40-41.wav" url="https://web.klokah.tw/ninew/sound/16/01/03-C-2-1.mp3" start="0" end="1.43"/>
+        </W>
+        <W id="40-42-alt">
+            <FORM kindOf="original">cikay</FORM>
+            <PHON kindOf="original">ʦikaj</PHON>
+            <FORM kindOf="standard">cikay</FORM>
+            <PHON kindOf="standard">[ʦ|ʨ]ikaj</PHON>
+            <TRANSL xml:lang="zho">一下</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_40-42.wav" url="https://web.klokah.tw/ninew/sound/16/01/03-C-2-2.mp3" start="0" end="1.83"/>
+        </W>
+        <W id="40-43-alt">
+            <FORM kindOf="original">kmayal</FORM>
+            <PHON kindOf="original">kmajal</PHON>
+            <FORM kindOf="standard">kmayal</FORM>
+            <PHON kindOf="standard">kmajal</PHON>
+            <TRANSL xml:lang="zho">說</TRANSL>
+        </W>
     </S>
     <S id="44">
         <FORM kindOf="original">tlamiy cikay mung.</FORM>
@@ -532,10 +559,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_62.wav" url="https://web.klokah.tw/ninew/sound/16/01/04-B-3.mp3" start="0" end="3.53"/>
     </S>
     <S id="66">
-        <FORM kindOf="original">iyat, lalu nya ga Maray Lesa/Laysa.</FORM>
-        <PHON kindOf="original">ijat lalu nja ɣa maraj lesalajsa</PHON>
-        <FORM kindOf="standard">iyat, lalu nya ga Maray Lesa/Laysa.</FORM>
-        <PHON kindOf="standard">ijat lalu nja ɣa maraj le[s|ɕ]alaj[s|ɕ]a</PHON>
+        <FORM kindOf="original">iyat, lalu nya ga Maray Lesa.</FORM>
+        <PHON kindOf="original">ijat lalu nja ɣa maraj lesa</PHON>
+        <FORM kindOf="standard">iyat, lalu nya ga Maray Lesa.</FORM>
+        <PHON kindOf="standard">ijat lalu nja ɣa maraj le[s|ɕ]a</PHON>
         <TRANSL xml:lang="zho">不是，他叫做Maray Lesa。</TRANSL>
         <W id="66-67">
             <FORM kindOf="original">iyat</FORM>
@@ -570,14 +597,58 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_66-70.wav" url="https://web.klokah.tw/ninew/sound/16/01/04-C-4-4.mp3" start="0" end="0.88"/>
         </W>
         <W id="66-71">
-            <FORM kindOf="original">Maray Lesa/Laysa</FORM>
-            <PHON kindOf="original">maraj lesalajsa</PHON>
-            <FORM kindOf="standard">Maray Lesa/Laysa</FORM>
-            <PHON kindOf="standard">maraj le[s|ɕ]alaj[s|ɕ]a</PHON>
+            <FORM kindOf="original">Maray Lesa</FORM>
+            <PHON kindOf="original">maraj lesa</PHON>
+            <FORM kindOf="standard">Maray Lesa</FORM>
+            <PHON kindOf="standard">maraj le[s|ɕ]a</PHON>
             <TRANSL xml:lang="zho">（人名）</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_66-71.wav" url="https://web.klokah.tw/ninew/sound/16/01/04-C-4-5.mp3" start="0" end="3.34"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_66.wav" url="https://web.klokah.tw/ninew/sound/16/01/04-B-4.mp3" start="0" end="8.74"/>
+    </S>
+    <S id="66-alt">
+        <FORM kindOf="original">iyat, lalu nya ga Maray Laysa.</FORM>
+        <PHON kindOf="original">ijat lalu nja ɣa maraj lajsa</PHON>
+        <FORM kindOf="standard">iyat, lalu nya ga Maray Laysa.</FORM>
+        <PHON kindOf="standard">ijat lalu nja ɣa maraj laj[s|ɕ]a</PHON>
+        <TRANSL xml:lang="zho">不是，他叫做Maray Lesa。</TRANSL>
+        <W id="66-67-alt">
+            <FORM kindOf="original">iyat</FORM>
+            <PHON kindOf="original">ijat</PHON>
+            <FORM kindOf="standard">iyat</FORM>
+            <PHON kindOf="standard">ijat</PHON>
+            <TRANSL xml:lang="zho">不是</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_66-67.wav" url="https://web.klokah.tw/ninew/sound/16/01/04-C-4-1.mp3" start="0" end="1.29"/>
+        </W>
+        <W id="66-68-alt">
+            <FORM kindOf="original">lalu</FORM>
+            <PHON kindOf="original">lalu</PHON>
+            <FORM kindOf="standard">lalu</FORM>
+            <PHON kindOf="standard">lalu</PHON>
+            <TRANSL xml:lang="zho">名字</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_66-68.wav" url="https://web.klokah.tw/ninew/sound/16/01/04-C-4-2.mp3" start="0" end="1.2"/>
+        </W>
+        <W id="66-69-alt">
+            <FORM kindOf="original">nya</FORM>
+            <PHON kindOf="original">nja</PHON>
+            <FORM kindOf="standard">nya</FORM>
+            <PHON kindOf="standard">nja</PHON>
+            <TRANSL xml:lang="zho">他</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_66-69.wav" url="https://web.klokah.tw/ninew/sound/16/01/04-C-4-3.mp3" start="0" end="0.97"/>
+        </W>
+        <W id="66-70-alt">
+            <FORM kindOf="original">ga</FORM>
+            <PHON kindOf="original">ɣa</PHON>
+            <FORM kindOf="standard">ga</FORM>
+            <PHON kindOf="standard">ɣa</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_66-70.wav" url="https://web.klokah.tw/ninew/sound/16/01/04-C-4-4.mp3" start="0" end="0.88"/>
+        </W>
+        <W id="66-71-alt">
+            <FORM kindOf="original">Maray Laysa</FORM>
+            <PHON kindOf="original">maraj lajsa</PHON>
+            <FORM kindOf="standard">Maray Laysa</FORM>
+            <PHON kindOf="standard">maraj laj[s|ɕ]a</PHON>
+            <TRANSL xml:lang="zho">（人名）</TRANSL>
+        </W>
     </S>
     <S id="72">
         <FORM kindOf="original">isu ga mlikuy.</FORM>
@@ -1558,10 +1629,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_187.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-B-3.mp3" start="0" end="5.54"/>
     </S>
     <S id="194">
-        <FORM kindOf="original">biru ni ima/nima qu mtalah hiya.</FORM>
-        <PHON kindOf="original">[β|v]iru ni imanima qu mtalaħ ħija</PHON>
-        <FORM kindOf="standard">biru ni ima/nima qu mtalah hiya.</FORM>
-        <PHON kindOf="standard">βiru ni imanima qu mtalaħ ħija</PHON>
+        <FORM kindOf="original">biru ni ima qu mtalah hiya.</FORM>
+        <PHON kindOf="original">[β|v]iru ni ima qu mtalaħ ħija</PHON>
+        <FORM kindOf="standard">biru ni ima qu mtalah hiya.</FORM>
+        <PHON kindOf="standard">βiru ni ima qu mtalaħ ħija</PHON>
         <TRANSL xml:lang="zho">紅色的書是誰的？</TRANSL>
         <W id="194-195">
             <FORM kindOf="original">biru</FORM>
@@ -1580,12 +1651,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194-196.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-C-4-2.mp3" start="0" end="2.41"/>
         </W>
         <W id="194-197">
-            <FORM kindOf="original">ima/nima</FORM>
-            <PHON kindOf="original">imanima</PHON>
-            <FORM kindOf="standard">ima/nima</FORM>
-            <PHON kindOf="standard">imanima</PHON>
+            <FORM kindOf="original">ima</FORM>
+            <PHON kindOf="original">ima</PHON>
+            <FORM kindOf="standard">ima</FORM>
+            <PHON kindOf="standard">ima</PHON>
             <TRANSL xml:lang="zho">誰的</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194-197.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-C-4-3.mp3" start="0" end="2.9"/>
         </W>
         <W id="194-198">
             <FORM kindOf="original">qu</FORM>
@@ -1611,7 +1681,60 @@
             <TRANSL xml:lang="zho">它</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194-200.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-C-4-6.mp3" start="0" end="1.11"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-B-4.mp3" start="0" end="9.96"/>
+    </S>
+    <S id="194-alt">
+        <FORM kindOf="original">biru ni nima qu mtalah hiya.</FORM>
+        <PHON kindOf="original">[β|v]iru ni nima qu mtalaħ ħija</PHON>
+        <FORM kindOf="standard">biru ni nima qu mtalah hiya.</FORM>
+        <PHON kindOf="standard">βiru ni nima qu mtalaħ ħija</PHON>
+        <TRANSL xml:lang="zho">紅色的書是誰的？</TRANSL>
+        <W id="194-195-alt">
+            <FORM kindOf="original">biru</FORM>
+            <PHON kindOf="original">[β|v]iru</PHON>
+            <FORM kindOf="standard">biru</FORM>
+            <PHON kindOf="standard">βiru</PHON>
+            <TRANSL xml:lang="zho">書</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194-195.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-C-4-1.mp3" start="0" end="1.34"/>
+        </W>
+        <W id="194-196-alt">
+            <FORM kindOf="original">ni</FORM>
+            <PHON kindOf="original">ni</PHON>
+            <FORM kindOf="standard">ni</FORM>
+            <PHON kindOf="standard">ni</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194-196.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-C-4-2.mp3" start="0" end="2.41"/>
+        </W>
+        <W id="194-197-alt">
+            <FORM kindOf="original">nima</FORM>
+            <PHON kindOf="original">nima</PHON>
+            <FORM kindOf="standard">nima</FORM>
+            <PHON kindOf="standard">nima</PHON>
+            <TRANSL xml:lang="zho">誰的</TRANSL>
+        </W>
+        <W id="194-198-alt">
+            <FORM kindOf="original">qu</FORM>
+            <PHON kindOf="original">qu</PHON>
+            <FORM kindOf="standard">qu</FORM>
+            <PHON kindOf="standard">qu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194-198.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-C-4-4.mp3" start="0" end="0.75"/>
+        </W>
+        <W id="194-199-alt">
+            <FORM kindOf="original">mtalah</FORM>
+            <PHON kindOf="original">mtalaħ</PHON>
+            <FORM kindOf="standard">mtalah</FORM>
+            <PHON kindOf="standard">mtalaħ</PHON>
+            <TRANSL xml:lang="zho">紅色的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194-199.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-C-4-5.mp3" start="0" end="1.61"/>
+        </W>
+        <W id="194-200-alt">
+            <FORM kindOf="original">hiya</FORM>
+            <PHON kindOf="original">ħija</PHON>
+            <FORM kindOf="standard">hiya</FORM>
+            <PHON kindOf="standard">ħija</PHON>
+            <TRANSL xml:lang="zho">它</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_194-200.wav" url="https://web.klokah.tw/ninew/sound/16/01/10-C-4-6.mp3" start="0" end="1.11"/>
+        </W>
     </S>
     <S id="201">
         <FORM kindOf="original">biru mtalah ga biru ni Sinsiy pcbaq biru sa.</FORM>
@@ -2272,18 +2395,17 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_274.wav" url="https://web.klokah.tw/ninew/sound/16/02/03-B-1.mp3" start="0" end="5.45"/>
     </S>
     <S id="283">
-        <FORM kindOf="original">mopuw/mawpuw kawas maku la.</FORM>
-        <PHON kindOf="original">mopuwmawpuw kawas maku la</PHON>
-        <FORM kindOf="standard">mopuw/mawpuw kawas maku la.</FORM>
-        <PHON kindOf="standard">mopuwmawpuw kawa[s|ɕ] maku la</PHON>
+        <FORM kindOf="original">mopuw kawas maku la.</FORM>
+        <PHON kindOf="original">mopuw kawas maku la</PHON>
+        <FORM kindOf="standard">mopuw kawas maku la.</FORM>
+        <PHON kindOf="standard">mopuw kawa[s|ɕ] maku la</PHON>
         <TRANSL xml:lang="zho">我已經十歲了。</TRANSL>
         <W id="283-284">
-            <FORM kindOf="original">mopuw/mawpuw</FORM>
-            <PHON kindOf="original">mopuwmawpuw</PHON>
-            <FORM kindOf="standard">mopuw/mawpuw</FORM>
-            <PHON kindOf="standard">mopuwmawpuw</PHON>
+            <FORM kindOf="original">mopuw</FORM>
+            <PHON kindOf="original">mopuw</PHON>
+            <FORM kindOf="standard">mopuw</FORM>
+            <PHON kindOf="standard">mopuw</PHON>
             <TRANSL xml:lang="zho">十</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_283-284.wav" url="https://web.klokah.tw/ninew/sound/16/02/03-C-2-1.mp3" start="0" end="3.63"/>
         </W>
         <W id="283-285">
             <FORM kindOf="original">kawas</FORM>
@@ -2309,7 +2431,44 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_283-287.wav" url="https://web.klokah.tw/ninew/sound/16/02/03-C-2-4.mp3" start="0" end="1.63"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_283.wav" url="https://web.klokah.tw/ninew/sound/16/02/03-B-2.mp3" start="0" end="6.44"/>
+    </S>
+    <S id="283-alt">
+        <FORM kindOf="original">mawpuw kawas maku la.</FORM>
+        <PHON kindOf="original">mawpuw kawas maku la</PHON>
+        <FORM kindOf="standard">mawpuw kawas maku la.</FORM>
+        <PHON kindOf="standard">mawpuw kawa[s|ɕ] maku la</PHON>
+        <TRANSL xml:lang="zho">我已經十歲了。</TRANSL>
+        <W id="283-284-alt">
+            <FORM kindOf="original">mawpuw</FORM>
+            <PHON kindOf="original">mawpuw</PHON>
+            <FORM kindOf="standard">mawpuw</FORM>
+            <PHON kindOf="standard">mawpuw</PHON>
+            <TRANSL xml:lang="zho">十</TRANSL>
+        </W>
+        <W id="283-285-alt">
+            <FORM kindOf="original">kawas</FORM>
+            <PHON kindOf="original">kawas</PHON>
+            <FORM kindOf="standard">kawas</FORM>
+            <PHON kindOf="standard">kawa[s|ɕ]</PHON>
+            <TRANSL xml:lang="zho">年齡</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_283-285.wav" url="https://web.klokah.tw/ninew/sound/16/02/03-C-2-2.mp3" start="0" end="2.26"/>
+        </W>
+        <W id="283-286-alt">
+            <FORM kindOf="original">maku</FORM>
+            <PHON kindOf="original">maku</PHON>
+            <FORM kindOf="standard">maku</FORM>
+            <PHON kindOf="standard">maku</PHON>
+            <TRANSL xml:lang="zho">我</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_283-286.wav" url="https://web.klokah.tw/ninew/sound/16/02/03-C-2-3.mp3" start="0" end="2.16"/>
+        </W>
+        <W id="283-287-alt">
+            <FORM kindOf="original">la</FORM>
+            <PHON kindOf="original">la</PHON>
+            <FORM kindOf="standard">la</FORM>
+            <PHON kindOf="standard">la</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_283-287.wav" url="https://web.klokah.tw/ninew/sound/16/02/03-C-2-4.mp3" start="0" end="1.63"/>
+        </W>
     </S>
     <S id="288">
         <FORM kindOf="original">pira qu qsuyan ki sswe su.</FORM>
@@ -4314,18 +4473,17 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_528.wav" url="https://web.klokah.tw/ninew/sound/16/03/01-B-4.mp3" start="0" end="9.29"/>
     </S>
     <S id="538">
-        <FORM kindOf="original">kmal/kmayal Sinsiy mha,</FORM>
-        <PHON kindOf="original">kmalkmajal sinsij mħa</PHON>
-        <FORM kindOf="standard">kmal/kmayal Sinsiy mha,</FORM>
-        <PHON kindOf="standard">kmalkmajal [s|ɕ]in[s|ɕ]ij mħa</PHON>
+        <FORM kindOf="original">kmal Sinsiy mha,</FORM>
+        <PHON kindOf="original">kmal sinsij mħa</PHON>
+        <FORM kindOf="standard">kmal Sinsiy mha,</FORM>
+        <PHON kindOf="standard">kmal [s|ɕ]in[s|ɕ]ij mħa</PHON>
         <TRANSL xml:lang="zho">老師告訴我們，</TRANSL>
         <W id="538-539">
-            <FORM kindOf="original">kmal/kmayal</FORM>
-            <PHON kindOf="original">kmalkmajal</PHON>
-            <FORM kindOf="standard">kmal/kmayal</FORM>
-            <PHON kindOf="standard">kmalkmajal</PHON>
+            <FORM kindOf="original">kmal</FORM>
+            <PHON kindOf="original">kmal</PHON>
+            <FORM kindOf="standard">kmal</FORM>
+            <PHON kindOf="standard">kmal</PHON>
             <TRANSL xml:lang="zho">告訴</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_538-539.wav" url="https://web.klokah.tw/ninew/sound/16/03/02-C-1-1.mp3" start="0" end="3.29"/>
         </W>
         <W id="538-540">
             <FORM kindOf="original">Sinsiy</FORM>
@@ -4343,7 +4501,36 @@
             <TRANSL xml:lang="zho">說</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_538-541.wav" url="https://web.klokah.tw/ninew/sound/16/03/02-C-1-3.mp3" start="0" end="1.06"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_538.wav" url="https://web.klokah.tw/ninew/sound/16/03/02-B-1.mp3" start="0" end="7.93"/>
+    </S>
+    <S id="538-alt">
+        <FORM kindOf="original">kmayal Sinsiy mha,</FORM>
+        <PHON kindOf="original">kmajal sinsij mħa</PHON>
+        <FORM kindOf="standard">kmayal Sinsiy mha,</FORM>
+        <PHON kindOf="standard">kmajal [s|ɕ]in[s|ɕ]ij mħa</PHON>
+        <TRANSL xml:lang="zho">老師告訴我們，</TRANSL>
+        <W id="538-539-alt">
+            <FORM kindOf="original">kmayal</FORM>
+            <PHON kindOf="original">kmajal</PHON>
+            <FORM kindOf="standard">kmayal</FORM>
+            <PHON kindOf="standard">kmajal</PHON>
+            <TRANSL xml:lang="zho">告訴</TRANSL>
+        </W>
+        <W id="538-540-alt">
+            <FORM kindOf="original">Sinsiy</FORM>
+            <PHON kindOf="original">sinsij</PHON>
+            <FORM kindOf="standard">Sinsiy</FORM>
+            <PHON kindOf="standard">[s|ɕ]in[s|ɕ]ij</PHON>
+            <TRANSL xml:lang="zho">老師</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_538-540.wav" url="https://web.klokah.tw/ninew/sound/16/03/02-C-1-2.mp3" start="0" end="1.92"/>
+        </W>
+        <W id="538-541-alt">
+            <FORM kindOf="original">mha</FORM>
+            <PHON kindOf="original">mħa</PHON>
+            <FORM kindOf="standard">mha</FORM>
+            <PHON kindOf="standard">mħa</PHON>
+            <TRANSL xml:lang="zho">說</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_538-541.wav" url="https://web.klokah.tw/ninew/sound/16/03/02-C-1-3.mp3" start="0" end="1.06"/>
+        </W>
     </S>
     <S id="542">
         <FORM kindOf="original">pung ke' na bnkis.</FORM>
@@ -9730,10 +9917,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1209.wav" url="https://web.klokah.tw/ninew/sound/16/05/03-B-6.mp3" start="0" end="4.37"/>
     </S>
     <S id="1215">
-        <FORM kindOf="original">cyux qutux kakaypara/Zitensya maku,</FORM>
-        <PHON kindOf="original">ʦjux qutux kakajparazitensja maku</PHON>
-        <FORM kindOf="standard">cyux qutux kakaypara/Zitensya maku,</FORM>
-        <PHON kindOf="standard">[ʦ|ʨ]jux qutux kakajparaziten[s|ɕ]ja maku</PHON>
+        <FORM kindOf="original">cyux qutux kakaypara maku,</FORM>
+        <PHON kindOf="original">ʦjux qutux kakajpara maku</PHON>
+        <FORM kindOf="standard">cyux qutux kakaypara maku,</FORM>
+        <PHON kindOf="standard">[ʦ|ʨ]jux qutux kakajpara maku</PHON>
         <TRANSL xml:lang="zho">我有一台腳踏車，</TRANSL>
         <W id="1215-1216">
             <FORM kindOf="original">cyux</FORM>
@@ -9752,12 +9939,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1215-1217.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-1-2.mp3" start="0" end="2.1"/>
         </W>
         <W id="1215-1218">
-            <FORM kindOf="original">kakaypara/Zitensya</FORM>
-            <PHON kindOf="original">kakajparazitensja</PHON>
-            <FORM kindOf="standard">kakaypara/Zitensya</FORM>
-            <PHON kindOf="standard">kakajparaziten[s|ɕ]ja</PHON>
+            <FORM kindOf="original">kakaypara</FORM>
+            <PHON kindOf="original">kakajpara</PHON>
+            <FORM kindOf="standard">kakaypara</FORM>
+            <PHON kindOf="standard">kakajpara</PHON>
             <TRANSL xml:lang="zho">腳踏車</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1215-1218.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-1-3.mp3" start="0" end="4.13"/>
         </W>
         <W id="1215-1219">
             <FORM kindOf="original">maku</FORM>
@@ -9767,7 +9953,44 @@
             <TRANSL xml:lang="zho">我</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1215-1219.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-1-4.mp3" start="0" end="2.09"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1215.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-B-1.mp3" start="0" end="7.42"/>
+    </S>
+    <S id="1215-alt">
+        <FORM kindOf="original">cyux qutux Zitensya maku,</FORM>
+        <PHON kindOf="original">ʦjux qutux zitensja maku</PHON>
+        <FORM kindOf="standard">cyux qutux Zitensya maku,</FORM>
+        <PHON kindOf="standard">[ʦ|ʨ]jux qutux ziten[s|ɕ]ja maku</PHON>
+        <TRANSL xml:lang="zho">我有一台腳踏車，</TRANSL>
+        <W id="1215-1216-alt">
+            <FORM kindOf="original">cyux</FORM>
+            <PHON kindOf="original">ʦjux</PHON>
+            <FORM kindOf="standard">cyux</FORM>
+            <PHON kindOf="standard">[ʦ|ʨ]jux</PHON>
+            <TRANSL xml:lang="zho">有；在</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1215-1216.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-1-1.mp3" start="0" end="1.84"/>
+        </W>
+        <W id="1215-1217-alt">
+            <FORM kindOf="original">qutux</FORM>
+            <PHON kindOf="original">qutux</PHON>
+            <FORM kindOf="standard">qutux</FORM>
+            <PHON kindOf="standard">qutux</PHON>
+            <TRANSL xml:lang="zho">一</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1215-1217.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-1-2.mp3" start="0" end="2.1"/>
+        </W>
+        <W id="1215-1218-alt">
+            <FORM kindOf="original">Zitensya</FORM>
+            <PHON kindOf="original">zitensja</PHON>
+            <FORM kindOf="standard">Zitensya</FORM>
+            <PHON kindOf="standard">ziten[s|ɕ]ja</PHON>
+            <TRANSL xml:lang="zho">腳踏車</TRANSL>
+        </W>
+        <W id="1215-1219-alt">
+            <FORM kindOf="original">maku</FORM>
+            <PHON kindOf="original">maku</PHON>
+            <FORM kindOf="standard">maku</FORM>
+            <PHON kindOf="standard">maku</PHON>
+            <TRANSL xml:lang="zho">我</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1215-1219.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-1-4.mp3" start="0" end="2.09"/>
+        </W>
     </S>
     <S id="1220">
         <FORM kindOf="original">glgan maku musa mqwas biru krryax,</FORM>
@@ -9890,10 +10113,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1227.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-B-3.mp3" start="0" end="5.38"/>
     </S>
     <S id="1235">
-        <FORM kindOf="original">yaqih qu kakaypara/Zitensya maku la,</FORM>
-        <PHON kindOf="original">jaqiħ qu kakajparazitensja maku la</PHON>
-        <FORM kindOf="standard">yaqih qu kakaypara/Zitensya maku la,</FORM>
-        <PHON kindOf="standard">jaqiħ qu kakajparaziten[s|ɕ]ja maku la</PHON>
+        <FORM kindOf="original">yaqih qu kakaypara maku la,</FORM>
+        <PHON kindOf="original">jaqiħ qu kakajpara maku la</PHON>
+        <FORM kindOf="standard">yaqih qu kakaypara maku la,</FORM>
+        <PHON kindOf="standard">jaqiħ qu kakajpara maku la</PHON>
         <TRANSL xml:lang="zho">我的腳踏車壞掉了，</TRANSL>
         <W id="1235-1236">
             <FORM kindOf="original">yaqih</FORM>
@@ -9912,12 +10135,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1235-1237.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-4-2.mp3" start="0" end="1.5"/>
         </W>
         <W id="1235-1238">
-            <FORM kindOf="original">kakaypara/Zitensya</FORM>
-            <PHON kindOf="original">kakajparazitensja</PHON>
-            <FORM kindOf="standard">kakaypara/Zitensya</FORM>
-            <PHON kindOf="standard">kakajparaziten[s|ɕ]ja</PHON>
+            <FORM kindOf="original">kakaypara</FORM>
+            <PHON kindOf="original">kakajpara</PHON>
+            <FORM kindOf="standard">kakaypara</FORM>
+            <PHON kindOf="standard">kakajpara</PHON>
             <TRANSL xml:lang="zho">腳踏車</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1235-1238.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-4-3.mp3" start="0" end="4.13"/>
         </W>
         <W id="1235-1239">
             <FORM kindOf="original">maku</FORM>
@@ -9935,7 +10157,52 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1235-1240.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-4-5.mp3" start="0" end="1.4"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1235.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-B-4.mp3" start="0" end="7.85"/>
+    </S>
+    <S id="1235-alt">
+        <FORM kindOf="original">yaqih qu Zitensya maku la,</FORM>
+        <PHON kindOf="original">jaqiħ qu zitensja maku la</PHON>
+        <FORM kindOf="standard">yaqih qu Zitensya maku la,</FORM>
+        <PHON kindOf="standard">jaqiħ qu ziten[s|ɕ]ja maku la</PHON>
+        <TRANSL xml:lang="zho">我的腳踏車壞掉了，</TRANSL>
+        <W id="1235-1236-alt">
+            <FORM kindOf="original">yaqih</FORM>
+            <PHON kindOf="original">jaqiħ</PHON>
+            <FORM kindOf="standard">yaqih</FORM>
+            <PHON kindOf="standard">jaqiħ</PHON>
+            <TRANSL xml:lang="zho">壞掉</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1235-1236.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-4-1.mp3" start="0" end="2.49"/>
+        </W>
+        <W id="1235-1237-alt">
+            <FORM kindOf="original">qu</FORM>
+            <PHON kindOf="original">qu</PHON>
+            <FORM kindOf="standard">qu</FORM>
+            <PHON kindOf="standard">qu</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1235-1237.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-4-2.mp3" start="0" end="1.5"/>
+        </W>
+        <W id="1235-1238-alt">
+            <FORM kindOf="original">Zitensya</FORM>
+            <PHON kindOf="original">zitensja</PHON>
+            <FORM kindOf="standard">Zitensya</FORM>
+            <PHON kindOf="standard">ziten[s|ɕ]ja</PHON>
+            <TRANSL xml:lang="zho">腳踏車</TRANSL>
+        </W>
+        <W id="1235-1239-alt">
+            <FORM kindOf="original">maku</FORM>
+            <PHON kindOf="original">maku</PHON>
+            <FORM kindOf="standard">maku</FORM>
+            <PHON kindOf="standard">maku</PHON>
+            <TRANSL xml:lang="zho">我</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1235-1239.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-4-4.mp3" start="0" end="2.33"/>
+        </W>
+        <W id="1235-1240-alt">
+            <FORM kindOf="original">la</FORM>
+            <PHON kindOf="original">la</PHON>
+            <FORM kindOf="standard">la</FORM>
+            <PHON kindOf="standard">la</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1235-1240.wav" url="https://web.klokah.tw/ninew/sound/16/05/04-C-4-5.mp3" start="0" end="1.4"/>
+        </W>
     </S>
     <S id="1241">
         <FORM kindOf="original">krayas kya qu mhuway inlungan na mama,</FORM>
@@ -10082,10 +10349,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1254.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-B-1.mp3" start="0" end="3.24"/>
     </S>
     <S id="1259">
-        <FORM kindOf="original">mluw kululaka/Skoki.</FORM>
-        <PHON kindOf="original">mluw kululakaskoki</PHON>
-        <FORM kindOf="standard">mluw kululaka/Skoki.</FORM>
-        <PHON kindOf="standard">mluw kululaka[s|ɕ]koki</PHON>
+        <FORM kindOf="original">mluw kululaka.</FORM>
+        <PHON kindOf="original">mluw kululaka</PHON>
+        <FORM kindOf="standard">mluw kululaka.</FORM>
+        <PHON kindOf="standard">mluw kululaka</PHON>
         <TRANSL xml:lang="zho">搭飛機。</TRANSL>
         <W id="1259-1260">
             <FORM kindOf="original">mluw</FORM>
@@ -10096,14 +10363,34 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1259-1260.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-2-1.mp3" start="0" end="1.34"/>
         </W>
         <W id="1259-1261">
-            <FORM kindOf="original">kululaka/Skoki</FORM>
-            <PHON kindOf="original">kululakaskoki</PHON>
-            <FORM kindOf="standard">kululaka/Skoki</FORM>
-            <PHON kindOf="standard">kululaka[s|ɕ]koki</PHON>
+            <FORM kindOf="original">kululaka</FORM>
+            <PHON kindOf="original">kululaka</PHON>
+            <FORM kindOf="standard">kululaka</FORM>
+            <PHON kindOf="standard">kululaka</PHON>
             <TRANSL xml:lang="zho">飛機</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1259-1261.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-2-2.mp3" start="0" end="2.98"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1259.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-B-2.mp3" start="0" end="6.37"/>
+    </S>
+    <S id="1259-alt">
+        <FORM kindOf="original">mluw Skoki.</FORM>
+        <PHON kindOf="original">mluw skoki</PHON>
+        <FORM kindOf="standard">mluw Skoki.</FORM>
+        <PHON kindOf="standard">mluw [s|ɕ]koki</PHON>
+        <TRANSL xml:lang="zho">搭飛機。</TRANSL>
+        <W id="1259-1260-alt">
+            <FORM kindOf="original">mluw</FORM>
+            <PHON kindOf="original">mluw</PHON>
+            <FORM kindOf="standard">mluw</FORM>
+            <PHON kindOf="standard">mluw</PHON>
+            <TRANSL xml:lang="zho">騎；搭</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1259-1260.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-2-1.mp3" start="0" end="1.34"/>
+        </W>
+        <W id="1259-1261-alt">
+            <FORM kindOf="original">Skoki</FORM>
+            <PHON kindOf="original">skoki</PHON>
+            <FORM kindOf="standard">Skoki</FORM>
+            <PHON kindOf="standard">[s|ɕ]koki</PHON>
+            <TRANSL xml:lang="zho">飛機</TRANSL>
+        </W>
     </S>
     <S id="1262">
         <FORM kindOf="original">musa pira tmucing tehuk kya.</FORM>
@@ -10194,10 +10481,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1268.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-B-4.mp3" start="0" end="3.33"/>
     </S>
     <S id="1273">
-        <FORM kindOf="original">mluw kululaka/Skoki ru qasu ga ima helaw.</FORM>
-        <PHON kindOf="original">mluw kululakaskoki ru qasu ɣa ima ħelaw</PHON>
-        <FORM kindOf="standard">mluw kululaka/Skoki ru qasu ga ima helaw.</FORM>
-        <PHON kindOf="standard">mluw kululaka[s|ɕ]koki ru qa[s|ɕ]u ɣa ima ħelaw</PHON>
+        <FORM kindOf="original">mluw kululaka ru qasu ga ima helaw.</FORM>
+        <PHON kindOf="original">mluw kululaka ru qasu ɣa ima ħelaw</PHON>
+        <FORM kindOf="standard">mluw kululaka ru qasu ga ima helaw.</FORM>
+        <PHON kindOf="standard">mluw kululaka ru qa[s|ɕ]u ɣa ima ħelaw</PHON>
         <TRANSL xml:lang="zho">搭飛機和搭船哪一個快？</TRANSL>
         <W id="1273-1274">
             <FORM kindOf="original">mluw</FORM>
@@ -10208,12 +10495,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1274.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-1.mp3" start="0" end="1.49"/>
         </W>
         <W id="1273-1275">
-            <FORM kindOf="original">kululaka/Skoki</FORM>
-            <PHON kindOf="original">kululakaskoki</PHON>
-            <FORM kindOf="standard">kululaka/Skoki</FORM>
-            <PHON kindOf="standard">kululaka[s|ɕ]koki</PHON>
+            <FORM kindOf="original">kululaka</FORM>
+            <PHON kindOf="original">kululaka</PHON>
+            <FORM kindOf="standard">kululaka</FORM>
+            <PHON kindOf="standard">kululaka</PHON>
             <TRANSL xml:lang="zho">飛機</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1275.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-2.mp3" start="0" end="4.18"/>
         </W>
         <W id="1273-1276">
             <FORM kindOf="original">ru</FORM>
@@ -10255,13 +10541,74 @@
             <TRANSL xml:lang="zho">快的</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1280.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-7.mp3" start="0" end="1.4"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-B-5.mp3" start="0" end="12.46"/>
+    </S>
+    <S id="1273-alt">
+        <FORM kindOf="original">mluw Skoki ru qasu ga ima helaw.</FORM>
+        <PHON kindOf="original">mluw skoki ru qasu ɣa ima ħelaw</PHON>
+        <FORM kindOf="standard">mluw Skoki ru qasu ga ima helaw.</FORM>
+        <PHON kindOf="standard">mluw [s|ɕ]koki ru qa[s|ɕ]u ɣa ima ħelaw</PHON>
+        <TRANSL xml:lang="zho">搭飛機和搭船哪一個快？</TRANSL>
+        <W id="1273-1274-alt">
+            <FORM kindOf="original">mluw</FORM>
+            <PHON kindOf="original">mluw</PHON>
+            <FORM kindOf="standard">mluw</FORM>
+            <PHON kindOf="standard">mluw</PHON>
+            <TRANSL xml:lang="zho">騎；搭</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1274.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-1.mp3" start="0" end="1.49"/>
+        </W>
+        <W id="1273-1275-alt">
+            <FORM kindOf="original">Skoki</FORM>
+            <PHON kindOf="original">skoki</PHON>
+            <FORM kindOf="standard">Skoki</FORM>
+            <PHON kindOf="standard">[s|ɕ]koki</PHON>
+            <TRANSL xml:lang="zho">飛機</TRANSL>
+        </W>
+        <W id="1273-1276-alt">
+            <FORM kindOf="original">ru</FORM>
+            <PHON kindOf="original">ru</PHON>
+            <FORM kindOf="standard">ru</FORM>
+            <PHON kindOf="standard">ru</PHON>
+            <TRANSL xml:lang="zho">和</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1276.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-3.mp3" start="0" end="1.04"/>
+        </W>
+        <W id="1273-1277-alt">
+            <FORM kindOf="original">qasu</FORM>
+            <PHON kindOf="original">qasu</PHON>
+            <FORM kindOf="standard">qasu</FORM>
+            <PHON kindOf="standard">qa[s|ɕ]u</PHON>
+            <TRANSL xml:lang="zho">船</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1277.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-4.mp3" start="0" end="0.88"/>
+        </W>
+        <W id="1273-1278-alt">
+            <FORM kindOf="original">ga</FORM>
+            <PHON kindOf="original">ɣa</PHON>
+            <FORM kindOf="standard">ga</FORM>
+            <PHON kindOf="standard">ɣa</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1278.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-5.mp3" start="0" end="0.78"/>
+        </W>
+        <W id="1273-1279-alt">
+            <FORM kindOf="original">ima</FORM>
+            <PHON kindOf="original">ima</PHON>
+            <FORM kindOf="standard">ima</FORM>
+            <PHON kindOf="standard">ima</PHON>
+            <TRANSL xml:lang="zho">哪個</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1279.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-6.mp3" start="0" end="1.09"/>
+        </W>
+        <W id="1273-1280-alt">
+            <FORM kindOf="original">helaw</FORM>
+            <PHON kindOf="original">ħelaw</PHON>
+            <FORM kindOf="standard">helaw</FORM>
+            <PHON kindOf="standard">ħelaw</PHON>
+            <TRANSL xml:lang="zho">快的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1273-1280.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-5-7.mp3" start="0" end="1.4"/>
+        </W>
     </S>
     <S id="1281">
-        <FORM kindOf="original">helaw kululaka/Skoki hya.</FORM>
-        <PHON kindOf="original">ħelaw kululakaskoki ħja</PHON>
-        <FORM kindOf="standard">helaw kululaka/Skoki hya.</FORM>
-        <PHON kindOf="standard">ħelaw kululaka[s|ɕ]koki ħja</PHON>
+        <FORM kindOf="original">helaw kululaka hya.</FORM>
+        <PHON kindOf="original">ħelaw kululaka ħja</PHON>
+        <FORM kindOf="standard">helaw kululaka hya.</FORM>
+        <PHON kindOf="standard">ħelaw kululaka ħja</PHON>
         <TRANSL xml:lang="zho">搭飛機比較快。</TRANSL>
         <W id="1281-1282">
             <FORM kindOf="original">helaw</FORM>
@@ -10272,12 +10619,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1281-1282.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-6-1.mp3" start="0" end="1.49"/>
         </W>
         <W id="1281-1283">
-            <FORM kindOf="original">kululaka/Skoki</FORM>
-            <PHON kindOf="original">kululakaskoki</PHON>
-            <FORM kindOf="standard">kululaka/Skoki</FORM>
-            <PHON kindOf="standard">kululaka[s|ɕ]koki</PHON>
+            <FORM kindOf="original">kululaka</FORM>
+            <PHON kindOf="original">kululaka</PHON>
+            <FORM kindOf="standard">kululaka</FORM>
+            <PHON kindOf="standard">kululaka</PHON>
             <TRANSL xml:lang="zho">飛機</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1281-1283.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-6-2.mp3" start="0" end="3.51"/>
         </W>
         <W id="1281-1284">
             <FORM kindOf="original">hya</FORM>
@@ -10287,7 +10633,36 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1281-1284.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-6-3.mp3" start="0" end="0.86"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1281.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-B-6.mp3" start="0" end="5.93"/>
+    </S>
+    <S id="1281-alt">
+        <FORM kindOf="original">helaw Skoki hya.</FORM>
+        <PHON kindOf="original">ħelaw skoki ħja</PHON>
+        <FORM kindOf="standard">helaw Skoki hya.</FORM>
+        <PHON kindOf="standard">ħelaw [s|ɕ]koki ħja</PHON>
+        <TRANSL xml:lang="zho">搭飛機比較快。</TRANSL>
+        <W id="1281-1282-alt">
+            <FORM kindOf="original">helaw</FORM>
+            <PHON kindOf="original">ħelaw</PHON>
+            <FORM kindOf="standard">helaw</FORM>
+            <PHON kindOf="standard">ħelaw</PHON>
+            <TRANSL xml:lang="zho">快的</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1281-1282.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-6-1.mp3" start="0" end="1.49"/>
+        </W>
+        <W id="1281-1283-alt">
+            <FORM kindOf="original">Skoki</FORM>
+            <PHON kindOf="original">skoki</PHON>
+            <FORM kindOf="standard">Skoki</FORM>
+            <PHON kindOf="standard">[s|ɕ]koki</PHON>
+            <TRANSL xml:lang="zho">飛機</TRANSL>
+        </W>
+        <W id="1281-1284-alt">
+            <FORM kindOf="original">hya</FORM>
+            <PHON kindOf="original">ħja</PHON>
+            <FORM kindOf="standard">hya</FORM>
+            <PHON kindOf="standard">ħja</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Sekolik_Atayal_1281-1284.wav" url="https://web.klokah.tw/ninew/sound/16/05/05-C-6-3.mp3" start="0" end="0.86"/>
+        </W>
     </S>
     <S id="1285">
         <FORM kindOf="original">cingay glgan nya ska tuqiy,</FORM>

@@ -345,10 +345,12 @@
         <AUDIO file="7109.wav" start="0" end="6.55"/>
     </S>
     <S id="18_7108">
-        <FORM kindOf="original">veljevelj azua, ui? ini, pudai/budai azua.</FORM>
-        <PHON kindOf="original">vəʎəvəʎ azua ui ini pudaibudai azua</PHON>
-        <FORM kindOf="standard">veljevelj azua, ui? ini, pudai/budai azua.</FORM>
-        <PHON kindOf="standard">vəʎəvəʎ azua ui ini pudaibudai azua</PHON>
+        <FORM kindOf="original">veljevelj azua, ui? ini, pudai azua.</FORM>
+        <PHON kindOf="original">vəʎəvəʎ azua ui ini pudai azua</PHON>
+        <FORM kindOf="original" ver="alt">veljevelj azua, ui? ini, budai azua.</FORM>
+        <FORM kindOf="standard">veljevelj azua, ui? ini, pudai azua.</FORM>
+        <PHON kindOf="standard">vəʎəvəʎ azua ui ini pudai azua</PHON>
+        <FORM kindOf="standard" ver="alt">veljevelj azua, ui? ini, budai azua.</FORM>
         <TRANSL xml:lang="zho">那是香蕉嗎？不，那是玉米。</TRANSL>
         <AUDIO file="7108.wav" start="0" end="5.05"/>
     </S>
@@ -713,10 +715,10 @@
         <AUDIO file="7063.wav" start="0" end="4.52"/>
     </S>
     <S id="19_7062">
-        <FORM kindOf="original">pai qaqivuu... !</FORM>
-        <PHON kindOf="original">pai qaqivuu </PHON>
-        <FORM kindOf="standard">pai qaqivuu... !</FORM>
-        <PHON kindOf="standard">pai qaqivuu </PHON>
+        <FORM kindOf="original">pai qaqivuu...!</FORM>
+        <PHON kindOf="original">pai qaqivuu</PHON>
+        <FORM kindOf="standard">pai qaqivuu...!</FORM>
+        <PHON kindOf="standard">pai qaqivuu</PHON>
         <TRANSL xml:lang="zho">請說(說說看)！</TRANSL>
         <AUDIO file="7062.wav" start="0" end="5.61"/>
     </S>
@@ -2673,10 +2675,10 @@
         <AUDIO file="691_1.wav" start="0" end="1.21"/>
     </S>
     <S id="34_691_2">
-        <FORM kindOf="original">qaqivuu... !</FORM>
-        <PHON kindOf="original">qaqivuu </PHON>
-        <FORM kindOf="standard">qaqivuu... !</FORM>
-        <PHON kindOf="standard">qaqivuu </PHON>
+        <FORM kindOf="original">qaqivuu...!</FORM>
+        <PHON kindOf="original">qaqivuu</PHON>
+        <FORM kindOf="standard">qaqivuu...!</FORM>
+        <PHON kindOf="standard">qaqivuu</PHON>
         <TRANSL xml:lang="zho">請說！[說說看！]</TRANSL>
         <AUDIO file="691_2.wav" start="0" end="1.34"/>
     </S>
@@ -4073,12 +4075,18 @@
         <AUDIO file="272_1.wav" start="0" end="3.66"/>
     </S>
     <S id="43_272_2">
-        <FORM kindOf="original">mapida a su qali/drava?</FORM>
-        <PHON kindOf="original">mapida a su qaɭiɖava</PHON>
-        <FORM kindOf="standard">mapida a su qali/drava?</FORM>
-        <PHON kindOf="standard">mapida a su qaɭiɖava</PHON>
+        <FORM kindOf="original">mapida a su qali?</FORM>
+        <PHON kindOf="original">mapida a su qaɭi</PHON>
+        <FORM kindOf="standard">mapida a su qali?</FORM>
+        <PHON kindOf="standard">mapida a su qaɭi</PHON>
         <TRANSL xml:lang="zho">你有幾個朋友？</TRANSL>
-        <AUDIO file="272_2.wav" start="0" end="3.27"/>
+    </S>
+    <S id="43_272_2-alt">
+        <FORM kindOf="original">mapida a su drava?</FORM>
+        <PHON kindOf="original">mapida a su ɖava</PHON>
+        <FORM kindOf="standard">mapida a su drava?</FORM>
+        <PHON kindOf="standard">mapida a su ɖava</PHON>
+        <TRANSL xml:lang="zho">你有幾個朋友？</TRANSL>
     </S>
     <S id="43_272_3">
         <FORM kindOf="original">tjenglai sun a zemuga?</FORM>
@@ -4097,12 +4105,18 @@
         <AUDIO file="272_4.wav" start="0" end="5.46"/>
     </S>
     <S id="44_903">
-        <FORM kindOf="original">tjuruvu a mareka ku qali/drava, izua uqaljaqaljai, izua vavayavayan uta. ljemita tu qadau amen a maciur a kitulu katua kivangavang. nanguaq aravac a nia sinsi, ru qivuivu amen a maciur tua pinaiwanan, a semenai uta. tjenlai amen aravac tua nia sinsi.</FORM>
-        <PHON kindOf="original">curuvu a marəka ku qaɭiɖava izua uqaʎaqaʎai izua vavajavajan uta ʎəmita tu qadau amən a maʦiur a kituɭu katua kivaŋavaŋ naŋuaq aravaʦ a nia sinsi ru qivuivu amən a maʦiur tua pinaiwanan a səmənai uta cənɭai amən aravaʦ tua nia sinsi</PHON>
-        <FORM kindOf="standard">tjuruvu a mareka ku qali/drava, izua uqaljaqaljai, izua vavayavayan uta. ljemita tu qadau amen a maciur a kitulu katua kivangavang. nanguaq aravac a nia sinsi, ru qivuivu amen a maciur tua pinaiwanan, a semenai uta. tjenlai amen aravac tua nia sinsi.</FORM>
-        <PHON kindOf="standard">curuvu a marəka ku qaɭiɖava izua uqaʎaqaʎai izua vavajavajan uta ʎəmita tu qadau amən a maʦiur a kituɭu katua kivaŋavaŋ naŋuaq aravaʦ a nia sinsi ru qivuivu amən a maʦiur tua pinaiwanan a səmənai uta cənɭai amən aravaʦ tua nia sinsi</PHON>
+        <FORM kindOf="original">tjuruvu a mareka ku qali, izua uqaljaqaljai, izua vavayavayan uta. ljemita tu qadau amen a maciur a kitulu katua kivangavang. nanguaq aravac a nia sinsi, ru qivuivu amen a maciur tua pinaiwanan, a semenai uta. tjenlai amen aravac tua nia sinsi.</FORM>
+        <PHON kindOf="original">curuvu a marəka ku qaɭi izua uqaʎaqaʎai izua vavajavajan uta ʎəmita tu qadau amən a maʦiur a kituɭu katua kivaŋavaŋ naŋuaq aravaʦ a nia sinsi ru qivuivu amən a maʦiur tua pinaiwanan a səmənai uta cənɭai amən aravaʦ tua nia sinsi</PHON>
+        <FORM kindOf="standard">tjuruvu a mareka ku qali, izua uqaljaqaljai, izua vavayavayan uta. ljemita tu qadau amen a maciur a kitulu katua kivangavang. nanguaq aravac a nia sinsi, ru qivuivu amen a maciur tua pinaiwanan, a semenai uta. tjenlai amen aravac tua nia sinsi.</FORM>
+        <PHON kindOf="standard">curuvu a marəka ku qaɭi izua uqaʎaqaʎai izua vavajavajan uta ʎəmita tu qadau amən a maʦiur a kituɭu katua kivaŋavaŋ naŋuaq aravaʦ a nia sinsi ru qivuivu amən a maʦiur tua pinaiwanan a səmənai uta cənɭai amən aravaʦ tua nia sinsi</PHON>
         <TRANSL xml:lang="zho">我有很多朋友，有男生，也有女生。 我們天天一起讀書，也一起玩耍。 我們的老師很好，她常常和我們一起說族語，也一起唱歌。 我們都非常喜歡她(我們的老師)。</TRANSL>
-        <AUDIO file="903.wav" start="0" end="27.61"/>
+    </S>
+    <S id="44_903-alt">
+        <FORM kindOf="original">tjuruvu a mareka ku drava, izua uqaljaqaljai, izua vavayavayan uta. ljemita tu qadau amen a maciur a kitulu katua kivangavang. nanguaq aravac a nia sinsi, ru qivuivu amen a maciur tua pinaiwanan, a semenai uta. tjenlai amen aravac tua nia sinsi.</FORM>
+        <PHON kindOf="original">curuvu a marəka ku ɖava izua uqaʎaqaʎai izua vavajavajan uta ʎəmita tu qadau amən a maʦiur a kituɭu katua kivaŋavaŋ naŋuaq aravaʦ a nia sinsi ru qivuivu amən a maʦiur tua pinaiwanan a səmənai uta cənɭai amən aravaʦ tua nia sinsi</PHON>
+        <FORM kindOf="standard">tjuruvu a mareka ku drava, izua uqaljaqaljai, izua vavayavayan uta. ljemita tu qadau amen a maciur a kitulu katua kivangavang. nanguaq aravac a nia sinsi, ru qivuivu amen a maciur tua pinaiwanan, a semenai uta. tjenlai amen aravac tua nia sinsi.</FORM>
+        <PHON kindOf="standard">curuvu a marəka ku ɖava izua uqaʎaqaʎai izua vavajavajan uta ʎəmita tu qadau amən a maʦiur a kituɭu katua kivaŋavaŋ naŋuaq aravaʦ a nia sinsi ru qivuivu amən a maʦiur tua pinaiwanan a səmənai uta cənɭai amən aravaʦ tua nia sinsi</PHON>
+        <TRANSL xml:lang="zho">我有很多朋友，有男生，也有女生。 我們天天一起讀書，也一起玩耍。 我們的老師很好，她常常和我們一起說族語，也一起唱歌。 我們都非常喜歡她(我們的老師)。</TRANSL>
     </S>
     <S id="44_1198">
         <FORM kindOf="original">situ aken tucu. a nia gak-ku idut / itjungu tua nia umaq. ljemita tu qadav djemavadjavac a ken a sema gak-ku, a cemikel a sema umaq uta. tjaljiqaca angata nia gak-ku, tjuruvu a situ, a sinsi uta. nanguaq aravac a mareka nia sinsi. djemedje amen a kitulu katua semenai uta. ru qivuivu amen tua pinaiwanan. sa tjenglai aken aravac tua nia gak-ku.</FORM>

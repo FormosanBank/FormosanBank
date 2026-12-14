@@ -457,12 +457,18 @@
         <AUDIO file="11807.wav" start="0" end="12.47"/>
     </S>
     <S id="18_11808">
-        <FORM kindOf="original">siavavava su ki tinse kivaivay? ini, silrilrilrigua ku ki senate/hungu kivaivay.</FORM>
-        <PHON kindOf="original">siavavava su ki tinsə kivaivaj ini siɭiɭiɭigua ku ki sənatəhuŋu kivaivaj</PHON>
-        <FORM kindOf="standard">siavavava su ki tinse kivaivay? ini, silrilrilrigua ku ki senate/hungu kivaivay.</FORM>
-        <PHON kindOf="standard">siavavava su ki tinsə kivaivaj ini siɭiɭiɭigua ku ki sənatəhuŋu kivaivaj</PHON>
+        <FORM kindOf="original">siavavava su ki tinse kivaivay? ini, silrilrilrigua ku ki senate kivaivay.</FORM>
+        <PHON kindOf="original">siavavava su ki tinsə kivaivaj ini siɭiɭiɭigua ku ki sənatə kivaivaj</PHON>
+        <FORM kindOf="standard">siavavava su ki tinse kivaivay? ini, silrilrilrigua ku ki senate kivaivay.</FORM>
+        <PHON kindOf="standard">siavavava su ki tinsə kivaivaj ini siɭiɭiɭigua ku ki sənatə kivaivaj</PHON>
         <TRANSL xml:lang="zho">你天天看電視嗎？不，我天天讀書。</TRANSL>
-        <AUDIO file="11808.wav" start="0" end="11.64"/>
+    </S>
+    <S id="18_11808-alt">
+        <FORM kindOf="original">siavavava su ki tinse kivaivay? ini, silrilrilrigua ku ki hungu kivaivay.</FORM>
+        <PHON kindOf="original">siavavava su ki tinsə kivaivaj ini siɭiɭiɭigua ku ki huŋu kivaivaj</PHON>
+        <FORM kindOf="standard">siavavava su ki tinse kivaivay? ini, silrilrilrigua ku ki hungu kivaivay.</FORM>
+        <PHON kindOf="standard">siavavava su ki tinsə kivaivaj ini siɭiɭiɭigua ku ki huŋu kivaivaj</PHON>
+        <TRANSL xml:lang="zho">你天天看電視嗎？不，我天天讀書。</TRANSL>
     </S>
     <S id="18_11809">
         <FORM kindOf="original">ku agi waapece? unu, ka alisu waapece.</FORM>
@@ -753,12 +759,18 @@
         <AUDIO file="6187.wav" start="0" end="1.68"/>
     </S>
     <S id="21_6186">
-        <FORM kindOf="original">Kikay tila/ciici.</FORM>
-        <PHON kindOf="original">kikaj tilaʦiiʦi</PHON>
-        <FORM kindOf="standard">Kikay tila/ciici.</FORM>
-        <PHON kindOf="standard">kikaj tilaʦiiʦi</PHON>
+        <FORM kindOf="original">Kikay tila.</FORM>
+        <PHON kindOf="original">kikaj tila</PHON>
+        <FORM kindOf="standard">Kikay tila.</FORM>
+        <PHON kindOf="standard">kikaj tila</PHON>
         <TRANSL xml:lang="zho">這是鼠。</TRANSL>
-        <AUDIO file="6186.wav" start="0" end="3.14"/>
+    </S>
+    <S id="21_6186-alt">
+        <FORM kindOf="original">Kikay ciici.</FORM>
+        <PHON kindOf="original">kikaj ʦiiʦi</PHON>
+        <FORM kindOf="standard">Kikay ciici.</FORM>
+        <PHON kindOf="standard">kikaj ʦiiʦi</PHON>
+        <TRANSL xml:lang="zho">這是鼠。</TRANSL>
     </S>
     <S id="21_6185">
         <FORM kindOf="original">Kikay kuka.</FORM>
@@ -801,20 +813,32 @@
         <AUDIO file="6153.wav" start="0" end="2.78"/>
     </S>
     <S id="216_6152">
-        <FORM kindOf="original">ka lasu tarabulrubulru/sinsi.</FORM>
-        <PHON kindOf="original">ka lasu tarabuɭubuɭusinsi</PHON>
-        <FORM kindOf="standard">ka lasu tarabulrubulru/sinsi.</FORM>
-        <PHON kindOf="standard">ka lasu tarabuɭubuɭusinsi</PHON>
+        <FORM kindOf="original">ka lasu tarabulrubulru.</FORM>
+        <PHON kindOf="original">ka lasu tarabuɭubuɭu</PHON>
+        <FORM kindOf="standard">ka lasu tarabulrubulru.</FORM>
+        <PHON kindOf="standard">ka lasu tarabuɭubuɭu</PHON>
         <TRANSL xml:lang="zho">他是老師。</TRANSL>
-        <AUDIO file="6152.wav" start="0" end="5.64"/>
+    </S>
+    <S id="216_6152-alt">
+        <FORM kindOf="original">ka lasu sinsi.</FORM>
+        <PHON kindOf="original">ka lasu sinsi</PHON>
+        <FORM kindOf="standard">ka lasu sinsi.</FORM>
+        <PHON kindOf="standard">ka lasu sinsi</PHON>
+        <TRANSL xml:lang="zho">他是老師。</TRANSL>
     </S>
     <S id="216_6151">
-        <FORM kindOf="original">ka alisu tarabulrubulru/sinsi.</FORM>
-        <PHON kindOf="original">ka alisu tarabuɭubuɭusinsi</PHON>
-        <FORM kindOf="standard">ka alisu tarabulrubulru/sinsi.</FORM>
-        <PHON kindOf="standard">ka alisu tarabuɭubuɭusinsi</PHON>
+        <FORM kindOf="original">ka alisu tarabulrubulru.</FORM>
+        <PHON kindOf="original">ka alisu tarabuɭubuɭu</PHON>
+        <FORM kindOf="standard">ka alisu tarabulrubulru.</FORM>
+        <PHON kindOf="standard">ka alisu tarabuɭubuɭu</PHON>
         <TRANSL xml:lang="zho">她是老師。</TRANSL>
-        <AUDIO file="6151.wav" start="0" end="5.62"/>
+    </S>
+    <S id="216_6151-alt">
+        <FORM kindOf="original">ka alisu sinsi.</FORM>
+        <PHON kindOf="original">ka alisu sinsi</PHON>
+        <FORM kindOf="standard">ka alisu sinsi.</FORM>
+        <PHON kindOf="standard">ka alisu sinsi</PHON>
+        <TRANSL xml:lang="zho">她是老師。</TRANSL>
     </S>
     <S id="216_6150">
         <FORM kindOf="original">ka lasu situ.</FORM>
@@ -1872,12 +1896,18 @@
         <AUDIO file="4852.wav" start="0" end="5.46"/>
     </S>
     <S id="29_4852_1">
-        <FORM kindOf="original">Kavay lavavalake madalame silrigu ki senate/hungu.</FORM>
-        <PHON kindOf="original">kavaj lavavalakə madalamə siɭigu ki sənatəhuŋu</PHON>
-        <FORM kindOf="standard">Kavay lavavalake madalame silrigu ki senate/hungu.</FORM>
-        <PHON kindOf="standard">kavaj lavavalakə madalamə siɭigu ki sənatəhuŋu</PHON>
+        <FORM kindOf="original">Kavay lavavalake madalame silrigu ki senate.</FORM>
+        <PHON kindOf="original">kavaj lavavalakə madalamə siɭigu ki sənatə</PHON>
+        <FORM kindOf="standard">Kavay lavavalake madalame silrigu ki senate.</FORM>
+        <PHON kindOf="standard">kavaj lavavalakə madalamə siɭigu ki sənatə</PHON>
         <TRANSL xml:lang="zho">那些女孩子喜歡讀書。</TRANSL>
-        <AUDIO file="4852_1.wav" start="0" end="10.88"/>
+    </S>
+    <S id="29_4852_1-alt">
+        <FORM kindOf="original">Kavay lavavalake madalame silrigu ki hungu.</FORM>
+        <PHON kindOf="original">kavaj lavavalakə madalamə siɭigu ki huŋu</PHON>
+        <FORM kindOf="standard">Kavay lavavalake madalame silrigu ki hungu.</FORM>
+        <PHON kindOf="standard">kavaj lavavalakə madalamə siɭigu ki huŋu</PHON>
+        <TRANSL xml:lang="zho">那些女孩子喜歡讀書。</TRANSL>
     </S>
     <S id="29_4852_2">
         <FORM kindOf="original">kavay laabaibay madalame lrikape ki tumu lini.</FORM>
