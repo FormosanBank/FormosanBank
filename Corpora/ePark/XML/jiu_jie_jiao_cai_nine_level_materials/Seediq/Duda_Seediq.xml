@@ -1780,10 +1780,10 @@
         </W>
     </S>
     <S id="167">
-        <FORM kindOf="original">Kiya hmi! Chdil bay.</FORM>
-        <PHON kindOf="original">kija ħmi ʦħdil baj</PHON>
-        <FORM kindOf="standard">Kiya hmi! Chdil bay.</FORM>
-        <PHON kindOf="standard">kija ħmi ʦħdil baj</PHON>
+        <FORM kindOf="original">Kiya hmi! Chdil bay, ini kclokah.</FORM>
+        <PHON kindOf="original">kija ħmi ʦħdil baj ini kʦlokaħ</PHON>
+        <FORM kindOf="standard">Kiya hmi! Chdil bay, ini kclokah.</FORM>
+        <PHON kindOf="standard">kija ħmi ʦħdil baj ini kʦlokaħ</PHON>
         <TRANSL xml:lang="zho">是啊！很重。</TRANSL>
         <W id="167-168">
             <FORM kindOf="original">Kiya</FORM>
@@ -1816,12 +1816,26 @@
             <PHON kindOf="standard">baj</PHON>
             <TRANSL xml:lang="zho">非常；真正的</TRANSL>
         </W>
+        <W id="167-172">
+            <FORM kindOf="original">ini</FORM>
+            <PHON kindOf="original">ini</PHON>
+            <FORM kindOf="standard">ini</FORM>
+            <PHON kindOf="standard">ini</PHON>
+            <TRANSL xml:lang="zho">不；沒有</TRANSL>
+        </W>
+        <W id="167-173">
+            <FORM kindOf="original">kclokah</FORM>
+            <PHON kindOf="original">kʦlokaħ</PHON>
+            <FORM kindOf="standard">kclokah</FORM>
+            <PHON kindOf="standard">kʦlokaħ</PHON>
+            <TRANSL xml:lang="zho">輕</TRANSL>
+        </W>
     </S>
     <S id="167-alt">
-        <FORM kindOf="original">Kiya hmi! Chdil balay.</FORM>
-        <PHON kindOf="original">kija ħmi ʦħdil balaj</PHON>
-        <FORM kindOf="standard">Kiya hmi! Chdil balay.</FORM>
-        <PHON kindOf="standard">kija ħmi ʦħdil balaj</PHON>
+        <FORM kindOf="original">Kiya hmi! Chdil balay, ini kclokah.</FORM>
+        <PHON kindOf="original">kija ħmi ʦħdil balaj ini kʦlokaħ</PHON>
+        <FORM kindOf="standard">Kiya hmi! Chdil balay, ini kclokah.</FORM>
+        <PHON kindOf="standard">kija ħmi ʦħdil balaj ini kʦlokaħ</PHON>
         <TRANSL xml:lang="zho">是啊！很重。</TRANSL>
         <W id="167-168-alt">
             <FORM kindOf="original">Kiya</FORM>
@@ -1850,6 +1864,20 @@
             <FORM kindOf="standard">balay</FORM>
             <PHON kindOf="standard">balaj</PHON>
             <TRANSL xml:lang="zho">非常；真正的</TRANSL>
+        </W>
+        <W id="167-172-alt">
+            <FORM kindOf="original">ini</FORM>
+            <PHON kindOf="original">ini</PHON>
+            <FORM kindOf="standard">ini</FORM>
+            <PHON kindOf="standard">ini</PHON>
+            <TRANSL xml:lang="zho">不；沒有</TRANSL>
+        </W>
+        <W id="167-173-alt">
+            <FORM kindOf="original">kclokah</FORM>
+            <PHON kindOf="original">kʦlokaħ</PHON>
+            <FORM kindOf="standard">kclokah</FORM>
+            <PHON kindOf="standard">kʦlokaħ</PHON>
+            <TRANSL xml:lang="zho">輕</TRANSL>
         </W>
     </S>
     <S id="172">
@@ -2566,10 +2594,10 @@
         </W>
     </S>
     <S id="229">
-        <FORM kindOf="original">Niqan rima hiyi sediq ka tnsapah mu.</FORM>
-        <PHON kindOf="original">niqan ɾima ħiji s[e|ə]diq ka tnsapaħ mu</PHON>
-        <FORM kindOf="standard">Niqan rima hiyi sediq ka tnsapah mu.</FORM>
-        <PHON kindOf="standard">niqan ɾima ħiji s[e|ə]diq ka tnsapaħ mu</PHON>
+        <FORM kindOf="original">Niqan mtru hiyi sediq ka tnsapah mu.</FORM>
+        <PHON kindOf="original">niqan mtɾu ħiji s[e|ə]diq ka tnsapaħ mu</PHON>
+        <FORM kindOf="standard">Niqan mtru hiyi sediq ka tnsapah mu.</FORM>
+        <PHON kindOf="standard">niqan mtɾu ħiji s[e|ə]diq ka tnsapaħ mu</PHON>
         <TRANSL xml:lang="zho">我的家有五個人。</TRANSL>
         <W id="229-230">
             <FORM kindOf="original">Niqan</FORM>
@@ -2579,13 +2607,12 @@
             <TRANSL xml:lang="zho">有</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_229-230.wav" url="https://web.klokah.tw/ninew/sound/22/02/01-C-1-1.mp3" start="0" end="1.59"/>
         </W>
-        <W id="229-231">
-            <FORM kindOf="original">rima</FORM>
-            <PHON kindOf="original">ɾima</PHON>
-            <FORM kindOf="standard">rima</FORM>
-            <PHON kindOf="standard">ɾima</PHON>
-            <TRANSL xml:lang="zho">五</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_229-231.wav" url="https://web.klokah.tw/ninew/sound/22/02/01-C-1-2.mp3" start="0" end="1.69"/>
+        <W id="229-237">
+            <FORM kindOf="original">mtru</FORM>
+            <PHON kindOf="original">mtɾu</PHON>
+            <FORM kindOf="standard">mtru</FORM>
+            <PHON kindOf="standard">mtɾu</PHON>
+            <TRANSL xml:lang="zho">六</TRANSL>
         </W>
         <W id="229-232">
             <FORM kindOf="original">hiyi</FORM>
@@ -2630,10 +2657,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_229.wav" url="https://web.klokah.tw/ninew/sound/22/02/01-B-1.mp3" start="0" end="4.88"/>
     </S>
     <S id="237">
-        <FORM kindOf="original">Niqan bubu rudan, tama, bubu, swayi mu qridil mi yaku.</FORM>
-        <PHON kindOf="original">niqan bubu ɾudan tama bubu swaji mu qɾidil mi jaku</PHON>
-        <FORM kindOf="standard">Niqan bubu rudan, tama, bubu, swayi mu qridil mi yaku.</FORM>
-        <PHON kindOf="standard">niqan bubu ɾudan tama bubu swaji mu qɾidil mi jaku</PHON>
+        <FORM kindOf="original">Niqan tama rudan, bubu rudan, tama, bubu, swayi mu qridil mi yaku.</FORM>
+        <PHON kindOf="original">niqan tama ɾudan bubu ɾudan tama bubu swaji mu qɾidil mi jaku</PHON>
+        <FORM kindOf="standard">Niqan tama rudan, bubu rudan, tama, bubu, swayi mu qridil mi yaku.</FORM>
+        <PHON kindOf="standard">niqan tama ɾudan bubu ɾudan tama bubu swaji mu qɾidil mi jaku</PHON>
         <TRANSL xml:lang="zho">有祖母、爸爸、媽媽、妹妹和我。</TRANSL>
         <W id="237-238">
             <FORM kindOf="original">Niqan</FORM>
@@ -2642,6 +2669,13 @@
             <PHON kindOf="standard">niqan</PHON>
             <TRANSL xml:lang="zho">有</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_237-238.wav" url="https://web.klokah.tw/ninew/sound/22/02/01-C-2-1.mp3" start="0" end="1.59"/>
+        </W>
+        <W id="237-247">
+            <FORM kindOf="original">tama rudan</FORM>
+            <PHON kindOf="original">tama ɾudan</PHON>
+            <FORM kindOf="standard">tama rudan</FORM>
+            <PHON kindOf="standard">tama ɾudan</PHON>
+            <TRANSL xml:lang="zho">祖父</TRANSL>
         </W>
         <W id="237-239">
             <FORM kindOf="original">bubu rudan</FORM>
@@ -2887,11 +2921,18 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_255.wav" url="https://web.klokah.tw/ninew/sound/22/02/02-B-1.mp3" start="0" end="4.85"/>
     </S>
     <S id="262">
-        <FORM kindOf="original">Bubu: Krbuwan! Uqay ta pnchada mrbu haw!</FORM>
-        <PHON kindOf="original">bubu kɾbuwan uqaj ta pnʦħada mɾbu ħaw</PHON>
-        <FORM kindOf="standard">Bubu: Krbuwan! Uqay ta pnchada mrbu haw!</FORM>
-        <PHON kindOf="standard">bubu kɾbuwan uqaj ta pnʦħada mɾbu ħaw</PHON>
+        <FORM kindOf="original">Bubu: Krbuwan! Uqaw ta pnchada mrbu da hu!</FORM>
+        <PHON kindOf="original">bubu kɾbuwan uqaw ta pnʦħada mɾbu da ħu</PHON>
+        <FORM kindOf="standard">Bubu: Krbuwan! Uqaw ta pnchada mrbu da hu!</FORM>
+        <PHON kindOf="standard">bubu kɾbuwan uqaw ta pnʦħada mɾbu da ħu</PHON>
         <TRANSL xml:lang="zho">媽媽：早安！我們來吃早餐，好嗎？</TRANSL>
+        <W id="262-269">
+            <FORM kindOf="original">Bubu</FORM>
+            <PHON kindOf="original">bubu</PHON>
+            <FORM kindOf="standard">Bubu</FORM>
+            <PHON kindOf="standard">bubu</PHON>
+            <TRANSL xml:lang="zho">媽媽</TRANSL>
+        </W>
         <W id="262-263">
             <FORM kindOf="original">Krbuwan</FORM>
             <PHON kindOf="original">kɾbuwan</PHON>
@@ -2900,13 +2941,12 @@
             <TRANSL xml:lang="zho">早安</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_262-263.wav" url="https://web.klokah.tw/ninew/sound/22/02/02-C-2-1.mp3" start="0" end="1.13"/>
         </W>
-        <W id="262-264">
-            <FORM kindOf="original">Uqay</FORM>
-            <PHON kindOf="original">uqaj</PHON>
-            <FORM kindOf="standard">Uqay</FORM>
-            <PHON kindOf="standard">uqaj</PHON>
+        <W id="262-270">
+            <FORM kindOf="original">Uqaw</FORM>
+            <PHON kindOf="original">uqaw</PHON>
+            <FORM kindOf="standard">Uqaw</FORM>
+            <PHON kindOf="standard">uqaw</PHON>
             <TRANSL xml:lang="zho">吃</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_262-264.wav" url="https://web.klokah.tw/ninew/sound/22/02/02-C-2-2.mp3" start="0" end="0.94"/>
         </W>
         <W id="262-265">
             <FORM kindOf="original">ta</FORM>
@@ -2932,13 +2972,19 @@
             <TRANSL xml:lang="zho">早上</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_262-267.wav" url="https://web.klokah.tw/ninew/sound/22/02/02-C-2-5.mp3" start="0" end="1.09"/>
         </W>
-        <W id="262-268">
-            <FORM kindOf="original">haw</FORM>
-            <PHON kindOf="original">ħaw</PHON>
-            <FORM kindOf="standard">haw</FORM>
-            <PHON kindOf="standard">ħaw</PHON>
-            <TRANSL xml:lang="zho">[助]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_262-268.wav" url="https://web.klokah.tw/ninew/sound/22/02/02-C-2-6.mp3" start="0" end="0.65"/>
+        <W id="262-271">
+            <FORM kindOf="original">da</FORM>
+            <PHON kindOf="original">da</PHON>
+            <FORM kindOf="standard">da</FORM>
+            <PHON kindOf="standard">da</PHON>
+            <TRANSL xml:lang="zho">了</TRANSL>
+        </W>
+        <W id="262-272">
+            <FORM kindOf="original">hu</FORM>
+            <PHON kindOf="original">ħu</PHON>
+            <FORM kindOf="standard">hu</FORM>
+            <PHON kindOf="standard">ħu</PHON>
+            <TRANSL xml:lang="zho">請吃</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_262.wav" url="https://web.klokah.tw/ninew/sound/22/02/02-B-2.mp3" start="0" end="5.33"/>
     </S>
@@ -3955,18 +4001,24 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_361.wav" url="https://web.klokah.tw/ninew/sound/22/02/04-B-5.mp3" start="0" end="11.48"/>
     </S>
     <S id="369">
-        <FORM kindOf="original">Tadaw: Pniyah su inu ka isu?</FORM>
-        <PHON kindOf="original">tadaw pnijaħ su inu ka isu</PHON>
-        <FORM kindOf="standard">Tadaw: Pniyah su inu ka isu?</FORM>
-        <PHON kindOf="standard">tadaw pnijaħ su inu ka isu</PHON>
+        <FORM kindOf="original">Tadaw: Pneyyah su inu ka isu?</FORM>
+        <PHON kindOf="original">tadaw pnejaħ su inu ka isu</PHON>
+        <FORM kindOf="standard">Tadaw: Pneyyah su inu ka isu?</FORM>
+        <PHON kindOf="standard">tadaw pnejaħ su inu ka isu</PHON>
         <TRANSL xml:lang="zho">Tadaw：你從哪裡來？</TRANSL>
-        <W id="369-370">
-            <FORM kindOf="original">Pniyah</FORM>
-            <PHON kindOf="original">pnijaħ</PHON>
-            <FORM kindOf="standard">Pniyah</FORM>
-            <PHON kindOf="standard">pnijaħ</PHON>
+        <W id="369-375">
+            <FORM kindOf="original">Tadaw</FORM>
+            <PHON kindOf="original">tadaw</PHON>
+            <FORM kindOf="standard">Tadaw</FORM>
+            <PHON kindOf="standard">tadaw</PHON>
+            <TRANSL xml:lang="zho">（男子名）</TRANSL>
+        </W>
+        <W id="369-376">
+            <FORM kindOf="original">Pneyyah</FORM>
+            <PHON kindOf="original">pnejaħ</PHON>
+            <FORM kindOf="standard">Pneyyah</FORM>
+            <PHON kindOf="standard">pnejaħ</PHON>
             <TRANSL xml:lang="zho">從</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_369-370.wav" url="https://web.klokah.tw/ninew/sound/22/02/05-C-1-1.mp3" start="0" end="1.11"/>
         </W>
         <W id="369-371">
             <FORM kindOf="original">su</FORM>
@@ -4003,18 +4055,24 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_369.wav" url="https://web.klokah.tw/ninew/sound/22/02/05-B-1.mp3" start="0" end="2.91"/>
     </S>
     <S id="375">
-        <FORM kindOf="original">Pitay: Pniyah ku alang Toda ka yaku.</FORM>
-        <PHON kindOf="original">pitaj pnijaħ ku alaŋ toda ka jaku</PHON>
-        <FORM kindOf="standard">Pitay: Pniyah ku alang Toda ka yaku.</FORM>
-        <PHON kindOf="standard">pitaj pnijaħ ku alaŋ toda ka jaku</PHON>
+        <FORM kindOf="original">Pitay: Pneyyah ku alang Toda ka yaku.</FORM>
+        <PHON kindOf="original">pitaj pnejaħ ku alaŋ toda ka jaku</PHON>
+        <FORM kindOf="standard">Pitay: Pneyyah ku alang Toda ka yaku.</FORM>
+        <PHON kindOf="standard">pitaj pnejaħ ku alaŋ toda ka jaku</PHON>
         <TRANSL xml:lang="zho">Pitay：我從都達來。</TRANSL>
-        <W id="375-376">
-            <FORM kindOf="original">Pniyah</FORM>
-            <PHON kindOf="original">pnijaħ</PHON>
-            <FORM kindOf="standard">Pniyah</FORM>
-            <PHON kindOf="standard">pnijaħ</PHON>
+        <W id="375-382">
+            <FORM kindOf="original">Pitay</FORM>
+            <PHON kindOf="original">pitaj</PHON>
+            <FORM kindOf="standard">Pitay</FORM>
+            <PHON kindOf="standard">pitaj</PHON>
+            <TRANSL xml:lang="zho">（女子名）</TRANSL>
+        </W>
+        <W id="375-383">
+            <FORM kindOf="original">Pneyyah</FORM>
+            <PHON kindOf="original">pnejaħ</PHON>
+            <FORM kindOf="standard">Pneyyah</FORM>
+            <PHON kindOf="standard">pnejaħ</PHON>
             <TRANSL xml:lang="zho">從</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_375-376.wav" url="https://web.klokah.tw/ninew/sound/22/02/05-C-2-1.mp3" start="0" end="1.11"/>
         </W>
         <W id="375-377">
             <FORM kindOf="original">ku</FORM>
@@ -4564,10 +4622,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_435.wav" url="https://web.klokah.tw/ninew/sound/22/02/07-B-1.mp3" start="0" end="4.25"/>
     </S>
     <S id="442">
-        <FORM kindOf="original">Wada qmpah qmpahan ka tama mi bubu.</FORM>
-        <PHON kindOf="original">wada qmpaħ qmpaħan ka tama mi bubu</PHON>
-        <FORM kindOf="standard">Wada qmpah qmpahan ka tama mi bubu.</FORM>
-        <PHON kindOf="standard">wada qmpaħ qmpaħan ka tama mi bubu</PHON>
+        <FORM kindOf="original">Wada qmpah qnpahan ka tama mi bubu.</FORM>
+        <PHON kindOf="original">wada qmpaħ qnpaħan ka tama mi bubu</PHON>
+        <FORM kindOf="standard">Wada qmpah qnpahan ka tama mi bubu.</FORM>
+        <PHON kindOf="standard">wada qmpaħ qnpaħan ka tama mi bubu</PHON>
         <TRANSL xml:lang="zho">爸爸和媽媽到田裡工作。</TRANSL>
         <W id="442-443">
             <FORM kindOf="original">Wada</FORM>
@@ -4586,10 +4644,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_442-444.wav" url="https://web.klokah.tw/ninew/sound/22/02/07-C-2-2.mp3" start="0" end="1.01"/>
         </W>
         <W id="442-445">
-            <FORM kindOf="original">qmpahan</FORM>
-            <PHON kindOf="original">qmpaħan</PHON>
-            <FORM kindOf="standard">qmpahan</FORM>
-            <PHON kindOf="standard">qmpaħan</PHON>
+            <FORM kindOf="original">qnpahan</FORM>
+            <PHON kindOf="original">qnpaħan</PHON>
+            <FORM kindOf="standard">qnpahan</FORM>
+            <PHON kindOf="standard">qnpaħan</PHON>
             <TRANSL xml:lang="zho">田地</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_442-445.wav" url="https://web.klokah.tw/ninew/sound/22/02/07-C-2-3.mp3" start="0" end="1.13"/>
         </W>
@@ -4844,11 +4902,18 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_466.wav" url="https://web.klokah.tw/ninew/sound/22/02/07-B-5.mp3" start="0" end="9.22"/>
     </S>
     <S id="477">
-        <FORM kindOf="original">Ubus: Nii qmuyux da.</FORM>
-        <PHON kindOf="original">ubus nii qmujux da</PHON>
-        <FORM kindOf="standard">Ubus: Nii qmuyux da.</FORM>
-        <PHON kindOf="standard">ubus nii qmujux da</PHON>
+        <FORM kindOf="original">Ubus: Nii qmuyux ka karac da.</FORM>
+        <PHON kindOf="original">ubus nii qmujux ka kaɾaʦ da</PHON>
+        <FORM kindOf="standard">Ubus: Nii qmuyux ka karac da.</FORM>
+        <PHON kindOf="standard">ubus nii qmujux ka kaɾaʦ da</PHON>
         <TRANSL xml:lang="zho">Ubus：正在下雨了。</TRANSL>
+        <W id="477-481">
+            <FORM kindOf="original">Ubus</FORM>
+            <PHON kindOf="original">ubus</PHON>
+            <FORM kindOf="standard">Ubus</FORM>
+            <PHON kindOf="standard">ubus</PHON>
+            <TRANSL xml:lang="zho">（男子名）</TRANSL>
+        </W>
         <W id="477-478">
             <FORM kindOf="original">Nii</FORM>
             <PHON kindOf="original">nii</PHON>
@@ -4865,22 +4930,43 @@
             <TRANSL xml:lang="zho">下雨</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_477-479.wav" url="https://web.klokah.tw/ninew/sound/22/02/08-C-1-2.mp3" start="0" end="0.89"/>
         </W>
+        <W id="477-482">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+        </W>
+        <W id="477-483">
+            <FORM kindOf="original">karac</FORM>
+            <PHON kindOf="original">kaɾaʦ</PHON>
+            <FORM kindOf="standard">karac</FORM>
+            <PHON kindOf="standard">kaɾaʦ</PHON>
+            <TRANSL xml:lang="zho">天氣</TRANSL>
+        </W>
         <W id="477-480">
             <FORM kindOf="original">da</FORM>
             <PHON kindOf="original">da</PHON>
             <FORM kindOf="standard">da</FORM>
             <PHON kindOf="standard">da</PHON>
-            <TRANSL xml:lang="zho">[助]</TRANSL>
+            <TRANSL xml:lang="zho">了</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_477-480.wav" url="https://web.klokah.tw/ninew/sound/22/02/08-C-1-3.mp3" start="0" end="0.61"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_477.wav" url="https://web.klokah.tw/ninew/sound/22/02/08-B-1.mp3" start="0" end="2.21"/>
     </S>
     <S id="481">
-        <FORM kindOf="original">Bakan: Wawa su madas bubung hu?</FORM>
-        <PHON kindOf="original">bakan wawa su madas bubuŋ ħu</PHON>
-        <FORM kindOf="standard">Bakan: Wawa su madas bubung hu?</FORM>
-        <PHON kindOf="standard">bakan wawa su madas bubuŋ ħu</PHON>
+        <FORM kindOf="original">Bakan: Wawa su madas bubung ka isu hu?</FORM>
+        <PHON kindOf="original">bakan wawa su madas bubuŋ ka isu ħu</PHON>
+        <FORM kindOf="standard">Bakan: Wawa su madas bubung ka isu hu?</FORM>
+        <PHON kindOf="standard">bakan wawa su madas bubuŋ ka isu ħu</PHON>
         <TRANSL xml:lang="zho">Bakan：你有帶雨具嗎？</TRANSL>
+        <W id="481-487">
+            <FORM kindOf="original">Bakan</FORM>
+            <PHON kindOf="original">bakan</PHON>
+            <FORM kindOf="standard">Bakan</FORM>
+            <PHON kindOf="standard">bakan</PHON>
+            <TRANSL xml:lang="zho">（女子名）</TRANSL>
+        </W>
         <W id="481-482">
             <FORM kindOf="original">Wawa</FORM>
             <PHON kindOf="original">wawa</PHON>
@@ -4912,6 +4998,20 @@
             <TRANSL xml:lang="zho">雨具</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_481-485.wav" url="https://web.klokah.tw/ninew/sound/22/02/08-C-2-4.mp3" start="0" end="1.06"/>
         </W>
+        <W id="481-488">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+        </W>
+        <W id="481-489">
+            <FORM kindOf="original">isu</FORM>
+            <PHON kindOf="original">isu</PHON>
+            <FORM kindOf="standard">isu</FORM>
+            <PHON kindOf="standard">isu</PHON>
+            <TRANSL xml:lang="zho">你</TRANSL>
+        </W>
         <W id="481-486">
             <FORM kindOf="original">hu</FORM>
             <PHON kindOf="original">ħu</PHON>
@@ -4922,11 +5022,18 @@
         </W>
     </S>
     <S id="481-alt">
-        <FORM kindOf="original">Bakan: Wa su madas bubung hu?</FORM>
-        <PHON kindOf="original">bakan wa su madas bubuŋ ħu</PHON>
-        <FORM kindOf="standard">Bakan: Wa su madas bubung hu?</FORM>
-        <PHON kindOf="standard">bakan wa su madas bubuŋ ħu</PHON>
+        <FORM kindOf="original">Bakan: Wa su madas bubung ka isu hu?</FORM>
+        <PHON kindOf="original">bakan wa su madas bubuŋ ka isu ħu</PHON>
+        <FORM kindOf="standard">Bakan: Wa su madas bubung ka isu hu?</FORM>
+        <PHON kindOf="standard">bakan wa su madas bubuŋ ka isu ħu</PHON>
         <TRANSL xml:lang="zho">Bakan：你有帶雨具嗎？</TRANSL>
+        <W id="481-487-alt">
+            <FORM kindOf="original">Bakan</FORM>
+            <PHON kindOf="original">bakan</PHON>
+            <FORM kindOf="standard">Bakan</FORM>
+            <PHON kindOf="standard">bakan</PHON>
+            <TRANSL xml:lang="zho">（女子名）</TRANSL>
+        </W>
         <W id="481-482-alt">
             <FORM kindOf="original">Wa</FORM>
             <PHON kindOf="original">wa</PHON>
@@ -4954,6 +5061,20 @@
             <FORM kindOf="standard">bubung</FORM>
             <PHON kindOf="standard">bubuŋ</PHON>
             <TRANSL xml:lang="zho">雨具</TRANSL>
+        </W>
+        <W id="481-488-alt">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+        </W>
+        <W id="481-489-alt">
+            <FORM kindOf="original">isu</FORM>
+            <PHON kindOf="original">isu</PHON>
+            <FORM kindOf="standard">isu</FORM>
+            <PHON kindOf="standard">isu</PHON>
+            <TRANSL xml:lang="zho">你</TRANSL>
         </W>
         <W id="481-486-alt">
             <FORM kindOf="original">hu</FORM>
@@ -5967,16 +6088,16 @@
         </W>
     </S>
     <S id="574">
-        <FORM kindOf="original">Mreykung bay ka Iyung, uhiyux bay ka Tumun.</FORM>
-        <PHON kindOf="original">mɾekuŋ baj ka ijuŋ uħijux baj ka tumun</PHON>
-        <FORM kindOf="standard">Mreykung bay ka Iyung, uhiyux bay ka Tumun.</FORM>
-        <PHON kindOf="standard">mɾekuŋ baj ka ijuŋ uħijux baj ka tumun</PHON>
+        <FORM kindOf="original">Mreykun bay ka Iyung, uhiyux bay ka Tumun.</FORM>
+        <PHON kindOf="original">mɾekun baj ka ijuŋ uħijux baj ka tumun</PHON>
+        <FORM kindOf="standard">Mreykun bay ka Iyung, uhiyux bay ka Tumun.</FORM>
+        <PHON kindOf="standard">mɾekun baj ka ijuŋ uħijux baj ka tumun</PHON>
         <TRANSL xml:lang="zho">Iyung很高，Tumun很矮。</TRANSL>
         <W id="574-575">
-            <FORM kindOf="original">Mreykung</FORM>
-            <PHON kindOf="original">mɾekuŋ</PHON>
-            <FORM kindOf="standard">Mreykung</FORM>
-            <PHON kindOf="standard">mɾekuŋ</PHON>
+            <FORM kindOf="original">Mreykun</FORM>
+            <PHON kindOf="original">mɾekun</PHON>
+            <FORM kindOf="standard">Mreykun</FORM>
+            <PHON kindOf="standard">mɾekun</PHON>
             <TRANSL xml:lang="zho">高</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_574-575.wav" url="https://web.klokah.tw/ninew/sound/22/03/01-C-2-1.mp3" start="0" end="1.3"/>
         </W>
@@ -6036,16 +6157,16 @@
         </W>
     </S>
     <S id="574-alt">
-        <FORM kindOf="original">Mreykung balay ka Iyung, uhiyux balay ka Tumun.</FORM>
-        <PHON kindOf="original">mɾekuŋ balaj ka ijuŋ uħijux balaj ka tumun</PHON>
-        <FORM kindOf="standard">Mreykung balay ka Iyung, uhiyux balay ka Tumun.</FORM>
-        <PHON kindOf="standard">mɾekuŋ balaj ka ijuŋ uħijux balaj ka tumun</PHON>
+        <FORM kindOf="original">Mreykun balay ka Iyung, uhiyux balay ka Tumun.</FORM>
+        <PHON kindOf="original">mɾekun balaj ka ijuŋ uħijux balaj ka tumun</PHON>
+        <FORM kindOf="standard">Mreykun balay ka Iyung, uhiyux balay ka Tumun.</FORM>
+        <PHON kindOf="standard">mɾekun balaj ka ijuŋ uħijux balaj ka tumun</PHON>
         <TRANSL xml:lang="zho">Iyung很高，Tumun很矮。</TRANSL>
         <W id="574-575-alt">
-            <FORM kindOf="original">Mreykung</FORM>
-            <PHON kindOf="original">mɾekuŋ</PHON>
-            <FORM kindOf="standard">Mreykung</FORM>
-            <PHON kindOf="standard">mɾekuŋ</PHON>
+            <FORM kindOf="original">Mreykun</FORM>
+            <PHON kindOf="original">mɾekun</PHON>
+            <FORM kindOf="standard">Mreykun</FORM>
+            <PHON kindOf="standard">mɾekun</PHON>
             <TRANSL xml:lang="zho">高</TRANSL>
         </W>
         <W id="574-576-alt">
@@ -7241,10 +7362,10 @@
         </W>
     </S>
     <S id="667">
-        <FORM kindOf="original">Tama rudan! Krbuwan! Embiyax su hu?</FORM>
-        <PHON kindOf="original">tama ɾudan kɾbuwan [e|ə]mbijax su ħu</PHON>
-        <FORM kindOf="standard">Tama rudan! Krbuwan! Embiyax su hu?</FORM>
-        <PHON kindOf="standard">tama ɾudan kɾbuwan [e|ə]mbijax su ħu</PHON>
+        <FORM kindOf="original">Tama rudan! Krbuwan! EmbiyaxMalu su hu?</FORM>
+        <PHON kindOf="original">tama ɾudan kɾbuwan [e|ə]mbijaxmalu su ħu</PHON>
+        <FORM kindOf="standard">Tama rudan! Krbuwan! EmbiyaxMalu su hu?</FORM>
+        <PHON kindOf="standard">tama ɾudan kɾbuwan [e|ə]mbijaxmalu su ħu</PHON>
         <TRANSL xml:lang="zho">伯伯！早安！你好嗎？</TRANSL>
         <W id="667-668">
             <FORM kindOf="original">Tama rudan</FORM>
@@ -7262,13 +7383,12 @@
             <TRANSL xml:lang="zho">早上</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_667-669.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-C-1-2.mp3" start="0" end="1.16"/>
         </W>
-        <W id="667-670">
-            <FORM kindOf="original">Embiyax</FORM>
-            <PHON kindOf="original">[e|ə]mbijax</PHON>
-            <FORM kindOf="standard">Embiyax</FORM>
-            <PHON kindOf="standard">[e|ə]mbijax</PHON>
+        <W id="667-673">
+            <FORM kindOf="original">EmbiyaxMalu</FORM>
+            <PHON kindOf="original">[e|ə]mbijaxmalu</PHON>
+            <FORM kindOf="standard">EmbiyaxMalu</FORM>
+            <PHON kindOf="standard">[e|ə]mbijaxmalu</PHON>
             <TRANSL xml:lang="zho">健康；有力</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_667-670.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-C-1-3.mp3" start="0" end="1.23"/>
         </W>
         <W id="667-671">
             <FORM kindOf="original">su</FORM>
@@ -7289,10 +7409,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_667.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-B-1.mp3" start="0" end="5.55"/>
     </S>
     <S id="673">
-        <FORM kindOf="original">Iyang, musa su inu hu?</FORM>
-        <PHON kindOf="original">ijaŋ musa su inu ħu</PHON>
-        <FORM kindOf="standard">Iyang, musa su inu hu?</FORM>
-        <PHON kindOf="standard">ijaŋ musa su inu ħu</PHON>
+        <FORM kindOf="original">Iyang, musa su inu ka isu hu?</FORM>
+        <PHON kindOf="original">ijaŋ musa su inu ka isu ħu</PHON>
+        <FORM kindOf="standard">Iyang, musa su inu ka isu hu?</FORM>
+        <PHON kindOf="standard">ijaŋ musa su inu ka isu ħu</PHON>
         <TRANSL xml:lang="zho">Iyang，你要去哪裡呢？</TRANSL>
         <W id="673-674">
             <FORM kindOf="original">Iyang</FORM>
@@ -7326,21 +7446,35 @@
             <TRANSL xml:lang="zho">哪裡</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_673-677.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-C-2-4.mp3" start="0" end="0.82"/>
         </W>
+        <W id="673-679">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">主格標記</TRANSL>
+        </W>
+        <W id="673-680">
+            <FORM kindOf="original">isu</FORM>
+            <PHON kindOf="original">isu</PHON>
+            <FORM kindOf="standard">isu</FORM>
+            <PHON kindOf="standard">isu</PHON>
+            <TRANSL xml:lang="zho">你</TRANSL>
+        </W>
         <W id="673-678">
             <FORM kindOf="original">hu</FORM>
             <PHON kindOf="original">ħu</PHON>
             <FORM kindOf="standard">hu</FORM>
             <PHON kindOf="standard">ħu</PHON>
-            <TRANSL xml:lang="zho">[助]</TRANSL>
+            <TRANSL xml:lang="zho">呢[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_673-678.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-C-2-5.mp3" start="0" end="0.7"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_673.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-B-2.mp3" start="0" end="3.15"/>
     </S>
     <S id="679">
-        <FORM kindOf="original">Dsun kuna musa pqita mnarux spuhan ka bubu mu.</FORM>
-        <PHON kindOf="original">dsun kuna musa pqita mnaɾux spuħan ka bubu mu</PHON>
-        <FORM kindOf="standard">Dsun kuna musa pqita mnarux spuhan ka bubu mu.</FORM>
-        <PHON kindOf="standard">dsun kuna musa pqita mnaɾux spuħan ka bubu mu</PHON>
+        <FORM kindOf="original">Dsun ku na musa pqita mnarux isingan ka bubu mu.</FORM>
+        <PHON kindOf="original">dsun ku na musa pqita mnaɾux isiŋan ka bubu mu</PHON>
+        <FORM kindOf="standard">Dsun ku na musa pqita mnarux isingan ka bubu mu.</FORM>
+        <PHON kindOf="standard">dsun ku na musa pqita mnaɾux isiŋan ka bubu mu</PHON>
         <TRANSL xml:lang="zho">媽媽要帶我去醫院看病。</TRANSL>
         <W id="679-680">
             <FORM kindOf="original">Dsun</FORM>
@@ -7350,13 +7484,19 @@
             <TRANSL xml:lang="zho">帶；引</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_679-680.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-C-3-1.mp3" start="0" end="0.97"/>
         </W>
-        <W id="679-681">
-            <FORM kindOf="original">kuna</FORM>
-            <PHON kindOf="original">kuna</PHON>
-            <FORM kindOf="standard">kuna</FORM>
-            <PHON kindOf="standard">kuna</PHON>
-            <TRANSL xml:lang="zho">她對我</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_679-681.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-C-3-2.mp3" start="0" end="0.65"/>
+        <W id="679-689">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">我(附著式主格)</TRANSL>
+        </W>
+        <W id="679-690">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">他(屬格)</TRANSL>
         </W>
         <W id="679-682">
             <FORM kindOf="original">musa</FORM>
@@ -7382,13 +7522,12 @@
             <TRANSL xml:lang="zho">病</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_679-684.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-C-3-5.mp3" start="0" end="1.04"/>
         </W>
-        <W id="679-685">
-            <FORM kindOf="original">spuhan</FORM>
-            <PHON kindOf="original">spuħan</PHON>
-            <FORM kindOf="standard">spuhan</FORM>
-            <PHON kindOf="standard">spuħan</PHON>
+        <W id="679-691">
+            <FORM kindOf="original">isingan</FORM>
+            <PHON kindOf="original">isiŋan</PHON>
+            <FORM kindOf="standard">isingan</FORM>
+            <PHON kindOf="standard">isiŋan</PHON>
             <TRANSL xml:lang="zho">醫院</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_679-685.wav" url="https://web.klokah.tw/ninew/sound/22/03/04-C-3-6.mp3" start="0" end="0.94"/>
         </W>
         <W id="679-686">
             <FORM kindOf="original">ka</FORM>
@@ -8031,10 +8170,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_744.wav" url="https://web.klokah.tw/ninew/sound/22/03/06-B-3.mp3" start="0" end="2.67"/>
     </S>
     <S id="749">
-        <FORM kindOf="original">Mkla ku! Malu bay qtaan ka rri mu.</FORM>
-        <PHON kindOf="original">mkla ku malu baj qtaan ka ɾɾi mu</PHON>
-        <FORM kindOf="standard">Mkla ku! Malu bay qtaan ka rri mu.</FORM>
-        <PHON kindOf="standard">mkla ku malu baj qtaan ka ɾɾi mu</PHON>
+        <FORM kindOf="original">Mkla ku! Malu bay qtaan ka rnriwan mu.</FORM>
+        <PHON kindOf="original">mkla ku malu baj qtaan ka ɾnɾiwan mu</PHON>
+        <FORM kindOf="standard">Mkla ku! Malu bay qtaan ka rnriwan mu.</FORM>
+        <PHON kindOf="standard">mkla ku malu baj qtaan ka ɾnɾiwan mu</PHON>
         <TRANSL xml:lang="zho">我會！我舞跳得非常好。</TRANSL>
         <W id="749-750">
             <FORM kindOf="original">Mkla</FORM>
@@ -8083,13 +8222,12 @@
             <TRANSL xml:lang="zho">[主]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_749-755.wav" url="https://web.klokah.tw/ninew/sound/22/03/06-C-4-6.mp3" start="0" end="0.68"/>
         </W>
-        <W id="749-756">
-            <FORM kindOf="original">rri</FORM>
-            <PHON kindOf="original">ɾɾi</PHON>
-            <FORM kindOf="standard">rri</FORM>
-            <PHON kindOf="standard">ɾɾi</PHON>
+        <W id="749-758">
+            <FORM kindOf="original">rnriwan</FORM>
+            <PHON kindOf="original">ɾnɾiwan</PHON>
+            <FORM kindOf="standard">rnriwan</FORM>
+            <PHON kindOf="standard">ɾnɾiwan</PHON>
             <TRANSL xml:lang="zho">舞</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_749-756.wav" url="https://web.klokah.tw/ninew/sound/22/03/06-C-4-7.mp3" start="0" end="0.89"/>
         </W>
         <W id="749-757">
             <FORM kindOf="original">mu</FORM>
@@ -8101,10 +8239,10 @@
         </W>
     </S>
     <S id="749-alt">
-        <FORM kindOf="original">Mkla ku! Malu balay qtaan ka rri mu.</FORM>
-        <PHON kindOf="original">mkla ku malu balaj qtaan ka ɾɾi mu</PHON>
-        <FORM kindOf="standard">Mkla ku! Malu balay qtaan ka rri mu.</FORM>
-        <PHON kindOf="standard">mkla ku malu balaj qtaan ka ɾɾi mu</PHON>
+        <FORM kindOf="original">Mkla ku! Malu balay qtaan ka rnriwan mu.</FORM>
+        <PHON kindOf="original">mkla ku malu balaj qtaan ka ɾnɾiwan mu</PHON>
+        <FORM kindOf="standard">Mkla ku! Malu balay qtaan ka rnriwan mu.</FORM>
+        <PHON kindOf="standard">mkla ku malu balaj qtaan ka ɾnɾiwan mu</PHON>
         <TRANSL xml:lang="zho">我會！我舞跳得非常好。</TRANSL>
         <W id="749-750-alt">
             <FORM kindOf="original">Mkla</FORM>
@@ -8148,11 +8286,11 @@
             <PHON kindOf="standard">ka</PHON>
             <TRANSL xml:lang="zho">[主]</TRANSL>
         </W>
-        <W id="749-756-alt">
-            <FORM kindOf="original">rri</FORM>
-            <PHON kindOf="original">ɾɾi</PHON>
-            <FORM kindOf="standard">rri</FORM>
-            <PHON kindOf="standard">ɾɾi</PHON>
+        <W id="749-758-alt">
+            <FORM kindOf="original">rnriwan</FORM>
+            <PHON kindOf="original">ɾnɾiwan</PHON>
+            <FORM kindOf="standard">rnriwan</FORM>
+            <PHON kindOf="standard">ɾnɾiwan</PHON>
             <TRANSL xml:lang="zho">舞</TRANSL>
         </W>
         <W id="749-757-alt">
@@ -8164,10 +8302,10 @@
         </W>
     </S>
     <S id="758">
-        <FORM kindOf="original">Kiya! Supu ta muyas uyas mi rmri rri haw!</FORM>
-        <PHON kindOf="original">kija supu ta mujas ujas mi ɾmɾi ɾɾi ħaw</PHON>
-        <FORM kindOf="standard">Kiya! Supu ta muyas uyas mi rmri rri haw!</FORM>
-        <PHON kindOf="standard">kija supu ta mujas ujas mi ɾmɾi ɾɾi ħaw</PHON>
+        <FORM kindOf="original">Kiya! Supu ta muyas uyas mi rmri rri hu!</FORM>
+        <PHON kindOf="original">kija supu ta mujas ujas mi ɾmɾi ɾɾi ħu</PHON>
+        <FORM kindOf="standard">Kiya! Supu ta muyas uyas mi rmri rri hu!</FORM>
+        <PHON kindOf="standard">kija supu ta mujas ujas mi ɾmɾi ɾɾi ħu</PHON>
         <TRANSL xml:lang="zho">好！我們一起唱歌和跳舞吧！</TRANSL>
         <W id="758-759">
             <FORM kindOf="original">Kiya</FORM>
@@ -8233,13 +8371,12 @@
             <TRANSL xml:lang="zho">舞</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_758-766.wav" url="https://web.klokah.tw/ninew/sound/22/03/06-C-5-8.mp3" start="0" end="0.82"/>
         </W>
-        <W id="758-767">
-            <FORM kindOf="original">haw</FORM>
-            <PHON kindOf="original">ħaw</PHON>
-            <FORM kindOf="standard">haw</FORM>
-            <PHON kindOf="standard">ħaw</PHON>
-            <TRANSL xml:lang="zho">[助]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_758-767.wav" url="https://web.klokah.tw/ninew/sound/22/03/06-C-5-9.mp3" start="0" end="0.65"/>
+        <W id="758-768">
+            <FORM kindOf="original">hu</FORM>
+            <PHON kindOf="original">ħu</PHON>
+            <FORM kindOf="standard">hu</FORM>
+            <PHON kindOf="standard">ħu</PHON>
+            <TRANSL xml:lang="zho">語尾語氣助詞</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_758.wav" url="https://web.klokah.tw/ninew/sound/22/03/06-B-5.mp3" start="0" end="7.18"/>
     </S>
@@ -9071,18 +9208,24 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_844.wav" url="https://web.klokah.tw/ninew/sound/22/03/08-B-5.mp3" start="0" end="4.52"/>
     </S>
     <S id="852">
-        <FORM kindOf="original">Yabay uxay biyaw miyah da.</FORM>
-        <PHON kindOf="original">jabaj uxaj bijaw mijaħ da</PHON>
-        <FORM kindOf="standard">Yabay uxay biyaw miyah da.</FORM>
-        <PHON kindOf="standard">jabaj uxaj bijaw mijaħ da</PHON>
+        <FORM kindOf="original">Ya bay uxay biyaw miyah da.</FORM>
+        <PHON kindOf="original">ja baj uxaj bijaw mijaħ da</PHON>
+        <FORM kindOf="standard">Ya bay uxay biyaw miyah da.</FORM>
+        <PHON kindOf="standard">ja baj uxaj bijaw mijaħ da</PHON>
         <TRANSL xml:lang="zho">可能快回來了。</TRANSL>
-        <W id="852-853">
-            <FORM kindOf="original">Yabay</FORM>
-            <PHON kindOf="original">jabaj</PHON>
-            <FORM kindOf="standard">Yabay</FORM>
-            <PHON kindOf="standard">jabaj</PHON>
+        <W id="852-858">
+            <FORM kindOf="original">Ya</FORM>
+            <PHON kindOf="original">ja</PHON>
+            <FORM kindOf="standard">Ya</FORM>
+            <PHON kindOf="standard">ja</PHON>
             <TRANSL xml:lang="zho">大約；可能</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_852-853.wav" url="https://web.klokah.tw/ninew/sound/22/03/08-C-6-1.mp3" start="0" end="0.89"/>
+        </W>
+        <W id="852-859">
+            <FORM kindOf="original">bay</FORM>
+            <PHON kindOf="original">baj</PHON>
+            <FORM kindOf="standard">bay</FORM>
+            <PHON kindOf="standard">baj</PHON>
+            <TRANSL xml:lang="zho">很；非常</TRANSL>
         </W>
         <W id="852-854">
             <FORM kindOf="original">uxay</FORM>
@@ -9327,16 +9470,16 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_870.wav" url="https://web.klokah.tw/ninew/sound/22/03/09-B-2.mp3" start="0" end="6.92"/>
     </S>
     <S id="879">
-        <FORM kindOf="original">Spkan namu na manu ka tama rudau hu?</FORM>
-        <PHON kindOf="original">spkan namu na manu ka tama ɾudau ħu</PHON>
-        <FORM kindOf="standard">Spkan namu na manu ka tama rudau hu?</FORM>
-        <PHON kindOf="standard">spkan namu na manu ka tama ɾudau ħu</PHON>
+        <FORM kindOf="original">Snpkan namu na manu ka tama rudan hu?</FORM>
+        <PHON kindOf="original">snpkan namu na manu ka tama ɾudan ħu</PHON>
+        <FORM kindOf="standard">Snpkan namu na manu ka tama rudan hu?</FORM>
+        <PHON kindOf="standard">snpkan namu na manu ka tama ɾudan ħu</PHON>
         <TRANSL xml:lang="zho">阿公請你們吃什麼？</TRANSL>
         <W id="879-880">
-            <FORM kindOf="original">Spkan</FORM>
-            <PHON kindOf="original">spkan</PHON>
-            <FORM kindOf="standard">Spkan</FORM>
-            <PHON kindOf="standard">spkan</PHON>
+            <FORM kindOf="original">Snpkan</FORM>
+            <PHON kindOf="original">snpkan</PHON>
+            <FORM kindOf="standard">Snpkan</FORM>
+            <PHON kindOf="standard">snpkan</PHON>
             <TRANSL xml:lang="zho">請吃</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_879-880.wav" url="https://web.klokah.tw/ninew/sound/22/03/09-C-3-1.mp3" start="0" end="1.21"/>
         </W>
@@ -9979,10 +10122,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_938.wav" url="https://web.klokah.tw/ninew/sound/22/04/01-B-2.mp3" start="0" end="5.41"/>
     </S>
     <S id="947">
-        <FORM kindOf="original">Muyas ka psiyus daw criyu ka idas da.</FORM>
-        <PHON kindOf="original">mujas ka psijus daw ʦɾiju ka idas da</PHON>
-        <FORM kindOf="standard">Muyas ka psiyus daw criyu ka idas da.</FORM>
-        <PHON kindOf="standard">mujas ka psijus daw ʦɾiju ka idas da</PHON>
+        <FORM kindOf="original">Muyas ka psiyus daw cmriyu ka idas da.</FORM>
+        <PHON kindOf="original">mujas ka psijus daw ʦmɾiju ka idas da</PHON>
+        <FORM kindOf="standard">Muyas ka psiyus daw cmriyu ka idas da.</FORM>
+        <PHON kindOf="standard">mujas ka psijus daw ʦmɾiju ka idas da</PHON>
         <TRANSL xml:lang="zho">蟋蟀叫時，月亮出來了。</TRANSL>
         <W id="947-948">
             <FORM kindOf="original">Muyas</FORM>
@@ -10017,10 +10160,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_947-951.wav" url="https://web.klokah.tw/ninew/sound/22/04/01-C-3-4.mp3" start="0" end="1.06"/>
         </W>
         <W id="947-952">
-            <FORM kindOf="original">criyu</FORM>
-            <PHON kindOf="original">ʦɾiju</PHON>
-            <FORM kindOf="standard">criyu</FORM>
-            <PHON kindOf="standard">ʦɾiju</PHON>
+            <FORM kindOf="original">cmriyu</FORM>
+            <PHON kindOf="original">ʦmɾiju</PHON>
+            <FORM kindOf="standard">cmriyu</FORM>
+            <PHON kindOf="standard">ʦmɾiju</PHON>
             <TRANSL xml:lang="zho">出來</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_947-952.wav" url="https://web.klokah.tw/ninew/sound/22/04/01-C-3-5.mp3" start="0" end="1.01"/>
         </W>
@@ -10051,16 +10194,16 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_947.wav" url="https://web.klokah.tw/ninew/sound/22/04/01-B-3.mp3" start="0" end="5.67"/>
     </S>
     <S id="956">
-        <FORM kindOf="original">Criyu ka idas daw mtutuy ka tukung da.</FORM>
-        <PHON kindOf="original">ʦɾiju ka idas daw mtutuj ka tukuŋ da</PHON>
-        <FORM kindOf="standard">Criyu ka idas daw mtutuy ka tukung da.</FORM>
-        <PHON kindOf="standard">ʦɾiju ka idas daw mtutuj ka tukuŋ da</PHON>
+        <FORM kindOf="original">Cmriyu ka idas daw mtutuy ka tukung da.</FORM>
+        <PHON kindOf="original">ʦmɾiju ka idas daw mtutuj ka tukuŋ da</PHON>
+        <FORM kindOf="standard">Cmriyu ka idas daw mtutuy ka tukung da.</FORM>
+        <PHON kindOf="standard">ʦmɾiju ka idas daw mtutuj ka tukuŋ da</PHON>
         <TRANSL xml:lang="zho">月亮出來時，貓頭鷹醒了。</TRANSL>
         <W id="956-957">
-            <FORM kindOf="original">Criyu</FORM>
-            <PHON kindOf="original">ʦɾiju</PHON>
-            <FORM kindOf="standard">Criyu</FORM>
-            <PHON kindOf="standard">ʦɾiju</PHON>
+            <FORM kindOf="original">Cmriyu</FORM>
+            <PHON kindOf="original">ʦmɾiju</PHON>
+            <FORM kindOf="standard">Cmriyu</FORM>
+            <PHON kindOf="standard">ʦmɾiju</PHON>
             <TRANSL xml:lang="zho">出來，出現</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_956-957.wav" url="https://web.klokah.tw/ninew/sound/22/04/01-C-4-1.mp3" start="0" end="1.01"/>
         </W>
@@ -10781,16 +10924,23 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1017.wav" url="https://web.klokah.tw/ninew/sound/22/04/03-B-3.mp3" start="0" end="9.01"/>
     </S>
     <S id="1028">
-        <FORM kindOf="original">Tduwa hmi! Binaw iya chungi miyah mkan pnchada ubiyan ha.</FORM>
-        <PHON kindOf="original">tduwa ħmi binaw ija ʦħuŋi mijaħ mkan pnʦħada ubijan ħa</PHON>
-        <FORM kindOf="standard">Tduwa hmi! Binaw iya chungi miyah mkan pnchada ubiyan ha.</FORM>
-        <PHON kindOf="standard">tduwa ħmi binaw ija ʦħuŋi mijaħ mkan pnʦħada ubijan ħa</PHON>
+        <FORM kindOf="original">Ida mtduwa hmi! Binaw iya chungi miyah mkan pnchada ubiyan ha.</FORM>
+        <PHON kindOf="original">ida mtduwa ħmi binaw ija ʦħuŋi mijaħ mkan pnʦħada ubijan ħa</PHON>
+        <FORM kindOf="standard">Ida mtduwa hmi! Binaw iya chungi miyah mkan pnchada ubiyan ha.</FORM>
+        <PHON kindOf="standard">ida mtduwa ħmi binaw ija ʦħuŋi mijaħ mkan pnʦħada ubijan ħa</PHON>
         <TRANSL xml:lang="zho">可以！記得要來吃晚飯喔。</TRANSL>
+        <W id="1028-1039">
+            <FORM kindOf="original">Ida</FORM>
+            <PHON kindOf="original">ida</PHON>
+            <FORM kindOf="standard">Ida</FORM>
+            <PHON kindOf="standard">ida</PHON>
+            <TRANSL xml:lang="zho">當然˙</TRANSL>
+        </W>
         <W id="1028-1029">
-            <FORM kindOf="original">Tduwa</FORM>
-            <PHON kindOf="original">tduwa</PHON>
-            <FORM kindOf="standard">Tduwa</FORM>
-            <PHON kindOf="standard">tduwa</PHON>
+            <FORM kindOf="original">mtduwa</FORM>
+            <PHON kindOf="original">mtduwa</PHON>
+            <FORM kindOf="standard">mtduwa</FORM>
+            <PHON kindOf="standard">mtduwa</PHON>
             <TRANSL xml:lang="zho">可以</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1028-1029.wav" url="https://web.klokah.tw/ninew/sound/22/04/03-C-4-1.mp3" start="0" end="0.99"/>
         </W>
@@ -13483,10 +13633,10 @@
         </W>
     </S>
     <S id="1260">
-        <FORM kindOf="original">Naqah ka karac daw iya bay knhmuc musa nganguc han.</FORM>
-        <PHON kindOf="original">naqaħ ka kaɾaʦ daw ija baj knħmuʦ musa ŋaŋuʦ ħan</PHON>
-        <FORM kindOf="standard">Naqah ka karac daw iya bay knhmuc musa nganguc han.</FORM>
-        <PHON kindOf="standard">naqaħ ka kaɾaʦ daw ija baj knħmuʦ musa ŋaŋuʦ ħan</PHON>
+        <FORM kindOf="original">Naqah ka karac daw iya bay khmti musa ka nganguc han.</FORM>
+        <PHON kindOf="original">naqaħ ka kaɾaʦ daw ija baj kħmti musa ka ŋaŋuʦ ħan</PHON>
+        <FORM kindOf="standard">Naqah ka karac daw iya bay khmti musa ka nganguc han.</FORM>
+        <PHON kindOf="standard">naqaħ ka kaɾaʦ daw ija baj kħmti musa ka ŋaŋuʦ ħan</PHON>
         <TRANSL xml:lang="zho">天候不佳時，暫時不要隨便出去。</TRANSL>
         <W id="1260-1261">
             <FORM kindOf="original">Naqah</FORM>
@@ -13517,7 +13667,7 @@
             <PHON kindOf="original">daw</PHON>
             <FORM kindOf="standard">daw</FORM>
             <PHON kindOf="standard">daw</PHON>
-            <TRANSL xml:lang="zho">當時</TRANSL>
+            <TRANSL xml:lang="zho">十；當時</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1260-1264.wav" url="https://web.klokah.tw/ninew/sound/22/04/09-C-3-4.mp3" start="0" end="0.87"/>
         </W>
         <W id="1260-1265">
@@ -13535,13 +13685,12 @@
             <PHON kindOf="standard">baj</PHON>
             <TRANSL xml:lang="zho">非常；真正的</TRANSL>
         </W>
-        <W id="1260-1267">
-            <FORM kindOf="original">knhmuc</FORM>
-            <PHON kindOf="original">knħmuʦ</PHON>
-            <FORM kindOf="standard">knhmuc</FORM>
-            <PHON kindOf="standard">knħmuʦ</PHON>
+        <W id="1260-1271">
+            <FORM kindOf="original">khmti</FORM>
+            <PHON kindOf="original">kħmti</PHON>
+            <FORM kindOf="standard">khmti</FORM>
+            <PHON kindOf="standard">kħmti</PHON>
             <TRANSL xml:lang="zho">隨便</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1260-1267.wav" url="https://web.klokah.tw/ninew/sound/22/04/09-C-3-7.mp3" start="0" end="1.25"/>
         </W>
         <W id="1260-1268">
             <FORM kindOf="original">musa</FORM>
@@ -13550,6 +13699,13 @@
             <PHON kindOf="standard">musa</PHON>
             <TRANSL xml:lang="zho">去，到</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1260-1268.wav" url="https://web.klokah.tw/ninew/sound/22/04/09-C-3-8.mp3" start="0" end="0.89"/>
+        </W>
+        <W id="1260-1272">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
         </W>
         <W id="1260-1269">
             <FORM kindOf="original">nganguc</FORM>
@@ -13569,10 +13725,10 @@
         </W>
     </S>
     <S id="1260-alt">
-        <FORM kindOf="original">Naqah ka karac daw iya balay knhmuc musa nganguc han.</FORM>
-        <PHON kindOf="original">naqaħ ka kaɾaʦ daw ija balaj knħmuʦ musa ŋaŋuʦ ħan</PHON>
-        <FORM kindOf="standard">Naqah ka karac daw iya balay knhmuc musa nganguc han.</FORM>
-        <PHON kindOf="standard">naqaħ ka kaɾaʦ daw ija balaj knħmuʦ musa ŋaŋuʦ ħan</PHON>
+        <FORM kindOf="original">Naqah ka karac daw iya balay khmti musa ka nganguc han.</FORM>
+        <PHON kindOf="original">naqaħ ka kaɾaʦ daw ija balaj kħmti musa ka ŋaŋuʦ ħan</PHON>
+        <FORM kindOf="standard">Naqah ka karac daw iya balay khmti musa ka nganguc han.</FORM>
+        <PHON kindOf="standard">naqaħ ka kaɾaʦ daw ija balaj kħmti musa ka ŋaŋuʦ ħan</PHON>
         <TRANSL xml:lang="zho">天候不佳時，暫時不要隨便出去。</TRANSL>
         <W id="1260-1261-alt">
             <FORM kindOf="original">Naqah</FORM>
@@ -13600,7 +13756,7 @@
             <PHON kindOf="original">daw</PHON>
             <FORM kindOf="standard">daw</FORM>
             <PHON kindOf="standard">daw</PHON>
-            <TRANSL xml:lang="zho">當時</TRANSL>
+            <TRANSL xml:lang="zho">十；當時</TRANSL>
         </W>
         <W id="1260-1265-alt">
             <FORM kindOf="original">iya</FORM>
@@ -13616,11 +13772,11 @@
             <PHON kindOf="standard">balaj</PHON>
             <TRANSL xml:lang="zho">非常；真正的</TRANSL>
         </W>
-        <W id="1260-1267-alt">
-            <FORM kindOf="original">knhmuc</FORM>
-            <PHON kindOf="original">knħmuʦ</PHON>
-            <FORM kindOf="standard">knhmuc</FORM>
-            <PHON kindOf="standard">knħmuʦ</PHON>
+        <W id="1260-1271-alt">
+            <FORM kindOf="original">khmti</FORM>
+            <PHON kindOf="original">kħmti</PHON>
+            <FORM kindOf="standard">khmti</FORM>
+            <PHON kindOf="standard">kħmti</PHON>
             <TRANSL xml:lang="zho">隨便</TRANSL>
         </W>
         <W id="1260-1268-alt">
@@ -13629,6 +13785,13 @@
             <FORM kindOf="standard">musa</FORM>
             <PHON kindOf="standard">musa</PHON>
             <TRANSL xml:lang="zho">去，到</TRANSL>
+        </W>
+        <W id="1260-1272-alt">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
         </W>
         <W id="1260-1269-alt">
             <FORM kindOf="original">nganguc</FORM>
@@ -13646,10 +13809,10 @@
         </W>
     </S>
     <S id="1271">
-        <FORM kindOf="original">Iq wa! Qmlahang nami nanaq.</FORM>
-        <PHON kindOf="original">iq wa qmlaħaŋ nami nanaq</PHON>
-        <FORM kindOf="standard">Iq wa! Qmlahang nami nanaq.</FORM>
-        <PHON kindOf="standard">iq wa qmlaħaŋ nami nanaq</PHON>
+        <FORM kindOf="original">Iq wa! Qmlahang nami nanaq ka yami.</FORM>
+        <PHON kindOf="original">iq wa qmlaħaŋ nami nanaq ka jami</PHON>
+        <FORM kindOf="standard">Iq wa! Qmlahang nami nanaq ka yami.</FORM>
+        <PHON kindOf="standard">iq wa qmlaħaŋ nami nanaq ka jami</PHON>
         <TRANSL xml:lang="zho">是的！我們自己會小心。</TRANSL>
         <W id="1271-1272">
             <FORM kindOf="original">Iq</FORM>
@@ -13690,6 +13853,19 @@
             <PHON kindOf="standard">nanaq</PHON>
             <TRANSL xml:lang="zho">自己</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1271-1276.wav" url="https://web.klokah.tw/ninew/sound/22/04/09-C-4-5.mp3" start="0" end="1.21"/>
+        </W>
+        <W id="1271-1278">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
+        </W>
+        <W id="1271-1279">
+            <FORM kindOf="original">yami</FORM>
+            <PHON kindOf="original">jami</PHON>
+            <FORM kindOf="standard">yami</FORM>
+            <PHON kindOf="standard">jami</PHON>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1271.wav" url="https://web.klokah.tw/ninew/sound/22/04/09-B-4.mp3" start="0" end="4.3"/>
     </S>
@@ -13812,18 +13988,24 @@
         </W>
     </S>
     <S id="1286">
-        <FORM kindOf="original">Qpurang mcaas, embanah mi msama kana ka ddwiyaq.</FORM>
-        <PHON kindOf="original">qpuɾaŋ mʦaas [e|ə]mbanaħ mi msama kana ka ddwijaq</PHON>
-        <FORM kindOf="standard">Qpurang mcaas, embanah mi msama kana ka ddwiyaq.</FORM>
-        <PHON kindOf="standard">qpuɾaŋ mʦaas [e|ə]mbanaħ mi msama kana ka ddwijaq</PHON>
+        <FORM kindOf="original">Qnprangan rrakaw mcaas, mbanah mi msama kana ka ddwiyaq.</FORM>
+        <PHON kindOf="original">qnpɾaŋan ɾɾakaw mʦaas mbanaħ mi msama kana ka ddwijaq</PHON>
+        <FORM kindOf="standard">Qnprangan rrakaw mcaas, mbanah mi msama kana ka ddwiyaq.</FORM>
+        <PHON kindOf="standard">qnpɾaŋan ɾɾakaw mʦaas mbanaħ mi msama kana ka ddwijaq</PHON>
         <TRANSL xml:lang="zho">群山都佈滿黃色、紅色、綠色。</TRANSL>
-        <W id="1286-1287">
-            <FORM kindOf="original">Qpurang</FORM>
-            <PHON kindOf="original">qpuɾaŋ</PHON>
-            <FORM kindOf="standard">Qpurang</FORM>
-            <PHON kindOf="standard">qpuɾaŋ</PHON>
+        <W id="1286-1295">
+            <FORM kindOf="original">Qnprangan</FORM>
+            <PHON kindOf="original">qnpɾaŋan</PHON>
+            <FORM kindOf="standard">Qnprangan</FORM>
+            <PHON kindOf="standard">qnpɾaŋan</PHON>
             <TRANSL xml:lang="zho">佈滿</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1286-1287.wav" url="https://web.klokah.tw/ninew/sound/22/04/10-C-2-1.mp3" start="0" end="1.21"/>
+        </W>
+        <W id="1286-1296">
+            <FORM kindOf="original">rrakaw</FORM>
+            <PHON kindOf="original">ɾɾakaw</PHON>
+            <FORM kindOf="standard">rrakaw</FORM>
+            <PHON kindOf="standard">ɾɾakaw</PHON>
+            <TRANSL xml:lang="zho">顏色</TRANSL>
         </W>
         <W id="1286-1288">
             <FORM kindOf="original">mcaas</FORM>
@@ -13834,10 +14016,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1286-1288.wav" url="https://web.klokah.tw/ninew/sound/22/04/10-C-2-2.mp3" start="0" end="1.45"/>
         </W>
         <W id="1286-1289">
-            <FORM kindOf="original">embanah</FORM>
-            <PHON kindOf="original">[e|ə]mbanaħ</PHON>
-            <FORM kindOf="standard">embanah</FORM>
-            <PHON kindOf="standard">[e|ə]mbanaħ</PHON>
+            <FORM kindOf="original">mbanah</FORM>
+            <PHON kindOf="original">mbanaħ</PHON>
+            <FORM kindOf="standard">mbanah</FORM>
+            <PHON kindOf="standard">mbanaħ</PHON>
             <TRANSL xml:lang="zho">紅色</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1286-1289.wav" url="https://web.klokah.tw/ninew/sound/22/04/10-C-2-3.mp3" start="0" end="1.42"/>
         </W>
@@ -13956,18 +14138,17 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1295.wav" url="https://web.klokah.tw/ninew/sound/22/04/10-B-3.mp3" start="0" end="7.16"/>
     </S>
     <S id="1304">
-        <FORM kindOf="original">Ini biyaw htngayan mudu ka brunguy dha.</FORM>
-        <PHON kindOf="original">ini bijaw ħtŋajan mudu ka bɾuŋuj dħa</PHON>
-        <FORM kindOf="standard">Ini biyaw htngayan mudu ka brunguy dha.</FORM>
-        <PHON kindOf="standard">ini bijaw ħtŋajan mudu ka bɾuŋuj dħa</PHON>
+        <FORM kindOf="original">Ini dha biyaw htngayan mudu ka brunguy dha.</FORM>
+        <PHON kindOf="original">ini dħa bijaw ħtŋajan mudu ka bɾuŋuj dħa</PHON>
+        <FORM kindOf="standard">Ini dha biyaw htngayan mudu ka brunguy dha.</FORM>
+        <PHON kindOf="standard">ini dħa bijaw ħtŋajan mudu ka bɾuŋuj dħa</PHON>
         <TRANSL xml:lang="zho">他們的揹簍很快地就裝滿了橘子。</TRANSL>
-        <W id="1304-1305">
-            <FORM kindOf="original">Ini biyaw</FORM>
-            <PHON kindOf="original">ini bijaw</PHON>
-            <FORM kindOf="standard">Ini biyaw</FORM>
-            <PHON kindOf="standard">ini bijaw</PHON>
-            <TRANSL xml:lang="zho">很快地；一下子</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1304-1305.wav" url="https://web.klokah.tw/ninew/sound/22/04/10-C-4-1.mp3" start="0" end="1.54"/>
+        <W id="1304-1311">
+            <FORM kindOf="original">Ini dha biyaw</FORM>
+            <PHON kindOf="original">ini dħa bijaw</PHON>
+            <FORM kindOf="standard">Ini dha biyaw</FORM>
+            <PHON kindOf="standard">ini dħa bijaw</PHON>
+            <TRANSL xml:lang="zho">快速</TRANSL>
         </W>
         <W id="1304-1306">
             <FORM kindOf="original">htngayan</FORM>
@@ -14175,10 +14356,10 @@
         </W>
     </S>
     <S id="1322">
-        <FORM kindOf="original">Hqulun nami sapah nniqan kana ka buwax mniq babaw dxral mi kuwi mniq truma qhuni.</FORM>
-        <PHON kindOf="original">ħqulun nami sapaħ nniqan kana ka buwax mniq babaw dxɾal mi kuwi mniq tɾuma qħuni</PHON>
-        <FORM kindOf="standard">Hqulun nami sapah nniqan kana ka buwax mniq babaw dxral mi kuwi mniq truma qhuni.</FORM>
-        <PHON kindOf="standard">ħqulun nami sapaħ nniqan kana ka buwax mniq babaw dxɾal mi kuwi mniq tɾuma qħuni</PHON>
+        <FORM kindOf="original">Hqulun nami sapah nniqan kana ka buwax mniq babaw dxral mi kuwi mniq ruma qhuni.</FORM>
+        <PHON kindOf="original">ħqulun nami sapaħ nniqan kana ka buwax mniq babaw dxɾal mi kuwi mniq ɾuma qħuni</PHON>
+        <FORM kindOf="standard">Hqulun nami sapah nniqan kana ka buwax mniq babaw dxral mi kuwi mniq ruma qhuni.</FORM>
+        <PHON kindOf="standard">ħqulun nami sapaħ nniqan kana ka buwax mniq babaw dxɾal mi kuwi mniq ɾuma qħuni</PHON>
         <TRANSL xml:lang="zho">在地上的米粒和樹下的蟲，我們都搬回去。</TRANSL>
         <W id="1322-1323">
             <FORM kindOf="original">Hqulun</FORM>
@@ -14284,13 +14465,12 @@
             <TRANSL xml:lang="zho">在</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1322-1335.wav" url="https://web.klokah.tw/ninew/sound/22/05/01-C-2-13.mp3" start="0" end="1.04"/>
         </W>
-        <W id="1322-1336">
-            <FORM kindOf="original">truma</FORM>
-            <PHON kindOf="original">tɾuma</PHON>
-            <FORM kindOf="standard">truma</FORM>
-            <PHON kindOf="standard">tɾuma</PHON>
+        <W id="1322-1338">
+            <FORM kindOf="original">ruma</FORM>
+            <PHON kindOf="original">ɾuma</PHON>
+            <FORM kindOf="standard">ruma</FORM>
+            <PHON kindOf="standard">ɾuma</PHON>
             <TRANSL xml:lang="zho">下方；底下</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1322-1336.wav" url="https://web.klokah.tw/ninew/sound/22/05/01-C-2-14.mp3" start="0" end="1.13"/>
         </W>
         <W id="1322-1337">
             <FORM kindOf="original">qhuni</FORM>
@@ -14729,10 +14909,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1375.wav" url="https://web.klokah.tw/ninew/sound/22/05/02-B-5.mp3" start="0" end="9.97"/>
     </S>
     <S id="1386">
-        <FORM kindOf="original">Tmdxral qmpah ka tama mu, muriq bay qmpah qmpahan kddiyax ka hiya.</FORM>
-        <PHON kindOf="original">tmdxɾal qmpaħ ka tama mu muɾiq baj qmpaħ qmpaħan kddijax ka ħija</PHON>
-        <FORM kindOf="standard">Tmdxral qmpah ka tama mu, muriq bay qmpah qmpahan kddiyax ka hiya.</FORM>
-        <PHON kindOf="standard">tmdxɾal qmpaħ ka tama mu muɾiq baj qmpaħ qmpaħan kddijax ka ħija</PHON>
+        <FORM kindOf="original">Tmdxral qmpah ka tama mu, muriq bay qmpah qnpahan kddiyax ka hiya.</FORM>
+        <PHON kindOf="original">tmdxɾal qmpaħ ka tama mu muɾiq baj qmpaħ qnpaħan kddijax ka ħija</PHON>
+        <FORM kindOf="standard">Tmdxral qmpah ka tama mu, muriq bay qmpah qnpahan kddiyax ka hiya.</FORM>
+        <PHON kindOf="standard">tmdxɾal qmpaħ ka tama mu muɾiq baj qmpaħ qnpaħan kddijax ka ħija</PHON>
         <TRANSL xml:lang="zho">我的爸爸是一位農夫，每天在田裡工作得很辛苦。</TRANSL>
         <W id="1386-1387">
             <FORM kindOf="original">Tmdxral qmpah</FORM>
@@ -14790,10 +14970,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1386-1393.wav" url="https://web.klokah.tw/ninew/sound/22/05/03-C-1-7.mp3" start="0" end="1.01"/>
         </W>
         <W id="1386-1394">
-            <FORM kindOf="original">qmpahan</FORM>
-            <PHON kindOf="original">qmpaħan</PHON>
-            <FORM kindOf="standard">qmpahan</FORM>
-            <PHON kindOf="standard">qmpaħan</PHON>
+            <FORM kindOf="original">qnpahan</FORM>
+            <PHON kindOf="original">qnpaħan</PHON>
+            <FORM kindOf="standard">qnpahan</FORM>
+            <PHON kindOf="standard">qnpaħan</PHON>
             <TRANSL xml:lang="zho">田地</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1386-1394.wav" url="https://web.klokah.tw/ninew/sound/22/05/03-C-1-8.mp3" start="0" end="1.28"/>
         </W>
@@ -14823,10 +15003,10 @@
         </W>
     </S>
     <S id="1386-alt">
-        <FORM kindOf="original">Tmdxral qmpah ka tama mu, muriq balay qmpah qmpahan kddiyax ka hiya.</FORM>
-        <PHON kindOf="original">tmdxɾal qmpaħ ka tama mu muɾiq balaj qmpaħ qmpaħan kddijax ka ħija</PHON>
-        <FORM kindOf="standard">Tmdxral qmpah ka tama mu, muriq balay qmpah qmpahan kddiyax ka hiya.</FORM>
-        <PHON kindOf="standard">tmdxɾal qmpaħ ka tama mu muɾiq balaj qmpaħ qmpaħan kddijax ka ħija</PHON>
+        <FORM kindOf="original">Tmdxral qmpah ka tama mu, muriq balay qmpah qnpahan kddiyax ka hiya.</FORM>
+        <PHON kindOf="original">tmdxɾal qmpaħ ka tama mu muɾiq balaj qmpaħ qnpaħan kddijax ka ħija</PHON>
+        <FORM kindOf="standard">Tmdxral qmpah ka tama mu, muriq balay qmpah qnpahan kddiyax ka hiya.</FORM>
+        <PHON kindOf="standard">tmdxɾal qmpaħ ka tama mu muɾiq balaj qmpaħ qnpaħan kddijax ka ħija</PHON>
         <TRANSL xml:lang="zho">我的爸爸是一位農夫，每天在田裡工作得很辛苦。</TRANSL>
         <W id="1386-1387-alt">
             <FORM kindOf="original">Tmdxral qmpah</FORM>
@@ -14878,10 +15058,10 @@
             <TRANSL xml:lang="zho">工作</TRANSL>
         </W>
         <W id="1386-1394-alt">
-            <FORM kindOf="original">qmpahan</FORM>
-            <PHON kindOf="original">qmpaħan</PHON>
-            <FORM kindOf="standard">qmpahan</FORM>
-            <PHON kindOf="standard">qmpaħan</PHON>
+            <FORM kindOf="original">qnpahan</FORM>
+            <PHON kindOf="original">qnpaħan</PHON>
+            <FORM kindOf="standard">qnpahan</FORM>
+            <PHON kindOf="standard">qnpaħan</PHON>
             <TRANSL xml:lang="zho">田地</TRANSL>
         </W>
         <W id="1386-1395-alt">
@@ -15174,10 +15354,10 @@
         </W>
     </S>
     <S id="1417">
-        <FORM kindOf="original">Manu so kiya u kari bay kntiyan na payay qmpahan kngkawas cnduray mi thhulis mqaras ka lnglungan na uri.</FORM>
-        <PHON kindOf="original">manu so kija u kaɾi baj kntijan na pajaj qmpaħan kŋkawas ʦnduɾaj mi tħħulis mqaɾas ka lŋluŋan na uɾi</PHON>
-        <FORM kindOf="standard">Manu so kiya u kari bay kntiyan na payay qmpahan kngkawas cnduray mi thhulis mqaras ka lnglungan na uri.</FORM>
-        <PHON kindOf="standard">manu so kija u kaɾi baj kntijan na pajaj qmpaħan kŋkawas ʦnduɾaj mi tħħulis mqaɾas ka lŋluŋan na uɾi</PHON>
+        <FORM kindOf="original">Manu so kiya u kari bay kntiyan na payay qnpahan kngkawas cnduray mi thhulis mqaras ka lnglungan na uri.</FORM>
+        <PHON kindOf="original">manu so kija u kaɾi baj kntijan na pajaj qnpaħan kŋkawas ʦnduɾaj mi tħħulis mqaɾas ka lŋluŋan na uɾi</PHON>
+        <FORM kindOf="standard">Manu so kiya u kari bay kntiyan na payay qnpahan kngkawas cnduray mi thhulis mqaras ka lnglungan na uri.</FORM>
+        <PHON kindOf="standard">manu so kija u kaɾi baj kntijan na pajaj qnpaħan kŋkawas ʦnduɾaj mi tħħulis mqaɾas ka lŋluŋan na uɾi</PHON>
         <TRANSL xml:lang="zho">所以近年來他的稻米豐收，他的心中也高興地微笑著。</TRANSL>
         <W id="1417-1418">
             <FORM kindOf="original">Manu so kiya u</FORM>
@@ -15219,10 +15399,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1417-1422.wav" url="https://web.klokah.tw/ninew/sound/22/05/03-C-3-5.mp3" start="0" end="0.85"/>
         </W>
         <W id="1417-1423">
-            <FORM kindOf="original">qmpahan</FORM>
-            <PHON kindOf="original">qmpaħan</PHON>
-            <FORM kindOf="standard">qmpahan</FORM>
-            <PHON kindOf="standard">qmpaħan</PHON>
+            <FORM kindOf="original">qnpahan</FORM>
+            <PHON kindOf="original">qnpaħan</PHON>
+            <FORM kindOf="standard">qnpahan</FORM>
+            <PHON kindOf="standard">qnpaħan</PHON>
             <TRANSL xml:lang="zho">田地</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1417-1423.wav" url="https://web.klokah.tw/ninew/sound/22/05/03-C-3-6.mp3" start="0" end="1.4"/>
         </W>
@@ -15300,10 +15480,10 @@
         </W>
     </S>
     <S id="1417-alt">
-        <FORM kindOf="original">Manu so kiya u kari balay kntiyan na payay qmpahan kngkawas cnduray mi thhulis mqaras ka lnglungan na uri.</FORM>
-        <PHON kindOf="original">manu so kija u kaɾi balaj kntijan na pajaj qmpaħan kŋkawas ʦnduɾaj mi tħħulis mqaɾas ka lŋluŋan na uɾi</PHON>
-        <FORM kindOf="standard">Manu so kiya u kari balay kntiyan na payay qmpahan kngkawas cnduray mi thhulis mqaras ka lnglungan na uri.</FORM>
-        <PHON kindOf="standard">manu so kija u kaɾi balaj kntijan na pajaj qmpaħan kŋkawas ʦnduɾaj mi tħħulis mqaɾas ka lŋluŋan na uɾi</PHON>
+        <FORM kindOf="original">Manu so kiya u kari balay kntiyan na payay qnpahan kngkawas cnduray mi thhulis mqaras ka lnglungan na uri.</FORM>
+        <PHON kindOf="original">manu so kija u kaɾi balaj kntijan na pajaj qnpaħan kŋkawas ʦnduɾaj mi tħħulis mqaɾas ka lŋluŋan na uɾi</PHON>
+        <FORM kindOf="standard">Manu so kiya u kari balay kntiyan na payay qnpahan kngkawas cnduray mi thhulis mqaras ka lnglungan na uri.</FORM>
+        <PHON kindOf="standard">manu so kija u kaɾi balaj kntijan na pajaj qnpaħan kŋkawas ʦnduɾaj mi tħħulis mqaɾas ka lŋluŋan na uɾi</PHON>
         <TRANSL xml:lang="zho">所以近年來他的稻米豐收，他的心中也高興地微笑著。</TRANSL>
         <W id="1417-1418-alt">
             <FORM kindOf="original">Manu so kiya u</FORM>
@@ -15341,10 +15521,10 @@
             <TRANSL xml:lang="zho">稻米</TRANSL>
         </W>
         <W id="1417-1423-alt">
-            <FORM kindOf="original">qmpahan</FORM>
-            <PHON kindOf="original">qmpaħan</PHON>
-            <FORM kindOf="standard">qmpahan</FORM>
-            <PHON kindOf="standard">qmpaħan</PHON>
+            <FORM kindOf="original">qnpahan</FORM>
+            <PHON kindOf="original">qnpaħan</PHON>
+            <FORM kindOf="standard">qnpahan</FORM>
+            <PHON kindOf="standard">qnpaħan</PHON>
             <TRANSL xml:lang="zho">田地</TRANSL>
         </W>
         <W id="1417-1424-alt">
@@ -15412,10 +15592,10 @@
         </W>
     </S>
     <S id="1433">
-        <FORM kindOf="original">Niqan kingal ddeynsiya mu ka yaku, ppaan mu musa muyas patas kddiyax ka hiya.</FORM>
-        <PHON kindOf="original">niqan kiŋal ddensija mu ka jaku ppaan mu musa mujas patas kddijax ka ħija</PHON>
-        <FORM kindOf="standard">Niqan kingal ddeynsiya mu ka yaku, ppaan mu musa muyas patas kddiyax ka hiya.</FORM>
-        <PHON kindOf="standard">niqan kiŋal ddensija mu ka jaku ppaan mu musa mujas patas kddijax ka ħija</PHON>
+        <FORM kindOf="original">Niqan kingal ddeynsya mu ka yaku, ppaan mu musa muyas patas kddiyax ka hiya.</FORM>
+        <PHON kindOf="original">niqan kiŋal ddensja mu ka jaku ppaan mu musa mujas patas kddijax ka ħija</PHON>
+        <FORM kindOf="standard">Niqan kingal ddeynsya mu ka yaku, ppaan mu musa muyas patas kddiyax ka hiya.</FORM>
+        <PHON kindOf="standard">niqan kiŋal ddensja mu ka jaku ppaan mu musa mujas patas kddijax ka ħija</PHON>
         <TRANSL xml:lang="zho">我有一台腳踏車，我每天騎著它上學。</TRANSL>
         <W id="1433-1434">
             <FORM kindOf="original">Niqan</FORM>
@@ -15434,10 +15614,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1433-1435.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-1-2.mp3" start="0" end="0.75"/>
         </W>
         <W id="1433-1436">
-            <FORM kindOf="original">ddeynsiya</FORM>
-            <PHON kindOf="original">ddensija</PHON>
-            <FORM kindOf="standard">ddeynsiya</FORM>
-            <PHON kindOf="standard">ddensija</PHON>
+            <FORM kindOf="original">ddeynsya</FORM>
+            <PHON kindOf="original">ddensja</PHON>
+            <FORM kindOf="standard">ddeynsya</FORM>
+            <PHON kindOf="standard">ddensja</PHON>
             <TRANSL xml:lang="zho">腳踏車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1433-1436.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-1-3.mp3" start="0" end="1.01"/>
         </W>
@@ -15522,10 +15702,10 @@
         </W>
     </S>
     <S id="1433-alt">
-        <FORM kindOf="original">Niqan kingal ddeynsiya mu ka yaku, ppaan mu musa matas patas kddiyax ka hiya.</FORM>
-        <PHON kindOf="original">niqan kiŋal ddensija mu ka jaku ppaan mu musa matas patas kddijax ka ħija</PHON>
-        <FORM kindOf="standard">Niqan kingal ddeynsiya mu ka yaku, ppaan mu musa matas patas kddiyax ka hiya.</FORM>
-        <PHON kindOf="standard">niqan kiŋal ddensija mu ka jaku ppaan mu musa matas patas kddijax ka ħija</PHON>
+        <FORM kindOf="original">Niqan kingal ddeynsya mu ka yaku, ppaan mu musa matas patas kddiyax ka hiya.</FORM>
+        <PHON kindOf="original">niqan kiŋal ddensja mu ka jaku ppaan mu musa matas patas kddijax ka ħija</PHON>
+        <FORM kindOf="standard">Niqan kingal ddeynsya mu ka yaku, ppaan mu musa matas patas kddiyax ka hiya.</FORM>
+        <PHON kindOf="standard">niqan kiŋal ddensja mu ka jaku ppaan mu musa matas patas kddijax ka ħija</PHON>
         <TRANSL xml:lang="zho">我有一台腳踏車，我每天騎著它上學。</TRANSL>
         <W id="1433-1434-alt">
             <FORM kindOf="original">Niqan</FORM>
@@ -15542,10 +15722,10 @@
             <TRANSL xml:lang="zho">一</TRANSL>
         </W>
         <W id="1433-1436-alt">
-            <FORM kindOf="original">ddeynsiya</FORM>
-            <PHON kindOf="original">ddensija</PHON>
-            <FORM kindOf="standard">ddeynsiya</FORM>
-            <PHON kindOf="standard">ddensija</PHON>
+            <FORM kindOf="original">ddeynsya</FORM>
+            <PHON kindOf="original">ddensja</PHON>
+            <FORM kindOf="standard">ddeynsya</FORM>
+            <PHON kindOf="standard">ddensja</PHON>
             <TRANSL xml:lang="zho">腳踏車</TRANSL>
         </W>
         <W id="1433-1437-alt">
@@ -15620,10 +15800,10 @@
         </W>
     </S>
     <S id="1447">
-        <FORM kindOf="original">Niqan kingal diyax, paapa ku ddeynsiya musa payasn ciida, muda naqah elu ka ddeynsiya mu da.</FORM>
-        <PHON kindOf="original">niqan kiŋal dijax paapa ku ddensija musa pajasn ʦiida muda naqaħ [e|ə]lu ka ddensija mu da</PHON>
-        <FORM kindOf="standard">Niqan kingal diyax, paapa ku ddeynsiya musa payasn ciida, muda naqah elu ka ddeynsiya mu da.</FORM>
-        <PHON kindOf="standard">niqan kiŋal dijax paapa ku ddensija musa pajasn ʦiida muda naqaħ [e|ə]lu ka ddensija mu da</PHON>
+        <FORM kindOf="original">Niqan kingal diyax, paapa ku ddeynsya musa pyasan ciida, muda naqah elu ka ddeynsya mu da.</FORM>
+        <PHON kindOf="original">niqan kiŋal dijax paapa ku ddensja musa pjasan ʦiida muda naqaħ [e|ə]lu ka ddensja mu da</PHON>
+        <FORM kindOf="standard">Niqan kingal diyax, paapa ku ddeynsya musa pyasan ciida, muda naqah elu ka ddeynsya mu da.</FORM>
+        <PHON kindOf="standard">niqan kiŋal dijax paapa ku ddensja musa pjasan ʦiida muda naqaħ [e|ə]lu ka ddensja mu da</PHON>
         <TRANSL xml:lang="zho">有一天，我騎腳踏車上學時，我的腳踏車在路上壞掉了。</TRANSL>
         <W id="1447-1448">
             <FORM kindOf="original">Niqan</FORM>
@@ -15666,10 +15846,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1447-1452.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-2-5.mp3" start="0" end="0.68"/>
         </W>
         <W id="1447-1453">
-            <FORM kindOf="original">ddeynsiya</FORM>
-            <PHON kindOf="original">ddensija</PHON>
-            <FORM kindOf="standard">ddeynsiya</FORM>
-            <PHON kindOf="standard">ddensija</PHON>
+            <FORM kindOf="original">ddeynsya</FORM>
+            <PHON kindOf="original">ddensja</PHON>
+            <FORM kindOf="standard">ddeynsya</FORM>
+            <PHON kindOf="standard">ddensja</PHON>
             <TRANSL xml:lang="zho">腳踏車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1447-1453.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-2-6.mp3" start="0" end="1.06"/>
         </W>
@@ -15732,10 +15912,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1447-1460.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-2-13.mp3" start="0" end="0.68"/>
         </W>
         <W id="1447-1461">
-            <FORM kindOf="original">ddeynsiya</FORM>
-            <PHON kindOf="original">ddensija</PHON>
-            <FORM kindOf="standard">ddeynsiya</FORM>
-            <PHON kindOf="standard">ddensija</PHON>
+            <FORM kindOf="original">ddeynsya</FORM>
+            <PHON kindOf="original">ddensja</PHON>
+            <FORM kindOf="standard">ddeynsya</FORM>
+            <PHON kindOf="standard">ddensja</PHON>
             <TRANSL xml:lang="zho">腳踏車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1447-1461.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-2-14.mp3" start="0" end="0.94"/>
         </W>
@@ -15755,133 +15935,13 @@
             <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1447-1463.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-2-16.mp3" start="0" end="0.65"/>
         </W>
-    </S>
-    <S id="1447-alt">
-        <FORM kindOf="original">Niqan kingal diyax, paapa ku ddeynsiya musa ptasan ciida, muda naqah elu ka ddeynsiya mu da.</FORM>
-        <PHON kindOf="original">niqan kiŋal dijax paapa ku ddensija musa ptasan ʦiida muda naqaħ [e|ə]lu ka ddensija mu da</PHON>
-        <FORM kindOf="standard">Niqan kingal diyax, paapa ku ddeynsiya musa ptasan ciida, muda naqah elu ka ddeynsiya mu da.</FORM>
-        <PHON kindOf="standard">niqan kiŋal dijax paapa ku ddensija musa ptasan ʦiida muda naqaħ [e|ə]lu ka ddensija mu da</PHON>
-        <TRANSL xml:lang="zho">有一天，我騎腳踏車上學時，我的腳踏車在路上壞掉了。</TRANSL>
-        <W id="1447-1448-alt">
-            <FORM kindOf="original">Niqan</FORM>
-            <PHON kindOf="original">niqan</PHON>
-            <FORM kindOf="standard">Niqan</FORM>
-            <PHON kindOf="standard">niqan</PHON>
-            <TRANSL xml:lang="zho">有</TRANSL>
-        </W>
-        <W id="1447-1449-alt">
-            <FORM kindOf="original">kingal</FORM>
-            <PHON kindOf="original">kiŋal</PHON>
-            <FORM kindOf="standard">kingal</FORM>
-            <PHON kindOf="standard">kiŋal</PHON>
-            <TRANSL xml:lang="zho">一</TRANSL>
-        </W>
-        <W id="1447-1450-alt">
-            <FORM kindOf="original">diyax</FORM>
-            <PHON kindOf="original">dijax</PHON>
-            <FORM kindOf="standard">diyax</FORM>
-            <PHON kindOf="standard">dijax</PHON>
-            <TRANSL xml:lang="zho">天；日</TRANSL>
-        </W>
-        <W id="1447-1451-alt">
-            <FORM kindOf="original">paapa</FORM>
-            <PHON kindOf="original">paapa</PHON>
-            <FORM kindOf="standard">paapa</FORM>
-            <PHON kindOf="standard">paapa</PHON>
-            <TRANSL xml:lang="zho">搭；騎</TRANSL>
-        </W>
-        <W id="1447-1452-alt">
-            <FORM kindOf="original">ku</FORM>
-            <PHON kindOf="original">ku</PHON>
-            <FORM kindOf="standard">ku</FORM>
-            <PHON kindOf="standard">ku</PHON>
-            <TRANSL xml:lang="zho">我</TRANSL>
-        </W>
-        <W id="1447-1453-alt">
-            <FORM kindOf="original">ddeynsiya</FORM>
-            <PHON kindOf="original">ddensija</PHON>
-            <FORM kindOf="standard">ddeynsiya</FORM>
-            <PHON kindOf="standard">ddensija</PHON>
-            <TRANSL xml:lang="zho">腳踏車</TRANSL>
-        </W>
-        <W id="1447-1454-alt">
-            <FORM kindOf="original">musa</FORM>
-            <PHON kindOf="original">musa</PHON>
-            <FORM kindOf="standard">musa</FORM>
-            <PHON kindOf="standard">musa</PHON>
-            <TRANSL xml:lang="zho">去，到</TRANSL>
-        </W>
-        <W id="1447-1455-alt">
-            <FORM kindOf="original">pyasan</FORM>
-            <PHON kindOf="original">pjasan</PHON>
-            <FORM kindOf="original" ver="alt">ptasan</FORM>
-            <FORM kindOf="standard">pyasan</FORM>
-            <PHON kindOf="standard">pjasan</PHON>
-            <FORM kindOf="standard" ver="alt">ptasan</FORM>
-            <TRANSL xml:lang="zho">學校；上課</TRANSL>
-        </W>
-        <W id="1447-1456-alt">
-            <FORM kindOf="original">ciida</FORM>
-            <PHON kindOf="original">ʦiida</PHON>
-            <FORM kindOf="standard">ciida</FORM>
-            <PHON kindOf="standard">ʦiida</PHON>
-            <TRANSL xml:lang="zho">當時</TRANSL>
-        </W>
-        <W id="1447-1457-alt">
-            <FORM kindOf="original">muda</FORM>
-            <PHON kindOf="original">muda</PHON>
-            <FORM kindOf="standard">muda</FORM>
-            <PHON kindOf="standard">muda</PHON>
-            <TRANSL xml:lang="zho">經過</TRANSL>
-        </W>
-        <W id="1447-1458-alt">
-            <FORM kindOf="original">naqah</FORM>
-            <PHON kindOf="original">naqaħ</PHON>
-            <FORM kindOf="standard">naqah</FORM>
-            <PHON kindOf="standard">naqaħ</PHON>
-            <TRANSL xml:lang="zho">壞掉</TRANSL>
-        </W>
-        <W id="1447-1459-alt">
-            <FORM kindOf="original">elu</FORM>
-            <PHON kindOf="original">[e|ə]lu</PHON>
-            <FORM kindOf="standard">elu</FORM>
-            <PHON kindOf="standard">[e|ə]lu</PHON>
-            <TRANSL xml:lang="zho">路上</TRANSL>
-        </W>
-        <W id="1447-1460-alt">
-            <FORM kindOf="original">ka</FORM>
-            <PHON kindOf="original">ka</PHON>
-            <FORM kindOf="standard">ka</FORM>
-            <PHON kindOf="standard">ka</PHON>
-            <TRANSL xml:lang="zho">[主]</TRANSL>
-        </W>
-        <W id="1447-1461-alt">
-            <FORM kindOf="original">ddeynsiya</FORM>
-            <PHON kindOf="original">ddensija</PHON>
-            <FORM kindOf="standard">ddeynsiya</FORM>
-            <PHON kindOf="standard">ddensija</PHON>
-            <TRANSL xml:lang="zho">腳踏車</TRANSL>
-        </W>
-        <W id="1447-1462-alt">
-            <FORM kindOf="original">mu</FORM>
-            <PHON kindOf="original">mu</PHON>
-            <FORM kindOf="standard">mu</FORM>
-            <PHON kindOf="standard">mu</PHON>
-            <TRANSL xml:lang="zho">我的</TRANSL>
-        </W>
-        <W id="1447-1463-alt">
-            <FORM kindOf="original">da</FORM>
-            <PHON kindOf="original">da</PHON>
-            <FORM kindOf="standard">da</FORM>
-            <PHON kindOf="standard">da</PHON>
-            <TRANSL xml:lang="zho">[助]</TRANSL>
-        </W>
+        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1447.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-B-2.mp3" start="0" end="25.52"/>
     </S>
     <S id="1464">
-        <FORM kindOf="original">Pklu bay muda hiya ka kingal malu lnglungan sediq, wada na dyawan smalu ka ddeynsiya mu da.</FORM>
-        <PHON kindOf="original">pklu baj muda ħija ka kiŋal malu lŋluŋan s[e|ə]diq wada na djawan smalu ka ddensija mu da</PHON>
-        <FORM kindOf="standard">Pklu bay muda hiya ka kingal malu lnglungan sediq, wada na dyawan smalu ka ddeynsiya mu da.</FORM>
-        <PHON kindOf="standard">pklu baj muda ħija ka kiŋal malu lŋluŋan s[e|ə]diq wada na djawan smalu ka ddensija mu da</PHON>
+        <FORM kindOf="original">Pklu bay muda hiya ka kingal malu lnglungan sediq, wada na dyawan smalu ka ddeynsya mu da.</FORM>
+        <PHON kindOf="original">pklu baj muda ħija ka kiŋal malu lŋluŋan s[e|ə]diq wada na djawan smalu ka ddensja mu da</PHON>
+        <FORM kindOf="standard">Pklu bay muda hiya ka kingal malu lnglungan sediq, wada na dyawan smalu ka ddeynsya mu da.</FORM>
+        <PHON kindOf="standard">pklu baj muda ħija ka kiŋal malu lŋluŋan s[e|ə]diq wada na djawan smalu ka ddensja mu da</PHON>
         <TRANSL xml:lang="zho">剛好有一位好心的人經過那裡，他幫我修了我的腳踏車。</TRANSL>
         <W id="1464-1465">
             <FORM kindOf="original">Pklu bay</FORM>
@@ -15987,10 +16047,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1464-1477.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-3-13.mp3" start="0" end="0.73"/>
         </W>
         <W id="1464-1478">
-            <FORM kindOf="original">ddeynsiya</FORM>
-            <PHON kindOf="original">ddensija</PHON>
-            <FORM kindOf="standard">ddeynsiya</FORM>
-            <PHON kindOf="standard">ddensija</PHON>
+            <FORM kindOf="original">ddeynsya</FORM>
+            <PHON kindOf="original">ddensja</PHON>
+            <FORM kindOf="standard">ddeynsya</FORM>
+            <PHON kindOf="standard">ddensja</PHON>
             <TRANSL xml:lang="zho">腳踏車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1464-1478.wav" url="https://web.klokah.tw/ninew/sound/22/05/04-C-3-14.mp3" start="0" end="1.11"/>
         </W>
@@ -16012,10 +16072,10 @@
         </W>
     </S>
     <S id="1464-alt">
-        <FORM kindOf="original">Pklu balay muda hiya ka kingal malu lnglungan sediq, wada na dyawan smalu ka ddeynsiya mu da.</FORM>
-        <PHON kindOf="original">pklu balaj muda ħija ka kiŋal malu lŋluŋan s[e|ə]diq wada na djawan smalu ka ddensija mu da</PHON>
-        <FORM kindOf="standard">Pklu balay muda hiya ka kingal malu lnglungan sediq, wada na dyawan smalu ka ddeynsiya mu da.</FORM>
-        <PHON kindOf="standard">pklu balaj muda ħija ka kiŋal malu lŋluŋan s[e|ə]diq wada na djawan smalu ka ddensija mu da</PHON>
+        <FORM kindOf="original">Pklu balay muda hiya ka kingal malu lnglungan sediq, wada na dyawan smalu ka ddeynsya mu da.</FORM>
+        <PHON kindOf="original">pklu balaj muda ħija ka kiŋal malu lŋluŋan s[e|ə]diq wada na djawan smalu ka ddensja mu da</PHON>
+        <FORM kindOf="standard">Pklu balay muda hiya ka kingal malu lnglungan sediq, wada na dyawan smalu ka ddeynsya mu da.</FORM>
+        <PHON kindOf="standard">pklu balaj muda ħija ka kiŋal malu lŋluŋan s[e|ə]diq wada na djawan smalu ka ddensja mu da</PHON>
         <TRANSL xml:lang="zho">剛好有一位好心的人經過那裡，他幫我修了我的腳踏車。</TRANSL>
         <W id="1464-1465-alt">
             <FORM kindOf="original">Pklu balay</FORM>
@@ -16109,10 +16169,10 @@
             <TRANSL xml:lang="zho">[主]</TRANSL>
         </W>
         <W id="1464-1478-alt">
-            <FORM kindOf="original">ddeynsiya</FORM>
-            <PHON kindOf="original">ddensija</PHON>
-            <FORM kindOf="standard">ddeynsiya</FORM>
-            <PHON kindOf="standard">ddensija</PHON>
+            <FORM kindOf="original">ddeynsya</FORM>
+            <PHON kindOf="original">ddensja</PHON>
+            <FORM kindOf="standard">ddeynsya</FORM>
+            <PHON kindOf="standard">ddensja</PHON>
             <TRANSL xml:lang="zho">腳踏車</TRANSL>
         </W>
         <W id="1464-1479-alt">
@@ -16179,10 +16239,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1481.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-B-1.mp3" start="0" end="3.32"/>
     </S>
     <S id="1487">
-        <FORM kindOf="original">Paapa rulu kisiya, basu, uxay uri u skoki dnii.</FORM>
-        <PHON kindOf="original">paapa ɾulu kisija basu uxaj uɾi u skoki dnii</PHON>
-        <FORM kindOf="standard">Paapa rulu kisiya, basu, uxay uri u skoki dnii.</FORM>
-        <PHON kindOf="standard">paapa ɾulu kisija basu uxaj uɾi u skoki dnii</PHON>
+        <FORM kindOf="original">Paapa rulu kisya, basu, uxay uri u skoki dnii.</FORM>
+        <PHON kindOf="original">paapa ɾulu kisja basu uxaj uɾi u skoki dnii</PHON>
+        <FORM kindOf="standard">Paapa rulu kisya, basu, uxay uri u skoki dnii.</FORM>
+        <PHON kindOf="standard">paapa ɾulu kisja basu uxaj uɾi u skoki dnii</PHON>
         <TRANSL xml:lang="zho">搭火車、公車或飛機等。</TRANSL>
         <W id="1487-1488">
             <FORM kindOf="original">Paapa</FORM>
@@ -16201,10 +16261,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1487-1489.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-2-2.mp3" start="0" end="1.23"/>
         </W>
         <W id="1487-1490">
-            <FORM kindOf="original">kisiya</FORM>
-            <PHON kindOf="original">kisija</PHON>
-            <FORM kindOf="standard">kisiya</FORM>
-            <PHON kindOf="standard">kisija</PHON>
+            <FORM kindOf="original">kisya</FORM>
+            <PHON kindOf="original">kisja</PHON>
+            <FORM kindOf="standard">kisya</FORM>
+            <PHON kindOf="standard">kisja</PHON>
             <TRANSL xml:lang="zho">火車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1487-1490.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-2-3.mp3" start="0" end="1.01"/>
         </W>
@@ -16243,10 +16303,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1487.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-B-2.mp3" start="0" end="7.49"/>
     </S>
     <S id="1495">
-        <FORM kindOf="original">Khnu qmbsyaqan dhqan ka paapa rulu kisiya?</FORM>
-        <PHON kindOf="original">kħnu qmbsjaqan dħqan ka paapa ɾulu kisija</PHON>
-        <FORM kindOf="standard">Khnu qmbsyaqan dhqan ka paapa rulu kisiya?</FORM>
-        <PHON kindOf="standard">kħnu qmbsjaqan dħqan ka paapa ɾulu kisija</PHON>
+        <FORM kindOf="original">Khnu qmbsyaqan dhqan ka paapa rulu kisya?</FORM>
+        <PHON kindOf="original">kħnu qmbsjaqan dħqan ka paapa ɾulu kisja</PHON>
+        <FORM kindOf="standard">Khnu qmbsyaqan dhqan ka paapa rulu kisya?</FORM>
+        <PHON kindOf="standard">kħnu qmbsjaqan dħqan ka paapa ɾulu kisja</PHON>
         <TRANSL xml:lang="zho">搭火車要多久到達？</TRANSL>
         <W id="1495-1496">
             <FORM kindOf="original">Khnu</FORM>
@@ -16297,10 +16357,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1495-1501.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-3-6.mp3" start="0" end="0.77"/>
         </W>
         <W id="1495-1502">
-            <FORM kindOf="original">kisiya</FORM>
-            <PHON kindOf="original">kisija</PHON>
-            <FORM kindOf="standard">kisiya</FORM>
-            <PHON kindOf="standard">kisija</PHON>
+            <FORM kindOf="original">kisya</FORM>
+            <PHON kindOf="original">kisja</PHON>
+            <FORM kindOf="standard">kisya</FORM>
+            <PHON kindOf="standard">kisja</PHON>
             <TRANSL xml:lang="zho">火車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1495-1502.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-3-7.mp3" start="0" end="0.8"/>
         </W>
@@ -16380,10 +16440,10 @@
         </W>
     </S>
     <S id="1508">
-        <FORM kindOf="original">Ya ini biyaw hmrinas diyax ka paapa rulu kisiya dha paapa basu hu?</FORM>
-        <PHON kindOf="original">ja ini bijaw ħmɾinas dijax ka paapa ɾulu kisija dħa paapa basu ħu</PHON>
-        <FORM kindOf="standard">Ya ini biyaw hmrinas diyax ka paapa rulu kisiya dha paapa basu hu?</FORM>
-        <PHON kindOf="standard">ja ini bijaw ħmɾinas dijax ka paapa ɾulu kisija dħa paapa basu ħu</PHON>
+        <FORM kindOf="original">Ya ini biyaw ka paapa rulu kisya dha paapa basu hu?</FORM>
+        <PHON kindOf="original">ja ini bijaw ka paapa ɾulu kisja dħa paapa basu ħu</PHON>
+        <FORM kindOf="standard">Ya ini biyaw ka paapa rulu kisya dha paapa basu hu?</FORM>
+        <PHON kindOf="standard">ja ini bijaw ka paapa ɾulu kisja dħa paapa basu ħu</PHON>
         <TRANSL xml:lang="zho">搭火車比搭公車快嗎？</TRANSL>
         <W id="1508-1509">
             <FORM kindOf="original">Ya</FORM>
@@ -16400,22 +16460,6 @@
             <PHON kindOf="standard">ini bijaw</PHON>
             <TRANSL xml:lang="zho">快速</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1508-1510.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-5-2.mp3" start="0" end="0.97"/>
-        </W>
-        <W id="1508-1511">
-            <FORM kindOf="original">hmrinas</FORM>
-            <PHON kindOf="original">ħmɾinas</PHON>
-            <FORM kindOf="standard">hmrinas</FORM>
-            <PHON kindOf="standard">ħmɾinas</PHON>
-            <TRANSL xml:lang="zho">超越</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1508-1511.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-5-3.mp3" start="0" end="1.18"/>
-        </W>
-        <W id="1508-1512">
-            <FORM kindOf="original">diyax</FORM>
-            <PHON kindOf="original">dijax</PHON>
-            <FORM kindOf="standard">diyax</FORM>
-            <PHON kindOf="standard">dijax</PHON>
-            <TRANSL xml:lang="zho">時間；天</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1508-1512.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-5-4.mp3" start="0" end="0.89"/>
         </W>
         <W id="1508-1513">
             <FORM kindOf="original">ka</FORM>
@@ -16442,10 +16486,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1508-1515.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-5-7.mp3" start="0" end="0.77"/>
         </W>
         <W id="1508-1516">
-            <FORM kindOf="original">kisiya</FORM>
-            <PHON kindOf="original">kisija</PHON>
-            <FORM kindOf="standard">kisiya</FORM>
-            <PHON kindOf="standard">kisija</PHON>
+            <FORM kindOf="original">kisya</FORM>
+            <PHON kindOf="original">kisja</PHON>
+            <FORM kindOf="standard">kisya</FORM>
+            <PHON kindOf="standard">kisja</PHON>
             <TRANSL xml:lang="zho">火車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1508-1516.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-5-8.mp3" start="0" end="0.82"/>
         </W>
@@ -16484,10 +16528,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1508.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-B-5.mp3" start="0" end="9.46"/>
     </S>
     <S id="1521">
-        <FORM kindOf="original">Paapa rulu kisiya u ida rmabang in biyaw.</FORM>
-        <PHON kindOf="original">paapa ɾulu kisija u ida ɾmabaŋ in bijaw</PHON>
-        <FORM kindOf="standard">Paapa rulu kisiya u ida rmabang in biyaw.</FORM>
-        <PHON kindOf="standard">paapa ɾulu kisija u ida ɾmabaŋ in bijaw</PHON>
+        <FORM kindOf="original">Paapa rulu kisya u ida rmabang ini biyaw hmi!</FORM>
+        <PHON kindOf="original">paapa ɾulu kisja u ida ɾmabaŋ ini bijaw ħmi</PHON>
+        <FORM kindOf="standard">Paapa rulu kisya u ida rmabang ini biyaw hmi!</FORM>
+        <PHON kindOf="standard">paapa ɾulu kisja u ida ɾmabaŋ ini bijaw ħmi</PHON>
         <TRANSL xml:lang="zho">搭火車本來就比較快。</TRANSL>
         <W id="1521-1522">
             <FORM kindOf="original">Paapa</FORM>
@@ -16498,10 +16542,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1521-1522.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-6-1.mp3" start="0" end="0.89"/>
         </W>
         <W id="1521-1523">
-            <FORM kindOf="original">rulu kisiya</FORM>
-            <PHON kindOf="original">ɾulu kisija</PHON>
-            <FORM kindOf="standard">rulu kisiya</FORM>
-            <PHON kindOf="standard">ɾulu kisija</PHON>
+            <FORM kindOf="original">rulu kisya</FORM>
+            <PHON kindOf="original">ɾulu kisja</PHON>
+            <FORM kindOf="standard">rulu kisya</FORM>
+            <PHON kindOf="standard">ɾulu kisja</PHON>
             <TRANSL xml:lang="zho">火車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1521-1523.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-6-2.mp3" start="0" end="1.42"/>
         </W>
@@ -16536,6 +16580,13 @@
             <PHON kindOf="standard">ini bijaw</PHON>
             <TRANSL xml:lang="zho">快速</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1521-1527.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-C-6-6.mp3" start="0" end="1.09"/>
+        </W>
+        <W id="1521-1528">
+            <FORM kindOf="original">hmi</FORM>
+            <PHON kindOf="original">ħmi</PHON>
+            <FORM kindOf="standard">hmi</FORM>
+            <PHON kindOf="standard">ħmi</PHON>
+            <TRANSL xml:lang="zho">啊</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1521.wav" url="https://web.klokah.tw/ninew/sound/22/05/05-B-6.mp3" start="0" end="5.91"/>
     </S>
@@ -16763,10 +16814,10 @@
         </W>
     </S>
     <S id="1543">
-        <FORM kindOf="original">Asi ka emblayaq embbku tmawa mi paapa basu twaan rulu hiya ka sediq.</FORM>
-        <PHON kindOf="original">asi ka [e|ə]mblajaq [e|ə]mbbku tmawa mi paapa basu twaan ɾulu ħija ka s[e|ə]diq</PHON>
-        <FORM kindOf="standard">Asi ka emblayaq embbku tmawa mi paapa basu twaan rulu hiya ka sediq.</FORM>
-        <PHON kindOf="standard">asi ka [e|ə]mblajaq [e|ə]mbbku tmawa mi paapa basu twaan ɾulu ħija ka s[e|ə]diq</PHON>
+        <FORM kindOf="original">Asi ka emblayaq embbku tmawa mi paapa basu rduwan rulu hiya ka sediq.</FORM>
+        <PHON kindOf="original">asi ka [e|ə]mblajaq [e|ə]mbbku tmawa mi paapa basu ɾduwan ɾulu ħija ka s[e|ə]diq</PHON>
+        <FORM kindOf="standard">Asi ka emblayaq embbku tmawa mi paapa basu rduwan rulu hiya ka sediq.</FORM>
+        <PHON kindOf="standard">asi ka [e|ə]mblajaq [e|ə]mbbku tmawa mi paapa basu ɾduwan ɾulu ħija ka s[e|ə]diq</PHON>
         <TRANSL xml:lang="zho">人必須要好好地在車站等車、搭車。</TRANSL>
         <W id="1543-1544">
             <FORM kindOf="original">Asi</FORM>
@@ -16832,13 +16883,12 @@
             <TRANSL xml:lang="zho">公車</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1543-1551.wav" url="https://web.klokah.tw/ninew/sound/22/05/06-C-2-8.mp3" start="0" end="0.85"/>
         </W>
-        <W id="1543-1552">
-            <FORM kindOf="original">twaan rulu</FORM>
-            <PHON kindOf="original">twaan ɾulu</PHON>
-            <FORM kindOf="standard">twaan rulu</FORM>
-            <PHON kindOf="standard">twaan ɾulu</PHON>
+        <W id="1543-1556">
+            <FORM kindOf="original">rduwan rulu</FORM>
+            <PHON kindOf="original">ɾduwan ɾulu</PHON>
+            <FORM kindOf="standard">rduwan rulu</FORM>
+            <PHON kindOf="standard">ɾduwan ɾulu</PHON>
             <TRANSL xml:lang="zho">車站</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1543-1552.wav" url="https://web.klokah.tw/ninew/sound/22/05/06-C-2-9.mp3" start="0" end="1.49"/>
         </W>
         <W id="1543-1553">
             <FORM kindOf="original">hiya</FORM>
@@ -17191,10 +17241,10 @@
         </W>
     </S>
     <S id="1583">
-        <FORM kindOf="original">Yusan ka tupngpung bay kmbrawan dwiyaq Taywan.</FORM>
-        <PHON kindOf="original">jusan ka tupŋpuŋ baj kmbɾawan dwijaq tajwan</PHON>
-        <FORM kindOf="standard">Yusan ka tupngpung bay kmbrawan dwiyaq Taywan.</FORM>
-        <PHON kindOf="standard">jusan ka tupŋpuŋ baj kmbɾawan dwijaq tajwan</PHON>
+        <FORM kindOf="original">Yusan ka tuququy bay kmbrawan dwiyaq Taywan.</FORM>
+        <PHON kindOf="original">jusan ka tuququj baj kmbɾawan dwijaq tajwan</PHON>
+        <FORM kindOf="standard">Yusan ka tuququy bay kmbrawan dwiyaq Taywan.</FORM>
+        <PHON kindOf="standard">jusan ka tuququj baj kmbɾawan dwijaq tajwan</PHON>
         <TRANSL xml:lang="zho">玉山是台灣最高的山。</TRANSL>
         <W id="1583-1584">
             <FORM kindOf="original">Yusan</FORM>
@@ -17212,13 +17262,12 @@
             <TRANSL xml:lang="zho">[主]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1583-1585.wav" url="https://web.klokah.tw/ninew/sound/22/05/07-C-2-2.mp3" start="0" end="0.58"/>
         </W>
-        <W id="1583-1586">
-            <FORM kindOf="original">tupngpung</FORM>
-            <PHON kindOf="original">tupŋpuŋ</PHON>
-            <FORM kindOf="standard">tupngpung</FORM>
-            <PHON kindOf="standard">tupŋpuŋ</PHON>
+        <W id="1583-1591">
+            <FORM kindOf="original">tuququy</FORM>
+            <PHON kindOf="original">tuququj</PHON>
+            <FORM kindOf="standard">tuququy</FORM>
+            <PHON kindOf="standard">tuququj</PHON>
             <TRANSL xml:lang="zho">頂端</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1583-1586.wav" url="https://web.klokah.tw/ninew/sound/22/05/07-C-2-3.mp3" start="0" end="1.35"/>
         </W>
         <W id="1583-1587">
             <FORM kindOf="original">bay</FORM>
@@ -17253,10 +17302,10 @@
         </W>
     </S>
     <S id="1583-alt">
-        <FORM kindOf="original">Yusan ka tupngpung balay kmbrawan dwiyaq Taywan.</FORM>
-        <PHON kindOf="original">jusan ka tupŋpuŋ balaj kmbɾawan dwijaq tajwan</PHON>
-        <FORM kindOf="standard">Yusan ka tupngpung balay kmbrawan dwiyaq Taywan.</FORM>
-        <PHON kindOf="standard">jusan ka tupŋpuŋ balaj kmbɾawan dwijaq tajwan</PHON>
+        <FORM kindOf="original">Yusan ka tuququy balay kmbrawan dwiyaq Taywan.</FORM>
+        <PHON kindOf="original">jusan ka tuququj balaj kmbɾawan dwijaq tajwan</PHON>
+        <FORM kindOf="standard">Yusan ka tuququy balay kmbrawan dwiyaq Taywan.</FORM>
+        <PHON kindOf="standard">jusan ka tuququj balaj kmbɾawan dwijaq tajwan</PHON>
         <TRANSL xml:lang="zho">玉山是台灣最高的山。</TRANSL>
         <W id="1583-1584-alt">
             <FORM kindOf="original">Yusan</FORM>
@@ -17272,11 +17321,11 @@
             <PHON kindOf="standard">ka</PHON>
             <TRANSL xml:lang="zho">[主]</TRANSL>
         </W>
-        <W id="1583-1586-alt">
-            <FORM kindOf="original">tupngpung</FORM>
-            <PHON kindOf="original">tupŋpuŋ</PHON>
-            <FORM kindOf="standard">tupngpung</FORM>
-            <PHON kindOf="standard">tupŋpuŋ</PHON>
+        <W id="1583-1591-alt">
+            <FORM kindOf="original">tuququy</FORM>
+            <PHON kindOf="original">tuququj</PHON>
+            <FORM kindOf="standard">tuququy</FORM>
+            <PHON kindOf="standard">tuququj</PHON>
             <TRANSL xml:lang="zho">頂端</TRANSL>
         </W>
         <W id="1583-1587-alt">
@@ -17529,10 +17578,10 @@
         </W>
     </S>
     <S id="1610">
-        <FORM kindOf="original">Niqan duma ka bbeyhing mi ttiping ka ddwiyaq ta.</FORM>
-        <PHON kindOf="original">niqan duma ka bbeħiŋ mi ttipiŋ ka ddwijaq ta</PHON>
-        <FORM kindOf="standard">Niqan duma ka bbeyhing mi ttiping ka ddwiyaq ta.</FORM>
-        <PHON kindOf="standard">niqan duma ka bbeħiŋ mi ttipiŋ ka ddwijaq ta</PHON>
+        <FORM kindOf="original">Niqan duma ka bbeyhing mi duma ka ttiping ddwiyaq ta.</FORM>
+        <PHON kindOf="original">niqan duma ka bbeħiŋ mi duma ka ttipiŋ ddwijaq ta</PHON>
+        <FORM kindOf="standard">Niqan duma ka bbeyhing mi duma ka ttiping ddwiyaq ta.</FORM>
+        <PHON kindOf="standard">niqan duma ka bbeħiŋ mi duma ka ttipiŋ ddwijaq ta</PHON>
         <TRANSL xml:lang="zho">我們的群山有高有低。</TRANSL>
         <W id="1610-1611">
             <FORM kindOf="original">Niqan</FORM>
@@ -17574,13 +17623,12 @@
             <TRANSL xml:lang="zho">和</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1610-1615.wav" url="https://web.klokah.tw/ninew/sound/22/05/07-C-5-5.mp3" start="0" end="0.73"/>
         </W>
-        <W id="1610-1616">
-            <FORM kindOf="original">ttiping</FORM>
-            <PHON kindOf="original">ttipiŋ</PHON>
-            <FORM kindOf="standard">ttiping</FORM>
-            <PHON kindOf="standard">ttipiŋ</PHON>
-            <TRANSL xml:lang="zho">低（複數）</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1610-1616.wav" url="https://web.klokah.tw/ninew/sound/22/05/07-C-5-6.mp3" start="0" end="1.23"/>
+        <W id="1610-1620">
+            <FORM kindOf="original">duma</FORM>
+            <PHON kindOf="original">duma</PHON>
+            <FORM kindOf="standard">duma</FORM>
+            <PHON kindOf="standard">duma</PHON>
+            <TRANSL xml:lang="zho">一些</TRANSL>
         </W>
         <W id="1610-1617">
             <FORM kindOf="original">ka</FORM>
@@ -17589,6 +17637,13 @@
             <PHON kindOf="standard">ka</PHON>
             <TRANSL xml:lang="zho">[主]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1610-1617.wav" url="https://web.klokah.tw/ninew/sound/22/05/07-C-5-7.mp3" start="0" end="0.7"/>
+        </W>
+        <W id="1610-1621">
+            <FORM kindOf="original">ttiping</FORM>
+            <PHON kindOf="original">ttipiŋ</PHON>
+            <FORM kindOf="standard">ttiping</FORM>
+            <PHON kindOf="standard">ttipiŋ</PHON>
+            <TRANSL xml:lang="zho">低（複數）</TRANSL>
         </W>
         <W id="1610-1618">
             <FORM kindOf="original">ddwiyaq</FORM>
@@ -19775,10 +19830,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1818.wav" url="https://web.klokah.tw/ninew/sound/22/06/02-B-2.mp3" start="0" end="8.21"/>
     </S>
     <S id="1830">
-        <FORM kindOf="original">Pnskulu hlama ka kuxul mu mkan, ini ku skuxul mkan idaw macu.</FORM>
-        <PHON kindOf="original">pnskulu ħlama ka kuxul mu mkan ini ku skuxul mkan idaw maʦu</PHON>
-        <FORM kindOf="standard">Pnskulu hlama ka kuxul mu mkan, ini ku skuxul mkan idaw macu.</FORM>
-        <PHON kindOf="standard">pnskulu ħlama ka kuxul mu mkan ini ku skuxul mkan idaw maʦu</PHON>
+        <FORM kindOf="original">Pnskulu hlama ka kuxul mu mkan, ini ku skuxul mkan ka idaw macu.</FORM>
+        <PHON kindOf="original">pnskulu ħlama ka kuxul mu mkan ini ku skuxul mkan ka idaw maʦu</PHON>
+        <FORM kindOf="standard">Pnskulu hlama ka kuxul mu mkan, ini ku skuxul mkan ka idaw macu.</FORM>
+        <PHON kindOf="standard">pnskulu ħlama ka kuxul mu mkan ini ku skuxul mkan ka idaw maʦu</PHON>
         <TRANSL xml:lang="zho">我喜歡吃蒸過的糕，不喜歡小米飯。</TRANSL>
         <W id="1830-1831">
             <FORM kindOf="original">Pnskulu</FORM>
@@ -19859,6 +19914,13 @@
             <PHON kindOf="standard">mkan</PHON>
             <TRANSL xml:lang="zho">吃</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1830-1840.wav" url="https://web.klokah.tw/ninew/sound/22/06/02-C-3-10.mp3" start="0" end="0.89"/>
+        </W>
+        <W id="1830-1843">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">[主]</TRANSL>
         </W>
         <W id="1830-1841">
             <FORM kindOf="original">idaw</FORM>
@@ -20167,10 +20229,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1875.wav" url="https://web.klokah.tw/ninew/sound/22/06/03-B-2.mp3" start="0" end="1.45"/>
     </S>
     <S id="1879">
-        <FORM kindOf="original">Akay! Ma so snsiqa bay hu! Uka idaw ka hini, wana bicun naq ka niqan.</FORM>
-        <PHON kindOf="original">akaj ma so snsiqa baj ħu uka idaw ka ħini wana biʦun naq ka niqan</PHON>
-        <FORM kindOf="standard">Akay! Ma so snsiqa bay hu! Uka idaw ka hini, wana bicun naq ka niqan.</FORM>
-        <PHON kindOf="standard">akaj ma so snsiqa baj ħu uka idaw ka ħini wana biʦun naq ka niqan</PHON>
+        <FORM kindOf="original">Akay! Ma so snsiqa bay hu! Uka idaw ka hini wah, wana bicun naq ka niqan.</FORM>
+        <PHON kindOf="original">akaj ma so snsiqa baj ħu uka idaw ka ħini waħ wana biʦun naq ka niqan</PHON>
+        <FORM kindOf="standard">Akay! Ma so snsiqa bay hu! Uka idaw ka hini wah, wana bicun naq ka niqan.</FORM>
+        <PHON kindOf="standard">akaj ma so snsiqa baj ħu uka idaw ka ħini waħ wana biʦun naq ka niqan</PHON>
         <TRANSL xml:lang="zho">哎呦！不好意思！這裡沒有飯，只有麵。</TRANSL>
         <W id="1879-1880">
             <FORM kindOf="original">Akay</FORM>
@@ -20252,6 +20314,13 @@
             <TRANSL xml:lang="zho">這裡</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1879-1889.wav" url="https://web.klokah.tw/ninew/sound/22/06/03-C-3-10.mp3" start="0" end="0.77"/>
         </W>
+        <W id="1879-1895">
+            <FORM kindOf="original">wah</FORM>
+            <PHON kindOf="original">waħ</PHON>
+            <FORM kindOf="standard">wah</FORM>
+            <PHON kindOf="standard">waħ</PHON>
+            <TRANSL xml:lang="zho">喔(助)</TRANSL>
+        </W>
         <W id="1879-1890">
             <FORM kindOf="original">wana</FORM>
             <PHON kindOf="original">wana</PHON>
@@ -20294,10 +20363,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1879.wav" url="https://web.klokah.tw/ninew/sound/22/06/03-B-3.mp3" start="0" end="9.39"/>
     </S>
     <S id="1895">
-        <FORM kindOf="original">Han! Kiya u hpyani ku kingal pngrah bicurn pa.</FORM>
-        <PHON kindOf="original">ħan kija u ħpjani ku kiŋal pŋɾaħ biʦuɾn pa</PHON>
-        <FORM kindOf="standard">Han! Kiya u hpyani ku kingal pngrah bicurn pa.</FORM>
-        <PHON kindOf="standard">ħan kija u ħpjani ku kiŋal pŋɾaħ biʦuɾn pa</PHON>
+        <FORM kindOf="original">Han! Kiya u hpyani ku kingal pngrah bicun pa.</FORM>
+        <PHON kindOf="original">ħan kija u ħpjani ku kiŋal pŋɾaħ biʦun pa</PHON>
+        <FORM kindOf="standard">Han! Kiya u hpyani ku kingal pngrah bicun pa.</FORM>
+        <PHON kindOf="standard">ħan kija u ħpjani ku kiŋal pŋɾaħ biʦun pa</PHON>
         <TRANSL xml:lang="zho">好！這樣的話，請給我煮一碗麵吧。</TRANSL>
         <W id="1895-1896">
             <FORM kindOf="original">Han</FORM>
@@ -20518,10 +20587,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1913.wav" url="https://web.klokah.tw/ninew/sound/22/06/03-B-6.mp3" start="0" end="5.09"/>
     </S>
     <S id="1923">
-        <FORM kindOf="original">Niqan mnmanu hiyi pnwalang ka Taywan? Rngawi binaw hu!</FORM>
-        <PHON kindOf="original">niqan mnmanu ħiji pnwalaŋ ka tajwan ɾŋawi binaw ħu</PHON>
-        <FORM kindOf="standard">Niqan mnmanu hiyi pnwalang ka Taywan? Rngawi binaw hu!</FORM>
-        <PHON kindOf="standard">niqan mnmanu ħiji pnwalaŋ ka tajwan ɾŋawi binaw ħu</PHON>
+        <FORM kindOf="original">Niqan mnmanu hiyi qhuni ka Taywan? Rngawi binaw hu!</FORM>
+        <PHON kindOf="original">niqan mnmanu ħiji qħuni ka tajwan ɾŋawi binaw ħu</PHON>
+        <FORM kindOf="standard">Niqan mnmanu hiyi qhuni ka Taywan? Rngawi binaw hu!</FORM>
+        <PHON kindOf="standard">niqan mnmanu ħiji qħuni ka tajwan ɾŋawi binaw ħu</PHON>
         <TRANSL xml:lang="zho">台灣有哪些水果？說說看！</TRANSL>
         <W id="1923-1924">
             <FORM kindOf="original">Niqan</FORM>
@@ -20539,13 +20608,12 @@
             <TRANSL xml:lang="zho">那些</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1923-1925.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-1-2.mp3" start="0" end="1.06"/>
         </W>
-        <W id="1923-1926">
-            <FORM kindOf="original">hiyi pnwalang</FORM>
-            <PHON kindOf="original">ħiji pnwalaŋ</PHON>
-            <FORM kindOf="standard">hiyi pnwalang</FORM>
-            <PHON kindOf="standard">ħiji pnwalaŋ</PHON>
+        <W id="1923-1932">
+            <FORM kindOf="original">hiyi qhuni</FORM>
+            <PHON kindOf="original">ħiji qħuni</PHON>
+            <FORM kindOf="standard">hiyi qhuni</FORM>
+            <PHON kindOf="standard">ħiji qħuni</PHON>
             <TRANSL xml:lang="zho">水果</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1923-1926.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-1-3.mp3" start="0" end="2.12"/>
         </W>
         <W id="1923-1927">
             <FORM kindOf="original">ka</FORM>
@@ -20768,10 +20836,10 @@
         </W>
     </S>
     <S id="1944">
-        <FORM kindOf="original">Ya su mkan hiyi pnwalang kdiyax ka isu hu?</FORM>
-        <PHON kindOf="original">ja su mkan ħiji pnwalaŋ kdijax ka isu ħu</PHON>
-        <FORM kindOf="standard">Ya su mkan hiyi pnwalang kdiyax ka isu hu?</FORM>
-        <PHON kindOf="standard">ja su mkan ħiji pnwalaŋ kdijax ka isu ħu</PHON>
+        <FORM kindOf="original">Ya su mkan hiyi qhuni kdiyax ka isu hu?</FORM>
+        <PHON kindOf="original">ja su mkan ħiji qħuni kdijax ka isu ħu</PHON>
+        <FORM kindOf="standard">Ya su mkan hiyi qhuni kdiyax ka isu hu?</FORM>
+        <PHON kindOf="standard">ja su mkan ħiji qħuni kdijax ka isu ħu</PHON>
         <TRANSL xml:lang="zho">你是否每天吃水果呢？</TRANSL>
         <W id="1944-1945">
             <FORM kindOf="original">Ya</FORM>
@@ -20797,13 +20865,12 @@
             <TRANSL xml:lang="zho">吃</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1944-1947.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-3-3.mp3" start="0" end="0.87"/>
         </W>
-        <W id="1944-1948">
-            <FORM kindOf="original">hiyi pnwalang</FORM>
-            <PHON kindOf="original">ħiji pnwalaŋ</PHON>
-            <FORM kindOf="standard">hiyi pnwalang</FORM>
-            <PHON kindOf="standard">ħiji pnwalaŋ</PHON>
+        <W id="1944-1953">
+            <FORM kindOf="original">hiyi qhuni</FORM>
+            <PHON kindOf="original">ħiji qħuni</PHON>
+            <FORM kindOf="standard">hiyi qhuni</FORM>
+            <PHON kindOf="standard">ħiji qħuni</PHON>
             <TRANSL xml:lang="zho">水果</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1944-1948.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-3-4.mp3" start="0" end="1.73"/>
         </W>
         <W id="1944-1949">
             <FORM kindOf="original">kdiyax</FORM>
@@ -20840,10 +20907,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1944.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-B-3.mp3" start="0" end="6.37"/>
     </S>
     <S id="1953">
-        <FORM kindOf="original">Ini ku hari ekan hiyi pnwalang ka yaku.</FORM>
-        <PHON kindOf="original">ini ku ħaɾi [e|ə]kan ħiji pnwalaŋ ka jaku</PHON>
-        <FORM kindOf="standard">Ini ku hari ekan hiyi pnwalang ka yaku.</FORM>
-        <PHON kindOf="standard">ini ku ħaɾi [e|ə]kan ħiji pnwalaŋ ka jaku</PHON>
+        <FORM kindOf="original">Ini ku hari ekan hiyi qhuni ka yaku.</FORM>
+        <PHON kindOf="original">ini ku ħaɾi [e|ə]kan ħiji qħuni ka jaku</PHON>
+        <FORM kindOf="standard">Ini ku hari ekan hiyi qhuni ka yaku.</FORM>
+        <PHON kindOf="standard">ini ku ħaɾi [e|ə]kan ħiji qħuni ka jaku</PHON>
         <TRANSL xml:lang="zho">我很少吃水果。</TRANSL>
         <W id="1953-1954">
             <FORM kindOf="original">Ini</FORM>
@@ -20877,13 +20944,12 @@
             <TRANSL xml:lang="zho">吃</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1953-1957.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-4-4.mp3" start="0" end="0.8"/>
         </W>
-        <W id="1953-1958">
-            <FORM kindOf="original">hiyi pnwalang</FORM>
-            <PHON kindOf="original">ħiji pnwalaŋ</PHON>
-            <FORM kindOf="standard">hiyi pnwalang</FORM>
-            <PHON kindOf="standard">ħiji pnwalaŋ</PHON>
+        <W id="1953-1961">
+            <FORM kindOf="original">hiyi qhuni</FORM>
+            <PHON kindOf="original">ħiji qħuni</PHON>
+            <FORM kindOf="standard">hiyi qhuni</FORM>
+            <PHON kindOf="standard">ħiji qħuni</PHON>
             <TRANSL xml:lang="zho">水果</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1953-1958.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-4-5.mp3" start="0" end="1.85"/>
         </W>
         <W id="1953-1959">
             <FORM kindOf="original">ka</FORM>
@@ -20904,10 +20970,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1953.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-B-4.mp3" start="0" end="4.76"/>
     </S>
     <S id="1961">
-        <FORM kindOf="original">Ququ mkan hiyi pnwalang, kiya ka skmalu hiyi.</FORM>
-        <PHON kindOf="original">ququ mkan ħiji pnwalaŋ kija ka skmalu ħiji</PHON>
-        <FORM kindOf="standard">Ququ mkan hiyi pnwalang, kiya ka skmalu hiyi.</FORM>
-        <PHON kindOf="standard">ququ mkan ħiji pnwalaŋ kija ka skmalu ħiji</PHON>
+        <FORM kindOf="original">Ququ ekan hiyi qhuni, kiya ka skmalu hiyi.</FORM>
+        <PHON kindOf="original">ququ [e|ə]kan ħiji qħuni kija ka skmalu ħiji</PHON>
+        <FORM kindOf="standard">Ququ ekan hiyi qhuni, kiya ka skmalu hiyi.</FORM>
+        <PHON kindOf="standard">ququ [e|ə]kan ħiji qħuni kija ka skmalu ħiji</PHON>
         <TRANSL xml:lang="zho">儘量多吃水果，身體才會健康。</TRANSL>
         <W id="1961-1962">
             <FORM kindOf="original">Ququ</FORM>
@@ -20917,21 +20983,19 @@
             <TRANSL xml:lang="zho">儘量；很多</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1961-1962.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-5-1.mp3" start="0" end="0.92"/>
         </W>
-        <W id="1961-1963">
-            <FORM kindOf="original">mkan</FORM>
-            <PHON kindOf="original">mkan</PHON>
-            <FORM kindOf="standard">mkan</FORM>
-            <PHON kindOf="standard">mkan</PHON>
+        <W id="1961-1969">
+            <FORM kindOf="original">ekan</FORM>
+            <PHON kindOf="original">[e|ə]kan</PHON>
+            <FORM kindOf="standard">ekan</FORM>
+            <PHON kindOf="standard">[e|ə]kan</PHON>
             <TRANSL xml:lang="zho">吃</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1961-1963.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-5-2.mp3" start="0" end="0.94"/>
         </W>
-        <W id="1961-1964">
-            <FORM kindOf="original">hiyi pnwalang</FORM>
-            <PHON kindOf="original">ħiji pnwalaŋ</PHON>
-            <FORM kindOf="standard">hiyi pnwalang</FORM>
-            <PHON kindOf="standard">ħiji pnwalaŋ</PHON>
+        <W id="1961-1970">
+            <FORM kindOf="original">hiyi qhuni</FORM>
+            <PHON kindOf="original">ħiji qħuni</PHON>
+            <FORM kindOf="standard">hiyi qhuni</FORM>
+            <PHON kindOf="standard">ħiji qħuni</PHON>
             <TRANSL xml:lang="zho">水果</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1961-1964.wav" url="https://web.klokah.tw/ninew/sound/22/06/04-C-5-3.mp3" start="0" end="1.54"/>
         </W>
         <W id="1961-1965">
             <FORM kindOf="original">kiya</FORM>
@@ -21246,10 +21310,10 @@
         </W>
     </S>
     <S id="1991">
-        <FORM kindOf="original">Mhiyi kngkingal kngkwas ka qhuni pnwalang wawa hu?</FORM>
-        <PHON kindOf="original">mħiji kŋkiŋal kŋkwas ka qħuni pnwalaŋ wawa ħu</PHON>
-        <FORM kindOf="standard">Mhiyi kngkingal kngkwas ka qhuni pnwalang wawa hu?</FORM>
-        <PHON kindOf="standard">mħiji kŋkiŋal kŋkwas ka qħuni pnwalaŋ wawa ħu</PHON>
+        <FORM kindOf="original">Mhiyi kngkingal kngkawas ka qhuni pnwalang wawa hu?</FORM>
+        <PHON kindOf="original">mħiji kŋkiŋal kŋkawas ka qħuni pnwalaŋ wawa ħu</PHON>
+        <FORM kindOf="standard">Mhiyi kngkingal kngkawas ka qhuni pnwalang wawa hu?</FORM>
+        <PHON kindOf="standard">mħiji kŋkiŋal kŋkawas ka qħuni pnwalaŋ wawa ħu</PHON>
         <TRANSL xml:lang="zho">那些果樹每年結果實嗎？</TRANSL>
         <W id="1991-1992">
             <FORM kindOf="original">Mhiyi</FORM>
@@ -21308,10 +21372,10 @@
         </W>
     </S>
     <S id="1991-alt">
-        <FORM kindOf="original">Mhiyi kngkingal kngkwas ka qhuni pnwalang way hu?</FORM>
-        <PHON kindOf="original">mħiji kŋkiŋal kŋkwas ka qħuni pnwalaŋ waj ħu</PHON>
-        <FORM kindOf="standard">Mhiyi kngkingal kngkwas ka qhuni pnwalang way hu?</FORM>
-        <PHON kindOf="standard">mħiji kŋkiŋal kŋkwas ka qħuni pnwalaŋ waj ħu</PHON>
+        <FORM kindOf="original">Mhiyi kngkingal kngkawas ka qhuni pnwalang way hu?</FORM>
+        <PHON kindOf="original">mħiji kŋkiŋal kŋkawas ka qħuni pnwalaŋ waj ħu</PHON>
+        <FORM kindOf="standard">Mhiyi kngkingal kngkawas ka qhuni pnwalang way hu?</FORM>
+        <PHON kindOf="standard">mħiji kŋkiŋal kŋkawas ka qħuni pnwalaŋ waj ħu</PHON>
         <TRANSL xml:lang="zho">那些果樹每年結果實嗎？</TRANSL>
         <W id="1991-1992-alt">
             <FORM kindOf="original">Mhiyi</FORM>
@@ -21782,10 +21846,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2026.wav" url="https://web.klokah.tw/ninew/sound/22/06/05-B-7.mp3" start="0" end="5.45"/>
     </S>
     <S id="2034">
-        <FORM kindOf="original">Niqan sikwa ka ruma pinsiyan hiya hu?</FORM>
-        <PHON kindOf="original">niqan sikwa ka ɾuma pinsijan ħija ħu</PHON>
-        <FORM kindOf="standard">Niqan sikwa ka ruma pinsiyan hiya hu?</FORM>
-        <PHON kindOf="standard">niqan sikwa ka ɾuma pinsijan ħija ħu</PHON>
+        <FORM kindOf="original">Niqan sikwa ka ruma pinsyan hiya hu?</FORM>
+        <PHON kindOf="original">niqan sikwa ka ɾuma pinsjan ħija ħu</PHON>
+        <FORM kindOf="standard">Niqan sikwa ka ruma pinsyan hiya hu?</FORM>
+        <PHON kindOf="standard">niqan sikwa ka ɾuma pinsjan ħija ħu</PHON>
         <TRANSL xml:lang="zho">冰箱裡有西瓜嗎？</TRANSL>
         <W id="2034-2035">
             <FORM kindOf="original">Niqan</FORM>
@@ -21820,10 +21884,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2034-2038.wav" url="https://web.klokah.tw/ninew/sound/22/06/06-C-1-4.mp3" start="0" end="0.89"/>
         </W>
         <W id="2034-2039">
-            <FORM kindOf="original">pinsiyan</FORM>
-            <PHON kindOf="original">pinsijan</PHON>
-            <FORM kindOf="standard">pinsiyan</FORM>
-            <PHON kindOf="standard">pinsijan</PHON>
+            <FORM kindOf="original">pinsyan</FORM>
+            <PHON kindOf="original">pinsjan</PHON>
+            <FORM kindOf="standard">pinsyan</FORM>
+            <PHON kindOf="standard">pinsjan</PHON>
             <TRANSL xml:lang="zho">冰箱</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2034-2039.wav" url="https://web.klokah.tw/ninew/sound/22/06/06-C-1-5.mp3" start="0" end="0.87"/>
         </W>
@@ -22991,10 +23055,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2122.wav" url="https://web.klokah.tw/ninew/sound/22/06/07-B-4.mp3" start="0" end="3.1"/>
     </S>
     <S id="2129">
-        <FORM kindOf="original">Usa nhari pqita isingan spuhan ka isu.</FORM>
-        <PHON kindOf="original">usa nħaɾi pqita isiŋan spuħan ka isu</PHON>
-        <FORM kindOf="standard">Usa nhari pqita isingan spuhan ka isu.</FORM>
-        <PHON kindOf="standard">usa nħaɾi pqita isiŋan spuħan ka isu</PHON>
+        <FORM kindOf="original">Usa nhari pqita ising isingan ka isu.</FORM>
+        <PHON kindOf="original">usa nħaɾi pqita isiŋ isiŋan ka isu</PHON>
+        <FORM kindOf="standard">Usa nhari pqita ising isingan ka isu.</FORM>
+        <PHON kindOf="standard">usa nħaɾi pqita isiŋ isiŋan ka isu</PHON>
         <TRANSL xml:lang="zho">你趕快去看醫生。</TRANSL>
         <W id="2129-2130">
             <FORM kindOf="original">Usa</FORM>
@@ -23020,21 +23084,20 @@
             <TRANSL xml:lang="zho">看</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2129-2132.wav" url="https://web.klokah.tw/ninew/sound/22/06/07-C-5-3.mp3" start="0" end="0.99"/>
         </W>
+        <W id="2129-2137">
+            <FORM kindOf="original">ising</FORM>
+            <PHON kindOf="original">isiŋ</PHON>
+            <FORM kindOf="standard">ising</FORM>
+            <PHON kindOf="standard">isiŋ</PHON>
+            <TRANSL xml:lang="zho">醫生(日語借詞)</TRANSL>
+        </W>
         <W id="2129-2133">
             <FORM kindOf="original">isingan</FORM>
             <PHON kindOf="original">isiŋan</PHON>
             <FORM kindOf="standard">isingan</FORM>
             <PHON kindOf="standard">isiŋan</PHON>
-            <TRANSL xml:lang="zho">醫生</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2129-2133.wav" url="https://web.klokah.tw/ninew/sound/22/06/07-C-5-4.mp3" start="0" end="1.09"/>
-        </W>
-        <W id="2129-2134">
-            <FORM kindOf="original">spuhan</FORM>
-            <PHON kindOf="original">spuħan</PHON>
-            <FORM kindOf="standard">spuhan</FORM>
-            <PHON kindOf="standard">spuħan</PHON>
             <TRANSL xml:lang="zho">醫院</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2129-2134.wav" url="https://web.klokah.tw/ninew/sound/22/06/07-C-5-5.mp3" start="0" end="1.11"/>
+            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2129-2133.wav" url="https://web.klokah.tw/ninew/sound/22/06/07-C-5-4.mp3" start="0" end="1.09"/>
         </W>
         <W id="2129-2135">
             <FORM kindOf="original">ka</FORM>
@@ -23391,10 +23454,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2163.wav" url="https://web.klokah.tw/ninew/sound/22/06/08-B-2.mp3" start="0" end="9.77"/>
     </S>
     <S id="2179">
-        <FORM kindOf="original">Srngaw kuna ka hiya,</FORM>
-        <PHON kindOf="original">sɾŋaw kuna ka ħija</PHON>
-        <FORM kindOf="standard">Srngaw kuna ka hiya,</FORM>
-        <PHON kindOf="standard">sɾŋaw kuna ka ħija</PHON>
+        <FORM kindOf="original">Srngaw ku na ka hiya,</FORM>
+        <PHON kindOf="original">sɾŋaw ku na ka ħija</PHON>
+        <FORM kindOf="standard">Srngaw ku na ka hiya,</FORM>
+        <PHON kindOf="standard">sɾŋaw ku na ka ħija</PHON>
         <TRANSL xml:lang="zho">他對我說：</TRANSL>
         <W id="2179-2180">
             <FORM kindOf="original">Srngaw</FORM>
@@ -23404,13 +23467,19 @@
             <TRANSL xml:lang="zho">說</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2179-2180.wav" url="https://web.klokah.tw/ninew/sound/22/06/08-C-3-1.mp3" start="0" end="1.11"/>
         </W>
-        <W id="2179-2181">
-            <FORM kindOf="original">kuna</FORM>
-            <PHON kindOf="original">kuna</PHON>
-            <FORM kindOf="standard">kuna</FORM>
-            <PHON kindOf="standard">kuna</PHON>
-            <TRANSL xml:lang="zho">他對我</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2179-2181.wav" url="https://web.klokah.tw/ninew/sound/22/06/08-C-3-2.mp3" start="0" end="0.75"/>
+        <W id="2179-2184">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">我</TRANSL>
+        </W>
+        <W id="2179-2185">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">他</TRANSL>
         </W>
         <W id="2179-2182">
             <FORM kindOf="original">ka</FORM>
@@ -24266,15 +24335,15 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2252.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-B-2.mp3" start="0" end="12.68"/>
     </S>
     <S id="2260">
-        <FORM kindOf="original">Kiya hmi! So nii pnsramal na ka kdiyaxan pyasan.</FORM>
-        <PHON kindOf="original">kija ħmi so nii pnsɾamal na ka kdijaxan pjasan</PHON>
-        <FORM kindOf="standard">Kiya hmi! So nii pnsramal na ka kdiyaxan pyasan.</FORM>
-        <PHON kindOf="standard">kija ħmi so nii pnsɾamal na ka kdijaxan pjasan</PHON>
+        <FORM kindOf="original">Kiya hmi! So nii pnsramal na ka kndiyaxan pyasan.</FORM>
+        <PHON kindOf="original">kija ħmi so nii pnsɾamal na ka kndijaxan pjasan</PHON>
+        <FORM kindOf="standard">Kiya hmi! So nii pnsramal na ka kndiyaxan pyasan.</FORM>
+        <PHON kindOf="standard">kija ħmi so nii pnsɾamal na ka kndijaxan pjasan</PHON>
         <TRANSL xml:lang="zho">是的！這些是學校為我們準備的食物。</TRANSL>
         <W id="2260-2261">
-            <FORM kindOf="original">kiya</FORM>
+            <FORM kindOf="original">Kiya</FORM>
             <PHON kindOf="original">kija</PHON>
-            <FORM kindOf="standard">kiya</FORM>
+            <FORM kindOf="standard">Kiya</FORM>
             <PHON kindOf="standard">kija</PHON>
             <TRANSL xml:lang="zho">是的</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2260-2261.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-3-1.mp3" start="0" end="0.73"/>
@@ -24328,11 +24397,11 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2260-2267.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-3-7.mp3" start="0" end="0.63"/>
         </W>
         <W id="2260-2268">
-            <FORM kindOf="original">kdiyaxan</FORM>
-            <PHON kindOf="original">kdijaxan</PHON>
-            <FORM kindOf="standard">kdiyaxan</FORM>
-            <PHON kindOf="standard">kdijaxan</PHON>
-            <TRANSL xml:lang="zho">烹飪</TRANSL>
+            <FORM kindOf="original">kndiyaxan</FORM>
+            <PHON kindOf="original">kndijaxan</PHON>
+            <FORM kindOf="standard">kndiyaxan</FORM>
+            <PHON kindOf="standard">kndijaxan</PHON>
+            <TRANSL xml:lang="zho">備餐</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2260-2268.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-3-8.mp3" start="0" end="1.16"/>
         </W>
         <W id="2260-2269">
@@ -24566,10 +24635,10 @@
         </W>
     </S>
     <S id="2289">
-        <FORM kindOf="original">Mrbu soni, empulah ku ciida u muda ku mtakur ka yaku.</FORM>
-        <PHON kindOf="original">mɾbu soni [e|ə]mpulaħ ku ʦiida u muda ku mtakuɾ ka jaku</PHON>
-        <FORM kindOf="standard">Mrbu soni, empulah ku ciida u muda ku mtakur ka yaku.</FORM>
-        <PHON kindOf="standard">mɾbu soni [e|ə]mpulaħ ku ʦiida u muda ku mtakuɾ ka jaku</PHON>
+        <FORM kindOf="original">Mrbu soni, empulah ku ciida u muda ku mtaqur ka yaku.</FORM>
+        <PHON kindOf="original">mɾbu soni [e|ə]mpulaħ ku ʦiida u muda ku mtaquɾ ka jaku</PHON>
+        <FORM kindOf="standard">Mrbu soni, empulah ku ciida u muda ku mtaqur ka yaku.</FORM>
+        <PHON kindOf="standard">mɾbu soni [e|ə]mpulaħ ku ʦiida u muda ku mtaquɾ ka jaku</PHON>
         <TRANSL xml:lang="zho">今天早上，我在玩耍的時候跌倒了。</TRANSL>
         <W id="2289-2290">
             <FORM kindOf="original">Mrbu</FORM>
@@ -25769,10 +25838,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2413.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-B-1.mp3" start="0" end="11.38"/>
     </S>
     <S id="2427">
-        <FORM kindOf="original">Hyaun su ksun priyux ka pila su hu?</FORM>
-        <PHON kindOf="original">ħjaun su ksun pɾijux ka pila su ħu</PHON>
-        <FORM kindOf="standard">Hyaun su ksun priyux ka pila su hu?</FORM>
-        <PHON kindOf="standard">ħjaun su ksun pɾijux ka pila su ħu</PHON>
+        <FORM kindOf="original">Hyaun su enca priyux ka pila su hu?</FORM>
+        <PHON kindOf="original">ħjaun su [e|ə]nʦa pɾijux ka pila su ħu</PHON>
+        <FORM kindOf="standard">Hyaun su enca priyux ka pila su hu?</FORM>
+        <PHON kindOf="standard">ħjaun su [e|ə]nʦa pɾijux ka pila su ħu</PHON>
         <TRANSL xml:lang="zho">你要怎樣換錢？</TRANSL>
         <W id="2427-2428">
             <FORM kindOf="original">Hyaun</FORM>
@@ -25790,13 +25859,12 @@
             <TRANSL xml:lang="zho">你</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2427-2429.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-C-2-2.mp3" start="0" end="1.64"/>
         </W>
-        <W id="2427-2430">
-            <FORM kindOf="original">ksun</FORM>
-            <PHON kindOf="original">ksun</PHON>
-            <FORM kindOf="standard">ksun</FORM>
-            <PHON kindOf="standard">ksun</PHON>
+        <W id="2427-2436">
+            <FORM kindOf="original">enca</FORM>
+            <PHON kindOf="original">[e|ə]nʦa</PHON>
+            <FORM kindOf="standard">enca</FORM>
+            <PHON kindOf="standard">[e|ə]nʦa</PHON>
             <TRANSL xml:lang="zho">怎樣</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2427-2430.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-C-2-3.mp3" start="0" end="1.69"/>
         </W>
         <W id="2427-2431">
             <FORM kindOf="original">priyux</FORM>
@@ -25905,10 +25973,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2436.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-B-3.mp3" start="0" end="6.2"/>
     </S>
     <S id="2444">
-        <FORM kindOf="original">Iq wa! Maxal, mpusal, mtrul, spatul, mrimal, mtrul kmxalan, mpitu kmxalan, mspac kmxalan, mngari kmxalan. Wah! Ini tuku, wana mngari kmxalan hbangan ka pila krabuy mu.</FORM>
-        <PHON kindOf="original">iq wa maxal mpusal mtɾul spatul mɾimal mtɾul kmxalan mpitu kmxalan mspaʦ kmxalan mŋaɾi kmxalan waħ ini tuku wana mŋaɾi kmxalan ħbaŋan ka pila kɾabuj mu</PHON>
-        <FORM kindOf="standard">Iq wa! Maxal, mpusal, mtrul, spatul, mrimal, mtrul kmxalan, mpitu kmxalan, mspac kmxalan, mngari kmxalan. Wah! Ini tuku, wana mngari kmxalan hbangan ka pila krabuy mu.</FORM>
-        <PHON kindOf="standard">iq wa maxal mpusal mtɾul spatul mɾimal mtɾul kmxalan mpitu kmxalan mspaʦ kmxalan mŋaɾi kmxalan waħ ini tuku wana mŋaɾi kmxalan ħbaŋan ka pila kɾabuj mu</PHON>
+        <FORM kindOf="original">Iq wa! Maxal, mpusal, mtrul, spatul, mrimal, mtru kmxalan, mpitu kmxalan, mspac kmxalan, mngari kmxalan. Wah! Ini tuku, wana mngari kmxalan hbangan ka pila krabuy mu.</FORM>
+        <PHON kindOf="original">iq wa maxal mpusal mtɾul spatul mɾimal mtɾu kmxalan mpitu kmxalan mspaʦ kmxalan mŋaɾi kmxalan waħ ini tuku wana mŋaɾi kmxalan ħbaŋan ka pila kɾabuj mu</PHON>
+        <FORM kindOf="standard">Iq wa! Maxal, mpusal, mtrul, spatul, mrimal, mtru kmxalan, mpitu kmxalan, mspac kmxalan, mngari kmxalan. Wah! Ini tuku, wana mngari kmxalan hbangan ka pila krabuy mu.</FORM>
+        <PHON kindOf="standard">iq wa maxal mpusal mtɾul spatul mɾimal mtɾu kmxalan mpitu kmxalan mspaʦ kmxalan mŋaɾi kmxalan waħ ini tuku wana mŋaɾi kmxalan ħbaŋan ka pila kɾabuj mu</PHON>
         <TRANSL xml:lang="zho">十、二十、三十、四十、五十、六十、七十、八十、九十。哎呀！不夠，只有九十元。</TRANSL>
         <W id="2444-2445">
             <FORM kindOf="original">Iq</FORM>
@@ -25967,10 +26035,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2444-2451.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-C-4-7.mp3" start="0" end="2.86"/>
         </W>
         <W id="2444-2452">
-            <FORM kindOf="original">mtrul kmxalan</FORM>
-            <PHON kindOf="original">mtɾul kmxalan</PHON>
-            <FORM kindOf="standard">mtrul kmxalan</FORM>
-            <PHON kindOf="standard">mtɾul kmxalan</PHON>
+            <FORM kindOf="original">mtru kmxalan</FORM>
+            <PHON kindOf="original">mtɾu kmxalan</PHON>
+            <FORM kindOf="standard">mtru kmxalan</FORM>
+            <PHON kindOf="standard">mtɾu kmxalan</PHON>
             <TRANSL xml:lang="zho">六十</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2444-2452.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-C-4-8.mp3" start="0" end="3.1"/>
         </W>
@@ -26023,9 +26091,9 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2444-2458.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-C-4-14.mp3" start="0" end="1.81"/>
         </W>
         <W id="2444-2459">
-            <FORM kindOf="original">Wana</FORM>
+            <FORM kindOf="original">wana</FORM>
             <PHON kindOf="original">wana</PHON>
-            <FORM kindOf="standard">Wana</FORM>
+            <FORM kindOf="standard">wana</FORM>
             <PHON kindOf="standard">wana</PHON>
             <TRANSL xml:lang="zho">只有</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2444-2459.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-C-4-15.mp3" start="0" end="2.91"/>
@@ -26159,10 +26227,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2466.wav" url="https://web.klokah.tw/ninew/sound/22/07/02-B-5.mp3" start="0" end="6.97"/>
     </S>
     <S id="2476">
-        <FORM kindOf="original">Sbuway kuna mrimal hbangan kingal iyax sngayan ka bubu mu.</FORM>
-        <PHON kindOf="original">sbuwaj kuna mɾimal ħbaŋan kiŋal ijax sŋajan ka bubu mu</PHON>
-        <FORM kindOf="standard">Sbuway kuna mrimal hbangan kingal iyax sngayan ka bubu mu.</FORM>
-        <PHON kindOf="standard">sbuwaj kuna mɾimal ħbaŋan kiŋal ijax sŋajan ka bubu mu</PHON>
+        <FORM kindOf="original">Sbuway ku na mrimal hbangan kingal iyax sngayan ka bubu mu.</FORM>
+        <PHON kindOf="original">sbuwaj ku na mɾimal ħbaŋan kiŋal ijax sŋajan ka bubu mu</PHON>
+        <FORM kindOf="standard">Sbuway ku na mrimal hbangan kingal iyax sngayan ka bubu mu.</FORM>
+        <PHON kindOf="standard">sbuwaj ku na mɾimal ħbaŋan kiŋal ijax sŋajan ka bubu mu</PHON>
         <TRANSL xml:lang="zho">媽媽每星期給我五十元。</TRANSL>
         <W id="2476-2477">
             <FORM kindOf="original">Sbuway</FORM>
@@ -26172,12 +26240,19 @@
             <TRANSL xml:lang="zho">給</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2476-2477.wav" url="https://web.klokah.tw/ninew/sound/22/07/03-C-1-1.mp3" start="0" end="2.0"/>
         </W>
-        <W id="2476-2478">
-            <FORM kindOf="original">kuna</FORM>
-            <PHON kindOf="original">kuna</PHON>
-            <FORM kindOf="standard">kuna</FORM>
-            <PHON kindOf="standard">kuna</PHON>
-            <TRANSL xml:lang="zho">她對我</TRANSL>
+        <W id="2476-2487">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">我(附著式主格)</TRANSL>
+        </W>
+        <W id="2476-2488">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">他(屬格)</TRANSL>
         </W>
         <W id="2476-2479">
             <FORM kindOf="original">mrimal</FORM>
@@ -27079,10 +27154,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2583.wav" url="https://web.klokah.tw/ninew/sound/22/07/04-B-6.mp3" start="0" end="9.49"/>
     </S>
     <S id="2594">
-        <FORM kindOf="original">Sbari kuna kingal burah tokey ka tama mu.</FORM>
-        <PHON kindOf="original">sbaɾi kuna kiŋal buɾaħ toke ka tama mu</PHON>
-        <FORM kindOf="standard">Sbari kuna kingal burah tokey ka tama mu.</FORM>
-        <PHON kindOf="standard">sbaɾi kuna kiŋal buɾaħ toke ka tama mu</PHON>
+        <FORM kindOf="original">Sbari ku na kingal burah tokey ka tama mu.</FORM>
+        <PHON kindOf="original">sbaɾi ku na kiŋal buɾaħ toke ka tama mu</PHON>
+        <FORM kindOf="standard">Sbari ku na kingal burah tokey ka tama mu.</FORM>
+        <PHON kindOf="standard">sbaɾi ku na kiŋal buɾaħ toke ka tama mu</PHON>
         <TRANSL xml:lang="zho">爸爸買給我一支新的手錶。</TRANSL>
         <W id="2594-2595">
             <FORM kindOf="original">Sbari</FORM>
@@ -27092,13 +27167,19 @@
             <TRANSL xml:lang="zho">為…給</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2594-2595.wav" url="https://web.klokah.tw/ninew/sound/22/07/05-C-1-1.mp3" start="0" end="1.66"/>
         </W>
-        <W id="2594-2596">
-            <FORM kindOf="original">kuna</FORM>
-            <PHON kindOf="original">kuna</PHON>
-            <FORM kindOf="standard">kuna</FORM>
-            <PHON kindOf="standard">kuna</PHON>
-            <TRANSL xml:lang="zho">他對我</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2594-2596.wav" url="https://web.klokah.tw/ninew/sound/22/07/05-C-1-2.mp3" start="0" end="1.54"/>
+        <W id="2594-2603">
+            <FORM kindOf="original">ku</FORM>
+            <PHON kindOf="original">ku</PHON>
+            <FORM kindOf="standard">ku</FORM>
+            <PHON kindOf="standard">ku</PHON>
+            <TRANSL xml:lang="zho">我(附著式主格)</TRANSL>
+        </W>
+        <W id="2594-2604">
+            <FORM kindOf="original">na</FORM>
+            <PHON kindOf="original">na</PHON>
+            <FORM kindOf="standard">na</FORM>
+            <PHON kindOf="standard">na</PHON>
+            <TRANSL xml:lang="zho">他(屬格)</TRANSL>
         </W>
         <W id="2594-2597">
             <FORM kindOf="original">kingal</FORM>
@@ -27562,9 +27643,9 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2652.wav" url="https://web.klokah.tw/ninew/sound/22/07/06-B-2.mp3" start="0" end="8.84"/>
     </S>
     <S id="2662">
-        <FORM kindOf="original">Tru patas hidaw babaw cka hidaw daw musa smluhay tminun sapah bubu rudan ka hiya</FORM>
+        <FORM kindOf="original">Tru patas hidaw babaw cka hidaw daw musa smluhay tminun sapah bubu rudan ka hiya.</FORM>
         <PHON kindOf="original">tɾu patas ħidaw babaw ʦka ħidaw daw musa smluħaj tminun sapaħ bubu ɾudan ka ħija</PHON>
-        <FORM kindOf="standard">Tru patas hidaw babaw cka hidaw daw musa smluhay tminun sapah bubu rudan ka hiya</FORM>
+        <FORM kindOf="standard">Tru patas hidaw babaw cka hidaw daw musa smluhay tminun sapah bubu rudan ka hiya.</FORM>
         <PHON kindOf="standard">tɾu patas ħidaw babaw ʦka ħidaw daw musa smluħaj tminun sapaħ bubu ɾudan ka ħija</PHON>
         <TRANSL xml:lang="zho">下午三點，她到阿嬤家，學習織布。</TRANSL>
         <W id="2662-2663">
@@ -27826,10 +27907,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2685.wav" url="https://web.klokah.tw/ninew/sound/22/07/06-B-5.mp3" start="0" end="7.57"/>
     </S>
     <S id="2695">
-        <FORM kindOf="original">Muriq bay kndusan na ka bubu.</FORM>
-        <PHON kindOf="original">muɾiq baj kndusan na ka bubu</PHON>
-        <FORM kindOf="standard">Muriq bay kndusan na ka bubu.</FORM>
-        <PHON kindOf="standard">muɾiq baj kndusan na ka bubu</PHON>
+        <FORM kindOf="original">Muriq bay kndusan na ka bubu mu.</FORM>
+        <PHON kindOf="original">muɾiq baj kndusan na ka bubu mu</PHON>
+        <FORM kindOf="standard">Muriq bay kndusan na ka bubu mu.</FORM>
+        <PHON kindOf="standard">muɾiq baj kndusan na ka bubu mu</PHON>
         <TRANSL xml:lang="zho">媽媽很辛苦。</TRANSL>
         <W id="2695-2696">
             <FORM kindOf="original">Muriq</FORM>
@@ -27878,6 +27959,13 @@
             <PHON kindOf="standard">bubu</PHON>
             <TRANSL xml:lang="zho">媽媽</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2695-2701.wav" url="https://web.klokah.tw/ninew/sound/22/07/06-C-6-6.mp3" start="0" end="1.78"/>
+        </W>
+        <W id="2695-2702">
+            <FORM kindOf="original">mu</FORM>
+            <PHON kindOf="original">mu</PHON>
+            <FORM kindOf="standard">mu</FORM>
+            <PHON kindOf="standard">mu</PHON>
+            <TRANSL xml:lang="zho">我的(屬格)</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2695.wav" url="https://web.klokah.tw/ninew/sound/22/07/06-B-6.mp3" start="0" end="4.57"/>
     </S>
@@ -28794,10 +28882,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2806.wav" url="https://web.klokah.tw/ninew/sound/22/07/08-B-2.mp3" start="0" end="12.85"/>
     </S>
     <S id="2817">
-        <FORM kindOf="original">Uka qaqay mi palic ka hiyi dha, ini pntna ka rakaw hiyi dha uri.</FORM>
-        <PHON kindOf="original">uka qaqaj mi paliʦ ka ħiji dħa ini pntna ka ɾakaw ħiji dħa uɾi</PHON>
-        <FORM kindOf="standard">Uka qaqay mi palic ka hiyi dha, ini pntna ka rakaw hiyi dha uri.</FORM>
-        <PHON kindOf="standard">uka qaqaj mi paliʦ ka ħiji dħa ini pntna ka ɾakaw ħiji dħa uɾi</PHON>
+        <FORM kindOf="original">Uka qaqay mi paric ka hiyi dha, ini pntna ka rakaw hiyi dha uri.</FORM>
+        <PHON kindOf="original">uka qaqaj mi paɾiʦ ka ħiji dħa ini pntna ka ɾakaw ħiji dħa uɾi</PHON>
+        <FORM kindOf="standard">Uka qaqay mi paric ka hiyi dha, ini pntna ka rakaw hiyi dha uri.</FORM>
+        <PHON kindOf="standard">uka qaqaj mi paɾiʦ ka ħiji dħa ini pntna ka ɾakaw ħiji dħa uɾi</PHON>
         <TRANSL xml:lang="zho">牠們的身體腳和翅膀，牠們身體的顏色也不同。</TRANSL>
         <W id="2817-2818">
             <FORM kindOf="original">Uka</FORM>
@@ -28824,10 +28912,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2817-2820.wav" url="https://web.klokah.tw/ninew/sound/22/07/08-C-3-3.mp3" start="0" end="1.71"/>
         </W>
         <W id="2817-2821">
-            <FORM kindOf="original">palic</FORM>
-            <PHON kindOf="original">paliʦ</PHON>
-            <FORM kindOf="standard">palic</FORM>
-            <PHON kindOf="standard">paliʦ</PHON>
+            <FORM kindOf="original">paric</FORM>
+            <PHON kindOf="original">paɾiʦ</PHON>
+            <FORM kindOf="standard">paric</FORM>
+            <PHON kindOf="standard">paɾiʦ</PHON>
             <TRANSL xml:lang="zho">翅膀</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2817-2821.wav" url="https://web.klokah.tw/ninew/sound/22/07/08-C-3-4.mp3" start="0" end="1.9"/>
         </W>
@@ -29178,10 +29266,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2854.wav" url="https://web.klokah.tw/ninew/sound/22/07/08-B-5.mp3" start="0" end="17.95"/>
     </S>
     <S id="2865">
-        <FORM kindOf="original">Nasi qmita crayux, qpatung mi qolic, sqngaha dha quwaq mi qbusun dha embuyas, mqriqu bay qduriq ka dhiya.</FORM>
-        <PHON kindOf="original">nasi qmita ʦɾajux qpatuŋ mi qoliʦ sqŋaħa dħa quwaq mi qbusun dħa [e|ə]mbujas mqɾiqu baj qduɾiq ka dħija</PHON>
-        <FORM kindOf="standard">Nasi qmita crayux, qpatung mi qolic, sqngaha dha quwaq mi qbusun dha embuyas, mqriqu bay qduriq ka dhiya.</FORM>
-        <PHON kindOf="standard">nasi qmita ʦɾajux qpatuŋ mi qoliʦ sqŋaħa dħa quwaq mi qbusun dħa [e|ə]mbujas mqɾiqu baj qduɾiq ka dħija</PHON>
+        <FORM kindOf="original">Nasi qmita crayuh, qpatung mi qolic, sqngaha dha quwaq mi qbusun dha embuyas, mqriqu bay qduriq ka dhiya.</FORM>
+        <PHON kindOf="original">nasi qmita ʦɾajuħ qpatuŋ mi qoliʦ sqŋaħa dħa quwaq mi qbusun dħa [e|ə]mbujas mqɾiqu baj qduɾiq ka dħija</PHON>
+        <FORM kindOf="standard">Nasi qmita crayuh, qpatung mi qolic, sqngaha dha quwaq mi qbusun dha embuyas, mqriqu bay qduriq ka dhiya.</FORM>
+        <PHON kindOf="standard">nasi qmita ʦɾajuħ qpatuŋ mi qoliʦ sqŋaħa dħa quwaq mi qbusun dħa [e|ə]mbujas mqɾiqu baj qduɾiq ka dħija</PHON>
         <TRANSL xml:lang="zho">假如遇見青蛙、癩蛤蟆、老鼠，牠們張開口並將牠們吞到肚裡吃，牠們很難逃出。</TRANSL>
         <W id="2865-2866">
             <FORM kindOf="original">Nasi</FORM>
@@ -29200,10 +29288,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2865-2867.wav" url="https://web.klokah.tw/ninew/sound/22/07/08-C-6-2.mp3" start="0" end="2.09"/>
         </W>
         <W id="2865-2868">
-            <FORM kindOf="original">crayux</FORM>
-            <PHON kindOf="original">ʦɾajux</PHON>
-            <FORM kindOf="standard">crayux</FORM>
-            <PHON kindOf="standard">ʦɾajux</PHON>
+            <FORM kindOf="original">crayuh</FORM>
+            <PHON kindOf="original">ʦɾajuħ</PHON>
+            <FORM kindOf="standard">crayuh</FORM>
+            <PHON kindOf="standard">ʦɾajuħ</PHON>
             <TRANSL xml:lang="zho">青蛙</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2865-2868.wav" url="https://web.klokah.tw/ninew/sound/22/07/08-C-6-3.mp3" start="0" end="2.59"/>
         </W>
@@ -29578,10 +29666,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2903.wav" url="https://web.klokah.tw/ninew/sound/22/07/09-B-3.mp3" start="0" end="10.62"/>
     </S>
     <S id="2915">
-        <FORM kindOf="original">Mqaras bay sskaya babaw pupur pphaph ka hiya.</FORM>
-        <PHON kindOf="original">mqaɾas baj sskaja babaw pupuɾ ppħapħ ka ħija</PHON>
-        <FORM kindOf="standard">Mqaras bay sskaya babaw pupur pphaph ka hiya.</FORM>
-        <PHON kindOf="standard">mqaɾas baj sskaja babaw pupuɾ ppħapħ ka ħija</PHON>
+        <FORM kindOf="original">Mqaras bay sskaya babaw pupur pphpah ka hiya.</FORM>
+        <PHON kindOf="original">mqaɾas baj sskaja babaw pupuɾ ppħpaħ ka ħija</PHON>
+        <FORM kindOf="standard">Mqaras bay sskaya babaw pupur pphpah ka hiya.</FORM>
+        <PHON kindOf="standard">mqaɾas baj sskaja babaw pupuɾ ppħpaħ ka ħija</PHON>
         <TRANSL xml:lang="zho">牠很快樂地在花叢中飛來飛去。</TRANSL>
         <W id="2915-2916">
             <FORM kindOf="original">Mqaras</FORM>
@@ -33434,10 +33522,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3387.wav" url="https://web.klokah.tw/ninew/sound/22/08/06-B-4.mp3" start="0" end="7.74"/>
     </S>
     <S id="3397">
-        <FORM kindOf="original">Bnari "Patas ndaan lqian Antusung" ka hiya, "Patas rmibaq kari Iso" ka bnari mu.</FORM>
-        <PHON kindOf="original">bnaɾi patas ndaan lqian antusuŋ ka ħija patas ɾmibaq kaɾi iso ka bnaɾi mu</PHON>
-        <FORM kindOf="standard">Bnari "Patas ndaan lqian Antusung" ka hiya, "Patas rmibaq kari Iso" ka bnari mu.</FORM>
-        <PHON kindOf="standard">bnaɾi patas ndaan lqian antusuŋ ka ħija patas ɾmibaq kaɾi iso ka bnaɾi mu</PHON>
+        <FORM kindOf="original">Bnari "Patas ndaan lqian Antusung" ka hiya, "Patas kari rmibaq Iso" ka bnari mu.</FORM>
+        <PHON kindOf="original">bnaɾi patas ndaan lqian antusuŋ ka ħija patas kaɾi ɾmibaq iso ka bnaɾi mu</PHON>
+        <FORM kindOf="standard">Bnari "Patas ndaan lqian Antusung" ka hiya, "Patas kari rmibaq Iso" ka bnari mu.</FORM>
+        <PHON kindOf="standard">bnaɾi patas ndaan lqian antusuŋ ka ħija patas kaɾi ɾmibaq iso ka bnaɾi mu</PHON>
         <TRANSL xml:lang="zho">他買的是《安徒生童話》，我買的是《伊索寓言》。</TRANSL>
         <W id="3397-3398">
             <FORM kindOf="original">Bnari</FORM>
@@ -33471,13 +33559,12 @@
             <TRANSL xml:lang="zho">他</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3397-3401.wav" url="https://web.klokah.tw/ninew/sound/22/08/06-C-5-4.mp3" start="0" end="1.64"/>
         </W>
-        <W id="3397-3402">
-            <FORM kindOf="original">Patas rmibaq kari Iso</FORM>
-            <PHON kindOf="original">patas ɾmibaq kaɾi iso</PHON>
-            <FORM kindOf="standard">Patas rmibaq kari Iso</FORM>
-            <PHON kindOf="standard">patas ɾmibaq kaɾi iso</PHON>
+        <W id="3397-3406">
+            <FORM kindOf="original">Patas kari rmibaq Iso</FORM>
+            <PHON kindOf="original">patas kaɾi ɾmibaq iso</PHON>
+            <FORM kindOf="standard">Patas kari rmibaq Iso</FORM>
+            <PHON kindOf="standard">patas kaɾi ɾmibaq iso</PHON>
             <TRANSL xml:lang="zho">伊索寓言</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3397-3402.wav" url="https://web.klokah.tw/ninew/sound/22/08/06-C-5-5.mp3" start="0" end="4.81"/>
         </W>
         <W id="3397-3403">
             <FORM kindOf="original">ka</FORM>
@@ -33506,10 +33593,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3397.wav" url="https://web.klokah.tw/ninew/sound/22/08/06-B-5.mp3" start="0" end="11.94"/>
     </S>
     <S id="3406">
-        <FORM kindOf="original">Ana nanaq ini pntna ka patas bnari nami, binaw mtna knkrayan hbangan ka bnari nami patas.</FORM>
-        <PHON kindOf="original">ana nanaq ini pntna ka patas bnaɾi nami binaw mtna knkɾajan ħbaŋan ka bnaɾi nami patas</PHON>
-        <FORM kindOf="standard">Ana nanaq ini pntna ka patas bnari nami, binaw mtna knkrayan hbangan ka bnari nami patas.</FORM>
-        <PHON kindOf="standard">ana nanaq ini pntna ka patas bnaɾi nami binaw mtna knkɾajan ħbaŋan ka bnaɾi nami patas</PHON>
+        <FORM kindOf="original">Ana nanaq ini pntna ka patas bnari nami, binaw mntna knkrayan hbangan ka bnari nami patas.</FORM>
+        <PHON kindOf="original">ana nanaq ini pntna ka patas bnaɾi nami binaw mntna knkɾajan ħbaŋan ka bnaɾi nami patas</PHON>
+        <FORM kindOf="standard">Ana nanaq ini pntna ka patas bnari nami, binaw mntna knkrayan hbangan ka bnari nami patas.</FORM>
+        <PHON kindOf="standard">ana nanaq ini pntna ka patas bnaɾi nami binaw mntna knkɾajan ħbaŋan ka bnaɾi nami patas</PHON>
         <TRANSL xml:lang="zho">雖然買的書不同，但是價錢剛好相同。</TRANSL>
         <W id="3406-3407">
             <FORM kindOf="original">Ana nanaq</FORM>
@@ -34674,10 +34761,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3549.wav" url="https://web.klokah.tw/ninew/sound/22/08/08-B-5.mp3" start="0" end="9.9"/>
     </S>
     <S id="3564">
-        <FORM kindOf="original">Smatang ku mpso sunan ka yaku, kmbiyax ku bay musa mptunux mptsa biyaw ka yaku.</FORM>
-        <PHON kindOf="original">smataŋ ku mpso sunan ka jaku kmbijax ku baj musa mptunux mptsa bijaw ka jaku</PHON>
-        <FORM kindOf="standard">Smatang ku mpso sunan ka yaku, kmbiyax ku bay musa mptunux mptsa biyaw ka yaku.</FORM>
-        <PHON kindOf="standard">smataŋ ku mpso sunan ka jaku kmbijax ku baj musa mptunux mptsa bijaw ka jaku</PHON>
+        <FORM kindOf="original">Smatang ku mpso sunan ka yaku, kmbiyax ku bay musa mptsa mbtunux biyaw ka yaku.</FORM>
+        <PHON kindOf="original">smataŋ ku mpso sunan ka jaku kmbijax ku baj musa mptsa mbtunux bijaw ka jaku</PHON>
+        <FORM kindOf="standard">Smatang ku mpso sunan ka yaku, kmbiyax ku bay musa mptsa mbtunux biyaw ka yaku.</FORM>
+        <PHON kindOf="standard">smataŋ ku mpso sunan ka jaku kmbijax ku baj musa mptsa mbtunux bijaw ka jaku</PHON>
         <TRANSL xml:lang="zho">希望和你一樣，將來做個優秀的老師。</TRANSL>
         <W id="3564-3565">
             <FORM kindOf="original">Smatang</FORM>
@@ -34759,14 +34846,6 @@
             <TRANSL xml:lang="zho">去；到</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3564-3574.wav" url="https://web.klokah.tw/ninew/sound/22/08/08-C-6-10.mp3" start="0" end="1.81"/>
         </W>
-        <W id="3564-3575">
-            <FORM kindOf="original">mptunux</FORM>
-            <PHON kindOf="original">mptunux</PHON>
-            <FORM kindOf="standard">mptunux</FORM>
-            <PHON kindOf="standard">mptunux</PHON>
-            <TRANSL xml:lang="zho">優秀；聰明</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3564-3575.wav" url="https://web.klokah.tw/ninew/sound/22/08/08-C-6-11.mp3" start="0" end="1.93"/>
-        </W>
         <W id="3564-3576">
             <FORM kindOf="original">mptsa</FORM>
             <PHON kindOf="original">mptsa</PHON>
@@ -34774,6 +34853,13 @@
             <PHON kindOf="standard">mptsa</PHON>
             <TRANSL xml:lang="zho">老師</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3564-3576.wav" url="https://web.klokah.tw/ninew/sound/22/08/08-C-6-12.mp3" start="0" end="2.02"/>
+        </W>
+        <W id="3564-3580">
+            <FORM kindOf="original">mbtunux</FORM>
+            <PHON kindOf="original">mbtunux</PHON>
+            <FORM kindOf="standard">mbtunux</FORM>
+            <PHON kindOf="standard">mbtunux</PHON>
+            <TRANSL xml:lang="zho">優秀；聰明</TRANSL>
         </W>
         <W id="3564-3577">
             <FORM kindOf="original">biyaw</FORM>
@@ -36290,10 +36376,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3755.wav" url="https://web.klokah.tw/ninew/sound/22/09/01-B-4.mp3" start="0" end="8.07"/>
     </S>
     <S id="3766">
-        <FORM kindOf="original">Rmngaw kddiyax ka rdrudan, "Muyas ka crayux daw kiya mpquyux da, muyas ka qdiraw daw kiya mpthidaw da."</FORM>
-        <PHON kindOf="original">ɾmŋaw kddijax ka ɾdɾudan mujas ka ʦɾajux daw kija mpqujux da mujas ka qdiɾaw daw kija mptħidaw da</PHON>
-        <FORM kindOf="standard">Rmngaw kddiyax ka rdrudan, "Muyas ka crayux daw kiya mpquyux da, muyas ka qdiraw daw kiya mpthidaw da."</FORM>
-        <PHON kindOf="standard">ɾmŋaw kddijax ka ɾdɾudan mujas ka ʦɾajux daw kija mpqujux da mujas ka qdiɾaw daw kija mptħidaw da</PHON>
+        <FORM kindOf="original">Rmngaw kddiyax ka rdrudan, "Muyas ka crayuh daw kiya mpquyux da, muyas ka qdiraw daw kiya mpthidaw da."</FORM>
+        <PHON kindOf="original">ɾmŋaw kddijax ka ɾdɾudan mujas ka ʦɾajuħ daw kija mpqujux da mujas ka qdiɾaw daw kija mptħidaw da</PHON>
+        <FORM kindOf="standard">Rmngaw kddiyax ka rdrudan, "Muyas ka crayuh daw kiya mpquyux da, muyas ka qdiraw daw kiya mpthidaw da."</FORM>
+        <PHON kindOf="standard">ɾmŋaw kddijax ka ɾdɾudan mujas ka ʦɾajuħ daw kija mpqujux da mujas ka qdiɾaw daw kija mptħidaw da</PHON>
         <TRANSL xml:lang="zho">老人們常說：＂蛙鳴降雨，鷹啼天晴。＂</TRANSL>
         <W id="3766-3767">
             <FORM kindOf="original">Rmngaw</FORM>
@@ -36344,10 +36430,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3766-3772.wav" url="https://web.klokah.tw/ninew/sound/22/09/02-C-1-6.mp3" start="0" end="1.57"/>
         </W>
         <W id="3766-3773">
-            <FORM kindOf="original">crayux</FORM>
-            <PHON kindOf="original">ʦɾajux</PHON>
-            <FORM kindOf="standard">crayux</FORM>
-            <PHON kindOf="standard">ʦɾajux</PHON>
+            <FORM kindOf="original">crayuh</FORM>
+            <PHON kindOf="original">ʦɾajuħ</PHON>
+            <FORM kindOf="standard">crayuh</FORM>
+            <PHON kindOf="standard">ʦɾajuħ</PHON>
             <TRANSL xml:lang="zho">青蛙</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3766-3773.wav" url="https://web.klokah.tw/ninew/sound/22/09/02-C-1-7.mp3" start="0" end="1.83"/>
         </W>
@@ -36514,10 +36600,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3785.wav" url="https://web.klokah.tw/ninew/sound/22/09/02-B-2.mp3" start="0" end="5.26"/>
     </S>
     <S id="3794">
-        <FORM kindOf="original">nasi ta mbahang uyas crayux ka ubiyan ciida, ida qulung mpquyax ka kusun.</FORM>
-        <PHON kindOf="original">nasi ta mbaħaŋ ujas ʦɾajux ka ubijan ʦiida ida quluŋ mpqujax ka kusun</PHON>
-        <FORM kindOf="standard">nasi ta mbahang uyas crayux ka ubiyan ciida, ida qulung mpquyax ka kusun.</FORM>
-        <PHON kindOf="standard">nasi ta mbaħaŋ ujas ʦɾajux ka ubijan ʦiida ida quluŋ mpqujax ka kusun</PHON>
+        <FORM kindOf="original">nasi ta mbahang uyas crayuh ka ubiyan ciida, ida qulung mpquyux ka kusun.</FORM>
+        <PHON kindOf="original">nasi ta mbaħaŋ ujas ʦɾajuħ ka ubijan ʦiida ida quluŋ mpqujux ka kusun</PHON>
+        <FORM kindOf="standard">nasi ta mbahang uyas crayuh ka ubiyan ciida, ida qulung mpquyux ka kusun.</FORM>
+        <PHON kindOf="standard">nasi ta mbaħaŋ ujas ʦɾajuħ ka ubijan ʦiida ida quluŋ mpqujux ka kusun</PHON>
         <TRANSL xml:lang="zho">如果傍晚時聽見蛙鳴，那麼隔天一定會下雨。</TRANSL>
         <W id="3794-3795">
             <FORM kindOf="original">nasi</FORM>
@@ -36552,10 +36638,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3794-3798.wav" url="https://web.klokah.tw/ninew/sound/22/09/02-C-3-4.mp3" start="0" end="1.47"/>
         </W>
         <W id="3794-3799">
-            <FORM kindOf="original">crayux</FORM>
-            <PHON kindOf="original">ʦɾajux</PHON>
-            <FORM kindOf="standard">crayux</FORM>
-            <PHON kindOf="standard">ʦɾajux</PHON>
+            <FORM kindOf="original">crayuh</FORM>
+            <PHON kindOf="original">ʦɾajuħ</PHON>
+            <FORM kindOf="standard">crayuh</FORM>
+            <PHON kindOf="standard">ʦɾajuħ</PHON>
             <TRANSL xml:lang="zho">青蛙</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3794-3799.wav" url="https://web.klokah.tw/ninew/sound/22/09/02-C-3-5.mp3" start="0" end="1.83"/>
         </W>
@@ -36858,15 +36944,15 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3822.wav" url="https://web.klokah.tw/ninew/sound/22/09/02-B-5.mp3" start="0" end="11.58"/>
     </S>
     <S id="3837">
-        <FORM kindOf="original">spuda dnurun mpsratuc mi cmnriyu ka hakaw utux, qulung na pqriyan icil ka bwihur mi quyux mmiyah da."</FORM>
+        <FORM kindOf="original">Spuda dnurun mpsratuc mi cmnriyu ka hakaw utux, qulung na pqriyan icil ka bwihur mi quyux mmiyah da."</FORM>
         <PHON kindOf="original">spuda dnuɾun mpsɾatuʦ mi ʦmnɾiju ka ħakaw utux quluŋ na pqɾijan iʦil ka bwiħuɾ mi qujux mmijaħ da</PHON>
-        <FORM kindOf="standard">spuda dnurun mpsratuc mi cmnriyu ka hakaw utux, qulung na pqriyan icil ka bwihur mi quyux mmiyah da."</FORM>
+        <FORM kindOf="standard">Spuda dnurun mpsratuc mi cmnriyu ka hakaw utux, qulung na pqriyan icil ka bwihur mi quyux mmiyah da."</FORM>
         <PHON kindOf="standard">spuda dnuɾun mpsɾatuʦ mi ʦmnɾiju ka ħakaw utux quluŋ na pqɾijan iʦil ka bwiħuɾ mi qujux mmijaħ da</PHON>
         <TRANSL xml:lang="zho">經由祭司的祈禱和彩虹的出現，一定會將即將來臨的風雨轉向他處。＂</TRANSL>
         <W id="3837-3838">
-            <FORM kindOf="original">spuda</FORM>
+            <FORM kindOf="original">Spuda</FORM>
             <PHON kindOf="original">spuda</PHON>
-            <FORM kindOf="standard">spuda</FORM>
+            <FORM kindOf="standard">Spuda</FORM>
             <PHON kindOf="standard">spuda</PHON>
             <TRANSL xml:lang="zho">經由；藉著</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3837-3838.wav" url="https://web.klokah.tw/ninew/sound/22/09/02-C-6-1.mp3" start="0" end="1.93"/>
@@ -37002,10 +37088,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3837.wav" url="https://web.klokah.tw/ninew/sound/22/09/02-B-6.mp3" start="0" end="14.19"/>
     </S>
     <S id="3855">
-        <FORM kindOf="original">Aan nanaq ini knklai lmnglung ka kari rdrudan nii, ida mnlngu bay kddiyax ka ndaan kndusan dha.</FORM>
-        <PHON kindOf="original">aan nanaq ini knklai lmŋluŋ ka kaɾi ɾdɾudan nii ida mnlŋu baj kddijax ka ndaan kndusan dħa</PHON>
-        <FORM kindOf="standard">Aan nanaq ini knklai lmnglung ka kari rdrudan nii, ida mnlngu bay kddiyax ka ndaan kndusan dha.</FORM>
-        <PHON kindOf="standard">aan nanaq ini knklai lmŋluŋ ka kaɾi ɾdɾudan nii ida mnlŋu baj kddijax ka ndaan kndusan dħa</PHON>
+        <FORM kindOf="original">Ana nanaq ini knklai lmnglung ka kari rdrudan nii, ida mnlngu bay kddiyax ka ndaan kndusan dha.</FORM>
+        <PHON kindOf="original">ana nanaq ini knklai lmŋluŋ ka kaɾi ɾdɾudan nii ida mnlŋu baj kddijax ka ndaan kndusan dħa</PHON>
+        <FORM kindOf="standard">Ana nanaq ini knklai lmnglung ka kari rdrudan nii, ida mnlngu bay kddiyax ka ndaan kndusan dha.</FORM>
+        <PHON kindOf="standard">ana nanaq ini knklai lmŋluŋ ka kaɾi ɾdɾudan nii ida mnlŋu baj kddijax ka ndaan kndusan dħa</PHON>
         <TRANSL xml:lang="zho">雖然老人的話難以想像，但他們的生活經驗通常是很準的。</TRANSL>
         <W id="3855-3856">
             <FORM kindOf="original">Ana nanaq</FORM>
@@ -39026,10 +39112,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4088.wav" url="https://web.klokah.tw/ninew/sound/22/09/05-B-4.mp3" start="0" end="15.58"/>
     </S>
     <S id="4108">
-        <FORM kindOf="original">Mtduwa nami musa qqpahun klwaan muda quri uuda, pqita isingan mi pkmalu krnxan spuhan ka yami.</FORM>
-        <PHON kindOf="original">mtduwa nami musa qqpaħun klwaan muda quɾi uuda pqita isiŋan mi pkmalu kɾnxan spuħan ka jami</PHON>
-        <FORM kindOf="standard">Mtduwa nami musa qqpahun klwaan muda quri uuda, pqita isingan mi pkmalu krnxan spuhan ka yami.</FORM>
-        <PHON kindOf="standard">mtduwa nami musa qqpaħun klwaan muda quɾi uuda pqita isiŋan mi pkmalu kɾnxan spuħan ka jami</PHON>
+        <FORM kindOf="original">Mtduwa nami musa qqpahun klwaan muda quri uuda, pqita isingan mi pkmalu knrxan spuhan ka yami.</FORM>
+        <PHON kindOf="original">mtduwa nami musa qqpaħun klwaan muda quɾi uuda pqita isiŋan mi pkmalu knɾxan spuħan ka jami</PHON>
+        <FORM kindOf="standard">Mtduwa nami musa qqpahun klwaan muda quri uuda, pqita isingan mi pkmalu knrxan spuhan ka yami.</FORM>
+        <PHON kindOf="standard">mtduwa nami musa qqpaħun klwaan muda quɾi uuda pqita isiŋan mi pkmalu knɾxan spuħan ka jami</PHON>
         <TRANSL xml:lang="zho">我們可以到公家機關處理有關事務，到醫院給醫生看診和治療疾病。</TRANSL>
         <W id="4108-4109">
             <FORM kindOf="original">Mtduwa</FORM>
@@ -42442,10 +42528,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4507.wav" url="https://web.klokah.tw/ninew/sound/22/09/08-B-2.mp3" start="0" end="19.47"/>
     </S>
     <S id="4535">
-        <FORM kindOf="original">Nasi muda waya smsman smratuc, tmcamac mi mhu ciida ka Sediq, kiya skryaan dha qnaras muway bari tuxan mi bhring skrudan dha, lbuwan dha wasaw dayac mi spqyaan na beybay sapah dha, kiya rpsan na pimah sinaw uri ka dhiya.</FORM>
-        <PHON kindOf="original">nasi muda waja smsman smɾatuʦ tmʦamaʦ mi mħu ʦiida ka s[e|ə]diq kija skɾjaan dħa qnaɾas muwaj baɾi tuxan mi bħɾiŋ skɾudan dħa lbuwan dħa wasaw dajaʦ mi spqjaan na bebaj sapaħ dħa kija ɾpsan na pimaħ sinaw uɾi ka dħija</PHON>
-        <FORM kindOf="standard">Nasi muda waya smsman smratuc, tmcamac mi mhu ciida ka Sediq, kiya skryaan dha qnaras muway bari tuxan mi bhring skrudan dha, lbuwan dha wasaw dayac mi spqyaan na beybay sapah dha, kiya rpsan na pimah sinaw uri ka dhiya.</FORM>
-        <PHON kindOf="standard">nasi muda waja smsman smɾatuʦ tmʦamaʦ mi mħu ʦiida ka s[e|ə]diq kija skɾjaan dħa qnaɾas muwaj baɾi tuxan mi bħɾiŋ skɾudan dħa lbuwan dħa wasaw dajaʦ mi spqjaan na bebaj sapaħ dħa kija ɾpsan na pimaħ sinaw uɾi ka dħija</PHON>
+        <FORM kindOf="original">Nasi muda waya smsman smratuc, tmcamac mi mhu ciida ka Sediq, kiya skryaan dha qnaras muway bari tuxan mi bhring dskrudan dha, lbuwan dha wasaw dayac mi spqyaan na beybay sapah dha, kiya rpsan na pimah sinaw uri ka dhiya.</FORM>
+        <PHON kindOf="original">nasi muda waja smsman smɾatuʦ tmʦamaʦ mi mħu ʦiida ka s[e|ə]diq kija skɾjaan dħa qnaɾas muwaj baɾi tuxan mi bħɾiŋ dskɾudan dħa lbuwan dħa wasaw dajaʦ mi spqjaan na bebaj sapaħ dħa kija ɾpsan na pimaħ sinaw uɾi ka dħija</PHON>
+        <FORM kindOf="standard">Nasi muda waya smsman smratuc, tmcamac mi mhu ciida ka Sediq, kiya skryaan dha qnaras muway bari tuxan mi bhring dskrudan dha, lbuwan dha wasaw dayac mi spqyaan na beybay sapah dha, kiya rpsan na pimah sinaw uri ka dhiya.</FORM>
+        <PHON kindOf="standard">nasi muda waja smsman smɾatuʦ tmʦamaʦ mi mħu ʦiida ka s[e|ə]diq kija skɾjaan dħa qnaɾas muwaj baɾi tuxan mi bħɾiŋ dskɾudan dħa lbuwan dħa wasaw dajaʦ mi spqjaan na bebaj sapaħ dħa kija ɾpsan na pimaħ sinaw uɾi ka dħija</PHON>
         <TRANSL xml:lang="zho">假如賽德克族人行播種祭、狩獵祭和收穫祭時，才會象徵性的向祖靈獻上感恩。</TRANSL>
         <W id="4535-4536">
             <FORM kindOf="original">Nasi</FORM>
@@ -43602,10 +43688,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4665.wav" url="https://web.klokah.tw/ninew/sound/22/09/09-B-1.mp3" start="0" end="11.89"/>
     </S>
     <S id="4680">
-        <FORM kindOf="original">Uxay wana sqrasun bay tnsapah risaw mi wowa ka mstrung, lwanan dha miyah msupu mqaras mkan pntryian kana ka Sediq alang.</FORM>
-        <PHON kindOf="original">uxaj wana sqɾasun baj tnsapaħ ɾisaw mi wowa ka mstɾuŋ lwanan dħa mijaħ msupu mqaɾas mkan pntɾjian kana ka s[e|ə]diq alaŋ</PHON>
-        <FORM kindOf="standard">Uxay wana sqrasun bay tnsapah risaw mi wowa ka mstrung, lwanan dha miyah msupu mqaras mkan pntryian kana ka Sediq alang.</FORM>
-        <PHON kindOf="standard">uxaj wana sqɾasun baj tnsapaħ ɾisaw mi wowa ka mstɾuŋ lwanan dħa mijaħ msupu mqaɾas mkan pntɾjian kana ka s[e|ə]diq alaŋ</PHON>
+        <FORM kindOf="original">Uxay wana sqrasun bay tnsapah risaw mi wowa ka mstrung, lwanan dha miyah msupu mqaras mkan pntriyan kana ka Sediq alang.</FORM>
+        <PHON kindOf="original">uxaj wana sqɾasun baj tnsapaħ ɾisaw mi wowa ka mstɾuŋ lwanan dħa mijaħ msupu mqaɾas mkan pntɾijan kana ka s[e|ə]diq alaŋ</PHON>
+        <FORM kindOf="standard">Uxay wana sqrasun bay tnsapah risaw mi wowa ka mstrung, lwanan dha miyah msupu mqaras mkan pntriyan kana ka Sediq alang.</FORM>
+        <PHON kindOf="standard">uxaj wana sqɾasun baj tnsapaħ ɾisaw mi wowa ka mstɾuŋ lwanan dħa mijaħ msupu mqaɾas mkan pntɾijan kana ka s[e|ə]diq alaŋ</PHON>
         <TRANSL xml:lang="zho">結婚不只是男女雙方家族的喜事，整個部落族人也一起來分享這份喜宴。</TRANSL>
         <W id="4680-4681">
             <FORM kindOf="original">Uxay</FORM>
@@ -43735,13 +43821,12 @@
             <TRANSL xml:lang="zho">吃</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4680-4696.wav" url="https://web.klokah.tw/ninew/sound/22/09/09-C-2-16.mp3" start="0" end="1.62"/>
         </W>
-        <W id="4680-4697">
-            <FORM kindOf="original">pntryian</FORM>
-            <PHON kindOf="original">pntɾjian</PHON>
-            <FORM kindOf="standard">pntryian</FORM>
-            <PHON kindOf="standard">pntɾjian</PHON>
+        <W id="4680-4702">
+            <FORM kindOf="original">pntriyan</FORM>
+            <PHON kindOf="original">pntɾijan</PHON>
+            <FORM kindOf="standard">pntriyan</FORM>
+            <PHON kindOf="standard">pntɾijan</PHON>
             <TRANSL xml:lang="zho">喜宴</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4680-4697.wav" url="https://web.klokah.tw/ninew/sound/22/09/09-C-2-17.mp3" start="0" end="2.41"/>
         </W>
         <W id="4680-4698">
             <FORM kindOf="original">kana</FORM>
@@ -44641,10 +44726,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4783.wav" url="https://web.klokah.tw/ninew/sound/22/09/09-B-5.mp3" start="0" end="24.78"/>
     </S>
     <S id="4811">
-        <FORM kindOf="original">Mqaras nami smtrung diyax smsman mphdu nami muyas patas tucka pyasan ka saya.</FORM>
-        <PHON kindOf="original">mqaɾas nami smtɾuŋ dijax smsman mpħdu nami mujas patas tuʦka pjasan ka saja</PHON>
-        <FORM kindOf="standard">Mqaras nami smtrung diyax smsman mphdu nami muyas patas tucka pyasan ka saya.</FORM>
-        <PHON kindOf="standard">mqaɾas nami smtɾuŋ dijax smsman mpħdu nami mujas patas tuʦka pjasan ka saja</PHON>
+        <FORM kindOf="original">Mqaras nami smtrung diyax smsman mphdu nami muyas patas pyasan tucka ka saya.</FORM>
+        <PHON kindOf="original">mqaɾas nami smtɾuŋ dijax smsman mpħdu nami mujas patas pjasan tuʦka ka saja</PHON>
+        <FORM kindOf="standard">Mqaras nami smtrung diyax smsman mphdu nami muyas patas pyasan tucka ka saya.</FORM>
+        <PHON kindOf="standard">mqaɾas nami smtɾuŋ dijax smsman mpħdu nami mujas patas pjasan tuʦka ka saja</PHON>
         <TRANSL xml:lang="zho">今天我們快樂地迎接國中的畢業典禮。</TRANSL>
         <W id="4811-4812">
             <FORM kindOf="original">Mqaras</FORM>
@@ -44710,13 +44795,12 @@
             <TRANSL xml:lang="zho">讀書</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4811-4819.wav" url="https://web.klokah.tw/ninew/sound/22/09/10-C-1-8.mp3" start="0" end="1.95"/>
         </W>
-        <W id="4811-4820">
-            <FORM kindOf="original">tucka pyasan</FORM>
-            <PHON kindOf="original">tuʦka pjasan</PHON>
-            <FORM kindOf="standard">tucka pyasan</FORM>
-            <PHON kindOf="standard">tuʦka pjasan</PHON>
+        <W id="4811-4823">
+            <FORM kindOf="original">pyasan tucka</FORM>
+            <PHON kindOf="original">pjasan tuʦka</PHON>
+            <FORM kindOf="standard">pyasan tucka</FORM>
+            <PHON kindOf="standard">pjasan tuʦka</PHON>
             <TRANSL xml:lang="zho">國中</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4811-4820.wav" url="https://web.klokah.tw/ninew/sound/22/09/10-C-1-9.mp3" start="0" end="2.17"/>
         </W>
         <W id="4811-4821">
             <FORM kindOf="original">ka</FORM>
@@ -44737,10 +44821,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4811.wav" url="https://web.klokah.tw/ninew/sound/22/09/10-B-1.mp3" start="0" end="11.67"/>
     </S>
     <S id="4823">
-        <FORM kindOf="original">Lmawa dqbsuran mi tnsapah nami ka pyasan, miyah msupu mqaras mhdu nami muyas patas, mblayaq nami bay muda kndkilan mi snlhayan nami kngkingal ratuc ka yami.</FORM>
-        <PHON kindOf="original">lmawa dqbsuɾan mi tnsapaħ nami ka pjasan mijaħ msupu mqaɾas mħdu nami mujas patas mblajaq nami baj muda kndkilan mi snlħajan nami kŋkiŋal ɾatuʦ ka jami</PHON>
-        <FORM kindOf="standard">Lmawa dqbsuran mi tnsapah nami ka pyasan, miyah msupu mqaras mhdu nami muyas patas, mblayaq nami bay muda kndkilan mi snlhayan nami kngkingal ratuc ka yami.</FORM>
-        <PHON kindOf="standard">lmawa dqbsuɾan mi tnsapaħ nami ka pjasan mijaħ msupu mqaɾas mħdu nami mujas patas mblajaq nami baj muda kndkilan mi snlħajan nami kŋkiŋal ɾatuʦ ka jami</PHON>
+        <FORM kindOf="original">Lmawa dqbsuran mi dtnsapah nami ka pyasan, miyah msupu mqaras mhdu nami muyas patas, mblayaq nami bay muda kndkilan mi snlhayan nami kngkingal tntunan ka yami.</FORM>
+        <PHON kindOf="original">lmawa dqbsuɾan mi dtnsapaħ nami ka pjasan mijaħ msupu mqaɾas mħdu nami mujas patas mblajaq nami baj muda kndkilan mi snlħajan nami kŋkiŋal tntunan ka jami</PHON>
+        <FORM kindOf="standard">Lmawa dqbsuran mi dtnsapah nami ka pyasan, miyah msupu mqaras mhdu nami muyas patas, mblayaq nami bay muda kndkilan mi snlhayan nami kngkingal tntunan ka yami.</FORM>
+        <PHON kindOf="standard">lmawa dqbsuɾan mi dtnsapaħ nami ka pjasan mijaħ msupu mqaɾas mħdu nami mujas patas mblajaq nami baj muda kndkilan mi snlħajan nami kŋkiŋal tntunan ka jami</PHON>
         <TRANSL xml:lang="zho">學校邀請長官和家人一起來慶祝我們的畢業典禮和平安經歷成長和學習的每個階段。</TRANSL>
         <W id="4823-4824">
             <FORM kindOf="original">Lmawa</FORM>
@@ -44767,10 +44851,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4823-4826.wav" url="https://web.klokah.tw/ninew/sound/22/09/10-C-2-3.mp3" start="0" end="1.76"/>
         </W>
         <W id="4823-4827">
-            <FORM kindOf="original">tnsapah</FORM>
-            <PHON kindOf="original">tnsapaħ</PHON>
-            <FORM kindOf="standard">tnsapah</FORM>
-            <PHON kindOf="standard">tnsapaħ</PHON>
+            <FORM kindOf="original">dtnsapah</FORM>
+            <PHON kindOf="original">dtnsapaħ</PHON>
+            <FORM kindOf="standard">dtnsapah</FORM>
+            <PHON kindOf="standard">dtnsapaħ</PHON>
             <TRANSL xml:lang="zho">家人們</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4823-4827.wav" url="https://web.klokah.tw/ninew/sound/22/09/10-C-2-4.mp3" start="0" end="2.19"/>
         </W>
@@ -44918,13 +45002,12 @@
             <TRANSL xml:lang="zho">每個</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4823-4845.wav" url="https://web.klokah.tw/ninew/sound/22/09/10-C-2-22.mp3" start="0" end="2.05"/>
         </W>
-        <W id="4823-4846">
-            <FORM kindOf="original">ratuc</FORM>
-            <PHON kindOf="original">ɾatuʦ</PHON>
-            <FORM kindOf="standard">ratuc</FORM>
-            <PHON kindOf="standard">ɾatuʦ</PHON>
+        <W id="4823-4849">
+            <FORM kindOf="original">tntunan</FORM>
+            <PHON kindOf="original">tntunan</PHON>
+            <FORM kindOf="standard">tntunan</FORM>
+            <PHON kindOf="standard">tntunan</PHON>
             <TRANSL xml:lang="zho">階段</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4823-4846.wav" url="https://web.klokah.tw/ninew/sound/22/09/10-C-2-23.mp3" start="0" end="1.98"/>
         </W>
         <W id="4823-4847">
             <FORM kindOf="original">ka</FORM>

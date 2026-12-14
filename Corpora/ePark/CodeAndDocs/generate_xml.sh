@@ -73,6 +73,9 @@ step "8  audio layer from frozen/audio_layer.tsv.gz (apply_audio_layer.py)"
 step "8b senior-high: each sentence its own recording (apply_senior_recordings.py senior_high_recordings.tsv)"
 "$PY" apply_senior_recordings.py --xml-dir Final_XML --table senior_high_recordings.tsv
 
+step "8c the ePark website's text where ruled, nine-level word rows with it (apply_site_text.py site_text.tsv)"
+"$PY" apply_site_text.py --xml-dir Final_XML --table site_text.tsv
+
 # README step 7 also runs cleanup_empty_words.py here. It is left out: step 10b drops every punctuation-only word
 # row (card r3-punct), with or without a recording, and step 16b keeps the recordings as untranscribed audio.
 step "9  picture-book recording URLs: sound// -> sound/ (fix_audio_urls.py)"

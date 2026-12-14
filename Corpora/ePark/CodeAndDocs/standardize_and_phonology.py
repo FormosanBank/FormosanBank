@@ -62,10 +62,13 @@ def plan_for(rel):
 
 def restore(xml_dir, tables):
     """Apply standard-tier replacement tables: path, s_id, [w_id], from, to, ruling. An empty or missing w_id means
-    the sentence's standard FORM, otherwise that word's. `from` must occur exactly once in that FORM."""
+    the sentence's standard FORM, otherwise that word's. `from` must occur exactly once in that FORM, or else be
+    absent with `to` there once: the row's change is already in the text (Southern Amis S 507 'saan', which the
+    ePark site's text, step 8c, already has); such rows are counted, anything else stops the build."""
     from lxml import etree
     for table in tables:
         rows = list(csv.DictReader(open(table, encoding='utf-8', newline=''), delimiter='\t', quoting=csv.QUOTE_NONE))
+        already = 0
         for r in rows:
             p = xml_dir / r['path']
             tree = etree.parse(str(p))
@@ -73,11 +76,15 @@ def restore(xml_dir, tables):
             if len(hits) == 1 and r.get('w_id'):
                 hits = [w for w in hits[0].findall('W') if w.get('id') == r['w_id']]
             f = hits[0].find("FORM[@kindOf='standard']") if len(hits) == 1 else None
-            if f is None or (f.text or '').count(r['from']) != 1:
+            t = '' if f is None else (f.text or '')
+            if f is not None and t.count(r['from']) == 0 and t.count(r['to']) == 1:
+                already += 1
+                continue
+            if f is None or t.count(r['from']) != 1:
                 sys.exit(f'{table}: standard-tier row does not apply once: {r}')
             f.text = f.text.replace(r['from'], r['to'])
             tree.write(str(p), encoding='utf-8', xml_declaration=True)
-        print(f'{table}: {len(rows)} standard-tier rows applied')
+        print(f'{table}: {len(rows) - already} standard-tier rows applied; {already} already in the text')
 
 
 def main():

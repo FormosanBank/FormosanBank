@@ -1,25 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun" xml:lang="bnn" source="九階教材 Tanqun_Bunun" audio="diarized" copyright="CC BY-NC-SA 4.0" citation="Indigenous Languages Research and Development Foundation. (2020). 族語E樂園. https://web.klokah.tw/" BibTeX_citation="@misc{ePark, author = {Indigenous Languages Research and Development Foundation}, title = {族語E樂園}, year = {2020}, url = {https://web.klokah.tw/} }" glottocode="tako1237" dialect="Tanqun">
     <S id="0">
-        <FORM kindOf="original">Miqumisang, ping'aan!</FORM>
-        <PHON kindOf="original">miqumisaŋ piŋʔaan</PHON>
-        <FORM kindOf="standard">Miqumisang, ping'aan!</FORM>
-        <PHON kindOf="standard">miqumisaŋ piŋʔaan</PHON>
+        <FORM kindOf="original">Miqumisang aas. Ping'aan!</FORM>
+        <PHON kindOf="original">miqumisaŋ aas piŋʔaan</PHON>
+        <FORM kindOf="standard">Miqumisang aas. Ping'aan!</FORM>
+        <PHON kindOf="standard">miqumisaŋ aas piŋʔaan</PHON>
         <TRANSL xml:lang="zho">你好。平安！</TRANSL>
         <W id="0-1">
             <FORM kindOf="original">Miqumisang</FORM>
             <PHON kindOf="original">miqumisaŋ</PHON>
             <FORM kindOf="standard">Miqumisang</FORM>
             <PHON kindOf="standard">miqumisaŋ</PHON>
-            <TRANSL xml:lang="zho">你好</TRANSL>
+            <TRANSL xml:lang="zho">(祝福語)你好！</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_0-1.wav" url="https://web.klokah.tw/ninew/sound/08/01/01-C-1-1.mp3" start="0" end="1.35"/>
+        </W>
+        <W id="0-3">
+            <FORM kindOf="original">aas</FORM>
+            <PHON kindOf="original">aas</PHON>
+            <FORM kindOf="standard">aas</FORM>
+            <PHON kindOf="standard">aas</PHON>
+            <TRANSL xml:lang="zho">[第二人稱單數]你、妳、祢、爾。</TRANSL>
         </W>
         <W id="0-2">
             <FORM kindOf="original">ping'aan</FORM>
             <PHON kindOf="original">piŋʔaan</PHON>
             <FORM kindOf="standard">ping'aan</FORM>
             <PHON kindOf="standard">piŋʔaan</PHON>
-            <TRANSL xml:lang="zho">平安</TRANSL>
+            <TRANSL xml:lang="zho">平安(中文借詞)</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_0-2.wav" url="https://web.klokah.tw/ninew/sound/08/01/01-C-1-2.mp3" start="0" end="1.07"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_0.wav" url="https://web.klokah.tw/ninew/sound/08/01/01-B-1.mp3" start="0" end="2.58"/>
@@ -49,10 +56,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_3.wav" url="https://web.klokah.tw/ninew/sound/08/01/01-B-2.mp3" start="0" end="2.14"/>
     </S>
     <S id="6">
-        <FORM kindOf="original">Uninang!</FORM>
-        <PHON kindOf="original">uninaŋ</PHON>
-        <FORM kindOf="standard">Uninang!</FORM>
-        <PHON kindOf="standard">uninaŋ</PHON>
+        <FORM kindOf="original">Uninang suu!</FORM>
+        <PHON kindOf="original">uninaŋ suu</PHON>
+        <FORM kindOf="standard">Uninang suu!</FORM>
+        <PHON kindOf="standard">uninaŋ suu</PHON>
         <TRANSL xml:lang="zho">謝謝！</TRANSL>
         <W id="6-7">
             <FORM kindOf="original">Uninang</FORM>
@@ -61,6 +68,13 @@
             <PHON kindOf="standard">uninaŋ</PHON>
             <TRANSL xml:lang="zho">謝謝</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_6-7.wav" url="https://web.klokah.tw/ninew/sound/08/01/01-C-3-1.mp3" start="0" end="1.36"/>
+        </W>
+        <W id="6-8">
+            <FORM kindOf="original">suu</FORM>
+            <PHON kindOf="original">suu</PHON>
+            <FORM kindOf="standard">suu</FORM>
+            <PHON kindOf="standard">suu</PHON>
+            <TRANSL xml:lang="zho">[第二人稱單數受格你、妳祢、爾。</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_6.wav" url="https://web.klokah.tw/ninew/sound/08/01/01-B-3.mp3" start="0" end="1.08"/>
     </S>
@@ -441,11 +455,18 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_51.wav" url="https://web.klokah.tw/ninew/sound/08/01/05-B-1.mp3" start="0" end="3.33"/>
     </S>
     <S id="55">
-        <FORM kindOf="original">Binanau'az aam.</FORM>
-        <PHON kindOf="original">binanauʔað aam</PHON>
-        <FORM kindOf="standard">Binanau'az aam.</FORM>
-        <PHON kindOf="standard">binanauʔað aam</PHON>
+        <FORM kindOf="original">Uka. Binanau'az aam.</FORM>
+        <PHON kindOf="original">uka binanauʔað aam</PHON>
+        <FORM kindOf="standard">Uka. Binanau'az aam.</FORM>
+        <PHON kindOf="standard">uka binanauʔað aam</PHON>
         <TRANSL xml:lang="zho">我們是女生。</TRANSL>
+        <W id="55-58">
+            <FORM kindOf="original">Uka</FORM>
+            <PHON kindOf="original">uka</PHON>
+            <FORM kindOf="standard">Uka</FORM>
+            <PHON kindOf="standard">uka</PHON>
+            <TRANSL xml:lang="zho">沒有，不是</TRANSL>
+        </W>
         <W id="55-56">
             <FORM kindOf="original">Binanau'az</FORM>
             <PHON kindOf="original">binanauʔað</PHON>
@@ -1122,10 +1143,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_134.wav" url="https://web.klokah.tw/ninew/sound/08/01/10-B-2.mp3" start="0" end="3.84"/>
     </S>
     <S id="141">
-        <FORM kindOf="original">Isimaq a madangqas patasana?</FORM>
-        <PHON kindOf="original">iɕimaq a madaŋqas patasana</PHON>
-        <FORM kindOf="standard">Isimaq a madangqas patasana?</FORM>
-        <PHON kindOf="standard">iɕimaq a madaŋqas patasana</PHON>
+        <FORM kindOf="original">Isimaq a madanqas patasana?</FORM>
+        <PHON kindOf="original">iɕimaq a madanqas patasana</PHON>
+        <FORM kindOf="standard">Isimaq a madanqas patasana?</FORM>
+        <PHON kindOf="standard">iɕimaq a madanqas patasana</PHON>
         <TRANSL xml:lang="zho">紅色的書是誰的？</TRANSL>
         <W id="141-142">
             <FORM kindOf="original">Isimaq</FORM>
@@ -1140,14 +1161,14 @@
             <PHON kindOf="original">a</PHON>
             <FORM kindOf="standard">a</FORM>
             <PHON kindOf="standard">a</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_141-143.wav" url="https://web.klokah.tw/ninew/sound/08/01/10-C-3-2.mp3" start="0" end="0.57"/>
         </W>
         <W id="141-144">
-            <FORM kindOf="original">madangqas</FORM>
-            <PHON kindOf="original">madaŋqas</PHON>
-            <FORM kindOf="standard">madangqas</FORM>
-            <PHON kindOf="standard">madaŋqas</PHON>
+            <FORM kindOf="original">madanqas</FORM>
+            <PHON kindOf="original">madanqas</PHON>
+            <FORM kindOf="standard">madanqas</FORM>
+            <PHON kindOf="standard">madanqas</PHON>
             <TRANSL xml:lang="zho">紅色的</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_141-144.wav" url="https://web.klokah.tw/ninew/sound/08/01/10-C-3-3.mp3" start="0" end="1.79"/>
         </W>
@@ -1202,10 +1223,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_146.wav" url="https://web.klokah.tw/ninew/sound/08/01/10-B-4.mp3" start="0" end="2.72"/>
     </S>
     <S id="151">
-        <FORM kindOf="original">Haiza aam tastulumaq hahima bunun.</FORM>
-        <PHON kindOf="original">haiða aam tastulumaq hahima bunun</PHON>
-        <FORM kindOf="standard">Haiza aam tastulumaq hahima bunun.</FORM>
-        <PHON kindOf="standard">haiða aam tastulumaq hahima bunun</PHON>
+        <FORM kindOf="original">Haiza naam tastulumaq hahima bunun.</FORM>
+        <PHON kindOf="original">haiða naam tastulumaq hahima bunun</PHON>
+        <FORM kindOf="standard">Haiza naam tastulumaq hahima bunun.</FORM>
+        <PHON kindOf="standard">haiða naam tastulumaq hahima bunun</PHON>
         <TRANSL xml:lang="zho">我們全家有五個人。</TRANSL>
         <W id="151-152">
             <FORM kindOf="original">Haiza</FORM>
@@ -1215,13 +1236,12 @@
             <TRANSL xml:lang="zho">有</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_151-152.wav" url="https://web.klokah.tw/ninew/sound/08/02/01-C-1-1.mp3" start="0" end="1.1"/>
         </W>
-        <W id="151-153">
-            <FORM kindOf="original">aam</FORM>
-            <PHON kindOf="original">aam</PHON>
-            <FORM kindOf="standard">aam</FORM>
-            <PHON kindOf="standard">aam</PHON>
-            <TRANSL xml:lang="zho">我們</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_151-153.wav" url="https://web.klokah.tw/ninew/sound/08/02/01-C-1-2.mp3" start="0" end="0.77"/>
+        <W id="151-157">
+            <FORM kindOf="original">naam</FORM>
+            <PHON kindOf="original">naam</PHON>
+            <FORM kindOf="standard">naam</FORM>
+            <PHON kindOf="standard">naam</PHON>
+            <TRANSL xml:lang="zho">我們的</TRANSL>
         </W>
         <W id="151-154">
             <FORM kindOf="original">tastulumaq</FORM>
@@ -1474,10 +1494,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_180.wav" url="https://web.klokah.tw/ninew/sound/08/02/02-B-2.mp3" start="0" end="3.25"/>
     </S>
     <S id="185">
-        <FORM kindOf="original">Haiza titi, sanglav siin pan'aian.</FORM>
-        <PHON kindOf="original">haiða titi saŋlav ɕiin panʔaian</PHON>
-        <FORM kindOf="standard">Haiza titi, sanglav siin pan'aian.</FORM>
-        <PHON kindOf="standard">haiða titi saŋlav ɕiin panʔaian</PHON>
+        <FORM kindOf="original">Haiza titi, sanglav siin pan'ai'ian a pinit'ia.</FORM>
+        <PHON kindOf="original">haiða titi saŋlav ɕiin panʔaiʔian a pinitʔia</PHON>
+        <FORM kindOf="standard">Haiza titi, sanglav siin pan'ai'ian a pinit'ia.</FORM>
+        <PHON kindOf="standard">haiða titi saŋlav ɕiin panʔaiʔian a pinitʔia</PHON>
         <TRANSL xml:lang="zho">有肉，青菜和湯汁。</TRANSL>
         <W id="185-186">
             <FORM kindOf="original">Haiza</FORM>
@@ -1512,12 +1532,26 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_185-189.wav" url="https://web.klokah.tw/ninew/sound/08/02/02-C-3-4.mp3" start="0" end="1.11"/>
         </W>
         <W id="185-190">
-            <FORM kindOf="original">pan'aian</FORM>
-            <PHON kindOf="original">panʔaian</PHON>
-            <FORM kindOf="standard">pan'aian</FORM>
-            <PHON kindOf="standard">panʔaian</PHON>
+            <FORM kindOf="original">pan'ai'ian</FORM>
+            <PHON kindOf="original">panʔaiʔian</PHON>
+            <FORM kindOf="standard">pan'ai'ian</FORM>
+            <PHON kindOf="standard">panʔaiʔian</PHON>
             <TRANSL xml:lang="zho">湯汁</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_185-190.wav" url="https://web.klokah.tw/ninew/sound/08/02/02-C-3-5.mp3" start="0" end="1.64"/>
+        </W>
+        <W id="185-191">
+            <FORM kindOf="original">a</FORM>
+            <PHON kindOf="original">a</PHON>
+            <FORM kindOf="standard">a</FORM>
+            <PHON kindOf="standard">a</PHON>
+            <TRANSL xml:lang="zho">那；這</TRANSL>
+        </W>
+        <W id="185-192">
+            <FORM kindOf="original">pinit'ia</FORM>
+            <PHON kindOf="original">pinitʔia</PHON>
+            <FORM kindOf="standard">pinit'ia</FORM>
+            <PHON kindOf="standard">pinitʔia</PHON>
+            <TRANSL xml:lang="zho">燒煮過的</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_185.wav" url="https://web.klokah.tw/ninew/sound/08/02/02-B-3.mp3" start="0" end="5.26"/>
     </S>
@@ -1618,10 +1652,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_199.wav" url="https://web.klokah.tw/ninew/sound/08/02/02-B-5.mp3" start="0" end="2.55"/>
     </S>
     <S id="203">
-        <FORM kindOf="original">Piaqain suu a qamisan?</FORM>
-        <PHON kindOf="original">piaqain suu a qamisan</PHON>
-        <FORM kindOf="standard">Piaqain suu a qamisan?</FORM>
-        <PHON kindOf="standard">piaqain suu a qamisan</PHON>
+        <FORM kindOf="original">Piaqain suu ka qamisan?</FORM>
+        <PHON kindOf="original">piaqain suu ka qamisan</PHON>
+        <FORM kindOf="standard">Piaqain suu ka qamisan?</FORM>
+        <PHON kindOf="standard">piaqain suu ka qamisan</PHON>
         <TRANSL xml:lang="zho">你幾歲了？</TRANSL>
         <W id="203-204">
             <FORM kindOf="original">Piaqain</FORM>
@@ -1639,20 +1673,19 @@
             <TRANSL xml:lang="zho">你</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_203-205.wav" url="https://web.klokah.tw/ninew/sound/08/02/03-C-1-2.mp3" start="0" end="1.05"/>
         </W>
-        <W id="203-206">
-            <FORM kindOf="original">a</FORM>
-            <PHON kindOf="original">a</PHON>
-            <FORM kindOf="standard">a</FORM>
-            <PHON kindOf="standard">a</PHON>
-            <TRANSL xml:lang="zho">[助]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_203-206.wav" url="https://web.klokah.tw/ninew/sound/08/02/03-C-1-3.mp3" start="0" end="0.63"/>
+        <W id="203-208">
+            <FORM kindOf="original">ka</FORM>
+            <PHON kindOf="original">ka</PHON>
+            <FORM kindOf="standard">ka</FORM>
+            <PHON kindOf="standard">ka</PHON>
+            <TRANSL xml:lang="zho">這；那</TRANSL>
         </W>
         <W id="203-207">
             <FORM kindOf="original">qamisan</FORM>
             <PHON kindOf="original">qamisan</PHON>
             <FORM kindOf="standard">qamisan</FORM>
             <PHON kindOf="standard">qamisan</PHON>
-            <TRANSL xml:lang="zho">年歲</TRANSL>
+            <TRANSL xml:lang="zho">年歲，歲數</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_203-207.wav" url="https://web.klokah.tw/ninew/sound/08/02/03-C-1-4.mp3" start="0" end="1.29"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_203.wav" url="https://web.klokah.tw/ninew/sound/08/02/03-B-1.mp3" start="0" end="2.95"/>
@@ -1970,10 +2003,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_241.wav" url="https://web.klokah.tw/ninew/sound/08/02/04-B-2.mp3" start="0" end="3.15"/>
     </S>
     <S id="247">
-        <FORM kindOf="original">Mishuan suu lumaq ka'ku ta?</FORM>
-        <PHON kindOf="original">mishuan suu lumaq kaʔku ta</PHON>
-        <FORM kindOf="standard">Mishuan suu lumaq ka'ku ta?</FORM>
-        <PHON kindOf="standard">mishuan suu lumaq kaʔku ta</PHON>
+        <FORM kindOf="original">Mishuan suu lumaq kaku'-tikis ta?</FORM>
+        <PHON kindOf="original">mishuan suu lumaq kakuʔtikis ta</PHON>
+        <FORM kindOf="standard">Mishuan suu lumaq kaku'-tikis ta?</FORM>
+        <PHON kindOf="standard">mishuan suu lumaq kakuʔtikis ta</PHON>
         <TRANSL xml:lang="zho">你家距離學校很近嗎？</TRANSL>
         <W id="247-248">
             <FORM kindOf="original">Mishuan</FORM>
@@ -1999,13 +2032,12 @@
             <TRANSL xml:lang="zho">家</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_247-250.wav" url="https://web.klokah.tw/ninew/sound/08/02/04-C-3-3.mp3" start="0" end="1.01"/>
         </W>
-        <W id="247-251">
-            <FORM kindOf="original">ka'ku</FORM>
-            <PHON kindOf="original">kaʔku</PHON>
-            <FORM kindOf="standard">ka'ku</FORM>
-            <PHON kindOf="standard">kaʔku</PHON>
-            <TRANSL xml:lang="zho">學校</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_247-251.wav" url="https://web.klokah.tw/ninew/sound/08/02/04-C-3-4.mp3" start="0" end="0.83"/>
+        <W id="247-253">
+            <FORM kindOf="original">kaku'-tikis</FORM>
+            <PHON kindOf="original">kakuʔtikis</PHON>
+            <FORM kindOf="standard">kaku'-tikis</FORM>
+            <PHON kindOf="standard">kakuʔtikis</PHON>
+            <TRANSL xml:lang="zho">小學</TRANSL>
         </W>
         <W id="247-252">
             <FORM kindOf="original">ta</FORM>
@@ -2130,10 +2162,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_262.wav" url="https://web.klokah.tw/ninew/sound/08/02/05-B-1.mp3" start="0" end="3.3"/>
     </S>
     <S id="267">
-        <FORM kindOf="original">Maisnahaan aak Tankinuz minsuma.</FORM>
-        <PHON kindOf="original">maisnahaan aak tankinuð minsuma</PHON>
-        <FORM kindOf="standard">Maisnahaan aak Tankinuz minsuma.</FORM>
-        <PHON kindOf="standard">maisnahaan aak tankinuð minsuma</PHON>
+        <FORM kindOf="original">Maisnahaan aak Tankinuz ta minsuma.</FORM>
+        <PHON kindOf="original">maisnahaan aak tankinuð ta minsuma</PHON>
+        <FORM kindOf="standard">Maisnahaan aak Tankinuz ta minsuma.</FORM>
+        <PHON kindOf="standard">maisnahaan aak tankinuð ta minsuma</PHON>
         <TRANSL xml:lang="zho">我來自花蓮。</TRANSL>
         <W id="267-268">
             <FORM kindOf="original">Maisnahaan</FORM>
@@ -2158,6 +2190,13 @@
             <PHON kindOf="standard">tankinuð</PHON>
             <TRANSL xml:lang="zho">後山（花東）</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_267-270.wav" url="https://web.klokah.tw/ninew/sound/08/02/05-C-2-3.mp3" start="0" end="1.48"/>
+        </W>
+        <W id="267-272">
+            <FORM kindOf="original">ta</FORM>
+            <PHON kindOf="original">ta</PHON>
+            <FORM kindOf="standard">ta</FORM>
+            <PHON kindOf="standard">ta</PHON>
+            <TRANSL xml:lang="zho">他；那</TRANSL>
         </W>
         <W id="267-271">
             <FORM kindOf="original">minsuma</FORM>
@@ -2417,16 +2456,16 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_297.wav" url="https://web.klokah.tw/ninew/sound/08/02/06-B-4.mp3" start="0" end="4.76"/>
     </S>
     <S id="303">
-        <FORM kindOf="original">Minsumain a vali.</FORM>
-        <PHON kindOf="original">minsumain a vali</PHON>
-        <FORM kindOf="standard">Minsumain a vali.</FORM>
-        <PHON kindOf="standard">minsumain a vali</PHON>
+        <FORM kindOf="original">Minsuma'in a vali.</FORM>
+        <PHON kindOf="original">minsumaʔin a vali</PHON>
+        <FORM kindOf="standard">Minsuma'in a vali.</FORM>
+        <PHON kindOf="standard">minsumaʔin a vali</PHON>
         <TRANSL xml:lang="zho">太陽出來了。</TRANSL>
         <W id="303-304">
-            <FORM kindOf="original">Minsumain</FORM>
-            <PHON kindOf="original">minsumain</PHON>
-            <FORM kindOf="standard">Minsumain</FORM>
-            <PHON kindOf="standard">minsumain</PHON>
+            <FORM kindOf="original">Minsuma'in</FORM>
+            <PHON kindOf="original">minsumaʔin</PHON>
+            <FORM kindOf="standard">Minsuma'in</FORM>
+            <PHON kindOf="standard">minsumaʔin</PHON>
             <TRANSL xml:lang="zho">已經出來了</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_303-304.wav" url="https://web.klokah.tw/ninew/sound/08/02/07-C-1-1.mp3" start="0" end="2.24"/>
         </W>
@@ -2801,10 +2840,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_346.wav" url="https://web.klokah.tw/ninew/sound/08/02/08-B-5.mp3" start="0" end="2.81"/>
     </S>
     <S id="351">
-        <FORM kindOf="original">Makuaq haip luhum saduan?</FORM>
-        <PHON kindOf="original">makuaq haip luhum saduan</PHON>
-        <FORM kindOf="standard">Makuaq haip luhum saduan?</FORM>
-        <PHON kindOf="standard">makuaq haip luhum saduan</PHON>
+        <FORM kindOf="original">Makuaq haip a luhum diqanin?</FORM>
+        <PHON kindOf="original">makuaq haip a luhum diqanin</PHON>
+        <FORM kindOf="standard">Makuaq haip a luhum diqanin?</FORM>
+        <PHON kindOf="standard">makuaq haip a luhum diqanin</PHON>
         <TRANSL xml:lang="zho">今天的雲彩看起來如何？</TRANSL>
         <W id="351-352">
             <FORM kindOf="original">Makuaq</FORM>
@@ -2822,37 +2861,48 @@
             <TRANSL xml:lang="zho">今天</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_351-353.wav" url="https://web.klokah.tw/ninew/sound/08/02/09-C-1-2.mp3" start="0" end="0.81"/>
         </W>
-        <W id="351-354">
+        <W id="351-356">
+            <FORM kindOf="original">a</FORM>
+            <PHON kindOf="original">a</PHON>
+            <FORM kindOf="standard">a</FORM>
+            <PHON kindOf="standard">a</PHON>
+            <TRANSL xml:lang="zho">這；那</TRANSL>
+        </W>
+        <W id="351-357">
             <FORM kindOf="original">luhum</FORM>
             <PHON kindOf="original">luhum</PHON>
             <FORM kindOf="standard">luhum</FORM>
             <PHON kindOf="standard">luhum</PHON>
             <TRANSL xml:lang="zho">雲層</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_351-354.wav" url="https://web.klokah.tw/ninew/sound/08/02/09-C-1-3.mp3" start="0" end="1.29"/>
         </W>
-        <W id="351-355">
-            <FORM kindOf="original">saduan</FORM>
-            <PHON kindOf="original">saduan</PHON>
-            <FORM kindOf="standard">saduan</FORM>
-            <PHON kindOf="standard">saduan</PHON>
-            <TRANSL xml:lang="zho">被看見</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_351-355.wav" url="https://web.klokah.tw/ninew/sound/08/02/09-C-1-4.mp3" start="0" end="1.38"/>
+        <W id="351-358">
+            <FORM kindOf="original">diqanin</FORM>
+            <PHON kindOf="original">diqanin</PHON>
+            <FORM kindOf="standard">diqanin</FORM>
+            <PHON kindOf="standard">diqanin</PHON>
+            <TRANSL xml:lang="zho">天上</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_351.wav" url="https://web.klokah.tw/ninew/sound/08/02/09-B-1.mp3" start="0" end="3.14"/>
     </S>
     <S id="356">
-        <FORM kindOf="original">Maduqlas saduan.</FORM>
-        <PHON kindOf="original">maduqlas saduan</PHON>
-        <FORM kindOf="standard">Maduqlas saduan.</FORM>
-        <PHON kindOf="standard">maduqlas saduan</PHON>
+        <FORM kindOf="original">Maduduqlas amin saduan.</FORM>
+        <PHON kindOf="original">maduduqlas amin saduan</PHON>
+        <FORM kindOf="standard">Maduduqlas amin saduan.</FORM>
+        <PHON kindOf="standard">maduduqlas amin saduan</PHON>
         <TRANSL xml:lang="zho">看起來是白色的。</TRANSL>
-        <W id="356-357">
-            <FORM kindOf="original">Maduqlas</FORM>
-            <PHON kindOf="original">maduqlas</PHON>
-            <FORM kindOf="standard">Maduqlas</FORM>
-            <PHON kindOf="standard">maduqlas</PHON>
-            <TRANSL xml:lang="zho">白色的</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_356-357.wav" url="https://web.klokah.tw/ninew/sound/08/02/09-C-2-1.mp3" start="0" end="1.44"/>
+        <W id="356-359">
+            <FORM kindOf="original">Maduduqlas</FORM>
+            <PHON kindOf="original">maduduqlas</PHON>
+            <FORM kindOf="standard">Maduduqlas</FORM>
+            <PHON kindOf="standard">maduduqlas</PHON>
+            <TRANSL xml:lang="zho">白色</TRANSL>
+        </W>
+        <W id="356-360">
+            <FORM kindOf="original">amin</FORM>
+            <PHON kindOf="original">amin</PHON>
+            <FORM kindOf="standard">amin</FORM>
+            <PHON kindOf="standard">amin</PHON>
+            <TRANSL xml:lang="zho">都是</TRANSL>
         </W>
         <W id="356-358">
             <FORM kindOf="original">saduan</FORM>
@@ -3337,10 +3387,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_411.wav" url="https://web.klokah.tw/ninew/sound/08/03/01-B-3.mp3" start="0" end="5.18"/>
     </S>
     <S id="418">
-        <FORM kindOf="original">Qanglas aam muskun vingkiu siin pisqaitmal.</FORM>
-        <PHON kindOf="original">qaŋlas aam muskun viŋkiu ɕiin pisqaitmal</PHON>
-        <FORM kindOf="standard">Qanglas aam muskun vingkiu siin pisqaitmal.</FORM>
-        <PHON kindOf="standard">qaŋlas aam muskun viŋkiu ɕiin pisqaitmal</PHON>
+        <FORM kindOf="original">Qanglas aam muskun ihaan kaku' vingkiu siin pisqaitmal.</FORM>
+        <PHON kindOf="original">qaŋlas aam muskun ihaan kakuʔ viŋkiu ɕiin pisqaitmal</PHON>
+        <FORM kindOf="standard">Qanglas aam muskun ihaan kaku' vingkiu siin pisqaitmal.</FORM>
+        <PHON kindOf="standard">qaŋlas aam muskun ihaan kakuʔ viŋkiu ɕiin pisqaitmal</PHON>
         <TRANSL xml:lang="zho">我們經常一起學習和玩耍。</TRANSL>
         <W id="418-419">
             <FORM kindOf="original">Qanglas</FORM>
@@ -3363,8 +3413,22 @@
             <PHON kindOf="original">muskun</PHON>
             <FORM kindOf="standard">muskun</FORM>
             <PHON kindOf="standard">muskun</PHON>
-            <TRANSL xml:lang="zho">一起</TRANSL>
+            <TRANSL xml:lang="zho">在一起。\</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_418-421.wav" url="https://web.klokah.tw/ninew/sound/08/03/01-C-4-3.mp3" start="0" end="1.33"/>
+        </W>
+        <W id="418-425">
+            <FORM kindOf="original">ihaan</FORM>
+            <PHON kindOf="original">ihaan</PHON>
+            <FORM kindOf="standard">ihaan</FORM>
+            <PHON kindOf="standard">ihaan</PHON>
+            <TRANSL xml:lang="zho">在</TRANSL>
+        </W>
+        <W id="418-426">
+            <FORM kindOf="original">kaku'</FORM>
+            <PHON kindOf="original">kakuʔ</PHON>
+            <FORM kindOf="standard">kaku'</FORM>
+            <PHON kindOf="standard">kakuʔ</PHON>
+            <TRANSL xml:lang="zho">學校</TRANSL>
         </W>
         <W id="418-422">
             <FORM kindOf="original">vingkiu</FORM>
@@ -3387,7 +3451,7 @@
             <PHON kindOf="original">pisqaitmal</PHON>
             <FORM kindOf="standard">pisqaitmal</FORM>
             <PHON kindOf="standard">pisqaitmal</PHON>
-            <TRANSL xml:lang="zho">遊戲玩耍</TRANSL>
+            <TRANSL xml:lang="zho">遊戲，玩耍</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_418-424.wav" url="https://web.klokah.tw/ninew/sound/08/03/01-C-4-6.mp3" start="0" end="1.43"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_418.wav" url="https://web.klokah.tw/ninew/sound/08/03/01-B-4.mp3" start="0" end="5.59"/>
@@ -5033,26 +5097,24 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_623.wav" url="https://web.klokah.tw/ninew/sound/08/04/01-B-1.mp3" start="0" end="4.91"/>
     </S>
     <S id="630">
-        <FORM kindOf="original">Kitngaa ka tupia tu'i'ia.</FORM>
-        <PHON kindOf="original">kitŋaa ka tupia tuʔiʔia</PHON>
-        <FORM kindOf="standard">Kitngaa ka tupia tu'i'ia.</FORM>
-        <PHON kindOf="standard">kitŋaa ka tupia tuʔiʔia</PHON>
+        <FORM kindOf="original">Kitnga'in a tupia tu'i'ia.</FORM>
+        <PHON kindOf="original">kitŋaʔin a tupia tuʔiʔia</PHON>
+        <FORM kindOf="standard">Kitnga'in a tupia tu'i'ia.</FORM>
+        <PHON kindOf="standard">kitŋaʔin a tupia tuʔiʔia</PHON>
         <TRANSL xml:lang="zho">天黑了，蟋蟀叫了。</TRANSL>
-        <W id="630-631">
-            <FORM kindOf="original">kitngaa</FORM>
-            <PHON kindOf="original">kitŋaa</PHON>
-            <FORM kindOf="standard">kitngaa</FORM>
-            <PHON kindOf="standard">kitŋaa</PHON>
-            <TRANSL xml:lang="zho">開始</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_630-631.wav" url="https://web.klokah.tw/ninew/sound/08/04/01-C-2-1.mp3" start="0" end="1.58"/>
+        <W id="630-635">
+            <FORM kindOf="original">Kitnga'in</FORM>
+            <PHON kindOf="original">kitŋaʔin</PHON>
+            <FORM kindOf="standard">Kitnga'in</FORM>
+            <PHON kindOf="standard">kitŋaʔin</PHON>
+            <TRANSL xml:lang="zho">開始了</TRANSL>
         </W>
-        <W id="630-632">
-            <FORM kindOf="original">ka</FORM>
-            <PHON kindOf="original">ka</PHON>
-            <FORM kindOf="standard">ka</FORM>
-            <PHON kindOf="standard">ka</PHON>
+        <W id="630-636">
+            <FORM kindOf="original">a</FORM>
+            <PHON kindOf="original">a</PHON>
+            <FORM kindOf="standard">a</FORM>
+            <PHON kindOf="standard">a</PHON>
             <TRANSL xml:lang="zho">[助]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_630-632.wav" url="https://web.klokah.tw/ninew/sound/08/04/01-C-2-2.mp3" start="0" end="0.78"/>
         </W>
         <W id="630-633">
             <FORM kindOf="original">tupia</FORM>
@@ -5129,10 +5191,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_635.wav" url="https://web.klokah.tw/ninew/sound/08/04/01-B-3.mp3" start="0" end="5.61"/>
     </S>
     <S id="642">
-        <FORM kindOf="original">Tu'i'ia'in a bitquu, masabaqin amin a tastulumaq.</FORM>
-        <PHON kindOf="original">tuʔiʔiaʔin a bitquu masabaqin amin a tastulumaq</PHON>
-        <FORM kindOf="standard">Tu'i'ia'in a bitquu, masabaqin amin a tastulumaq.</FORM>
-        <PHON kindOf="standard">tuʔiʔiaʔin a bitquu masabaqin amin a tastulumaq</PHON>
+        <FORM kindOf="original">Tu'i'ia'in a bitquu, masabaqin amin a tastulumaq bunun.</FORM>
+        <PHON kindOf="original">tuʔiʔiaʔin a bitquu masabaqin amin a tastulumaq bunun</PHON>
+        <FORM kindOf="standard">Tu'i'ia'in a bitquu, masabaqin amin a tastulumaq bunun.</FORM>
+        <PHON kindOf="standard">tuʔiʔiaʔin a bitquu masabaqin amin a tastulumaq bunun</PHON>
         <TRANSL xml:lang="zho">貓頭鷹叫了，全家都睡著了。</TRANSL>
         <W id="642-643">
             <FORM kindOf="original">Tu'i'ia'in</FORM>
@@ -5189,6 +5251,13 @@
             <PHON kindOf="standard">tastulumaq</PHON>
             <TRANSL xml:lang="zho">一家人</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_642-649.wav" url="https://web.klokah.tw/ninew/sound/08/04/01-C-4-7.mp3" start="0" end="1.52"/>
+        </W>
+        <W id="642-650">
+            <FORM kindOf="original">bunun</FORM>
+            <PHON kindOf="original">bunun</PHON>
+            <FORM kindOf="standard">bunun</FORM>
+            <PHON kindOf="standard">bunun</PHON>
+            <TRANSL xml:lang="zho">人們</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_642.wav" url="https://web.klokah.tw/ninew/sound/08/04/01-B-4.mp3" start="0" end="7.28"/>
     </S>
@@ -5377,10 +5446,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_667.wav" url="https://web.klokah.tw/ninew/sound/08/04/02-B-4.mp3" start="0" end="7.45"/>
     </S>
     <S id="673">
-        <FORM kindOf="original">Maqtu aam pisqaitmal ihaan tinaungqu vali?</FORM>
-        <PHON kindOf="original">maqtu aam pisqaitmal ihaan tinauŋqu vali</PHON>
-        <FORM kindOf="standard">Maqtu aam pisqaitmal ihaan tinaungqu vali?</FORM>
-        <PHON kindOf="standard">maqtu aam pisqaitmal ihaan tinauŋqu vali</PHON>
+        <FORM kindOf="original">Maqtu aam pisqaitmal ihaan tinaunqu vali?</FORM>
+        <PHON kindOf="original">maqtu aam pisqaitmal ihaan tinaunqu vali</PHON>
+        <FORM kindOf="standard">Maqtu aam pisqaitmal ihaan tinaunqu vali?</FORM>
+        <PHON kindOf="standard">maqtu aam pisqaitmal ihaan tinaunqu vali</PHON>
         <TRANSL xml:lang="zho">我們下午可以玩耍嗎？</TRANSL>
         <W id="673-674">
             <FORM kindOf="original">Maqtu</FORM>
@@ -5415,10 +5484,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_673-677.wav" url="https://web.klokah.tw/ninew/sound/08/04/03-C-1-4.mp3" start="0" end="1.43"/>
         </W>
         <W id="673-678">
-            <FORM kindOf="original">tinaungqu</FORM>
-            <PHON kindOf="original">tinauŋqu</PHON>
-            <FORM kindOf="standard">tinaungqu</FORM>
-            <PHON kindOf="standard">tinauŋqu</PHON>
+            <FORM kindOf="original">tinaunqu</FORM>
+            <PHON kindOf="original">tinaunqu</PHON>
+            <FORM kindOf="standard">tinaunqu</FORM>
+            <PHON kindOf="standard">tinaunqu</PHON>
             <TRANSL xml:lang="zho">午後</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_673-678.wav" url="https://web.klokah.tw/ninew/sound/08/04/03-C-1-5.mp3" start="0" end="1.6"/>
         </W>
@@ -5761,10 +5830,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_714.wav" url="https://web.klokah.tw/ninew/sound/08/04/04-B-2.mp3" start="0" end="7.11"/>
     </S>
     <S id="721">
-        <FORM kindOf="original">Manaskal a bai a tan'a tu naminsuma ata laqbingin.</FORM>
-        <PHON kindOf="original">manaskal a bai a tanʔa tu naminsuma ata laqbiŋin</PHON>
-        <FORM kindOf="standard">Manaskal a bai a tan'a tu naminsuma ata laqbingin.</FORM>
-        <PHON kindOf="standard">manaskal a bai a tanʔa tu naminsuma ata laqbiŋin</PHON>
+        <FORM kindOf="original">Manaskal a bai a tan'a tu naminsuma aam laqbingin.</FORM>
+        <PHON kindOf="original">manaskal a bai a tanʔa tu naminsuma aam laqbiŋin</PHON>
+        <FORM kindOf="standard">Manaskal a bai a tan'a tu naminsuma aam laqbingin.</FORM>
+        <PHON kindOf="standard">manaskal a bai a tanʔa tu naminsuma aam laqbiŋin</PHON>
         <TRANSL xml:lang="zho">阿嬤聽說明天我們來就很高興。</TRANSL>
         <W id="721-722">
             <FORM kindOf="original">Manaskal</FORM>
@@ -5779,7 +5848,7 @@
             <PHON kindOf="original">a</PHON>
             <FORM kindOf="standard">a</FORM>
             <PHON kindOf="standard">a</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_721-723.wav" url="https://web.klokah.tw/ninew/sound/08/04/04-C-3-2.mp3" start="0" end="0.67"/>
         </W>
         <W id="721-724">
@@ -5795,7 +5864,7 @@
             <PHON kindOf="original">a</PHON>
             <FORM kindOf="standard">a</FORM>
             <PHON kindOf="standard">a</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_721-725.wav" url="https://web.klokah.tw/ninew/sound/08/04/04-C-3-4.mp3" start="0" end="0.64"/>
         </W>
         <W id="721-726">
@@ -5811,16 +5880,15 @@
             <PHON kindOf="original">naminsuma</PHON>
             <FORM kindOf="standard">naminsuma</FORM>
             <PHON kindOf="standard">naminsuma</PHON>
-            <TRANSL xml:lang="zho">將出現</TRANSL>
+            <TRANSL xml:lang="zho">將要來</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_721-727.wav" url="https://web.klokah.tw/ninew/sound/08/04/04-C-3-6.mp3" start="0" end="1.55"/>
         </W>
-        <W id="721-728">
-            <FORM kindOf="original">ata</FORM>
-            <PHON kindOf="original">ata</PHON>
-            <FORM kindOf="standard">ata</FORM>
-            <PHON kindOf="standard">ata</PHON>
+        <W id="721-730">
+            <FORM kindOf="original">aam</FORM>
+            <PHON kindOf="original">aam</PHON>
+            <FORM kindOf="standard">aam</FORM>
+            <PHON kindOf="standard">aam</PHON>
             <TRANSL xml:lang="zho">我們</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_721-728.wav" url="https://web.klokah.tw/ninew/sound/08/04/04-C-3-7.mp3" start="0" end="0.84"/>
         </W>
         <W id="721-729">
             <FORM kindOf="original">laqbingin</FORM>
@@ -9041,10 +9109,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1125.wav" url="https://web.klokah.tw/ninew/sound/08/05/07-B-4.mp3" start="0" end="4.31"/>
     </S>
     <S id="1131">
-        <FORM kindOf="original">Taquavang tu isaq a daan munhaan ka'ku a?</FORM>
-        <PHON kindOf="original">taquavaŋ tu isaq a daan munhaan kaʔku a</PHON>
-        <FORM kindOf="standard">Taquavang tu isaq a daan munhaan ka'ku a?</FORM>
-        <PHON kindOf="standard">taquavaŋ tu isaq a daan munhaan kaʔku a</PHON>
+        <FORM kindOf="original">Taquavang tu isaq a daan munhaan kaku' ta?</FORM>
+        <PHON kindOf="original">taquavaŋ tu isaq a daan munhaan kakuʔ ta</PHON>
+        <FORM kindOf="standard">Taquavang tu isaq a daan munhaan kaku' ta?</FORM>
+        <PHON kindOf="standard">taquavaŋ tu isaq a daan munhaan kakuʔ ta</PHON>
         <TRANSL xml:lang="zho">請問哪裡是往學校的路？</TRANSL>
         <W id="1131-1132">
             <FORM kindOf="original">Taquavang tu</FORM>
@@ -9067,7 +9135,7 @@
             <PHON kindOf="original">a</PHON>
             <FORM kindOf="standard">a</FORM>
             <PHON kindOf="standard">a</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1131-1134.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-1-3.mp3" start="0" end="0.8"/>
         </W>
         <W id="1131-1135">
@@ -9087,59 +9155,42 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1131-1136.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-1-5.mp3" start="0" end="1.52"/>
         </W>
         <W id="1131-1137">
-            <FORM kindOf="original">ka'ku</FORM>
-            <PHON kindOf="original">kaʔku</PHON>
-            <FORM kindOf="standard">ka'ku</FORM>
-            <PHON kindOf="standard">kaʔku</PHON>
+            <FORM kindOf="original">kaku'</FORM>
+            <PHON kindOf="original">kakuʔ</PHON>
+            <FORM kindOf="standard">kaku'</FORM>
+            <PHON kindOf="standard">kakuʔ</PHON>
             <TRANSL xml:lang="zho">學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1131-1137.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-1-6.mp3" start="0" end="0.89"/>
         </W>
-        <W id="1131-1138">
-            <FORM kindOf="original">a</FORM>
-            <PHON kindOf="original">a</PHON>
-            <FORM kindOf="standard">a</FORM>
-            <PHON kindOf="standard">a</PHON>
-            <TRANSL xml:lang="zho">[助]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1131-1138.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-1-7.mp3" start="0" end="0.82"/>
+        <W id="1131-1139">
+            <FORM kindOf="original">ta</FORM>
+            <PHON kindOf="original">ta</PHON>
+            <FORM kindOf="standard">ta</FORM>
+            <PHON kindOf="standard">ta</PHON>
+            <TRANSL xml:lang="zho">那，這</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1131.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-B-1.mp3" start="0" end="6.74"/>
     </S>
     <S id="1139">
-        <FORM kindOf="original">Masaupa tanavanan tu daan kuis ta, a sunkat i danum, taunatasipal ta.</FORM>
-        <PHON kindOf="original">masaupa tanavanan tu daan kuis ta a sunkat i danum taunataɕipal ta</PHON>
-        <FORM kindOf="standard">Masaupa tanavanan tu daan kuis ta, a sunkat i danum, taunatasipal ta.</FORM>
-        <PHON kindOf="standard">masaupa tanavanan tu daan kuis ta a sunkat i danum taunataɕipal ta</PHON>
+        <FORM kindOf="original">Musaupa daan kuis ta, a sunkat danum taunatasipal ta.</FORM>
+        <PHON kindOf="original">musaupa daan kuis ta a sunkat danum taunataɕipal ta</PHON>
+        <FORM kindOf="standard">Musaupa daan kuis ta, a sunkat danum taunatasipal ta.</FORM>
+        <PHON kindOf="standard">musaupa daan kuis ta a sunkat danum taunataɕipal ta</PHON>
         <TRANSL xml:lang="zho">往右邊的小路上，然後涉水，到達那對岸。</TRANSL>
         <W id="1139-1140">
-            <FORM kindOf="original">Masaupa</FORM>
-            <PHON kindOf="original">masaupa</PHON>
-            <FORM kindOf="standard">Masaupa</FORM>
-            <PHON kindOf="standard">masaupa</PHON>
+            <FORM kindOf="original">Musaupa</FORM>
+            <PHON kindOf="original">musaupa</PHON>
+            <FORM kindOf="standard">Musaupa</FORM>
+            <PHON kindOf="standard">musaupa</PHON>
             <TRANSL xml:lang="zho">往（方向）</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1140.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-1.mp3" start="0" end="1.25"/>
-        </W>
-        <W id="1139-1141">
-            <FORM kindOf="original">tanavanan</FORM>
-            <PHON kindOf="original">tanavanan</PHON>
-            <FORM kindOf="standard">tanavanan</FORM>
-            <PHON kindOf="standard">tanavanan</PHON>
-            <TRANSL xml:lang="zho">右邊</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1141.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-2.mp3" start="0" end="1.38"/>
-        </W>
-        <W id="1139-1142">
-            <FORM kindOf="original">tu</FORM>
-            <PHON kindOf="original">tu</PHON>
-            <FORM kindOf="standard">tu</FORM>
-            <PHON kindOf="standard">tu</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1142.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-3.mp3" start="0" end="0.84"/>
         </W>
         <W id="1139-1143">
             <FORM kindOf="original">daan</FORM>
             <PHON kindOf="original">daan</PHON>
             <FORM kindOf="standard">daan</FORM>
             <PHON kindOf="standard">daan</PHON>
-            <TRANSL xml:lang="zho">道路</TRANSL>
+            <TRANSL xml:lang="zho">馬路</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1143.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-4.mp3" start="0" end="1.01"/>
         </W>
         <W id="1139-1144">
@@ -9155,7 +9206,7 @@
             <PHON kindOf="original">ta</PHON>
             <FORM kindOf="standard">ta</FORM>
             <PHON kindOf="standard">ta</PHON>
-            <TRANSL xml:lang="zho">那個</TRANSL>
+            <TRANSL xml:lang="zho">那；他</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1145.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-6.mp3" start="0" end="0.8"/>
         </W>
         <W id="1139-1146">
@@ -9171,31 +9222,22 @@
             <PHON kindOf="original">sunkat</PHON>
             <FORM kindOf="standard">sunkat</FORM>
             <PHON kindOf="standard">sunkat</PHON>
-            <TRANSL xml:lang="zho">過</TRANSL>
+            <TRANSL xml:lang="zho">涉（水）</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1147.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-8.mp3" start="0" end="1.47"/>
         </W>
-        <W id="1139-1148">
-            <FORM kindOf="original">i</FORM>
-            <PHON kindOf="original">i</PHON>
-            <FORM kindOf="standard">i</FORM>
-            <PHON kindOf="standard">i</PHON>
-            <TRANSL xml:lang="zho">[助]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1148.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-9.mp3" start="0" end="0.89"/>
-        </W>
-        <W id="1139-1149">
+        <W id="1139-1152">
             <FORM kindOf="original">danum</FORM>
             <PHON kindOf="original">danum</PHON>
             <FORM kindOf="standard">danum</FORM>
             <PHON kindOf="standard">danum</PHON>
-            <TRANSL xml:lang="zho">溪水</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1149.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-10.mp3" start="0" end="1.15"/>
+            <TRANSL xml:lang="zho">水</TRANSL>
         </W>
         <W id="1139-1150">
             <FORM kindOf="original">taunatasipal</FORM>
             <PHON kindOf="original">taunataɕipal</PHON>
             <FORM kindOf="standard">taunatasipal</FORM>
             <PHON kindOf="standard">taunataɕipal</PHON>
-            <TRANSL xml:lang="zho">到達對岸</TRANSL>
+            <TRANSL xml:lang="zho">抵達對岸</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1150.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-11.mp3" start="0" end="2.2"/>
         </W>
         <W id="1139-1151">
@@ -9203,7 +9245,7 @@
             <PHON kindOf="original">ta</PHON>
             <FORM kindOf="standard">ta</FORM>
             <PHON kindOf="standard">ta</PHON>
-            <TRANSL xml:lang="zho">那個</TRANSL>
+            <TRANSL xml:lang="zho">那；他</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139-1151.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-C-2-12.mp3" start="0" end="0.86"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1139.wav" url="https://web.klokah.tw/ninew/sound/08/05/08-B-2.mp3" start="0" end="10.07"/>
@@ -9881,10 +9923,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1229.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-B-1.mp3" start="0" end="5.57"/>
     </S>
     <S id="1236">
-        <FORM kindOf="original">Haiza ka mataqti danum a, min'atikisin a danum a, maqtuin a iskaan damu'un.</FORM>
-        <PHON kindOf="original">haiða ka mataqti danum a minʔatikiɕin a danum a maqtuin a iskaan damuʔun</PHON>
-        <FORM kindOf="standard">Haiza ka mataqti danum a, min'atikisin a danum a, maqtuin a iskaan damu'un.</FORM>
-        <PHON kindOf="standard">haiða ka mataqti danum a minʔatikiɕin a danum a maqtuin a iskaan damuʔun</PHON>
+        <FORM kindOf="original">Haiza ka mataqti danum a, min'atikisin a danum a, maqtu'in a iskaan damu'un.</FORM>
+        <PHON kindOf="original">haiða ka mataqti danum a minʔatikiɕin a danum a maqtuʔin a iskaan damuʔun</PHON>
+        <FORM kindOf="standard">Haiza ka mataqti danum a, min'atikisin a danum a, maqtu'in a iskaan damu'un.</FORM>
+        <PHON kindOf="standard">haiða ka mataqti danum a minʔatikiɕin a danum a maqtuʔin a iskaan damuʔun</PHON>
         <TRANSL xml:lang="zho">有用阻水法，水變小了，就可以捉魚了。</TRANSL>
         <W id="1236-1237">
             <FORM kindOf="original">Haiza</FORM>
@@ -9931,7 +9973,7 @@
             <PHON kindOf="original">minʔatikiɕin</PHON>
             <FORM kindOf="standard">min'atikisin</FORM>
             <PHON kindOf="standard">minʔatikiɕin</PHON>
-            <TRANSL xml:lang="zho">變少</TRANSL>
+            <TRANSL xml:lang="zho">變少；變小</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1236-1242.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-2-6.mp3" start="0" end="2.29"/>
         </W>
         <W id="1236-1243">
@@ -9959,10 +10001,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1236-1245.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-2-9.mp3" start="0" end="0.85"/>
         </W>
         <W id="1236-1246">
-            <FORM kindOf="original">maqtuin</FORM>
-            <PHON kindOf="original">maqtuin</PHON>
-            <FORM kindOf="standard">maqtuin</FORM>
-            <PHON kindOf="standard">maqtuin</PHON>
+            <FORM kindOf="original">maqtu'in</FORM>
+            <PHON kindOf="original">maqtuʔin</PHON>
+            <FORM kindOf="standard">maqtu'in</FORM>
+            <PHON kindOf="standard">maqtuʔin</PHON>
             <TRANSL xml:lang="zho">可以了</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1236-1246.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-2-10.mp3" start="0" end="1.85"/>
         </W>
@@ -9979,7 +10021,7 @@
             <PHON kindOf="original">iskaan</PHON>
             <FORM kindOf="standard">iskaan</FORM>
             <PHON kindOf="standard">iskaan</PHON>
-            <TRANSL xml:lang="zho">魚</TRANSL>
+            <TRANSL xml:lang="zho">魚的總稱</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1236-1248.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-2-12.mp3" start="0" end="1.73"/>
         </W>
         <W id="1236-1249">
@@ -9993,10 +10035,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1236.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-B-2.mp3" start="0" end="13.06"/>
     </S>
     <S id="1250">
-        <FORM kindOf="original">Haiza ka mapatala, tastusanavan mapatala haan vanglaz, tingmutin siza ki sinpaitala tu iskaan.</FORM>
-        <PHON kindOf="original">haiða ka mapatala tastusanavan mapatala haan vaŋlað tiŋmutin ɕiða ki ɕinpaitala tu iskaan</PHON>
-        <FORM kindOf="standard">Haiza ka mapatala, tastusanavan mapatala haan vanglaz, tingmutin siza ki sinpaitala tu iskaan.</FORM>
-        <PHON kindOf="standard">haiða ka mapatala tastusanavan mapatala haan vaŋlað tiŋmutin ɕiða ki ɕinpaitala tu iskaan</PHON>
+        <FORM kindOf="original">Haiza ka mapatala, tastusanavan mapatala haan vanglaz, tingmutin siza ki sinpaitala ta tu iskaan.</FORM>
+        <PHON kindOf="original">haiða ka mapatala tastusanavan mapatala haan vaŋlað tiŋmutin ɕiða ki ɕinpaitala ta tu iskaan</PHON>
+        <FORM kindOf="standard">Haiza ka mapatala, tastusanavan mapatala haan vanglaz, tingmutin siza ki sinpaitala ta tu iskaan.</FORM>
+        <PHON kindOf="standard">haiða ka mapatala tastusanavan mapatala haan vaŋlað tiŋmutin ɕiða ki ɕinpaitala ta tu iskaan</PHON>
         <TRANSL xml:lang="zho">有攔截法，一個晚上在溪裡攔截（漁獲），一大清早去收攔截過的漁獲。</TRANSL>
         <W id="1250-1251">
             <FORM kindOf="original">Haiza</FORM>
@@ -10043,7 +10085,7 @@
             <PHON kindOf="original">haan</PHON>
             <FORM kindOf="standard">haan</FORM>
             <PHON kindOf="standard">haan</PHON>
-            <TRANSL xml:lang="zho">[介]</TRANSL>
+            <TRANSL xml:lang="zho">在</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1250-1256.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-3-6.mp3" start="0" end="1.28"/>
         </W>
         <W id="1250-1257">
@@ -10051,7 +10093,7 @@
             <PHON kindOf="original">vaŋlað</PHON>
             <FORM kindOf="standard">vanglaz</FORM>
             <PHON kindOf="standard">vaŋlað</PHON>
-            <TRANSL xml:lang="zho">溪，河</TRANSL>
+            <TRANSL xml:lang="zho">溪流，河川</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1250-1257.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-3-7.mp3" start="0" end="1.42"/>
         </W>
         <W id="1250-1258">
@@ -10059,7 +10101,7 @@
             <PHON kindOf="original">tiŋmutin</PHON>
             <FORM kindOf="standard">tingmutin</FORM>
             <PHON kindOf="standard">tiŋmutin</PHON>
-            <TRANSL xml:lang="zho">一大早的</TRANSL>
+            <TRANSL xml:lang="zho">早上</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1250-1258.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-3-8.mp3" start="0" end="1.66"/>
         </W>
         <W id="1250-1259">
@@ -10078,20 +10120,26 @@
             <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1250-1260.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-3-10.mp3" start="0" end="0.77"/>
         </W>
-        <W id="1250-1261">
+        <W id="1250-1264">
             <FORM kindOf="original">sinpaitala</FORM>
             <PHON kindOf="original">ɕinpaitala</PHON>
             <FORM kindOf="standard">sinpaitala</FORM>
             <PHON kindOf="standard">ɕinpaitala</PHON>
             <TRANSL xml:lang="zho">所攔截的</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1250-1261.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-3-11.mp3" start="0" end="1.85"/>
+        </W>
+        <W id="1250-1265">
+            <FORM kindOf="original">ta</FORM>
+            <PHON kindOf="original">ta</PHON>
+            <FORM kindOf="standard">ta</FORM>
+            <PHON kindOf="standard">ta</PHON>
+            <TRANSL xml:lang="zho">那；他</TRANSL>
         </W>
         <W id="1250-1262">
             <FORM kindOf="original">tu</FORM>
             <PHON kindOf="original">tu</PHON>
             <FORM kindOf="standard">tu</FORM>
             <PHON kindOf="standard">tu</PHON>
-            <TRANSL xml:lang="zho">[介]</TRANSL>
+            <TRANSL xml:lang="zho">的</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_1250-1262.wav" url="https://web.klokah.tw/ninew/sound/08/05/10-C-3-12.mp3" start="0" end="0.77"/>
         </W>
         <W id="1250-1263">
@@ -17927,9 +17975,9 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_2236.wav" url="https://web.klokah.tw/ninew/sound/08/08/01-B-4.mp3" start="0" end="6.8"/>
     </S>
     <S id="2242">
-        <FORM kindOf="original">Makuaq muu sinpaasnava? kaduun suu?</FORM>
+        <FORM kindOf="original">Makuaq muu sinpaasnava? Kaduun suu?</FORM>
         <PHON kindOf="original">makuaq muu ɕinpaasnava kaduun suu</PHON>
-        <FORM kindOf="standard">Makuaq muu sinpaasnava? kaduun suu?</FORM>
+        <FORM kindOf="standard">Makuaq muu sinpaasnava? Kaduun suu?</FORM>
         <PHON kindOf="standard">makuaq muu ɕinpaasnava kaduun suu</PHON>
         <TRANSL xml:lang="zho">你們是怎麼學習的？對你合適嗎？</TRANSL>
         <W id="2242-2243">
@@ -20015,10 +20063,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_2499.wav" url="https://web.klokah.tw/ninew/sound/08/08/07-B-1.mp3" start="0" end="2.85"/>
     </S>
     <S id="2503">
-        <FORM kindOf="original">Asa aak mahaipi uqansiapan mapatas.</FORM>
-        <PHON kindOf="original">asa aak mahaipi uqanɕiapan mapatas</PHON>
-        <FORM kindOf="standard">Asa aak mahaipi uqansiapan mapatas.</FORM>
-        <PHON kindOf="standard">asa aak mahaipi uqanɕiapan mapatas</PHON>
+        <FORM kindOf="original">Asa aak mahaipi uqansaipan mapatas.</FORM>
+        <PHON kindOf="original">asa aak mahaipi uqansaipan mapatas</PHON>
+        <FORM kindOf="standard">Asa aak mahaipi uqansaipan mapatas.</FORM>
+        <PHON kindOf="standard">asa aak mahaipi uqansaipan mapatas</PHON>
         <TRANSL xml:lang="zho">我希望能趕快學會寫字。</TRANSL>
         <W id="2503-2504">
             <FORM kindOf="original">Asa</FORM>
@@ -20045,10 +20093,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_2503-2506.wav" url="https://web.klokah.tw/ninew/sound/08/08/07-C-2-3.mp3" start="0" end="1.3"/>
         </W>
         <W id="2503-2507">
-            <FORM kindOf="original">uqansiapan</FORM>
-            <PHON kindOf="original">uqanɕiapan</PHON>
-            <FORM kindOf="standard">uqansiapan</FORM>
-            <PHON kindOf="standard">uqanɕiapan</PHON>
+            <FORM kindOf="original">uqansaipan</FORM>
+            <PHON kindOf="original">uqansaipan</PHON>
+            <FORM kindOf="standard">uqansaipan</FORM>
+            <PHON kindOf="standard">uqansaipan</PHON>
             <TRANSL xml:lang="zho">學得</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_2503-2507.wav" url="https://web.klokah.tw/ninew/sound/08/08/07-C-2-4.mp3" start="0" end="1.77"/>
         </W>
@@ -21375,16 +21423,16 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_2665.wav" url="https://web.klokah.tw/ninew/sound/08/08/10-B-4.mp3" start="0" end="6.14"/>
     </S>
     <S id="2673">
-        <FORM kindOf="original">Manskal a bunun antala ki sinatu tu tingami.</FORM>
-        <PHON kindOf="original">manskal a bunun antala ki ɕinatu tu tiŋami</PHON>
-        <FORM kindOf="standard">Manskal a bunun antala ki sinatu tu tingami.</FORM>
-        <PHON kindOf="standard">manskal a bunun antala ki ɕinatu tu tiŋami</PHON>
+        <FORM kindOf="original">Manaskal a bunun antala ki sinatu tu tingami.</FORM>
+        <PHON kindOf="original">manaskal a bunun antala ki ɕinatu tu tiŋami</PHON>
+        <FORM kindOf="standard">Manaskal a bunun antala ki sinatu tu tingami.</FORM>
+        <PHON kindOf="standard">manaskal a bunun antala ki ɕinatu tu tiŋami</PHON>
         <TRANSL xml:lang="zho">人們收到信件都很快樂。</TRANSL>
         <W id="2673-2674">
-            <FORM kindOf="original">Manskal</FORM>
-            <PHON kindOf="original">manskal</PHON>
-            <FORM kindOf="standard">Manskal</FORM>
-            <PHON kindOf="standard">manskal</PHON>
+            <FORM kindOf="original">Manaskal</FORM>
+            <PHON kindOf="original">manaskal</PHON>
+            <FORM kindOf="standard">Manaskal</FORM>
+            <PHON kindOf="standard">manaskal</PHON>
             <TRANSL xml:lang="zho">高興</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_2673-2674.wav" url="https://web.klokah.tw/ninew/sound/08/08/10-C-5-1.mp3" start="0" end="1.45"/>
         </W>
@@ -26366,10 +26414,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_3285.wav" url="https://web.klokah.tw/ninew/sound/08/09/10-B-1.mp3" start="0" end="10.0"/>
     </S>
     <S id="3297">
-        <FORM kindOf="original">Na'isbuanin aak haip qanisan, manaskal daingaz inaak a is'aang!</FORM>
-        <PHON kindOf="original">naʔisbuanin aak haip qanisan manaskal daiŋað inaak a isʔaaŋ</PHON>
-        <FORM kindOf="standard">Na'isbuanin aak haip qanisan, manaskal daingaz inaak a is'aang!</FORM>
-        <PHON kindOf="standard">naʔisbuanin aak haip qanisan manaskal daiŋað inaak a isʔaaŋ</PHON>
+        <FORM kindOf="original">Na'isbuanin aak haip qanian, manaskal daingaz inaak a is'aang!</FORM>
+        <PHON kindOf="original">naʔisbuanin aak haip qanian manaskal daiŋað inaak a isʔaaŋ</PHON>
+        <FORM kindOf="standard">Na'isbuanin aak haip qanian, manaskal daingaz inaak a is'aang!</FORM>
+        <PHON kindOf="standard">naʔisbuanin aak haip qanian manaskal daiŋað inaak a isʔaaŋ</PHON>
         <TRANSL xml:lang="zho">今天要畢業了，我的心裡很高興！</TRANSL>
         <W id="3297-3298">
             <FORM kindOf="original">Na'isbuanin</FORM>
@@ -26396,10 +26444,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_3297-3300.wav" url="https://web.klokah.tw/ninew/sound/08/09/10-C-2-3.mp3" start="0" end="0.76"/>
         </W>
         <W id="3297-3301">
-            <FORM kindOf="original">qanisan</FORM>
-            <PHON kindOf="original">qanisan</PHON>
-            <FORM kindOf="standard">qanisan</FORM>
-            <PHON kindOf="standard">qanisan</PHON>
+            <FORM kindOf="original">qanian</FORM>
+            <PHON kindOf="original">qanian</PHON>
+            <FORM kindOf="standard">qanian</FORM>
+            <PHON kindOf="standard">qanian</PHON>
             <TRANSL xml:lang="zho">日子</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tanqun_Bunun_3297-3301.wav" url="https://web.klokah.tw/ninew/sound/08/09/10-C-2-4.mp3" start="0" end="1.21"/>
         </W>

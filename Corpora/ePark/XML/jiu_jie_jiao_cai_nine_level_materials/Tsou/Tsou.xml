@@ -73,33 +73,34 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_3.wav" url="https://web.klokah.tw/ninew/sound/32/01/01-B-2.mp3" start="0" end="5.51"/>
     </S>
     <S id="9">
-        <FORM kindOf="original">'a mi'o na'no ʉmnʉ, 'aveoveoyʉ.</FORM>
-        <PHON kindOf="original">ʔa miʔo naʔno ɨmnɨ ʔaveoveojɨ</PHON>
-        <FORM kindOf="standard">'a mi'o na'no ʉmnʉ, 'aveoveoyʉ.</FORM>
-        <PHON kindOf="standard">ʔa miʔo naʔno ɨmnɨ ʔaveoveojɨ</PHON>
+        <FORM kindOf="original">'a mimia na'no ʉmnʉ, 'aveoveoyʉ.</FORM>
+        <PHON kindOf="original">ʔa mimia naʔno ɨmnɨ ʔaveoveojɨ</PHON>
+        <FORM kindOf="standard">'a mimia na'no ʉmnʉ, 'aveoveoyʉ.</FORM>
+        <PHON kindOf="standard">ʔa mimia naʔno ɨmnɨ ʔaveoveojɨ</PHON>
         <TRANSL xml:lang="zho">我很好，謝謝。</TRANSL>
         <W id="9-10">
             <FORM kindOf="original">'a</FORM>
             <PHON kindOf="original">ʔa</PHON>
             <FORM kindOf="standard">'a</FORM>
             <PHON kindOf="standard">ʔa</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <TRANSL xml:lang="zho">是</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_9-10.wav" url="https://web.klokah.tw/ninew/sound/32/01/01-C-3-1.mp3" start="0" end="1.46"/>
         </W>
-        <W id="9-11">
-            <FORM kindOf="original">mi'o</FORM>
-            <PHON kindOf="original">miʔo</PHON>
-            <FORM kindOf="standard">mi'o</FORM>
-            <PHON kindOf="standard">miʔo</PHON>
-            <TRANSL xml:lang="zho">我</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_9-11.wav" url="https://web.klokah.tw/ninew/sound/32/01/01-C-3-2.mp3" start="0" end="1.78"/>
+        <W id="9-15">
+            <FORM kindOf="original">mimia</FORM>
+            <PHON kindOf="original">mimia</PHON>
+            <FORM kindOf="original" ver="alt">mimza</FORM>
+            <FORM kindOf="standard">mimia</FORM>
+            <PHON kindOf="standard">mimia</PHON>
+            <FORM kindOf="standard" ver="alt">mimza</FORM>
+            <TRANSL xml:lang="zho">我們有</TRANSL>
         </W>
         <W id="9-12">
             <FORM kindOf="original">na'no</FORM>
             <PHON kindOf="original">naʔno</PHON>
             <FORM kindOf="standard">na'no</FORM>
             <PHON kindOf="standard">naʔno</PHON>
-            <TRANSL xml:lang="zho">很</TRANSL>
+            <TRANSL xml:lang="zho">很 / 非常</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_9-12.wav" url="https://web.klokah.tw/ninew/sound/32/01/01-C-3-3.mp3" start="0" end="1.83"/>
         </W>
         <W id="9-13">
@@ -353,26 +354,17 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_42.wav" url="https://web.klokah.tw/ninew/sound/32/01/03-B-4.mp3" start="0" end="2.27"/>
     </S>
     <S id="44">
-        <FORM kindOf="original">cuma sa'a na ongkosu?</FORM>
-        <PHON kindOf="original">ʦuma saʔa na oŋkosu</PHON>
-        <FORM kindOf="standard">cuma sa'a na ongkosu?</FORM>
-        <PHON kindOf="standard">ʦuma saʔa na oŋkosu</PHON>
+        <FORM kindOf="original">cumasa'a na ongkosu?</FORM>
+        <PHON kindOf="original">ʦumasaʔa na oŋkosu</PHON>
+        <FORM kindOf="standard">cumasa'a na ongkosu?</FORM>
+        <PHON kindOf="standard">ʦumasaʔa na oŋkosu</PHON>
         <TRANSL xml:lang="zho">你叫什麼名字？</TRANSL>
-        <W id="44-45">
-            <FORM kindOf="original">cuma</FORM>
-            <PHON kindOf="original">ʦuma</PHON>
-            <FORM kindOf="standard">cuma</FORM>
-            <PHON kindOf="standard">ʦuma</PHON>
-            <TRANSL xml:lang="zho">什麼</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_44-45.wav" url="https://web.klokah.tw/ninew/sound/32/01/04-C-1-1.mp3" start="0" end="1.6"/>
-        </W>
-        <W id="44-46">
-            <FORM kindOf="original">sa'a</FORM>
-            <PHON kindOf="original">saʔa</PHON>
-            <FORM kindOf="standard">sa'a</FORM>
-            <PHON kindOf="standard">saʔa</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_44-46.wav" url="https://web.klokah.tw/ninew/sound/32/01/04-C-1-2.mp3" start="0" end="1.73"/>
+        <W id="44-49">
+            <FORM kindOf="original">cumasa'a</FORM>
+            <PHON kindOf="original">ʦumasaʔa</PHON>
+            <FORM kindOf="standard">cumasa'a</FORM>
+            <PHON kindOf="standard">ʦumasaʔa</PHON>
+            <TRANSL xml:lang="zho">請問  /  給我</TRANSL>
         </W>
         <W id="44-47">
             <FORM kindOf="original">na</FORM>
@@ -425,26 +417,17 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_49.wav" url="https://web.klokah.tw/ninew/sound/32/01/04-B-2.mp3" start="0" end="2.35"/>
     </S>
     <S id="53">
-        <FORM kindOf="original">zou sa'a tanivu na ongko taini?</FORM>
-        <PHON kindOf="original">zou saʔa tanivu na oŋko taini</PHON>
-        <FORM kindOf="standard">zou sa'a tanivu na ongko taini?</FORM>
-        <PHON kindOf="standard">zou saʔa tanivu na oŋko taini</PHON>
+        <FORM kindOf="original">zousa'a tanivu na ongko taini?</FORM>
+        <PHON kindOf="original">zousaʔa tanivu na oŋko taini</PHON>
+        <FORM kindOf="standard">zousa'a tanivu na ongko taini?</FORM>
+        <PHON kindOf="standard">zousaʔa tanivu na oŋko taini</PHON>
         <TRANSL xml:lang="zho">他的名字是tanivu嗎？</TRANSL>
-        <W id="53-54">
-            <FORM kindOf="original">zou</FORM>
-            <PHON kindOf="original">zou</PHON>
-            <FORM kindOf="standard">zou</FORM>
-            <PHON kindOf="standard">zou</PHON>
-            <TRANSL xml:lang="zho">是的</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_53-54.wav" url="https://web.klokah.tw/ninew/sound/32/01/04-C-3-1.mp3" start="0" end="1.65"/>
-        </W>
-        <W id="53-55">
-            <FORM kindOf="original">sa'a</FORM>
-            <PHON kindOf="original">saʔa</PHON>
-            <FORM kindOf="standard">sa'a</FORM>
-            <PHON kindOf="standard">saʔa</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_53-55.wav" url="https://web.klokah.tw/ninew/sound/32/01/04-C-3-2.mp3" start="0" end="1.75"/>
+        <W id="53-60">
+            <FORM kindOf="original">zousa'a</FORM>
+            <PHON kindOf="original">zousaʔa</PHON>
+            <FORM kindOf="standard">zousa'a</FORM>
+            <PHON kindOf="standard">zousaʔa</PHON>
+            <TRANSL xml:lang="zho">請問  /  給我</TRANSL>
         </W>
         <W id="53-56">
             <FORM kindOf="original">tanivu</FORM>
@@ -459,7 +442,7 @@
             <PHON kindOf="original">na</PHON>
             <FORM kindOf="standard">na</FORM>
             <PHON kindOf="standard">na</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
+            <TRANSL xml:lang="zho">[虛]  (格位)  指</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_53-57.wav" url="https://web.klokah.tw/ninew/sound/32/01/04-C-3-4.mp3" start="0" end="1.62"/>
         </W>
         <W id="53-58">
@@ -1681,10 +1664,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_200.wav" url="https://web.klokah.tw/ninew/sound/32/02/01-B-2.mp3" start="0" end="7.0"/>
     </S>
     <S id="210">
-        <FORM kindOf="original">mi'on'a tmopsʉ to kooseao.</FORM>
-        <PHON kindOf="original">miʔonʔa tmopsɨ to kooseao</PHON>
-        <FORM kindOf="standard">mi'on'a tmopsʉ to kooseao.</FORM>
-        <PHON kindOf="standard">miʔonʔa tmopsɨ to kooseao</PHON>
+        <FORM kindOf="original">mi'on'a tmopsʉ to kuoseao.</FORM>
+        <PHON kindOf="original">miʔonʔa tmopsɨ to kuoseao</PHON>
+        <FORM kindOf="standard">mi'on'a tmopsʉ to kuoseao.</FORM>
+        <PHON kindOf="standard">miʔonʔa tmopsɨ to kuoseao</PHON>
         <TRANSL xml:lang="zho">我讀國民小學。</TRANSL>
         <W id="210-211">
             <FORM kindOf="original">mi'on'a</FORM>
@@ -1711,10 +1694,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_210-213.wav" url="https://web.klokah.tw/ninew/sound/32/02/01-C-3-3.mp3" start="0" end="1.46"/>
         </W>
         <W id="210-214">
-            <FORM kindOf="original">kooseao</FORM>
-            <PHON kindOf="original">kooseao</PHON>
-            <FORM kindOf="standard">kooseao</FORM>
-            <PHON kindOf="standard">kooseao</PHON>
+            <FORM kindOf="original">kuoseao</FORM>
+            <PHON kindOf="original">kuoseao</PHON>
+            <FORM kindOf="standard">kuoseao</FORM>
+            <PHON kindOf="standard">kuoseao</PHON>
             <TRANSL xml:lang="zho">國小</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_210-214.wav" url="https://web.klokah.tw/ninew/sound/32/02/01-C-3-4.mp3" start="0" end="2.14"/>
         </W>
@@ -1889,16 +1872,16 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_231.wav" url="https://web.klokah.tw/ninew/sound/32/02/02-B-3.mp3" start="0" end="5.33"/>
     </S>
     <S id="236">
-        <FORM kindOf="original">'oteso ta'payo'ʉ yomuyu!</FORM>
-        <PHON kindOf="original">ʔoteso taʔpajoʔɨ jomuju</PHON>
-        <FORM kindOf="standard">'oteso ta'payo'ʉ yomuyu!</FORM>
-        <PHON kindOf="standard">ʔoteso taʔpajoʔɨ jomuju</PHON>
+        <FORM kindOf="original">'ote'so ta'payo'ʉ yoemuyu!</FORM>
+        <PHON kindOf="original">ʔoteʔso taʔpajoʔɨ joemuju</PHON>
+        <FORM kindOf="standard">'ote'so ta'payo'ʉ yoemuyu!</FORM>
+        <PHON kindOf="standard">ʔoteʔso taʔpajoʔɨ joemuju</PHON>
         <TRANSL xml:lang="zho">不要忘記洗臉哦！</TRANSL>
         <W id="236-237">
-            <FORM kindOf="original">'oteso</FORM>
-            <PHON kindOf="original">ʔoteso</PHON>
-            <FORM kindOf="standard">'oteso</FORM>
-            <PHON kindOf="standard">ʔoteso</PHON>
+            <FORM kindOf="original">'ote'so</FORM>
+            <PHON kindOf="original">ʔoteʔso</PHON>
+            <FORM kindOf="standard">'ote'so</FORM>
+            <PHON kindOf="standard">ʔoteʔso</PHON>
             <TRANSL xml:lang="zho">不要</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_236-237.wav" url="https://web.klokah.tw/ninew/sound/32/02/02-C-4-1.mp3" start="0" end="1.88"/>
         </W>
@@ -1911,10 +1894,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_236-238.wav" url="https://web.klokah.tw/ninew/sound/32/02/02-C-4-2.mp3" start="0" end="2.22"/>
         </W>
         <W id="236-239">
-            <FORM kindOf="original">yomuyu</FORM>
-            <PHON kindOf="original">jomuju</PHON>
-            <FORM kindOf="standard">yomuyu</FORM>
-            <PHON kindOf="standard">jomuju</PHON>
+            <FORM kindOf="original">yoemuyu</FORM>
+            <PHON kindOf="original">joemuju</PHON>
+            <FORM kindOf="standard">yoemuyu</FORM>
+            <PHON kindOf="standard">joemuju</PHON>
             <TRANSL xml:lang="zho">洗臉</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_236-239.wav" url="https://web.klokah.tw/ninew/sound/32/02/02-C-4-3.mp3" start="0" end="2.07"/>
         </W>
@@ -2137,10 +2120,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_259.wav" url="https://web.klokah.tw/ninew/sound/32/02/03-B-4.mp3" start="0" end="4.88"/>
     </S>
     <S id="267">
-        <FORM kindOf="original">micu topioha na ohaesa su?</FORM>
-        <PHON kindOf="original">miʦu topioha na ohaesa su</PHON>
-        <FORM kindOf="standard">micu topioha na ohaesa su?</FORM>
-        <PHON kindOf="standard">miʦu topioha na ohaesa su</PHON>
+        <FORM kindOf="original">micu topioha na ohaesa suu?</FORM>
+        <PHON kindOf="original">miʦu topioha na ohaesa suu</PHON>
+        <FORM kindOf="standard">micu topioha na ohaesa suu?</FORM>
+        <PHON kindOf="standard">miʦu topioha na ohaesa suu</PHON>
         <TRANSL xml:lang="zho">你的妹妹幾歲了？</TRANSL>
         <W id="267-268">
             <FORM kindOf="original">micu</FORM>
@@ -2150,13 +2133,14 @@
             <TRANSL xml:lang="zho">已經</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_267-268.wav" url="https://web.klokah.tw/ninew/sound/32/02/03-C-5-1.mp3" start="0" end="1.8"/>
         </W>
-        <W id="267-269">
+        <W id="267-272">
             <FORM kindOf="original">topioha</FORM>
             <PHON kindOf="original">topioha</PHON>
+            <FORM kindOf="original" ver="alt">topzoha</FORM>
             <FORM kindOf="standard">topioha</FORM>
             <PHON kindOf="standard">topioha</PHON>
+            <FORM kindOf="standard" ver="alt">topzoha</FORM>
             <TRANSL xml:lang="zho">多少歲</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_267-269.wav" url="https://web.klokah.tw/ninew/sound/32/02/03-C-5-2.mp3" start="0" end="2.12"/>
         </W>
         <W id="267-270">
             <FORM kindOf="original">na</FORM>
@@ -2167,20 +2151,20 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_267-270.wav" url="https://web.klokah.tw/ninew/sound/32/02/03-C-5-3.mp3" start="0" end="1.49"/>
         </W>
         <W id="267-271">
-            <FORM kindOf="original">ohaesa su</FORM>
-            <PHON kindOf="original">ohaesa su</PHON>
-            <FORM kindOf="standard">ohaesa su</FORM>
-            <PHON kindOf="standard">ohaesa su</PHON>
+            <FORM kindOf="original">ohaesa suu</FORM>
+            <PHON kindOf="original">ohaesa suu</PHON>
+            <FORM kindOf="standard">ohaesa suu</FORM>
+            <PHON kindOf="standard">ohaesa suu</PHON>
             <TRANSL xml:lang="zho">你妹妹</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_267-271.wav" url="https://web.klokah.tw/ninew/sound/32/02/03-C-5-4.mp3" start="0" end="2.4"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_267.wav" url="https://web.klokah.tw/ninew/sound/32/02/03-B-5.mp3" start="0" end="4.07"/>
     </S>
     <S id="272">
-        <FORM kindOf="original">micu tononmʉha 'o ohaesa'u.</FORM>
-        <PHON kindOf="original">miʦu tononmɨha ʔo ohaesaʔu</PHON>
-        <FORM kindOf="standard">micu tononmʉha 'o ohaesa'u.</FORM>
-        <PHON kindOf="standard">miʦu tononmɨha ʔo ohaesaʔu</PHON>
+        <FORM kindOf="original">micu tonmʉha 'o ohaesa'u.</FORM>
+        <PHON kindOf="original">miʦu tonmɨha ʔo ohaesaʔu</PHON>
+        <FORM kindOf="standard">micu tonmʉha 'o ohaesa'u.</FORM>
+        <PHON kindOf="standard">miʦu tonmɨha ʔo ohaesaʔu</PHON>
         <TRANSL xml:lang="zho">我的妹妹六歲了。</TRANSL>
         <W id="272-273">
             <FORM kindOf="original">micu</FORM>
@@ -2190,13 +2174,12 @@
             <TRANSL xml:lang="zho">已經</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_272-273.wav" url="https://web.klokah.tw/ninew/sound/32/02/03-C-6-1.mp3" start="0" end="1.75"/>
         </W>
-        <W id="272-274">
-            <FORM kindOf="original">tononmʉha</FORM>
-            <PHON kindOf="original">tononmɨha</PHON>
-            <FORM kindOf="standard">tononmʉha</FORM>
-            <PHON kindOf="standard">tononmɨha</PHON>
+        <W id="272-277">
+            <FORM kindOf="original">tonmʉha</FORM>
+            <PHON kindOf="original">tonmɨha</PHON>
+            <FORM kindOf="standard">tonmʉha</FORM>
+            <PHON kindOf="standard">tonmɨha</PHON>
             <TRANSL xml:lang="zho">六歲</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_272-274.wav" url="https://web.klokah.tw/ninew/sound/32/02/03-C-6-2.mp3" start="0" end="2.67"/>
         </W>
         <W id="272-275">
             <FORM kindOf="original">'o</FORM>
@@ -2305,10 +2288,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_282.wav" url="https://web.klokah.tw/ninew/sound/32/02/04-B-2.mp3" start="0" end="5.66"/>
     </S>
     <S id="288">
-        <FORM kindOf="original">mio nocmu'u no 'oyonatmopsʉ na emoosu?</FORM>
-        <PHON kindOf="original">mio noʦmuʔu no ʔojonatmopsɨ na emoosu</PHON>
-        <FORM kindOf="standard">mio nocmu'u no 'oyonatmopsʉ na emoosu?</FORM>
-        <PHON kindOf="standard">mio noʦmuʔu no ʔojonatmopsɨ na emoosu</PHON>
+        <FORM kindOf="original">mio nocmu'u no 'oyonatoatmopsʉ na emoosu?</FORM>
+        <PHON kindOf="original">mio noʦmuʔu no ʔojonatoatmopsɨ na emoosu</PHON>
+        <FORM kindOf="standard">mio nocmu'u no 'oyonatoatmopsʉ na emoosu?</FORM>
+        <PHON kindOf="standard">mio noʦmuʔu no ʔojonatoatmopsɨ na emoosu</PHON>
         <TRANSL xml:lang="zho">你的家靠近學校嗎？</TRANSL>
         <W id="288-289">
             <FORM kindOf="original">mio</FORM>
@@ -2334,13 +2317,12 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_288-291.wav" url="https://web.klokah.tw/ninew/sound/32/02/04-C-3-3.mp3" start="0" end="1.62"/>
         </W>
-        <W id="288-292">
-            <FORM kindOf="original">'oyonatmopsʉ</FORM>
-            <PHON kindOf="original">ʔojonatmopsɨ</PHON>
-            <FORM kindOf="standard">'oyonatmopsʉ</FORM>
-            <PHON kindOf="standard">ʔojonatmopsɨ</PHON>
+        <W id="288-295">
+            <FORM kindOf="original">'oyonatoatmopsʉ</FORM>
+            <PHON kindOf="original">ʔojonatoatmopsɨ</PHON>
+            <FORM kindOf="standard">'oyonatoatmopsʉ</FORM>
+            <PHON kindOf="standard">ʔojonatoatmopsɨ</PHON>
             <TRANSL xml:lang="zho">學校</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_288-292.wav" url="https://web.klokah.tw/ninew/sound/32/02/04-C-3-4.mp3" start="0" end="2.77"/>
         </W>
         <W id="288-293">
             <FORM kindOf="original">na</FORM>
@@ -2361,10 +2343,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_288.wav" url="https://web.klokah.tw/ninew/sound/32/02/04-B-3.mp3" start="0" end="7.47"/>
     </S>
     <S id="295">
-        <FORM kindOf="original">'a mio nocmu'u to 'oyonatmopsʉ 'o emoo'u.</FORM>
-        <PHON kindOf="original">ʔa mio noʦmuʔu to ʔojonatmopsɨ ʔo emooʔu</PHON>
-        <FORM kindOf="standard">'a mio nocmu'u to 'oyonatmopsʉ 'o emoo'u.</FORM>
-        <PHON kindOf="standard">ʔa mio noʦmuʔu to ʔojonatmopsɨ ʔo emooʔu</PHON>
+        <FORM kindOf="original">'a mio nocmu'u to 'oyonatoatmopsʉ 'o emoo'u.</FORM>
+        <PHON kindOf="original">ʔa mio noʦmuʔu to ʔojonatoatmopsɨ ʔo emooʔu</PHON>
+        <FORM kindOf="standard">'a mio nocmu'u to 'oyonatoatmopsʉ 'o emoo'u.</FORM>
+        <PHON kindOf="standard">ʔa mio noʦmuʔu to ʔojonatoatmopsɨ ʔo emooʔu</PHON>
         <TRANSL xml:lang="zho">我的家是靠近學校的。</TRANSL>
         <W id="295-296">
             <FORM kindOf="original">'a mio</FORM>
@@ -2390,13 +2372,12 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_295-298.wav" url="https://web.klokah.tw/ninew/sound/32/02/04-C-4-3.mp3" start="0" end="1.41"/>
         </W>
-        <W id="295-299">
-            <FORM kindOf="original">'oyonatmopsʉ</FORM>
-            <PHON kindOf="original">ʔojonatmopsɨ</PHON>
-            <FORM kindOf="standard">'oyonatmopsʉ</FORM>
-            <PHON kindOf="standard">ʔojonatmopsɨ</PHON>
+        <W id="295-302">
+            <FORM kindOf="original">'oyonatoatmopsʉ</FORM>
+            <PHON kindOf="original">ʔojonatoatmopsɨ</PHON>
+            <FORM kindOf="standard">'oyonatoatmopsʉ</FORM>
+            <PHON kindOf="standard">ʔojonatoatmopsɨ</PHON>
             <TRANSL xml:lang="zho">學校</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_295-299.wav" url="https://web.klokah.tw/ninew/sound/32/02/04-C-4-4.mp3" start="0" end="2.77"/>
         </W>
         <W id="295-300">
             <FORM kindOf="original">'o</FORM>
@@ -2430,13 +2411,12 @@
             <TRANSL xml:lang="zho">你是</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_302-303.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-C-1-1.mp3" start="0" end="1.67"/>
         </W>
-        <W id="302-304">
+        <W id="302-307">
             <FORM kindOf="original">i'mi</FORM>
             <PHON kindOf="original">iʔmi</PHON>
             <FORM kindOf="standard">i'mi</FORM>
             <PHON kindOf="standard">iʔmi</PHON>
             <TRANSL xml:lang="zho">從</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_302-304.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-C-1-2.mp3" start="0" end="1.78"/>
         </W>
         <W id="302-305">
             <FORM kindOf="original">nenu</FORM>
@@ -2454,7 +2434,41 @@
             <TRANSL xml:lang="zho">（男子名）</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_302-306.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-C-1-4.mp3" start="0" end="2.04"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_302.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-B-1.mp3" start="0" end="4.68"/>
+    </S>
+    <S id="302-alt">
+        <FORM kindOf="original">miko ei'mi nenu pasuya?</FORM>
+        <PHON kindOf="original">miko eiʔmi nenu pasuja</PHON>
+        <FORM kindOf="standard">miko ei'mi nenu pasuya?</FORM>
+        <PHON kindOf="standard">miko eiʔmi nenu pasuja</PHON>
+        <TRANSL xml:lang="zho">pasuya，你從哪裡來？</TRANSL>
+        <W id="302-303-alt">
+            <FORM kindOf="original">miko</FORM>
+            <PHON kindOf="original">miko</PHON>
+            <FORM kindOf="standard">miko</FORM>
+            <PHON kindOf="standard">miko</PHON>
+            <TRANSL xml:lang="zho">你是</TRANSL>
+        </W>
+        <W id="302-307-alt">
+            <FORM kindOf="original">ei'mi</FORM>
+            <PHON kindOf="original">eiʔmi</PHON>
+            <FORM kindOf="standard">ei'mi</FORM>
+            <PHON kindOf="standard">eiʔmi</PHON>
+            <TRANSL xml:lang="zho">從</TRANSL>
+        </W>
+        <W id="302-305-alt">
+            <FORM kindOf="original">nenu</FORM>
+            <PHON kindOf="original">nenu</PHON>
+            <FORM kindOf="standard">nenu</FORM>
+            <PHON kindOf="standard">nenu</PHON>
+            <TRANSL xml:lang="zho">哪裡</TRANSL>
+        </W>
+        <W id="302-306-alt">
+            <FORM kindOf="original">pasuya</FORM>
+            <PHON kindOf="original">pasuja</PHON>
+            <FORM kindOf="standard">pasuya</FORM>
+            <PHON kindOf="standard">pasuja</PHON>
+            <TRANSL xml:lang="zho">（男子名）</TRANSL>
+        </W>
     </S>
     <S id="307">
         <FORM kindOf="original">'a mi'o i'mi ne saviki.</FORM>
@@ -2470,13 +2484,12 @@
             <TRANSL xml:lang="zho">我是</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_307-308.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-C-2-1.mp3" start="0" end="2.07"/>
         </W>
-        <W id="307-309">
+        <W id="307-312">
             <FORM kindOf="original">i'mi</FORM>
             <PHON kindOf="original">iʔmi</PHON>
             <FORM kindOf="standard">i'mi</FORM>
             <PHON kindOf="standard">iʔmi</PHON>
             <TRANSL xml:lang="zho">從</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_307-309.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-C-2-2.mp3" start="0" end="1.83"/>
         </W>
         <W id="307-310">
             <FORM kindOf="original">ne</FORM>
@@ -2494,7 +2507,41 @@
             <TRANSL xml:lang="zho">山美</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_307-311.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-C-2-4.mp3" start="0" end="2.07"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_307.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-B-2.mp3" start="0" end="3.7"/>
+    </S>
+    <S id="307-alt">
+        <FORM kindOf="original">'a mi'o ei'mi ne saviki.</FORM>
+        <PHON kindOf="original">ʔa miʔo eiʔmi ne saviki</PHON>
+        <FORM kindOf="standard">'a mi'o ei'mi ne saviki.</FORM>
+        <PHON kindOf="standard">ʔa miʔo eiʔmi ne saviki</PHON>
+        <TRANSL xml:lang="zho">我從山美來。</TRANSL>
+        <W id="307-308-alt">
+            <FORM kindOf="original">'a mi'o</FORM>
+            <PHON kindOf="original">ʔa miʔo</PHON>
+            <FORM kindOf="standard">'a mi'o</FORM>
+            <PHON kindOf="standard">ʔa miʔo</PHON>
+            <TRANSL xml:lang="zho">我是</TRANSL>
+        </W>
+        <W id="307-312-alt">
+            <FORM kindOf="original">ei'mi</FORM>
+            <PHON kindOf="original">eiʔmi</PHON>
+            <FORM kindOf="standard">ei'mi</FORM>
+            <PHON kindOf="standard">eiʔmi</PHON>
+            <TRANSL xml:lang="zho">從</TRANSL>
+        </W>
+        <W id="307-310-alt">
+            <FORM kindOf="original">ne</FORM>
+            <PHON kindOf="original">ne</PHON>
+            <FORM kindOf="standard">ne</FORM>
+            <PHON kindOf="standard">ne</PHON>
+            <TRANSL xml:lang="zho">[虛]</TRANSL>
+        </W>
+        <W id="307-311-alt">
+            <FORM kindOf="original">saviki</FORM>
+            <PHON kindOf="original">saviki</PHON>
+            <FORM kindOf="standard">saviki</FORM>
+            <PHON kindOf="standard">saviki</PHON>
+            <TRANSL xml:lang="zho">山美</TRANSL>
+        </W>
     </S>
     <S id="312">
         <FORM kindOf="original">teko uhnenu ho hucma?</FORM>
@@ -2529,10 +2576,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_312.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-B-3.mp3" start="0" end="5.43"/>
     </S>
     <S id="316">
-        <FORM kindOf="original">'a te'o uhne maibayʉ ho hucma.</FORM>
-        <PHON kindOf="original">ʔa teʔo uhne maiɓajɨ ho huʦma</PHON>
-        <FORM kindOf="standard">'a te'o uhne maibayʉ ho hucma.</FORM>
-        <PHON kindOf="standard">ʔa teʔo uhne maiɓajɨ ho huʦma</PHON>
+        <FORM kindOf="original">'a te'o uhne maibayu ho hucma.</FORM>
+        <PHON kindOf="original">ʔa teʔo uhne maiɓaju ho huʦma</PHON>
+        <FORM kindOf="standard">'a te'o uhne maibayu ho hucma.</FORM>
+        <PHON kindOf="standard">ʔa teʔo uhne maiɓaju ho huʦma</PHON>
         <TRANSL xml:lang="zho">我明天要去嘉義。</TRANSL>
         <W id="316-317">
             <FORM kindOf="original">'a te'o</FORM>
@@ -2551,10 +2598,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_316-318.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-C-4-2.mp3" start="0" end="1.93"/>
         </W>
         <W id="316-319">
-            <FORM kindOf="original">maibayʉ</FORM>
-            <PHON kindOf="original">maiɓajɨ</PHON>
-            <FORM kindOf="standard">maibayʉ</FORM>
-            <PHON kindOf="standard">maiɓajɨ</PHON>
+            <FORM kindOf="original">maibayu</FORM>
+            <PHON kindOf="original">maiɓaju</PHON>
+            <FORM kindOf="standard">maibayu</FORM>
+            <PHON kindOf="standard">maiɓaju</PHON>
             <TRANSL xml:lang="zho">嘉義平原</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_316-319.wav" url="https://web.klokah.tw/ninew/sound/32/02/05-C-4-3.mp3" start="0" end="2.51"/>
         </W>
@@ -3041,10 +3088,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_374.wav" url="https://web.klokah.tw/ninew/sound/32/02/07-B-3.mp3" start="0" end="5.88"/>
     </S>
     <S id="380">
-        <FORM kindOf="original">isi mi'uni a'o ho tu'iei.</FORM>
-        <PHON kindOf="original">isi miʔuni aʔo ho tuʔiei</PHON>
-        <FORM kindOf="standard">isi mi'uni a'o ho tu'iei.</FORM>
-        <PHON kindOf="standard">isi miʔuni aʔo ho tuʔiei</PHON>
+        <FORM kindOf="original">isi mi'usni a'o ho tu'iei.</FORM>
+        <PHON kindOf="original">isi miʔusni aʔo ho tuʔiei</PHON>
+        <FORM kindOf="standard">isi mi'usni a'o ho tu'iei.</FORM>
+        <PHON kindOf="standard">isi miʔusni aʔo ho tuʔiei</PHON>
         <TRANSL xml:lang="zho">它微笑看著我。</TRANSL>
         <W id="380-381">
             <FORM kindOf="original">isi</FORM>
@@ -3055,10 +3102,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_380-381.wav" url="https://web.klokah.tw/ninew/sound/32/02/07-C-4-1.mp3" start="0" end="1.73"/>
         </W>
         <W id="380-382">
-            <FORM kindOf="original">mi'uni</FORM>
-            <PHON kindOf="original">miʔuni</PHON>
-            <FORM kindOf="standard">mi'uni</FORM>
-            <PHON kindOf="standard">miʔuni</PHON>
+            <FORM kindOf="original">mi'usni</FORM>
+            <PHON kindOf="original">miʔusni</PHON>
+            <FORM kindOf="standard">mi'usni</FORM>
+            <PHON kindOf="standard">miʔusni</PHON>
             <TRANSL xml:lang="zho">看著</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_380-382.wav" url="https://web.klokah.tw/ninew/sound/32/02/07-C-4-2.mp3" start="0" end="2.04"/>
         </W>
@@ -3153,10 +3200,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_391.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-B-1.mp3" start="0" end="4.13"/>
     </S>
     <S id="394">
-        <FORM kindOf="original">miko mahafo no oyofnga?</FORM>
-        <PHON kindOf="original">miko mahafo no ojofŋa</PHON>
-        <FORM kindOf="standard">miko mahafo no oyofnga?</FORM>
-        <PHON kindOf="standard">miko mahafo no ojofŋa</PHON>
+        <FORM kindOf="original">miko mahafo no 'oyofnga?</FORM>
+        <PHON kindOf="original">miko mahafo no ʔojofŋa</PHON>
+        <FORM kindOf="standard">miko mahafo no 'oyofnga?</FORM>
+        <PHON kindOf="standard">miko mahafo no ʔojofŋa</PHON>
         <TRANSL xml:lang="zho">你有帶雨具嗎？</TRANSL>
         <W id="394-395">
             <FORM kindOf="original">miko</FORM>
@@ -3183,20 +3230,20 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_394-397.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-C-2-3.mp3" start="0" end="1.49"/>
         </W>
         <W id="394-398">
-            <FORM kindOf="original">oyofnga</FORM>
-            <PHON kindOf="original">ojofŋa</PHON>
-            <FORM kindOf="standard">oyofnga</FORM>
-            <PHON kindOf="standard">ojofŋa</PHON>
+            <FORM kindOf="original">'oyofnga</FORM>
+            <PHON kindOf="original">ʔojofŋa</PHON>
+            <FORM kindOf="standard">'oyofnga</FORM>
+            <PHON kindOf="standard">ʔojofŋa</PHON>
             <TRANSL xml:lang="zho">雨具</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_394-398.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-C-2-4.mp3" start="0" end="2.27"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_394.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-B-2.mp3" start="0" end="6.64"/>
     </S>
     <S id="399">
-        <FORM kindOf="original">'a panto os'o hafa ci oyofnga.</FORM>
-        <PHON kindOf="original">ʔa panto osʔo hafa ʦi ojofŋa</PHON>
-        <FORM kindOf="standard">'a panto os'o hafa ci oyofnga.</FORM>
-        <PHON kindOf="standard">ʔa panto osʔo hafa ʦi ojofŋa</PHON>
+        <FORM kindOf="original">'a panto os'o hafa ci 'oyofnga.</FORM>
+        <PHON kindOf="original">ʔa panto osʔo hafa ʦi ʔojofŋa</PHON>
+        <FORM kindOf="standard">'a panto os'o hafa ci 'oyofnga.</FORM>
+        <PHON kindOf="standard">ʔa panto osʔo hafa ʦi ʔojofŋa</PHON>
         <TRANSL xml:lang="zho">我有帶雨具。</TRANSL>
         <W id="399-400">
             <FORM kindOf="original">'a panto</FORM>
@@ -3231,20 +3278,20 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_399-403.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-C-3-4.mp3" start="0" end="1.52"/>
         </W>
         <W id="399-404">
-            <FORM kindOf="original">oyofnga</FORM>
-            <PHON kindOf="original">ojofŋa</PHON>
-            <FORM kindOf="standard">oyofnga</FORM>
-            <PHON kindOf="standard">ojofŋa</PHON>
+            <FORM kindOf="original">'oyofnga</FORM>
+            <PHON kindOf="original">ʔojofŋa</PHON>
+            <FORM kindOf="standard">'oyofnga</FORM>
+            <PHON kindOf="standard">ʔojofŋa</PHON>
             <TRANSL xml:lang="zho">雨具</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_399-404.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-C-3-5.mp3" start="0" end="2.2"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_399.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-B-3.mp3" start="0" end="5.69"/>
     </S>
     <S id="405">
-        <FORM kindOf="original">nenusi na oyofngasu?</FORM>
-        <PHON kindOf="original">nenusi na ojofŋasu</PHON>
-        <FORM kindOf="standard">nenusi na oyofngasu?</FORM>
-        <PHON kindOf="standard">nenusi na ojofŋasu</PHON>
+        <FORM kindOf="original">nenusi na 'oyofngasu?</FORM>
+        <PHON kindOf="original">nenusi na ʔojofŋasu</PHON>
+        <FORM kindOf="standard">nenusi na 'oyofngasu?</FORM>
+        <PHON kindOf="standard">nenusi na ʔojofŋasu</PHON>
         <TRANSL xml:lang="zho">你的雨具是哪一個？</TRANSL>
         <W id="405-406">
             <FORM kindOf="original">nenusi</FORM>
@@ -3263,20 +3310,20 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_405-407.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-C-4-2.mp3" start="0" end="1.62"/>
         </W>
         <W id="405-408">
-            <FORM kindOf="original">oyofngasu</FORM>
-            <PHON kindOf="original">ojofŋasu</PHON>
-            <FORM kindOf="standard">oyofngasu</FORM>
-            <PHON kindOf="standard">ojofŋasu</PHON>
+            <FORM kindOf="original">'oyofngasu</FORM>
+            <PHON kindOf="original">ʔojofŋasu</PHON>
+            <FORM kindOf="standard">'oyofngasu</FORM>
+            <PHON kindOf="standard">ʔojofŋasu</PHON>
             <TRANSL xml:lang="zho">你的雨具</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_405-408.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-C-4-3.mp3" start="0" end="2.51"/>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_405.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-B-4.mp3" start="0" end="6.64"/>
     </S>
     <S id="409">
-        <FORM kindOf="original">'a i'o mo fʉhngoya 'o oyofnga'u.</FORM>
-        <PHON kindOf="original">ʔa iʔo mo fɨhŋoja ʔo ojofŋaʔu</PHON>
-        <FORM kindOf="standard">'a i'o mo fʉhngoya 'o oyofnga'u.</FORM>
-        <PHON kindOf="standard">ʔa iʔo mo fɨhŋoja ʔo ojofŋaʔu</PHON>
+        <FORM kindOf="original">'a i'o mo fʉhngoya 'o 'oyofnga'u.</FORM>
+        <PHON kindOf="original">ʔa iʔo mo fɨhŋoja ʔo ʔojofŋaʔu</PHON>
+        <FORM kindOf="standard">'a i'o mo fʉhngoya 'o 'oyofnga'u.</FORM>
+        <PHON kindOf="standard">ʔa iʔo mo fɨhŋoja ʔo ʔojofŋaʔu</PHON>
         <TRANSL xml:lang="zho">我的雨具是那把紅色的。</TRANSL>
         <W id="409-410">
             <FORM kindOf="original">'a i'o</FORM>
@@ -3311,10 +3358,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_409-413.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-C-5-4.mp3" start="0" end="1.57"/>
         </W>
         <W id="409-414">
-            <FORM kindOf="original">oyofnga'u</FORM>
-            <PHON kindOf="original">ojofŋaʔu</PHON>
-            <FORM kindOf="standard">oyofnga'u</FORM>
-            <PHON kindOf="standard">ojofŋaʔu</PHON>
+            <FORM kindOf="original">'oyofnga'u</FORM>
+            <PHON kindOf="original">ʔojofŋaʔu</PHON>
+            <FORM kindOf="standard">'oyofnga'u</FORM>
+            <PHON kindOf="standard">ʔojofŋaʔu</PHON>
             <TRANSL xml:lang="zho">我的雨具</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_409-414.wav" url="https://web.klokah.tw/ninew/sound/32/02/08-C-5-5.mp3" start="0" end="2.4"/>
         </W>
@@ -3513,10 +3560,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_427.wav" url="https://web.klokah.tw/ninew/sound/32/02/09-B-3.mp3" start="0" end="10.89"/>
     </S>
     <S id="439">
-        <FORM kindOf="original">yainca ta pasuya, "mo mais'a toesoso ci fa'e ngeesangsi."</FORM>
-        <PHON kindOf="original">jainʦa ta pasuja mo maisʔa toesoso ʦi faʔe ŋeesaŋsi</PHON>
-        <FORM kindOf="standard">yainca ta pasuya, "mo mais'a toesoso ci fa'e ngeesangsi."</FORM>
-        <PHON kindOf="standard">jainʦa ta pasuja mo maisʔa toesoso ʦi faʔe ŋeesaŋsi</PHON>
+        <FORM kindOf="original">yainca ta pasuya, "mo mais'a toesoso ci fa'engeesangsi."</FORM>
+        <PHON kindOf="original">jainʦa ta pasuja mo maisʔa toesoso ʦi faʔeŋeesaŋsi</PHON>
+        <FORM kindOf="standard">yainca ta pasuya, "mo mais'a toesoso ci fa'engeesangsi."</FORM>
+        <PHON kindOf="standard">jainʦa ta pasuja mo maisʔa toesoso ʦi faʔeŋeesaŋsi</PHON>
         <TRANSL xml:lang="zho">pasuya說：好像飛翔的白鷺鷥。</TRANSL>
         <W id="439-440">
             <FORM kindOf="original">yainca</FORM>
@@ -3575,10 +3622,10 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_439-446.wav" url="https://web.klokah.tw/ninew/sound/32/02/09-C-4-7.mp3" start="0" end="1.62"/>
         </W>
         <W id="439-447">
-            <FORM kindOf="original">fa'e ngeesangsi</FORM>
-            <PHON kindOf="original">faʔe ŋeesaŋsi</PHON>
-            <FORM kindOf="standard">fa'e ngeesangsi</FORM>
-            <PHON kindOf="standard">faʔe ŋeesaŋsi</PHON>
+            <FORM kindOf="original">fa'engeesangsi</FORM>
+            <PHON kindOf="original">faʔeŋeesaŋsi</PHON>
+            <FORM kindOf="standard">fa'engeesangsi</FORM>
+            <PHON kindOf="standard">faʔeŋeesaŋsi</PHON>
             <TRANSL xml:lang="zho">白鷺鷥</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_439-447.wav" url="https://web.klokah.tw/ninew/sound/32/02/09-C-4-8.mp3" start="0" end="3.03"/>
         </W>
@@ -3633,10 +3680,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_448.wav" url="https://web.klokah.tw/ninew/sound/32/02/10-B-1.mp3" start="0" end="7.94"/>
     </S>
     <S id="454">
-        <FORM kindOf="original">maezo mehaveo si mo cmʉfeʉ ci kukuzo.</FORM>
-        <PHON kindOf="original">maezo mehaveo si mo ʦmɨfeɨ ʦi kukuzo</PHON>
-        <FORM kindOf="standard">maezo mehaveo si mo cmʉfeʉ ci kukuzo.</FORM>
-        <PHON kindOf="standard">maezo mehaveo si mo ʦmɨfeɨ ʦi kukuzo</PHON>
+        <FORM kindOf="original">maezo mehaveo simo cmʉfeʉ ci kukuzo.</FORM>
+        <PHON kindOf="original">maezo mehaveo simo ʦmɨfeɨ ʦi kukuzo</PHON>
+        <FORM kindOf="standard">maezo mehaveo simo cmʉfeʉ ci kukuzo.</FORM>
+        <PHON kindOf="standard">maezo mehaveo simo ʦmɨfeɨ ʦi kukuzo</PHON>
         <TRANSL xml:lang="zho">也長出了八株草。</TRANSL>
         <W id="454-455">
             <FORM kindOf="original">maezo</FORM>
@@ -3654,21 +3701,12 @@
             <TRANSL xml:lang="zho">八根</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_454-456.wav" url="https://web.klokah.tw/ninew/sound/32/02/10-C-2-2.mp3" start="0" end="2.09"/>
         </W>
-        <W id="454-457">
-            <FORM kindOf="original">si</FORM>
-            <PHON kindOf="original">si</PHON>
-            <FORM kindOf="standard">si</FORM>
-            <PHON kindOf="standard">si</PHON>
+        <W id="454-462">
+            <FORM kindOf="original">simo</FORM>
+            <PHON kindOf="original">simo</PHON>
+            <FORM kindOf="standard">simo</FORM>
+            <PHON kindOf="standard">simo</PHON>
             <TRANSL xml:lang="zho">[虛]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_454-457.wav" url="https://web.klokah.tw/ninew/sound/32/02/10-C-2-3.mp3" start="0" end="1.67"/>
-        </W>
-        <W id="454-458">
-            <FORM kindOf="original">mo</FORM>
-            <PHON kindOf="original">mo</PHON>
-            <FORM kindOf="standard">mo</FORM>
-            <PHON kindOf="standard">mo</PHON>
-            <TRANSL xml:lang="zho">[虛]</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_454-458.wav" url="https://web.klokah.tw/ninew/sound/32/02/10-C-2-4.mp3" start="0" end="1.6"/>
         </W>
         <W id="454-459">
             <FORM kindOf="original">cmʉfeʉ</FORM>
@@ -3718,13 +3756,14 @@
             <TRANSL xml:lang="zho">他</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_462-464.wav" url="https://web.klokah.tw/ninew/sound/32/02/10-C-3-2.mp3" start="0" end="1.73"/>
         </W>
-        <W id="462-465">
+        <W id="462-469">
             <FORM kindOf="original">ta'poepza</FORM>
             <PHON kindOf="original">taʔpoepza</PHON>
+            <FORM kindOf="original" ver="alt">ta'poepia</FORM>
             <FORM kindOf="standard">ta'poepza</FORM>
             <PHON kindOf="standard">taʔpoepza</PHON>
+            <FORM kindOf="standard" ver="alt">ta'poepia</FORM>
             <TRANSL xml:lang="zho">被風吹</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Tsou_462-465.wav" url="https://web.klokah.tw/ninew/sound/32/02/10-C-3-3.mp3" start="0" end="2.38"/>
         </W>
         <W id="462-466">
             <FORM kindOf="original">mo</FORM>
