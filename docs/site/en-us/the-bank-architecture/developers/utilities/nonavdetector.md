@@ -1,0 +1,145 @@
+# NonAVDetector
+
+`QC/utilities/NonAVDetector.py` asks, for each verb in a list, whether the case marking around it looks like that of a non-Actor-Voice verb (PV, LV, OV and the like). Many Formosan grammars describe the agent of a non-AV verb as genitive; where a language's grammar does, a genitive in the right place near a verb is evidence that the verb is not AV, and each language uses only the tests chosen for it (table c). The tool reports two answers per verb, a strict one (**hard**) and a looser one (**soft**), and can summarise them by any grouping you supply.
+
+{% hint style="warning" %}
+**It is not accurate enough to be used for glossing.** It is a smell test for *groups* of verbs: for example, do verbs with no voice marking pattern with glossed AV verbs or with glossed non-AV verbs? Recall is mostly low (under 50% in every language except Amis and Kavalan: many non-AV verbs have no genitive where a test can see it), and the precision figures below are measured on the same words the tests were chosen on, so they are optimistic.
+{% endhint %}
+
+## a) The rules tested
+
+### The tests
+
+Each test looks only at the words *around* the verb, never at the verb's own voice label. A test that fires says "non-AV".
+
+| Test | Fires when |
+|---|---|
+| A | a genitive pronoun is on the verb itself (or on an enclitic written as its own word right after it). Paiwan only: also a genitive pronoun word directly before the verb (the proclitic). |
+| B | a genitive pronoun is on the negator or auxiliary before the verb (up to two pronoun words may stand between). Tsou: the auxiliary may carry a voice label, and up to two particles may stand between auxiliary and verb. |
+| C | the next word is a genitive pronoun. |
+| D | the next word is a genitive case marker. Amis and Paiwan: also a genitive marker inside the next word (`n-i`, `nua-zua`). |
+| F | Tsou only: the nearest auxiliary before the verb (up to 3 words back) is glossed NAF. |
+| E | the next word carries a genitive, and a nominative follows before the next verb. |
+| E′ | a genitive stands between the verb and the next verb or nominative (one of them must follow), with rule (b) below applied. |
+| NB | Paiwan, Kavalan, Atayal, Bunun: the word after the verb is nominative (Atayal: or a bare content word), then a genitive follows within 3 words, with no verb and no oblique before it. |
+| OB | Sakizaya, Tsou: the word after the verb is oblique, then a genitive follows within 3 words. |
+| W1, W2 | any genitive within 1 (2) words on either side. |
+| W1x, W2x | the same, with no oblique or accusative within 3 words. |
+| P1, P2 | a genitive on the word just before the verb (within 2 words before). |
+| PC | a genitive anywhere before the verb, back to the previous verb. |
+| PA | a genitive anywhere before the verb. |
+| SA | a genitive anywhere in the sentence. |
+| SP | a genitive anywhere in a sentence with only one verb. |
+| FW | a genitive pronoun on the sentence's first word, and the verb is the first verb after it. |
+
+Not every test is used. Each language uses the ones chosen for it (table c). A pronoun counts as genitive only if its form is genitive-only in the language's grammar: forms that the grammar's pronoun table lists as nominative, or as both nominative and genitive, do not count even when glossed GEN, because the label is then the glosser's choice.
+
+### What the tests read, and the adjustments made before they run
+
+The tests read the **standard** gloss tier (English, or Chinese where a corpus has no English) at morpheme level, or word level where a word has no glossed morphemes. Before the tests run:
+
+* **Uncased pronouns that are genitive-only in the grammar.** Some corpora gloss a pronoun with person only (`1SG`), no case. Such a pronoun is read as genitive if the grammar lists its form as genitive-only *and* at least 90% of that form's case-labelled glosses in the same language's corpora are GEN. The forms this currently applies to are in table b. Paiwan has no case-labelled glosses for these forms, so for Paiwan `tja` and `nia` are read as genitive throughout.
+* **Bunun: every OBL is read as GEN.** In the Bunun corpus the glossers chose GEN or OBL for the same forms (`mas`, `=s`, `=cia`) according to the verb's voice. Reading their GEN label would score the glossers' voice decision against itself, so the two labels are merged; this avoids circularity.
+* **HundredPaiwanStories: `ku` glossed `1SG.GEN` is read as `1SG`.** That corpus labels `ku` 'I' genitive exactly where the next word is a non-AV verb. Left in, "genitive before the verb means non-AV" would be true by construction.
+* **Rule (a), possessors.** In Kavalan, Amis, Sakizaya, Yami, Seediq, Paiwan, Tsou and Kanakanavu (whose grammars put the possessor after the possessed noun), a genitive inside a word that is not a verb, after that word's content morpheme (`laqi=na` 'child 3SG.GEN'), is a possessor and no test reads it.
+* **Rule (b)**, inside test E′ only: a genitive word right after a content word other than the verb is read as a possessor. Words next to the verb, and genitives carried by an auxiliary or negator, are exempt.
+* **Truku filter.** If an oblique pronoun stands within 3 words after the verb (before the next verb), the verb is never flagged: the grammar's oblique pronouns go with AV.
+* **Sakizaya `ma-`.** A verb whose voice morpheme is `ma-` is never flagged: the grammar uses `ma-` for both AV and PV.
+
+### What counts as a verb
+
+Several tests ask whether a *neighbouring* word is a verb (C and D: the next word must not be one; E, E′, PC, F and NB stop at the next or previous verb; rule (a) never masks a verb). When you give the tool a verb list, the answer is always "it is in the list". Without a list (training only), a verb is a word that carries a voice label, with small differences between tests (whether auxiliaries and nominalised words count) that are kept so retraining reproduces the published results.
+
+## b) The training data
+
+The training words are every word in the published corpora whose standard gloss carries a voice label and is either AV only or non-AV only (AV vs PV, LV, OV, UV, NAF, IV, BV). Left out: words glossed both AV and non-AV, auxiliaries, nominalised words (NMLZ), and sentences whose id ends in `-opt`. There is no held-out set: the tests were chosen on all of these words. "Training" here means choosing which tests a language uses, not fitting weights.
+
+Thao has voice labels but is not covered (its genitive is fused with the PV/LV suffix, so the tests add nothing); Rukai's standard glosses have no voice labels.
+
+<!-- nonav:meta:start -->
+Trained on FormosanBank dc1d96fd9 (2026-12-14); verbs: every word with a voice label (default).
+<!-- nonav:meta:end -->
+
+<!-- nonav:training:start -->
+| Language | Corpora (sentences with at least one training word) |
+|---|---|
+| Seediq | NTUFormosanCorpus 1,700, Seediq-Chang-Reference-Grammar 234, Naomi-Tsukida-Correlative-Clauses-Seediq 21 |
+| Truku | Truku-Lowking-Demonstratives 240, Nowbucyang-Truku-Thesis 138 |
+| Amis | NTUFormosanCorpus 595, Amis-Kavalan-Lin-Interrogative-Verbs 28, Amis-Pa-Verbs 27 |
+| Sakizaya | NTUFormosanCorpus 1,098, Sakizaya-Affixes 127 |
+| Kavalan | NTUFormosanCorpus 1,344, Kavalan-Chang-Reference-Grammar 240, Amis-Kavalan-Lin-Interrogative-Verbs 28 |
+| Atayal | NTUFormosanCorpus 396 |
+| Kanakanavu | NTUFormosanCorpus 2,243, ILCAA-Kanakanavu-Texts 1,127, Song-Kanakanavu-Grammar 462, Wild-Lehmann-Kanakanavu 144 |
+| Tsou | NTUFormosanCorpus 854 |
+| Yami | RauDong 711 |
+| Paiwan | HundredPaiwanStories 2,077 |
+| Bunun | NTUFormosanCorpus 1,631 |
+| Saisiyat | NTUFormosanCorpus 959 |
+<!-- nonav:training:end -->
+
+Forms read as genitive by the 90% rule (Paiwan: `tja` and `nia`, as above):
+
+<!-- nonav:forms:start -->
+| Language | Forms read as genitive |
+|---|---|
+| Atayal | mamu, mu |
+| Kanakanavu | kee, maku, mia, mita, mu, musu |
+| Kavalan | ku, na, numi, su, ta |
+| Paiwan | nia, tja |
+| Seediq | daha, mu, na |
+| Truku | mu, na |
+| Tsou | he, si |
+<!-- nonav:forms:end -->
+
+## c) The tests chosen for each language, and how well they do
+
+Voice-marked words = training words (AV + non-AV). Precision = non-AV words flagged ÷ all words flagged. Recall = non-AV words flagged ÷ all non-AV words. Both are measured on the training words themselves.
+
+<!-- nonav:table:start -->
+| Language | Voice-marked words | Hard tests | Hard precision | Hard recall | Soft tests | Soft precision | Soft recall |
+|---|---|---|---|---|---|---|---|
+| Seediq | 4,471 (3,122 AV, 1,349 non-AV) | A + B | 97.5% | 37.9% | A + B + D | 96.7% | 41.0% |
+| Truku | 610 (455 AV, 155 non-AV) | A | 100.0% | 39.4% | A | 100.0% | 39.4% |
+| Amis | 1,116 (809 AV, 307 non-AV) | E + C | 96.9% | 61.2% | E + C | 96.9% | 61.2% |
+| Sakizaya | 1,819 (1,301 AV, 518 non-AV) | none | — | — | E + D + C | 90.5% | 40.3% |
+| Kavalan | 2,108 (1,292 AV, 816 non-AV) | A + D | 99.6% | 83.1% | A + D | 99.6% | 83.1% |
+| Atayal | 965 (535 AV, 430 non-AV) | B + A | 97.5% | 27.0% | B + A + D | 96.0% | 33.5% |
+| Kanakanavu | 6,446 (4,520 AV, 1,926 non-AV) | B | 96.4% | 4.2% | B + A | 95.0% | 30.3% |
+| Tsou | 2,383 (1,443 AV, 940 non-AV) | F + P1 | 96.2% | 40.0% | F + P1 + P2 | 95.8% | 45.7% |
+| Yami | 1,486 (767 AV, 719 non-AV) | B | 100.0% | 16.0% | B + E + C | 95.8% | 48.1% |
+| Paiwan | 3,485 (2,077 AV, 1,408 non-AV) | A + NB + D | 98.4% | 22.4% | A + NB + D | 98.4% | 22.4% |
+| Bunun | 2,861 (1,828 AV, 1,033 non-AV) | none | — | — | E + A | 84.8% | 15.1% |
+| Saisiyat | 1,725 (1,240 AV, 485 non-AV) | none | — | — | none | — | — |
+<!-- nonav:table:end -->
+
+### How the tests are chosen
+
+1. **Pool.** A test is considered for a language if the language's grammar licenses it, or if on its own it correctly flags at least 5% of the language's non-AV words. Licensed: Seediq A, B, D; Truku A, B; Amis A, C; Sakizaya C, D; Kavalan A, C, D; Atayal A, B; Kanakanavu A, B; Tsou B, C, F; Yami B, C; Paiwan A, NB.
+2. **One at a time.** Take the pool test with the highest precision (ties: more non-AV words flagged, then name), provided it flags at least 5 non-AV words. Remove the words it flags, recompute every remaining test's precision on the words left, and repeat.
+3. **Stop.** The **hard** suite is the tests added while each one's precision on the remaining words is above 95%; the **soft** suite continues while it is above 80%.
+
+A verb is flagged by the hard (soft) suite if any test in it fires.
+
+## Running it
+
+```
+python QC/utilities/NonAVDetector.py --verbs verbs.csv --out results.csv --summary-by group
+```
+
+**Input**: a CSV (UTF-8, comma-separated, header row) with the columns `path` (the file, relative to the FormosanBank folder, e.g. `Corpora/NTUFormosanCorpus/XML/Grammar/Seediq/Seediq.xml`) and `w_id` (the W element's `id`). Every other column is copied to the output unchanged. The run stops, listing the rows, if a word is not found or a `(path, w_id)` pair appears twice. One file may mix languages; the language comes from the XML file.
+
+**The list is also the definition of "verb"** (see above), so list *every* verb in the sentences you care about, and mark the groups you want to compare in a column rather than leaving verbs out.
+
+**Output**: the input rows, in order, plus
+
+| Column | Holds |
+|---|---|
+| `language` | from the file's `xml:lang` (and dialect for Seediq/Truku) |
+| `glossed_voice` | the word's own voice label: `AV`, `non-AV`, `both` or `none` |
+| `hard`, `soft` | 1 if the suite flags the verb, 0 if not, `NA` if the language has no such suite |
+| `na_reason` | why a value is `NA` (no hard test, no test, language not covered) |
+| `tests_fired` | the language's chosen tests that fired |
+
+`--summary-by <column>` prints, for each value of that column and each language within it, the number of rows and flagged / tested for hard and for soft (`NA` rows are not counted as tested), with an "all languages" line per value; `--summary-out` also saves it as CSV.
+
+**Retraining**: `--retrain` chooses the tests again on all glossed data in the current checkout (including the 90% survey of pronoun forms) and prints the old and new choices side by side; nothing is saved unless you add `--write`, which updates `QC/utilities/nonav_detector_model.json` and the tables on this page. `--retrain --verbs <csv>` uses a verb list as the definition of "verb" while choosing.

@@ -68,6 +68,8 @@
     * [Single sources of truth](the-bank-architecture/developers/repository-contracts/single-sources-of-truth.md)
     * [Language reference data](the-bank-architecture/developers/repository-contracts/language-reference-data.md)
     * [Generated pages](the-bank-architecture/developers/repository-contracts/generated-pages.md)
+  * [Utilities](the-bank-architecture/developers/utilities/README.md)
+    * [NonAVDetector](the-bank-architecture/developers/utilities/nonavdetector.md)
   * [Utility functions](the-bank-architecture/developers/qc-pipeline/README.md)
     * [The rule catalogue](the-bank-architecture/developers/qc-pipeline/rule-catalogue.md)
     * [validate\_xml.py](the-bank-architecture/developers/qc-pipeline/validate-xml.md)
