@@ -545,12 +545,14 @@ def test_keep_set_comes_from_the_designated_standard_orthography():
     Those inventories list every character observed in sample text — digits and
     punctuation included — so they cannot tell an orthographic letter from a
     prosodic diacritic that merely occurs. Rukai's 'e-acute' is a real letter
-    with a table row and is kept; Puyuma, Yami and Thao carry accents in their
-    reference samples but their standard tables list none, so those fold."""
+    with a table row and is kept, and so is Puyuma's loanword 'e-macron'; Yami
+    and Thao carry accents in their reference samples but their standard
+    tables list none, so those fold."""
     from QC.utilities._accents import standard_orthography_accents
 
     assert standard_orthography_accents("Rukai") == frozenset({"\u00e9"})
-    for language in ("Puyuma", "Yami", "Thao", "Kanakanavu", "Amis"):
+    assert standard_orthography_accents("Puyuma") == frozenset({"\u0113"})
+    for language in ("Yami", "Thao", "Kanakanavu", "Amis"):
         assert standard_orthography_accents(language) == frozenset(), language
     # Blank standards.csv entry -> nothing derivable, so every accent folds.
     # Verified safe: neither corpus runs standardize.py or has any PHON.
@@ -561,10 +563,13 @@ def test_keep_set_comes_from_the_designated_standard_orthography():
 
 def test_unmapped_accents_fold_instead_of_starring():
     """A kept letter is always a mappable one, so folding can never be why a
-    PHON tier shows '*'. Puyuma 'e-macron' and Yami 'a-acute' used to star."""
+    PHON tier shows '*'. Puyuma 'e-macron' and Yami 'a-acute' used to star;
+    Puyuma 'e-macron' now has its own table row (loanword [e], distinct from
+    plain 'e' = [schwa])."""
     from QC.utilities.add_phonology import load_profile, phonologize
 
-    assert phonologize("\u0113", load_profile("Ortho113", "Puyuma", "Nanwang")) == "\u0259"
+    assert phonologize("\u0113", load_profile("Ortho113", "Puyuma", "Nanwang")) == "e"
+    assert phonologize("e", load_profile("Ortho113", "Puyuma", "Nanwang")) == "\u0259"
     assert "*" not in phonologize("m\u00e1duk", load_profile("Ortho113", "Yami", "Yami"))
 
 

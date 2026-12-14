@@ -14,7 +14,7 @@
             <FORM kindOf="standard">ira</FORM>
             <PHON kindOf="standard">ira</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_1_W0M0">
@@ -23,7 +23,7 @@
                 <FORM kindOf="standard">ira</FORM>
                 <PHON kindOf="standard">ira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -383,18 +383,18 @@
             <FORM kindOf="standard">toyanan</FORM>
             <PHON kindOf="standard">t[o|u]janan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_5_W3M0">
                 <FORM kindOf="original">tuyanan</FORM>
                 <PHON kindOf="original">tujanan</PHON>
                 <FORM kindOf="standard">toyanan</FORM>
                 <PHON kindOf="standard">t[o|u]janan</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_5_W4">
@@ -612,7 +612,7 @@
             <FORM kindOf="standard">kora</FORM>
             <PHON kindOf="standard">k[o|u]ra</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.VIS.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.VIS.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">that.VIS.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_9_W2M0">
@@ -621,7 +621,7 @@
                 <FORM kindOf="standard">kora</FORM>
                 <PHON kindOf="standard">k[o|u]ra</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.VIS.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.VIS.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">that.VIS.NOM</TRANSL>
             </M>
@@ -1377,7 +1377,7 @@
             <FORM kindOf="standard">awa-ay=to</FORM>
             <PHON kindOf="standard">awaajt[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">否定.存在-FAC=完成</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">NEG.存在-FAC=PFV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST-FAC=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST-FAC=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST-FAC=PFV</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_18_W8M0">
@@ -1386,7 +1386,7 @@
                 <FORM kindOf="standard">awa</FORM>
                 <PHON kindOf="standard">awa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             </M>
@@ -1417,18 +1417,18 @@
             <FORM kindOf="standard">koya</FORM>
             <PHON kindOf="standard">k[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_18_W9M0">
                 <FORM kindOf="original">kuya</FORM>
                 <PHON kindOf="original">kuja</PHON>
                 <FORM kindOf="standard">koya</FORM>
                 <PHON kindOf="standard">k[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_18_W10">
@@ -1596,18 +1596,18 @@
             <FORM kindOf="standard">kiya</FORM>
             <PHON kindOf="standard">kija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_22_W2M0">
                 <FORM kindOf="original">kiya</FORM>
                 <PHON kindOf="original">kija</PHON>
                 <FORM kindOf="standard">kiya</FORM>
                 <PHON kindOf="standard">kija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_22_W3">
@@ -1696,18 +1696,18 @@
             <FORM kindOf="standard">toya</FORM>
             <PHON kindOf="standard">t[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_22_W6M0">
                 <FORM kindOf="original">tuya</FORM>
                 <PHON kindOf="original">tuja</PHON>
                 <FORM kindOf="standard">toya</FORM>
                 <PHON kindOf="standard">t[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_22_W7">
@@ -2164,7 +2164,7 @@
             <FORM kindOf="standard">awa</FORM>
             <PHON kindOf="standard">awa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_28_W6M0">
@@ -2173,7 +2173,7 @@
                 <FORM kindOf="standard">awa</FORM>
                 <PHON kindOf="standard">awa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             </M>
@@ -2453,7 +2453,7 @@
             <FORM kindOf="standard">cowa-cowa</FORM>
             <PHON kindOf="standard">ʦ[o|u]waʦ[o|u]wa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">重疊-哪裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊-哪裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">RED-哪裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">RED-where</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED-where</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_34_W1M0">
@@ -2462,7 +2462,7 @@
                 <FORM kindOf="standard">cowa</FORM>
                 <PHON kindOf="standard">ʦ[o|u]wa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
@@ -2483,18 +2483,18 @@
             <FORM kindOf="standard">kiya</FORM>
             <PHON kindOf="standard">kija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_34_W2M0">
                 <FORM kindOf="original">kiya</FORM>
                 <PHON kindOf="original">kija</PHON>
                 <FORM kindOf="standard">kiya</FORM>
                 <PHON kindOf="standard">kija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_34_W3">
@@ -2692,18 +2692,18 @@
             <FORM kindOf="standard">toyanan</FORM>
             <PHON kindOf="standard">t[o|u]janan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_36_W7M0">
                 <FORM kindOf="original">tuyanan</FORM>
                 <PHON kindOf="original">tujanan</PHON>
                 <FORM kindOf="standard">toyanan</FORM>
                 <PHON kindOf="standard">t[o|u]janan</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_36_W8">
@@ -3021,7 +3021,7 @@
             <FORM kindOf="standard">loto-lotok-an</FORM>
             <PHON kindOf="standard">ɾ[o|u]t[o|u]ɾ[o|u]t[o|u]kan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">重疊-山-AN</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊-山-AN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">RED-山-AN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">RED-mountain-AN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED-mountain-AN</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_40_W6M0">
@@ -3030,7 +3030,7 @@
                 <FORM kindOf="standard">loto</FORM>
                 <PHON kindOf="standard">ɾ[o|u]t[o|u]</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
@@ -3300,18 +3300,18 @@
             <FORM kindOf="standard">kiya</FORM>
             <PHON kindOf="standard">kija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_42_W11M0">
                 <FORM kindOf="original">kiya</FORM>
                 <PHON kindOf="original">kija</PHON>
                 <FORM kindOf="standard">kiya</FORM>
                 <PHON kindOf="standard">kija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_42_W12">
@@ -3489,18 +3489,18 @@
             <FORM kindOf="standard">koyanan</FORM>
             <PHON kindOf="standard">k[o|u]janan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_47_W3M0">
                 <FORM kindOf="original">kuyanan</FORM>
                 <PHON kindOf="original">kujanan</PHON>
                 <FORM kindOf="standard">koyanan</FORM>
                 <PHON kindOf="standard">k[o|u]janan</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_47_W4">
@@ -3958,18 +3958,18 @@
             <FORM kindOf="standard">toya</FORM>
             <PHON kindOf="standard">t[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_55_W7M0">
                 <FORM kindOf="original">tuya</FORM>
                 <PHON kindOf="original">tuja</PHON>
                 <FORM kindOf="standard">toya</FORM>
                 <PHON kindOf="standard">t[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_55_W8">
@@ -4127,18 +4127,18 @@
             <FORM kindOf="standard">kiya</FORM>
             <PHON kindOf="standard">kija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_57_W4M0">
                 <FORM kindOf="original">kiya</FORM>
                 <PHON kindOf="original">kija</PHON>
                 <FORM kindOf="standard">kiya</FORM>
                 <PHON kindOf="standard">kija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_57_W5">
@@ -4326,18 +4326,18 @@
             <FORM kindOf="standard">toya</FORM>
             <PHON kindOf="standard">t[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_60_W6M0">
                 <FORM kindOf="original">tuya</FORM>
                 <PHON kindOf="original">tuja</PHON>
                 <FORM kindOf="standard">toya</FORM>
                 <PHON kindOf="standard">t[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_60_W7">
@@ -4375,18 +4375,18 @@
             <FORM kindOf="standard">itira</FORM>
             <PHON kindOf="standard">itira</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_63_W0M0">
                 <FORM kindOf="original">itira</FORM>
                 <PHON kindOf="original">itira</PHON>
                 <FORM kindOf="standard">itira</FORM>
                 <PHON kindOf="standard">itira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_63_W1">
@@ -4395,18 +4395,18 @@
             <FORM kindOf="standard">tiya</FORM>
             <PHON kindOf="standard">tija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_63_W1M0">
                 <FORM kindOf="original">tiya</FORM>
                 <PHON kindOf="original">tija</PHON>
                 <FORM kindOf="standard">tiya</FORM>
                 <PHON kindOf="standard">tija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_63_W2">
@@ -4475,7 +4475,7 @@
             <FORM kindOf="standard">ira</FORM>
             <PHON kindOf="standard">ira</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_63_W5M0">
@@ -4484,7 +4484,7 @@
                 <FORM kindOf="standard">ira</FORM>
                 <PHON kindOf="standard">ira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -4535,18 +4535,18 @@
             <FORM kindOf="standard">noya</FORM>
             <PHON kindOf="standard">n[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.GEN</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_63_W8M0">
                 <FORM kindOf="original">nuya</FORM>
                 <PHON kindOf="original">nuja</PHON>
                 <FORM kindOf="standard">noya</FORM>
                 <PHON kindOf="standard">n[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.GEN</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.GEN</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_63_W9">
@@ -4824,18 +4824,18 @@
             <FORM kindOf="standard">koya</FORM>
             <PHON kindOf="standard">k[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_68_W4M0">
                 <FORM kindOf="original">kuya</FORM>
                 <PHON kindOf="original">kuja</PHON>
                 <FORM kindOf="standard">koya</FORM>
                 <PHON kindOf="standard">k[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_68_W5">
@@ -4884,18 +4884,18 @@
             <FORM kindOf="standard">tiya</FORM>
             <PHON kindOf="standard">tija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_68_W7M0">
                 <FORM kindOf="original">tiya</FORM>
                 <PHON kindOf="original">tija</PHON>
                 <FORM kindOf="standard">tiya</FORM>
                 <PHON kindOf="standard">tija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_68_W8">
@@ -4924,18 +4924,18 @@
             <FORM kindOf="standard">niya</FORM>
             <PHON kindOf="standard">nija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.GEN</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_68_W9M0">
                 <FORM kindOf="original">niya</FORM>
                 <PHON kindOf="original">nija</PHON>
                 <FORM kindOf="standard">niya</FORM>
                 <PHON kindOf="standard">nija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.GEN</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.GEN</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_68_W10">
@@ -5013,18 +5013,18 @@
             <FORM kindOf="standard">tiya</FORM>
             <PHON kindOf="standard">tija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_71_W2M0">
                 <FORM kindOf="original">tiya</FORM>
                 <PHON kindOf="original">tija</PHON>
                 <FORM kindOf="standard">tiya</FORM>
                 <PHON kindOf="standard">tija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_71_W3">
@@ -5103,18 +5103,18 @@
             <FORM kindOf="standard">tiya</FORM>
             <PHON kindOf="standard">tija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_71_W6M0">
                 <FORM kindOf="original">tiya</FORM>
                 <PHON kindOf="original">tija</PHON>
                 <FORM kindOf="standard">tiya</FORM>
                 <PHON kindOf="standard">tija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_71_W7">
@@ -5143,18 +5143,18 @@
             <FORM kindOf="standard">noya</FORM>
             <PHON kindOf="standard">n[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.GEN</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_71_W8M0">
                 <FORM kindOf="original">nuya</FORM>
                 <PHON kindOf="original">nuja</PHON>
                 <FORM kindOf="standard">noya</FORM>
                 <PHON kindOf="standard">n[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.GEN</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.GEN</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_71_W9">
@@ -5422,18 +5422,18 @@
             <FORM kindOf="standard">itira</FORM>
             <PHON kindOf="standard">itira</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_77_W6M0">
                 <FORM kindOf="original">itira</FORM>
                 <PHON kindOf="original">itira</PHON>
                 <FORM kindOf="standard">itira</FORM>
                 <PHON kindOf="standard">itira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_77_W7">
@@ -5760,18 +5760,18 @@
             <FORM kindOf="standard">tiya</FORM>
             <PHON kindOf="standard">tija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_82_W4M0">
                 <FORM kindOf="original">tiya</FORM>
                 <PHON kindOf="original">tija</PHON>
                 <FORM kindOf="standard">tiya</FORM>
                 <PHON kindOf="standard">tija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_82_W5">
@@ -6088,18 +6088,18 @@
             <FORM kindOf="standard">itira</FORM>
             <PHON kindOf="standard">itira</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_89_W0M0">
                 <FORM kindOf="original">itira</FORM>
                 <PHON kindOf="original">itira</PHON>
                 <FORM kindOf="standard">itira</FORM>
                 <PHON kindOf="standard">itira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_89_W1">
@@ -6247,18 +6247,18 @@
             <FORM kindOf="standard">toya</FORM>
             <PHON kindOf="standard">t[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_91_W1M0">
                 <FORM kindOf="original">tuya</FORM>
                 <PHON kindOf="original">tuja</PHON>
                 <FORM kindOf="standard">toya</FORM>
                 <PHON kindOf="standard">t[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_91_W2">
@@ -6327,18 +6327,18 @@
             <FORM kindOf="standard">toya</FORM>
             <PHON kindOf="standard">t[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_91_W5M0">
                 <FORM kindOf="original">tuya</FORM>
                 <PHON kindOf="original">tuja</PHON>
                 <FORM kindOf="standard">toya</FORM>
                 <PHON kindOf="standard">t[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_91_W6">
@@ -6615,18 +6615,18 @@
             <FORM kindOf="standard">itira=ho</FORM>
             <PHON kindOf="standard">itiraħ[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那裡.不可見=還</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見=還</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那裡.INV=還</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">there.INVIS=still</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS=still</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV=still</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_98_W0M0">
                 <FORM kindOf="original">itira</FORM>
                 <PHON kindOf="original">itira</PHON>
                 <FORM kindOf="standard">itira</FORM>
                 <PHON kindOf="standard">itira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             </M>
             <M id="Amis_Nr-frog_zuomei_S_98_W0M1">
                 <FORM kindOf="original">=hu</FORM>
@@ -6824,7 +6824,7 @@
             <FORM kindOf="standard">cowa-cowa=to</FORM>
             <PHON kindOf="standard">ʦ[o|u]waʦ[o|u]wat[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">重疊-哪裡=完成</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">重疊-哪裡=PFV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">RED-哪裡=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">RED-where=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED-where=PFV</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_100_W2M0">
@@ -6833,7 +6833,7 @@
                 <FORM kindOf="standard">cowa</FORM>
                 <PHON kindOf="standard">ʦ[o|u]wa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
@@ -7083,18 +7083,18 @@
             <FORM kindOf="standard">itira=to</FORM>
             <PHON kindOf="standard">itirat[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那邊.不可見=完成</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那邊.不可見=PFV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那邊.INV=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">there.INVIS=PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS=PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV=PFV</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_102_W7M0">
                 <FORM kindOf="original">itira</FORM>
                 <PHON kindOf="original">itira</PHON>
                 <FORM kindOf="standard">itira</FORM>
                 <PHON kindOf="standard">itira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那邊.不可見</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那邊.不可見</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那邊.INV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             </M>
             <M id="Amis_Nr-frog_zuomei_S_102_W7M1">
                 <FORM kindOf="original">=tu</FORM>
@@ -7283,18 +7283,18 @@
             <FORM kindOf="standard">toyanan</FORM>
             <PHON kindOf="standard">t[o|u]janan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_102_W15M0">
                 <FORM kindOf="original">tuyanan</FORM>
                 <PHON kindOf="original">tujanan</PHON>
                 <FORM kindOf="standard">toyanan</FORM>
                 <PHON kindOf="standard">t[o|u]janan</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_102_W16">
@@ -7881,18 +7881,18 @@
             <FORM kindOf="standard">koya</FORM>
             <PHON kindOf="standard">k[o|u]ja</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_112_W16M0">
                 <FORM kindOf="original">kuya</FORM>
                 <PHON kindOf="original">kuja</PHON>
                 <FORM kindOf="standard">koya</FORM>
                 <PHON kindOf="standard">k[o|u]ja</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_112_W17">
@@ -8209,7 +8209,7 @@
             <FORM kindOf="standard">ira</FORM>
             <PHON kindOf="standard">ira</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_122_W2M0">
@@ -8218,7 +8218,7 @@
                 <FORM kindOf="standard">ira</FORM>
                 <PHON kindOf="standard">ira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -8597,18 +8597,18 @@
             <FORM kindOf="standard">kiya</FORM>
             <PHON kindOf="standard">kija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_127_W4M0">
                 <FORM kindOf="original">kiya</FORM>
                 <PHON kindOf="original">kija</PHON>
                 <FORM kindOf="standard">kiya</FORM>
                 <PHON kindOf="standard">kija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_127_W5">
@@ -8836,18 +8836,18 @@
             <FORM kindOf="standard">niya</FORM>
             <PHON kindOf="standard">nija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.GEN</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_130_W5M0">
                 <FORM kindOf="original">niya</FORM>
                 <PHON kindOf="original">nija</PHON>
                 <FORM kindOf="standard">niya</FORM>
                 <PHON kindOf="standard">nija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.GEN</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.GEN</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_130_W6">
@@ -9353,18 +9353,18 @@
             <FORM kindOf="standard">itira=to</FORM>
             <PHON kindOf="standard">itirat[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那裡.不可見=完成</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見=PFV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那裡.INV=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">there.INVIS=PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS=PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV=PFV</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_140_W0M0">
                 <FORM kindOf="original">itira</FORM>
                 <PHON kindOf="original">itira</PHON>
                 <FORM kindOf="standard">itira</FORM>
                 <PHON kindOf="standard">itira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             </M>
             <M id="Amis_Nr-frog_zuomei_S_140_W0M1">
                 <FORM kindOf="original">=tu</FORM>
@@ -9403,18 +9403,18 @@
             <FORM kindOf="standard">tiya</FORM>
             <PHON kindOf="standard">tija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_140_W2M0">
                 <FORM kindOf="original">tiya</FORM>
                 <PHON kindOf="original">tija</PHON>
                 <FORM kindOf="standard">tiya</FORM>
                 <PHON kindOf="standard">tija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_140_W3">
@@ -9503,18 +9503,18 @@
             <FORM kindOf="standard">tiya</FORM>
             <PHON kindOf="standard">tija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_140_W6M0">
                 <FORM kindOf="original">tiya</FORM>
                 <PHON kindOf="original">tija</PHON>
                 <FORM kindOf="standard">tiya</FORM>
                 <PHON kindOf="standard">tija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.斜格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.OBL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.OBL</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_140_W7">
@@ -9543,18 +9543,18 @@
             <FORM kindOf="standard">itira-en=to</FORM>
             <PHON kindOf="standard">itiraənt[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那裡.不可見-受焦=完成</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見-PV=PFV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那裡.INV-PV=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">there.INVIS-PF=PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS-PV=PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV-PV=PFV</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_140_W8M0">
                 <FORM kindOf="original">itira</FORM>
                 <PHON kindOf="original">itira</PHON>
                 <FORM kindOf="standard">itira</FORM>
                 <PHON kindOf="standard">itira</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那裡.不可見</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那裡.不可見</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那裡.INV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">there.INVIS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">there.INVIS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">there.INV</TRANSL>
             </M>
             <M id="Amis_Nr-frog_zuomei_S_140_W8M1">
                 <FORM kindOf="original">en</FORM>
@@ -9653,18 +9653,18 @@
             <FORM kindOf="standard">koyanan</FORM>
             <PHON kindOf="standard">k[o|u]janan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             <M id="Amis_Nr-frog_zuomei_S_140_W12M0">
                 <FORM kindOf="original">kuyanan</FORM>
                 <PHON kindOf="original">kujanan</PHON>
                 <FORM kindOf="standard">koyanan</FORM>
                 <PHON kindOf="standard">k[o|u]janan</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">那個.不可見.主格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">那個.不可見.NOM</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">那個.INV.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">that.INVIS.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.INVIS.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.INV.NOM</TRANSL>
             </M>
         </W>
         <W id="Amis_Nr-frog_zuomei_S_140_W13">
