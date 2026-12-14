@@ -38,6 +38,10 @@ cd "$CODEDOCS"
 
 step() { printf '\n== %s ==\n' "$*"; }
 
+# The <Language>_untranscribed.xml files are this build's own output (step 13), which
+# refuses to overwrite one; remove the previous build's before starting.
+find "$XML_PATH" -name '*_untranscribed.xml' -delete
+
 step "1/13  source tiers: sentences (2026 snapshots + main's ids, 2024 withdrawn sentences, audio)"
 "$PYTHON" "$CODEDOCS/generate_xml.py" generate
 
