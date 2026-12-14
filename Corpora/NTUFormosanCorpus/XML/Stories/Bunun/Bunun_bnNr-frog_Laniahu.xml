@@ -14,9 +14,9 @@
             <FORM kindOf="standard">laupaka=dau</FORM>
             <PHON kindOf="standard">[l|ɬ]aupakadau</PHON>
             <TRANSL xml:lang="zho" kindOf="original">現金=知識詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">現金=知識詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">現金=EVID</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">now=EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">now=EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">now=EVID</TRANSL>
             <M id="bnNr-frog_Laniahu_S_1_W0M0">
                 <FORM kindOf="original">laupaka</FORM>
                 <PHON kindOf="original">[l|ɬ]aupaka</PHON>
@@ -33,9 +33,9 @@
                 <FORM kindOf="standard">=dau</FORM>
                 <PHON kindOf="standard">dau</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">知識詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">知識詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EVID</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">EVID</TRANSL>
             </M>
         </W>
         <W id="bnNr-frog_Laniahu_S_1_W1">
@@ -123,7 +123,7 @@
             <FORM kindOf="standard">av=an-dii</FORM>
             <PHON kindOf="standard">avandii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">在=中距.可見-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">在=中距.可見-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">在=中距.VIS-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">be.at=VIS.MED-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">be.at=VIS.MED-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_2_W0M0">
@@ -142,7 +142,7 @@
                 <FORM kindOf="standard">=an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">中距.可見</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">中距.可見</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">中距.VIS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.MED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.MED</TRANSL>
             </M>
@@ -212,7 +212,7 @@
             <FORM kindOf="standard">an-dii</FORM>
             <PHON kindOf="standard">andii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.中距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.中距-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.中距-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.MED-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.MED-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_3_W0M0">
@@ -221,7 +221,7 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.中距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.中距</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.中距</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.MED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.MED</TRANSL>
             </M>
@@ -411,7 +411,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_4_W5M0">
@@ -420,7 +420,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -530,7 +530,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_6_W2M0">
@@ -539,7 +539,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -859,7 +859,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_9_W5M0">
@@ -868,7 +868,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -1088,7 +1088,7 @@
             <FORM kindOf="standard">nai-an</FORM>
             <PHON kindOf="standard">naian</PHON>
             <TRANSL xml:lang="zho" kindOf="original">3PL-可見.中距</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">3PL-可見.中距</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">3PL-VIS.中距</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">3PL-VIS.MED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">3PL-VIS.MED</TRANSL>
             <M id="bnNr-frog_Laniahu_S_11_W6M0">
@@ -1107,7 +1107,7 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.中距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.中距</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.中距</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.MED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.MED</TRANSL>
             </M>
@@ -2337,7 +2337,7 @@
             <FORM kindOf="standard">nai-a</FORM>
             <PHON kindOf="standard">naia</PHON>
             <TRANSL xml:lang="zho" kindOf="original">3PL-可見.遠距</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">3PL-可見.DIST</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">3PL-VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">3PL-DIST.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">3PL-DIST.NOM</TRANSL>
             <M id="bnNr-frog_Laniahu_S_28_W0M0">
@@ -2356,7 +2356,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">DIST.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">DIST.NOM</TRANSL>
             </M>
@@ -2566,7 +2566,7 @@
             <FORM kindOf="standard">uk=in</FORM>
             <PHON kindOf="standard">ukin</PHON>
             <TRANSL xml:lang="zho" kindOf="original">否定.存在=改變狀態</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">NEG.存在=COS</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST=COS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST=COS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST=COS</TRANSL>
             <M id="bnNr-frog_Laniahu_S_29_W3M0">
@@ -2575,7 +2575,7 @@
                 <FORM kindOf="standard">uk</FORM>
                 <PHON kindOf="standard">uk</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             </M>
@@ -2596,7 +2596,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_29_W4M0">
@@ -2605,7 +2605,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -3158,7 +3158,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_38_W1M0">
@@ -3167,7 +3167,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -3228,7 +3228,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_38_W4M0">
@@ -3237,7 +3237,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -3297,7 +3297,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_39_W1M0">
@@ -3306,7 +3306,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -3890,7 +3890,7 @@
             <FORM kindOf="standard">uka</FORM>
             <PHON kindOf="standard">uka</PHON>
             <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_44_W7M0">
@@ -3899,7 +3899,7 @@
                 <FORM kindOf="standard">uka</FORM>
                 <PHON kindOf="standard">uka</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             </M>
@@ -4803,7 +4803,7 @@
             <FORM kindOf="standard">uka</FORM>
             <PHON kindOf="standard">uka</PHON>
             <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_52_W1M0">
@@ -4812,7 +4812,7 @@
                 <FORM kindOf="standard">uka</FORM>
                 <PHON kindOf="standard">uka</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             </M>
@@ -4972,7 +4972,7 @@
             <FORM kindOf="standard">uka</FORM>
             <PHON kindOf="standard">uka</PHON>
             <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_53_W5M0">
@@ -4981,7 +4981,7 @@
                 <FORM kindOf="standard">uka</FORM>
                 <PHON kindOf="standard">uka</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">否定.存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">NEG.存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">NEG.EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">NEG.EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NEG.EXIST</TRANSL>
             </M>
@@ -9652,7 +9652,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_103_W16M0">
@@ -9661,7 +9661,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -9702,7 +9702,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_103_W18M0">
@@ -9711,7 +9711,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -10916,9 +10916,9 @@
             <FORM kindOf="standard">in-i-sian=dau</FORM>
             <PHON kindOf="standard">iniɕiandau</PHON>
             <TRANSL xml:lang="zho" kindOf="original">完成貌-在-處格.中距=知識詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">PFV-在-LOC.中距=知識詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV-在-LOC.中距=EVID</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">PFV-be.at-LOC.MED=EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV-be.at-LOC.MED=EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-be.at-LOC.MED=EVID</TRANSL>
             <M id="bnNr-frog_Laniahu_S_121_W4M0">
                 <FORM kindOf="original">in</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -10955,9 +10955,9 @@
                 <FORM kindOf="standard">=dau</FORM>
                 <PHON kindOf="standard">dau</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">知識詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">知識詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EVID</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">EVID</TRANSL>
             </M>
         </W>
         <W id="bnNr-frog_Laniahu_S_121_W5">
@@ -11364,9 +11364,9 @@
             <FORM kindOf="standard">sing'av-a=dau</FORM>
             <PHON kindOf="standard">ɕiŋʔavadau</PHON>
             <TRANSL xml:lang="zho" kindOf="original">聲音-遠距.主格=知識詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">聲音-DIST.NOM=知識詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">聲音-DIST.NOM=EVID</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">sound-DIST.NOM=EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">sound-DIST.NOM=EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">sound-DIST.NOM=EVID</TRANSL>
             <M id="bnNr-frog_Laniahu_S_129_W2M0">
                 <FORM kindOf="original">sing'av</FORM>
                 <PHON kindOf="original">siŋav</PHON>
@@ -11393,9 +11393,9 @@
                 <FORM kindOf="standard">=dau</FORM>
                 <PHON kindOf="standard">dau</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">知識詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">知識詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EVID</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">EVID</TRANSL>
             </M>
         </W>
         <W id="bnNr-frog_Laniahu_S_129_W3">
@@ -11404,9 +11404,9 @@
             <FORM kindOf="standard">i-ma-&lt;la&gt;la'la=dau</FORM>
             <PHON kindOf="standard">ima[l|ɬ]a[l|ɬ]aʔ[l|ɬ]adau</PHON>
             <TRANSL xml:lang="zho" kindOf="original">在-主焦-&lt;重疊&gt;叫喊=知識詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">在-AV-&lt;RED&gt;叫喊=知識詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">在-AV-&lt;RED&gt;叫喊=EVID</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">be.at-AF-&lt;RED&gt;call=EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">be.at-AV-&lt;RED&gt;call=EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">be.at-AV-&lt;RED&gt;call=EVID</TRANSL>
             <M id="bnNr-frog_Laniahu_S_129_W3M0">
                 <FORM kindOf="original">i</FORM>
                 <PHON kindOf="original">i</PHON>
@@ -11453,9 +11453,9 @@
                 <FORM kindOf="standard">=dau</FORM>
                 <PHON kindOf="standard">dau</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">知識詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">知識詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EVID</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">EVID</TRANSL>
             </M>
         </W>
     </S>
@@ -13945,7 +13945,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_163_W0M0">
@@ -13954,7 +13954,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -15337,7 +15337,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_178_W1M0">
@@ -15346,7 +15346,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -15763,9 +15763,9 @@
             <FORM kindOf="standard">maupa=cia=dau</FORM>
             <PHON kindOf="standard">maupaʨiadau</PHON>
             <TRANSL xml:lang="zho" kindOf="original">如此=遠距.斜格=知識詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">如此=DIST.OBL=知識詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">如此=DIST.OBL=EVID</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">look.like=DIST.OBL=EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">look.like=DIST.OBL=EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">look.like=DIST.OBL=EVID</TRANSL>
             <M id="bnNr-frog_Laniahu_S_185_W0M0">
                 <FORM kindOf="original">maupa</FORM>
                 <PHON kindOf="original">maupa</PHON>
@@ -15792,9 +15792,9 @@
                 <FORM kindOf="standard">=dau</FORM>
                 <PHON kindOf="standard">dau</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">知識詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">知識詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EVID</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">EVID</TRANSL>
             </M>
         </W>
     </S>
@@ -16447,7 +16447,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_193_W4M0">
@@ -16456,7 +16456,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -16735,7 +16735,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_196_W8M0">
@@ -16744,7 +16744,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -17213,7 +17213,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_206_W0M0">
@@ -17222,7 +17222,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -17970,7 +17970,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_211_W9M0">
@@ -17979,7 +17979,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -19682,7 +19682,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_230_W2M0">
@@ -19691,7 +19691,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -20132,9 +20132,9 @@
             <FORM kindOf="standard">pastak=dau</FORM>
             <PHON kindOf="standard">pastakdau</PHON>
             <TRANSL xml:lang="zho" kindOf="original">砰=知識詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">砰=知識詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">砰=EVID</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">thud=EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">thud=EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">thud=EVID</TRANSL>
             <M id="bnNr-frog_Laniahu_S_230_W21M0">
                 <FORM kindOf="original">pastak</FORM>
                 <PHON kindOf="original">pastak</PHON>
@@ -20151,9 +20151,9 @@
                 <FORM kindOf="standard">=dau</FORM>
                 <PHON kindOf="standard">dau</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">知識詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">知識詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EVID</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">EVID</TRANSL>
             </M>
         </W>
         <W id="bnNr-frog_Laniahu_S_230_W22">
@@ -22390,7 +22390,7 @@
             <FORM kindOf="standard">av-an-dii</FORM>
             <PHON kindOf="standard">avandii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">AV-可見.中距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">#AV-可見.中距-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">#AV-VIS.中距-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">AV-VIS.MED-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">#AV-VIS.MED-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_258_W9M0">
@@ -22409,7 +22409,7 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.中距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.中距</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.中距</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.MED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.MED</TRANSL>
             </M>
@@ -22450,7 +22450,7 @@
             <FORM kindOf="standard">av-an-dii</FORM>
             <PHON kindOf="standard">avandii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">AV-可見.中距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">#AV-可見.中距-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">#AV-VIS.中距-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">AV-VIS.MED-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">#AV-VIS.MED-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_258_W11M0">
@@ -22469,7 +22469,7 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.中距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.中距</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.中距</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.MED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.MED</TRANSL>
             </M>
@@ -22630,7 +22630,7 @@
             <FORM kindOf="standard">aiza=dii</FORM>
             <PHON kindOf="standard">aiðadii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在=那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在=那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST=那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST=there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST=there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_258_W18M0">
@@ -22639,7 +22639,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -23449,7 +23449,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_270_W13M0">
@@ -23458,7 +23458,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -23869,9 +23869,9 @@
             <FORM kindOf="standard">maz=dau</FORM>
             <PHON kindOf="standard">maðdau</PHON>
             <TRANSL xml:lang="zho" kindOf="original">什麼=知識詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">什麼=知識詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">什麼=EVID</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">what=EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">what=EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">what=EVID</TRANSL>
             <M id="bnNr-frog_Laniahu_S_270_W32M0">
                 <FORM kindOf="original">maz</FORM>
                 <PHON kindOf="original">mað</PHON>
@@ -23888,9 +23888,9 @@
                 <FORM kindOf="standard">=dau</FORM>
                 <PHON kindOf="standard">dau</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">知識詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">知識詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EVID</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">EVID</TRANSL>
             </M>
         </W>
         <W id="bnNr-frog_Laniahu_S_270_W33">
@@ -24434,9 +24434,9 @@
             <FORM kindOf="standard">maz=dau</FORM>
             <PHON kindOf="standard">maðdau</PHON>
             <TRANSL xml:lang="zho" kindOf="original">什麼=知識詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">什麼=知識詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">什麼=EVID</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">what=EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">what=EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">what=EVID</TRANSL>
             <M id="bnNr-frog_Laniahu_S_278_W19M0">
                 <FORM kindOf="original">maz</FORM>
                 <PHON kindOf="original">mað</PHON>
@@ -24453,9 +24453,9 @@
                 <FORM kindOf="standard">=dau</FORM>
                 <PHON kindOf="standard">dau</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">知識詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">知識詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EVID</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EVI</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">EVI</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">EVID</TRANSL>
             </M>
         </W>
         <W id="bnNr-frog_Laniahu_S_278_W20">
@@ -31434,7 +31434,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_359_W5M0">
@@ -31443,7 +31443,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -32610,7 +32610,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_377_W3M0">
@@ -32619,7 +32619,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -33030,7 +33030,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_377_W19M0">
@@ -33039,7 +33039,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>
@@ -33867,7 +33867,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_391_W19M0">
@@ -33876,7 +33876,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -33976,7 +33976,7 @@
             <FORM kindOf="standard">aiza=dii</FORM>
             <PHON kindOf="standard">aiðadii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在=那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在=那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST=那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST=there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST=there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_399_W4M0">
@@ -33985,7 +33985,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -38742,7 +38742,7 @@
             <FORM kindOf="standard">aiza</FORM>
             <PHON kindOf="standard">aiða</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             <M id="bnNr-frog_Laniahu_S_453_W13M0">
@@ -38751,7 +38751,7 @@
                 <FORM kindOf="standard">aiza</FORM>
                 <PHON kindOf="standard">aiða</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">EXIST</TRANSL>
             </M>
@@ -39681,7 +39681,7 @@
             <FORM kindOf="standard">a-dii</FORM>
             <PHON kindOf="standard">adii</PHON>
             <TRANSL xml:lang="zho" kindOf="original">可見.遠距-那裡</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">可見.DIST-那裡</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST-那裡</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">VIS.DIST-there</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST-there</TRANSL>
             <M id="bnNr-frog_Laniahu_S_461_W19M0">
@@ -39690,7 +39690,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">可見.遠距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">可見.DIST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">VIS.DIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">VIS.DIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">VIS.DIST</TRANSL>
             </M>

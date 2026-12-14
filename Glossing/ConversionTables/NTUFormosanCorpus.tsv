@@ -4,7 +4,7 @@ NOM	20932	KEEP	NOM	Leipzig: listed; standard tier keeps it	zho twin: 主格×202
 GEN	14056	KEEP	GEN	Leipzig: listed; standard tier keeps it	zho twin: 屬格×13603; 主格×18 | row-approved 2026-11-11	
 OBL	9688	KEEP	OBL	Leipzig: listed; standard tier keeps it	zho twin: 斜格×9369; 受格×26 | row-approved 2026-11-11	
 PFV	8995	KEEP	PFV	Leipzig: listed; standard tier keeps it	zho twin: 完成×6991; 完成貌×1511 | row-approved 2026-11-11	
-FIL	8135	UNDECIDED	FIL	maintainer 2026-11-11: 'FIL is filler word… specific to the spoken corpora' (confirmed: Stories 15,765/Sentences 4/Grammar 0); not in Leipzig — supplementary-standard entry pending	zho twin: 填補詞×478; 啊×8 | row-approved 2026-11-11	
+FIL	8135	KEEP	FIL	"maintainer 2026-11-11: 'FIL is filler word… specific to the spoken corpora' (confirmed: Stories 15,765/Sentences 4/Grammar 0); not in Leipzig — supplementary-standard entry pending | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_fil: chose ""Convert 填補詞 → FIL; English row KEEP FIL"""	zho twin: 填補詞×478; 啊×8 | row-approved 2026-11-11	
 3SG	7222	KEEP	3SG	Leipzig: legal composition; kept	zho twin: 3S×6; 3PL×5 | row-approved 2026-11-11	
 LOC	6059	KEEP	LOC	Leipzig: listed; standard tier keeps it	zho twin: 處格×4438; 處所×1169 | row-approved 2026-11-11	
 PF	5960	CONVERT	PV	voice: NTU point D patient focus; standard PV	zho twin: 受焦×5405; 受格×28 | approved; his note: investigate the 28 受格 pairings — done: zho-tier slips writing 受格 for 受焦 (e.g. Tsou say.PF/說.受格); eng tier correct	
@@ -19,13 +19,13 @@ PN	3980	KEEP	PN	maintainer vocabulary ruling v6 2026-11-11 (supplementary_codes.
 LF	3880	CONVERT	LV	voice: NTU point D locative focus; standard LV	zho twin: 處焦×3353; 處格×41 | row-approved 2026-11-11	"Kavalan→PV (maintainer 2026-11-11: ""Kavalan UV -> PV is approved"" — Kavalan has 2 voices; its -an voice converts by function; NTU Kavalan eng tier writes it LF ×1,223)"
 DIST	3449	KEEP	DIST	Leipzig: listed; standard tier keeps it	zho twin: 遠距×3130; 遠指×122 | row-approved 2026-11-11	
 FS	3295	UNDECIDED		undocumented; definition needed	investigated per his note: forms are word-initial fragments (m ×202, s ×127, dehe…) in both tiers — false start (DuBois); spoken-corpus discourse code	
-EXIST	3181	UNDECIDED		undocumented; definition needed	zho twin: 存在×2985; 存在詞×144 | investigated per his note: zho twin 存在 ×2,985 / 存在詞 ×144 — existential	
+EXIST	3181	KEEP	EXIST	"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_exist: chose ""Register it, convert both languages"""	zho twin: 存在×2985; 存在詞×144 | investigated per his note: zho twin 存在 ×2,985 / 存在詞 ×144 — existential	
 AUX	2998	KEEP	AUX	Leipzig: listed; standard tier keeps it	zho twin: 助動詞×2982; 語助詞×6 | row-approved 2026-11-11	
 IRR	2984	KEEP	IRR	Leipzig: listed; standard tier keeps it	zho twin: 非實現×2599; 未實現×93 | row-approved 2026-11-11	
 主事焦點	2371	CONVERT	AV	full form of 主焦 (same code); voice standard AV	"maintainer 2026-11-15 (unvoiced-verbs audit, card unv_conversion_r2): ""go ahead and update and make a PR""; full form missed by the 2026-11-11 inventory; NTU Grammar section (+ Stories, Sentences)"	
 3PL	2354	KEEP	3PL	Leipzig: legal composition; kept	zho twin: 3SG×5; PL×2 | row-approved 2026-11-11	
 RLS	2344	KEEP	RLS	"maintainer row-review 2026-11-11: ""approved as a marker for realis"""	zho twin: 實現×2113; 完成×12 | the 12 完成-paired cases = Rukai realis -a- where the zho tier wrote 完成 for 實現 (tier inconsistency, eng correct)	
-VIS	2045	UNDECIDED		undocumented; definition needed	zho twin: 可見×2011; 不可見×2	
+VIS	2045	KEEP	VIS	"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_vis: chose ""Register it, convert both languages"" (note: ""Please confirm that the grammars (any dialect for the appropriate language) mention this issue""); confirmed: Rukai (Zeitoun 2024 ch.53 p.27, Budai), Bunun (Junqun 語法概論 p.120), Amis (Xiuguluan 語法概論 表5.3)"	zho twin: 可見×2011; 不可見×2	
 PROX	1858	KEEP	PROX	Leipzig: listed; standard tier keeps it	zho twin: 近指×1542; 近距×230	
 COMP	1848	KEEP	COMP	Leipzig: listed; standard tier keeps it	zho twin: 補語詞×1787; 補語×14 | row-approved 2026-11-11	
 CONJ	1828	KEEP	CONJ	maintainer vocabulary ruling v9 2026-11-11 (supplementary_codes.tsv)	zho twin: 連接詞×1724; 且×38 | row-approved 2026-11-11	
@@ -47,7 +47,7 @@ NMZ	1080	CONVERT	NMLZ	NTU point F.iii departure; back to Leipzig NMLZ per mainta
 1PL	1052	KEEP	1PL	Leipzig: legal composition; kept	zho twin: 1SG×4; 1Pl×2 | row-approved 2026-11-11	
 PREP	987	KEEP	PREP	"maintainer row-review 2026-11-11: ""approved for preposition"" (not in Leipzig; registered)"	zho twin: 介系詞×963; 介詞×18	
 BN	980	CONVERT	NOM	"maintainer 2026-11-17 (case page Rukai note #3/#4): ""BN->NOM"" / ""BG, 附著屬格 -> GEN; FO, 自由斜格 -> OBL. Please point this out in notes and caveats for this corpus."" All tokens are Rukai (dru)"	zho twin: 附著主格×867; 附著屬格×10 — bound nominative	
-NAF	944	UNDECIDED		maintainer 2026-11-11 (affix page c5): adopt case-by-case handling; 4 Atayal tokens, each needs its own call	"zho twin: 非主焦×911; 主焦×20 | row-approved 2026-11-11 | per-token outcomes confirmed 2026-11-12 (""OK""): pa-spung-i→OV (context rule; paper checked-cluster IF), san/kasau/agan unmapped (undefined/absent in the checked clusters); Notes & Caveats line due at publication per c5"	"Tsou→NAF (maintainer 2026-11-12: ""Sounds like NAF->NAF…""; NAV folds to NAF as the same auxiliary class — flag if unwanted)"
+NAF	944	UNDECIDED		"maintainer 2026-11-11 (affix page c5): adopt case-by-case handling; 4 Atayal tokens, each needs its own call | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_naf: chose ""Convert Kavalan and Atayal to NAF"" (note: ""But is ""non-actor focus"" legit for Kavalan and Atayal? Is this a special mood or something where the normal non-AV voices aren't clear? If we keep this conversion, add to the todos to return to it."")"	"zho twin: 非主焦×911; 主焦×20 | row-approved 2026-11-11 | per-token outcomes confirmed 2026-11-12 (""OK""): pa-spung-i→OV (context rule; paper checked-cluster IF), san/kasau/agan unmapped (undefined/absent in the checked clusters); Notes & Caveats line due at publication per c5 | Kavalan -a ×32 and Atayal kasau/agan/san: NAF per round 2 k_naf (to be revisited: Glossing/OutstandingIssues.md)"	"Tsou→NAF (maintainer 2026-11-12: ""Sounds like NAF->NAF…""; NAV folds to NAF as the same auxiliary class — flag if unwanted) Kavalan→NAF Atayal→NAF"
 INV	928	KEEP	INV	"maintainer row-review 2026-11-11: ""approved for invisible""; zho twin 不可見 ×916"	zho twin: 不可見×916	
 BG	852	CONVERT	GEN	"maintainer 2026-11-17 (case page Rukai note #3/#4): ""BN->NOM"" / ""BG, 附著屬格 -> GEN; FO, 自由斜格 -> OBL. Please point this out in notes and caveats for this corpus."" All tokens are Rukai (dru)"	zho twin: 附著屬格×779; 附著主格×9 — bound genitive	
 COND	850	KEEP	COND	Leipzig: listed; standard tier keeps it	zho twin: 條件詞×840; 連接詞×4	
@@ -57,9 +57,9 @@ Q	839	KEEP	Q	Leipzig: listed; standard tier keeps it	zho twin: 疑問×710; 疑�
 1EPL	811	CONVERT	1PL.EXCL	"undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-ipl-3: chose ""Convert all NTU 1IPL → 1PL.INCL and 1EPL → 1PL.EXCL (English 1,221, Chinese 1,212; Seediq =ta 1IPL.GEN then becomes 1PL.INCL.GEN with the rest)"""	zho twin: 1IPL×2	
 IMP	806	KEEP	IMP	Leipzig: listed; standard tier keeps it	zho twin: 祈使×573; 命令式×92	
 INT	790	UNDECIDED		undocumented; definition needed	zho twin: 感嘆×626; 感嘆詞×102	
-EVI	738	UNDECIDED		undocumented; definition needed	zho twin: 知識詞×717; 之事詞×2	
+EVI	738	UNDECIDED		"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_evi: chose ""Register as EVID, convert both"" (note: ""Assuming that Bunun and Tsou grammars report there being an evidential marker.""); confirmed: Bunun Junqun 語法概論 =dau 示證情態詞; Tsou (Lin 2024 ch.59) 'a= evidential marker"	zho twin: 知識詞×717; 之事詞×2 | Kanakanavu (1 use) left as is: his condition names Bunun and Tsou	Bunun→EVID Tsou→EVID
 SA	716	UNDECIDED		undocumented; definition needed	zho twin: IF×2	
-HAB	662	UNDECIDED		undocumented; definition needed	zho twin: 習慣×652; 主焦×4	
+HAB	662	KEEP	HAB	"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_hab: chose ""Register it, convert both languages"""	zho twin: 習慣×652; 主焦×4	
 ACT	658	UNDECIDED		"maintainer 2026-11-26 (double-duty page N1): ""Register ACT: 主動→ACT — Rukai stays active/passive, outside AV/PV/LV/OV analyses"" (ACT registered 2026-11-12); Rukai-only in the data"	zho twin: 主動×624; 主格×8	Rukai→ACT
 PST	638	KEEP	PST	Leipzig: listed; standard tier keeps it	zho twin: 過去×619; 離去×2	
 MED	584	UNDECIDED		undocumented; definition needed	zho twin: 中距×510; 遠距×6	
@@ -71,7 +71,7 @@ AY	496	UNDECIDED		undocumented; definition needed
 HAN	462	UNDECIDED		undocumented; definition needed		
 3S	454	CONVERT	3SG	"maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p1: chose ""Apply""; ""I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL."" (chat)"	zho twin: 第三人稱單數×408; 第一人稱單數×2	
 PV	437	KEEP	PV	voice: undocumented spelling of PF; same standard	zho twin: 受焦×407; 受格×4 | row-approved 2026-11-11	
-NHUM	435	UNDECIDED		undocumented; definition needed	zho twin: 非人×274	
+NHUM	435	KEEP	NHUM	"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_nhum: chose ""Register it, convert both languages"""	zho twin: 非人×274	
 KAN	412	UNDECIDED		undocumented; definition needed	zho twin: 轉述×6; 不確定×4	
 REFL	411	KEEP	REFL	Leipzig: listed; standard tier keeps it	zho twin: 反身×369; 主動×4	
 2S	394	CONVERT	2SG	"maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p1: chose ""Apply""; ""I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL."" (chat)"	zho twin: 第二人稱單數×354; 第二人稱複數×4	
@@ -96,9 +96,9 @@ X	234	UNDECIDED		undocumented; definition needed	zho twin: 反正×2
 MAZA	234	UNDECIDED		undocumented; definition needed		
 EXCL	228	KEEP	EXCL	Leipzig: listed; standard tier keeps it	zho twin: 排除×209; 主格×2	
 I	206	UNDECIDED		undocumented; definition needed	zho twin: 我×8	
-INVIS	200	UNDECIDED		undocumented; definition needed	zho twin: 不可見×200	
+INVIS	200	CONVERT	INV	"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_invis: chose ""INV for both languages"" (note: ""Do other Amis grammars report an invisible morpheme? If not, let me know. If so, I'm comfortable with this conversion.""); confirmed: Xiuguluan Amis 語法概論 表5.3, -ya 遠+不可見"	zho twin: 不可見×200 | Amis only (koya/noya/toya)	
 become	170	KEEP		lexical gloss elsewhere; Bunun/Kanakanavu tokens ruled on sep19/sep20		"Bunun→COS (sep19/sep20 2026-11-15: ""Needs to be mapped to COS, and then made separator."" / ""convert 'become' to COS in gloss."") Kanakanavu→COS (same)"
-PAST	162	UNDECIDED		undocumented; definition needed	zho twin: 過去×65; 表過去×54	
+PAST	162	CONVERT	PST	"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_past: chose ""Convert all to PST"""	zho twin: 過去×65; 表過去×54	
 TU	150	UNDECIDED		undocumented; definition needed	zho twin: 連繫詞×6; 做×2	
 NEC	146	UNDECIDED		undocumented; definition needed	zho twin: 一定×140	
 MA	142	UNDECIDED		undocumented; definition needed		
@@ -576,7 +576,7 @@ AFCA	1	UNDECIDED		undocumented; definition needed	zho twin: 主焦CA×1
 否定	4511	CONVERT	NEG	pairs NEG; Leipzig NEG	eng twin: NEG×4478	
 處焦	3885	CONVERT	LV	pairs LF×3,353; voice standard LV	eng twin: LF×3353; LV×48	"Kavalan→PV (maintainer 2026-11-11: ""Kavalan UV -> PV is approved"" — Kavalan has 2 voices; its -an voice converts by function; NTU Kavalan zho tier writes it 處焦 ×580+)"
 遠距	3304	CONVERT	DIST	"maintainer 2026-11-17: ""Yes, go ahead and add those conversions."" (the proposed seven composite-member rows)"	eng twin: DIST×3130; MED×6	
-存在	3179	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: EXIST×2985; EXI×18	
+存在	3179	CONVERT	EXIST	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_exist: chose ""Register it, convert both languages"""	eng twin: EXIST×2985; EXI×18 | eng twin agrees (2026-12-14): Amis 128/128; Atayal 81/83; Bunun 272/272; Kanakanavu 221/234; Kavalan 499/502; Saisiyat 91/91; Seediq 140/149; Tsou 57/59; left as is (twin below 90%): Rukai 2/4 (exist×2), Sakizaya 4/5 (EXSIT×1)	Rukai→存在 Sakizaya→存在
 非實現	3033	CONVERT	IRR	pairs IRR; Leipzig IRR	eng twin: IRR×2599	
 助動詞	3000	CONVERT	AUX	pairs AUX; Leipzig AUX	eng twin: AUX×2982	
 連繫詞	2512	CONVERT	LNK	maintainer vocabulary ruling v1 + g4 Latin codes 2026-11-11	eng twin: LNK×2307; TU×6	
@@ -586,7 +586,7 @@ AFCA	1	UNDECIDED		undocumented; definition needed	zho twin: 主焦CA×1
 完成貌	2346	CONVERT	PFV	variant of 完成; pairs PFV×1,511	eng twin: PFV×1511	
 人名	2338	CONVERT	PN	maintainer vocabulary ruling v5/v6 + g4 2026-11-11	eng twin: PN×1587	
 使役	2059	CONVERT	CAUS	pairs CAU/CAUS; Leipzig CAUS per point-F ruling	eng twin: CAU×1379; CAUS×484	
-可見	2058	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: VIS×2011	
+可見	2058	CONVERT	VIS	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_vis: chose ""Register it, convert both languages"" (note: ""Please confirm that the grammars (any dialect for the appropriate language) mention this issue""); confirmed: Rukai (Zeitoun 2024 ch.53 p.27, Budai), Bunun (Junqun 語法概論 p.120), Amis (Xiuguluan 語法概論 表5.3)"	eng twin: VIS×2011 | eng twin agrees (2026-12-14): Amis 11/11; Bunun 176/181; Rukai 823/823	
 人	1881	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: HUM×342	
 補語詞	1792	CONVERT	COMP	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin: COMP×1787 | eng twin agrees (2026-12-14): Atayal 7/7; Bunun 842/843; Kavalan 24/24; Rukai 1/1; Tsou 14/14; left as is (twin disagrees or none): Saisiyat 6/7	Saisiyat→補語詞
 連接詞	1746	CONVERT	CONJ	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin: CONJ×1724 | eng twin agrees (2026-12-14): Amis 18/18; Atayal 382/382; Bunun 33/35; Kanakanavu 21/21; Kavalan 14/14; Saisiyat 14/14; Sakizaya 1/1; Seediq 86/88; Tsou 292/294; left as is (twin disagrees or none): Rukai 1/5	Rukai→連接詞
@@ -598,11 +598,11 @@ AFCA	1	UNDECIDED		undocumented; definition needed	zho twin: 主焦CA×1
 受格	1233	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-amis-tu-2: chose ""Use the proposal: OBL (add Amis→OBL to the 受格 row)"" | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-kavalan-tu-2: chose ""OBL (NTU's English, NTU's other 581)"""	"eng twin: ACC×1166; PF×28 | maintainer 2026-11-18: ""Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline."" (case page mapping tables, v36) — Bunun via mas/pronoun-series context rules (the -un/tu voice slips drop, i.e. stay verbatim); Tsou via the voice rules, i-he 3PL.受格 by hand edit (manual_edits.xml, 2026-11-29); Seediq ×3 strays stay verbatim; Amis ×1 and Kavalan ×1 → OBL (2026-11-29)"	Atayal→ACC Saisiyat→ACC Rukai→OBL Kanakanavu→OBL Amis→OBL Kavalan→OBL
 介系詞	1233	CONVERT	PREP	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin: PREP×963 | eng twin agrees (2026-12-14): Sakizaya 482/484	
 處所	1188	CONVERT	LOC	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	"eng twin: LOC×1169 | maintainer 2026-11-18: ""Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline."" (case page mapping tables, v36) — other languages' 處所 (ckv ×19, xsy ×7) not in the approved tables, left verbatim | eng twin agrees (2026-12-14): Atayal 1/1; Bunun 1/1; Kavalan 19/19; left as is (twin disagrees or none): Saisiyat 5/7"	Rukai→LOC Kanakanavu→LOC Saisiyat→處所
-不可見	1122	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: INV×916; INVIS×200	
+不可見	1122	CONVERT	INV	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_rukai_inv: chose ""Convert Rukai to INV"" + maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_invis: chose ""INV for both languages"" (note: ""Do other Amis grammars report an invisible morpheme? If not, let me know. If so, I'm comfortable with this conversion.""); confirmed: Xiuguluan Amis 語法概論 表5.3, -ya 遠+不可見"	eng twin: INV×916; INVIS×200 | eng twin agrees (2026-12-14): Amis INVIS 100/100; Rukai INV 458/460	
 進行	1028	CONVERT	PROG	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin: PROG×1022 | eng twin agrees (2026-12-14): Atayal 13/13; Kanakanavu 109/111; Saisiyat 111/111; Seediq 244/244; Tsou 34/34	
 過去	1021	CONVERT	PST	"maintainer 2026-11-17: ""Yes, go ahead and add those conversions."" (the proposed seven composite-member rows)"	eng twin: PST×619; PFV×67	
 附著主格	978	CONVERT	NOM	"maintainer 2026-11-17 (case page Rukai note + chat): ""附著主格->NOM for Rukai, please!"" — every token is Rukai (dru, Wutai ×977), so a plain CONVERT is Rukai-scoped by the data itself"	eng twin: BN×867; BG×9	
-非主焦	934	UNDECIDED		zho-tier code; non-actor-focus cover label (Tsou NAV twin); no cross-language ruling	eng twin: NAF×911; NAV×14 | Kavalan ×32 = suffix -a with GEN agent (tungaw-a-kita), NOT the -an voice — the 2026-11-11 Kavalan UV→PV ruling does not cover it; needs own ruling (voice audit page) | Atayal ×4: see the NAF row per-token outcomes (confirmed 2026-11-12)	"Tsou→NAF (maintainer 2026-11-12: ""Sounds like NAF->NAF…""; NAV folds to NAF as the same auxiliary class — flag if unwanted)"
+非主焦	934	UNDECIDED		"zho-tier code; non-actor-focus cover label (Tsou NAV twin); no cross-language ruling | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_naf: chose ""Convert Kavalan and Atayal to NAF"" (note: ""But is ""non-actor focus"" legit for Kavalan and Atayal? Is this a special mood or something where the normal non-AV voices aren't clear? If we keep this conversion, add to the todos to return to it."")"	eng twin: NAF×911; NAV×14 | Kavalan ×32 = suffix -a with GEN agent (tungaw-a-kita), NOT the -an voice — the 2026-11-11 Kavalan UV→PV ruling does not cover it; needs own ruling (voice audit page) | Atayal ×4: see the NAF row per-token outcomes (confirmed 2026-11-12) | Kavalan ×32 and Atayal ×3 → NAF per round 2 k_naf (to be revisited: Glossing/OutstandingIssues.md)	"Tsou→NAF (maintainer 2026-11-12: ""Sounds like NAF->NAF…""; NAV folds to NAF as the same auxiliary class — flag if unwanted) Kavalan→NAF Atayal→NAF"
 好	905	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: OK×6	
 否定詞	864	CONVERT	NEG	"approved on the derivational decision page 2026-11-15 (card M1) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: NEG×168	
 第一人稱單數	862	CONVERT	1SG	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose ""All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)"" (his note: ""Throughout NTU, though, 第一人稱單數 -> 1SG"")"	eng twin: 1S×765; 1SG×21	
@@ -612,9 +612,9 @@ AFCA	1	UNDECIDED		undocumented; definition needed	zho twin: 主焦CA×1
 地名	784	CONVERT	PN	maintainer vocabulary ruling v6 pn-only + g4 2026-11-11	eng twin: PN×748	
 Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: CA×22	
 祈使	761	CONVERT	IMP	"approved on the derivational decision page 2026-11-15 (card M3) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: IMP×573	
-知識詞	734	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: EVI×717	
+知識詞	734	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_evi: chose ""Register as EVID, convert both"" (note: ""Assuming that Bunun and Tsou grammars report there being an evidential marker.""); confirmed: Bunun Junqun 語法概論 =dau 示證情態詞; Tsou (Lin 2024 ch.59) 'a= evidential marker"	eng twin: EVI×717 | eng twin agrees (2026-12-14): Bunun 62/62; Tsou 302/303; left as is: Kanakanavu 1/2 (KAN×1). Tsou zou (20) is in this label; Tsou 語法概論 calls zou 聯繫詞 (copula)	Bunun→EVID Tsou→EVID
 疑問	720	CONVERT	Q	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin: Q×710 | eng twin agrees (2026-12-14): Amis 5/5; Bunun 127/128; Kanakanavu 44/45; Kavalan 22/22; Rukai 1/1; Saisiyat 33/33; Sakizaya 28/28; Seediq 95/96; left as is (twin disagrees or none): Atayal 1/2	Atayal→疑問
-習慣	662	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: HAB×652	
+習慣	662	CONVERT	HAB	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_hab: chose ""Register it, convert both languages"""	eng twin: HAB×652 | eng twin agrees (2026-12-14): Tsou 326/326; left as is (no twin code, single lexical uses): Amis, Atayal, Kanakanavu, Seediq 1 each	Amis→習慣 Atayal→習慣 Kanakanavu→習慣 Seediq→習慣
 改變狀態	659	CONVERT	COS	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: COS×583	
 主動	650	UNDECIDED		"maintainer 2026-11-26 (double-duty page N1): ""Register ACT: 主動→ACT — Rukai stays active/passive, outside AV/PV/LV/OV analyses"" (ACT registered 2026-11-12); Rukai-only in the data"	eng twin: ACT×624	Rukai→ACT
 感嘆	634	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: INT×626	
@@ -624,14 +624,14 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 狀態改變	574	CONVERT	COS	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: COS×330	
 中距	565	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: MED×510	
 使動	498	CONVERT	CAUS	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: CAU×171	
-填補詞	478	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: FIL×478	
+填補詞	478	CONVERT	FIL	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_fil: chose ""Convert 填補詞 → FIL; English row KEEP FIL"""	eng twin: FIL×478 | eng twin: FIL 239/239 (Rukai)	
 人名標記	476	CONVERT	PN	"maintainer 2026-11-17: ""Yes, go ahead and add those conversions."" (the proposed seven composite-member rows)"	eng twin: NCM×42	
 第三人稱單數	427	CONVERT	3SG	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose ""All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)"" (his note: ""Throughout NTU, though, 第一人稱單數 -> 1SG"")"	eng twin: 3S×408	
 反身	406	CONVERT	REFL	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: REFL×369	
 第二人稱單數	399	CONVERT	2SG	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose ""All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)"" (his note: ""Throughout NTU, though, 第一人稱單數 -> 1SG"")"	eng twin: 2S×354; 2SG×10	
 複數	386	CONVERT	PL	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c5: chose ""PL"" (note: ""And if the English twin is P, change to PL."")"	eng twin: P×286; PL×72 | eng twin 2026-12-14: Rukai P×150 PL×35; Kanakanavu PL×2 pl×2; Sakizaya no twin (left as is)	Sakizaya→複數
 工焦	366	CONVERT	OV	pairs IF×291; 4th voice; maintainer 2026-11-11: OV	eng twin: IF×291; IV×50	
-非人	359	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: NHUM×274; NH×8	
+非人	359	CONVERT	NHUM	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_nhum: chose ""Register it, convert both languages"""	eng twin: NHUM×274; NH×8 | eng twin agrees (2026-12-14): Kanakanavu 133/139; Rukai 5/5; left as is: Kavalan 6/10 (NH×4)	Kavalan→非人
 想要	356	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: WOD×15	
 助詞	352	CONVERT	PART	maintainer vocabulary ruling v2 + g4 2026-11-11	eng twin: PTC×43; PART×23	
 包含	330	CONVERT	INCL	"maintainer 2026-11-16 (unvoiced-verbs audit round 8, ntu_in_ex_r8): ""Approved EXCEPT for the -in/=en suffix in Kanakanavu, which should be glossed as #IN."""	eng twin: INCL×231	
@@ -651,12 +651,12 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 指焦	187	CONVERT	OV	pairs RF×176; 4th voice; maintainer 2026-11-11: OV	eng twin: RF×176	
 所有	180	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: POSS×68	
 互相	163	CONVERT	RECP	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: RECP×91; REC×55	
-存在詞	158	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: EXIST×144	
+存在詞	158	CONVERT	EXIST	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_exist: chose ""Register it, convert both languages"""	eng twin: EXIST×144 | eng twin agrees (2026-12-14): Sakizaya 72/73	
 工具焦點	152	CONVERT	OV	variant of 工焦	eng twin: IF×8	
 未實現	130	CONVERT	IRR	"approved on the derivational decision page 2026-11-15 (card M2) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: IRR×93	
 處所格	124	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), card ge-loc: chose ""Use the proposal: LOC (add Atayal→LOC and Rukai→LOC to the NTU 處所格 row; add a RauDong 處_格 → LOC row)"""	"eng twin: LOC×124 | maintainer 2026-11-18: ""Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline."" (case page mapping tables, v36)"	Kanakanavu→LOC Atayal→LOC Rukai→LOC
 遠指	122	CONVERT	DIST	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin: DIST×122 | eng twin agrees (2026-12-14): Rukai 61/61	
-表過去	118	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PAST×54	
+表過去	118	CONVERT	PST	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_past: chose ""Convert all to PST"""	eng twin: PAST×54	
 感嘆詞	108	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: INT×102	
 第三人稱複數	100	CONVERT	3PL	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose ""All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)"" (his note: ""Throughout NTU, though, 第一人稱單數 -> 1SG"")"	eng twin: 3P×98	
 地方	97	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PLACE×24	
@@ -665,7 +665,7 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 假設	94	CONVERT	CFACT	"card M9 2026-11-15: ""Register CFACT and map to that."""	eng twin: HYP×90	
 致使	90	CONVERT	CAUS	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c6: chose ""Bunun RES, Kanakanavu and Rukai CAUS"" (note: ""Add to glossing todos that this should be reconsidered."")"	eng twin: RES×66 | eng twin 2026-12-14: Bunun RES 39/42 (sin-); Kanakanavu CAUS 2/2; Rukai CAUS 1/1	Bunun→RES
 予焦	84	CONVERT	OV	benefactive (pairs BF) → OV (2026-11-11)	eng twin: BF×61; BV×6	
-量詞	84	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: CLF×26; CN×5	
+量詞	84	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	eng twin: CLF×26; CN×5 | converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Bunun→CLF Rukai→CLF
 持續	78	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: CONT×68	
 完成主焦	71	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PFVAF×33; AF×30	
 非現實	70	CONVERT	IRR	"approved on the derivational decision page 2026-11-15 (card M2) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: IRR×66	
@@ -679,21 +679,21 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 命令	56	CONVERT	IMP	"approved on the derivational decision page 2026-11-15 (card M3) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: IMP×49	
 沒有	52	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: NEG×42 | NOT swept into M1: mixed twins (NEG x23 but NEG.EXIST/not.exist/EXIST.NEG/is.there) — existential negation, own decision needed	
 的	50	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: DE×42	
-重複	48	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: RED×33	
+重複	48	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	eng twin: RED×33 | converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Atayal→RED Kanakanavu→RED Saisiyat→RED Tsou→RED
 CA重疊	45	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: CA×41	
 且	44	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: CONJ×38	
 未來貌	44	CONVERT	FUT	"approved on the derivational decision page 2026-11-15 (card M5) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: FUT×42	
 經驗	44	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: EXPER×28	
-過去貌	42	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PAST×35	
+過去貌	42	CONVERT	PST	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_past: chose ""Convert all to PST"""	eng twin: PAST×35	
 主焦重疊	39	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: RED×22; AFRED×13	
 予格	36	UNDECIDED		"maintainer 2026-11-17 (Saisiyat note): ""予格 → DAT"" — Saisiyat-scoped because the lone Tsou token is the benefactive voice suffix -neni (eng twin BF), part of the open Tsou voice question"	eng twin: DAT×34 (Saisiyat); Tsou ×1 = neni/BF	Saisiyat→DAT
 自由主題格	30	CONVERT	TOP	"maintainer 2026-11-18 (case page Rukai note): ""自由主題格/FT -> TOP (Assuming that person is still glossed on these items, so they are recognized as pronouns.)"" — person features are untouched (member-wise conversion: 1S.FT → 1S.TOP); TOP is Leipzig"	eng twin: FT×26	
-單數	30	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: SG×30	
+單數	30	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	eng twin: SG×30 | converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Sakizaya→SG
 驚嘆	26	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: INT×24	
 有生命	26	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: ANIM×26	
 主事	25	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: ACT×6	
-關係	24	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: REL×12	
-相互	24	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: RECIP×6	
+關係	24	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	eng twin: REL×12 | converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Kavalan→REL
+相互	24	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	eng twin: RECIP×6 | converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Atayal→RECP Rukai→RECP
 呼格	24	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), card ge-voc: chose ""Use the proposal: VOC (呼格 row → CONVERT VOC; 看.呼格 becomes 看.VOC)"""	eng twin: VOC×24	Kanakanavu→VOC Saisiyat→VOC Sakizaya→VOC
 與焦	22	CONVERT	OV	maintainer row-review 2026-11-11: benefactive (eng twins BF/BV) → OV	eng twin: BF×20	
 K主焦A	21	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: KAFA×11; KAVA×9	
@@ -701,7 +701,7 @@ K主焦A	21	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng t
 問題	20	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: Q×14	
 參考焦	20	CONVERT	OV	variant of 指焦/RF	eng twin: RF×18	
 第一人稱複數	20	CONVERT	1PL	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-person-3: chose ""All six: 第一/第二/第三人稱 單數/複數 → 1SG 2SG 3SG 1PL 2PL 3PL (1,086)"" (his note: ""Throughout NTU, though, 第一人稱單數 -> 1SG"")"	eng twin: 1P×13	
-介詞	20	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PREP×18	
+介詞	20	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	eng twin: PREP×18 | converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Kanakanavu→PREP
 類別詞	20	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: NCM×20	
 使	18	CONVERT	CAUS	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: CAUS×6	
 美國	18	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: US×8	
@@ -711,7 +711,7 @@ K主焦A	21	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng t
 序數	16	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: ORD×10	
 祈願	16	CONVERT	OPT	"approved on the derivational decision page 2026-11-15 (card M7) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: OPT×16	
 T主焦A	15	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: TAVA×7; TAFA×6	
-補語	14	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: COMP×14	
+補語	14	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	eng twin: COMP×14 | converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Bunun→COMP Tsou→COMP
 助	12	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: PART×10	
 啊	12	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: FIL×8	
 補語連接詞	12	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: COMP×12	
@@ -723,7 +723,7 @@ T主焦A	15	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng t
 屬人	10	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: HUM×8	
 工焦完成貌	10	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: IFPFV×7	
 名物話	8	CONVERT	NMLZ	"maintainer 2026-11-28, PERF/NMLZ page (KQHXChMvyCr5Y2tGqvQHhQ) card ntu_mingwuhua: chose ""Convert 名物話 → NMLZ (8 glosses)"" — a typo of 名物化; eng twins NMZ/NMLZ"	eng twin: NMZ×6	
-關係化	6	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: REL×6	
+關係化	6	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	eng twin: REL×6 | converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Rukai→REL
 轉述	6	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: KAN×6	
 原因焦點	8	CONVERT	OV	s25 ruling (原因焦點 'reason focus' rides the instrument-voice sia- prefix; folds into the 4th voice) + OV ruling (2026-11-11)	zho tier only; eng twin RF/RsnV below pair threshold	
 受事／處所焦點	22	CONVERT	PV/LV	s45 + collapse notation: the annotator's own both-ways label (PV-or-LV undecidable) (2026-11-11)	lives in residue strings (受事／處所焦點.祈使 etc., both ／ and / spellings, ~22 tokens); needs a Layer-B rule for the ／ separator before conversion applies	
@@ -765,3 +765,15 @@ SG主格	1	UNDECIDED		"maintainer 2026-11-29, leftover 格 codes page (ALVq6Xwwv
 1IPL屬格	1	UNDECIDED		"maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 3, card ge-ipl-3 (as above); round 2 card ge-1ipl-2 had chosen ""1IPL.GEN (separator only, like NTU's other 1IPL)"", which the round-3 choice carries to 1PL.INCL.GEN"	count: zho original tier, M level (W when unsegmented), FB 16a50abeb; converted only for the languages ruled, via language_overrides	Seediq→1PL.INCL.GEN
 被動式	2	UNDECIDED		"maintainer 2026-11-29 (double-duty page N5): ""Map 被動/被動式 → PASS (joins the same queued batch as N1)""; Rukai-only in the data"	eng twin: PASS	Rukai→PASS
 專名	203	CONVERT	PN	"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin agrees (2026-12-14): Atayal 22/22; Kanakanavu 10/10; Rukai 20/20; Saisiyat 30/30; Sakizaya 65/65; Seediq 45/45; Tsou 10/10	
+Prf	52	CONVERT	PFV	"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_prf: chose ""PFV (as the Chinese twin)"""	zho twin PFV 24/24	
+助動	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Tsou→AUX
+名詞化	4	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Kanakanavu→NMLZ
+呼告	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Sakizaya→VOC
+將來	4	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Rukai→FUT
+未現實	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Rukai→IRR
+繫詞	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Bunun→LNK
+聯繫詞	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Bunun→LNK
+表未來	184	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Sakizaya→FUT
+表條件	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Sakizaya→COND
+重覆	4	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Kanakanavu→RED Saisiyat→RED
+關代	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Rukai→REL

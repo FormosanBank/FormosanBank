@@ -801,7 +801,7 @@
             <FORM kindOf="standard">kasau=nia</FORM>
             <PHON kindOf="standard">ka[s|ɕ]aunia</PHON>
             <TRANSL xml:lang="zho" kindOf="original">咬.非主焦=3SG.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">咬.非主焦=3SG.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">咬.NAF=3SG.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">bite.NAF=3SG.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">bite.NAF=3SG.GEN</TRANSL>
             <M id="AtaNr-hunting3_Takun_S_12_W12M0">
@@ -810,7 +810,7 @@
                 <FORM kindOf="standard">kasau</FORM>
                 <PHON kindOf="standard">ka[s|ɕ]au</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">咬.非主焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">咬.非主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">咬.NAF</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">bite.NAF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">bite.NAF</TRANSL>
             </M>
@@ -1519,7 +1519,7 @@
             <FORM kindOf="standard">agan=nia</FORM>
             <PHON kindOf="standard">aɣannia</PHON>
             <TRANSL xml:lang="zho" kindOf="original">拿.非主焦=3SG.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">拿.非主焦=3SG.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">拿.NAF=3SG.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">take.NAF=3SG.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">take.NAF=3SG.GEN</TRANSL>
             <M id="AtaNr-hunting3_Takun_S_16_W19M0">
@@ -1528,7 +1528,7 @@
                 <FORM kindOf="standard">agan</FORM>
                 <PHON kindOf="standard">aɣan</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">拿.非主焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">拿.非主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">拿.NAF</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">take.NAF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">take.NAF</TRANSL>
             </M>
@@ -2694,7 +2694,7 @@
             <FORM kindOf="standard">san=naha</FORM>
             <PHON kindOf="standard">[s|ɕ]annaħa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">說.非主焦=3PL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">說.非主焦=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">說.NAF=3PL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">say.NAF=3PL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">say.NAF=3PL.GEN</TRANSL>
             <M id="AtaNr-hunting3_Takun_S_31_W8M0">
@@ -2703,7 +2703,7 @@
                 <FORM kindOf="standard">san</FORM>
                 <PHON kindOf="standard">[s|ɕ]an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">說.非主焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">說.非主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">說.NAF</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">say.NAF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">say.NAF</TRANSL>
             </M>
@@ -8526,7 +8526,7 @@
             <FORM kindOf="standard">kiya</FORM>
             <PHON kindOf="standard">kija</PHON>
             <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">exist</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">exist</TRANSL>
             <M id="AtaNr-hunting3_Takun_S_86_W7M0">
@@ -8535,7 +8535,7 @@
                 <FORM kindOf="standard">kiya</FORM>
                 <PHON kindOf="standard">kija</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">exist</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">exist</TRANSL>
             </M>
@@ -9534,7 +9534,7 @@
             <FORM kindOf="standard">m-akis</FORM>
             <PHON kindOf="standard">maki[s|ɕ]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">主焦-存在</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV-存在</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-EXIST</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">AF-exist</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">AV-exist</TRANSL>
             <M id="AtaNr-hunting3_Takun_S_92_W21M0">
@@ -9553,7 +9553,7 @@
                 <FORM kindOf="standard">akis</FORM>
                 <PHON kindOf="standard">aki[s|ɕ]</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">存在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">存在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">EXIST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">exist</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">exist</TRANSL>
             </M>
