@@ -455,6 +455,41 @@ def v163_audio_on_sentence_with_printed_alternative(
     return findings
 
 
+def v173_file_audio_beside_sentence_audio(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """A TEXT with an AUDIO child whose S or W also carry AUDIO. An AUDIO
+    directly under TEXT is a recording of the whole file (POL-068); beside
+    clips of its own sentences it is usually a leftover clip, which belongs in
+    <name>_untranscribed.xml.
+
+    V173, POL-068 (maintainer, 2026-12-14: "An <AUDIO> attached to the XML root
+    is assumed to cover the whole file."). SOFT (maintainer, 2026-12-14: "May
+    just mean there is an overall audio file and also some individual clips.").
+    One finding per file.
+    """
+    root = tree.getroot()
+    top = [a for a in root if a.tag == "AUDIO"]
+    if not top:
+        return []
+    inner = sum(1 for a in root.iter("AUDIO") if a.getparent() is not root)
+    if not inner:
+        return []
+    return [Finding(
+        rule_id="V173",
+        severity=Severity.SOFT,
+        message=(f"V173 SOFT file_audio_beside_sentence_audio: {len(top)} AUDIO directly "
+                 f"under TEXT in a file whose S/W carry {inner} AUDIO of their own; a "
+                 f"TEXT-level AUDIO is a recording of the whole file (POL-068): move "
+                 f"leftover clips to <name>_untranscribed.xml"),
+        path=path,
+        location="TEXT",
+        count=len(top),
+    )]
+
+
 def v151_S_TRANSL_has_no_kindOf(
     tree: etree._ElementTree,
     path: Path,
@@ -612,6 +647,8 @@ RULES: list = [
     v151_S_TRANSL_has_no_kindOf,
     # V163: 2026-10-17 skills review D5 (audio consistency without audio files)
     v163_audio_on_sentence_with_printed_alternative,
+    # V173: POL-068 (2026-12-14), recordings directly under TEXT
+    v173_file_audio_beside_sentence_audio,
     # POL-065 roots (2026-12-01)
     v168_root_not_in_form,
     v169_entry_with_several_roots,

@@ -65,6 +65,7 @@ the validator names on its `Details:` line, never to the terminal.
 | V170 | `affix_markup_needs_bound` | HARD | file | In a dictionary="yes" file, an entry whose original FORM begins or ends with a hyphen, or is wholly in angle brackets, carries bound="yes" (POL-065). Affixes get no entry; a bound form that has one is tagged. |
 | V171 | `homograph_as_root` | HARD | file | In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, has another word as its root, or has no root (POL-065). |
 | V172 | `segmented_original_needs_M_tier` | HARD | file | frequent segmentation in the original tier with no M tier. |
+| V173 | `file_audio_beside_sentence_audio` | SOFT | file | A TEXT with an AUDIO child whose S or W also carry AUDIO. An AUDIO directly under TEXT is a recording of the whole file (POL-068); beside clips of its own sentences it is usually a leftover clip, which belongs in <name>_untranscribed.xml. |
 
 ## `validate_text.py` — text and typography
 
@@ -147,4 +148,4 @@ the validator names on its `Details:` line, never to the terminal.
 | G018 | `latin_gloss_on_chinese_tier` | SOFT | file | W/M glosses declared Chinese (xml:lang="zho") that are Latin letters only — an English word or a Leipzig code in the Chinese column. |
 | G019 | `han_or_kana_in_form` | SOFT | file | S original FORMs that carry kana (Japanese) or three or more Han characters (Chinese or Japanese), one finding per file and script. |
 
-112 rules.
+113 rules.

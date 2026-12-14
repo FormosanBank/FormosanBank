@@ -1356,3 +1356,20 @@ def test_V163_audio_on_printed_alternative_is_soft(tmp_path, fixtures_dir, copy_
     assert all(r["severity"] == "SOFT" for r in rows)
     assert sorted(r["character"] for r in rows) == ["g(e)", "i/q"]
     assert proc.returncode == 0, "SOFT only: the validator must not exit 1"
+
+
+def test_V173_file_audio_beside_sentence_audio_is_soft(tmp_path, fixtures_dir, copy_fixture):
+    """POL-068: two AUDIO under TEXT beside an S with its own AUDIO -> one SOFT finding, count 2."""
+    copy_fixture(fixtures_dir / "v173_file_audio_beside_sentence_audio.xml", tmp_path)
+    proc = _run_validate(tmp_path)
+    rows = _findings_csv(tmp_path, "V173")
+    assert [(r["location"], r["severity"], r["count"]) for r in rows] == [("TEXT", "SOFT", "2")], rows
+    assert proc.returncode == 0, "SOFT only: the validator must not exit 1"
+
+
+@pytest.mark.parametrize("fixture", ["v173_whole_text_recording.xml", "v173_untranscribed_only.xml"])
+def test_V173_not_flagged(tmp_path, fixtures_dir, copy_fixture, fixture):
+    """A whole-text recording beside S without AUDIO, and an untranscribed-only file, are not flagged."""
+    copy_fixture(fixtures_dir / fixture, tmp_path)
+    _run_validate(tmp_path)
+    assert _findings_csv(tmp_path, "V173") == []

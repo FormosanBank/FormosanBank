@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- V173 (SOFT): AUDIO directly under TEXT in a file whose S carry AUDIO of their own. -->
+<TEXT id="v173" citation="c" BibTeX_citation="b" copyright="CC BY-NC 4.0" xml:lang="trv" dialect="Duda" audio="segmented">
+  <AUDIO file="left1.wav" start="0" end="1.0"/>
+  <AUDIO file="left2.wav" start="0" end="1.5"/>
+  <S id="S_1">
+    <FORM kindOf="original">Malu su hu?</FORM>
+    <FORM kindOf="standard">Malu su hu?</FORM>
+    <AUDIO file="a1.wav" start="0" end="1.1"/>
+  </S>
+</TEXT>
