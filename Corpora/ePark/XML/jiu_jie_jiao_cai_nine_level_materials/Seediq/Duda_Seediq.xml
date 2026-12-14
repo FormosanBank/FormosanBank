@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq" xml:lang="trv" source="九階教材 Duda_Seediq" audio="diarized" copyright="CC BY-NC-SA 4.0" citation="Indigenous Languages Research and Development Foundation. (2020). 族語E樂園. https://web.klokah.tw/" BibTeX_citation="@misc{ePark, author = {Indigenous Languages Research and Development Foundation}, title = {族語E樂園}, year = {2020}, url = {https://web.klokah.tw/} }" glottocode="teud1237" dialect="Duda">
+    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1398-1409.wav" url="https://web.klokah.tw/ninew/sound/22/05/03-C-2-11.mp3" start="0" end="3.27"/>
+    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1792-1806.wav" url="https://web.klokah.tw/ninew/sound/22/06/01-C-6-14.mp3" start="0" end="0.8"/>
+    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2277-2282.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-5-5.mp3" start="0" end="0.82"/>
+    <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4702-4706.wav" url="https://web.klokah.tw/ninew/sound/22/09/09-C-3-4.mp3" start="0" end="2.0"/>
     <S id="0">
         <FORM kindOf="original">Embiyax/Malu su hu?</FORM>
         <PHON kindOf="original">[e|ə]mbijaxmalu su ħu</PHON>
@@ -1249,16 +1253,18 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_152.wav" url="https://web.klokah.tw/ninew/sound/22/01/08-B-1.mp3" start="0" end="2.07"/>
     </S>
     <S id="156">
-        <FORM kindOf="original">Ptasan/Btasan ka nii.</FORM>
-        <PHON kindOf="original">ptasanbtasan ka nii</PHON>
-        <FORM kindOf="standard">Ptasan/Btasan ka nii.</FORM>
-        <PHON kindOf="standard">ptasanbtasan ka nii</PHON>
+        <FORM kindOf="original">Ptasan ka nii.</FORM>
+        <PHON kindOf="original">ptasan ka nii</PHON>
+        <FORM kindOf="standard">Ptasan ka nii.</FORM>
+        <PHON kindOf="standard">ptasan ka nii</PHON>
         <TRANSL xml:lang="zho">這是桌子。</TRANSL>
         <W id="156-157">
-            <FORM kindOf="original">Ptasan/Btasan</FORM>
-            <PHON kindOf="original">ptasanbtasan</PHON>
-            <FORM kindOf="standard">Ptasan/Btasan</FORM>
-            <PHON kindOf="standard">ptasanbtasan</PHON>
+            <FORM kindOf="original">Ptasan</FORM>
+            <PHON kindOf="original">ptasan</PHON>
+            <FORM kindOf="original" ver="alt">Btasan</FORM>
+            <FORM kindOf="standard">Ptasan</FORM>
+            <PHON kindOf="standard">ptasan</PHON>
+            <FORM kindOf="standard" ver="alt">Btasan</FORM>
             <TRANSL xml:lang="zho">桌子</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_156-157.wav" url="https://web.klokah.tw/ninew/sound/22/01/08-C-2-1.mp3" start="0" end="2.93"/>
         </W>
@@ -1545,10 +1551,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_189.wav" url="https://web.klokah.tw/ninew/sound/22/01/09-B-4.mp3" start="0" end="2.38"/>
     </S>
     <S id="193">
-        <FORM kindOf="original">Niqan patas ka babaw ptasan/btasan hu?</FORM>
-        <PHON kindOf="original">niqan patas ka babaw ptasanbtasan ħu</PHON>
-        <FORM kindOf="standard">Niqan patas ka babaw ptasan/btasan hu?</FORM>
-        <PHON kindOf="standard">niqan patas ka babaw ptasanbtasan ħu</PHON>
+        <FORM kindOf="original">Niqan patas ka babaw ptasan hu?</FORM>
+        <PHON kindOf="original">niqan patas ka babaw ptasan ħu</PHON>
+        <FORM kindOf="standard">Niqan patas ka babaw ptasan hu?</FORM>
+        <PHON kindOf="standard">niqan patas ka babaw ptasan ħu</PHON>
         <TRANSL xml:lang="zho">桌子的上面有書嗎？</TRANSL>
         <W id="193-194">
             <FORM kindOf="original">Niqan</FORM>
@@ -1583,10 +1589,12 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_193-197.wav" url="https://web.klokah.tw/ninew/sound/22/01/10-C-1-4.mp3" start="0" end="0.82"/>
         </W>
         <W id="193-198">
-            <FORM kindOf="original">patasn/btasan</FORM>
-            <PHON kindOf="original">patasnbtasan</PHON>
-            <FORM kindOf="standard">patasn/btasan</FORM>
-            <PHON kindOf="standard">patasnbtasan</PHON>
+            <FORM kindOf="original">patasn</FORM>
+            <PHON kindOf="original">patasn</PHON>
+            <FORM kindOf="original" ver="alt">btasan</FORM>
+            <FORM kindOf="standard">patasn</FORM>
+            <PHON kindOf="standard">patasn</PHON>
+            <FORM kindOf="standard" ver="alt">btasan</FORM>
             <TRANSL xml:lang="zho">桌子</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_193-198.wav" url="https://web.klokah.tw/ninew/sound/22/01/10-C-1-5.mp3" start="0" end="2.45"/>
         </W>
@@ -1773,13 +1781,6 @@
             <PHON kindOf="standard">ħu</PHON>
             <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_215-221.wav" url="https://web.klokah.tw/ninew/sound/22/01/10-C-4-6.mp3" start="0" end="0.63"/>
-        </W>
-        <W id="215-222">
-            <FORM kindOf="original">?</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">?</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">？</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_215.wav" url="https://web.klokah.tw/ninew/sound/22/01/10-B-4.mp3" start="0" end="7.66"/>
     </S>
@@ -2888,10 +2889,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_352.wav" url="https://web.klokah.tw/ninew/sound/22/02/04-B-4.mp3" start="0" end="11.89"/>
     </S>
     <S id="361">
-        <FORM kindOf="original">Mksa ku musa pyasan/ptasan kddiyax ka yaku.</FORM>
-        <PHON kindOf="original">mksa ku musa pjasanptasan kddijax ka jaku</PHON>
-        <FORM kindOf="standard">Mksa ku musa pyasan/ptasan kddiyax ka yaku.</FORM>
-        <PHON kindOf="standard">mksa ku musa pjasanptasan kddijax ka jaku</PHON>
+        <FORM kindOf="original">Mksa ku musa pyasan kddiyax ka yaku.</FORM>
+        <PHON kindOf="original">mksa ku musa pjasan kddijax ka jaku</PHON>
+        <FORM kindOf="standard">Mksa ku musa pyasan kddiyax ka yaku.</FORM>
+        <PHON kindOf="standard">mksa ku musa pjasan kddijax ka jaku</PHON>
         <TRANSL xml:lang="zho">我每天走路去學校。</TRANSL>
         <W id="361-362">
             <FORM kindOf="original">Mksa</FORM>
@@ -2918,10 +2919,12 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_361-364.wav" url="https://web.klokah.tw/ninew/sound/22/02/04-C-5-3.mp3" start="0" end="0.75"/>
         </W>
         <W id="361-365">
-            <FORM kindOf="original">pyasan/ptasan</FORM>
-            <PHON kindOf="original">pjasanptasan</PHON>
-            <FORM kindOf="standard">pyasan/ptasan</FORM>
-            <PHON kindOf="standard">pjasanptasan</PHON>
+            <FORM kindOf="original">pyasan</FORM>
+            <PHON kindOf="original">pjasan</PHON>
+            <FORM kindOf="original" ver="alt">ptasan</FORM>
+            <FORM kindOf="standard">pyasan</FORM>
+            <PHON kindOf="standard">pjasan</PHON>
+            <FORM kindOf="standard" ver="alt">ptasan</FORM>
             <TRANSL xml:lang="zho">學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_361-365.wav" url="https://web.klokah.tw/ninew/sound/22/02/04-C-5-4.mp3" start="0" end="2.67"/>
         </W>
@@ -3212,13 +3215,6 @@
             <PHON kindOf="standard">ħa</PHON>
             <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_395-401.wav" url="https://web.klokah.tw/ninew/sound/22/02/05-C-5-6.mp3" start="0" end="0.68"/>
-        </W>
-        <W id="395-402">
-            <FORM kindOf="original">!</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">!</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">！</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_395.wav" url="https://web.klokah.tw/ninew/sound/22/02/05-B-5.mp3" start="0" end="4.35"/>
     </S>
@@ -5151,10 +5147,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_635.wav" url="https://web.klokah.tw/ninew/sound/22/03/03-B-1.mp3" start="0" end="15.08"/>
     </S>
     <S id="644">
-        <FORM kindOf="original">Niqan kingal pusu qhuni nunuh ka nganguc pyasan/ptasan.</FORM>
-        <PHON kindOf="original">niqan kiŋal pusu qħuni nunuħ ka ŋaŋuʦ pjasanptasan</PHON>
-        <FORM kindOf="standard">Niqan kingal pusu qhuni nunuh ka nganguc pyasan/ptasan.</FORM>
-        <PHON kindOf="standard">niqan kiŋal pusu qħuni nunuħ ka ŋaŋuʦ pjasanptasan</PHON>
+        <FORM kindOf="original">Niqan kingal pusu qhuni nunuh ka nganguc pyasan.</FORM>
+        <PHON kindOf="original">niqan kiŋal pusu qħuni nunuħ ka ŋaŋuʦ pjasan</PHON>
+        <FORM kindOf="standard">Niqan kingal pusu qhuni nunuh ka nganguc pyasan.</FORM>
+        <PHON kindOf="standard">niqan kiŋal pusu qħuni nunuħ ka ŋaŋuʦ pjasan</PHON>
         <TRANSL xml:lang="zho">室外有棵榕樹。</TRANSL>
         <W id="644-645">
             <FORM kindOf="original">Niqan</FORM>
@@ -5213,10 +5209,12 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_644-651.wav" url="https://web.klokah.tw/ninew/sound/22/03/03-C-2-7.mp3" start="0" end="1.13"/>
         </W>
         <W id="644-652">
-            <FORM kindOf="original">pyasan/ptasan</FORM>
-            <PHON kindOf="original">pjasanptasan</PHON>
-            <FORM kindOf="standard">pyasan/ptasan</FORM>
-            <PHON kindOf="standard">pjasanptasan</PHON>
+            <FORM kindOf="original">pyasan</FORM>
+            <PHON kindOf="original">pjasan</PHON>
+            <FORM kindOf="original" ver="alt">ptasan</FORM>
+            <FORM kindOf="standard">pyasan</FORM>
+            <PHON kindOf="standard">pjasan</PHON>
+            <FORM kindOf="standard" ver="alt">ptasan</FORM>
             <TRANSL xml:lang="zho">教室；學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_644-652.wav" url="https://web.klokah.tw/ninew/sound/22/03/03-C-2-8.mp3" start="0" end="2.84"/>
         </W>
@@ -9655,10 +9653,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1196.wav" url="https://web.klokah.tw/ninew/sound/22/04/08-B-2.mp3" start="0" end="14.65"/>
     </S>
     <S id="1207">
-        <FORM kindOf="original">Alaw pklu nami msangay ka pyasan/ptasan ciida.</FORM>
-        <PHON kindOf="original">alaw pklu nami msaŋaj ka pjasanptasan ʦiida</PHON>
-        <FORM kindOf="standard">Alaw pklu nami msangay ka pyasan/ptasan ciida.</FORM>
-        <PHON kindOf="standard">alaw pklu nami msaŋaj ka pjasanptasan ʦiida</PHON>
+        <FORM kindOf="original">Alaw pklu nami msangay ka pyasan ciida.</FORM>
+        <PHON kindOf="original">alaw pklu nami msaŋaj ka pjasan ʦiida</PHON>
+        <FORM kindOf="standard">Alaw pklu nami msangay ka pyasan ciida.</FORM>
+        <PHON kindOf="standard">alaw pklu nami msaŋaj ka pjasan ʦiida</PHON>
         <TRANSL xml:lang="zho">因為當時我們正逢學校放假。</TRANSL>
         <W id="1207-1208">
             <FORM kindOf="original">Alaw</FORM>
@@ -9701,10 +9699,12 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1207-1212.wav" url="https://web.klokah.tw/ninew/sound/22/04/08-C-3-5.mp3" start="0" end="0.82"/>
         </W>
         <W id="1207-1213">
-            <FORM kindOf="original">pyasan/ptasan</FORM>
-            <PHON kindOf="original">pjasanptasan</PHON>
-            <FORM kindOf="standard">pyasan/ptasan</FORM>
-            <PHON kindOf="standard">pjasanptasan</PHON>
+            <FORM kindOf="original">pyasan</FORM>
+            <PHON kindOf="original">pjasan</PHON>
+            <FORM kindOf="original" ver="alt">ptasan</FORM>
+            <FORM kindOf="standard">pyasan</FORM>
+            <PHON kindOf="standard">pjasan</PHON>
+            <FORM kindOf="standard" ver="alt">ptasan</FORM>
             <TRANSL xml:lang="zho">學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1207-1213.wav" url="https://web.klokah.tw/ninew/sound/22/04/08-C-3-6.mp3" start="0" end="3.08"/>
         </W>
@@ -10211,13 +10211,6 @@
             <PHON kindOf="standard">nanaq</PHON>
             <TRANSL xml:lang="zho">自己</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1271-1276.wav" url="https://web.klokah.tw/ninew/sound/22/04/09-C-4-5.mp3" start="0" end="1.21"/>
-        </W>
-        <W id="1271-1277">
-            <FORM kindOf="original">.</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">.</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">。</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1271.wav" url="https://web.klokah.tw/ninew/sound/22/04/09-B-4.mp3" start="0" end="4.3"/>
     </S>
@@ -10838,10 +10831,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1348.wav" url="https://web.klokah.tw/ninew/sound/22/05/02-B-1.mp3" start="0" end="4.61"/>
     </S>
     <S id="1355">
-        <FORM kindOf="original">Wada tlaman pyasan/ptasan hiya ka dhiya.</FORM>
-        <PHON kindOf="original">wada tlaman pjasanptasan ħija ka dħija</PHON>
-        <FORM kindOf="standard">Wada tlaman pyasan/ptasan hiya ka dhiya.</FORM>
-        <PHON kindOf="standard">wada tlaman pjasanptasan ħija ka dħija</PHON>
+        <FORM kindOf="original">Wada tlaman pyasan hiya ka dhiya.</FORM>
+        <PHON kindOf="original">wada tlaman pjasan ħija ka dħija</PHON>
+        <FORM kindOf="standard">Wada tlaman pyasan hiya ka dhiya.</FORM>
+        <PHON kindOf="standard">wada tlaman pjasan ħija ka dħija</PHON>
         <TRANSL xml:lang="zho">他們到運動場上。</TRANSL>
         <W id="1355-1356">
             <FORM kindOf="original">Wada</FORM>
@@ -10860,10 +10853,12 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1355-1357.wav" url="https://web.klokah.tw/ninew/sound/22/05/02-C-2-2.mp3" start="0" end="1.23"/>
         </W>
         <W id="1355-1358">
-            <FORM kindOf="original">pyasan/ptasan</FORM>
-            <PHON kindOf="original">pjasanptasan</PHON>
-            <FORM kindOf="standard">pyasan/ptasan</FORM>
-            <PHON kindOf="standard">pjasanptasan</PHON>
+            <FORM kindOf="original">pyasan</FORM>
+            <PHON kindOf="original">pjasan</PHON>
+            <FORM kindOf="original" ver="alt">ptasan</FORM>
+            <FORM kindOf="standard">pyasan</FORM>
+            <PHON kindOf="standard">pjasan</PHON>
+            <FORM kindOf="standard" ver="alt">ptasan</FORM>
             <TRANSL xml:lang="zho">學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1355-1358.wav" url="https://web.klokah.tw/ninew/sound/22/05/02-C-2-3.mp3" start="0" end="2.91"/>
         </W>
@@ -11266,14 +11261,6 @@
             <PHON kindOf="standard">na</PHON>
             <TRANSL xml:lang="zho">[屬]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1398-1408.wav" url="https://web.klokah.tw/ninew/sound/22/05/03-C-2-10.mp3" start="0" end="0.65"/>
-        </W>
-        <W id="1398-1409">
-            <FORM kindOf="original">,</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">,</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">，</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1398-1409.wav" url="https://web.klokah.tw/ninew/sound/22/05/03-C-2-11.mp3" start="0" end="3.27"/>
         </W>
         <W id="1398-1410">
             <FORM kindOf="original">maku bay/balay</FORM>
@@ -13194,13 +13181,6 @@
             <TRANSL xml:lang="zho">[助]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1642-1649.wav" url="https://web.klokah.tw/ninew/sound/22/05/08-C-4-7.mp3" start="0" end="0.68"/>
         </W>
-        <W id="1642-1650">
-            <FORM kindOf="original">.</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">.</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">。</TRANSL>
-        </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1642.wav" url="https://web.klokah.tw/ninew/sound/22/05/08-B-4.mp3" start="0" end="3.97"/>
     </S>
     <S id="1651">
@@ -14440,14 +14420,6 @@
             <PHON kindOf="standard">ħija</PHON>
             <TRANSL xml:lang="zho">那裡</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1792-1805.wav" url="https://web.klokah.tw/ninew/sound/22/06/01-C-6-13.mp3" start="0" end="0.82"/>
-        </W>
-        <W id="1792-1806">
-            <FORM kindOf="original">,</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">,</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">，</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_1792-1806.wav" url="https://web.klokah.tw/ninew/sound/22/06/01-C-6-14.mp3" start="0" end="0.8"/>
         </W>
         <W id="1792-1807">
             <FORM kindOf="original">sai</FORM>
@@ -17466,10 +17438,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2179.wav" url="https://web.klokah.tw/ninew/sound/22/06/08-B-3.mp3" start="0" end="3.01"/>
     </S>
     <S id="2184">
-        <FORM kindOf="original">"Laqi su mdrumuc smluhay mi muru waya mniq pyasan/ptasan ka isu."</FORM>
-        <PHON kindOf="original">laqi su mdɾumuʦ smluħaj mi muɾu waja mniq pjasanptasan ka isu</PHON>
-        <FORM kindOf="standard">"Laqi su mdrumuc smluhay mi muru waya mniq pyasan/ptasan ka isu."</FORM>
-        <PHON kindOf="standard">laqi su mdɾumuʦ smluħaj mi muɾu waja mniq pjasanptasan ka isu</PHON>
+        <FORM kindOf="original">"Laqi su mdrumuc smluhay mi muru waya mniq pyasan ka isu."</FORM>
+        <PHON kindOf="original">laqi su mdɾumuʦ smluħaj mi muɾu waja mniq pjasan ka isu</PHON>
+        <FORM kindOf="standard">"Laqi su mdrumuc smluhay mi muru waya mniq pyasan ka isu."</FORM>
+        <PHON kindOf="standard">laqi su mdɾumuʦ smluħaj mi muɾu waja mniq pjasan ka isu</PHON>
         <TRANSL xml:lang="zho">＂你在學校是個努力讀書和遵守規矩的小孩。＂</TRANSL>
         <W id="2184-2185">
             <FORM kindOf="original">Laqi</FORM>
@@ -17536,10 +17508,12 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2184-2192.wav" url="https://web.klokah.tw/ninew/sound/22/06/08-C-4-8.mp3" start="0" end="1.01"/>
         </W>
         <W id="2184-2193">
-            <FORM kindOf="original">pyasan/ptasan</FORM>
-            <PHON kindOf="original">pjasanptasan</PHON>
-            <FORM kindOf="standard">pyasan/ptasan</FORM>
-            <PHON kindOf="standard">pjasanptasan</PHON>
+            <FORM kindOf="original">pyasan</FORM>
+            <PHON kindOf="original">pjasan</PHON>
+            <FORM kindOf="original" ver="alt">ptasan</FORM>
+            <FORM kindOf="standard">pyasan</FORM>
+            <PHON kindOf="standard">pjasan</PHON>
+            <FORM kindOf="standard" ver="alt">ptasan</FORM>
             <TRANSL xml:lang="zho">學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2184-2193.wav" url="https://web.klokah.tw/ninew/sound/22/06/08-C-4-9.mp3" start="0" end="2.96"/>
         </W>
@@ -18010,10 +17984,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2238.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-B-1.mp3" start="0" end="30.94"/>
     </S>
     <S id="2252">
-        <FORM kindOf="original">So nii ka pnkdiyax cka hidaw pyasan/ptasan hu?</FORM>
-        <PHON kindOf="original">so nii ka pnkdijax ʦka ħidaw pjasanptasan ħu</PHON>
-        <FORM kindOf="standard">So nii ka pnkdiyax cka hidaw pyasan/ptasan hu?</FORM>
-        <PHON kindOf="standard">so nii ka pnkdijax ʦka ħidaw pjasanptasan ħu</PHON>
+        <FORM kindOf="original">So nii ka pnkdiyax cka hidaw pyasan hu?</FORM>
+        <PHON kindOf="original">so nii ka pnkdijax ʦka ħidaw pjasan ħu</PHON>
+        <FORM kindOf="standard">So nii ka pnkdiyax cka hidaw pyasan hu?</FORM>
+        <PHON kindOf="standard">so nii ka pnkdijax ʦka ħidaw pjasan ħu</PHON>
         <TRANSL xml:lang="zho">這些是學校準備的營養午餐嗎？</TRANSL>
         <W id="2252-2253">
             <FORM kindOf="original">So</FORM>
@@ -18056,10 +18030,12 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2252-2257.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-2-5.mp3" start="0" end="1.21"/>
         </W>
         <W id="2252-2258">
-            <FORM kindOf="original">pyasan/ptasan</FORM>
-            <PHON kindOf="original">pjasanptasan</PHON>
-            <FORM kindOf="standard">pyasan/ptasan</FORM>
-            <PHON kindOf="standard">pjasanptasan</PHON>
+            <FORM kindOf="original">pyasan</FORM>
+            <PHON kindOf="original">pjasan</PHON>
+            <FORM kindOf="original" ver="alt">ptasan</FORM>
+            <FORM kindOf="standard">pyasan</FORM>
+            <PHON kindOf="standard">pjasan</PHON>
+            <FORM kindOf="standard" ver="alt">ptasan</FORM>
             <TRANSL xml:lang="zho">學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2252-2258.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-2-6.mp3" start="0" end="2.43"/>
         </W>
@@ -18074,10 +18050,10 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2252.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-B-2.mp3" start="0" end="12.68"/>
     </S>
     <S id="2260">
-        <FORM kindOf="original">Kiya hmi! So nii pnsramal na ka kdiyaxan pyasan/ptasan.</FORM>
-        <PHON kindOf="original">kija ħmi so nii pnsɾamal na ka kdijaxan pjasanptasan</PHON>
-        <FORM kindOf="standard">Kiya hmi! So nii pnsramal na ka kdiyaxan pyasan/ptasan.</FORM>
-        <PHON kindOf="standard">kija ħmi so nii pnsɾamal na ka kdijaxan pjasanptasan</PHON>
+        <FORM kindOf="original">Kiya hmi! So nii pnsramal na ka kdiyaxan pyasan.</FORM>
+        <PHON kindOf="original">kija ħmi so nii pnsɾamal na ka kdijaxan pjasan</PHON>
+        <FORM kindOf="standard">Kiya hmi! So nii pnsramal na ka kdiyaxan pyasan.</FORM>
+        <PHON kindOf="standard">kija ħmi so nii pnsɾamal na ka kdijaxan pjasan</PHON>
         <TRANSL xml:lang="zho">是的！這些是學校為我們準備的食物。</TRANSL>
         <W id="2260-2261">
             <FORM kindOf="original">kiya</FORM>
@@ -18144,10 +18120,12 @@
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2260-2268.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-3-8.mp3" start="0" end="1.16"/>
         </W>
         <W id="2260-2269">
-            <FORM kindOf="original">pyasan/ptasan</FORM>
-            <PHON kindOf="original">pjasanptasan</PHON>
-            <FORM kindOf="standard">pyasan/ptasan</FORM>
-            <PHON kindOf="standard">pjasanptasan</PHON>
+            <FORM kindOf="original">pyasan</FORM>
+            <PHON kindOf="original">pjasan</PHON>
+            <FORM kindOf="original" ver="alt">ptasan</FORM>
+            <FORM kindOf="standard">pyasan</FORM>
+            <PHON kindOf="standard">pjasan</PHON>
+            <FORM kindOf="standard" ver="alt">ptasan</FORM>
             <TRANSL xml:lang="zho">學校</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2260-2269.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-3-9.mp3" start="0" end="2.41"/>
         </W>
@@ -18246,14 +18224,6 @@
             <PHON kindOf="standard">mtŋi</PHON>
             <TRANSL xml:lang="zho">飽</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2277-2281.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-5-4.mp3" start="0" end="0.99"/>
-        </W>
-        <W id="2277-2282">
-            <FORM kindOf="original">,</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">,</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">，</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2277-2282.wav" url="https://web.klokah.tw/ninew/sound/22/06/09-C-5-5.mp3" start="0" end="0.82"/>
         </W>
         <W id="2277-2283">
             <FORM kindOf="original">wada</FORM>
@@ -21923,13 +21893,6 @@
             <PHON kindOf="standard">mŋaɾi</PHON>
             <TRANSL xml:lang="zho">九</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_2737-2746.wav" url="https://web.klokah.tw/ninew/sound/22/07/07-C-4-9.mp3" start="0" end="2.02"/>
-        </W>
-        <W id="2737-2747">
-            <FORM kindOf="original">...,</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">...,</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">…</TRANSL>
         </W>
         <W id="2737-2748">
             <FORM kindOf="original">akay</FORM>
@@ -28178,13 +28141,6 @@
             <PHON kindOf="standard">kana</PHON>
             <TRANSL xml:lang="zho">都；全部</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3511-3528.wav" url="https://web.klokah.tw/ninew/sound/22/08/08-C-3-17.mp3" start="0" end="1.64"/>
-        </W>
-        <W id="3511-3529">
-            <FORM kindOf="original">.</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">.</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">我</TRANSL>
         </W>
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_3511.wav" url="https://web.klokah.tw/ninew/sound/22/08/08-B-3.mp3" start="0" end="13.45"/>
     </S>
@@ -37593,14 +37549,6 @@
             <PHON kindOf="standard">ʦiida</PHON>
             <TRANSL xml:lang="zho">當時</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4702-4705.wav" url="https://web.klokah.tw/ninew/sound/22/09/09-C-3-3.mp3" start="0" end="1.71"/>
-        </W>
-        <W id="4702-4706">
-            <FORM kindOf="original">,</FORM>
-            <PHON kindOf="original"/>
-            <FORM kindOf="standard">,</FORM>
-            <PHON kindOf="standard"/>
-            <TRANSL xml:lang="zho">新娘</TRANSL>
-            <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Duda_Seediq_4702-4706.wav" url="https://web.klokah.tw/ninew/sound/22/09/09-C-3-4.mp3" start="0" end="2.0"/>
         </W>
         <W id="4702-4707">
             <FORM kindOf="original">pbbuway</FORM>

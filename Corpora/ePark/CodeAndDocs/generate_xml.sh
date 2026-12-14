@@ -70,13 +70,16 @@ step "7  clean_xml"
 step "8  audio layer from frozen/audio_layer.tsv.gz (apply_audio_layer.py)"
 "$PY" apply_audio_layer.py --xml-dir Final_XML --table frozen/audio_layer.tsv.gz --corrections corrections.tsv
 
-# README step 7 also runs cleanup_empty_words.py here. It is left out: the XML published before the re-port keeps
-# all 126,239 source word rows, including 90 punctuation-only words without a recording that it would remove.
+# README step 7 also runs cleanup_empty_words.py here. It is left out: step 10b drops every punctuation-only word
+# row (card r3-punct), with or without a recording, and keeps the recordings as untranscribed audio.
 step "9  picture-book recording URLs: sound// -> sound/ (fix_audio_urls.py)"
 "$PY" fix_audio_urls.py --xml-dir Final_XML
 
 step "10 question-mark spacing (fix_question_mark_spacing.py)"
 "$PY" fix_question_mark_spacing.py --final_xml_dir Final_XML > "$REPORTS/10_fix_question_mark_spacing.log"
+
+step "10b alternatives in nine-level sentences; punctuation-only words dropped (resolve_alternatives.py)"
+"$PY" resolve_alternatives.py --xml-dir Final_XML --report "$REPORTS/10b_resolve_alternatives.tsv"
 
 step "11 standard tier and PHON (standardize_and_phonology.py)"
 "$PY" standardize_and_phonology.py --xml-dir Final_XML --formosanbank "$FB" --reports "$REPORTS/standardize" \
