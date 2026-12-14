@@ -79,7 +79,7 @@ IF	392	CONVERT	OV	voice: NTU point D referential/instrumental = the variable 4th
 NCM	360	CONVERT	PN	maintainer vocabulary ruling v5 (per your note: fold name markers into PN; your button said PNM — flagged for confirmation) 2026-11-11	zho twin: 人名標記×42; 類別詞×20 | row-approved 2026-11-11	
 REC	332	CONVERT	RECP	NTU point F.iv departure; back to Leipzig RECP per maintainer 2026-11-11	zho twin: 交互×182; 重現×65	"Kanakanavu→MULT (card B 2026-11-15: ""Let's do REC->ITER, 重現->ITER except for when they gloss 'arup, which gets glossed RECP."" Grammar: ma-...-n = 十倍數 tens circumfix, 表3.12 PDF 63; ⟨n⟩ is the numeral multiplicative; ⚠ the 1 'arup token is wrongly ITER until the form-conditioned exception is implementable) | switched ITER->MULT per maintainer 2026-11-15: ""I would have chosen MULT."""
 P	320	KEEP	P	"Leipzig: listed; standard tier keeps it | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c13: chose ""Change to PL"" (NTU English P means plural: zho twin 複數)"	zho twin: 複數×286; 複雜×2 | Rukai P = plural (zho twin 複數 150/152 M-level, 2026-12-14); Seediq P (p-, zho twin P ×8) is not plural and stays	Rukai→PL
-FAC	316	UNDECIDED		undocumented; definition needed	zho twin: 表事實×147; 事實貌×1	
+FAC	316	KEEP	FAC	"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_fac: chose ""Register FAC ""factual"" and convert""; Sakizaya 語法概論 PDF p.109: -ay 表事實; Amis (Xiuguluan) 語法概論 PDF p.95: -ay 實現語氣"	zho twin: 表事實×147; 事實貌×1 | Sakizaya and Amis -ay	
 NI	312	UNDECIDED		undocumented; definition needed		
 FO	308	CONVERT	OBL	"maintainer 2026-11-17 (case page Rukai note #3/#4): ""BN->NOM"" / ""BG, 附著屬格 -> GEN; FO, 自由斜格 -> OBL. Please point this out in notes and caveats for this corpus."" All tokens are Rukai (dru)"	zho twin: 自由斜格×302; 自由主題格×4 — free oblique	
 PI	302	UNDECIDED		undocumented; definition needed		
@@ -91,7 +91,7 @@ INCL	254	KEEP	INCL	Leipzig: listed; standard tier keeps it	zho twin: 包含×231
 TA	246	UNDECIDED		undocumented; definition needed	zho twin: 採×1; T×1	
 AN	246	UNDECIDED		undocumented; definition needed	zho twin: 處焦×4	
 處所焦點	240	CONVERT	LV	full form of 處焦 (same code); voice standard LV	"maintainer 2026-11-15 (unvoiced-verbs audit, card unv_conversion_r2): ""go ahead and update and make a PR""; full form missed by the 2026-11-11 inventory; NTU Grammar section (+ Stories, Sentences)"	"Kavalan→PV (maintainer 2026-11-11: ""Kavalan UV -> PV is approved"" — Kavalan has 2 voices; its -an voice converts by function; NTU Kavalan zho tier writes it 處焦 ×580+)"
-MOD	236	UNDECIDED		undocumented; definition needed	zho twin: 情態×229	
+MOD	236	KEEP	MOD	"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_mod: chose ""Register MOD ""modal (category)"" and convert 情態"""	zho twin: 情態×229 | Rukai only; follows the value code (NEC.MOD, POSS.MOD, WOD.MOD)	
 X	234	UNDECIDED		undocumented; definition needed	zho twin: 反正×2	
 MAZA	234	UNDECIDED		undocumented; definition needed		
 EXCL	228	KEEP	EXCL	Leipzig: listed; standard tier keeps it	zho twin: 排除×209; 主格×2	
@@ -225,7 +225,7 @@ TO	10	UNDECIDED		undocumented; definition needed
 KAVA	9	UNDECIDED		undocumented; definition needed	zho twin: K主焦A×9	
 3SGGEN	8	UNDECIDED		"undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose ""Insert the separators (one row per block)"""	zho twin: 3SG屬格×2	Kavalan→3SG.GEN Saisiyat→3SG.GEN Sakizaya→3SG.GEN Seediq→3SG.GEN
 MK	8	UNDECIDED		undocumented; definition needed		
-EXSIT	8	UNDECIDED		undocumented; definition needed	zho twin: 存在×6; 存在詞×2	
+EXSIT	8	UNDECIDED		"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	zho twin: 存在×6; 存在詞×2 | misspelling of EXIST (Seediq waga, uka; Sakizaya iza, izaw)	Seediq→EXIST Sakizaya→EXIST
 KN	8	UNDECIDED		undocumented; definition needed		
 MANA	8	UNDECIDED		undocumented; definition needed		
 TAKA	8	UNDECIDED		undocumented; definition needed		
@@ -276,7 +276,7 @@ K	4	UNDECIDED		undocumented; definition needed
 MN	4	UNDECIDED		undocumented; definition needed		
 1IPLNOM	4	UNDECIDED		"undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose ""Insert the separators (one row per block)"" + note ""1IPLNOM->1PL.INCL.NOM"""		Seediq→1PL.INCL.NOM Kanakanavu→1PL.INCL.NOM
 MP	4	UNDECIDED		undocumented; definition needed		
-EXIXT	4	UNDECIDED		undocumented; definition needed	zho twin: 存在×4	
+EXIXT	4	UNDECIDED		"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	zho twin: 存在×4 | misspelling of EXIST (Tsou ea)	Tsou→EXIST
 EMPH	4	UNDECIDED		undocumented; definition needed	zho twin: 強調×4	
 NAKI	4	UNDECIDED		undocumented; definition needed		
 TI	4	UNDECIDED		undocumented; definition needed		
@@ -641,12 +641,12 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 排除	287	CONVERT	EXCL	"maintainer 2026-11-16 (unvoiced-verbs audit round 8, ntu_in_ex_r8): ""Approved EXCEPT for the -in/=en suffix in Kanakanavu, which should be glossed as #IN."""	eng twin: EXCL×209	
 中性格	273	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-kkv-neu-2: chose ""1SG.NOM (the Kanakanavu grammar: iku is the free nominative)"""	"eng twin: NEU×273 | maintainer 2026-11-18: ""Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline."" (case page mapping tables, v36) — NEU registered (approved vocabulary: NEU (Atayal))"	Atayal→NEU Kanakanavu→NOM
 被動	272	UNDECIDED		"maintainer 2026-11-29 (double-duty page N5): ""Map 被動/被動式 → PASS (joins the same queued batch as N1)""; Rukai-only in the data"	eng twin: PASS×264	Rukai→PASS
-情態	236	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: MOD×229	
+情態	236	CONVERT	MOD	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_mod: chose ""Register MOD ""modal (category)"" and convert 情態"""	eng twin: MOD×229 | Rukai only; eng twin MOD 115/115	
 有	216	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: EXIST×16	
 主題標記	214	CONVERT	TOP	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin: TOP×190 | eng twin agrees (2026-12-14): Rukai 83/83; Sakizaya 12/12; left as is (twin disagrees or none): Seediq 0/0	Seediq→主題標記
 進行貌	210	CONVERT	PROG	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), card c1 note: ""Yes, where that conversion would be the normal conversion of that Chinese gloss code."" + rule (chat 2026-12-14): ""#1 by itself is definitive unless any of 2-4 point the opposite direction."""	eng twin: PROG×72 | eng twin agrees (2026-12-14): Kanakanavu 1/1; Tsou 35/35; left as is (twin disagrees or none): Seediq 0/0	Seediq→進行貌
 交互	206	CONVERT	RECP	approved on the derivational decision page 2026-11-15 (DerivationalMorphology.md card A)	eng twin: REC×182	
-表事實	206	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: FAC×147	
+表事實	206	CONVERT	FAC	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_fac: chose ""Register FAC ""factual"" and convert""; Sakizaya 語法概論 PDF p.109: -ay 表事實; Amis (Xiuguluan) 語法概論 PDF p.95: -ay 實現語氣"	eng twin: FAC×147 | Sakizaya -ay; eng twin FAC 90/90	
 未來式	204	CONVERT	FUT	"approved on the derivational decision page 2026-11-15 (card M5) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: FUT×187	
 指焦	187	CONVERT	OV	pairs RF×176; 4th voice; maintainer 2026-11-11: OV	eng twin: RF×176	
 所有	180	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: POSS×68	
@@ -717,7 +717,7 @@ T主焦A	15	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng t
 補語連接詞	12	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: COMP×12	
 非事實	12	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: NFAC×10	
 勸告式	12	CONVERT	HORT	"approved on the derivational decision page 2026-11-15 (card M4) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages.""; maintainer 2026-11-26, Thao page card H1: ""HORT"""	eng twin: HOR×8	
-連擊詞	10	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: LNK×10	
+連擊詞	10	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	eng twin: LNK×10 | same-sound misspelling of 連繫詞; converted only in the language(s) whose eng twin agrees	Bunun→LNK
 受惠焦	10	CONVERT	OV	benefactive (pairs BF; cf. s44 受惠焦點 ruling) → OV (2026-11-11)	eng twin: BF×10	
 工具格	10	UNDECIDED		"zho-tier code; Latin target per g4 pending decision | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), card ge-ins: chose ""Use the proposal: INS (工具格 row → CONVERT INS; add a 工格 → INS row)"""	eng twin: INS×10	Atayal→INS
 屬人	10	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: HUM×8	
@@ -777,3 +777,23 @@ Prf	52	CONVERT	PFV	"maintainer 2026-12-14, uncoded function glosses page (3jik3G
 表條件	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Sakizaya→COND
 重覆	4	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Kanakanavu→RED Saisiyat→RED
 關代	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_small: chose ""Convert the listed rows"""	converted only in the languages whose eng twin agrees (2026-12-14); other languages left as is	Rukai→REL
+事實貌	2	CONVERT	FAC	"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_fac: chose ""Register FAC ""factual"" and convert""; Sakizaya 語法概論 PDF p.109: -ay 表事實; Amis (Xiuguluan) 語法概論 PDF p.95: -ay 實現語氣"	Sakizaya -ay; eng twin FAC	
+疑問慈	8	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 疑問詞; converted only in the language(s) whose eng twin agrees	Kanakanavu→Q
+不定	6	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 否定; converted only in the language(s) whose eng twin agrees	Bunun→NEG
+煮焦	4	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 主焦; converted only in the language(s) whose eng twin agrees	Kanakanavu→AV
+與助詞	6	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 語助詞; converted only in the language(s) whose eng twin agrees	Tsou→PART Seediq→PART
+主個	4	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 主格; converted only in the language(s) whose eng twin agrees	Amis→NOM Kanakanavu→NOM
+主隔	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 主格; converted only in the language(s) whose eng twin agrees	Atayal→NOM
+主教	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 主焦; converted only in the language(s) whose eng twin agrees	Bunun→AV
+主角	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 主焦; converted only in the language(s) whose eng twin agrees	Bunun→AV
+主交	6	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 主焦; converted only in the language(s) whose eng twin agrees	Atayal→AV
+飛實現	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 非實現; converted only in the language(s) whose eng twin agrees	Kanakanavu→IRR
+進行冒	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 進行貌; converted only in the language(s) whose eng twin agrees	Tsou→PROG
+近行貌	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 進行貌; converted only in the language(s) whose eng twin agrees	Tsou→PROG
+受教	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 受焦; converted only in the language(s) whose eng twin agrees	Seediq→PV
+處隔	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 處格; converted only in the language(s) whose eng twin agrees	Bunun→LOC
+處個	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 處格; converted only in the language(s) whose eng twin agrees	Kavalan→LOC
+斜個	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 斜格; converted only in the language(s) whose eng twin agrees	Rukai→OBL
+捕語詞	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 補語詞; converted only in the language(s) whose eng twin agrees	Bunun→COMP
+否訂	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 否定; converted only in the language(s) whose eng twin agrees	Tsou→NEG
+處交	2	UNDECIDED		"maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	same-sound misspelling of 處焦; converted only in the language(s) whose eng twin agrees	Atayal→LV
