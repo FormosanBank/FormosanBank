@@ -331,3 +331,17 @@ class TestWholeFileRecording:
         rec = corpus_counts.analyze_root(self._root(10))
         assert (rec["transcribed_audio_count"], rec["untranscribed_audio_count"]) == (1, 0)
         assert corpus_counts.file_word_count(self._root(10)) == 10
+
+    def test_short_text_words_count_as_transcribed_words(self):
+        assert corpus_counts.analyze_root(self._root(10))["transcribed_words"] == 10
+
+    def test_long_text_words_are_not_transcribed_words(self):
+        assert corpus_counts.analyze_root(self._root(30))["transcribed_words"] == 0
+
+    def test_sentence_clips_count_only_their_own_words(self):
+        root = ET.fromstring(
+            '<TEXT id="t"><AUDIO file="whole.wav"/>'
+            '<S id="s1"><FORM kindOf="original">a b c</FORM><AUDIO file="s1.wav"/></S>'
+            '<S id="s2"><FORM kindOf="original">d e</FORM></S></TEXT>'
+        )
+        assert corpus_counts.analyze_root(root)["transcribed_words"] == 3

@@ -214,6 +214,11 @@ def analyze_root(root) -> dict:
             record["glossed_words"] += n
 
     transcribed, untranscribed = split_audio_elements(root)
+    # A short text's whole-file recording counts as transcribed (split_audio_elements),
+    # and so do its words (maintainer, 2026-12-14, round 7: "Also count those words as
+    # transcribed words"). Its sentences have no recordings, so none were counted above.
+    if any(e in transcribed for e in root.findall("AUDIO")):
+        record["transcribed_words"] = record["word_count"]
     record["transcribed_audio_count"] = len(transcribed)
     record["untranscribed_audio_count"] = len(untranscribed)
     record["word_elements"] = len(root.findall(".//W"))
