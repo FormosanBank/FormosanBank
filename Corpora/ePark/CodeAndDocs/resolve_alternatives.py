@@ -46,6 +46,16 @@ The maintainer's words behind each part (decision page "ePark re-port: build que
    source put the space after the word instead of after the mark ("tu ;isu"), the space
    moves after the mark ("tu; isu"; r5-glue: "Move the space after the mark").
 
+5. Brackets the source added to a nine-level sentence, with matching bracketed Chinese
+   (r5-br-added: "Drop the content in the brackets, too, unless there is matching
+   bracketed Chinese (in which case, resurface)"). Five were ruled "Two sentences, one per
+   part" (r6-b-jianhe0, r6-b-jianhe638, r6-b-xiqun651, r6-b-zhiben663, r6-b-maolin281):
+   BRACKET_TWO_PARTS. The first part keeps the S id, the second is "<id>-part2"; each part
+   gets its own Formosan and Chinese, with a final mark added where the source has none;
+   the word rows and their recordings go with their part, and the sentence recording
+   becomes untranscribed audio. Wenshui Atayal S 3682 and Sakizaya S 617 were ruled "Keep
+   as printed" and are not touched.
+
 Every change is printed as a count; --report writes each one as a TSV row.
 """
 import argparse
@@ -78,6 +88,25 @@ GLUED = re.compile(r'(\S)\s+([;:!?,])(?=[^\s;:!?,.…"”」）)])')     # "tu ;
 BRACKET_ONLY_IN_S = {
     (NINE + '/Bunun/Junqun_Bunun.xml', '577'): ('own-row', '577-583', 'tamahudas'),
     (NINE + '/Puyuma/Jianhe_Puyuma.xml', '326'): ('in-row', '326-329', 'takesiyan'),
+}
+# r6 bracket cards, "Two sentences, one per part". Value: (the sentence as printed, its
+# Chinese as printed, (part 1, its Chinese), (part 2, its Chinese)).
+BRACKET_TWO_PARTS = {
+    (NINE + '/Puyuma/Jianhe_Puyuma.xml', '0'): (
+        "sinsi, 'inava u diya? (sinsi, 'inavayan!)", '老師還好嗎？（老師好！）',
+        ("sinsi, 'inava u diya?", '老師還好嗎？'), ("sinsi, 'inavayan!", '老師好！')),
+    (NINE + '/Puyuma/Jianhe_Puyuma.xml', '638'): (
+        "tu pakavi'asaw ku. (nana ku canguru', nana ku tiyalr.)", '我發燒了。（我頭痛，我肚子痛。）',
+        ("tu pakavi'asaw ku.", '我發燒了。'), ("nana ku canguru', nana ku tiyalr.", '我頭痛，我肚子痛。')),
+    (NINE + '/Puyuma/Xiqun_Puyuma.xml', '651'): (
+        "zemelretr ku. (nana ku tranguru', nana ku tiyalr.)", '我發燒了（我頭痛，我肚子痛）。',
+        ('zemelretr ku.', '我發燒了。'), ("nana ku tranguru', nana ku tiyalr.", '我頭痛，我肚子痛。')),
+    (NINE + '/Puyuma/Zhiben_Puyuma.xml', '663'): (
+        "tu pakavi'asaw ku(nana ku tranguru', nana ku tiyalr).", '我發燒了（我頭痛，我肚子痛）。',
+        ("tu pakavi'asaw ku.", '我發燒了。'), ("nana ku tranguru', nana ku tiyalr.", '我頭痛，我肚子痛。')),
+    (NINE + '/Rukai/Maolin_Rukai.xml', '281'): (
+        'denga ni(cengla daderane).', '再見了（路上小心）。',
+        ('denga ni.', '再見了。'), ('cengla daderane.', '路上小心。')),
 }
 EDGE = '.,!?;:"“”'
 
@@ -305,6 +334,49 @@ def bracket_only_in_s(s, rel, log):
     log.append((rel, s.get('id'), wid, 'word: bracket only in the sentence, put in the word row', old, wf.text))
 
 
+def bracket_two_parts(s, rel, leftover, log, counts):
+    """Split a sentence into the two parts of BRACKET_TWO_PARTS. True if it did."""
+    spec = BRACKET_TWO_PARTS.get((rel, s.get('id')))
+    if not spec:
+        return False
+    printed, printed_zho, parts = spec[0], spec[1], spec[2:]
+    where = f'{rel} S {s.get("id")}'
+    refuse_derived_tiers(s, where)
+    if (base_form(s).text or '') != printed:
+        sys.exit(f'{where}: reads {base_form(s).text!r}, expected {printed!r}')
+    zho = [t for t in s.findall('TRANSL') if t.get('{http://www.w3.org/XML/1998/namespace}lang') == 'zho']
+    if len(s.findall('TRANSL')) != 1 or len(zho) != 1 or zho[0].text != printed_zho:
+        sys.exit(f'{where}: expected one TRANSL, zho {printed_zho!r}')
+    words = s.findall('W')
+    wanted = [[w.strip(EDGE) for w in p[0].split()] for p in parts]
+    if [base_form(w).text for w in words] != wanted[0] + wanted[1]:
+        sys.exit(f'{where}: word rows {[base_form(w).text for w in words]} do not match the parts')
+    sa = s.find('AUDIO')
+    if sa is not None:
+        leftover.take(sa)
+    new = []
+    k = len(wanted[0])
+    for n, ((form, zh), ws) in enumerate(zip(parts, (words[:k], words[k:]))):
+        part = copy.deepcopy(s)
+        part.set('id', s.get('id') + ('' if n == 0 else '-part2'))
+        base_form(part).text = form
+        part.find('TRANSL').text = zh
+        keep = {w.get('id') for w in ws}
+        for w in part.findall('W'):
+            if w.get('id') not in keep:
+                part.remove(w)
+        log.append((rel, s.get('id'), part.get('id'), f'sentence: bracket part {n + 1} of 2 (r6)', printed, form))
+        new.append(part)
+    parent = s.getparent()
+    idx = parent.index(s)
+    for n, part in enumerate(new):
+        part.tail = s.tail
+        parent.insert(idx + n, part)
+    parent.remove(s)
+    counts['sentences split in two at a bracket'] += 1
+    return True
+
+
 def resolve_sentence(s, rel, root, leftover, log, counts):
     sform = base_form(s)
     text = sform.text or ''
@@ -445,7 +517,7 @@ def main():
     log = []
     counts = {'files changed': 0, 'words dropped': 0, 'recordings -> untranscribed': 0,
               'sentences: spelling variants only': 0, 'sentences split': 0, 'sentences made by splitting': 0,
-              'sentences: space before ; : ! ? , removed': 0}
+              'sentences: space before ; : ! ? , removed': 0, 'sentences split in two at a bracket': 0}
     for path in sorted(glob.glob(str(xml_dir / '**' / '*.xml'), recursive=True)):
         rel = os.path.relpath(path, xml_dir)
         tree = etree.parse(path)
@@ -458,6 +530,8 @@ def main():
             if is_word(s):
                 continue
             if rel.startswith(NINE):
+                if bracket_two_parts(s, rel, leftover, log, counts):
+                    continue
                 resolve_teang(s, rel, log)
                 resolve_optional_a(s, rel, log)
                 bracket_only_in_s(s, rel, log)

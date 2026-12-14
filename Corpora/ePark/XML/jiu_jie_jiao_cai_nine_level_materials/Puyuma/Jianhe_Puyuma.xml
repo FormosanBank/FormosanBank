@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma" xml:lang="pyu" source="九階教材 Jianhe_Puyuma" audio="diarized" copyright="CC BY-NC-SA 4.0" citation="Indigenous Languages Research and Development Foundation. (2020). 族語E樂園. https://web.klokah.tw/" BibTeX_citation="@misc{ePark, author = {Indigenous Languages Research and Development Foundation}, title = {族語E樂園}, year = {2020}, url = {https://web.klokah.tw/} }" glottocode="" dialect="Jianhe">
     <S id="0">
-        <FORM kindOf="original">sinsi, 'inava u diya? (sinsi, 'inavayan!)</FORM>
-        <PHON kindOf="original">sinsi ʔinava u dija sinsi ʔinavajan</PHON>
-        <FORM kindOf="standard">sinsi, 'inava u diya? (sinsi, 'inavayan!)</FORM>
-        <PHON kindOf="standard">sinsi [ʔ|ɦ]inava u ðija sinsi [ʔ|ɦ]inavajan</PHON>
-        <TRANSL xml:lang="zho">老師還好嗎？（老師好！）</TRANSL>
+        <FORM kindOf="original">sinsi, 'inava u diya?</FORM>
+        <PHON kindOf="original">sinsi ʔinava u dija</PHON>
+        <FORM kindOf="standard">sinsi, 'inava u diya?</FORM>
+        <PHON kindOf="standard">sinsi [ʔ|ɦ]inava u ðija</PHON>
+        <TRANSL xml:lang="zho">老師還好嗎？</TRANSL>
         <W id="0-1">
             <FORM kindOf="original">sinsi</FORM>
             <PHON kindOf="original">sinsi</PHON>
@@ -38,6 +38,13 @@
             <TRANSL xml:lang="zho">[虛]</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0-4.wav" url="https://web.klokah.tw/ninew/sound/04/01/01-C-1-4.mp3" start="0" end="2.09"/>
         </W>
+    </S>
+    <S id="0-part2">
+        <FORM kindOf="original">sinsi, 'inavayan!</FORM>
+        <PHON kindOf="original">sinsi ʔinavajan</PHON>
+        <FORM kindOf="standard">sinsi, 'inavayan!</FORM>
+        <PHON kindOf="standard">sinsi [ʔ|ɦ]inavajan</PHON>
+        <TRANSL xml:lang="zho">老師好！</TRANSL>
         <W id="0-5">
             <FORM kindOf="original">sinsi</FORM>
             <PHON kindOf="original">sinsi</PHON>
@@ -54,7 +61,6 @@
             <TRANSL xml:lang="zho">好</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0-6.wav" url="https://web.klokah.tw/ninew/sound/04/01/01-C-1-6.mp3" start="0" end="1.35"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0.wav" url="https://web.klokah.tw/ninew/sound/04/01/01-B-1.mp3" start="0" end="6.6"/>
     </S>
     <S id="7">
         <FORM kindOf="original">ai, 'inava ku!</FORM>
@@ -5374,11 +5380,11 @@
         <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_634.wav" url="https://web.klokah.tw/ninew/sound/04/03/04-B-4.mp3" start="0" end="2.24"/>
     </S>
     <S id="638">
-        <FORM kindOf="original">tu pakavi'asaw ku. (nana ku canguru', nana ku tiyalr.)</FORM>
-        <PHON kindOf="original">tu pakaviʔasaw ku nana ku ʦaŋuruʔ nana ku tijaɮ</PHON>
-        <FORM kindOf="standard">tu pakavi'asaw ku. (nana ku canguru', nana ku tiyalr.)</FORM>
-        <PHON kindOf="standard">tu pakavi[ʔ|ɦ]asaw ku nana ku ʦaŋuru[ʔ|ɦ] nana ku tijaɮ</PHON>
-        <TRANSL xml:lang="zho">我發燒了。（我頭痛，我肚子痛。）</TRANSL>
+        <FORM kindOf="original">tu pakavi'asaw ku.</FORM>
+        <PHON kindOf="original">tu pakaviʔasaw ku</PHON>
+        <FORM kindOf="standard">tu pakavi'asaw ku.</FORM>
+        <PHON kindOf="standard">tu pakavi[ʔ|ɦ]asaw ku</PHON>
+        <TRANSL xml:lang="zho">我發燒了。</TRANSL>
         <W id="638-639">
             <FORM kindOf="original">tu</FORM>
             <PHON kindOf="original">tu</PHON>
@@ -5403,6 +5409,13 @@
             <TRANSL xml:lang="zho">我</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_638-641.wav" url="https://web.klokah.tw/ninew/sound/04/03/04-C-5-3.mp3" start="0" end="1.15"/>
         </W>
+    </S>
+    <S id="638-part2">
+        <FORM kindOf="original">nana ku canguru', nana ku tiyalr.</FORM>
+        <PHON kindOf="original">nana ku ʦaŋuruʔ nana ku tijaɮ</PHON>
+        <FORM kindOf="standard">nana ku canguru', nana ku tiyalr.</FORM>
+        <PHON kindOf="standard">nana ku ʦaŋuru[ʔ|ɦ] nana ku tijaɮ</PHON>
+        <TRANSL xml:lang="zho">我頭痛，我肚子痛。</TRANSL>
         <W id="638-642">
             <FORM kindOf="original">nana</FORM>
             <PHON kindOf="original">nana</PHON>
@@ -5451,7 +5464,6 @@
             <TRANSL xml:lang="zho">肚子</TRANSL>
             <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_638-647.wav" url="https://web.klokah.tw/ninew/sound/04/03/04-C-5-9.mp3" start="0" end="1.4"/>
         </W>
-        <AUDIO file="jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_638.wav" url="https://web.klokah.tw/ninew/sound/04/03/04-B-5.mp3" start="0" end="6.46"/>
     </S>
     <S id="648">
         <FORM kindOf="original">a eman nanu kinasahar na lalinayan?</FORM>
