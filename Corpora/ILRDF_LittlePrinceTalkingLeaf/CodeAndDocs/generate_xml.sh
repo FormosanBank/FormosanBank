@@ -35,9 +35,23 @@ mkdir -p "$STAGE/XML"
 # 3. The shared cleaner (dashes, quotes, null glyphs, entities — POL-010/011/012).
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$STAGE/XML" --warnings_dir "$STAGE/reports"
 
-# 4. The standard tier: --copy for every file. Both books write Ortho113
-#    (maintainer, 2026-12-12, round-1 card 1: "Ortho113 for all 30").
-"$PY" "$FB/QC/utilities/standardize.py" --corpora_path "$STAGE/XML" --copy
+# 4. The standard tier: --copy for every file but Tsou. Both books write
+#    Ortho113 (maintainer, 2026-12-12, round-1 card 1: "Ortho113 for all 30").
+#    Tsou goes through the shared Tsou_113_113.tsv, which converts x typed for
+#    ʉ and removes accents (maintainer ruling, 2026-12-14: "Add Tsou_113_113.tsv
+#    (x → ʉ) as a shared table ...; the Tsou builds whose source is Ortho113
+#    (ePark, ILRDF_Dicts, Presidential_Apologies, ILRDF_LittlePrinceTalkingLeaf)
+#    pass it").
+for language_dir in "$STAGE/XML"/*/; do
+  [ "$(basename "$language_dir")" = Tsou ] && continue
+  "$PY" "$FB/QC/utilities/standardize.py" --corpora_path "$language_dir" --copy
+done
+"$PY" "$FB/QC/utilities/standardize.py" --corpora_path "$STAGE/XML/Tsou" \
+    --tsv_path "$FB/Orthographies/ConversionTables/Tsou_113_113.tsv"
+mkdir -p "$STAGE/reports"
+for warnings in "$STAGE/XML"/*/standardize_warnings.csv; do
+  [ -f "$warnings" ] && mv "$warnings" "$STAGE/reports/"
+done
 #    4a. (corpus-local) the standard FORM gets the original FORM's notes too
 #    (the Tsou translator's note; round-1 card 4: "in both tiers").
 "$PY" "$HERE/scripts/copy_notes_to_standard.py" --xml-dir "$STAGE/XML"

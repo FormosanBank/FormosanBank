@@ -98,7 +98,7 @@ The files in `CodeAndDocs/`:
    - Little Prince Yami S36: the source's first letter is a full-width `Ｍ` (U+FF2D); it becomes `M` (`Manakenakem`, as S37 and S62 spell the word), so the IPA reads it.
 2. `apply_manual_edits.py`: no-op (there is no `manual_edits.xml`).
 3. `clean_xml.py`: the shared cleaner. In this corpus it turns typographic apostrophes and quotes into ASCII (3,667 `’` → `'`), full-width punctuation into ASCII, every dash into `-`, `!!` into `!`, and in the Mandarin makes `＂` the only double quote.
-4. `standardize.py --copy`: the standard tier is a copy of the original tier. Both books write the official orthography (Ortho113).
+4. `standardize.py --copy`: the standard tier is a copy of the original tier. Both books write the official orthography (Ortho113). Tsou runs with `--tsv_path Orthographies/ConversionTables/Tsou_113_113.tsv` instead, which converts `x` typed for `ʉ` and removes accents; its two files have neither, so their standard tier is still an exact copy.
    - 4a. `scripts/copy_notes_to_standard.py`: the standard FORM of Tsou S31 gets the same `notes`.
 5. `add_phonology.py --orthography Ortho113`: IPA for both tiers. Files with `dialect="unknown"` use each Ortho113 table's `default` column.
    - 5a. `scripts/remove_standard_cjk_annotations.py --formosanbank-root <FB>`: removes the Chinese-only parenthetical glosses from the standard tier and rewrites the IPA without them. A group counts only if it holds a Chinese character and no Latin letter, so mixed glosses such as `(State of Tennessee田納西州)` stay. `--keep decisions/standard_keep_parentheses.tsv` spares the number units `(億)` and `(萬)` in Talking Leaf Saisiyat S3 (`3(億)7 siyen ban(萬)`, 370 million), which are part of the number, not glosses.
