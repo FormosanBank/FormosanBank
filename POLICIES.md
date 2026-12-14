@@ -791,6 +791,23 @@ when the same dialect has multiple subdialects."*
 The attribute is declared in `QC/validation/xml_template.xsd` (POL-053). No
 validator rule checks it.
 
+### POL-068 · RULED · 2026-12-14 · recordings directly under TEXT
+**An `AUDIO` directly under `TEXT` is a recording of the whole file.** It may
+sit beside sentences only when it is their recording: the file's `S` are its
+transcript and carry no `AUDIO` of their own (e.g. Wild-Lehmann-Kanakanavu's
+stories). A recording that belongs to no sentence (a leftover clip, or the clip
+of a sentence that was removed or split) goes in a file of its own beside its
+source file, `<name>_untranscribed.xml`: its `TEXT` copies the source file's
+attributes, its `id` adds `_untranscribed`, and it holds only `AUDIO` elements.
+
+Maintainer, 2026-12-14: *"well then they should be in different files. We
+previously had files that just contained untranscribed audio. An <AUDIO>
+attached to the XML root is assumed to cover the whole file. That's a thing to
+fix."*
+
+Enforced as SOFT finding **V173** (`file_audio_beside_sentence_audio`) in
+`validate_xml.py`.
+
 ---
 
 ## 4. Process
