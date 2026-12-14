@@ -81,7 +81,7 @@ def test_shield_idiom_replaces_escape_and_restore():
 # --- NA is not a rule; empty is --------------------------------------------
 
 def test_empty_replacement_still_deletes():
-    """Bunun `w`, Sakizaya `x` and Wakelin `?` rely on this."""
+    """Bunun `w` and Wakelin `?` rely on this."""
     assert convert([("w", "")], "awa") == "aa"
 
 

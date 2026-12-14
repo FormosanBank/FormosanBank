@@ -156,10 +156,30 @@ def test_source_corrections_are_explicit() -> None:
     assert "tnpusu;,“" in truku
 
 
+# Tsou x printed for ʉ, corrected in the standard tier only (maintainer ruling
+# 2026-10-16): section, printed word, standard word. The x comes out through
+# Orthographies/ConversionTables/Tsou_113_113.tsv; section 4's ; through
+# data/standard_corrections.tsv.
+TSOU_X_WORDS = [
+    ("1", "ahmxskʉ", "ahmʉskʉ"),
+    ("4", ";oyonatmopsx", "'oyonatmopsʉ"),
+    ("5", "tposx", "tposʉ"),
+    ("6", "hxpxhxpxxngx", "hʉpʉhʉpʉʉngʉ"),
+    ("16", "suezopx", "suezopʉ"),
+    ("25", "axt'ʉcʉ", "aʉt'ʉcʉ"),
+    ("27", "tmopsx", "tmopsʉ"),
+]
+
+
 def test_standard_corrections_change_only_the_standard_tier() -> None:
     rows = load_corrections(CODE_ROOT / "data" / "standard_corrections.tsv")
-    # Tsou x printed for ʉ: standard tier only (maintainer ruling 2026-10-16).
-    assert len(rows) == 7
+    assert [(r["section_id"], r["printed"], r["standard"]) for r in rows] == [
+        ("4", ";oyonatmops", "'oyonatmops")
+    ]
+    rows = [
+        {"section_id": section, "printed": printed, "standard": standard}
+        for section, printed, standard in TSOU_X_WORDS
+    ]
     root = ET.parse(xml_root() / "Tsou" / "Tsou.xml").getroot()
     for row in rows:
         sentence = root.find(f'S[@id="{row["section_id"]}"]')

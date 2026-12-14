@@ -269,8 +269,17 @@ assumed to be written in Ortho113** for all sixteen languages (maintainer,
 Ortho113 table, with the column chosen by each file's `dialect`.
 
 The standard tier is the original with accents removed (`standardize.py
---remove_accents`): no conversion table is applied, so the standard tier keeps
-the source's spelling.
+--remove_accents`), so it keeps the source's spelling, except in two languages
+that go through a shared conversion table:
+
+* **Puyuma** (Nanwang) writes `lr`, the 1994 spelling, which the official
+  orthography writes `ll`:
+  [`Puyuma_94_113.tsv`](../../Orthographies/ConversionTables/Puyuma_94_113.tsv)
+  converts it in 6,030 entries (e.g. `Alripay` → `Allipay`, `-agelr` →
+  `-agell`; `standard_root` follows).
+* **Tsou** types `x` for `ʉ`:
+  [`Tsou_113_113.tsv`](../../Orthographies/ConversionTables/Tsou_113_113.tsv)
+  converts it in 56 entries (e.g. `mxchx` → `mʉchʉ`).
 
 #### Source-side alternatives
 
@@ -333,8 +342,15 @@ The audio is not needed for the build. To fetch it, run
 To add phonology to these files yourself, from the repository root:
 
 ```bash
-python QC/utilities/standardize.py --corpora_path Corpora/ILRDF_Dicts/XML \
-    --remove_accents --ortho-path Orthographies/Ortho113
+for d in Corpora/ILRDF_Dicts/XML/*/; do
+    case "$(basename "$d")" in Puyuma|Tsou) continue ;; esac
+    python QC/utilities/standardize.py --corpora_path "$d" \
+        --remove_accents --ortho-path Orthographies/Ortho113
+done
+python QC/utilities/standardize.py --corpora_path Corpora/ILRDF_Dicts/XML/Puyuma \
+    --tsv_path Orthographies/ConversionTables/Puyuma_94_113.tsv --ortho-path Orthographies/Ortho113
+python QC/utilities/standardize.py --corpora_path Corpora/ILRDF_Dicts/XML/Tsou \
+    --tsv_path Orthographies/ConversionTables/Tsou_113_113.tsv --ortho-path Orthographies/Ortho113
 python QC/utilities/add_phonology.py --corpora_path Corpora/ILRDF_Dicts/XML \
     --orthography Ortho113
 ```
@@ -366,7 +382,7 @@ The steps, in order:
 6. `QC/cleaning/clean_xml.py`.
 7. `tidy_edge_spaces.py` — spaces next to punctuation at the edges of a form.
 8. `dictionary_format.py` — headword files: roots, voice, merged entries, bound forms.
-9. `QC/utilities/standardize.py --remove_accents --ortho-path Orthographies/Ortho113`.
+9. `QC/utilities/standardize.py --remove_accents --ortho-path Orthographies/Ortho113`, one language at a time; Puyuma with `--tsv_path Orthographies/ConversionTables/Puyuma_94_113.tsv` and Tsou with `--tsv_path Orthographies/ConversionTables/Tsou_113_113.tsv` instead.
 10. `QC/glossing/apply_gloss_standard.py --voice-attribute-only` — headword files: the standard FORM's voice.
 11. `QC/utilities/add_phonology.py --orthography Ortho113`.
 
@@ -593,14 +609,17 @@ Every table row names a record's id and the text it expects; the step stops
 if a row no longer matches. What it did to each record is written to
 `docs/dictionary_format_report.csv`. `S/@standard_root` is written by step 10.
 
-#### Step 10/12: `QC/utilities/standardize.py --corpora_path XML --remove_accents --ortho-path Orthographies/Ortho113`
+#### Step 10/12: `QC/utilities/standardize.py --remove_accents --ortho-path Orthographies/Ortho113`, once per language; Puyuma and Tsou with `--tsv_path`
 
 Creates the `standard` FORM of every sentence and headword by copying the
 original (variant FORMs get matching standard variants), removes null units
 from `S`, and strips accents except those the language's reference
-orthography attests. No letter conversion is applied. `--ortho-path` is used
-only for the check of whether a hyphen is a letter. Its warnings file is
-deleted at the end of the build.
+orthography attests. No letter conversion is applied, except in Puyuma
+(`Puyuma_94_113.tsv`, Nanwang column: `lr` → `ll`) and Tsou
+(`Tsou_113_113.tsv`: `x` → `ʉ`), which run with `--tsv_path` in place of
+`--remove_accents`; that mode strips accents the same way. `--ortho-path` is
+used only for the check of whether a hyphen is a letter. Its warnings files,
+one per language, are deleted at the end of the build.
 
 #### Step 11/12: `QC/glossing/apply_gloss_standard.py --voice-attribute-only --write`, once per headword file
 
