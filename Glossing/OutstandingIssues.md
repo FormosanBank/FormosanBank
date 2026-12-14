@@ -6,6 +6,7 @@ the bottom with their ruling.
 
 ## Open
 
+- **"become" affixes not attested in their own dialect's grammar** (2026-12-13). Maintainer: "Affixes, circumfixes, and infixes that are glossed as "become" can be standardized to COS. But we should avoid turning headwords into COS." and, on the become/min page TT1xCycUVVNyb7RRJy9mAg: "Are any of these attested as COS morphemes in the grammars? If so, convert those, not the others." Converted: Kanakanavu ara-, Sakizaya mala- (撒奇萊雅語語法概論 表3.1 mala- 變得), Truku k- (Brill handbook ch.56 ex. 14d, k(e)- 'to become; to be'), Bunun min (COS.AV), and Coastal Amis mala- (2026-12-14, card 3: "Convert Coastal mala-", on the Northern and Xiuguluan Amis grammars). Left as the source glosses them, no grammar of their dialect found that lists them as 'become': Amis (Coastal) malu- 5, Rukai (Wutai) a-/aru-/au-/u-/haw- 23, Kanakanavu ala-/ari-/araa/pita/a-/tu- 22 (tu- only in the 語法概論's example glosses), Sakizaya malu-/la- 5, Atayal (Wenshui) maga-/taga 3 (Huang 2000 Mayrinax grammar is image-only, not searched), Kavalan qaRu-/sa- 3, Seediq mugu- 1.
 - **Case before person in two corpora** (found 2026-12-12 while switching One Hundred Paiwan Texts to person-number
   first). Most standard tiers write person-number before case (`1SG.GEN` and similar: about 29,900 genitive, 19,400
   nominative, 1,700 possessive). Two corpora keep their source's case-first order: Wild-Lehmann-Kanakanavu, 116 standard

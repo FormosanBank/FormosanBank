@@ -2,9 +2,9 @@
 icon: gears
 ---
 
-# QC Pipeline
+# Utility functions
 
-FormosanBank ships a collection of small, modular Python scripts that **validate, clean, standardize, and measure** the XML corpora. This section documents every script that is part of the working pipeline: what each one is for, how it works, and exactly how to run it.
+FormosanBank ships a collection of small, modular Python scripts that **validate, clean, standardize, measure and inspect** the XML corpora. Some of them form the QC pipeline that every corpus passes through before publication; the rest are standalone utilities run on demand (statistics, review aids, duplicate finders, the dialect and language detectors, audio tools). This section documents every one of them: what each is for, how it works, and exactly how to run it.
 
 The tooling lives in the [main FormosanBank repository](https://github.com/FormosanBank/FormosanBank) under `QC/`. None of it is needed to *consume* the corpora — it exists to keep the published data consistent and to support the audit/port workflow by which new corpora enter the bank.
 
@@ -82,7 +82,7 @@ Run in order; every step here writes to the XML, so `git diff` before committing
 Run after the XML is built (these are read-only). XML format must pass first; later stages assume structurally valid input.
 
 1. [validate_xml.py](validate-xml.md) — XSD conformance and structure. **Must pass first.**
-2. [validate_dialect.py](validate-dialect.md) — eyeball the `(xml:lang, dialect)` distribution.
+2. [validate_dialect.py](validate-dialect.md) — eyeball the `(xml:lang, dialect)` distribution. At port time the labels are also checked against the text: [declared_vs_detected.py](declared-vs-detected.md) for the dialect and source orthography, the [language detector](language-detector.md) for `xml:lang`.
 3. [validate_text.py](validate-text.md) — punctuation, character set, processing artifacts. (Needs a `standard` tier; if a corpus skipped the build pipeline, create one with [standardize.py](standardize.md) `--copy` first.)
 4. [orthography_extract.py](orthography-extract.md) `--kindOf standard --by_dialect true`, then [validate_orthography.py](validate-orthography.md) and [validate_vocabulary.py](validate-vocabulary.md) against the per-language reference data.
 5. [validate_glosses.py](validate-glosses.md) — only for corpora with `W`/`M` segmentation.
@@ -124,7 +124,8 @@ Everything in the **cleaning & standardization** pipeline modifies XML *in place
 * [standardize.py](standardize.md) — build the `standard` `FORM` tier
 * [add_phonology.py](add-phonology.md) — add `PHON` tiers
 * [orthography_detector.py](orthography-detector.md) — guess a corpus's source orthography
-* [dialect_detector](dialect-detector.md) — ML per-language dialect prediction
+* [dialect_detector](dialect-detector.md) — n-gram model that guesses a file's dialect from its text (seven multi-dialect languages)
+* [Language detector](language-detector.md) — the same package's `--task language` / `--task fine`: which language (and dialect) is this file?
 * [declared_vs_detected.py](declared-vs-detected.md) — the pipeline's dialect and source orthography vs the detectors
 * [lint_hidden_tables.py](lint-hidden-tables.md) — language data hiding in build code (POL-039), advisory
 

@@ -8,7 +8,7 @@ icon: wand-magic-sparkles
 
 ## What it's for
 
-Several Formosan languages have multiple dialects (Amis, Atayal, Bunun, Paiwan, Puyuma, Rukai, and `trv` = Truku + Seediq). `dialect_detector` learns what each dialect's spelling and word usage look like and predicts the dialect of new (or mislabeled) files from the **standard** tier (`--task dialect`, the default). The same model class also answers "which language is this file?" with dialects collapsed (`--task language`, 17 classes) and "which language and dialect?" over every labelled pair (`--task fine`). It is **read-only** — it never mutates XML — and is not part of the standard validator sequence.
+Several Formosan languages have multiple dialects (Amis, Atayal, Bunun, Paiwan, Puyuma, Rukai, and `trv` = Truku + Seediq). `dialect_detector` learns what each dialect's spelling and word usage look like and predicts the dialect of new (or mislabeled) files from the **standard** tier (`--task dialect`, the default). The same model class also answers "which language is this file?" with dialects collapsed (`--task language`, 17 classes) and "which language and dialect?" over every labelled pair (`--task fine`); those two tasks are documented on the [Language detector](language-detector.md) page. It is **read-only** — it never mutates XML — and is not part of the standard validator sequence.
 
 ## How it works
 
@@ -68,11 +68,13 @@ Use `crossvalidate` for honest numbers; `evaluate` is train-on-test and optimist
 
 ## When to run it
 
-Outside the core pipeline, on demand — to sanity-check or propose `dialect` labels for multi-dialect languages, to check which language a file is in, or after adding labeled data (`train`). It complements, but does not replace, the dialect-attribute checks in [validate_dialect.py](validate-dialect.md). Full design and interpretation notes, with the current held-out numbers, live in `QC/utilities/dialect_detector/README.md`.
+Outside the core pipeline, on demand — to sanity-check or propose `dialect` labels for multi-dialect languages, or after adding labeled data (`train`). The port skill runs it through [declared_vs_detected.py](declared-vs-detected.md) on every corpus before publication. It complements, but does not replace, the dialect-attribute checks in [validate_dialect.py](validate-dialect.md). Full design and interpretation notes, with the current held-out numbers, live in `QC/utilities/dialect_detector/README.md`.
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
+- [Language detector](language-detector.md)
+- [declared_vs_detected.py](declared-vs-detected.md)
 - [validate_dialect.py](validate-dialect.md)
 - [orthography_detector.py](orthography-detector.md)
 - [orthography_extract.py](orthography-extract.md)

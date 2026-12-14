@@ -6,6 +6,16 @@ Foundation (ILRDF). This corpus holds its learning materials, sentences, word li
 and short texts, with Mandarin (and for some subcorpora English) translations and audio,
 in 42 dialects of 16 Formosan languages.
 
+**Two kinds of audio in the nine-level materials.** In
+`jiu_jie_jiao_cai_nine_level_materials`, sentences and words were recorded separately.
+Each sentence has its own recording on the sentence (`S/AUDIO`, 18,943 recordings), and
+almost every word has its own recording of that word spoken on its own (`W/AUDIO`,
+125,493 recordings, median length 1.5 seconds). The word recordings are not cut out of
+the sentence recordings, and a word that occurs several times has a different recording
+each time. Depending on whether short, one-word recordings are useful for your work, you
+may want to extract both kinds, or only the sentence recordings. FormosanBank's audio
+statistics count both.
+
 This repository contains code and data for processing and structuring the ePark dataset into the [FormosanBank XML format](https://ai4commsci.gitbook.io/formosanbank/the-bank-architecture/formosanbank-xml-format). The dataset includes various Formosan dialects and is organized to assist in linguistic research and language preservation.
 
 ## Languages and dialects
@@ -587,11 +597,29 @@ changes nothing.
 These properties of the published XML are made by no script in `CodeAndDocs/`:
 
 - the rename of the `Final_XML` topic folders from `ep<N>_<Chinese topic name>` to
-  the romanized names; `apply_manual_edits.py` (step 6) and `cleanup_empty_words.py`
-  (step 7) already use the romanized paths, so this happened before step 6;
+  the romanized names (table below); `apply_manual_edits.py` (step 6) and
+  `cleanup_empty_words.py` (step 7) already use the romanized paths, so the rename
+  comes after step 5 and before step 6;
 - the `start` and `end` attributes on `AUDIO` elements;
 - the "later dedup step" that the `ePark3.py` code comment says removed duplicate
   subcorpora.
+
+The folder rename is a fixed one-to-one mapping. The Chinese topic name is also the
+first word of each built file's `TEXT/@source` (for example `九階教材 Coastal_Amis`):
+
+| Folder written by the build | Published folder |
+| --- | --- |
+| `ep1_九階教材` | `jiu_jie_jiao_cai_nine_level_materials` |
+| `ep2_學習詞表` | `xue_xi_ci_biao_learning_vocabulary` |
+| `ep2_情境族語` | `qing_jing_zu_yu_contextual_indigenous_language` |
+| `ep2_文化篇` | `wen_hua_pian_cultural_section` |
+| `ep2_族語短文` | `zu_yu_duan_wen_indigenous_language_essays` |
+| `ep2_生活會話篇` | `sheng_huo_hui_hua_pian_daily_conversation` |
+| `ep2_閱讀書寫篇` | `yue_du_shu_xie_pian_reading_writing` |
+| `ep3_句型篇國中` | `ju_xing_pian_guo_zhong_sentence_patterns_junior_high` |
+| `ep3_句型篇高中` | `ju_xing_pian_gao_zhong_sentence_patterns_senior_high` |
+| `ep3_圖畫故事篇` | `tu_hua_gu_shi_pian_picture_story` |
+| `ep3_繪本平台` | `hui_ben_ping_tai_picture_book_platform` |
 
 #### Code breakdown
 

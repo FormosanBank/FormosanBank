@@ -76,5 +76,5 @@ Run after [validate_duplicate_sentences.py](validate-duplicate-sentences.md) has
 - [validate_duplicate_sentences.py](validate-duplicate-sentences.md) — detects the duplicates this script removes
 - [find_duplicate_sentences.py](find-duplicate-sentences.md)
 - [clean_xml.py](clean-xml.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [Running an Audit](../running-an-audit.md)

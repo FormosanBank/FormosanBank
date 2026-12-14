@@ -50,4 +50,4 @@ Optional, outside the automated text-QC loop. Run it once a corpus has otherwise
 ## Related
 
 - [find_duplicate_sentences.py](find-duplicate-sentences.md)
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)

@@ -1498,8 +1498,8 @@ rule's output is never revisited.
 
 **Two cell values are read specially and mean different things.** `NA` means the
 letter does not occur in that dialect and is **not a rule**; an **empty** cell is
-a rule that **deletes** the matched string (Bunun `w`/`j`, Sakizaya `x`,
-Saisiyat `’`, Tsou `w`, Wakelin `?`).
+a rule that **deletes** the matched string (Bunun `w`/`j`, Saisiyat `’`,
+Tsou `w`, Wakelin `?`).
 
 **Both consumers read an empty cell the same way** (ruled 2026-09-09).
 `validate_conversion_table.py` reports each rule that deletes a letter as a

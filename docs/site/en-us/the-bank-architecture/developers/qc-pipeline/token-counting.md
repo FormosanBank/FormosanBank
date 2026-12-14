@@ -81,7 +81,7 @@ python QC/plot_deltas.py token_delta.json
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [get_corpus_stats.py](get-corpus-stats.md) — per-corpus CSVs using the same rules
 - [corpus_metrics.py](corpus-metrics.md) — collection-level aggregation and growth history
 - [Porting a Corpus In](../porting-a-corpus.md)

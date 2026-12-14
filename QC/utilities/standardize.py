@@ -698,7 +698,7 @@ def main(args):
                                     # so the row is not a rule at all — the same reading
                                     # validate_conversion_table.py uses. An *empty* cell is
                                     # a rule: it deletes the matched string (Bunun 'w',
-                                    # Sakizaya 'x', Wakelin '?').
+                                    # Wakelin '?').
                                     if original_value and standard_value != 'NA':
                                         standard.append((original_value, standard_value))
 

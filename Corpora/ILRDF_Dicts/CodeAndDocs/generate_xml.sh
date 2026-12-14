@@ -78,9 +78,28 @@ step "9/12  dictionary format: roots, voice, merges, affixes (POL-065, POL-066)"
 "$PYTHON" "$CODEDOCS/dictionary_format.py" \
     --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/dictionary_format_report.csv"
 
-step "10/12  standardize (Ortho113; accents removed)"
+# Accents removed for every language. Puyuma and Tsou also go through a shared
+# conversion table: Puyuma (Nanwang) is written in Ortho94, whose lr Ortho113
+# writes ll (maintainer ruling, 2026-12-13: "Bank-wide: add the Nanwang row to
+# Puyuma_94_113.tsv ... and rebuild ILRDF_Dicts, Presidential_Apologies and
+# ePark"); Tsou is Ortho113 but types x for ʉ (maintainer ruling, 2026-12-14: "Add
+# Tsou_113_113.tsv (x → ʉ) as a shared table ...; the Tsou builds whose source
+# is Ortho113 (ePark, ILRDF_Dicts, Presidential_Apologies,
+# ILRDF_LittlePrinceTalkingLeaf) pass it"). Table mode removes accents too.
+step "10/12  standardize (Ortho113; accents removed; Puyuma and Tsou through their conversion tables)"
+for language_dir in "$XML_PATH"/*/; do
+    case "$(basename "$language_dir")" in Puyuma|Tsou) continue ;; esac
+    "$PYTHON" "$FORMOSANBANK/QC/utilities/standardize.py" \
+        --corpora_path "$language_dir" --remove_accents \
+        --ortho-path "$FORMOSANBANK/Orthographies/Ortho113"
+done
 "$PYTHON" "$FORMOSANBANK/QC/utilities/standardize.py" \
-    --corpora_path "$XML_PATH" --remove_accents \
+    --corpora_path "$XML_PATH/Puyuma" \
+    --tsv_path "$FORMOSANBANK/Orthographies/ConversionTables/Puyuma_94_113.tsv" \
+    --ortho-path "$FORMOSANBANK/Orthographies/Ortho113"
+"$PYTHON" "$FORMOSANBANK/QC/utilities/standardize.py" \
+    --corpora_path "$XML_PATH/Tsou" \
+    --tsv_path "$FORMOSANBANK/Orthographies/ConversionTables/Tsou_113_113.tsv" \
     --ortho-path "$FORMOSANBANK/Orthographies/Ortho113"
 
 # The standard FORM's voice comes from the original's through the shared
@@ -99,15 +118,13 @@ step "12/12  phonology: original and standard tiers, Ortho113"
 "$PYTHON" "$FORMOSANBANK/QC/utilities/add_phonology.py" \
     --corpora_path "$XML_PATH" --orthography Ortho113
 
-# POL-033: warning CSVs are review output, not corpus data.
-for f in cleaner_warnings.csv standardize_warnings.csv; do
-    if [[ -f "$XML_PATH/$f" ]]; then
-        echo "  $f: $(( $(wc -l < "$XML_PATH/$f") - 1 )) rows"
-    fi
-done
-rm -f -- "$XML_PATH/cleaner_warnings.csv" \
-         "$XML_PATH/html_entities.log" \
-         "$XML_PATH/standardize_warnings.csv"
+# POL-033: warning CSVs are review output, not corpus data. standardize.py
+# writes one per directory it was pointed at (one per language here).
+while IFS= read -r -d '' f; do
+    echo "  ${f#"$XML_PATH"/}: $(( $(wc -l < "$f") - 1 )) rows"
+    rm -f -- "$f"
+done < <(find "$XML_PATH" \( -name cleaner_warnings.csv -o -name standardize_warnings.csv \) -print0 | sort -z)
+rm -f -- "$XML_PATH/html_entities.log"
 
 cat > "$CODEDOCS/provenance.json" <<JSON
 {

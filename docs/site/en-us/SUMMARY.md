@@ -10,13 +10,8 @@
 * [FormosanBank](background/formosanbank.md)
 * [Contributors](background/contributors.md)
 
-## The Bank Architecture
+## The Data
 
-* [FormosanBank XML Format](the-bank-architecture/formosanbank-xml-format.md)
-* [Dictionaries](the-bank-architecture/dictionaries.md)
-* [FormosanBank Policies](the-bank-architecture/policies.md)
-* [Formosan Dialects](the-bank-architecture/formosan-dialects.md)
-* [Known Issues](the-bank-architecture/known-issues.md)
 * [Corpora](the-bank-architecture/corpora/README.md)
   * [ePark](the-bank-architecture/corpora/epark.md)
   * [ILRDF Dictionaries](the-bank-architecture/corpora/ilrdf-dictionaries.md)
@@ -52,6 +47,14 @@
   * [Asai et al. (2026) Kanakanavu Texts](the-bank-architecture/corpora/ilcaa-kanakanavu-texts.md)
   * [Chang (2000) Seediq Reference Grammar](the-bank-architecture/corpora/seediq-chang-reference-grammar.md)
   * [Cuerq & Pourrias (2002) Amis–Chinese Dictionary](the-bank-architecture/corpora/cuerq-pourrias-poinsot-amis-dictionary.md)
+
+## The Bank Architecture
+
+* [FormosanBank XML Format](the-bank-architecture/formosanbank-xml-format.md)
+* [Dictionaries](the-bank-architecture/dictionaries.md)
+* [FormosanBank Policies](the-bank-architecture/policies.md)
+* [Formosan Dialects](the-bank-architecture/formosan-dialects.md)
+* [Known Issues](the-bank-architecture/known-issues.md)
 * [Developers](the-bank-architecture/developers/README.md)
   * [🤗 HuggingFace](the-bank-architecture/developers/huggingface.md)
   * [Formosan MT Toolkit](the-bank-architecture/developers/formosan-mt-toolkit.md)
@@ -65,7 +68,7 @@
     * [Single sources of truth](the-bank-architecture/developers/repository-contracts/single-sources-of-truth.md)
     * [Language reference data](the-bank-architecture/developers/repository-contracts/language-reference-data.md)
     * [Generated pages](the-bank-architecture/developers/repository-contracts/generated-pages.md)
-  * [QC Pipeline](the-bank-architecture/developers/qc-pipeline/README.md)
+  * [Utility functions](the-bank-architecture/developers/qc-pipeline/README.md)
     * [The rule catalogue](the-bank-architecture/developers/qc-pipeline/rule-catalogue.md)
     * [validate\_xml.py](the-bank-architecture/developers/qc-pipeline/validate-xml.md)
     * [validate\_dialect.py](the-bank-architecture/developers/qc-pipeline/validate-dialect.md)
@@ -90,6 +93,7 @@
     * [add\_phonology.py](the-bank-architecture/developers/qc-pipeline/add-phonology.md)
     * [orthography\_detector.py](the-bank-architecture/developers/qc-pipeline/orthography-detector.md)
     * [dialect\_detector](the-bank-architecture/developers/qc-pipeline/dialect-detector.md)
+    * [Language detector](the-bank-architecture/developers/qc-pipeline/language-detector.md)
     * [declared\_vs\_detected.py](the-bank-architecture/developers/qc-pipeline/declared-vs-detected.md)
     * [lint\_hidden\_tables.py](the-bank-architecture/developers/qc-pipeline/lint-hidden-tables.md)
     * [sample\_sentences.py](the-bank-architecture/developers/qc-pipeline/sample-sentences.md)

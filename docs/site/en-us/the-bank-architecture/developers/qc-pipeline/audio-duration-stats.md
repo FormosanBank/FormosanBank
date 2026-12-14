@@ -70,7 +70,7 @@ See **When to run it** above — always manual, triggered by a new/changed corpu
 
 ## Related
 
-- [QC Pipeline overview](README.md)
+- [Utility functions overview](README.md)
 - [get_corpus_stats.py](get-corpus-stats.md) — reads these seconds and flags staleness
 - [corpus_metrics.py](corpus-metrics.md) — plots transcribed-audio-over-time from the history CSV
 - [Porting a Corpus In](../porting-a-corpus.md)

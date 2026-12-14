@@ -6,7 +6,7 @@ icon: file-contract
 
 > The invariants the FormosanBank repository enforces on itself — the manifests, registries, and generated files that CI checks, and the correct procedure for changing each one.
 
-The [QC Pipeline](../qc-pipeline/README.md) section documents **scripts**: what each one does and how to run it. This section documents **contracts**: rules the repository holds itself to, each with a file that records the rule, a check that enforces it, and a right way to change it.
+The [Utility functions](../qc-pipeline/README.md) section documents **scripts**: what each one does and how to run it. This section documents **contracts**: rules the repository holds itself to, each with a file that records the rule, a check that enforces it, and a right way to change it.
 
 The difference matters because a contract fails differently from a script. You do not run `audio_extras.json`; you trip over it — in CI, in a pull request that looked unrelated, usually while doing something else. These pages exist so that the first time you meet one of these rules is not the first time it blocks you.
 

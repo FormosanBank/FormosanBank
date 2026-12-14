@@ -63,7 +63,7 @@ The tool leaves the source XML unchanged. It maintains four files in its adjacen
 
 ## Related
 
-* [QC Pipeline overview](README.md)
+* [Utility functions overview](README.md)
 * [Manual edits](manual-edits.md)
 * [sample_sentences.py](sample-sentences.md)
 * [clean_xml.py](clean-xml.md)

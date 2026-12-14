@@ -1,0 +1,7 @@
+corpus	example	before	after	stage	evidence
+Amis-Kavalan-Lin-Interrogative-Verbs	Kavalan 41b (S_kavalan_020, W04)	NHUM-how.many-PV ERG dog <AV>bite ABS cat	NHUM-how.many-PV ERG dog <AV>take ABS cat	gloss column of the transcription, before any W tier existed (W tiers first built in dev commit a5734a9)	dev repo Formosan-Amis-Kavalan-Lin-Interrogative-Verbs git: 9325da8 -> a4757d1 CodeAndDocs/extracted_examples.tsv; PDF text Private/cache/...layout.txt:834 prints <AV>take
+Amis-Kavalan-Lin-Interrogative-Verbs	Kavalan 48a (S_kavalan_022, W02)	here-PV-1SG.ERG ABS money-1SG.GEN	here-PV-1SG.ERG put ABS money-1SG.GEN	same; "put" added together with the W tier	8efa6fe -> a5734a9; layout.txt:992
+Amis-Kavalan-Lin-Interrogative-Verbs	Kavalan 48b (S_kavalan_023, W02)	there-PV-1SG.ERG ABS money-1SG.GEN	there-PV-1SG.ERG put ABS money-1SG.GEN	same	8efa6fe -> a5734a9; layout.txt:995
+Amis-Kavalan-Lin-Interrogative-Verbs	Amis 49a (S_amis_025, W04)	here-PV ERG PN ABS-CN money	here-PV ERG PN put ABS-CN money	same	8efa6fe -> a5734a9; layout.txt:999
+Amis-Kavalan-Lin-Interrogative-Verbs	Amis 49b (S_amis_026, W04)	there-PV ERG PN ABS-CN money	there-PV ERG PN put ABS-CN money	same	8efa6fe -> a5734a9; layout.txt:1002
+Amis-Kavalan-Lin-Interrogative-Verbs	Kavalan 7a (repeat of 2a; no XML of its own)	<AV>do.what=2SG.ABS just.now	<AV>do.what=2SG.ABS just now	transcription only; 7a is published through 2a's record (S_kavalan_001, which keeps just.now as printed at 2a)	a5734a9 -> FB CodeAndDocs/extracted_examples.tsv; layout.txt:202 prints "just now"
