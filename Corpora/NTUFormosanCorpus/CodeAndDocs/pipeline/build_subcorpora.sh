@@ -26,7 +26,11 @@
 #   B. repairs      shared FormosanBank cleaning + the corpus repair scripts
 #   C. tiers        punctuation morphemes, prune, id alignment, standard tier + PHON (Ortho94)
 #   D. markers      mark_unclear.py: NTU's X / ? unknown markers -> <UNCLEAR/>
-#                   strip_word_punctuation.py: punctuation out of W/M FORMs (last)
+#                   strip_word_punctuation.py: punctuation out of W/M FORMs
+#   E. Mandarin     (stories only) translate_mandarin_speech.py: Mandarin-speech records get a zho TRANSL
+#
+# The grammar's appendix-2 word list is split off by ../generate_xml.sh, after the
+# standard gloss tier (split_word_list.py).
 #
 # Every phase is idempotent; rerunning is safe.
 
@@ -197,6 +201,11 @@ build_flat() {       # $1 = sentences|stories
   fi
   mark_unclear "$W" "$out"
   strip_word_punctuation "$W" "$out"
+  if [[ "$kind" == stories ]]; then
+    # Mandarin speech split into a record of its own is its own Chinese translation
+    # (translate_mandarin_speech.py).
+    run "translate_mandarin_speech" "$PIPE/translate_mandarin_speech.py" --xml_dir "$W"
+  fi
   install_into "$W" "$out"
 }
 

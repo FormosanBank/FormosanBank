@@ -10,19 +10,19 @@ audio for the grammar examples and the stories.
 
 Ten languages, one dialect each. The language is the `xml:lang` attribute of each
 file's `TEXT` element and the dialect its `dialect` attribute; the values below
-were read from all 193 published files.
+were read from all 196 published files.
 
 | Language | `xml:lang` | `dialect` | Files (subcorpus) | NTU's source folder |
 | --- | --- | --- | --- | --- |
 | Amis | `ami` | Coastal | 18 (Stories) | `story/Amis_Ciwkangan` |
 | Atayal | `tay` | Wenshui | 11 (Stories) | `story/Atayal_Mayrinax` |
 | Bunun | `bnn` | Junqun | 1 (Sentences), 13 (Stories) | `sentence/Bunun_Isbukun`, `story/Bunun_Isbukun` |
-| Kanakanavu | `xnb` | Kanakanavu | 1 (Grammar), 1 (Sentences), 19 (Stories) | `Kanakanavu_Kanakanavu` in all three |
+| Kanakanavu | `xnb` | Kanakanavu | 2 (Grammar), 1 (Sentences), 19 (Stories) | `Kanakanavu_Kanakanavu` in all three |
 | Kavalan | `ckv` | Kavalan | 31 (Stories) | `story/Kavalan_Xinshe` |
 | Rukai | `dru` | Wutai | 1 (Sentences), 22 (Stories) | `sentence/Rukai_Vedai`, `story/Rukai_Vedai` |
 | Saisiyat | `xsy` | Saisiyat | 20 (Stories) | `story/Saisiyat_Tong-he` |
-| Sakizaya | `szy` | Sakizaya | 1 (Grammar), 15 (Stories) | `grammar/Sakizaya_Sakizaya`, `story/Sakizaya_Sakizaya` |
-| Seediq | `trv` | Tegudaya | 1 (Grammar), 26 (Stories) | `grammar/Seediq_Tgdaya`, `story/Seediq_Tgdaya` |
+| Sakizaya | `szy` | Sakizaya | 2 (Grammar), 15 (Stories) | `grammar/Sakizaya_Sakizaya`, `story/Sakizaya_Sakizaya` |
+| Seediq | `trv` | Tegudaya | 2 (Grammar), 26 (Stories) | `grammar/Seediq_Tgdaya`, `story/Seediq_Tgdaya` |
 | Tsou | `tsu` | Tsou | 12 (Stories) | `story/Tsou_Tsou` |
 
 `trv` is the ISO 639-3 code for both Seediq and Truku; with `dialect="Tegudaya"`
@@ -47,8 +47,10 @@ It consists of three main sections:
 FormosanBank builds the corpus from NTU's own published data files (JSON), not
 from the website: NTU's release of 2026-01-10, with three Saisiyat stories from
 its release of 2024-04-08 ("How to reproduce" below names the files). The 52
-grammar, 139 sentence and 187 story JSONs become `XML/Grammar` (one file each
-for Kanakanavu, Sakizaya and Seediq), `XML/Sentences` (one file each for Bunun,
+grammar, 139 sentence and 187 story JSONs become `XML/Grammar` (two files each
+for Kanakanavu, Sakizaya and Seediq: the grammar's sentences, `<Language>.xml`, and
+the vocabulary list of its appendix 2, `<Language>_wordlist.xml`, a word list whose
+`TEXT` carries `dictionary="yes"`), `XML/Sentences` (one file each for Bunun,
 Kanakanavu and Rukai) and `XML/Stories` (187 files, one per story, in all ten
 languages).
 
@@ -64,6 +66,14 @@ corrected to the filename that is actually published by NTU. Two source URLs
 return 404 and one returns an empty response; their unusable `AUDIO` references
 were removed and remain documented in `missing_audio.csv` and the per-language
 `failed_audio.csv` files.
+
+NTU gives two Sakizaya recordings to two different words each: `Sakizaya_A2-10-132.mp3`
+to *misipu* 擦拭 and *misiwasiw* 篩, and `Sakizaya_A2-14-28.mp3` to *sasipu* 橡皮擦 and
+*sepat a bataan* 四十. By the numbering of the files, each belongs to the first word of
+its pair, *misipu* and *sepat a bataan*, which keep it. *misiwasiw* and *sasipu* have no
+audio, and the two recordings are also listed as untranscribed audio (directly under
+`TEXT`) in `Sakizaya_wordlist.xml`
+([CodeAndDocs/pipeline/misattributed_audio.tsv](CodeAndDocs/pipeline/misattributed_audio.tsv)).
 
 Only the Grammar and Stories subcorpora have audio: the repository's
 `audio_sources.json` lists a Hugging Face dataset for each of those two and none
@@ -182,7 +192,7 @@ The corpus is distributed under CC BY-NC 4.0, the value recorded in the `copyrig
 
 * The original data has a lot of prosodic markup and other dialog markup. This has all been removed.
 
-* Code-switched words that NTU left unglossed are glossed with the name of the language in parentheses: `(Mandarin)` (47 words), `(Hakka)` (4), `(Japanese)` (4) and `(Chinese)` (2). A word written in Han characters is its own Chinese gloss.
+* Code-switched words that NTU left unglossed are glossed with the name of the language in parentheses: `(Mandarin)` (47 words), `(Hakka)` (4), `(Japanese)` (4) and `(Chinese)` (2). A word written in Han characters is its own Chinese gloss. Likewise, Mandarin speech that a sentence's Chinese translation does not cover is a record of its own, and its Chinese translation is its own text (44 records, all in `Seediq_sdqCon-dialog5_dakis_takun 2020s.xml`).
 
 * NTU transcribes the Stories in intonation units. Units are joined into one sentence up to NTU's sentence-end mark, except that a unit with its own translation ends its sentence. NTU writes an untranscribed word `X` (also `XX`, `XXX`, `XXXX`); FormosanBank publishes it as `<UNCLEAR/>` (see the next note).
 
@@ -236,7 +246,8 @@ shared steps run inside it, per subcorpus, rather than in `generate_xml.sh`:
 `pipeline/run_standard_and_phon.sh`), so their relative order is the canonical
 one. Corpus-local steps run after `add_phonology.py`: for Sentences
 `split_two_renderings.py` and `dedupe_bunun63.py`, then for every subcorpus
-`mark_unclear.py` and `strip_word_punctuation.py`, which must come after the
+`mark_unclear.py` and `strip_word_punctuation.py` (and, last, `translate_mandarin_speech.py`
+for Stories), which must come after the
 shared tools because those read only `FORM.text` and would not see
 `<UNCLEAR/>` (see the pipeline README). `QC/cleaning/apply_manual_edits.py`
 runs after the build rather than first, and before the standard gloss tier is
@@ -280,7 +291,9 @@ of **repairs** (`QC/cleaning/clean_xml.py` plus the scripts in
 resolution, word/morpheme-tier rules (see the pipeline README's "Word and morpheme
 tiers"), id alignment per POL-037, then the standard
 and PHON tiers against Ortho94), and **markers** (`mark_unclear.py`, then
-`strip_word_punctuation.py`). Each subcorpus is built from scratch in a temp
+`strip_word_punctuation.py`), followed by `translate_mandarin_speech.py` (Stories).
+The grammar's appendix-2 word list is split off at the very end of
+`generate_xml.sh`, after the standard gloss tier. Each subcorpus is built from scratch in a temp
 directory and installed into `XML/` only on success, so rerunning is safe and
 should reproduce the same bytes. The steps, the data tables that carry the
 item-specific corrections, and the environment overrides are documented in
@@ -309,7 +322,17 @@ repair chain.
    glosses.
 5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 25 per-gloss fixes in
    `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches.
-6. Reads the checkout's commit (`git rev-parse HEAD`). If
+6. Runs `pipeline/split_word_list.py` on `XML/Grammar`, which moves the records of
+   each grammar's appendix 2 (ids `A2_…`: 895 Kanakanavu, 500 Sakizaya, 641 Seediq),
+   a vocabulary list, out of `<Language>.xml` into `<Language>_wordlist.xml`. The new
+   file copies the grammar file's `TEXT` attributes, adds `_wordlist` to its id and
+   carries `dictionary="yes"`. The records are cut out as text, after the gloss steps
+   (which rewrite every file they change), so every record keeps its published bytes.
+7. Runs `pipeline/move_misattributed_audio.py`, which takes each recording listed in
+   `pipeline/misattributed_audio.tsv` off the record NTU wrongly gives it to and lists
+   it directly under the file's `TEXT` as untranscribed audio (two Sakizaya recordings;
+   see "Public audio").
+8. Reads the checkout's commit (`git rev-parse HEAD`). If
    [CodeAndDocs/provenance.json](CodeAndDocs/provenance.json) does not already name
    it, rewrites that file with the commit and today's date (UTC). Nothing compares
    against it.
@@ -514,6 +537,10 @@ Then, for every subcorpus:
 2. `pipeline/strip_word_punctuation.py --table CodeAndDocs/word_form_characters.tsv`
    (report `logs/word_punctuation_<Subcorpus>.tsv`). A character the table does not
    classify stops the build.
+3. For Stories only, `pipeline/translate_mandarin_speech.py` gives each record of
+   Mandarin speech that the builder split off (the records whose original FORM has the
+   note "Mandarin speech (code-switch), split from the sentence it was transcribed
+   in…") a `TRANSL xml:lang="zho"` holding the FORM's own text, `<UNCLEAR/>` included.
 
 What these two steps decide, case by case:
 

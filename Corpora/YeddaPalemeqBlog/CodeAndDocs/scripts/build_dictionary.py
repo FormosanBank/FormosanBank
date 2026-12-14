@@ -67,6 +67,7 @@ def main() -> None:
         "citation": blog.get("citation"),
         "BibTeX_citation": blog.get("BibTeX_citation"),
         "copyright": blog.get("copyright"),
+        "dictionary": "yes",
     })
     held = [row for row in rows if row["hold"]]
     rows = [row for row in rows if not row["hold"]]

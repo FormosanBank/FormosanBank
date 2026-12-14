@@ -1,0 +1,7 @@
+# Recordings NTU attaches to the wrong record (maintainer, 2026-12-13: "Drop the 2 likely-wrong clips from those items; move to untranscribed audio for NTU." and, asked whether to also list them under TEXT: "Also add under TEXT").
+# NTU's source gives each clip to two different words; the clip numbering puts it with the other record, which keeps it.
+# move_misattributed_audio.py removes the AUDIO with this url from this S and lists the recording under TEXT as untranscribed.
+# file is relative to XML/.
+file	s_id	url	reason
+Grammar/Sakizaya/Sakizaya_wordlist.xml	A2_S_324	https://formosanbank.linguistics.ntu.edu.tw/files/audio/Sakizaya_A2-10-132.mp3	NTU gives this clip to entries 323 misipu and 324 misiwasiw; it follows A2-10-131 (entry 322), so it is 323's
+Grammar/Sakizaya/Sakizaya_wordlist.xml	A2_S_416	https://formosanbank.linguistics.ntu.edu.tw/files/audio/Sakizaya_A2-14-28.mp3	NTU gives this clip to entries 416 sasipu and 425 sepat a bataan; it follows A2-14-27 (entry 424), so it is 425's

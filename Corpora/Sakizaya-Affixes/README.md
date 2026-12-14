@@ -7,7 +7,9 @@ translations and source analyses from the numbered examples and affix tables.
 ## Languages and dialects
 
 Sakizaya (ISO 639-3 `szy`, glottocode `saki1247`). Both TEXT files under
-`XML/Sakizaya/` carry `xml:lang="szy"` and `dialect="Sakizaya"`.
+`XML/Sakizaya/` carry `xml:lang="szy"` and `dialect="Sakizaya"`. The affix-table
+file, `akiw_2012_sakizaya_affixes_table_rows.xml`, is a word list and its TEXT
+also carries `dictionary="yes"`.
 
 ## Source
 

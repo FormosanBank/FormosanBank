@@ -53,6 +53,14 @@ step "Standard gloss tier (POL-036, additive): Glossing/ConversionTables/NTUForm
 step "Per-gloss fixes to the standard tier the tables cannot make (gloss_fixes.tsv)"
 "$PY" "$CODEDOCS/pipeline/apply_gloss_fixes.py" --xml "$CORPUS/XML" --table "$CODEDOCS/gloss_fixes.tsv"
 
+# Last, so the records are cut from the files as published: the gloss steps above
+# rewrite every file they change, and the word-list records have no glosses.
+step "Appendix 2 of each grammar is a word list: move it to <Lang>_wordlist.xml (split_word_list.py)"
+"$PY" "$CODEDOCS/pipeline/split_word_list.py" --xml_dir "$CORPUS/XML/Grammar"
+
+step "Recordings NTU gives to two words: off the wrong record, kept as untranscribed (misattributed_audio.tsv)"
+"$PY" "$CODEDOCS/pipeline/move_misattributed_audio.py" --xml_dir "$CORPUS/XML"
+
 # POL-052: record the tools commit. A note, never a gate.
 commit="$(git -C "$BANK" rev-parse HEAD 2>/dev/null || true)"
 if [[ -z "$commit" ]]; then

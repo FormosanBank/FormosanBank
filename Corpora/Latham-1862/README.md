@@ -16,7 +16,8 @@ with an English gloss.
 | Babuza-Favorlang (`bzg`, dialect `Favorlang`) | Favorlang | 29 | `XML/Babuza-Favorlang/latham_1862_favorlang.xml` |
 
 The Siraya file declares `xml:lang="fos"` and `dialect="Siraya"`; the
-Babuza-Favorlang file declares `xml:lang="bzg"` and `dialect="Favorlang"`.
+Babuza-Favorlang file declares `xml:lang="bzg"` and `dialect="Favorlang"`. Both
+are word lists and also carry `dictionary="yes"`.
 
 **The two Sideia readings are published as pronunciation variation within
 Siraya**, not as distinct dialects. Latham's presentation suggests they may be

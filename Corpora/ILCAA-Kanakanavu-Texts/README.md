@@ -6,7 +6,7 @@ This corpus is the Kanakanavu (`xnb`) text of Asai, Mei, Li and Tsuchida's 2026 
 
 Language is Kanakanavu (`xnb`). All 48 files in `XML/Kanakanavu/` declare `xml:lang="xnb"` and `dialect="Kanakanavu"` on their `<TEXT>`; the dialect value is the language name, as for every single-dialect language in [dialects.csv](../../dialects.csv). The book does not divide its texts by village or dialect. The one village-labelled phonetic comparison in the introduction (page 15) is not published (see Notes and caveats).
 
-The introduction's lexical material comes from two transcription groups, and each has its own file: `ILCAA_KanakanavuTexts_intro_Asai2026.xml` (53 S) and `ILCAA_KanakanavuTexts_intro_Tsuchida1976.xml` (16 S, Table 2's pronouns). Both are Kanakanavu.
+The introduction's lexical material comes from two transcription groups, and each has its own file: `ILCAA_KanakanavuTexts_intro_Asai2026.xml` (53 S) and `ILCAA_KanakanavuTexts_intro_Tsuchida1976.xml` (16 S, Table 2's pronouns). Both are Kanakanavu. These two files and `ILCAA_KanakanavuTexts_footnote_lexemes.xml` (57 S, the words the footnotes explain) are word lists, and their `<TEXT>` carries `dictionary="yes"`.
 
 ## Source
 

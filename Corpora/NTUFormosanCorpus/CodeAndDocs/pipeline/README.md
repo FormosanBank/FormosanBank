@@ -118,6 +118,27 @@ the table does not list stops the build. A FORM that would be left empty (a
 Bunun word written only `,`) is left as it is. Changes are listed in
 `logs/word_punctuation_<Subcorpus>.tsv`.
 
+**E. Mandarin speech.** After the markers, for Stories,
+`translate_mandarin_speech.py` gives each record of Mandarin speech the
+builder split off (original FORM noted "Mandarin speech (code-switch), split from the
+sentence it was transcribed in…"; 44 records, all in dialog5) a `TRANSL
+xml:lang="zho"` holding its own text, `<UNCLEAR/>` included, inserted as text so the
+rest of the file is unchanged. It is idempotent.
+
+**After the build: the grammar's word list.** `../generate_xml.sh` runs
+`split_word_list.py` on `XML/Grammar` as its last step, after the standard gloss
+tier. It moves the records of each grammar's appendix 2 (ids `A2_…`, a vocabulary
+list) out of `<Language>.xml` into `<Language>_wordlist.xml`, which copies the grammar
+file's `TEXT` attributes, adds `_wordlist` to its id and carries `dictionary="yes"`.
+The records are cut out as text from the files as published (the gloss steps rewrite
+every file they change, and these records have no glosses), so every record keeps its
+bytes. It is idempotent.
+
+Then `move_misattributed_audio.py` reads `misattributed_audio.tsv`: recordings NTU gives
+to two different words (two in Sakizaya's appendix 2). It removes the `AUDIO` from the
+record the clip numbering says is wrong, and lists the recording directly under the
+file's `TEXT` as untranscribed audio. The edits are made as text; it is idempotent.
+
 ## Word and morpheme tiers
 
 What the build does when the word or morpheme tier cannot stand, and why. All
