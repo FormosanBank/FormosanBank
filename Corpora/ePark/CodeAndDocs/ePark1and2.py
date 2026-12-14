@@ -23,6 +23,10 @@ def download_audio(url, save_path, file_name, lang, dialect , failed_audio):
     Download an audio file from the given URL and save it to the specified path.
     If the download fails, record the failure in 'failed_audio.csv' and append the ID to 'failed_ids'.
     """
+    if os.environ.get("EPARK_NO_AUDIO_DOWNLOAD"):
+        # generate_xml.sh sets this: the audio layer comes from frozen/audio_layer.tsv.gz
+        # (apply_audio_layer.py), not from what downloads today.
+        return
     os.makedirs(save_path, exist_ok=True)
     # Determine the path to 'failed_audio.csv' relative to 'save_path'
     try:
@@ -70,6 +74,27 @@ def download_all_audios(audio_urls, save_path, lang, dialect, failed_audio):
                 pbar.update(1)  # Update the progress bar
 
 
+ENGLISH_TOPICS = {"學習詞表", "族語短文", "情境族語"}
+
+
+def repair_row(row, raw, expected, file):
+    """Recover the fields of a source row that csv.reader splits into the wrong number of columns.
+
+    The export quotes every field ("…","…","…") but leaves quote marks inside the text unescaped, so csv.reader
+    splits some rows at commas inside the text (215 rows; on the XML published before 2026-12 this put English or
+    Formosan text in 195 Chinese translations). Splitting the raw record on the "," separators recovers the
+    fields. The repair follows the comma-split parser by Hunter (GitHub hunterschep) in PR #164 (source_audit.py); his rule put
+    every extra column in the English, this one reads the separators, which also recovers the Formosan text where
+    the commas were in it. The row keeps its number, so S ids do not change.
+    """
+    text = raw.rstrip("\r\n")
+    if text.startswith('"') and text.endswith('"'):
+        fields = text[1:-1].split('","')
+        if len(fields) == expected:
+            return fields
+    raise ValueError(f"{file}: cannot recover a {expected}-column row from {raw!r}")
+
+
 def create_xml(curr_ePark, out_ePark, file, dialect, lang, lang_code, dir, ePark, failed_audio):
     """
     Create an XML file for the specified dialect and ePark version.
@@ -99,9 +124,17 @@ def create_xml(curr_ePark, out_ePark, file, dialect, lang, lang_code, dir, ePark
 
     # Open the CSV file containing the data
     with open(os.path.join(curr_ePark, file), mode='r', encoding='utf-8') as csvfile:
+        raw_lines = csvfile.readlines()
+    expected = 4 if dir in ENGLISH_TOPICS else 3
+    with open(os.path.join(curr_ePark, file), mode='r', encoding='utf-8') as csvfile:
         reader = csv.reader(csvfile)
         last_sent, s_id = None, -1
+        prev_line = 0
         for row_id, row in enumerate(reader):
+            raw = "".join(raw_lines[prev_line:reader.line_num])
+            prev_line = reader.line_num
+            if ePark != "ePark1" and len(row) != expected:
+                row = repair_row(row, raw, expected, file)
             # Extract data from each row
             # The learning-vocabulary CSVs preserve the provider's retired
             # ilrdc.tw route. Normalize it during generation while leaving the

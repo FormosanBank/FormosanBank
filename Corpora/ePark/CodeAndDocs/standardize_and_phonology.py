@@ -1,0 +1,130 @@
+"""Standard FORM tier and PHON tiers for every ePark file, each file through exactly one standardize.py mode.
+
+Which conversion table each file takes (README "8. Standardize XML, Part 2"), with the maintainer's later rulings:
+
+- Amis in the picture-book, nine-level and contextual subcorpora: Amis_113lib_113 (README; the contextual line in
+  the README names no table, and main's standard tier there shows the 113lib u -> o changes);
+- nine-level Atayal, Puyuma and Rukai: their _94_113 tables (README);
+- every Nanwang Puyuma file: Puyuma_94_113, whose Nanwang column writes lr -> ll (maintainer, 2026-12-13:
+  "Bank-wide: add the Nanwang row to Puyuma_94_113.tsv ... and rebuild ILRDF_Dicts, Presidential_Apologies and
+  ePark"; 2026-12-13 card r14-o-nw: "Convert these three too");
+- five Amis files the detector reads as Ortho94: Amis_94_113 (maintainer, 2026-12-14, card r15-o-amis: "Apply
+  Amis_94_113 to the five ePark files only, in this re-port (154 sentences)");
+- every Tsou file: Tsou_113_113, x -> ʉ (maintainer, 2026-12-14, card r16-tsou3: "the Tsou builds whose source is
+  Ortho113 (ePark, ...) pass it; FTX restored in ePark");
+- everything else: --copy.
+
+PHON: original PHON from the file's source orthography (Ortho94 where a _94_113 table is used, Ortho113Liberal
+for 113lib Amis, Ortho113 otherwise); standard PHON is always Ortho113 (add_phonology.py's own rule).
+
+Between the two passes, standard_restores.tsv puts back words the conversion tables wrongly respell (the standard
+FORM is otherwise never edited by hand): each row must match exactly once.
+
+    python standardize_and_phonology.py --xml-dir Final_XML --formosanbank <root> --restores standard_restores.tsv
+"""
+import argparse, csv, os, subprocess, sys, collections
+from pathlib import Path
+
+AMIS_94_FILES = {
+    'ju_xing_pian_guo_zhong_sentence_patterns_junior_high/Amis/Hengchun_Amis.xml',
+    'xue_xi_ci_biao_learning_vocabulary/Amis/Hengchun_Amis.xml',
+    'xue_xi_ci_biao_learning_vocabulary/Amis/Xiuguluan_Amis.xml',
+    'zu_yu_duan_wen_indigenous_language_essays/Amis/Hengchun_Amis.xml',
+    'zu_yu_duan_wen_indigenous_language_essays/Amis/Coastal_Amis.xml',
+}
+AMIS_113LIB_SUBCORPORA = {'hui_ben_ping_tai_picture_book_platform', 'jiu_jie_jiao_cai_nine_level_materials',
+                          'qing_jing_zu_yu_contextual_indigenous_language'}
+NINE = 'jiu_jie_jiao_cai_nine_level_materials'
+
+
+def plan_for(rel):
+    """(standardize arguments, add_phonology orthography) for one file, path relative to the XML dir."""
+    sub, lang, fname = rel.split('/')
+    if lang == 'Tsou':
+        return ('table', 'Tsou_113_113.tsv'), 'Ortho113'
+    if lang == 'Puyuma' and (sub == NINE or fname.startswith('Nanwang_')):
+        return ('table', 'Puyuma_94_113.tsv'), 'Ortho94'
+    if lang == 'Amis' and rel in AMIS_94_FILES:
+        return ('table', 'Amis_94_113.tsv'), 'Ortho94'
+    if lang == 'Amis' and sub in AMIS_113LIB_SUBCORPORA:
+        return ('table', 'Amis_113lib_113.tsv'), 'Ortho113Liberal'
+    if sub == NINE and lang in ('Atayal', 'Rukai'):
+        return ('table', f'{lang}_94_113.tsv'), 'Ortho94'
+    return ('copy', None), 'Ortho113'
+
+
+def restore(xml_dir, table):
+    from lxml import etree
+    rows = list(csv.DictReader(open(table, encoding='utf-8', newline=''), delimiter='\t', quoting=csv.QUOTE_NONE))
+    for r in rows:
+        p = xml_dir / r['path']
+        tree = etree.parse(str(p))
+        hits = [s for s in tree.getroot().iter('S') if s.get('id') == r['s_id']]
+        f = hits[0].find("FORM[@kindOf='standard']") if len(hits) == 1 else None
+        if f is None or (f.text or '').count(r['from']) != 1:
+            sys.exit(f'standard restore does not apply once: {r}')
+        f.text = f.text.replace(r['from'], r['to'])
+        tree.write(str(p), encoding='utf-8', xml_declaration=True)
+    print(f'standard restores applied: {len(rows)}')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--xml-dir', required=True, type=Path)
+    ap.add_argument('--formosanbank', required=True, type=Path)
+    ap.add_argument('--reports', required=True, type=Path, help='where standardize_warnings.csv files are moved')
+    ap.add_argument('--python', default=sys.executable)
+    ap.add_argument('--restores', type=Path, required=True)
+    ap.add_argument('--dry-run', action='store_true')
+    a = ap.parse_args()
+    fb = a.formosanbank
+    tables = fb / 'Orthographies' / 'ConversionTables'
+    files = sorted(str(p.relative_to(a.xml_dir)) for p in a.xml_dir.glob('*/*/*.xml'))
+    missing = AMIS_94_FILES - set(files)
+    if missing:
+        sys.exit(f'Amis_94_113 files not in the build: {sorted(missing)}')
+    # Group files of one language folder that share a plan into one call on the folder; otherwise call per file.
+    groups = collections.defaultdict(list)
+    for rel in files:
+        groups[(os.path.dirname(rel), plan_for(rel))].append(rel)
+    by_dir = collections.defaultdict(list)
+    for (d, plan), rels in groups.items():
+        by_dir[d].append((plan, rels))
+    calls = []
+    for d, plans in sorted(by_dir.items()):
+        for (std, ortho), rels in plans:
+            targets = [d] if len(plans) == 1 else rels
+            calls += [(t, std, ortho) for t in targets]
+    a.reports.mkdir(parents=True, exist_ok=True)
+    tally = collections.Counter()
+
+    def run(cmd):
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode:
+            sys.stdout.write(r.stdout[-3000:]); sys.stderr.write(r.stderr[-3000:])
+            sys.exit(f'failed: {" ".join(cmd)}')
+
+    for target, (mode, table), ortho in calls:
+        tally[(mode, table, ortho)] += 1
+        print(f'{target}: standardize {"--copy" if mode == "copy" else table}; add_phonology {ortho}', flush=True)
+    if a.dry_run:
+        return
+    for target, (mode, table), ortho in calls:
+        path = a.xml_dir / target
+        cmd = [a.python, str(fb / 'QC/utilities/standardize.py'), '--corpora_path', str(path)]
+        run(cmd + (['--copy'] if mode == 'copy' else ['--tsv_path', str(tables / table)]))
+        # standardize.py writes its warnings next to --corpora_path; keep them out of the XML tree.
+        for w in [path / 'standardize_warnings.csv', path.parent / 'standardize_warnings.csv']:
+            if w.exists():
+                w.rename(a.reports / (target.replace('/', '__') + '__standardize_warnings.csv'))
+    restore(a.xml_dir, a.restores)
+    for target, (mode, table), ortho in calls:
+        run([a.python, str(fb / 'QC/utilities/add_phonology.py'), '--corpora_path', str(a.xml_dir / target),
+             '--orthography', ortho])
+    print('\ncalls by plan:')
+    for (mode, table, ortho), n in sorted(tally.items(), key=str):
+        print(f'  {n:4}  {"--copy" if mode == "copy" else table:22} PHON {ortho}')
+
+
+if __name__ == '__main__':
+    main()
