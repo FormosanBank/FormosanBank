@@ -292,3 +292,42 @@ class TestDutchTranslationCount:
 
     def test_nld_transl_count_is_a_declared_field(self):
         assert "nld_transl_count" in corpus_counts.COUNT_FIELDS
+
+
+class TestWholeFileRecording:
+    """POL-068: an AUDIO directly under TEXT is a recording of the whole file.
+    It counts as transcribed only when the file's sentences have no recordings
+    of their own and the file has fewer than 30 words (maintainer, 2026-12-14)."""
+
+    @staticmethod
+    def _root(n_words, sentence_audio=False, top_audio=True):
+        words = " ".join(f"w{i}" for i in range(n_words))
+        s_audio = '<AUDIO file="s1.wav"/>' if sentence_audio else ""
+        top = '<AUDIO file="whole.wav"/>' if top_audio else ""
+        return ET.fromstring(
+            '<TEXT xmlns:xml="http://www.w3.org/XML/1998/namespace" '
+            'xml:lang="xnb" dialect="" id="t">'
+            f'{top}<S id="s1"><FORM kindOf="original">{words}</FORM>{s_audio}</S></TEXT>'
+        )
+
+    def _counts(self, root):
+        transcribed, untranscribed = corpus_counts.split_audio_elements(root)
+        return [e.get("file") for e in transcribed], [e.get("file") for e in untranscribed]
+
+    def test_short_text_whole_recording_is_transcribed(self):
+        assert self._counts(self._root(29)) == (["whole.wav"], [])
+
+    def test_thirty_words_is_untranscribed(self):
+        assert self._counts(self._root(30)) == ([], ["whole.wav"])
+
+    def test_sentence_clips_keep_the_whole_recording_untranscribed(self):
+        assert self._counts(self._root(5, sentence_audio=True)) == (["s1.wav"], ["whole.wav"])
+
+    def test_file_of_only_untranscribed_clips_stays_untranscribed(self):
+        root = ET.fromstring('<TEXT id="t_untranscribed"><AUDIO file="a.wav"/><AUDIO file="b.wav"/></TEXT>')
+        assert self._counts(root) == ([], ["a.wav", "b.wav"])
+
+    def test_analyze_root_uses_the_rule(self):
+        rec = corpus_counts.analyze_root(self._root(10))
+        assert (rec["transcribed_audio_count"], rec["untranscribed_audio_count"]) == (1, 0)
+        assert corpus_counts.file_word_count(self._root(10)) == 10
