@@ -52,28 +52,30 @@ Several tests ask whether a *neighbouring* word is a verb (C and D: the next wor
 
 ## b) The training data
 
-The training words are every word in the published corpora whose standard gloss carries a voice label and is either AV only or non-AV only (AV vs PV, LV, OV, UV, NAF, IV, BV). Left out: words glossed both AV and non-AV, auxiliaries, nominalised words (NMLZ), and sentences whose id ends in `-opt`. There is no held-out set: the tests were chosen on all of these words. "Training" here means choosing which tests a language uses, not fitting weights.
+The stored model was chosen with a verb list: the twelve comprehensive verb lists of the austronesian-voice lemmatization pipeline (`results/stages/verb_lists/<Language>_comprehensive.csv`, commit `a0060ada`), joined into one CSV. The training words are the words on that list whose standard gloss carries a voice label and is either AV only or non-AV only (AV vs PV, LV, OV, UV, UV1, UV2, NAF, IV, BV); every other word on the list counts as a verb when a test asks about a neighbouring word. Left out: words glossed both AV and non-AV, auxiliaries, nominalised words (NMLZ), and sentences whose id ends in `-opt`. There is no held-out set: the tests were chosen on all of these words. "Training" here means choosing which tests a language uses, not fitting weights.
 
-Thao has voice labels but is not covered (its genitive is fused with the PV/LV suffix, so the tests add nothing); Rukai's standard glosses have no voice labels.
+Thao has voice labels but is not covered: its genitive is fused with the PV/LV suffix, and its standard glosses carry no GEN or NOM label, so no test can fire. Rukai's standard glosses have no voice labels.
+
+`--retrain --verbs` stops if a listed word is in a sentence with no standard-tier glosses (such words cannot be training words). Leave those rows out of the CSV; for the lists above that is the 367 rows from the Yedda Palemeq blog.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank dc1d96fd9 (2026-12-14); verbs: every word with a voice label (default).
+Trained on FormosanBank 044b0758c (2026-12-14); verbs: verb list.
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->
 | Language | Corpora (sentences with at least one training word) |
 |---|---|
-| Seediq | NTUFormosanCorpus 1,700, Seediq-Chang-Reference-Grammar 234, Naomi-Tsukida-Correlative-Clauses-Seediq 21 |
+| Seediq | NTUFormosanCorpus 1,690, Seediq-Chang-Reference-Grammar 234, Naomi-Tsukida-Correlative-Clauses-Seediq 21 |
 | Truku | Truku-Lowking-Demonstratives 240, Nowbucyang-Truku-Thesis 138 |
 | Amis | NTUFormosanCorpus 595, Amis-Kavalan-Lin-Interrogative-Verbs 28, Amis-Pa-Verbs 27 |
 | Sakizaya | NTUFormosanCorpus 1,098, Sakizaya-Affixes 127 |
 | Kavalan | NTUFormosanCorpus 1,344, Kavalan-Chang-Reference-Grammar 240, Amis-Kavalan-Lin-Interrogative-Verbs 28 |
-| Atayal | NTUFormosanCorpus 396 |
-| Kanakanavu | NTUFormosanCorpus 2,243, ILCAA-Kanakanavu-Texts 1,127, Song-Kanakanavu-Grammar 462, Wild-Lehmann-Kanakanavu 144 |
-| Tsou | NTUFormosanCorpus 854 |
-| Yami | RauDong 711 |
-| Paiwan | HundredPaiwanStories 2,077 |
-| Bunun | NTUFormosanCorpus 1,631 |
+| Atayal | NTUFormosanCorpus 395 |
+| Kanakanavu | NTUFormosanCorpus 2,242, ILCAA-Kanakanavu-Texts 1,127, Song-Kanakanavu-Grammar 462, Wild-Lehmann-Kanakanavu 139 |
+| Tsou | NTUFormosanCorpus 853 |
+| Yami | RauDong 709 |
+| Paiwan | HundredPaiwanStories 2,075 |
+| Bunun | NTUFormosanCorpus 1,625 |
 | Saisiyat | NTUFormosanCorpus 959 |
 <!-- nonav:training:end -->
 
@@ -98,18 +100,18 @@ Voice-marked words = training words (AV + non-AV). Precision = non-AV words flag
 <!-- nonav:table:start -->
 | Language | Voice-marked words | Hard tests | Hard precision | Hard recall | Soft tests | Soft precision | Soft recall |
 |---|---|---|---|---|---|---|---|
-| Seediq | 4,471 (3,122 AV, 1,349 non-AV) | A + B | 97.5% | 37.9% | A + B + D | 96.7% | 41.0% |
-| Truku | 610 (455 AV, 155 non-AV) | A | 100.0% | 39.4% | A | 100.0% | 39.4% |
-| Amis | 1,116 (809 AV, 307 non-AV) | E + C | 96.9% | 61.2% | E + C | 96.9% | 61.2% |
+| Seediq | 4,449 (3,122 AV, 1,327 non-AV) | A + B | 97.5% | 37.7% | A + B + D | 96.6% | 40.8% |
+| Truku | 609 (455 AV, 154 non-AV) | A | 100.0% | 39.6% | A | 100.0% | 39.6% |
+| Amis | 1,115 (809 AV, 306 non-AV) | E + C | 96.9% | 60.8% | E + C | 96.9% | 60.8% |
 | Sakizaya | 1,819 (1,301 AV, 518 non-AV) | none | — | — | E + D + C | 90.5% | 40.3% |
 | Kavalan | 2,108 (1,292 AV, 816 non-AV) | A + D | 99.6% | 83.1% | A + D | 99.6% | 83.1% |
-| Atayal | 965 (535 AV, 430 non-AV) | B + A | 97.5% | 27.0% | B + A + D | 96.0% | 33.5% |
-| Kanakanavu | 6,446 (4,520 AV, 1,926 non-AV) | B | 96.4% | 4.2% | B + A | 95.0% | 30.3% |
-| Tsou | 2,383 (1,443 AV, 940 non-AV) | F + P1 | 96.2% | 40.0% | F + P1 + P2 | 95.8% | 45.7% |
-| Yami | 1,486 (767 AV, 719 non-AV) | B | 100.0% | 16.0% | B + E + C | 95.8% | 48.1% |
-| Paiwan | 3,485 (2,077 AV, 1,408 non-AV) | A + NB + D | 98.4% | 22.4% | A + NB + D | 98.4% | 22.4% |
-| Bunun | 2,861 (1,828 AV, 1,033 non-AV) | none | — | — | E + A | 84.8% | 15.1% |
-| Saisiyat | 1,725 (1,240 AV, 485 non-AV) | none | — | — | none | — | — |
+| Atayal | 957 (534 AV, 423 non-AV) | B + A | 97.5% | 27.2% | B + A + D | 96.0% | 33.8% |
+| Kanakanavu | 6,436 (4,512 AV, 1,924 non-AV) | B | 96.4% | 4.2% | B + A | 94.9% | 30.2% |
+| Tsou | 2,368 (1,441 AV, 927 non-AV) | F + P1 | 96.3% | 39.7% | F + P1 + P2 | 95.7% | 45.6% |
+| Yami | 1,473 (762 AV, 711 non-AV) | B + E | 99.1% | 29.4% | B + E + C | 96.3% | 47.5% |
+| Paiwan | 3,473 (2,077 AV, 1,396 non-AV) | A + NB + D | 98.4% | 22.3% | A + NB + D | 98.4% | 22.3% |
+| Bunun | 2,848 (1,828 AV, 1,020 non-AV) | none | — | — | E + A | 85.7% | 14.1% |
+| Saisiyat | 1,724 (1,240 AV, 484 non-AV) | none | — | — | none | — | — |
 <!-- nonav:table:end -->
 
 ### How the tests are chosen
