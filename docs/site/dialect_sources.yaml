@@ -114,6 +114,12 @@ languages:
               Southern dialect." This still holds for {N}; for {S} it was replaced on 2026-12-01 (see "not assigned to a dialect" below).
               Checked against the official word lists for each Amis variety, {N} prefers 南勢 forms in every pairing.
             evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects" and "Notes and caveats"
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: The Talking Leaf
+            names: ["Nanshi Amis"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Nanshi Amis in The Talking Leaves"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
 
       - name: Xiuguluan
         other_names:
@@ -157,6 +163,12 @@ languages:
               Maintainer decision, 2026-10-17: "T and F will both be marked Xiuguluan", and the unmarked entries are
               "Xiuguluan (which is everything that isn't marked S, N, F, Z, or T)".
             evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects"
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: The Little Prince
+            names: ["Siukulan Amis"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Siukulan Amis  in The Little Prince"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
 
       - name: Coastal
         other_names:
@@ -243,12 +255,6 @@ languages:
       - corpus: Wikipedias
         basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
         evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
-      - corpus: ILRDF_LittlePrinceTalkingLeaf
-        scope: both books (The Little Prince, The Talking Leaf)
-        basis: >-
-          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
-          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
-        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ---------------------------------------------------------------- Atayal
   - language: Atayal
@@ -267,6 +273,12 @@ languages:
           - corpus: WilangYutasVideos
             basis: Not documented. Neither the earlier README nor the earlier documentation page says how the Sekolik label was determined.
             evidence: Corpora/WilangYutasVideos/README.md, "Languages and dialects"
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: both books
+            names: ["Squliq Atayal"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Same dialect in both e-books: Squliq Atayal"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
       - name: Zeaol
         sources:
           - corpus: ePark
@@ -310,12 +322,6 @@ languages:
       - corpus: Wikipedias
         basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
         evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
-      - corpus: ILRDF_LittlePrinceTalkingLeaf
-        scope: both books (The Little Prince, The Talking Leaf)
-        basis: >-
-          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
-          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
-        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ---------------------------------------------------------------- Seediq
   - language: Seediq
@@ -371,6 +377,12 @@ languages:
               FormosanBank's dialect detector agrees (Tegudaya, p = 0.96 and 0.94 for the two files).
               The book also thanks a speaker of the 春陽 dialect for comments (p. 38).
             evidence: Corpora/Seediq-Chang-Reference-Grammar/README.md, "Languages and dialects"
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: both books
+            names: ["Tgdaya Seediq"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Same dialect in both e-books: Tgdaya Seediq"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
       - name: DeluValley
         other_names:
           - name: 德鹿谷
@@ -394,12 +406,6 @@ languages:
       - corpus: Wikipedias
         basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
         evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
-      - corpus: ILRDF_LittlePrinceTalkingLeaf
-        scope: both books (The Little Prince, The Talking Leaf)
-        basis: >-
-          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
-          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
-        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ----------------------------------------------------------------- Bunun
   - language: Bunun
@@ -442,13 +448,12 @@ languages:
           - corpus: Presidential_Apologies
             basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
             evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
-    unassigned:
-      - corpus: ILRDF_LittlePrinceTalkingLeaf
-        scope: both books (The Little Prince, The Talking Leaf)
-        basis: >-
-          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
-          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
-        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: both books
+            names: ["Isbukun Bunun"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Same dialect in both e-books: Isbukun Bunun"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
 
   # ---------------------------------------------------------------- Paiwan
   - language: Paiwan
@@ -628,6 +633,12 @@ languages:
               Each speaker's files carry one dialect. For the first-year speakers the value was passed to a script by hand and is not otherwise recorded;
               for the later speakers it comes from a private speaker list. No village is published.
             evidence: Corpora/NTU_Paiwan_ASR/README.md, "Languages and dialects"
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: The Talking Leaf
+            names: ["Central Paiwan"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Central Paiwan in The Talking Leaves"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
 
       - name: Southern
         other_names:
@@ -771,10 +782,10 @@ languages:
         basis: No Wikipedia article identifies its dialect; the wikis are written by a community with mixed dialect backgrounds.
         evidence: Corpora/Wikipedias/README.md, "Languages and dialects"
       - corpus: ILRDF_LittlePrinceTalkingLeaf
-        scope: both books (The Little Prince, The Talking Leaf)
+        scope: The Little Prince
         basis: >-
-          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
-          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
+          ILRDF has no record of the dialect of this book's Paiwan translation, so it stays unknown (maintainer, 2026-12-14,
+          relaying ILRDF's reply: "Not specified in our current records for The Little Prince").
         evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ----------------------------------------------------------------- Rukai
@@ -807,6 +818,12 @@ languages:
           - corpus: Presidential_Apologies
             basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
             evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: both books
+            names: ["Budai Rukai"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Same dialect in both e-books: Budai Rukai"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
       - name: Dawu
         sources:
           - corpus: ePark
@@ -846,13 +863,6 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 32 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
-    unassigned:
-      - corpus: ILRDF_LittlePrinceTalkingLeaf
-        scope: both books (The Little Prince, The Talking Leaf)
-        basis: >-
-          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
-          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
-        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ---------------------------------------------------------------- Puyuma
   - language: Puyuma
@@ -868,6 +878,12 @@ languages:
           - corpus: Presidential_Apologies
             basis: The label is carried over from the earlier published version of this corpus. The source PDFs do not state the dialect of each translation.
             evidence: Corpora/Presidential_Apologies/README.md, "Language, dialect and IDs"
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: The Little Prince
+            names: ["Nanwang Puyuma"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Nanwang Puyuma in The Little Prince"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
       - name: Zhiben
         sources:
           - corpus: ePark
@@ -883,18 +899,17 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 40 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+          - corpus: ILRDF_LittlePrinceTalkingLeaf
+            scope: The Talking Leaf
+            names: ["Ulivelivek (Chulu) Puyuma"]
+            basis: >-
+              ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Ulivelivek (Chulu) Puyuma in The Talking Leaves"
+            evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
       - name: Jianhe
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 41 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
-    unassigned:
-      - corpus: ILRDF_LittlePrinceTalkingLeaf
-        scope: both books (The Little Prince, The Talking Leaf)
-        basis: >-
-          The source does not name the dialect. Maintainer decision, 2026-12-13: "For now, we are leaving the dialect
-          "unknown" for multi-dialect languages. I have asked ILRDF to identify the dialects for me."
-        evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/README.md, "Languages and dialects"
 
   # ----------------------------------------------------------------- Pazeh
   - language: Pazeh
