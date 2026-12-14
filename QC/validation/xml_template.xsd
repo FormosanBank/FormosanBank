@@ -370,6 +370,18 @@
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
+    <xs:attribute name="swadesh_id" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          The identifier this word shares with its equivalents in other
+          languages, dialects and corpora (POL-069): every item that is
+          the same entry of a parallel list (a word list slot, a
+          sentence of a parallel text) carries the same value. Values
+          are `set:key`, listed in QC/validation/swadesh_registry.tsv
+          (V174); several items in one file may share a value.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
   </xs:complexType>
 
   <!-- S element: sibling order of FORM/PHON/AUDIO/TRANSL/W is NOT
@@ -462,6 +474,18 @@
           root as `original_root`, in FormosanBank's common standard
           orthography (the same orthography as the `standard` FORM).
           Derived from `original_root`, never written by hand.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+    <xs:attribute name="swadesh_id" type="xs:string">
+      <xs:annotation>
+        <xs:documentation>
+          The identifier this sentence or entry shares with its equivalents in other
+          languages, dialects and corpora (POL-069): every item that is
+          the same entry of a parallel list (a word list slot, a
+          sentence of a parallel text) carries the same value. Values
+          are `set:key`, listed in QC/validation/swadesh_registry.tsv
+          (V174); several items in one file may share a value.
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>

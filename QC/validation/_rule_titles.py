@@ -13,7 +13,7 @@ from __future__ import annotations
 
 import re
 
-from QC.validation.rules import gloss, hard, soft, text, warn
+from QC.validation.rules import gloss, hard, soft, swadesh, text, warn
 
 # Rule ids not backed by a named rule function (emitted inline in the
 # validators, e.g. XSD/parse failures).
@@ -26,7 +26,7 @@ _NAME_RE = re.compile(r"^v(\d+)_(.+)$")
 
 def _build() -> dict[str, str]:
     titles: dict[str, str] = dict(_MANUAL_TITLES)
-    for module in (hard, soft, warn, gloss, text):
+    for module in (hard, soft, warn, gloss, text, swadesh):
         rules = list(getattr(module, "RULES", []))
         rules += list(getattr(module, "CROSS_FILE_RULES", []))
         for rule in rules:
