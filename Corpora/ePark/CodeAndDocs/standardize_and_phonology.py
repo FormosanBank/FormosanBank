@@ -4,7 +4,10 @@ Which conversion table each file takes (README "8. Standardize XML, Part 2"), wi
 
 - Amis in the picture-book, nine-level and contextual subcorpora: Amis_113lib_113 (README; the contextual line in
   the README names no table, and main's standard tier there shows the 113lib u -> o changes);
-- nine-level Atayal, Puyuma and Rukai: their _94_113 tables (README);
+- nine-level Atayal, Rukai and (not Nanwang) Puyuma: --copy with the 2024 (Ortho113) sound values, like every
+  other file of those dialects (maintainer, 2026-12-14, card r8-nine: chose "Use the 2024 values for all of them").
+  The README had sent them through their _94_113 tables with Ortho94 sound values, which gave Yilan Zeaol Atayal no
+  original PHON at all, dropped Eastern Rukai's glottal stop and read Wanshan Rukai g as unknown;
 - every Nanwang Puyuma file: Puyuma_94_113, whose Nanwang column writes lr -> ll (maintainer, 2026-12-13:
   "Bank-wide: add the Nanwang row to Puyuma_94_113.tsv ... and rebuild ILRDF_Dicts, Presidential_Apologies and
   ePark"; 2026-12-13 card r14-o-nw: "Convert these three too");
@@ -41,7 +44,6 @@ AMIS_94_FILES = {
 }
 AMIS_113LIB_SUBCORPORA = {'hui_ben_ping_tai_picture_book_platform', 'jiu_jie_jiao_cai_nine_level_materials',
                           'qing_jing_zu_yu_contextual_indigenous_language'}
-NINE = 'jiu_jie_jiao_cai_nine_level_materials'
 
 
 def plan_for(rel):
@@ -49,14 +51,12 @@ def plan_for(rel):
     sub, lang, fname = rel.split('/')
     if lang == 'Tsou':
         return ('table', 'Tsou_113_113.tsv'), 'Ortho113'
-    if lang == 'Puyuma' and (sub == NINE or fname.startswith('Nanwang_')):
+    if lang == 'Puyuma' and fname.startswith('Nanwang_'):
         return ('table', 'Puyuma_94_113.tsv'), 'Ortho94'
     if lang == 'Amis' and rel in AMIS_94_FILES:
         return ('table', 'Amis_94_113.tsv'), 'Ortho94'
     if lang == 'Amis' and sub in AMIS_113LIB_SUBCORPORA:
         return ('table', 'Amis_113lib_113.tsv'), 'Ortho113Liberal'
-    if sub == NINE and lang in ('Atayal', 'Rukai'):
-        return ('table', f'{lang}_94_113.tsv'), 'Ortho94'
     return ('copy', None), 'Ortho113'
 
 
