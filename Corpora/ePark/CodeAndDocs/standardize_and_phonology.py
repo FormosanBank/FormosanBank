@@ -13,6 +13,9 @@ Which conversion table each file takes (README "8. Standardize XML, Part 2"), wi
   ePark"; 2026-12-13 card r14-o-nw: "Convert these three too");
 - five Amis files the detector reads as Ortho94: Amis_94_113 (maintainer, 2026-12-14, card r15-o-amis: "Apply
   Amis_94_113 to the five ePark files only, in this re-port (154 sentences)");
+- Seediq Delu Valley and Tegudaya: --copy (the Seediq 94->113 table is empty) with the 2005 (Ortho94) sound values;
+  Duda stays Ortho113 (maintainer, 2026-12-16, card r14-o-seediq: chose "B. Ortho94 for Delu Valley and Tegudaya;
+  Duda stays Ortho113 (ey in every subcorpus)");
 - every Tsou file: Tsou_113_113, x -> ʉ (maintainer, 2026-12-14, card r16-tsou3: "the Tsou builds whose source is
   Ortho113 (ePark, ...) pass it; FTX restored in ePark");
 - everything else: --copy.
@@ -57,6 +60,8 @@ def plan_for(rel):
         return ('table', 'Amis_94_113.tsv'), 'Ortho94'
     if lang == 'Amis' and sub in AMIS_113LIB_SUBCORPORA:
         return ('table', 'Amis_113lib_113.tsv'), 'Ortho113Liberal'
+    if lang == 'Seediq' and fname.split('_')[0] in ('DeluValley', 'Tegudaya'):
+        return ('copy', None), 'Ortho94'
     return ('copy', None), 'Ortho113'
 
 
