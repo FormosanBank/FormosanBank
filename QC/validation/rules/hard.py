@@ -1677,7 +1677,7 @@ def v170_affix_markup_needs_bound(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """In a dictionary="yes" file, an entry whose original FORM begins or ends with a hyphen, or is wholly in angle brackets, carries bound="yes" (POL-065). Affixes get no entry; a bound form that has one is tagged."""
+    """In a dictionary="yes" file, an entry whose original FORM begins or ends with a hyphen, or is wholly in angle brackets, carries bound="yes" (POL-065). Affixes get no entry unless they are the root of other entries; a bound form that has one is tagged."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
