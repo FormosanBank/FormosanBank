@@ -79,6 +79,9 @@ step "8c the ePark website's text where ruled, nine-level word rows with it (app
 step "8e recordings of the words the website respelled in place (apply_word_recordings.py word_recordings.tsv)"
 "$PY" apply_word_recordings.py --xml-dir Final_XML --table word_recordings.tsv
 
+step "8f learning vocabulary: site forms, Chinese, levels, splits, remarks, new words (apply_vocabulary.py vocabulary.tsv)"
+"$PY" apply_vocabulary.py --xml-dir Final_XML --table vocabulary.tsv
+
 # The website's text arrives after step 7, so it is cleaned here, before step 11 copies the original tier into the
 # standard tier; otherwise the standard tier keeps what step 14 later cleans out of the original (e.g. the site's
 # 'e--lja-': original 'e-lja-', standard 'e--lja-').
