@@ -26,8 +26,8 @@ The {F}, {T} and unmarked entries are one file pair, `XML/Amis/poinsot_chinese_X
 | Label in the book | Meaning (book's own key) | `subdialect` | `S` (head words + examples) |
 |---|---|---|---|
 | {F} | 鳳林話 | 鳳林 | 1,020 (958 + 62) |
-| {T} | 富田語 | 富田 | 384 (349 + 35) |
-| (none) | — | none | 22,698 (18,788 + 3,910) |
+| {T} | 富田語 | 富田 | 336 (313 + 23) |
+| (none) | — | none | 22,636 (18,788 + 3,848) |
 
 - 富田 is the book's own name for the variety, and the book places it at Tafalong (太巴塱), in Guangfu (光復鄉):
   "Tafalog：花蓮縣光復鄉富田村". Maintainer, 2026-12-15: "Let's assume Tafalong and Fata'an are Xiuguluan, but use the
@@ -36,9 +36,10 @@ The {F}, {T} and unmarked entries are one file pair, `XML/Amis/poinsot_chinese_X
 - Unmarked entries carry no `subdialect`: the book gives them to no single variety (maintainer, 2026-12-15:
   "B. No subdialect on unmarked entries").
 
-No other file carries the attribute. An item the book gives to more than one of these labels is one `S` per label,
-each with its own id and the same text: 34 head words marked both {F} and {T} (two `S` each), and 62 examples printed
-under head words of more than one label (two or three `S` each).
+No other file carries the attribute. A record the book prints identically under more than one of these labels is
+one `S` with the first id in the order {F}, {T}, unmarked and the `subdialect` of every marked copy, `鳳林,富田` where
+it is both (maintainer, 2026-12-15: "A. One S, both marks"; POL-067): 36 head words and 62 examples (an unmarked copy
+adds no `subdialect`). The build report lists each joined id with the id kept.
 
 9 files under `XML/`, one head-word file and one example file per dialect:
 

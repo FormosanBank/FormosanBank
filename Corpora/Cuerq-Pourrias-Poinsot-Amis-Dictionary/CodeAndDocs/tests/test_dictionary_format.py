@@ -298,16 +298,16 @@ def test_published_files_one_pair_per_dialect_and_subdialect_per_record():
                      "Amis/poinsot_chinese_S_examples.xml", "Amis/poinsot_chinese_S_headwords.xml",
                      "Amis/poinsot_chinese_Xiuguluan_examples.xml", "Amis/poinsot_chinese_Xiuguluan_headwords.xml",
                      "Sakizaya/poinsot_chinese_Z_examples.xml", "Sakizaya/poinsot_chinese_Z_headwords.xml"]
-    want = {"F": "鳳林", "T": "富田"}
+    # an {F} S may also hold the identical {T} record (card p-dups, "A. One S, both marks"): 鳳林,富田
+    want = {"F": {"鳳林", "鳳林,富田"}, "T": {"富田"}}
     labels = set()
     for path in sorted(XML_DIR.rglob("*.xml")):
         root = etree.parse(str(path)).getroot()
         for s in root.iter("S"):
             label = s.get("id").split("-", 1)[0]
             labels.add((path.name, label))
-            for el in s:
-                if el.tag in ("FORM", "TRANSL"):
-                    assert el.get("subdialect") == want.get(label), (s.get("id"), el.tag, el.get("subdialect"))
+            values = {el.get("subdialect") for el in s if el.tag in ("FORM", "TRANSL")}
+            assert len(values) == 1 and values <= want.get(label, {None}), (s.get("id"), values)
     assert {l for n, l in labels if n.startswith("poinsot_chinese_Xiuguluan_")} == {"F", "T", "unmarked"}
     assert not {l for n, l in labels if not n.startswith("poinsot_chinese_Xiuguluan_")} & {"F", "T", "unmarked"}
 
@@ -327,3 +327,80 @@ def test_ruled_record_fixes():
     zho = lambda s: [t.text for t in s.findall("TRANSL")]
     assert zho(by_id["N-L10795-01"]) == ["慧心的，持重的人"]
     assert form(by_id["N-L10795-03"]) == "na" and len(zho(by_id["N-L10795-03"])) == 3
+
+
+# ---- one S for a record printed under several marks (maintainer, 2026-12-15, card p-dups: "A. One S, both marks";
+# "The first id is kept; the others are listed as joined in the build report.")
+
+import build_amis_chinese_xml as B  # noqa: E402
+
+
+def brec(label, sid, form, zho, kind="headwords", notes=("printed p.001 l.01",), roots=(), root_ids=(), origin="head"):
+    return B.Record(label, kind, f"{label}-{sid}", form, list(notes), [(z, []) for z in zho], origin=origin,
+                    roots=list(roots), root_ids=list(root_ids))
+
+
+def test_join_keeps_the_first_id_in_the_order_f_t_unmarked_and_lists_both_marks():
+    recs = [brec("T", "L04075-02", "fohkad", ["舞衣，節日盛衣"]), brec("F", "L04075-01", "fohkad", ["舞衣，節日盛衣"]),
+            brec("unmarked", "L13736-e01", "marorih kona wawa", ["小孩"], "examples"),
+            brec("T", "L13736-e01", "marorih kona wawa", ["小孩"], "examples"),
+            brec("F", "L13736-e01", "marorih kona wawa", ["小孩"], "examples"),
+            brec("unmarked", "L00500-e01", "o wawa", ["孩子"], "examples"), brec("T", "L00500-e01", "o wawa", ["孩子"], "examples")]
+    out, rows = B.join_marked_copies(recs)
+    by_id = {r.sid: r for r in out}
+    assert sorted(by_id) == ["F-L04075-01", "F-L13736-e01", "T-L00500-e01"]
+    assert [B.subdialect_of(by_id[i]) for i in sorted(by_id)] == ["鳳林,富田", "鳳林,富田", "富田"]
+    assert {(r["id"], r["detail"]) for r in rows} == {("T-L04075-02", "F-L04075-01"), ("T-L13736-e01", "F-L13736-e01"),
+                                                      ("unmarked-L13736-e01", "F-L13736-e01"), ("unmarked-L00500-e01", "T-L00500-e01")}
+    xml = B.s_element(by_id["F-L04075-01"])
+    assert [el.text for el in xml] == ["fohkad", "舞衣，節日盛衣"]
+
+
+def test_join_needs_everything_but_the_mark_to_be_the_same():
+    recs = [brec("F", "L00001-01", "aaa", ["一"]), brec("T", "L00001-02", "aaa", ["二"]),          # translation differs
+            brec("F", "L00002-01", "bbb", ["一"]), brec("T", "L00002-02", "bbb", ["一"], notes=("printed p.002 l.01",)),
+            brec("F", "L00003-01", "ccc", ["一"], roots=["cc"], root_ids=["F-L00003-r01"]),
+            brec("T", "L00003-02", "ccc", ["一"]),                                                   # one has a root
+            brec("F", "L00004-01", "ddd", ["一"]), brec("F", "L00004-02", "ddd", ["一"]),          # one mark: not joined
+            brec("F", "L00005-r01", "eee", []), brec("T", "L00005-r01", "eee", [], origin="root"),  # placeholders
+            brec("N", "L00006-01", "fff", ["一"]), brec("Z", "L00006-01", "fff", ["一"])]           # other dialects
+    recs[8].origin = "root"
+    out, rows = B.join_marked_copies(recs)
+    assert len(out) == len(recs) and not [r for r in rows if r["action"].startswith("joined")]
+    # two identical records under one mark are left as they are, and named in the report
+    assert [(r["action"], r["id"]) for r in rows] == [("not joined: identical records under one mark", "F-L00004-02")]
+
+
+def test_join_points_every_root_id_at_the_kept_id():
+    recs = [brec("F", "L06720-01", "karayan", ["天"]), brec("T", "L06720-02", "karayan", ["天"]),
+            brec("T", "L06721-01", "mikarayan", ["上天"], roots=["karayan"], root_ids=["T-L06720-02"]),
+            brec("unmarked", "L06722-01", "sakarayan", ["天的"], roots=["karayan", "x"], root_ids=["T-L06720-02", "unmarked-L00001-01"])]
+    out, rows = B.join_marked_copies(recs)
+    by_id = {r.sid: r for r in out}
+    assert "T-L06720-02" not in by_id
+    assert by_id["T-L06721-01"].root_ids == ["F-L06720-01"]
+    assert by_id["unmarked-L06722-01"].root_ids == ["F-L06720-01", "unmarked-L00001-01"]
+
+
+def test_published_xiuguluan_pair_has_no_two_s_identical_but_for_the_mark():
+    def sig(s):
+        children = tuple((el.tag, tuple(sorted((k, v) for k, v in el.attrib.items() if k != "subdialect")), el.text)
+                         for el in s)
+        return tuple(sorted((k, v) for k, v in s.attrib.items() if k != "id")), children
+    for kind in ("headwords", "examples"):
+        seen = {}
+        for s in etree.parse(str(XML_DIR / "Amis" / f"poinsot_chinese_Xiuguluan_{kind}.xml")).iter("S"):
+            key = sig(s)
+            assert key not in seen or s.get("id").endswith("-r01"), (seen.get(key), s.get("id"))
+            seen[key] = s.get("id")
+
+
+def test_published_joined_records():
+    heads = {s.get("id"): s for s in etree.parse(str(XML_DIR / "Amis" / "poinsot_chinese_Xiuguluan_headwords.xml")).iter("S")}
+    examples = {s.get("id"): s for s in etree.parse(str(XML_DIR / "Amis" / "poinsot_chinese_Xiuguluan_examples.xml")).iter("S")}
+    assert "T-L04075-02" not in heads
+    assert {el.get("subdialect") for el in heads["F-L04075-01"] if el.tag in ("FORM", "TRANSL")} == {"鳳林,富田"}
+    assert "T-L13736-e01" not in examples and "unmarked-L13736-e01" not in examples
+    assert {el.get("subdialect") for el in examples["F-L13736-e01"] if el.tag in ("FORM", "TRANSL")} == {"鳳林,富田"}
+    # a placeholder keeps the subdialect it has (card p-ph, "B. As built")
+    assert {el.get("subdialect") for el in heads["F-L11040-r01"] if el.tag == "FORM"} == {"鳳林"}

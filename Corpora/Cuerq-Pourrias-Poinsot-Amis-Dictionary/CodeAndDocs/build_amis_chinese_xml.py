@@ -18,7 +18,9 @@ Rulings this build follows are quoted in FormosanBank/claudeplans/sweep-qa-decis
     TRANSL (POL-067; maintainer, 2026-12-15, "富田 (Recommended)" and "A. 鳳林"); unmarked records carry none
     (maintainer, 2026-12-15, "B. No subdialect on unmarked entries");
   * an item marked with several dialects goes to each of their files; a reading marked for one
-    dialect gets its own entry in that file only;
+    dialect gets its own entry in that file only; in the Xiuguluan pair, records identical but for their mark
+    ({F}, {T}, unmarked) are one S with the first id (order F, T, unmarked) and the subdialect of every marked copy
+    (maintainer, 2026-12-15, card p-dups: "A. One S, both marks"; join_marked_copies());
   * one S per defined form (derived forms and equivalents); a root is never an entry, and is named
     in FORM notes as "root: X";
   * borrowings noted "<Language> borrowing"; cross-references and Bible references go to notes;
@@ -800,6 +802,7 @@ class Record:
     numbered: bool = False              # the book prints a number on this word (<1>, <2>)
     roots: list[str] = field(default_factory=list)       # S/@original_root, set by dictionary_format.py
     root_ids: list[str] = field(default_factory=list)    # S/@root_id
+    joined: list[str] = field(default_factory=list)      # labels of the identical records joined into this S
 
 
 def defined_form_set(entries: list[Entry]) -> set[str]:
@@ -1267,6 +1270,109 @@ def file_path(out_dir: Path, name: str, kind: str) -> Path:
     return out_dir / folder / f"poinsot_chinese_{name}_{kind}.xml"
 
 
+def s_element(r: Record) -> ET.Element:
+    """The S of one record, as it is written, without its subdialect (write_files adds that)."""
+    s = ET.Element("S", {"id": r.sid})
+    if r.kind == "headwords" and r.roots:
+        s.set("original_root", ",".join(r.roots))
+        s.set("root_id", ",".join(r.root_ids))
+    f = ET.SubElement(s, "FORM", {"kindOf": "original"})
+    f.text = r.form
+    notes = "; ".join(dict.fromkeys(x for x in r.form_notes if x))
+    if notes:
+        f.set("notes", notes)
+    for alt in r.alt_forms:
+        a = ET.SubElement(s, "FORM", {"kindOf": "original", "ver": "alt"})
+        a.text = alt
+    for i, (zh, zn) in enumerate(r.zho):
+        attrs = {XML_LANG: "zho"}
+        if i:
+            attrs["ver"] = "alt"
+        if zn:
+            attrs["notes"] = "; ".join(dict.fromkeys(zn))
+        t = ET.SubElement(s, "TRANSL", attrs)
+        t.text = zh
+    # V085: several TRANSL in one language need ver on all but the first (two Latin names, a French
+    # name beside the French volume's translation, ...)
+    seen_langs: set[str] = set()
+    for lang, txt, tnotes in r.other:
+        attrs = {XML_LANG: lang}
+        if lang in seen_langs:
+            attrs["ver"] = "alt"
+        seen_langs.add(lang)
+        if tnotes:
+            attrs["notes"] = "; ".join(tnotes)
+        t = ET.SubElement(s, "TRANSL", attrs)
+        t.text = txt
+    for i, (fr, ver) in enumerate(r.fra):
+        attrs = {XML_LANG: "fra"}
+        if i or ver or "fra" in seen_langs:
+            attrs["ver"] = "alt"
+        t = ET.SubElement(s, "TRANSL", attrs)
+        t.text = fr
+    return s
+
+
+def subdialect_of(r: Record) -> str | None:
+    """POL-067: the varieties of the record's marks and of the identical records joined into it, in the order
+    鳳林,富田; none for a record of no {F} or {T} mark."""
+    return ",".join(SUBDIALECT[label] for label in SUBDIALECT if label in (r.label, *r.joined)) or None
+
+
+# The labels of the Xiuguluan pair, in the order the kept id of identical records is chosen
+XIUGULUAN_LABELS = ("F", "T", "unmarked")
+JOINED = "joined: the same record printed under several marks (detail: the id kept)"
+
+
+def join_marked_copies(records: list[Record]) -> tuple[list[Record], list[dict]]:
+    """One S for a record printed under several marks. Maintainer, 2026-12-15, card p-dups: "A. One S, both marks"
+    ("The first id is kept; the others are listed as joined in the build report."); POL-067: "For same-dialect, they
+    should just specify both subdialects in their subdialect attribute".
+
+    In the Xiuguluan pair, records of different labels ({F}, {T}, unmarked) whose S would be written the same apart
+    from the id and the root_id (same FORMs and TRANSLs with their text and attributes, same original_root) become
+    one S: the first id in the order F, T, unmarked is kept, and the S takes the subdialect of every marked copy
+    (鳳林,富田). An unmarked copy adds no subdialect. Root placeholder records (made by dictionary_format.py's
+    step 13) are never joined and keep their subdialect (card p-ph, "B. As built"). Every root_id that named a
+    joined-away id names the kept id. Two identical records under one mark are left as they are and named in the
+    report. Returns the records and the report rows (action, id, file, form, detail = the id kept)."""
+    def signature(r: Record) -> bytes:
+        s = s_element(r)
+        s.attrib.pop("id")
+        s.attrib.pop("root_id", None)
+        return ET.tostring(s, encoding="utf-8")
+    groups: dict[tuple[str, bytes], list[Record]] = defaultdict(list)
+    for r in records:
+        if r.label in XIUGULUAN_LABELS and r.origin != "root":
+            groups[(r.kind, signature(r))].append(r)
+    rows: list[dict] = []
+    kept_for: dict[str, Record] = {}
+    joined: list[list[Record]] = []
+    for rs in groups.values():
+        if len(rs) < 2:
+            continue
+        labels = [r.label for r in rs]
+        if len(set(labels)) < len(labels):
+            rows += [{"action": "not joined: identical records under one mark", "id": r.sid, "file": r.label,
+                      "form": r.form, "detail": ", ".join(x.sid for x in rs if x is not r)}
+                     for r in sorted(rs, key=lambda r: r.sid)[1:]]
+            continue
+        rs = sorted(rs, key=lambda r: XIUGULUAN_LABELS.index(r.label))
+        keep = rs[0]
+        for other in rs[1:]:
+            keep.joined.append(other.label)
+            kept_for[other.sid] = keep
+            rows.append({"action": JOINED, "id": other.sid, "file": other.label, "form": other.form, "detail": keep.sid})
+        joined.append(rs)
+    for r in records:
+        r.root_ids = [kept_for[i].sid if i in kept_for else i for i in r.root_ids]
+    for rs in joined:
+        if len({tuple(r.root_ids) for r in rs}) > 1:
+            raise ValueError(f"identical records that name different roots: {[(r.sid, r.root_ids) for r in rs]}")
+    gone = {id(r) for rs in joined for r in rs[1:]}
+    return [r for r in records if id(r) not in gone], rows
+
+
 def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], int]:
     src_commit = SOURCE_TXT_COMMIT
     db_commit = SOURCE_DB_COMMIT
@@ -1297,48 +1403,13 @@ def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], i
                 continue        # no empty files (Coastal has head words only); the tests list the expected files
             mine.sort(key=lambda r: r.sid)
             for r in mine:
-                s = ET.SubElement(root, "S", {"id": r.sid})
-                if r.kind == "headwords" and r.roots:
-                    s.set("original_root", ",".join(r.roots))
-                    s.set("root_id", ",".join(r.root_ids))
-                f = ET.SubElement(s, "FORM", {"kindOf": "original"})
-                f.text = r.form
-                notes = "; ".join(dict.fromkeys(x for x in r.form_notes if x))
-                if notes:
-                    f.set("notes", notes)
-                for alt in r.alt_forms:
-                    a = ET.SubElement(s, "FORM", {"kindOf": "original", "ver": "alt"})
-                    a.text = alt
-                for i, (zh, zn) in enumerate(r.zho):
-                    attrs = {XML_LANG: "zho"}
-                    if i:
-                        attrs["ver"] = "alt"
-                    if zn:
-                        attrs["notes"] = "; ".join(dict.fromkeys(zn))
-                    t = ET.SubElement(s, "TRANSL", attrs)
-                    t.text = zh
-                # V085: several TRANSL in one language need ver on all but the first (two Latin names, a French
-                # name beside the French volume's translation, ...)
-                seen_langs: set[str] = set()
-                for lang, txt, tnotes in r.other:
-                    attrs = {XML_LANG: lang}
-                    if lang in seen_langs:
-                        attrs["ver"] = "alt"
-                    seen_langs.add(lang)
-                    if tnotes:
-                        attrs["notes"] = "; ".join(tnotes)
-                    t = ET.SubElement(s, "TRANSL", attrs)
-                    t.text = txt
-                for i, (fr, ver) in enumerate(r.fra):
-                    attrs = {XML_LANG: "fra"}
-                    if i or ver or "fra" in seen_langs:
-                        attrs["ver"] = "alt"
-                    t = ET.SubElement(s, "TRANSL", attrs)
-                    t.text = fr
-                if r.label in SUBDIALECT:
+                s = s_element(r)
+                value = subdialect_of(r)
+                if value:
                     for el in s:
                         if el.tag in ("FORM", "TRANSL"):
-                            el.set("subdialect", SUBDIALECT[r.label])
+                            el.set("subdialect", value)
+                root.append(s)
             path = file_path(out_dir, name, kind)
             path.parent.mkdir(parents=True, exist_ok=True)
             ET.indent(root, space="  ")
@@ -1372,15 +1443,23 @@ def build(out_dir: Path, report_path: Path | None = None, parse_stage_only: bool
     records = attach_french(records, entries, raw)
     if not parse_stage_only:
         records, report = dictionary_format.apply(records)
+        kind_of = {(r.label, r.sid): r.kind for r in records}
+        records, joins = join_marked_copies(records)
+        for kind in ("headwords", "examples"):
+            rows = [row for row in joins if kind_of[(row["file"], row["id"])] == kind]
+            print(f"one S for a record printed under several marks ({kind}): {sum(r['action'] == JOINED for r in rows)} "
+                  f"record(s) joined into {len({r['detail'] for r in rows if r['action'] == JOINED})} S; "
+                  f"{sum(r['action'] != JOINED for r in rows)} identical record(s) under one mark left apart")
         if report_path is not None:
-            dictionary_format.write_report(report, report_path)
+            dictionary_format.write_report(report + joins, report_path)
     return write_files(records, out_dir)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--xml-out-dir", type=Path, default=ROOT / "XML")
-    parser.add_argument("--report", type=Path, default=None, help="write what the dictionary-format step did, as CSV")
+    parser.add_argument("--report", type=Path, default=None,
+                        help="write what the dictionary-format step did, and which records were joined into one S, as CSV")
     parser.add_argument("--parse-stage-only", action="store_true",
                         help="stop before the dictionary-format step (the corpus tests check the parse on this output)")
     args = parser.parse_args()
