@@ -1,0 +1,624 @@
+source	id	after_id	column	lines	confidence	ocr_text	ocr_reject_reason	reading	uncertain	note	kind	new_id	insert_after
+unlisted			B011R	1-7	high			PATAR⏎KI TNA-'MSING-AN⏎KI CHRISTANG⏎Ka⏎Tauki-papatar-en ato tmæu'ug⏎tou sou ka makka⏎SI-DEIA.		Folio 1 recto, restored (maintainer, 2026-12-15, review page round 9: "A: Restore folio 1 (7 blocks, as shown)"); read by Claude from the Utrecht copy (pdf page 22), shown on review page round 8.	siraya	s0000a	(start)
+unlisted			B011R	8	high			Naunamou ki Tateitaligh.		Folio 1 recto, restored (maintainer, 2026-12-15, review page round 9: "A: Restore folio 1 (7 blocks, as shown)"); read by Claude from the Utrecht copy (pdf page 22), shown on review page round 8.	siraya	s0000b	(start)
+unlisted			B011R	9-12	high			Kamang ta paka-sal paka-⏎'msing, Paka-haniap ymhou-⏎an tou kæuag-han tou kidi⏎ki kapatei-en?		Folio 1 recto, restored (maintainer, 2026-12-15, review page round 9: "A: Restore folio 1 (7 blocks, as shown)"); read by Claude from the Utrecht copy (pdf page 22), shown on review page round 8.	siraya	s0000c	(start)
+unlisted			B011R	13	high			Pattæ'i-vli-an.		Folio 1 recto, restored (maintainer, 2026-12-15, review page round 9: "A: Restore folio 1 (7 blocks, as shown)"); read by Claude from the Utrecht copy (pdf page 22), shown on review page round 8.	siraya	s0000d	(start)
+unlisted			B011R	14-21	high			Ka saousâl-koh ki voual ki vâtti,⏎tou kæu'ag-han, tou kidi ki kapa-⏎tei-an, assi a-jâu, râ a-tou Meirang⏎ki Tama-Pakariang-appa-mau ka ti⏎Jesus Christus: ka alei tyni-æn ka-⏎ding-in-koh kma-riang mama ki⏎âhteni, na ymmid ki mamang ka⏎[mavitih] ma't-e'-ato.		Folio 1 recto, restored (maintainer, 2026-12-15, review page round 9: "A: Restore folio 1 (7 blocks, as shown)"); read by Claude from the Utrecht copy (pdf page 22), shown on review page round 8. Note letters a-g left out, as elsewhere.	siraya	s0000e	(start)
+unlisted			B011R	22-24	high			Sou-sou ka tæ'i-qua tou Soulat ki Alid ka⏎t'auki-papatar-en-ato tmæuuh tou paka-⏎shut-in ki Tateitalih k'atta.		Folio 1 recto, restored (maintainer, 2026-12-15, review page round 9: "A: Restore folio 1 (7 blocks, as shown)"); read by Claude from the Utrecht copy (pdf page 22), shown on review page round 8.	siraya	s0000f	(start)
+unlisted			B011R	25-31	high			Assi-kamou⏎kaua mavana, ka kouva ki t'at'am'd-⏎en ki Joep-an kadilli matiktik ta⏎voual-o'mi, ka itou-qua ymoumi-æn,⏎ka akoumea-kamou ki na tou Alid,⏎ka assi-kamou â-'moumi kamado-⏎an? ka ni-peila-kamou tou kaäng-	ni-peila -> ni-peîla (the dot over the i looks wide on the scan; peila is printed 4 times elsewhere, peîla never)	Folio 1 recto, restored (maintainer, 2026-12-15, review page round 9: "A: Restore folio 1 (7 blocks, as shown)"); read by Claude from the Utrecht copy (pdf page 22), shown on review page round 8. Line 25 begins with the reference '(a) 1. Cor. 6: 19. 20.', left out as elsewhere; the block continues on B012L (s0002).	siraya	s0000g	(start)
+unlisted			B011R	32	high			al-an:		catchword at the foot of folio 1 recto: B012L begins 'al-an:'	catchword		
+unlisted		s0003	B012L	4	high			Alid.			siraya	s0003a	s0003
+unlisted		s0023	B012L	37	high			æn]		last line of the column, right-aligned; completes '[ymyt-' of line 36	catchword		
+rejected	r0001		B012R	11	high	omal.	empty	omi.		end of hyphenated voungo-/omi	siraya	s0032a	s0032
+rejected	r0002		B012R	12	high	(g) 2. Thefl. 3:3. Râm	too_short	Râ mashut ki		reference '(g) 2. Thess. 3: 3.' left out	siraya	s0032b	s0032
+rejected	r0005		B013L	4	high	MIVIL:	too_short	hnyn?			siraya	s0058a	s0058
+rejected	r0006		B013L	8	high	K'ara.	too_short	k'atta.			siraya	s0060a	s0060
+rejected	r0007		B013L	32	high	kouw?	too_short	kow?			siraya	s0079a	s0079
+unlisted		s0098	B013R	18	high			ni?		end of hyphenated à-te-/ni?; no record or rejected line covers it	siraya	s0098a	s0098
+rejected	r0015		B014R	4	high	(a) Rom 3: o.tou Kidi ki :	empty	Ni-		line is '(a) Rom. 3: 9. tou kidi ki 18. Ni-'; the reference including its Siraya range words 'tou kidi ki 18.' (= 'to 18') left out; 'Ni-' begins the word continued on line 5 (Ni-mei-ouro-kame)	siraya	s0137a	s0137
+rejected	r0016		B014R	33	high	hou.	empty	hou.		end of ni-pading-i-en-hou.	siraya	s0165a	s0165
+rejected	r0017		B015L	32	high	suuma.	too_short	rouma?		end of question 4 begun on line 31; Utrecht scan: rouma. -> rouma? (question mark clearly printed after rouma, not a full stop; first letter r, not n or s)	siraya	s0190a	s0190
+unlisted		s0225	B015R	37	high			Assi.		answer set flush right at the end of the column; Utrecht check: This is the CATCHWORD, not a Siraya line of this page: it is set flush right at the foot of the column, below the last line of question 11, and the next page (B016L) opens with the same 'Aſſi.' as an indented answer line (B016L printed line 3). Under rule 3 the catchword is left out; the answer itself belongs to B016L. Status 'same' only records that the text matches the print.	catchword		
+rejected	r0021		B016L	3	high	Ali.	empty	Assi.		answer that ends question 11 from the previous page; Utrecht check: This answer line (printed line 3) is the line the previous page's catchword 'Aſſi.' repeats.	siraya	s0225a	s0225
+rejected	r0025		B016L	34	high	ki fou.	too_short	ki sou.		end of the 1 John 1:8 quotation, last Siraya line of the column	siraya	s0250a	s0250
+rejected	r0028		B016R	25	high	tyn-da.	too_short	tyn'-da.			siraya	s0274a	s0274
+rejected	r0029		B016R	26	high	(d) Joan. r: 28.29. Jna	too_short	Jna mou-		Utrecht check: Preceded on the line by the reference '(d) Joan. 5: 28. 29.' (left out).	siraya	s0274b	s0274
+rejected	r0030		B017L	5	low	еспі. Ка rіm-рарли-оаоаuenті ка.	too_short	teni. Ka rou ni-pasau-vavauen tou Ka-	tou Ka- → tou Ka-/tou' Ka-/toü Ka- (a raised double mark (two short ticks) sits just after the u of 'tou', before 'Ka-'; could be an apostrophe, a displaced diaeresis or a blot)	from 'Ka rou' to the end italic; Utrecht scan: m-pasuu-vavauen -> ni-pasau-vavauen (italic 'ni' (n then dotted i) before the hyphen, and 'paſau' with a after the long s); Utrecht check: Printed line 5; this is the Siraya continuation of Luc. 16:23 begun in s0286.	siraya	s0286a	s0286
+rejected	r0037		B017R	6	high	Kaumang?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0047	Kaumang?		question number '9.' left out	siraya	s0315a	s0315
+rejected	r0040		B018L	5	high	varau2	short_source_line;duplicate_normalized_source_line;duplicate_of_s0305	varau?			siraya	s0346a	s0346
+rejected	r0042		B018L	10	high	rynnouh?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0325	rynnouh?			siraya	s0350a	s0350
+rejected	r0047		B018R	34	high	All.	empty	Assi.		the answer to question 6, printed indented on its own line (Aſſi.)	siraya	s0399a	s0399
+rejected	r0048		B019L	15	high	10. Nanno?	too_short	Manno?		question 10; number '10.' left out	siraya	s0410a	s0410
+rejected	r0049		B019L	20	high	Sinai.	too_short	Sinaï.		end of the answer to question 11; ï printed	siraya	s0413a	s0413
+rejected	r0050		B019L	23	high	ki Tau.	too_short	ki Ta'u.		end of the answer to question 12	siraya	s0415a	s0415
+rejected	r0054		B019R	9	medium	karca?	too_short	katta?		end of question 16; Utrecht check: An ink blot sits over the first t of katta; the letters underneath read katta.	siraya	s0434a	s0434
+rejected	r0055		B019R	32	high	-Иаткі педg Ва тоц рі	too_short	Mamei mang ka mou-piri kow		first line under the new heading; a hyphen-like speck before M is left out	siraya	s0456a	s0456
+rejected	r0056		B019R	34	high	нахао kоv?	too_short	varau kow?		ends the question begun on line 32	siraya	s0457a	s0457
+rejected	r0057		B020L	36	high	672)-67.	empty	ængö-an.		OCR text '672)-67.' is garbled; it matches the position of line 36, which completes kavæ'- of line 35; Utrecht scan: angö-an. -> ængö-an. (the first letter is the æ ligature (same shape as æ in kavæ' on the line above), not a plain a)	siraya	s0482a	s0482
+rejected	r0060		B020R	4	high	(b) Rom. 7,18.21. Kakar	too_short	Ka kavana-en-		line begins with the reference '(b) Rom. 7: 18. 21.', left out	siraya	s0482b	s0482
+rejected	r0062		B020R	29	high	tou kararouha ki'tpal?	low_source_score;duplicate_normalized_source_line;duplicate_of_s0447	tou kararouha ki 'tpal?			siraya	s0506a	s0506
+rejected	r0063		B020R	33	high	ki	too_short	ki		first word of printed line 33 'ki Tatouhko,'; the OCR split the line, rest is in s0510; Utrecht check: This 'ki' is the first word of printed line 32 ('ki Tatouhko.'), i.e. it comes before item s0510, not after s0511.	siraya	s0509a	s0509
+rejected	r0067		B021R	12	high	Da1-aue	too_short	næi-au.			siraya	s0548a	s0548
+rejected	r0068		B021R	16	high	teni2	too_short	teni?			siraya	s0551a	s0551
+rejected	r0069		B022L	12	high	т-сл ла пупто.	empty	ni-æn na nynno.			siraya	s0577a	s0577
+rejected	r0071		B022R	20	high	Ephef. 2: 3. Ka na alalak.l	too_short	Ka na alalak-kytta ki		Bible reference 'Ephes. 2: 3.' at line start left out	siraya	s0620a	s0620
+rejected	r0072		B023L	16	high	mou.	empty	mou.			siraya	s0640a	s0640
+rejected	r0075		B023R	15	high	Adam-an?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0402	Adam-an?			siraya	s0672a	s0672
+rejected	r0076		B023R	29	high	nçni.	too_short	neni.			siraya	s0685a	s0685
+rejected	r0078		B024L	17	high	rouma?	too_short	rouma?			siraya	s0705a	s0705
+rejected	r0079		B024L	24	high	a0 )	empty	an?			siraya	s0710a	s0710
+rejected	r0080		B024L	28	high	lonug?	too_short	loung?			siraya	s0713a	s0713
+rejected	r0081		B024L	29	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		a real printed line here (answer 'Hahei.'), not just a duplicate	siraya	s0713b	s0713
+rejected	r0083		B024R	19	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s0735a	s0735
+rejected	r0084		B024R	21	high	na ?	too_short	na?		end of line 20's word kan-⏎na? (printed 'na ?')	siraya	s0736a	s0736
+rejected	r0085		B024R	26	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.			siraya	s0740a	s0740
+rejected	r0087		B025L	13	high	loung?	too_short	loung?			siraya	s0755a	s0755
+rejected	r0088		B025L	19	high	Hahci.	too_short	Hahei.			siraya	s0760a	s0760
+rejected	r0089		B025L	27	high	Raona?	too_short	k'anna?		Utrecht scan: K'anna? -> k'anna? (lowercase k: tall ascender with a small arm at x-height, unlike the capital K of 'Kamang' (8x zoom))	siraya	s0767a	s0767
+rejected	r0097		B025R	29	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s0799a	s0799
+rejected	r0098		B026L	20	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		apostrophe after H as printed; Utrecht scan: H'ahei, -> H'ahei. (final mark is a round period with no tail (8x zoom))	siraya	s0822a	s0822
+rejected	r0101		B026R	7	low	Hahci.	too_short	Hahei.	Hahei. → Hahei./Hahei, (the final mark is a blob with a short downward tail at 8x: could be a comma)		siraya	s0837a	s0837
+rejected	r0102		B026R	8	high	5. Kaoumang?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0328	Kaoumang?		question number '5.' omitted	siraya	s0837b	s0837
+rejected	r0104		B027L	7	high	(b) Rom. 7: 18. Kmytta tou ka	duplicate_normalized_source_line;duplicate_of_s0809	Kmytta tou kara-		'(b) Rom. 7: 18.' left out; real second printing of this phrase	siraya	s0868a	s0868
+rejected	r0105		B027L	17	high	Cn.	empty	an.		italic; end of katounnoun-/an. from line 16	siraya	s0877a	s0877
+rejected	r0110		B027R	9	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.			siraya	s0899a	s0899
+rejected	r0111		B027R	22	medium	vatd.	too_short	vatti.		Utrecht check: The dot of the final i is slightly slanted at 16x zoom but is a single dot, read as a normal i dot, not a grave accent.	siraya	s0911a	s0911
+rejected	r0113		B027R	23	high	Manno /	too_short	Manno?		same printed line as r0112; number '7.' left out	siraya	s0911b	s0911
+rejected	r0114		B027R	30	high	ftus.	too_short	stus.			siraya	s0917a	s0917
+rejected	r0117		B028L	4	high	ko?	too_short	ko?			siraya	s0924a	s0924
+rejected	r0118		B028L	25	high	Pora2	too_short	para?			siraya	s0943a	s0943
+rejected	r0119		B028L	31	high	aл.	empty	an.			siraya	s0948a	s0948
+unlisted		s0937	B028L	18	high			æn.		end of ymyt-æn from line 17; no record or rejected line covers it	siraya	s0937a	s0937
+rejected	r0122		B028R	7	high	funay	too_short	si-lala?			siraya	s0955a	s0955
+rejected	r0123		B028R	19	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s0966a	s0966
+unlisted		s0991	B029L	12	high			eta.		Utrecht scan: æa. -> eta. (the catch-line after Meirang- reads e, t (with crossbar), a, then the stop; no æ ligature)	siraya	s0991a	s0991
+rejected	r0126		B029R	32	high	noco.	too_short	nouh.		end of myddaryn-/nouh. from line 31	siraya	s1040a	s1040
+rejected	r0127		B030L	22	high	mang?	too_short	mang?			siraya	s1061a	s1061
+rejected	r0128		B030L	32	high	en2	too_short	æn?		end of ymyt-/æn? from line 31	siraya	s1070a	s1070
+rejected	r0131		B030R	9	high	cn?	too_short	æn?		end of the question begun on line 7 (ymyt'-/æn)	siraya	s1076a	s1076
+rejected	r0133		B030R	15	high	Hahel.	too_short	Hahei.			siraya	s1081a	s1081
+rejected	r0134		B030R	34	medium	kanna.	too_short	k'anna,		Utrecht scan: kanna. -> k'anna, (a raised apostrophe follows k (10x crop); the final mark is a blob with a tail descending below the baseline, i.e. a comma); Utrecht check: The answer ends in a comma on the print (end of answer 12).	siraya	s1097a	s1097
+rejected	r0138		B031R	9	high	dllig:	too_short	d'llig?			siraya	s1138a	s1138
+rejected	r0142		B032R	13	high	en?	too_short	æn?		end of the question on lines 11-12 (ymyt-/æn)	siraya	s1200a	s1200
+rejected	r0144		B033R	10	high	Jefai. 43: r1. Ti jau, dija	too_short	Ti jau, ti jau ta ti		line begins with Bible reference 'Jesai. 43: 11.', left out	siraya	s1259a	s1259
+rejected	r0145		B033R	20	high	maueg	too_short	mæuæg.			siraya	s1268a	s1268
+rejected	r0146		B033R	29	high	зул па пулло.	empty	tyn' na nynno.		italic	siraya	s1275a	s1275
+rejected	r0150		B034R	26	high	ki Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid.		real printed line; the 'duplicate' flag only means the same text occurs elsewhere	siraya	s1331a	s1331
+rejected	r0152		B035L	8	high	AM.	empty	Assi.		answer line, one word	siraya	s1345a	s1345
+rejected	r0153		B035L	17	high	ki Alid>	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid?		real printed line; the 'duplicate' flag only means the same text occurs elsewhere	siraya	s1353a	s1353
+rejected	r0155		B035L	32	low	an syo.	too_short	an tyn'.	an → an/'an (two tiny specks sit at the top left of 'an' at the start of the line (the line above ends 'ni-kapatei-'); they are much fainter than the apostrophe after 'tyn' and may be dirt)		siraya	s1365a	s1365
+rejected	r0156		B035L	36	high	teud	too_short	teni?			siraya	s1368a	s1368
+unlisted		s1382	B035R	16	high			an.		end of the word Tua-'msing-an split over lines 15-16; no record or rejected line covers it	siraya	s1382a	s1382
+rejected	r0159		B036L	after 13	high	zeni.	too_short	teni.			siraya	s1409a	s1409
+rejected	r0161		B036L	33	high	Alid/	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid,		real printed line (last word of the column, set flush right); the 'duplicate' flag only means the same text occurs elsewhere; Utrecht check: This 'Alid,' stands alone, right-aligned at the foot of the column, and is repeated as the first word of the next Siraya column (B036R s1427 'Alid, ka ni-smoulat ...'). It looks like the catchword, which the instructions leave out; it is probably not a missing line. Reading as printed.	catchword		
+rejected	r0163		B036R	28	high	rén 2	too_short	æn?		end of ymyt-/æn? from line 27	siraya	s1449a	s1449
+rejected	r0164		B037L	8	high	saligh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1141	taligh.		second line of the italic title 'Ka sasat kytiæn 'æb ki nnum ki Tatæi-taligh.'	siraya	s1462a	s1462
+rejected	r0165		B037L	13	high	8cc.	empty	&c.		end of the Siraya line 'Tna'msing koh ki Alid Rama &c.'; '&c.' is printed inside the Siraya text	siraya	s1466a	s1466
+rejected	r0167		B037R	5	high	ckaka	too_short	tiktik?		end of 'ka-D'lligh Ma-tiktik?' (s1487); space before ? not kept	siraya	s1487a	s1487
+unlisted		s1508	B037R	27	high			aoussi ki Alid ka rouma dyk saäsat.		italic; end of the 1 Cor. 8:4 quotation; ſſ ligature written ss	siraya	s1508a	s1508
+rejected	r0169		B038L	13	high	kame.	too_short	kame.		italic; end of 'saäsat-kame.' (s1524)	siraya	s1524a	s1524
+rejected	r0171		B038L	28	high	tyn.	empty	tyn.		end of 'tou na ringei tyn.' (s1538)	siraya	s1538a	s1538
+rejected	r0174		B038R	9	high	Af.	empty	Assi.		answer line; ſſ ligature written ss	siraya	s1549a	s1549
+rejected	r0177		B038R	28	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer line	siraya	s1567a	s1567
+rejected	r0179		B039L	32	high	Lanna.	too_short	kanna.		end of '... ta tatouro kanna.' (s1600)	siraya	s1600a	s1600
+unlisted		s1573	B039L	4	high			ni.		end of 'ta ne-ni.' (s1573); no record or rejected line covers it	siraya	s1573a	s1573
+rejected	r0182		B039R	28	high	Nel.	empty	Næi.		italic; end of the Gen. 1:1 quotation (s1630)	siraya	s1630a	s1630
+rejected	r0183		B040L	4	high	(C) PC. tO4: 29.28.29. Yunmu	too_short	Ymmud		line is '(c) Ps. 104: 27. 28. 29. Ymmud'; reference left out, Siraya word Ymmud starts the verse continued in s1639	siraya	s1638a	s1638
+rejected	r0186		B040R	17	high	Aff	too_short	Assi.		answer to question 4, printed on its own line	siraya	s1682a	s1682
+rejected	r0187		B040R	33	high	Alid:	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid?		end of question 8 (continues s1696)	siraya	s1696a	s1696
+rejected	r0191		B041L	27	high	Adam.	too_short	Adam.		end of the answer begun in s1721	siraya	s1721a	s1721
+rejected	r0192		B041L	31	high	kiAlid?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid?		end of question 15 (continues s1723); printed 'kiAlid?' tightly	siraya	s1723a	s1723
+rejected	r0199		B041R	23	high	AMi.	empty	Assi.		answer to question 21	siraya	s1747a	s1747
+rejected	r0202		B041R	30	high	era?	too_short	eta?		end of question 23 (continues dama- in s1753)	siraya	s1753a	s1753
+rejected	r0203		B041R	32	medium	2moak	too_short	t'mouk.		end of the answer begun in s1754	siraya	s1754a	s1754
+unlisted		s1774	B042L	21	high			koul-an ka ymmid, alei-appa ka paka-		'koul-an ka ymmid' italic; see note on s1776	siraya	s1774a	s1774
+unlisted		s1784	B042L	32	high			nein.		end of the verse; below it is the catchword 'Patar' (line 33), not included	siraya	s1784a	s1784
+rejected	r0206		B042R	12	medium	MAoDO2	too_short	Manno?		question 4, printed after the number '4.'	siraya	s1793a	s1793
+rejected	r0209		B042R	21	high	fus?	too_short	sus?		end of question 7 (continues 'Je-' in s1801)	siraya	s1801a	s1801
+rejected	r0210		B042R	31	high	tynien.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0634	tyni-æn.		end of the answer begun in s1810	siraya	s1810a	s1810
+rejected	r0212		B043L	2	high	Hahei	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer line 'Yes'; Utrecht scan: H'ahei, -> H'ahei. (zoom of line 4: a round full stop on the baseline, no comma tail below it)	siraya	s1814a	s1814
+rejected	r0215		B043L	27	high	Habei.	too_short	Hahei.			siraya	s1835a	s1835
+rejected	r0217		B043R	3	high	mang?	too_short	mang?			siraya	s1843a	s1843
+rejected	r0218		B043R	5	high	ala.	empty	assa.		printed with the ss ligature	siraya	s1844a	s1844
+rejected	r0219		B043R	14	high	loung?	too_short	loung?			siraya	s1852a	s1852
+rejected	r0220		B043R	26	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.			siraya	s1863a	s1863
+rejected	r0227		B044R	28	low	Gafat.	too_short	saäsat.	saäsat → saäsat/saăsat (the mark over this a is a curved/slanted stroke, the same sort on every 'saäsat' on this page; it is clearly not the circumflex of 'râ' on line 25, but I cannot tell whether it is a diaeresis cut this way or a breve)		siraya	s1918b	s1918
+rejected	r0229		B044R	32	high	ki ka'zuloung?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1397	ki ka'æuloung?			siraya	s1921a	s1921
+unlisted		s1918	B044R	27	low			ta saäsat, kidi-appa ki ka'æuloung ta	saäsat → saäsat/saăsat (the mark over this a is a curved/slanted stroke, the same sort on every 'saäsat' on this page; it is clearly not the circumflex of 'râ' on line 25, but I cannot tell whether it is a diaeresis cut this way or a breve)	between record s1918 (line 26) and rejected r0227 (line 28 'saäsat.')	siraya	s1918a	s1918
+unlisted		r0229	B044R	33	high			H'ahei.		answer to question 9. Line 34, 'Ka' at the foot right, is the catchword; not listed	siraya	s1921b	s1921
+rejected	r0230		B045L	13	high	teni	too_short	teni		first word of printed line 13; the rest of the line is record s1933	siraya	s1932a	s1932
+rejected	r0231		B045L	20	medium	(в) Lис.1: 34-35.37 аppа Kan	too_short	Ka ni-	Ka ni- → Ka ni-/appa Ka ni- (line 20 reads '(b) Luc. 1: 34.35.37.appa Ka ni-': the word 'appa' is printed in roman right after the reference numbers, before 'Ka ni-'. The letters are clear; whether 'appa' belongs to the Siraya text or to the reference is not a reading question I can settle)	printed line: '(b) Luc. 1: 34. 35. 37. appa Ka ni-'; the reference including 'appa' left out; Utrecht check: 'appa' stands between the Bible reference and 'Ka ni-' on line 20; not added to the item (extent kept).	siraya	s1939a	s1939
+rejected	r0234		B045R	4	medium	ITAL	too_short	hiä.		Utrecht scan: hia. -> hiä. (8x crop of line 4: besides the i's dot there are two dots over the a (diaeresis), same spacing as the ä in 'ni-maä' on line 7); Utrecht check: The two dots are faint but both present and centred over the a.	siraya	s1952a	s1952
+rejected	r0235		B045R	13	high	(e) Luc. I:3r. (Teni).	too_short	(Teni).		printed line '(e) Luc. 1: 35. (Teni).'; reference left out; the proof text is the single word in parentheses	siraya	s1960a	s1960
+rejected	r0236		B045R	16	high	Chriftus >	short_source_line;duplicate_normalized_source_line;duplicate_of_s1679	Christus?			siraya	s1962a	s1962
+rejected	r0237		B045R	17	high	Hahel.	too_short	Hahei.			siraya	s1962b	s1962
+rejected	r0238		B045R	21	high	AMl.	empty	Assi.			siraya	s1965a	s1965
+rejected	r0240		B045R	26	low	D1.	empty	ni.	ni. → ni./ni, (8x crop of line 27: the mark after 'ni' sits on the baseline and has a small downward tail; it is smaller than the clear comma after 'H'ahei' (line 35) but less round than the period after 'Hahei' (line 17))		siraya	s1969a	s1969
+rejected	r0241		B045R	33	high	an2	too_short	an?			siraya	s1975a	s1975
+rejected	r0242		B045R	34	high	Hahei,	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei,			siraya	s1975b	s1975
+rejected	r0245		B046L	6	high	loung:	too_short	loung.		end of the word ka'æu-loung from line 5	siraya	s1978a	s1978
+rejected	r0246		B046L	11	high	en.	empty	en.		end of Itou-mado-en from line 10	siraya	s1982a	s1982
+rejected	r0247		B046L	17	high	Alid2	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid?		end of question 9; space before ? not kept	siraya	s1987a	s1987
+rejected	r0248		B046L	18	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 9	siraya	s1987b	s1987
+rejected	r0249		B046L	24	high	loung?	too_short	loung?		end of ka'æu-loung from line 23; space before ? not kept	siraya	s1992a	s1992
+rejected	r0254		B046R	12	high	irach,	too_short	ræh.		end of pa-ræh from line 11	siraya	s2009a	s2009
+rejected	r0256		B046R	18	high	tik	too_short	tik.		end of Matik-tik from line 17	siraya	s2014a	s2014
+rejected	r0257		B046R	22	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 17	siraya	s2017a	s2017
+rejected	r0258		B046R	31	medium	Haber	too_short	H'ahei.		answer to question 19; written as the print appears; attestation rule: H'abei. -> Hahei.; Utrecht scan: Hahei. -> H'ahei. (8x crop of line 31: a small raised apostrophe sits right after the H, tucked against its top-right serif; the letter after a is h (ascender and arch), not b. The attestation rule had replaced 'H'abei.' with 'Hahei.'; the print shows H'ahei. (the same spelling as 'H'ahei,' on B045R line 35))	siraya	s2024a	s2024
+rejected	r0259		B047L	2	high	A0.	empty	Assi.		answer to question 20 (from the previous page); ſſ written ss. OCR read it as 'A0.'	siraya	s2027a	s2027
+rejected	r0260		B047L	9	medium	skak.	too_short	tiktik.		end of Ma-tiktik from line 8; Utrecht check: At 8x the final mark is round with only a very short stub below; much shorter than the comma after 'havoung-an-ei,' on line 37. Read as a period.	siraya	s2034a	s2034
+rejected	r0262		B047L	16	high	mOU7	too_short	mou?		end of nauna-mou from line 15	siraya	s2040a	s2040
+rejected	r0263		B047L	21	high	enaiP	too_short	anni?		end of ma-anni from line 20	siraya	s2044a	s2044
+rejected	r0264		B047L	29	high	207	empty	an?		end of ymyt'-an from line 28 (OCR read it as '207')	siraya	s2051a	s2051
+rejected	r0266		B047R	7	high	mud	too_short	mud.		end of ym-mud from line 6 (italic)	siraya	s2061a	s2061
+rejected	r0268		B047R	18	high	Kamang ta naunamou?	low_source_score;duplicate_normalized_source_line;duplicate_of_s1316	Kamang ta naunamou?		question 2; question number left out; space before ? not kept	siraya	s2070a	s2070
+rejected	r0270		B047R	28	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.		end of question 4's answer	siraya	s2078a	s2078
+rejected	r0271		B047R	33	high	ki Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid.		end of question 5's answer. Catchword '6. Ni-' on line 34 follows (not Siraya text).	siraya	s2082a	s2082
+rejected	r0273		B048L	6	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 6	siraya	s2086a	s2086
+rejected	r0274		B048L	8	high	mang?	too_short	mang?		end of question 7; space before ? not kept	siraya	s2087a	s2087
+rejected	r0275		B048L	24	high	ki kazuloung?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1397	ki ka'æuloung?		end of question 10; space before ? not kept	siraya	s2096a	s2096
+rejected	r0276		B048L	30	high	Hahel.	too_short	Hahei.		answer to question 11	siraya	s2100a	s2100
+unlisted		s2095	B048L	21	high			æn.		end of ymyt'-æn from line 20	siraya	s2095a	s2095
+unlisted		s2095	B048L	22	high			Kamang ta kararouha ka pa-		start of question 10 (number '10.' left out); comes after line 21 'æn.'	siraya	s2095b	s2095
+rejected	r0281		B048R	10	high	Aff	too_short	Assi.		answer to question 14; ſſ written ss	siraya	s2112a	s2112
+rejected	r0282		B048R	15	high	Hahei	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 15	siraya	s2116a	s2116
+rejected	r0284		B048R	30	high	Aoufi.	too_short	Aoussi.		answer to question 19; ſſ written ss	siraya	s2130a	s2130
+unlisted		s2151	B049L	24	high			Ka rou ni-hami-		leading '(c) Luc. 23: 53.' left out; the word continues as 'en' at the start of line 25 (s2152)	siraya	s2151a	s2151
+unlisted		s2172	B049R	18	high			æn?		end of 'ymyt-' from line 17	siraya	s2172a	s2172
+rejected	r0287		B050L	3	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 5 from the previous page	siraya	s2189a	s2189
+rejected	r0289		B050L	12	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		printed without apostrophe	siraya	s2196a	s2196
+rejected	r0290		B050L	24	medium	ao.	empty	ato.		end of the answer to question 10; Utrecht scan: ato, -> ato. (the mark after ato is a dot on the baseline with no tail running below it)	siraya	s2206a	s2206
+rejected	r0292		B050L	36	medium	Habel	too_short	H'ahei.		ends with a comma as printed; Utrecht scan: H'ahei, -> H'ahei. (the mark after hei is a round dot on the baseline, the same as the period after 'H'ahei.' on line 3, with no comma tail)	siraya	s2216b	s2216
+unlisted		s2216	B050L	35	high			teni?		end of question 13	siraya	s2216a	s2216
+rejected	r0296		B050R	2	high	Kaoumang!	short_source_line;duplicate_normalized_source_line;duplicate_of_s0328	Kaoumang?		question 14	siraya	s2216c	s2216
+rejected	r0297		B050R	16	high	Habei.	too_short	Hahei.			siraya	s2228a	s2228
+rejected	r0298		B050R	18	high	mang?	too_short	mang?		end of question 18	siraya	s2229a	s2229
+rejected	r0299		B050R	26	high	aunew.	too_short	an nein'.		end of the answer to question 19	siraya	s2236a	s2236
+rejected	r0301		B050R	34	high	teni.	too_short	teni.			siraya	s2243a	s2243
+rejected	r0303		B051L	4	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s2246a	s2246
+rejected	r0305		B051L	19	high	AGG.	empty	Assi.		OCR 'AGG.' = 'Aſſi.'	siraya	s2259a	s2259
+rejected	r0307		B051L	27	high	H'ahei miffing.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0792	H'ahei missing.		ſſ written ss	siraya	s2266a	s2266
+rejected	r0308		B051L	32	high	KAM	too_short	ki Alid.		end of the answer to question 28	siraya	s2270a	s2270
+unlisted		s2253	B051L	12	high			na?		end of 'an-' on line 11	siraya	s2253a	s2253
+rejected	r0311		B051R	5	high	Ф20П0 3	empty	manno?		OCR garbage 'Ф20П0 3' is the printed line 'manno?'	siraya	s2275a	s2275
+rejected	r0312		B051R	12	high	mang?	too_short	mang?			siraya	s2281a	s2281
+rejected	r0314		B051R	31	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.			siraya	s2298a	s2298
+unlisted		s2287	B051R	19	high			Assi.		answer to question 32; ſſ written ss	siraya	s2287a	s2287
+rejected	r0319		B052R	13	high	lig 14. (a)	too_short	lig		printed line is 'lig 14. (a)': 'lig' ends 'Kmyta tou Tateita-' of line 12; '14. (a)' left out as a reference number and note letter (it appears to point to question 14 of this catechism); Utrecht check: Printed line 15 reads 'lig 14. (a)'. The '14.' looks like a catechism cross-reference that rule 3 says keeps its number; the item omits it. Not changed; reported.	siraya	s2336a	s2336
+rejected	r0321		B052R	18	high	Luc. 23:33.46.93. Kmya	too_short	Kmytta ki ni-		Bible reference 'Luc. 23: 33.46.53.' at line start left out; continues as 'soulat ten hynna.' (s2340)	siraya	s2339a	s2339
+rejected	r0324		B053R	3	high	ligh 14. (a).	too_short	ligh		printed line is 'ligh 14. (a).'; '14. (a).' left out as a reference number and note letter (appears to point to question 14 of this catechism); Utrecht check: Printed line 3 reads 'ligh 14. (a).' The '14.' looks like a catechism cross-reference, which rule 3 says keeps its number; the item omits it. Not changed; reported.	siraya	s2385a	s2385
+rejected	r0325		B053R	13	high	уатаu.	empty	varau.		ends 'Tama-ka-' of line 12	siraya	s2394a	s2394
+rejected	r0327		B054L	22	high	Nei	too_short	Næi.		ends the sentence of line 21	siraya	s2429a	s2429
+rejected	r0329		B054R	3	high	Aff.	empty	Assi.		answer to question 1 (end of the previous page)	siraya	s2438a	s2438
+rejected	r0331		B054R	7	high	гуu.	empty	tyn'.		ends line 6	siraya	s2441a	s2441
+rejected	r0332		B054R	10	high	sул'?	too_short	tyn'?		ends line 9	siraya	s2443a	s2443
+rejected	r0333		B054R	13	high	20.	empty	an.		OCR read the printed 'an.' as '20.'; it ends 'kapatei-' of line 12	siraya	s2445a	s2445
+rejected	r0335		B054R	33	high	Alid Rama.	short_source_line;duplicate_normalized_source_line;duplicate_of_s1990	Alid Rama.		answer to question 8	siraya	s2464a	s2464
+rejected	r0336		B054R	36	high	madoa	too_short	mado?		ends 'pæ' of line 35	siraya	s2465a	s2465
+unlisted		r0335	B054R	34	high			Kidi-ato kaua, ka pæ'æhpit-eih		question 9, number '9.' left out; no record or rejected line covers this printed line	siraya	s2464b	s2464
+rejected	r0337		C001L	2	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 9 (previous page)	siraya	s2465b	s2465
+rejected	r0338		C001L	15	high	H'ahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 11	siraya	s2473a	s2473
+rejected	r0339		C001L	32	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 14 (no apostrophe here)	siraya	s2483a	s2483
+rejected	r0342		C001R	6	high	do?	too_short	do?		end of question 15 (mama-do?)	siraya	s2487a	s2487
+rejected	r0343		C001R	12	high	Tateitaligh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1924	Tatæitaligh.		second line of the italic section heading	siraya	s2492a	s2492
+rejected	r0345		C002L	7	high	Afі.	empty	Assi.		answer to question 1; ss ligature	siraya	s2514a	s2514
+rejected	r0347		C002L	12	high	yn'?	too_short	tyn'?		end of question 3	siraya	s2518a	s2518
+rejected	r0348		C002L	27	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 6	siraya	s2528a	s2528
+rejected	r0352		C002R	14	high	heip	too_short	hei?		end of question 10 (kal-hei?)	siraya	s2547a	s2547
+rejected	r0354		C003L	7	high	Imagh.	too_short	Imagh.		end of the answer to question 14	siraya	s2574a	s2574
+rejected	r0357		C003L	22	high	tcni?	too_short	teni?		end of question 18	siraya	s2582a	s2582
+rejected	r0358		C003L	23	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 18	siraya	s2582b	s2582
+rejected	r0361		C003L	33	high	seni)	empty	teni?		end of question 20 (OCR 'seni)')	siraya	s2587a	s2587
+rejected	r0362		C003L	36	high	ataa	too_short	atta?		end of question 21	siraya	s2588a	s2588
+unlisted		s2575	C003L	9	high			na?		end of question 15 (kan-na?); no record or rejected line holds it	siraya	s2575a	s2575
+unlisted		r0361	C003L	34	high			Assi.		answer to question 20; ss ligature; the OCR lost this line; Utrecht scan: Assi, -> Assi. (zoom on line 35: the mark after Aſſi is a round full stop on the baseline with no tail)	siraya	s2587b	s2587
+rejected	r0363		C003R	11	high	zuloung	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s2069	æuloung.		end of 'k'a-æuloung.' from line 10	siraya	s2597a	s2597
+rejected	r0365		C003R	17	high	ki ka'zuloung?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1397	ki ka'æuloung?		end of question 25	siraya	s2602a	s2602
+rejected	r0366		C003R	24	high	Hahei	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 26	siraya	s2608a	s2608
+rejected	r0368		C003R	33	medium	alih.	too_short	Tateitalih.		second line of the italic section heading; Utrecht scan: ⟨?⟩alih. -> Tateitalih. (4x and 8x zoom of line 32: centred italic word reads T-a-t-e-i-t-a-l-i-h with final period; third letter has the same short crossed stem as the t in 'it'; fourth letter is a plain e (no æ)); Utrecht check: Third letter is t by comparison with the sixth letter; italic r is the only alternative and is less likely.	siraya	s2616a	s2616
+rejected	r0371		C004R	8	high	lum?	too_short	lum?		end of the word Vul-lum begun on line 7	siraya	s2653a	s2653
+rejected	r0372		C004R	11	high	mou2	too_short	mou?		end of nauna-mou begun on line 10	siraya	s2655a	s2655
+rejected	r0374		C004R	15	high	Jumn .	too_short	lum?		end of the word Vul-lum begun on line 14	siraya	s2658a	s2658
+rejected	r0377		C005L	29	high	ikids	too_short	ki kidi.		end of the answer begun on line 26; damaged print; attestation rule: kidi tyn'. -> kidi.	siraya	s2698a	s2698
+rejected	r0380		C005R	5	high	kidi.	too_short	kidi.		last word of the answer begun on line 3	siraya	s2705a	s2705
+rejected	r0383		C005R	34	high	Nei.-	empty	Næi.		last word of the answer begun on line 30; superscript note mark 'a' after the period left out. The catchword 'Sou-' (line 35) is not a record.	siraya	s2733a	s2733
+rejected	r0384		C006L	19	high	23 28. (4)	empty	ka 28.		end of 'Kmyta tou Tateitalig ka 28.' ('see the Catechism, [question] 28'); '28.' kept as part of the Siraya sentence (it is a cross-reference, not a question number); note letter '(a)' left out. Does not fit the rules exactly.	siraya	s2742a	s2742
+rejected	r0385		C006L	24	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 1; printed with an apostrophe after H	siraya	s2745a	s2745
+rejected	r0388		C006R	6	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 4	siraya	s2756a	s2756
+rejected	r0389		C006R	13	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 6	siraya	s2762a	s2762
+rejected	r0390		C006R	17	high	Alll.	too_short	Assi.		answer to question 7	siraya	s2765a	s2765
+rejected	r0391		C006R	21	high	irang.	too_short	irang.		end of the answer begun on line 20 (ouhang irang)	siraya	s2768a	s2768
+rejected	r0394		C007L	35	high	mang?	too_short	mang?		end of question 16	siraya	s2807a	s2807
+unlisted		s2806	C007L	33	high			ki anna.		end of answer 15; no record covers it; Utrecht scan: anua -> anna (4x: both middle letters n (arched top))	siraya	s2806a	s2806
+rejected	r0396		C007R	10	high	nema	too_short	nein'.		end of answer 18	siraya	s2817a	s2817
+rejected	r0398		C007R	20	high	Afi.	empty	Assi.		answer 20; ſſ written ss	siraya	s2826a	s2826
+rejected	r0399		C007R	28	high	en.	empty	æn.		end of answer 21 (neini-⏎æn)	siraya	s2832a	s2832
+rejected	r0402		C008L	19	high	38. Kaoumang ta anna ?	duplicate_normalized_source_line;duplicate_of_s2474	Kaoumang ta anna?		question 25 (number '25.' left out; OCR read it as 38.); a real printing of this line on this page	siraya	s2852b	s2852
+unlisted		s2852	C008L	18	high			æn.		end of answer 24 (neini-⏎æn.)	siraya	s2852a	s2852
+rejected	r0404		C008R	10	high	ligh.	too_short	ligh.		end of answer 28 (wa-⏎ligh.)	siraya	s2869a	s2869
+rejected	r0407		C008R	33	high	Ld.	empty	lid.		end of answer 33	siraya	s2890a	s2890
+rejected	r0410		C009R	23	high	Chriftus ?	short_source_line;duplicate_normalized_source_line;duplicate_of_s1679	Christus?		end of question 1; a real printing of this line on this page	siraya	s2932a	s2932
+rejected	r0411		C009R	28	high	i Vulam.	too_short	ki Vullum.		end of answer 2	siraya	s2936a	s2936
+rejected	r0413		C010L	28	high	COU	too_short	tou		one word of printed line 28 (see s2968); line is otherwise covered by s2967/s2968/s2969	siraya	s2967a	s2967
+rejected	r0414		C010L	29	high	'mhng?	too_short	'msing?		end of the word Tâna-tna-'msing, which continues from line 28	siraya	s2969a	s2969
+rejected	r0417		C010R	25	high	si ane.	too_short	ti atta.		italic; end of the Rom. 8:9 quotation	siraya	s2997a	s2997
+rejected	r0418		C010R	29	high	rik.	empty	tik.		end of Matiktik from line 28	siraya	s3000a	s3000
+rejected	r0419		C011L	8	high	hia.	empty	hia.		end of 'ouro-hia' from line 7 (no hyphen printed)	siraya	s3008a	s3008
+rejected	r0421		C011R	13	high	Alke	too_short	Alak?		end of question 6	siraya	s3041a	s3041
+rejected	r0422		C011R	14	high	Hahet.	too_short	Hahei.		answer to question 6	siraya	s3041b	s3041
+rejected	r0424		C011R	20	high	Abk.	empty	Alak.		end of the answer to question 8	siraya	s3046a	s3046
+rejected	r0426		C011R	36	high	Aoufi.	too_short	Aoussi.		answer to question 11; ſſ ligature written ss	siraya	s3060a	s3060
+rejected	r0427		C012L	20	high	Afiei.	too_short	Assei.		answer; ſſ written ss	siraya	s3075a	s3075
+rejected	r0428		C012L	29	high	Makik?	too_short	Matiktik?		end of question 36	siraya	s3080a	s3080
+rejected	r0429		C012L	30	high	Afl.	empty	Assi.		answer; ſſ written ss	siraya	s3080b	s3080
+rejected	r0432		C012R	5	high	AЛf:	too_short	Assi.		answer; ſſ written ss	siraya	s3087a	s3087
+rejected	r0434		C012R	10	high	Aff.	empty	Assi.		answer; ſſ written ss	siraya	s3091a	s3091
+rejected	r0435		C012R	15	high	Chriftus.	short_source_line;duplicate_normalized_source_line;duplicate_of_s1679	Christus.		end of the answer to question 20	siraya	s3095a	s3095
+rejected	r0436		C012R	30	high	33. Kaoumang ta anna?	duplicate_normalized_source_line;duplicate_of_s2474	Kaoumang ta anna?		question number '23.' left out	siraya	s3108a	s3108
+unlisted		s3109	C012R	32	high			Tama-tna-'msing tinnin ki tintin-eta		line missing from the OCR	siraya	s3109a	s3109
+unlisted		s3109	C012R	33	high			ta keirang-en ki kavæ'ængö-en ti		line missing from the OCR	siraya	s3109b	s3109
+unlisted		s3111	C012R	36	high			en.		end of kavæ'ængo-en from line 35; missing from the OCR	siraya	s3111a	s3111
+rejected	r0437		C013L	6	high	Na mamang ta neni K'anna, ka	duplicate_normalized_source_line;duplicate_of_s2529	Na mamang ta neni k'anna, ka		real printed line (duplicate-normalized of another line); lowercase k in k'anna	siraya	s3114a	s3114
+rejected	r0438		C013L	20	high	(b) Ief.4g:g.6.7. Ynna mahcakot,	empty	Ynna mahtakôt,		Bible reference '(b) Jes.45:5.6.7.' at line start left out; attestation rule: mahtakôt -> mahtakout; Utrecht scan: mahtakout -> mahtakôt (print clearly shows circumflex ô and no u (4x)); Utrecht check: Restored the printed spelling, reversing the attestation rule change 'mahtakôt -> mahtakout'.	siraya	s3124a	s3124
+rejected	r0440		C013R	16	high	(4) Коm. 1o: 14. 17. 1	too_short	Ka tna-		Bible reference '(d) Rom. 10: 14. 17.' at line start left out; italic	siraya	s3147a	s3147
+rejected	r0441		C014L	8	high	Ali.	empty	Assi.			siraya	s3169a	s3169
+rejected	r0442		C014L	10	high	aona)	empty	anna?		heavily inked but legible	siraya	s3170a	s3170
+rejected	r0443		C014L	21	high	Haci.	too_short	Haei.		Utrecht scan: Haci. -> Haei. (third letter has the closed eye of e (4x))	siraya	s3177a	s3177
+rejected	r0444		C014L	26	high	youal ?	too_short	voual?			siraya	s3181a	s3181
+unlisted		s3190	C014L	37	medium			eta?		end of the word begun on line 36 (pahkou-Alilid-an-⏎ata?); same printed line as the catchword 'Ha-'; Utrecht scan: ata? -> eta? (first letter is blotted but shows the closed eye of e, not the bowl of a (4x))	siraya	s3190a	s3190
+rejected	r0447		C014R	2	high	Hahei miffing.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0792	Hahei missing.		real printed line; end of the answer begun on page 124 ('Ha-' catchword)	siraya	s3190b	s3190
+rejected	r0448		C014R	5	high	Aff.	empty	Assi.			siraya	s3192a	s3192
+rejected	r0450		C014R	26	high	loughan?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s3208	loughan?		real second printing (end of question 12)	siraya	s3212a	s3212
+rejected	r0452		C015L	17	high	panah?	too_short	panæh?			siraya	s3236a	s3236
+rejected	r0453		C015L	18	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		real printed line	siraya	s3236b	s3236
+rejected	r0454		C015L	23	high	Aoufi.	too_short	Aoussi.			siraya	s3240a	s3240
+rejected	r0455		C015L	32	high	Am.	empty	Assi.			siraya	s3247a	s3247
+rejected	r0456		C015L	33	high	10. Makkaqua ta atta ki mang?	duplicate_normalized_source_line;duplicate_of_s3081	Makkaqua ta atta ki mang?		real printed line (question 19); number '19.' left out	siraya	s3247b	s3247
+rejected	r0461		C015R	19	high	AGG.	empty	Assi.			siraya	s3268a	s3268
+rejected	r0462		C015R	25	high	ymyt-æn.	short_source_line;duplicate_normalized_source_line;duplicate_of_s3199	ymyt'-æn.		real printed line (end of the answer to question 24)	siraya	s3273a	s3273
+rejected	r0464		C016L	after 3	high	Affi.	too_short	Assi.		answer ending question 27	siraya	s3285a	s3285
+rejected	r0465		C016L	after 7	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s3289a	s3289
+rejected	r0467		C016L	after 10	high	loung?	too_short	loung?		end of ka'æu-/loung	siraya	s3292a	s3292
+rejected	r0468		C016L	after 27	high	Alid2	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid?			siraya	s3309a	s3309
+rejected	r0471		C016R	27	high	(c) Joan. 6: 39.40. Arr-a	too_short	Att'-appa ta		reference '(c) Joan. 6: 39. 40.' left out	siraya	s3338a	s3338
+rejected	r0472		C017L	25	medium	Patar ki Tateitalib Katta.	duplicate_normalized_source_line;duplicate_of_s1669	Patar ki Tateitalih katta.		centred italic section title (not the running header)	siraya	s3364a	s3364
+rejected	r0475		C017R	4	high	Affi.	too_short	Assi.			siraya	s3375a	s3375
+rejected	r0476		C017R	6	high	hypna ?	too_short	hynna?		end of kma-/hynna	siraya	s3376a	s3376
+unlisted		s3394	C017R	25	high			Alid.		end of the answer to question 8; no record or rejected line covers it	siraya	s3394a	s3394
+rejected	r0481		C018L	7	high	ok.	empty	tik.		end of matik-/tik	siraya	s3407a	s3407
+rejected	r0483		C018L	11	high	H'ahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.			siraya	s3410a	s3410
+rejected	r0484		C018L	18	high	Itus.	too_short	stus.		end of Chri-/stus	siraya	s3415a	s3415
+rejected	r0485		C018L	22	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.			siraya	s3418a	s3418
+rejected	r0486		C018L	33	high	Hahey.	too_short	H'ahey.		spelled with y here	siraya	s3427a	s3427
+unlisted		s3412	C018L	14	high			d'lligh matiktik?		end of question 13; no record or rejected line covers it	siraya	s3412a	s3412
+rejected	r0492		C018R	33	high	Chriftus.	short_source_line;duplicate_normalized_source_line;duplicate_of_s1679	Christus.			siraya	s3458a	s3458
+rejected	r0494		C019L	after 21	high	DCIL	too_short	neni.		end of the answer to question 24	siraya	s3480a	s3480
+rejected	r0496		C019L	22	high	Kaoumang?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0328	Kaoumang?		question 25 itself	siraya	s3480b	s3480
+rejected	r0499		C019R	12	high	Rourouha.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s2070	Rourouha.		answer to question 31	siraya	s3502a	s3502
+rejected	r0504		C020L	after 6	high	nein'?	too_short	nein'?		end of question 37	siraya	s3528a	s3528
+rejected	r0505		C020L	7	high	AD.	empty	Assi.		answer to question 37 ('AD.' in OCR)	siraya	s3528b	s3528
+rejected	r0506		C020L	13	high	Dyk ki Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s1374	Dyk ki Alid.		answer to question 39	siraya	s3533a	s3533
+rejected	r0507		C020L	19	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 40; Utrecht scan: H'ahei, -> H'ahei. (full stop, not comma)	siraya	s3536a	s3536
+rejected	r0508		C020L	after 33	high	C Denі.	too_short	ta neni.		last line of the answer to question 42	siraya	s3544a	s3544
+rejected	r0510		C020R	9	high	mling.	too_short	'msing.		end of answer 43	siraya	s3552a	s3552
+rejected	r0511		C020R	12	high	mfing 2	too_short	'msing?		end of question 44	siraya	s3554a	s3554
+rejected	r0515		C021L	12	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 49 (printed without apostrophe)	siraya	s3588a	s3588
+rejected	r0516		C021L	19	high	Fahei.	too_short	H'ahei.		answer to question 50	siraya	s3594a	s3594
+rejected	r0518		C021L	23	high	Afii.	too_short	Assi.		answer to question 51	siraya	s3597a	s3597
+rejected	r0519		C021L	32	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 53	siraya	s3603a	s3603
+unlisted		s3598	C021L	after 24	high			ta?		end of question 52 ('at-⏎ta?')	siraya	s3598a	s3598
+rejected	r0523		C021R	9	high	nouh.	too_short	nouh.		end of answer 55	siraya	s3613a	s3613
+rejected	r0524		C021R	12	high	mlng.	too_short	'msing.		end of answer 56	siraya	s3615a	s3615
+rejected	r0526		C021R	17	high	Manno 2	too_short	Manno?		question 58 itself	siraya	s3619a	s3619
+rejected	r0528		C021R	26	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 59	siraya	s3627a	s3627
+rejected	r0529		C021R	28	high	naр	too_short	na?		end of question 60	siraya	s3628a	s3628
+rejected	r0530		C021R	29	high	Rourouha.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s2070	Rourouha.		answer to question 60; Utrecht scan: Rourouha, -> Rourouha. (4x zoom of line 29: a round full stop on the baseline, no comma tail)	siraya	s3628b	s3628
+rejected	r0532		C021R	34	high	ceian)	empty	tei-an?		end of question 62	siraya	s3632a	s3632
+rejected	r0534		C022L	5	high	Aff.	empty	Assi.		answer to question 63	siraya	s3637a	s3637
+rejected	r0536		C022L	after 8	high	02	empty	ti?		matched by position only	siraya	s3641a	s3641
+rejected	r0538		C022L	18	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.		end of answer 67	siraya	s3652a	s3652
+unlisted_utrecht		s3650	C022L	21-22	high			nein'?			siraya	s3650a	s3650
+rejected	r0543		C022R	8	high	an?	too_short	an?		end of ni-kapatei-an?	siraya	s3670a	s3670
+rejected	r0544		C022R	9	high	Voual	too_short	Voual.		answer to question 71	siraya	s3670b	s3670
+rejected	r0546		C022R	11	high	ah2	too_short	ah?		end of likough-ah?	siraya	s3671a	s3671
+rejected	r0549		C022R	23	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 74; printed with apostrophe	siraya	s3682a	s3682
+rejected	r0550		C022R	27	high	ta nem.	too_short	ta neni.		end of answer 75	siraya	s3685a	s3685
+unlisted		s3705	C023L	after 14	high			kailhgen.		end of answer 79; unnumbered line between 14 and 15	siraya	s3705a	s3705
+rejected	r0554		C024L	5	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 89; printed with apostrophe	siraya	s3758a	s3758
+rejected	r0555		C024L	after 7	high	cein'?	too_short	nein'?			siraya	s3760a	s3760
+rejected	r0556		C024L	after 17	high	karca?	too_short	katta?			siraya	s3770a	s3770
+rejected	r0557		C024L	after 20	high	Banna 2	too_short	kanna?			siraya	s3773a	s3773
+rejected	r0558		C024L	after 25	high	пои,	empty	neni.		first letter cut in the packet image	siraya	s3778a	s3778
+rejected	r0562		C024R	11	high	mang.	too_short	mang.		end of answer 95 (ma-mang)	siraya	s3790a	s3790
+rejected	r0563		C024R	14	high	nein	too_short	nein'?		end of question 96	siraya	s3792a	s3792
+rejected	r0567		C025L	27	high	rynnouh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0325	rynnouh.		end of the answer to question 101 (mydda-rynnouh.)	siraya	s3831a	s3831
+rejected	r0568		C025L	30	high	nonh 7	too_short	nouh?		end of question 102 (myddaryn-nouh?)	siraya	s3833a	s3833
+unlisted		s3840	C025L	38	high			na?		end of question 103 (kan-na?); the catchword 'Kma-' on the same printed line is left out	siraya	s3840a	s3840
+rejected	r0571		C025R	10	high	lus?	too_short	lus?		end of question 104 (Pau-lus?)	siraya	s3846a	s3846
+rejected	r0575		C025R	35	high	ki keirang.en kanna?	low_source_score;duplicate_normalized_source_line;duplicate_of_s3855	ki keirang-en kanna?		end of question 109; a real second printing of the line (same text as line 20)	siraya	s3869a	s3869
+rejected	r0578		C026L	10	high	ki keirang-en kanna?	duplicate_normalized_source_line;duplicate_of_s3855	ki keirang-en kanna?		end of question 111; a real second printing of this line	siraya	s3878a	s3878
+rejected	r0579		C026L	17	high	mfing?	too_short	msing?		end of question 112 (Tama-tna-msing?)	siraya	s3884a	s3884
+rejected	r0585		C026R	17	high	darynnouh 2	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1109	darynnouh?		end of question 118 (myd-darynnouh?)	siraya	s3917a	s3917
+rejected	r0586		C026R	20	high	myddarynnouh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s3280	myddarynnouh.		end of the answer to question 118	siraya	s3919a	s3919
+rejected	r0587		C026R	24	high	nouh	too_short	nouh?		end of question 119 (myddaryn-nouh?)	siraya	s3922a	s3922
+rejected	r0588		C026R	27	high	an.	empty	an.		end of the answer to question 119 (Christus-an.)	siraya	s3923a	s3923
+rejected	r0590		C026R	36	high	mangP	too_short	mang?		end of question 121	siraya	s3931a	s3931
+rejected	r0593		C027L	11	high	rrang?	too_short	riang?		end of question 122 (ma-riang?)	siraya	s3939a	s3939
+rejected	r0594		C027L	12	high	Af.	empty	Assi.		answer to question 122; ss ligature	siraya	s3939b	s3939
+rejected	r0596		C027L	25	high	Kaoumang)	empty	Kaoumang?		the whole of question 125	siraya	s3951a	s3951
+unlisted		s3935	C027L	6	high			æn.		end of the italic quotation (neini-æn.); no record or rejected line covers this printed line	siraya	s3935a	s3935
+rejected	r0598		C027R	3	high	appa	too_short	appa.		end of the answer begun on C027L (kanadap-en-appa.)	siraya	s3964a	s3964
+rejected	r0599		C027R	21	high	tyn.	empty	tyn'.		end of the answer to question 129	siraya	s3980a	s3980
+rejected	r0600		C027R	32	high	nouh?	too_short	nouh?		end of question 131 (myddaryn-nouh?)	siraya	s3990a	s3990
+rejected	r0601		C027R	35	high	aD.	empty	an.		end of the answer to question 131 (Christus-an.)	siraya	s3992a	s3992
+rejected	r0604		C028L	9	high	mang.	too_short	mang.		end of answer 132 (continues 'ki ma-' on line 8)	siraya	s3998a	s3998
+rejected	r0606		C028L	15	high	334. Kamang ta kararouha?	low_source_score;duplicate_normalized_source_line;duplicate_of_s3830	Kamang ta kararouha?		question number '134.' left out	siraya	s4003a	s4003
+rejected	r0611		C028R	32	high	myddarynnouh ?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s3280	myddarynnouh?		space before ? not kept	siraya	s4051a	s4051
+rejected	r0612		C028R	34	high	2022	too_short	anna.		OCR had '2022'	siraya	s4052a	s4052
+rejected	r0613		C028R	36	high	mang?	too_short	mang?			siraya	s4053a	s4053
+unlisted		s4031	C028R	10	high			'msing jau'an (koun tyn') akoumea ta		italic except '(koun tyn')'; spaces inside the parentheses not kept; Utrecht check: Italic Bible quotation with a roman parenthesis '( koun tyn' )'; parentheses kept as in reading_now.	siraya	s4031a	s4031
+rejected	r0615		C029L	16	high	Haheı.	too_short	Hahei.			siraya	s4067a	s4067
+rejected	r0619		C030L	23	high	darymnonh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s4033	darynnouh.		italic; end of 'myd-' on line 22	siraya	s4131a	s4131
+rejected	r0622		C030R	14	high	ftus-an.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s3410	stus-an.		end of 'Chri-' on line 13	siraya	s4147a	s4147
+rejected	r0623		C030R	19	high	noun ki Vullum.	low_source_score;duplicate_normalized_source_line;duplicate_of_s3825	noun ki Vullum.		end of 'toun-' on line 18	siraya	s4151a	s4151
+rejected	r0624		C030R	22	high	ki Alid?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid?		space before ? not kept	siraya	s4153a	s4153
+rejected	r0625		C030R	30	high	roual?	too_short	voual?		space before ? not kept	siraya	s4160a	s4160
+rejected	r0626		C031L	after 5	high	an)	empty	an?			siraya	s4170a	s4170
+rejected	r0627		C031L	10	high	an?	too_short	an?			siraya	s4174a	s4174
+rejected	r0628		C031L	18	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.			siraya	s4181a	s4181
+rejected	r0630		C031L	27	high	myhkaqua myddarynnouh 2	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0889	myhkaqua myddarynnouh?		a speck follows the '?'	siraya	s4187a	s4187
+rejected	r0632		C031L	35	high	2л. Коnі. 8: з3.	too_short	æn.		end of the italic quotation begun in s4191-s4193; the printed line continues with the Bible reference 'Rom. 8: 30.', left out	siraya	s4193a	s4193
+rejected	r0634		C031R	6	high	mfing?	too_short	msing?		Utrecht scan: 'msing? -> msing? (no apostrophe before m at the start of line 4, nor after 'Tama-tna-' at the end of line 3 (zoom 3-4))	siraya	s4196a	s4196
+rejected	r0635		C031R	31	high	Patar ki Tateitalib kat	duplicate_normalized_source_line;duplicate_of_s2386	Patar ki Tateitalih katta.		italic section heading (Siraya), not the running header; Utrecht check: this is a section title line ('Patar ki Tateitalih katta.'), centred, not a numbered Q/A line	siraya	s4220a	s4220
+rejected	r0637		C032L	after 11	high	Ius?	too_short	stus?			siraya	s4232a	s4232
+rejected	r0642		C032R	8	high	Itus2	too_short	stus?			siraya	s4259a	s4259
+rejected	r0644		C032R	21	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s4270a	s4270
+rejected	r0648		C032R	36	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s4284a	s4284
+rejected	r0650		C033L	19	high	Aff.	empty	Assi.			siraya	s4300a	s4300
+rejected	r0654		C033R	7	high	Chriftus an.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0046	Christus-an.			siraya	s4319a	s4319
+rejected	r0655		C033R	15	high	21. Kaoumang ta anna?	duplicate_normalized_source_line;duplicate_of_s2474	Kaoumang ta anna?		question number '21.' left out	siraya	s4325a	s4325
+rejected	r0656		C033R	23	high	Hahea,	too_short	H'ahei.			siraya	s4332a	s4332
+rejected	r0657		C033R	26	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s4334a	s4334
+rejected	r0659		C033R	31	high	A/S.	empty	Assi.			siraya	s4338a	s4338
+rejected	r0660		C034L	5	high	frus.	too_short	stus.		end of the sentence begun in s4344 (Chri-⏎stus.)	siraya	s4344a	s4344
+rejected	r0662		C034L	10	high	Chriftus.	short_source_line;duplicate_normalized_source_line;duplicate_of_s1679	Christus.		end of answer begun in s4348	siraya	s4348a	s4348
+rejected	r0667		C034R	7	high	ki Alid2	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid?		end of question 31	siraya	s4375a	s4375
+rejected	r0668		C034R	8	high	Hahei,	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		answer to question 31	siraya	s4375b	s4375
+rejected	r0669		C034R	14	high	era 2	too_short	eta?		end of question 32 (voual-⏎eta?)	siraya	s4380a	s4380
+rejected	r0670		C034R	15	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.		answer to question 32	siraya	s4380b	s4380
+rejected	r0672		C034R	23	high	A-fi.	too_short	A-si.		answer to question 33	siraya	s4387a	s4387
+rejected	r0673		C035L	17	high	uein'	too_short	nein'.		end of the Jes. 53:11 quotation; attestation rule: uein'. -> nein'.	siraya	s4413a	s4413
+rejected	r0674		C035L	29	high	Jares	too_short	tan.		end of the Heb. 11:1 quotation (kakv-⏎idis.); Utrecht scan: idis. -> tan. (the printed line under 'kakyt-' is the italic word-end 'tan.' (t, a, n, period), continuing kakyt- of the line above (zoom lines 27-28)); Utrecht check: This line is the end of the word kakyt-tan split over two lines; 'idis.' does not appear on this page.	siraya	s4424a	s4424
+rejected	r0677		C035R	5	high	mang)	empty	mang?		end of question 3	siraya	s4431a	s4431
+rejected	r0678		C035R	18	high	Alf.	empty	Assi.		answer to question 5	siraya	s4443a	s4443
+rejected	r0679		C035R	after 22	high	2ng.	empty	ang.		end of answer 6 (Mari-⏎ang.)	siraya	s4447a	s4447
+rejected	r0681		C035R	28	high	mlng?	too_short	msing?		end of question 7 (Tama-tna-⏎msing?)	siraya	s4451a	s4451
+rejected	r0682		C036L	25	high	Parte i-ull-an.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0851	Pattæ'i-vli-an.		italic answer	siraya	s4478a	s4478
+rejected	r0683		C036L	34	high	Этравута.	empty	appa-kytta.		end of the 2 Cor. 4:13 quotation	siraya	s4483a	s4483
+rejected	r0685		C036R	21	high	joеp.	empty	joep.		end of answer 2 (ajoe-⏎joep.)	siraya	s4503a	s4503
+rejected	r0686		C036R	22	high	Kaoumang ka pananang	duplicate_normalized_source_line;duplicate_of_s3051	Kaoumang ka pananang-en ta		question 3, first line; question number '3.' left out; a real second printing (same wording as line 17)	siraya	s4503b	s4503
+rejected	r0687		C036R	31	high	Hahej.	too_short	Hahei.		answer to question 4	siraya	s4511a	s4511
+rejected	r0688		C037L	10	high	Tateitaligh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1924	Tateitaligh.		italic; second line of the section line s4520	siraya	s4520a	s4520
+rejected	r0689		C037L	22	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.		italic; end of the Rom. 10:17 quotation	siraya	s4531a	s4531
+rejected	r0692		C037R	35	high	en?	too_short	æn?		italic; end of the Luc. 11:13 quotation	siraya	s4568a	s4568
+unlisted		s4551	C037R	12	high			en.		end of line 11 'ni-hi-icyp-'; no record covers it	siraya	s4551a	s4551
+unlisted		s4563	C037R	27	high			æn.		italic; end of line 26 'tyni-'; no record covers it	siraya	s4563a	s4563
+rejected	r0694		C038L	9	high	au110.m0/1ng.	too_short	au tna-'msing.		italic; end of the Marc. 9:24 quotation	siraya	s4575a	s4575
+unlisted		s4591	C038L	29	high			an?		end of line 28 'Tna-'msing-'; no record covers it	siraya	s4591a	s4591
+rejected	r0697		C038R	21	low	Habei.	too_short	Hahei,	Habei, → Hahei,/Hahei. (third letter is clearly h (ascender with arch), so Hahei is right; the final mark is a round blob sitting on the baseline with only a slight dip below it, between a period and a comma; the period of Hahei. on line 27 looks similar)	answer line 'yes'; attestation rule: Habei, -> Hahei,	siraya	s4614a	s4614
+rejected	r0698		C038R	29	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s4621a	s4621
+rejected	r0699		C039L	4	high	Hahei,	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		Utrecht scan: Hahei, -> Hahei. (the mark after i is a round dot on the baseline with no tail: a period)	siraya	s4629a	s4629
+rejected	r0701		C039L	13	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s4638a	s4638
+rejected	r0703		C039L	25	high	Tateialigh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s4394	Tateitaligh.		italic; second line of the section line s4647	siraya	s4647a	s4647
+rejected	r0706		C039R	18	high	ligh. 38. (b)	too_short	ligh. 38.		end of the catechism cross-reference 'Kmytta tou Tatæita-⏎ligh. 38.'; the number is kept and the note letter '(b)' after it left out; Utrecht check: Print has 'ligh.38.' with no space after the first period; spacing left per rule 4.	siraya	s4667a	s4667
+unlisted		s4656	C039R	5	high			ah-kamou pahei ta vât ki icyp-ou-		no record covers this line; OCR record s4657 is line 6	siraya	s4656a	s4656
+rejected	r0708		C040L	after 23	high	aum)	empty	anna?		second half of the hyphenated 'ka-⏎anna?' that ends question 5 (s4702)	siraya	s4702a	s4702
+rejected	r0711		C040R	3	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	H'ahei.			siraya	s4713a	s4713
+rejected	r0712		C040R	5	high	jou ka Poukidi-en 2	duplicate_normalized_source_line;duplicate_of_s4692	jou ka Poukidi-en?			siraya	s4714a	s4714
+rejected	r0713		C040R	9	high	teni?	too_short	teni?		end of question 8 (s4717)	siraya	s4717a	s4717
+rejected	r0714		C040R	24	high	Dourouha.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s4693	Dourouha.			siraya	s4730a	s4730
+rejected	r0717		C040R	29	high	lang?	too_short	lang?		end of question 13 (s4734)	siraya	s4734a	s4734
+unlisted		s4724	C040R	17	high			'msing, moukouna rou peiqu-an		no record or rejected line covers this printed line	siraya	s4724a	s4724
+rejected	r0719		C041L	7	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.			siraya	s4745a	s4745
+rejected	r0720		C041L	10	high	jou-ka Poukidi-en ?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s4692	jou-ka Poukidi-en?		hyphen between jou and ka as printed	siraya	s4747a	s4747
+rejected	r0721		C041L	11	high	Ti Jefus Chriftus.	duplicate_normalized_source_line;duplicate_of_s1890	Ti Jesus Christus.			siraya	s4747b	s4747
+rejected	r0722		C041L	21	high	All.	empty	Assi.		OCR text 'All.'	siraya	s4755a	s4755
+rejected	r0724		C041R	6	high	dourouha?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s4693	dourouha?			siraya	s4769a	s4769
+rejected	r0725		C041R	10	high	jou ka Pou-kidi-en?	duplicate_normalized_source_line;duplicate_of_s4692	jou ka Pou-kidi-en?			siraya	s4772a	s4772
+rejected	r0726		C041R	26	high	Poukidi-en ?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s4744	Poukidi-en?			siraya	s4786a	s4786
+rejected	r0727		C042L	16	high	Af.	empty	Assi.		OCR text 'Af.'	siraya	s4807a	s4807
+rejected	r0728		C042L	25	high	kidien)	empty	kidi-en?		end of question 8 (s4815)	siraya	s4815a	s4815
+unlisted		s4797	C042L	5	high			en?		end of question 5 ('Pou-kidi-⏎en?'); no record or rejected line covers it	siraya	s4797a	s4797
+unlisted		s4823	C042L	34	high			lid.		end of 'ki A-⏎lid.'; no record or rejected line covers it	siraya	s4823a	s4823
+rejected	r0730		C042R	6	high	loughan 7	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s3208	loughan?			siraya	s4826a	s4826
+rejected	r0731		C042R	19	high	appa.	too_short	appa.			siraya	s4838a	s4838
+rejected	r0732		C042R	21	high	kа 39.(a).	too_short	ka 39.		cross-reference number '39.' kept (end of 'Kmytta ki Tatæitaligh ka 39.'); the note letter '(a).' after it left out; Utrecht check: Printed line 20 reads 'ka 39.(a).': the Siraya-looking 'ka 39.' follows 'Act. 8: 36. Kmytta ki Tatæitaligh' and may belong to the Bible reference ('Acts 8:36 and 39') rather than Siraya text; text matches the print, kept. Whether it is Siraya is not for this check.	siraya	s4839a	s4839
+rejected	r0736		C043R	after 27	high	han2	too_short	han?		end of 'Uloug-han?' begun on line 27; space before ? not kept	siraya	s4906a	s4906
+rejected	r0737		C044L	19	high	Patar ki Tateitalib katta.	duplicate_normalized_source_line;duplicate_of_s1669	Patar ki Tateitalih katta.		italic section title; a real second printing of this title line; Utrecht check: Section heading 'Patar ki Tateitalih katta.' in large italic.	siraya	s4926a	s4926
+rejected	r0738		C044L	31	high	matiktik.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s3253	matiktik.		end of the answer begun on line 30 (ka d'lligh matiktik.)	siraya	s4936a	s4936
+rejected	r0741		C044R	32	high	lum. Match. 79: 14.	too_short	lum.		end of 'Vullu vul-lum.' from line 31 (italic); the Bible reference 'Matth. 19: 14.' printed after it on the same line is left out	siraya	s4967a	s4967
+rejected	r0742		C045L	4	high	lcuh2	too_short	lough?		end of question 9 (mæu-lough?); space before ? not kept	siraya	s4973a	s4973
+rejected	r0743		C045L	14	high	13. Tou kidi ki mang?	duplicate_normalized_source_line;duplicate_of_s4521	Tou kidi ki mang?		question 12; number printed '12.' (OCR '13.') left out; a real second printing of this question; space before ? not kept	siraya	s4981a	s4981
+unlisted		s4979	C045L	11	high			tæn.		end of 'ymyt-tæn.' begun on line 10; no record or rejected line covers it	siraya	s4979a	s4979
+rejected	r0746		C045R	6	high	anra.	too_short	anna.		end of answer 2 (ka varau ta anna.)	siraya	s5000a	s5000
+rejected	r0747		C045R	17	high	eca.	empty	eta.		end of 'tintin-eta.' begun on line 16	siraya	s5010a	s5010
+rejected	r0748		C045R	21	high	Aff.	empty	Assi.		answer to question 4; ss ligature	siraya	s5013a	s5013
+rejected	r0750		C046L	10	high	Chriftus.	short_source_line;duplicate_normalized_source_line;duplicate_of_s1679	Christus.		end of the answer to question 8	siraya	s5033a	s5033
+rejected	r0757		C046R	14	high	2211%	too_short	æn?		end of 'ymyt-' on line 13	siraya	s5061a	s5061
+unlisted		s5076	C046R	30	high			æn?		end of 'neini-' on line 29	siraya	s5076a	s5076
+rejected	r0760		C047L	after 20	high	zuh.	empty	æuh.		end of 'si-' on line 20 (Kmytta ki Tatæitaligh ki si-⏎æuh.)	siraya	s5098a	s5098
+rejected	r0761		C047L	22	high	Tateitaligh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1924	Tatæitaligh.		second line of the italic section heading (line 21)	siraya	s5099a	s5099
+rejected	r0762		C047L	24	high	mud?	too_short	mud?		end of 'tma-' on line 23	siraya	s5100a	s5100
+rejected	r0763		C047L	25	medium	Parte i-ull-an.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0851	Pattæ'i-vli-an.		italic sub-heading; Utrecht scan: Pattæ'i-uli-an. -> Pattæ'i-vli-an. (the letter before 'li' has the italic v shape (entry hook top left, round bottom, ends rising at top right, no right stem down to the baseline), the same as the v of italic 'voua' on line 17, not italic u (which has a right stem with a foot); cf. roman 'pakou-vli-en' on line 31); Utrecht check: Same heading word occurs in other columns' items (s5125, s5146, s5178, r0771) as 'uli'.	siraya	s5100b	s5100
+rejected	r0766		C047R	16	high	itus2	too_short	stus?		end of 'Chri-' on line 15	siraya	s5118a	s5118
+unlisted		s5113	C047R	10	high			æn.		end of 'ymoumi-' on line 9; italic	siraya	s5113a	s5113
+rejected	r0767		C048L	28	high	Tateiteligh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s4097	Tatæitaligh.		second line of the italic section heading (line 27); Utrecht scan: Tateitaligh. -> Tatæitaligh. (the italic æ ligature is clear on line 29)	siraya	s5160a	s5160
+rejected	r0768		C048L	30	high	lnyn	too_short	hnyn'		first word of printed line 30; the OCR split line 30 into this rejected fragment and record s5162; Utrecht check: 'hnyn'' is the first word of printed line 32; s5162 holds the rest of the same line.	siraya	s5161a	s5161
+rejected	r0771		C048R	2	medium	Partei-uli an.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0240	Pattæi'-vli-an.	uli an → vli-an/vli·an (the mark between 'vli' and 'an' is short and slightly high, but in the same position as the hyphen in the other copies of this heading)	italic sub-heading; Utrecht scan: Pattæ'i-uli an. -> Pattæi'-vli-an. (line 2: apostrophe after the dotted i, before the hyphen; italic v before 'li'; between 'vli' and 'an' there is a small hyphen mark, not a space)	siraya	s5163a	s5163
+rejected	r0772		C049L	7	high	ki Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid.		end of Luc. 22:18 quotation	siraya	s5200a	s5200
+rejected	r0777		C049R	15	high	cæch.	too_short	tæh.		end of karæummat-⏎tæh	siraya	s5241a	s5241
+rejected	r0778		C049R	17	high	Ti Jefus Chriftus.	duplicate_normalized_source_line;duplicate_of_s1890	Ti Jesus Christus.		real second printing (answer to question 7)	siraya	s5242a	s5242
+unlisted		s5231	C049R	4	high			an?		end of Hiaddoudoung-⏎an?	siraya	s5231a	s5231
+rejected	r0780		C050L	20	high	teni.	too_short	teni.		end of the answer to question 12	siraya	s5275a	s5275
+rejected	r0781		C050L	after 29	high	un 2	too_short	an?		completes 'Hiaddouddoung-' of line 29	siraya	s5285a	s5285
+unlisted		s5273	C050L	17	high			tna-msing-an tyn', ka alei ki anna ka			siraya	s5273a	s5273
+rejected	r0785		C050R	15	high	ki Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid.		end of answer 16	siraya	s5300a	s5300
+unlisted		s5312	C050R	28	high			tinnæh ymyt-æn?		end of question 18	siraya	s5312a	s5312
+rejected	r0788		C051L	32	high	Afr.	empty	Assi.		answer to question 21	siraya	s5349a	s5349
+rejected	r0790		C051R	11	high	noub.	too_short	nouh.		end of myddaryn-⏎noub.; Utrecht scan: noub. -> nouh. (4x zoom of line 9: the last letter is an h (open shoulder with two feet), not a b with a closed bowl; completes 'myddaryn-⏎nouh' from line 8)	siraya	s5360a	s5360
+rejected	r0791		C051R	24	high	an ?	too_short	an?		end of Hiaddouddoung-⏎an?	siraya	s5371a	s5371
+unlisted		s5363	C051R	15	high			Christus?		end of question 2	siraya	s5363a	s5363
+rejected	r0793		C052L	12	high	doudoung-an ?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s5239	doudoung-an?		end of Hiad-⏎doudoung-an?	siraya	s5392a	s5392
+rejected	r0794		C052L	15	high	аuьтусса супі-аn kа	too_short	au-mytta tyni-æn ka		first part of printed line 15; OCR split the line, rest is s5395 'Tama-Paka-'	siraya	s5394a	s5394
+rejected	r0795		C052L	32	high	AMf.	empty	Assi.		answer to question 9	siraya	s5411a	s5411
+rejected	r0796		C052L	33	high	pahi	too_short	pahi-		end of printed line 33 (OCR split it from s5412)	siraya	s5412a	s5412
+rejected	r0799		C052R	5	high	Aff.	empty	Assi.		answer word, printed with the ss ligature	siraya	s5414a	s5414
+rejected	r0801		C052R	8	high	Chriftus?	short_source_line;duplicate_normalized_source_line;duplicate_of_s1679	Christus?			siraya	s5416a	s5416
+rejected	r0804		C052R	30	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s5437a	s5437
+rejected	r0805		C052R	37	high	mang?	too_short	mang?			siraya	s5443a	s5443
+rejected	r0807		C053L	12	high	en ki Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s4443	en ki Alid.			siraya	s5451a	s5451
+rejected	r0808		C053L	14	high	hynna?	too_short	hynna?			siraya	s5452a	s5452
+rejected	r0809		C053L	17	high	ni-ao.	too_short	ni-æn.			siraya	s5454a	s5454
+unlisted		s5462	C053L	26	high			rau.		end of va-⏎rau	siraya	s5462a	s5462
+rejected	r0816		C055L	18	high	mang?	too_short	mang?			siraya	s5574a	s5574
+rejected	r0817		C055L	26	high	2gn.	empty	an tyn'.		OCR read this line as '2gn.'; it is the end of Tou ni-ouvarghen ki ni-kapatei-⏎an tyn'.	siraya	s5581a	s5581
+rejected	r0819		C055L	30	high	noun ki Vullum)	low_source_score;duplicate_normalized_source_line;duplicate_of_s3825	noun ki Vullum?		OCR text ends in ')' but the print has '?'	siraya	s5584a	s5584
+rejected	r0822		C055R	7	high	Vüllüm2	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0133	Vullum?			siraya	s5590a	s5590
+rejected	r0825		C055R	20	high	ringei ka mariang?	low_source_score;duplicate_normalized_source_line;duplicate_of_s5338	ringei ka mariang?			siraya	s5602a	s5602
+rejected	r0827		C055R	24	high	ringei ka mariang?	low_source_score;duplicate_normalized_source_line;duplicate_of_s5338	ringei ka mariang?			siraya	s5605a	s5605
+rejected	r0828		C055R	26	high	aсca.	empty	atta.			siraya	s5606a	s5606
+rejected	r0829		C055R	30	high	Kaoumang?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0328	Kaoumang?		question number '11.' left out	siraya	s5609a	s5609
+unlisted		r0821	C055R	3	high			Assi.		end of the answer continued from the previous page	siraya	s5588a	s5588
+rejected	r0833		C057L	13	high	AM.	empty	Assi.			siraya	s5687a	s5687
+rejected	r0835		C057R	13	high	ringei-eta ka mariang?	low_source_score;duplicate_normalized_source_line;duplicate_of_s5705	ringei-eta ka mariang?			siraya	s5714a	s5714
+rejected	r0836		C057R	29	high	ki Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid.			siraya	s5728a	s5728
+rejected	r0838		C058L	24	high	ang?	too_short	ang?		end of question line 23 ('mari-⏎ang?')	siraya	s5756a	s5756
+rejected	r0839		C058L	25	high	Par'ei-ul-an.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0552	Patt'æi-vli-an.		centred italic heading	siraya	s5756b	s5756
+rejected	r0842		C059L	6	high	сплам?	empty	ennau?		end of the Luke 6:46 quotation	siraya	s5797a	s5797
+rejected	r0844		C059L	after 22	high	ang:	too_short	ang?		completes mari-⏎ang?	siraya	s5813a	s5813
+rejected	r0848		C059R	12	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.		real separate printing of the answer 'Hahei.'	siraya	s5830a	s5830
+rejected	r0849		C059R	30	high	ang?a	too_short	ang?		completes mari-⏎ang?; superscript note mark 'a' after it left out	siraya	s5847a	s5847
+rejected	r0852		C060R	29	high	20.	empty	an.		OCR read it as '20.'; it is the end of jau-⏎an.	siraya	s5902a	s5902
+rejected	r0853		C060R	34	high	mytta?	too_short	mytta?			siraya	s5904a	s5904
+rejected	r0854		C060R	36	high	sуn.	empty	tyn'.			siraya	s5905a	s5905
+rejected	r0855		C061L	7	high	Afi.	empty	Assi.		answer to question 3	siraya	s5909a	s5909
+unlisted		s5907	C061L	4	high			Assi.		answer to question 2; no record or rejected line covers it	siraya	s5907a	s5907
+rejected	r0858		C061R	12	high	"mling.	too_short	'msing.			siraya	s5939a	s5939
+rejected	r0860		C061R	15	high	ca ?	too_short	ta?			siraya	s5941a	s5941
+rejected	r0861		C061R	28	high	an?	too_short	an?			siraya	s5953a	s5953
+rejected	r0863		C062L	25	high	a aRм.	too_short	ta anna.		end of the Rom. 14: 23 quotation	siraya	s5985a	s5985
+rejected	r0865		C062R	25	high	kaeuloung.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1926	ka'æuloung.		italic	siraya	s6014a	s6014
+rejected	r0866		C062R	30	high	улі.	empty	tyn'.			siraya	s6018a	s6018
+rejected	r0867		C062R	34	high	а0.	empty	an.			siraya	s6021a	s6021
+rejected	r0869		C063L	5	high	Affi.	too_short	Assi.			siraya	s6024a	s6024
+rejected	r0871		C063L	after 14	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	ki Alid.		end of the answer to question 4	siraya	s6034a	s6034
+rejected	r0872		C063L	21	high	Affi.	too_short	Assi.			siraya	s6040a	s6040
+rejected	r0874		C063R	4	high	en?	too_short	æn?			siraya	s6048a	s6048
+rejected	r0875		C063R	7	high	ka-zuloung?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s2756	ka-æuloung?			siraya	s6050a	s6050
+rejected	r0876		C063R	14	high	Alid?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid?			siraya	s6056a	s6056
+rejected	r0877		C063R	15	high	Aff.	empty	Assi.			siraya	s6056b	s6056
+rejected	r0882		C064L	17	high	16. Kamangta naunamou?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1316	Kamàng ta naunamou?		question number '16.' left out; Utrecht scan: Kamang -> Kamàng (zoom line 16: a grave accent (stroke falling left to right) sits over the second a)	siraya	s6087a	s6087
+rejected	r0883		C064L	32	low	Chriftus-an?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0046	Christus-an?	Christus-an? → Christus-an?/Christus-au? (zoom line 31: last letter looks open at the top like u (or a turned n), unlike the arched n of 'Christus-an.' on line 11; may be a broken/turned sort, cannot tell)		siraya	s6100a	s6100
+rejected	r0886		C065L	10	high	ki Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid.			siraya	s6141a	s6141
+rejected	r0888		C065L	32	high	Alld.	too_short	Alid.			siraya	s6161a	s6161
+unlisted		s6138	C065L	6	high			ki Alid?			siraya	s6138a	s6138
+unlisted		s6158	C065L	28	high			ki Alid?			siraya	s6158a	s6158
+rejected	r0890		C065R	14	high	Chriftus-an?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0046	Christus-an?			siraya	s6176a	s6176
+rejected	r0891		C065R	31	high	appa,	too_short	appa.			siraya	s6191a	s6191
+unlisted		s6188	C065R	27	high			Tatæitaligh ka 55. (a).		catechism cross-reference continuing 'Kmyttâ tou ouro tou' (line 26); number 55 kept, note letter '(a)' after it left out; Utrecht check: The print continues after '55.' with '(a).' (italic a in parentheses, then a period). Left out, as a note letter of the kind rule 3 omits; flagging it in case it is part of the cross-reference.; maintainer ruling 2026-12-15 (review page round 10, card letter2: "B: Put the letter back in both columns in these 7 only"): cross-reference letter restored as printed	siraya	s6188a	s6188
+rejected	r0894		C066L	5	high	tyo'.	too_short	tyn'.			siraya	s6196a	s6196
+rejected	r0895		C066L	13	high	tапеnі?	too_short	ta neni?			siraya	s6203a	s6203
+rejected	r0896		C066L	20	high	Hahet.	too_short	Hahei.			siraya	s6209a	s6209
+rejected	r0900		C066R	18	high	Habet	too_short	Hahei.			siraya	s6241a	s6241
+rejected	r0903		C067L	27	high	1messr	too_short	ki mang?		a small mark (like a superscript note sign) stands further right on this line; not transcribed	siraya	s6276a	s6276
+rejected	r0909		C068R	15	high	Tatouhko ki Alid?	duplicate_normalized_source_line;duplicate_of_s6148	Tatouhko ki Alid?		real printed line (second scan of same page as C067R)	siraya		
+rejected	r0910		C068R	31	high	ma, ta koungcia appa li M	low_source_score;duplicate_normalized_source_line;duplicate_of_s6309	ma, ta koungcia-appa ki Meirang		real printed line (second scan of same page as C067R)	siraya		
+unlisted		s6349	C068R	7	high			ka assi ynnang-ah mypyt tou ymmid			siraya		
+rejected	r0911		C069L	8	high	mhou	too_short	'mhou.		end of the Matth. 4:10 quotation, italic	siraya	s6377a	s6377
+rejected	r0912		C069L	32	high	суп.	empty	tyn'.			siraya	s6395a	s6395
+rejected	r0915		C070L	28	high	3. Ругруппа сатро! ?	empty	Pyppynna ta tpal?		question number '2.' left out; Utrecht check: printed between s6451 and s6452 (question 2)	siraya	s6451a	s6451
+unlisted		s6558	C072L	16	high			ka alei ki kahpang-en kanna pada-		no record's OCR text matches this line	siraya	s6558a	s6558
+unlisted		s6560	C072L	19	high			ho.		end of vlung-ho, continuing s6560	siraya	s6560a	s6560
+rejected	r0926		C073L	34	high	Sou,	short_source_line;duplicate_normalized_source_line;duplicate_of_s2056	Sou?		end of the question begun in s6633; printed with '?' (OCR read ',')	siraya	s6633a	s6633
+rejected	r0930		C074L	34	high	aL-n.	too_short	jau-an.		last line of the Psalm quotation; italic	siraya	s6695a	s6695
+rejected	r0932		C074R	25	high	myddarynnouh!.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s3280	myddarynnouh.		note mark (f) after the word left out; Utrecht check: Superscript note mark 'f' after 'myddarynnouh' left out per rule 3.	siraya	s6719a	s6719
+unlisted		s6727	C074R	34	high			mi.		end of 'itouquan-nou-mi.'; no record or rejected line covers it	siraya	s6727a	s6727
+rejected	r0933		C075L	12	high	alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.		end of Acts 13:44 quotation; italic	siraya	s6737a	s6737
+rejected	r0935		C075R	18	high	fou-ra.	too_short	sou-ra.		end of 'ni-massou-sou-ra.'	siraya	s6771a	s6771
+unlisted		s6813	C076L	32	medium			tin', tou ngataf ki itoukaquan tyn'.		no record covers this line; Utrecht scan: tyn' -> tin' (first word has no y descender: t-i (dotted)-n, zoom line 31); Utrecht scan: ngatat' -> ngataf (last letter is f with crossbar and descender-less hook, no apostrophe after it); Utrecht check: Printed line 31 (packet said old line 32).	siraya	s6813a	s6813
+rejected	r0938		C076R	11	high	teni.	too_short	teni.		end of the Prov. 23:22 sentence	siraya	s6825a	s6825
+rejected	r0939		C077L	21	high	(4) Eph.f:31.3z. Ymmid ki kæin.	empty	Ymmid ki kæin-		Bible reference '(b) Eph. 4: 31. 32.' left out; Utrecht check: Printed line 24 (after the reference Eph. 4:31.32).	siraya	s6859a	s6859
+rejected	r0940		C077L	33	medium	eoul.	too_short	moula?		italic; attestation rule: rmoula -> moula; Utrecht check: Printed line 36.	siraya	s6865a	s6865
+unlisted		s6872	C077R	10	high			æn.		end of 'tyni-æn.' (Joan. 3:15 sentence); Utrecht check: Printed line 10.	siraya	s6872a	s6872
+rejected	r0944		C078R	27	high	Eph. 4: 17. 18. 19. Alta	too_short	Att'appa ta		Bible reference 'Eph. 4: 17. 18. 19.' left out; Utrecht check: Printed line 27.	siraya	s6940a	s6940
+rejected	r0946		C079L	24	high	Alkl.	too_short	Alid.		end of the Heb. 13:4 sentence	siraya	s6960a	s6960
+rejected	r0951		C080R	7	high	mouk.	short_source_line;duplicate_normalized_source_line;duplicate_of_s3438	mouk.		end of the sentence on line 6 (mali-⏎mouk.)	siraya	s7030a	s7030
+rejected	r0954		C082L	20	high	Va.	empty	VA.		end of JEHO-VA. split over lines 19-20	siraya	s7131a	s7131
+unlisted		s7119	C082L	6	high			neni myroung jau-an: ta maunaunang		first half italic, very faint	siraya	s7119a	s7119
+unlisted		s7135	C082L	25	high			ko?		end of 'Tatouh-ko?'	siraya	s7135a	s7135
+rejected	r0956		C082R	24	high	en.al.	too_short	en-au.		end of the Psal. 119:163 sentence (continues s7164)	siraya	s7164a	s7164
+rejected	r0960		C084L	9	high	KiSou.	too_short	ki Sou.		end of the sentence in s7241	siraya	s7241a	s7241
+rejected	r0963		C084R	9	high	lid.	empty	lid.		end of 'ki A-' in s7270 (Alid)	siraya	s7270a	s7270
+rejected	r0965		C085L	26	high	Taseiraligh.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s4476	Tatæitaligh.		second line of the section heading in s7312; Utrecht scan: Tateitaligh -> Tatæitaligh (4x and 8x crops line 26: the third vowel is the italic æ ligature (two bowls joined), followed by dotted i)	siraya	s7312a	s7312
+rejected	r0968		C085R	5	high	(a) Rom.7: 21. a2.ag. Anna	too_short	Annata pa-		printed line '(a) Rom.7: 21. 22.23. Annata pa-'; reference left out	siraya	s7320a	s7320
+rejected	r0969		C085R	22	low	Patar ki Tateitalib katta	duplicate_normalized_source_line;duplicate_of_s1669	Patar ki Tatæitalih katta.	Tatæitalih katta → Tatæitalih katta/Tatæitalih-katta (8x crop line 20: a small dot sits at mid height in the gap between the two words; could be a worn hyphen or a speck)	italic section title; attestation rule: Tatæitalib -> Tatæitalih; Utrecht check: Section heading line.	siraya	s7336a	s7336
+rejected	r0971		C085R	24	high	alak?	too_short	alak?			siraya	s7337a	s7337
+rejected	r0972		C085R	34	high	monk?	too_short	mouk?			siraya	s7346a	s7346
+rejected	r0974		C086L	31	high	Ail.	empty	Assi.		Utrecht scan: Affi. -> Assi. (4x zoom line 31: roman long-s ligature, no crossbar; rule 2)	siraya	s7370a	s7370
+rejected	r0976		C086L	35	high	zuh?	too_short	æuh?		end of matara-æuh?	siraya	s7373a	s7373
+unlisted		s7383	C086R	13	high			na.		end of kan-⏎na.	siraya	s7383a	s7383
+rejected	r0980		C087L	11	high	Hahei.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0075	Hahei.			siraya	s7408a	s7408
+rejected	r0982		C087L	16	high	AnDOL	too_short	ta anna.		end of question 13's answer	siraya	s7411a	s7411
+rejected	r0988		C087R	35	low	свісво соа пошлату : та	empty	rææ̈ato dou roumang: râ alei ka	rææ̈ato → rææ̈ato/ræäato (the dotted middle glyph is narrower than the first æ; it could be ä rather than æ̈)	continues 'si-' from line 34; Utrecht scan: sæïæro -> rææ̈ato (8x crop line 30: the word starts with r (not s) and ends 'ato' (a, t with crossbar, o); between them are two æ ligatures, the second with two dots above); Utrecht scan: rà -> râ (8x crop line 30: clear circumflex); Utrecht check: This line continues 'si-' at the end of s7456's line, so the printed word is si-⏎rææ̈ato.	siraya	s7456a	s7456
+unlisted		s7451	C087R	28	high			euloung kanna ka ni-peilikoug-in,		continues 'ka-' from line 27	siraya	s7451a	s7451
+rejected	r0989		C088L	17	high	katta?	too_short	katta?			siraya	s7468a	s7468
+unlisted		s7463	C088L	9	medium			in?		end of ni-peilikoug-⏎in?; Utrecht check: The i of 'in' has a slightly elongated dot; read as a plain dot.	siraya	s7463a	s7463
+unlisted		s7508	C088R	31	high			ta?		end of question 3; the catchword 'Aousi' on the same line at the right is left out	siraya	s7508a	s7508
+rejected	r0991		C089L	9	high	mnang?	too_short	mang?		end of question 4	siraya	s7513a	s7513
+rejected	r0992		C089L	15	high	irang?	too_short	irang?		end of question 5	siraya	s7517a	s7517
+rejected	r0993		C089L	18	high	mannou)	empty	mannou?		end of question 6	siraya	s7519a	s7519
+rejected	r0995		C089L	24	medium	утус-zп.	empty	ymyt-æn.		end of answer 7; Utrecht check: Final point has a short tail like the periods after 'tyn.' (line 11) and 'Pattæ'i-vli-an.' (line 29) on this page; read as a period.	siraya	s7524a	s7524
+rejected	r0996		C089L	29	high	Pare'iul-an	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0552	Pattæ'i-vli-an.		centred italic sub-heading	siraya	s7528a	s7528
+rejected	r0998		C089R	6	high	(b) Dan. g.17. Kahnyn, Alid	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Ka hnyn, Alid-ian,		footnote; note letter and Bible reference '(b) Dan. 9: 17.' at line start left out	siraya	s7534a	s7534
+rejected	r1000		C089R	32	high	nough.	too_short	nough.		end of the answer to question 3	siraya	s7558a	s7558
+rejected	r1001		C090L	8	high	Hahci.	too_short	Hahei.		answer to question 4	siraya	s7561a	s7561
+rejected	r1003		C090L	34	high	Afi.	empty	Assi.		answer to question 8	siraya	s7580a	s7580
+rejected	r1007		C090R	33	high	lid.en.	too_short	lid-en.		italic; end of footnote (b)	siraya	s7612a	s7612
+rejected	r1008		C091L	4	high	Patar ki Tateitalib katta.	duplicate_normalized_source_line;duplicate_of_s1669	Patar ki Tatæitalih katta.		centred italic section title	siraya	s7612b	s7612
+rejected	r1009		C091L	16	medium	mод-вon.	too_short	mau-kow.		italic; end of answer 2	siraya	s7621a	s7621
+rejected	r1011		C091L	22	high	kiAlid.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0831	ki Alid.		end of answer 3	siraya	s7625a	s7625
+unlisted		s7631	C091L	32	high			æn?		end of question 5; OCR record s7631 stops at 'tyni-'	siraya	s7631a	s7631
+rejected	r1014		C091R	17	medium	7. Mattei mama-kow ki m	duplicate_normalized_source_line;duplicate_of_s7638	Mattæ'i mama-kow ki mang, ka		question number '7.' left out; a real second line (question 7 repeats the opening of question 6), not a duplicate of s7638 (no hyphen after Mattæ'i here)	siraya	s7650a	s7650
+rejected	r1017		C092R	2	medium	eв ki pi	too_short	'æb ki pito ki		second half of printed line 2 (the OCR split it; first half is s7696); italic; Utrecht scan: piso -> pito (italic t: short ascender with cross-stroke, sitting on the baseline; an italic long s would descend below the line)	siraya	s7696a	s7696
+rejected	r1018		C092R	3	high	Tataitaligh.	short_source_line;duplicate_normalized_source_line;duplicate_of_s5754	Tatæitaligh.		second line of the italic section title	siraya	s7696b	s7696
+rejected	r1019		C092R	7	high	Pana'i-uli-an.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s1143	Pattæ'i-vli-an.		italic subheading	siraya	s7699a	s7699
+rejected	r1020		C092R	14	high	(a) Matth, +g: 7.8. Eimo	too_short	Eimoumi ka		printed line is '(a) Matth. 15: 7. 8. Eimoumi ka'; the reference is left out, Siraya part kept	siraya	s7705a	s7705
+rejected	r1023		C093R	2	high	Patar ki Tateitalib katta	duplicate_normalized_source_line;duplicate_of_s1669	Patar ki Tatæitalih katta.		italic section title (not the running header)	siraya	s7746a	s7746
+rejected	r1024		C093R	5	high	Aff.	empty	Assi.		answer to question 1	siraya	s7748a	s7748
+rejected	r1027		C093R	26	high	6. Kavana-en-hou toumang 1	short_source_line;duplicate_normalized_source_line;duplicate_of_s7749	Kavana-en-hou toumang ka ma-		question number '6.' left out; a real printed line, not a duplicate of s7749 (it continues 'ka ma-')	siraya	s7768a	s7768
+rejected	r1028		C093R	29	high	tio?	too_short	tin?		end of question 6	siraya	s7770a	s7770
+rejected	r1030		C094L	17	high	Alid ?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid?		end of question 10; a real printed line	siraya	s7786a	s7786
+rejected	r1032		C094R	9	high	tyni-en 7	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0634	tyni-æn?			siraya	s7804a	s7804
+rejected	r1033		C094R	10	high	Haei.	too_short	Haei.			siraya	s7804b	s7804
+rejected	r1035		C094R	16	high	ED.	empty	æn.			siraya	s7809a	s7809
+rejected	r1037		C094R	20	high	Af.	empty	Assi.			siraya	s7812a	s7812
+rejected	r1038		C094R	25	high	Chriftus-an.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0046	Christus-an.			siraya	s7816a	s7816
+rejected	r1040		C094R	30	high	Hahei mifting.	short_source_line;duplicate_normalized_source_line;duplicate_of_s2544	Hahei missing.			siraya	s7820a	s7820
+rejected	r1041		C094R	34	high	Alid?	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid?			siraya	s7823a	s7823
+rejected	r1042		C095L	8	high	Vullum.	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0133	Vullum.		italic	siraya	s7830a	s7830
+unlisted		s7850	C095L	32	high			ra.		last word of the Matth. 6:33 quotation, on its own short line; Utrecht scan: ra -> ra. (4x zoom: a period follows ra at the end of the sentence)	siraya	s7850a	s7850
+rejected	r1046		C095R	8	high	Affi.	too_short	Assi.			siraya	s7854a	s7854
+rejected	r1049		C096L	9	high	Alid.	short_source_line;duplicate_normalized_source_line;duplicate_of_s0311	Alid.			siraya	s7884a	s7884
+rejected	r1050		C096L	10	high	Toumang ?	short_source_line;low_source_score;duplicate_normalized_source_line;duplicate_of_s0412	Toumang?		question number '7.' left out	siraya	s7884b	s7884
+rejected	r1052		C096R	8	high	phen zyn is kailhgan kæuh-dla	probable_dutch	phen tyn ta kailhgan kæuh-alalak ki		Siraya in italic, not Dutch; continues 'ni-' at the end of line 7	siraya	s7904a	s7904
+rejected	r1055		C098L	9	high	sya' d.	too_short	tyn'.		superscript note mark d left out; Utrecht check: The superscript note mark 'd' after tyn' is excluded.	siraya	s7990a	s7990
+rejected	r1057		C098R	8	high	Iuns.	too_short	lum.		superscript note mark c left out; end of Vul-lum; Utrecht check: Superscript note mark 'c' after 'lum' is excluded.	siraya	s8017a	s8017
+rejected	r1059		C099R	8	high	сп-appa.	too_short	en-appa.		end of ki karai-⏎en-appa	siraya	s8073a	s8073
+rejected	r1061		C099R	22	high	en.	empty	æn.		end of kæuittingni-⏎æn	siraya	s8086a	s8086
+unlisted		s8104	C100L	8	high			au.		end of ni-katoukoul-en-⏎au.	siraya	s8104a	s8104
+rejected	r1064		C100R	7	high	(a) Matth, a6:41. Mahar	too_short	Mæhæmuæ'æ		full printed line: '(a) Matth. 26: 41. Mæhæmuz'æ'; reference left out; Utrecht scan: Mæhæmuz'æ -> Mæhæmuæ'æ (line 7 zoom: the letter before the apostrophe is the æ ligature, not z); Utrecht check: Line 7 begins with the reference '(a) Matth. 26: 41.', left out.	siraya	s8126a	s8126
+rejected	r1065		C100R	29	high	ні-татесі утоцлясєл tа Lумоu,	too_short	ni-mamoei ymoumi-æn ta Lyttou, hmini		Utrecht scan: hmin -> hmini (line 29 zoom: the word ends in n i with an i-dot: 'hmini')	siraya	s8147a	s8147
+rejected	r1070		C101R	32	high	2. Соr. т. 10. Карзрулпа	too_short	Ka papynnapyna ki		Bible reference '2. Cor. 1: 20.' at line start left out; Utrecht scan: Ka-papynnapyna -> Ka papynnapyna (line 31 zoom: a space, no hyphen, between Ka and papynnapyna); Utrecht check: '2. Cor. 1: 20.' at the start of the line is a reference, left out.	siraya	s8203a	s8203
+rejected	r1071		C101R	35	high	kтал-ar мулла гулі-яет, Ат	too_short	kman-appa hynna tyni-æn, Amen, tou		Utrecht scan: kman-a⟨?⟩ynna -> kman-appa hynna (line 34 zoom: 'kman-appa hynna' : appa, a space, then hynna)	siraya	s8205a	s8205
+rejected	r1072		C101R	37	high	tan an,	too_short	mian-an.		'(b) Jes.' at the right end of the line left out (reference/catchword); Utrecht check: '(b) Jeſ.' at the right of the line is the catchword, left out.	siraya	s8206a	s8206
+unlisted		s8231	C102L	36	high			Amen.		last line of the Siraya text, missing from the OCR; Utrecht check: A dot sits under the e of 'Amen' (looks like 'Amẹn'); I take it for an ink speck and did not add it. Line 38 'E Y N' is the catchword.	siraya	s8231a	s8231
