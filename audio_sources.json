@@ -18,6 +18,17 @@
       "sharded_languages": ["Bunun", "Rukai", "Yami"]
     },
     {
+      "corpus": "ILRDF_Tousvusvutu_Kita",
+      "permission_id": "ilrdf-tousvusvutu-kita",
+      "repo_id": "FormosanBank/ILRDF_Tousvusvutu_Kita",
+      "revision": "981613af054c77f9a436f824d5f792c8f2eb3e23",
+      "destination": "Corpora/ILRDF_Tousvusvutu_Kita/Audio",
+      "path_mode": "language_file",
+      "xml_root": "Corpora/ILRDF_Tousvusvutu_Kita/XML",
+      "expected_audio_files": 54,
+      "source_type": "source"
+    },
+    {
       "corpus": "NTUFormosanCorpus",
       "permission_id": "ntu-formosan-grammar",
       "repo_id": "FormosanBank/NTUFormosanCorpus_Grammar",
