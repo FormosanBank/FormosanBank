@@ -59,6 +59,9 @@ REJECTED: dict[str, str] = {}
 LISTS: dict[str, list] = collections.defaultdict(list)
 # id(record) -> its swadesh_id (swadesh_sets.py, POL-069)
 SWADESH: dict[int, str] = {}
+# ids of records made from a labelled sense printed as another source's word with its own
+# gloss (`crayfish; Q {taɫumayar} small shrimp or lobster`); see drop_repeated_labelled_forms
+LABELLED_FORMS: set[str] = set()
 
 
 # Ferrell's own focus marks: [AF] (OF) after a gloss, or the short (A) (O) (R) (I) in the sketch's gloss lines.
@@ -604,6 +607,14 @@ def parse_dictionary(rows: list[dict], alt_spellings: dict[str, str]) -> list[En
                 LISTS["labelled variant forms given the entry's gloss"].append(
                     {"id": row["id"], "printed": f"{form} {defn}", "record": f"{slabel} {vm.group(1)}: {senses[0][1]}"})
                 tform, tgloss = vm.group(1), senses[0][1]
+            # `mayar : saɫumayar crayfish; Q {taɫumayar} small shrimp or lobster`: the label introduces
+            # that source's word with a gloss of its own, so the record is that word with that gloss
+            wm = re.fullmatch(r"\{([^}]+)\}\s+([^{}]+)", tgloss.strip())
+            labelled_form = bool(si and wm)
+            if labelled_form:
+                LISTS["labelled forms printed with their own gloss"].append(
+                    {"id": row["id"], "printed": f"{form} {defn}", "record": f"{slabel} {wm.group(1)}: {wm.group(2)}"})
+                tform, tgloss = wm.group(1), wm.group(2)
             glosses = [clean_gloss(g, strip_outer_parens=is_cross) for g in split_senses(tgloss)] if tgloss else []
             glosses = [g for g in glosses if g]
             # A line that prints no meaning, only a reference to another word: the reference is a
@@ -632,6 +643,8 @@ def parse_dictionary(rows: list[dict], alt_spellings: dict[str, str]) -> list[En
                 rid = row["id"] + (f"_{'abcdefgh'[ti]}" if len(targets) > 1 else "") \
                     + (f"_{slabel.replace('/', '')}{si}" if si else "") + osuffix
                 pm = PRINTED_ROOT.search(defn) if level else None
+                if labelled_form:
+                    LABELLED_FORMS.add(rid)
                 entries.append(Entry(
                     notes=list(notes), head=None, key="", sub="", sid="",
                     row=row["id"], level=level, is_cross=is_cross, head_row=head_row, alts=list(alts), roots=[],
@@ -855,6 +868,29 @@ def assign_roots(entries: list[Entry]) -> list[Entry]:
                 continue
         kept.append(e)
     return kept
+
+
+def drop_repeated_labelled_forms(entries: list[Entry]) -> list[Entry]:
+    """A labelled word printed with its own gloss inside another entry (`mayar : saɫumayar crayfish;
+    Q {taɫumayar} small shrimp or lobster`) that the book also prints as an entry of its own, in the
+    same source with the same definition (`taɫumayar Q small shrimp or lobster`), is one record: the
+    entry of its own, which takes the root of the line it was cited on where it has none.
+    """
+    mine = [e for e in entries if e.id in LABELLED_FORMS or e.id.rsplit("_", 1)[0] in LABELLED_FORMS]
+    plain = lambda e: {same_definition(g) for g in e.glosses}
+    drop = set()
+    for e in mine:
+        twin = next((t for t in entries if t is not e and t not in mine and t.key == e.key
+                     and t.form == e.form and plain(t) == plain(e)), None)
+        if twin is None:
+            continue
+        drop.add(id(e))
+        if e.roots and twin.roots in ([], [twin]):
+            twin.roots = list(e.roots)
+        REPORT["labelled forms printed with their own gloss that repeat an entry (one record)"] += 1
+        LISTS["labelled forms printed with their own gloss that repeat an entry"].append(
+            {"dropped": e.id, "form": e.form, "kept": twin.id, "root given to the kept entry": [r.form for r in twin.roots if r is not twin]})
+    return [e for e in entries if id(e) not in drop]
 
 
 REFERENCE = re.compile(r"^(?:cf\.|=|see\b)")
@@ -1313,7 +1349,7 @@ def main() -> None:
     resolve_equivalents(rows)
     with open(SRC / "alternate_spellings.tsv", encoding="utf-8", newline="") as f:
         alt_spellings = {c["id"]: nfc(c["printed_form"]) for c in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
-    entries = assign_roots(place(parse_dictionary(rows, alt_spellings)))
+    entries = drop_repeated_labelled_forms(assign_roots(place(parse_dictionary(rows, alt_spellings))))
     REPORT["sketch items read"] = len(items)
     entries = merge_sketch_words(items, entries)
     source = {(lab_key, lab_sub): lab or "K" for lab, (lab_key, lab_sub) in CONFIG["labels"].items()}
