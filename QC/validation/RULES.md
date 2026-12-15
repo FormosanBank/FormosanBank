@@ -154,6 +154,6 @@ the validator names on its `Details:` line, never to the terminal.
 | Rule | Mnemonic | Severity | Scope | Checks |
 | --- | --- | --- | --- | --- |
 | V175 | `swadesh_registry_valid` | HARD | corpus | the registry lists each swadesh_id once, as `<set>:<key>`, with its set in swadesh_sets.tsv (POL-069). |
-| V176 | `swadesh_translations_agree` | SOFT | corpus | an item's Mandarin or English translation overlaps at least 80% with the most common one among the items sharing its swadesh_id (POL-069). |
+| V176 | `swadesh_translations_agree` | SOFT | corpus | in at least one language, an item's translation overlaps at least 80% with that language's most common translation among the items sharing its swadesh_id (POL-069). |
 
 116 rules.

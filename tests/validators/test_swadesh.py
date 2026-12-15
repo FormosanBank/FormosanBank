@@ -3,14 +3,16 @@
 V174 (HARD, validate_xml): every S/W swadesh_id is in the registry.
 V175 (HARD, validate_swadesh): the registry lists each id once, as <set>:<key>,
      with its set in swadesh_sets.tsv and a label.
-V176 (SOFT, validate_swadesh): items sharing an id have a Mandarin or English
-     translation at least 80% like the most common one.
+V176 (SOFT, validate_swadesh): items sharing an id have, in at least one
+     language, a translation at least 80% like that language's most common one
+     (shared units over the shorter side; English without to/a/an/the/be/of and
+     parentheses).
 """
 import csv
 from pathlib import Path
 
 from QC.validation._swadesh import REGISTRY, REGISTRY_COLUMNS, SETS, SETS_COLUMNS, read_tsv
-from QC.validation.rules.swadesh import Item, overlap, mandarin_units, english_units
+from QC.validation.rules.swadesh import Item, language, overlap, units
 from QC.validation.rules.swadesh import v175_swadesh_registry_valid, v176_swadesh_translations_agree
 from tests._helpers import run_qc_script
 
@@ -92,15 +94,42 @@ def test_V175_fires_on_a_bad_form_a_set_mismatch_an_unknown_set_and_no_label():
 
 
 def test_overlap_examples():
-    assert overlap(mandarin_units("拇指"), mandarin_units("大拇指")) == 2 / 3
-    assert overlap(mandarin_units("(用手)挖掘"), mandarin_units("用手挖掘")) == 1.0
-    assert overlap(english_units("Thumb"), english_units("thumb")) == 1.0
-    assert overlap(english_units("green vegetable"), english_units("vegetable")) == 0.5
+    # Shorter side as denominator (r10-v176 "B").
+    assert overlap(units("拇指", "zho"), units("大拇指", "zho")) == 1.0
+    assert overlap(units("(用手)挖掘", "zho"), units("用手挖掘", "zho")) == 1.0
+    assert overlap(units("很少", "zho"), units("一些", "zho")) == 0.0
+    assert overlap(units("Thumb", "eng"), units("thumb", "eng")) == 1.0
+    assert overlap(units("green vegetable", "eng"), units("vegetable", "eng")) == 1.0
     assert overlap([], ["a"]) is None
 
 
-def _item(n, zho=(), eng=()):
-    return Item("demo:1", Path(f"f{n}.xml"), f"S[@id='{n}']", tuple(zho), tuple(eng))
+def test_english_drops_stopwords_and_parentheses():
+    # r10-v176 note: "But drop to/a/an/the/be/of and parentheses from English."
+    assert units("to be the son of a chief", "eng") == ["son", "chief"]
+    assert units("barn (outdoor)", "eng") == ["barn"]
+    # Only English drops them.
+    assert units("de (x) a", "nld") == ["de", "x", "a"]
+
+
+def test_units_by_script():
+    # r10-v176-lang: every language, compared with itself; characters for CJK script, words otherwise.
+    assert units("いぬ", "jpn") == ["い", "ぬ"]
+    assert units("De Hond", "nld") == ["de", "hond"]
+    assert language("cmn") == language("zh") == "zho" and language("en") == "eng"
+
+
+def _item(n, zho=(), eng=(), **other):
+    tr = [(lang, tuple(t)) for lang, t in (("zho", zho), ("eng", eng), *other.items()) if t]
+    return Item("demo:1", Path(f"f{n}.xml"), f"S[@id='{n}']", tuple(sorted(tr)))
+
+
+def test_V176_compares_other_languages_within_themselves():
+    items = [_item(1, nld=["de hond"]), _item(2, nld=["de hond"]), _item(3, nld=["een kat"])]
+    out = v176_swadesh_translations_agree(items)
+    assert [f.location for f in out] == ["S[@id='3']"]
+    # Dutch is never compared with English.
+    assert v176_swadesh_translations_agree(
+        [_item(1, eng=["dog"]), _item(2, eng=["dog"]), _item(3, nld=["hond"])]) == []
 
 
 def test_V176_silent_when_one_language_agrees():

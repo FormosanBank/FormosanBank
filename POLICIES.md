@@ -831,9 +831,12 @@ whatever the files' own `id`s are.
 - Several items in one file may share a value (e.g. the alternatives of one
   vocabulary entry, split into separate S). A dialect that lacks an item simply
   has no S carrying its value.
-- The Mandarin or English translations of the items sharing a value should
-  agree: at least 80% overlap with the most common translation (characters for
-  Mandarin, words for English).
+- The translations of the items sharing a value should agree: in at least one
+  language, at least 80% overlap with that language's most common translation.
+  Each language is compared only with itself; text in Chinese, Japanese or
+  Korean script counts characters, other text counts words; English leaves out
+  to/a/an/the/be/of and anything in parentheses; the shared units are divided
+  by the shorter of the two translations.
 
 Maintainer (2026-12-13): *"Let's start a bankwide-mechanism for parallel
 corpora. There will need to be a registry in FormosanBank QC: a list of unique
@@ -848,13 +851,16 @@ attribute on 2026-12-15: *"OK, let's use `swadesh_id`. Go ahead and build
 it."* On what it claims (2026-12-15): *"The swadesh_id is a claim that the
 creator of some resource explicitly marked two or more items as being
 cross-language/dialect equivalents. We make no assumptions about whether these
-match other items in other source!"*
+match other items in other source!"* On the measure (2026-12-15, decision
+page): chose *"B. Divide by the shorter translation"*, note *"But drop
+to/a/an/the/be/of and parentheses from English."*; and *"Every translation
+language, each compared with itself"*.
 
 Enforced as HARD **V174** (`swadesh_id_registered`) in `validate_xml.py`, and by
 `validate_swadesh.py`: HARD **V175** (`swadesh_registry_valid`, each id listed
 once as `<set>:<key>` with a known set and a label) and SOFT **V176**
-(`swadesh_translations_agree`, an item none of whose Mandarin or English
-translations reaches 80%). V176 compares items across the whole bank.
+(`swadesh_translations_agree`, an item none of whose translations reaches
+80%). V176 compares items across the whole bank.
 
 ---
 

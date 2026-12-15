@@ -37,7 +37,7 @@ from QC.validation._swadesh import (  # noqa: E402
     REGISTRY, REGISTRY_COLUMNS, SETS, SETS_COLUMNS, read_tsv,
 )
 from QC.validation.rules.swadesh import (  # noqa: E402
-    ENGLISH, MANDARIN, Item, v175_swadesh_registry_valid, v176_swadesh_translations_agree,
+    Item, language, v175_swadesh_registry_valid, v176_swadesh_translations_agree,
 )
 
 _XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
@@ -52,11 +52,15 @@ def published_files(corpora: Path) -> list[Path]:
                   for p in (c / "XML").rglob("*.xml"))
 
 
-def _translations(elem: etree._Element, langs: set[str]) -> tuple[str, ...]:
-    texts = [(t.get("ver") is not None, "".join(t.itertext()).strip())
-             for t in elem.findall("TRANSL") if t.get(_XML_LANG) in langs]
-    # The plain translation first, then any `ver` variants.
-    return tuple(text for _ver, text in sorted(texts, key=lambda x: x[0]) if text)
+def _translations(elem: etree._Element) -> tuple[tuple[str, tuple[str, ...]], ...]:
+    """Each language's translations of one element, the plain one before any `ver` variants."""
+    by_lang: dict[str, list[tuple[bool, str]]] = {}
+    for t in elem.findall("TRANSL"):
+        text = "".join(t.itertext()).strip()
+        if text and t.get(_XML_LANG):
+            by_lang.setdefault(language(t.get(_XML_LANG)), []).append((t.get("ver") is not None, text))
+    return tuple((lang, tuple(x for _v, x in sorted(ts, key=lambda p: p[0])))
+                 for lang, ts in sorted(by_lang.items()))
 
 
 def items_in(path: Path) -> list[Item]:
@@ -69,7 +73,7 @@ def items_in(path: Path) -> list[Item]:
         return []  # validate_xml reports parse errors
     return [Item(swadesh_id=e.get("swadesh_id"), path=path,
                  location=f"{e.tag}[@id={e.get('id')!r}]",
-                 mandarin=_translations(e, MANDARIN), english=_translations(e, ENGLISH))
+                 translations=_translations(e))
             for e in root.iter("S", "W") if e.get("swadesh_id") is not None]
 
 

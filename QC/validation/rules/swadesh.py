@@ -15,39 +15,63 @@ from pathlib import Path
 
 from QC.validation._finding import Finding, Severity
 
-MANDARIN = {"zho", "cmn", "zh"}
-ENGLISH = {"eng", "en"}
+LANGUAGE_ALIASES = {"cmn": "zho", "zh": "zho", "en": "eng"}
 THRESHOLD = 0.8  # maintainer, 2026-12-13: "highly similar (>80% overlap)"
+# Maintainer, ePark decision page round 10, 2026-12-15: card r10-v176 chose "B. Divide by the
+# shorter translation", note "But drop to/a/an/the/be/of and parentheses from English."; card
+# r10-v176-lang chose "Every translation language, each compared with itself".
+ENGLISH_STOPWORDS = {"to", "a", "an", "the", "be", "of"}
 
 _ID = re.compile(r"^([a-z0-9]+(?:-[a-z0-9]+)*):(\S+)$")
+_PARENS = re.compile(r"\([^()]*\)|（[^（）]*）")
 
 
 @dataclass(frozen=True)
 class Item:
-    """One S or W that carries a swadesh_id."""
+    """One S or W that carries a swadesh_id, with its translations by language.
+
+    translations maps a language code (cmn/zh folded into zho, en into eng)
+    to that language's translations, the plain one first.
+    """
     swadesh_id: str
     path: Path
     location: str
-    mandarin: tuple[str, ...]
-    english: tuple[str, ...]
+    translations: tuple[tuple[str, tuple[str, ...]], ...]
 
 
-def mandarin_units(text: str) -> list[str]:
-    """The letters and digits of a Mandarin translation, one unit per character."""
-    return [c for c in text if unicodedata.category(c)[0] in "LN"]
+def language(code: str) -> str:
+    """The language a TRANSL xml:lang names, with cmn/zh read as zho and en as eng."""
+    return LANGUAGE_ALIASES.get(code, code)
 
 
-def english_units(text: str) -> list[str]:
-    """The lower-cased words of an English translation."""
-    return re.findall(r"[a-z0-9]+(?:'[a-z]+)?", text.lower())
+def _is_character_script(c: str) -> bool:
+    name = unicodedata.name(c, "")
+    return name.startswith(("CJK", "HIRAGANA", "KATAKANA", "HANGUL"))
+
+
+def units(text: str, lang: str) -> list[str]:
+    """What overlap counts in one translation.
+
+    Text written in Chinese, Japanese or Korean script: one unit per letter or
+    digit. Anything else: one unit per lower-cased word. English drops
+    to/a/an/the/be/of and anything in parentheses first.
+    """
+    if lang == "eng":
+        text = _PARENS.sub(" ", text)
+    if any(_is_character_script(c) for c in text):
+        return [c for c in text if unicodedata.category(c)[0] in "LN"]
+    words = re.findall(r"[^\W_]+(?:'[^\W_]+)?", text.lower())
+    if lang == "eng":
+        words = [w for w in words if w not in ENGLISH_STOPWORDS]
+    return words
 
 
 def overlap(a: list[str], b: list[str]) -> float | None:
-    """Shared units (counted with repeats) over the longer side; None if either is empty."""
+    """Shared units (counted with repeats) over the shorter side; None if either is empty."""
     if not a or not b:
         return None
     shared = sum((Counter(a) & Counter(b)).values())
-    return shared / max(len(a), len(b))
+    return shared / min(len(a), len(b))
 
 
 def v175_swadesh_registry_valid(
@@ -83,13 +107,13 @@ def v175_swadesh_registry_valid(
 
 
 def v176_swadesh_translations_agree(items: list[Item]) -> list[Finding]:
-    """V176 SOFT: an item's Mandarin or English translation overlaps at least 80% with the most common one among the items sharing its swadesh_id (POL-069).
+    """V176 SOFT: in at least one language, an item's translation overlaps at least 80% with that language's most common translation among the items sharing its swadesh_id (POL-069).
 
-    Mandarin is compared character by character, English word by word; the
-    score is the shared units over the longer of the two. An item is flagged
-    when it has a translation in at least one of the two languages and none
-    of them reaches 80%. Items with neither language, and ids carried by one
-    item only, are not checked.
+    Each language is compared only with itself. The score is the shared units
+    over the shorter of the two (see units()). An item is flagged when it has a
+    translation in a language that other items of its id also have, and no
+    such language reaches 80%. Items with no such language, and ids carried by
+    one item only, are not checked.
     """
     by_id: dict[str, list[Item]] = {}
     for item in items:
@@ -98,27 +122,29 @@ def v176_swadesh_translations_agree(items: list[Item]) -> list[Finding]:
     for sid, group in sorted(by_id.items()):
         if len(group) < 2:
             continue
-        modes = {}
-        for name, attr, units in (("Mandarin", "mandarin", mandarin_units),
-                                  ("English", "english", english_units)):
-            counts = Counter(" ".join(units(getattr(i, attr)[0]))
-                             for i in group if getattr(i, attr))
-            counts.pop("", None)
-            if counts:
-                modes[name] = (attr, units, counts.most_common(1)[0][0].split(" "))
+        texts: dict[str, Counter] = {}
         for item in group:
-            scores = {}
-            for name, (attr, units, mode) in modes.items():
-                values = [overlap(units(t), mode) for t in getattr(item, attr)]
-                values = [v for v in values if v is not None]
+            for lang, ts in item.translations:
+                key = " ".join(units(ts[0], lang))
+                if key:
+                    texts.setdefault(lang, Counter())[key] += 1
+        modes = {lang: (c.most_common(1)[0][0].split(" ")) for lang, c in texts.items()}
+        for item in group:
+            scores, shown = {}, {}
+            for lang, ts in item.translations:
+                if lang not in modes:
+                    continue
+                values = [v for v in (overlap(units(t, lang), modes[lang]) for t in ts) if v is not None]
                 if values:
-                    scores[name] = max(values)
+                    scores[lang] = max(values)
+                    shown[lang] = ts[0]
             if not scores or max(scores.values()) >= THRESHOLD:
                 continue
-            detail = "; ".join(
-                f"{name} {getattr(item, modes[name][0])[0]!r} vs most common "
-                f"{''.join(modes[name][2]) if name == 'Mandarin' else ' '.join(modes[name][2])!r}"
-                f" = {scores[name]:.0%}" for name in scores)
+            sep = lambda lang: "" if all(len(u) == 1 for u in modes[lang]) and any(
+                _is_character_script(c) for c in "".join(modes[lang])) else " "
+            detail = "; ".join(f"{lang} {shown[lang]!r} vs most common "
+                               f"{sep(lang).join(modes[lang])!r} = {scores[lang]:.0%}"
+                               for lang in sorted(scores))
             findings.append(Finding(
                 rule_id="V176", severity=Severity.SOFT,
                 message=f"swadesh_id={sid!r}: translation below 80% overlap ({detail}) (POL-069)",
