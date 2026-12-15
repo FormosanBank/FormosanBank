@@ -20,7 +20,8 @@ Which conversion table each file takes (README "8. Standardize XML, Part 2"), wi
   files): Bunun_94_113 (no letter rules) with the hyphen-glottal reference bunun_glottal_reference.tsv, and the
   2005 (Ortho94) sound values (maintainer, 2026-12-16, card r15-bunun-hyphen: chose "B. Standard tier only: hyphen
   -> ' ...", note "Where the same dialect's reference writes ' at least thrice as often as -; everything else
-  unchanged. Beyond that, treat as Ortho94."). The reference was made with
+  unchanged. Beyond that, treat as Ortho94."; card r16-hyphen-solid: chose "B. Stricter: also count the solid
+  spelling", so a hyphen becomes ' only where ' is at least 3 times the hyphen and solid spellings together). The reference was made with
   `python QC/utilities/hyphen_glottal.py --language bnn --corpora_path Corpora --out
   Corpora/ePark/CodeAndDocs/bunun_glottal_reference.tsv` on this branch (66 Bunun files that write ' and rarely
   '-'; the 25 are not among them); it is committed, not rebuilt by the build;
@@ -157,7 +158,9 @@ def main():
         else:
             cmd += ['--tsv_path', str(tables / table)]
         if mode == 'table-hyphen':
-            cmd += ['--hyphen-glottal-reference', str(Path(__file__).resolve().parent / 'bunun_glottal_reference.tsv')]
+            # card r16-hyphen-solid (2026-12-16): chose "B. Stricter: also count the solid spelling"
+            cmd += ['--hyphen-glottal-reference', str(Path(__file__).resolve().parent / 'bunun_glottal_reference.tsv'),
+                    '--hyphen-glottal-count-solid']
         r = subprocess.run(cmd, capture_output=True, text=True)
         if r.returncode:
             sys.stdout.write(r.stdout[-3000:]); sys.stderr.write(r.stderr[-3000:])

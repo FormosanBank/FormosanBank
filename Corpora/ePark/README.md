@@ -187,7 +187,7 @@ bash Corpora/ePark/CodeAndDocs/generate_xml.sh
 | 3 | `add_dialects.py` | Puts `dialect` and `glottocode` on each `TEXT`, from the file name and FormosanBank's `dialects.csv`. Which numbered ePark edition is which dialect is in `epark_dialects.py`. |
 | 4 | (in `generate_xml.sh`) | Renames the topic folders from `ep<N>_<Chinese name>` to the romanized names (table below). |
 | 5 | `clean_source_prefixes.py`, `update_xml_ids.py` | Removes the `ePark1`/`ePark2`/`ePark3` prefix from `TEXT/@source` and sets each `TEXT` id to `<subcorpus>_<file name>`. |
-| 6 | `apply_corrections.py` (`corrections.tsv`) | Corrects the original tier and the translations where they differ from what ePark prints. One row per change; a row whose old text is not found stops the build. |
+| 6 | `apply_corrections.py` (`corrections.tsv`) | Corrects the original tier and the translations where they differ from what ePark prints. It also removes sentences the rulings remove (for example the 40 nine-level sentences the website no longer has); their recordings become untranscribed audio. One row per change; a row whose old text is not found stops the build. |
 | 7 | `QC/cleaning/clean_xml.py` | FormosanBank's standard cleaning (whitespace, punctuation, characters). |
 | 8 | `apply_audio_layer.py` (`frozen/audio_layer.tsv.gz`) | Gives every sentence and word its `AUDIO` element from the frozen audio layer: the file names, source URLs and times of the recordings published on Hugging Face. |
 | 8b | `apply_senior_recordings.py` (`senior_high_recordings.tsv`) | In the senior-high sentence patterns, gives each sentence its own recording where the source gave one recording to two different sentences. |
@@ -195,6 +195,7 @@ bash Corpora/ePark/CodeAndDocs/generate_xml.sh
 | 8e | `apply_word_recordings.py` (`word_recordings.tsv`) | For the nine-level words the website respelled or replaced: the site's recording where the site changed it, otherwise the recording already published. |
 | 8e2 | `apply_rewritten_recordings.py` (`rewritten_recordings.tsv`) | The site's sentence and word recordings for the 248 nine-level sentences the website has rewritten. The recordings published before for these sentences become untranscribed audio (step 16b). |
 | 8e3 | `apply_east_toda.py` (`east_toda.tsv`) | Writes the 437 East Toda nine-level sentences, with their words and recordings, to `jiu_jie_jiao_cai_nine_level_materials/Seediq/East_Toda/Duda_Seediq.xml` (see Notes and caveats). |
+| 8e4 | `apply_site_only.py` (`site_only.tsv`) | Adds the 30 level 1–9 nine-level sentences the website has and the source did not, with the site's word lists and recordings, each after the sentence that precedes it in the site's level–lesson–position order (ids `L<level>_C<lesson>_<position>`). |
 | 8f | `apply_vocabulary.py` (`vocabulary.tsv`) | Brings the learning vocabulary in line with the website: the site's spelling, Chinese and level for each entry, one entry per alternative where an entry gives several, the site's remarks as entries of their own, entries the site has and the source did not. |
 | 8d | `QC/cleaning/clean_xml.py` | Cleans the website's text brought in by steps 8c to 8f. |
 | 9 | `fix_audio_urls.py` | Removes the doubled slash in picture-book recording URLs (`sound//` → `sound/`). |
@@ -255,7 +256,7 @@ The 2005 Bunun writing system uses `-` both to separate syllables and, in some
 words, where the 2024 system writes the glottal stop `'`. In the 25 Bunun files, a
 word's letter-to-letter hyphens become `'` in the standard tier where other Bunun
 texts of the same dialect write the word with `'` at least three times as often as
-with `-`; every other hyphen is left as it is. The counts are in
+with `-` and without any mark together; every other hyphen is left as it is. The counts are in
 `CodeAndDocs/bunun_glottal_reference.tsv`, made from the Bunun files in FormosanBank
 that use `'` and seldom `-` by
 `python QC/utilities/hyphen_glottal.py --language bnn --corpora_path Corpora --out Corpora/ePark/CodeAndDocs/bunun_glottal_reference.tsv`;

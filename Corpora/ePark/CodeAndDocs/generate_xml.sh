@@ -85,6 +85,9 @@ step "8e2 the site's recordings for the 248 rewritten nine-level sentences (appl
 step "8e3 East Toda: 437 nine-level sentences in their own folder, Seediq/East_Toda/ (apply_east_toda.py east_toda.tsv)"
 "$PY" apply_east_toda.py --xml-dir Final_XML --table east_toda.tsv
 
+step "8e4 the 30 level 1-9 sentences the site has and the source did not (apply_site_only.py site_only.tsv)"
+"$PY" apply_site_only.py --xml-dir Final_XML --table site_only.tsv
+
 step "8f learning vocabulary: site forms, Chinese, levels, splits, remarks, new words (apply_vocabulary.py vocabulary.tsv)"
 "$PY" apply_vocabulary.py --xml-dir Final_XML --table vocabulary.tsv
 
