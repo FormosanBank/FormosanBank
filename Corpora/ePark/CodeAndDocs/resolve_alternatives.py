@@ -53,7 +53,9 @@ The maintainer's words behind each part (decision page "ePark re-port: build que
    BRACKET_TWO_PARTS. The first part keeps the S id, the second is "<id>-part2"; each part
    gets its own Formosan and Chinese, with a final mark added where the source has none;
    the word rows and their recordings go with their part, and the sentence recording
-   becomes untranscribed audio. Wenshui Atayal S 3682 and Sakizaya S 617 were ruled "Keep
+   becomes untranscribed audio. Zhiben Puyuma S 663 is one of the 248 sentences the site
+   rewrote (r10-r3, "Take all 248"); the site's sentence is part 1 alone, so it gets part
+   1's Chinese and no part 2 is made. Wenshui Atayal S 3682 and Sakizaya S 617 were ruled "Keep
    as printed" and are not touched.
 
 Every change is printed as a count; --report writes each one as a TSV row.
@@ -108,6 +110,9 @@ BRACKET_TWO_PARTS = {
         'denga ni(cengla daderane).', '再見了（路上小心）。',
         ('denga ni.', '再見了。'), ('cengla daderane.', '路上小心。')),
 }
+# Of the sentences above, those whose text the site has since rewritten to part 1 alone
+# (r10-r3, "Take all 248, after the site's recordings are downloaded and checked").
+SITE_REWROTE_TO_PART1 = {(NINE + '/Puyuma/Zhiben_Puyuma.xml', '663')}
 EDGE = '.,!?;:"“”'
 
 
@@ -342,6 +347,17 @@ def bracket_two_parts(s, rel, leftover, log, counts):
     printed, printed_zho, parts = spec[0], spec[1], spec[2:]
     where = f'{rel} S {s.get("id")}'
     refuse_derived_tiers(s, where)
+    if (rel, s.get('id')) in SITE_REWROTE_TO_PART1 and (base_form(s).text or '') == parts[0][0]:
+        # r10-r3 put the site's sentence in, and the site's sentence is part 1 alone:
+        # part 1 keeps its own Chinese (r6); the site has no part 2, so none is made.
+        zho = [t for t in s.findall('TRANSL') if t.get('{http://www.w3.org/XML/1998/namespace}lang') == 'zho']
+        if len(s.findall('TRANSL')) != 1 or len(zho) != 1 or zho[0].text != printed_zho:
+            sys.exit(f'{where}: expected one TRANSL, zho {printed_zho!r}')
+        zho[0].text = parts[0][1]
+        log.append((rel, s.get('id'), s.get('id'), 'sentence: the site now has part 1 only (r10-r3); its Chinese (r6)',
+                    printed_zho, parts[0][1]))
+        counts['sentences the site rewrote to part 1 only: Chinese of part 1'] += 1
+        return True
     if (base_form(s).text or '') != printed:
         sys.exit(f'{where}: reads {base_form(s).text!r}, expected {printed!r}')
     zho = [t for t in s.findall('TRANSL') if t.get('{http://www.w3.org/XML/1998/namespace}lang') == 'zho']
@@ -517,7 +533,8 @@ def main():
     log = []
     counts = {'files changed': 0, 'words dropped': 0, 'recordings -> untranscribed': 0,
               'sentences: spelling variants only': 0, 'sentences split': 0, 'sentences made by splitting': 0,
-              'sentences: space before ; : ! ? , removed': 0, 'sentences split in two at a bracket': 0}
+              'sentences: space before ; : ! ? , removed': 0, 'sentences split in two at a bracket': 0,
+              'sentences the site rewrote to part 1 only: Chinese of part 1': 0}
     for path in sorted(glob.glob(str(xml_dir / '**' / '*.xml'), recursive=True)):
         rel = os.path.relpath(path, xml_dir)
         tree = etree.parse(path)

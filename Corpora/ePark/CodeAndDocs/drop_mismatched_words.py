@@ -10,7 +10,7 @@ audio."): it is moved to the top of TEXT, and untranscribed_companions.py (step 
 
 The rule. Both sides are compared as lists of words written with letters and digits only, lower case (so
 punctuation, capitals, ' and ^ do not count). A leading speaker label in the sentence ("Lituk:") is set aside
-when the word rows do not start with it. The word rows match the sentence when every word on both sides is
+when that leaves fewer words unpaired (the word rows may or may not include it). The word rows match the sentence when every word on both sides is
 paired, in order, where a group of one to three words on one side may pair with a group of one to three on the
 other (word division) and a pair matches when it is equal or a spelling variant by the 25% rule (r14-alt: "a";
 resolve_alternatives.is_variant's edit distance test). If any word on either side is left unpaired, the word
@@ -61,11 +61,13 @@ def unpaired(S, W):
     return f(0, 0)
 
 
-def sentence_words(s, words):
+def sentence_words(s):
+    """The sentence's words; with a leading speaker label ("Lituk:"), also the words without it."""
     st = base_original(s).split()
-    if st and st[0].endswith(':') and not (words and norm(words[0]) == norm(st[0]) and len(words) >= len(st)):
-        st = st[1:]
-    return tuple(n for n in map(norm, st) if n)
+    full = tuple(n for n in map(norm, st) if n)
+    if st and st[0].endswith(':'):
+        return [full, tuple(n for n in map(norm, st[1:]) if n)]
+    return [full]
 
 
 def main():
@@ -85,11 +87,11 @@ def main():
             if not ws or is_word(s):
                 continue
             wt = [base_original(w) for w in ws]
-            S = sentence_words(s, wt)
             W = tuple(n for n in map(norm, wt) if n)
-            if S == W or ''.join(S) == ''.join(W):
+            alts = sentence_words(s)
+            if any(S == W or ''.join(S) == ''.join(W) for S in alts):
                 continue
-            u = unpaired(S, W)
+            u = min(unpaired(S, W) for S in alts)
             if u == 0:
                 continue
             for w in ws:

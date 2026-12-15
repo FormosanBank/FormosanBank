@@ -65,7 +65,9 @@ def plan_for(rel):
         return ('table', 'Tsou_113_113.tsv'), 'Ortho113'
     if lang == 'Puyuma' and fname.startswith('Nanwang_'):
         return ('table', 'Puyuma_94_113.tsv'), 'Ortho94'
-    if lang == 'Amis' and rel in AMIS_94_FILES:
+    # A word list split off a lesson file (step 10d) takes its lesson file's table: the junior-high Hengchun word list
+    # went through Amis_94_113 with its lesson file before the split was moved ahead of this step.
+    if lang == 'Amis' and (rel in AMIS_94_FILES or rel.replace('_vocabulary.xml', '.xml') in AMIS_94_FILES):
         return ('table', 'Amis_94_113.tsv'), 'Ortho94'
     if lang == 'Amis' and sub in AMIS_113LIB_SUBCORPORA:
         return ('table', 'Amis_113lib_113.tsv'), 'Ortho113Liberal'

@@ -109,6 +109,11 @@ step "10b alternatives in sentences; punctuation-only words dropped; space befor
 step "10c nine-level sentences whose word rows are other words: word rows dropped (drop_mismatched_words.py)"
 "$PY" drop_mismatched_words.py --xml-dir Final_XML --report "$REPORTS/10c_drop_mismatched_words.tsv"
 
+# The word lists are split off before step 11, so that step 11 can give a word-list file its own conversion
+# (the daily-conversation Bunun word lists take Bunun_94_113, their lesson files do not; card r15-bunun-hyphen).
+step "10d word lists into their own files (split_word_lists.py)"
+"$PY" split_word_lists.py --xml-dir Final_XML > "$REPORTS/10d_split_word_lists.log"
+
 step "11 standard tier and PHON (standardize_and_phonology.py)"
 "$PY" standardize_and_phonology.py --xml-dir Final_XML --formosanbank "$FB" --reports "$REPORTS/standardize" \
     --restores standard_restores.tsv glottal_pairs.tsv --python "$PY" > "$REPORTS/11_standardize_and_phonology.log"
@@ -127,14 +132,12 @@ step "15 translation annotations (suppress_transl_annotations.py --apply)"
 "$PY" "$FB/QC/cleaning/suppress_transl_annotations.py" --corpora_path Final_XML --apply \
     > "$REPORTS/15_suppress_transl_annotations.log"
 
-step "16 word lists into their own files (split_word_lists.py)"
-"$PY" split_word_lists.py --xml-dir Final_XML > "$REPORTS/16_split_word_lists.log"
 
 step "16b recordings that belong to no sentence -> <name>_untranscribed.xml (untranscribed_companions.py)"
 "$PY" untranscribed_companions.py --xml-dir Final_XML
 
 step "16c swadesh_id on the learning vocabulary (add_swadesh_ids.py vocabulary.tsv)"
-"$PY" add_swadesh_ids.py --xml-dir Final_XML --table vocabulary.tsv --registry "$FB/QC/validation/swadesh_registry.tsv"
+"$PY" add_swadesh_ids.py --xml-dir Final_XML --table vocabulary.tsv --formosanbank "$FB"
 
 # One XML declaration for every file: the minidom writers (ePark1and2.py, update_audio.py) write
 # <?xml version="1.0" ?>, the lxml ones <?xml version='1.0' encoding='UTF-8'?>.

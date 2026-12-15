@@ -8,9 +8,9 @@ in 42 dialects of 16 Formosan languages.
 
 **Two kinds of audio in the nine-level materials.** In
 `jiu_jie_jiao_cai_nine_level_materials`, sentences and words were recorded separately.
-Each sentence has its own recording on the sentence (`S/AUDIO`, 18,943 recordings), and
+Each sentence has its own recording on the sentence (`S/AUDIO`, 19,035 recordings), and
 almost every word has its own recording of that word spoken on its own (`W/AUDIO`,
-125,493 recordings, median length 1.5 seconds). The word recordings are not cut out of
+127,317 recordings, median length 1.5 seconds). The word recordings are not cut out of
 the sentence recordings, and a word that occurs several times has a different recording
 each time. Depending on whether short, one-word recordings are useful for your work, you
 may want to extract both kinds, or only the sentence recordings. FormosanBank's audio
@@ -20,9 +20,10 @@ This repository contains code and data for processing and structuring the ePark 
 
 ## Languages and dialects
 
-The published XML has 646 files. Each of the 11 subcorpora has one file per dialect
+The published XML has 762 files. Each of the 11 subcorpora has one file per dialect
 (42 files in each of 10 subcorpora, and 16 in `hui_ben_ping_tai_picture_book_platform`,
-which covers one dialect of each language), 436 files in all. Files sit at
+which covers one dialect of each language), 436 files in all, plus the East Toda file of
+the nine-level materials (see Notes and caveats). Files sit at
 `XML/<subcorpus>/<Language>/<Dialect>_<Language>.xml`, or
 `XML/<subcorpus>/<Language>/<Language>.xml` for languages with a single dialect.
 
@@ -36,6 +37,12 @@ These word-list files and the 42 files of `xue_xi_ci_biao_learning_vocabulary`
 carry `dictionary="yes"` on their `<TEXT>`. A word-list entry that is an affix
 (written with a leading or trailing hyphen, such as Kavalan `si-`) carries
 `bound="yes"` on its `S`.
+
+Recordings that belong to no transcribed sentence (for example the earlier recordings of
+sentences the ePark site has since rewritten and re-recorded) are kept as untranscribed
+audio in a file beside the one they came from, `<file name>_untranscribed.xml`
+(115 files), whose `<TEXT>` holds only `AUDIO` elements.
+
 Every `<TEXT>` carries `xml:lang` (ISO 639-3) and a `dialect` attribute:
 
 | Language | `xml:lang` | `dialect` values |
@@ -120,6 +127,12 @@ FormosanBank and:
 
 The content of the ePark corpus is released under the Creative Commons CC BY-NC-SA 4.0 license. Further information is available at [https://web.klokah.tw/creativeCommons/](https://web.klokah.tw/creativeCommons/).
 
+The website's current licence page excludes 「十二年國教課程原住民族語文教材」 (the
+Indigenous-language teaching materials of the twelve-year national curriculum) from
+CC BY-NC-SA. FormosanBank was given permission to use levels 1 to 9 of the nine-level
+materials (`jiu_jie_jiao_cai_nine_level_materials`), uses only those levels, and
+publishes them under CC BY-NC-SA 4.0 as collected.
+
 #### License and AI Use
 
 This corpus is subject to its source license and the central FormosanBank terms in [LICENSE.md](../../LICENSE.md) and [AI-USE-ADDENDUM.md](../../AI-USE-ADDENDUM.md). Commercial AI Use is prohibited without prior written permission.
@@ -132,482 +145,82 @@ that names no version is 4.0).
 
 - There are some cases where the audio does not entirely match the text. For instance, the text describes a conversation, and the speaker only reads what is said. So `Pawang, "iyat bbengan pazih pi?"` gets rendered as `iyat bbengan pazih pi?`. These do not seem to be very common, so they have not been dealt with.
 
+- The nine-level materials (`jiu_jie_jiao_cai_nine_level_materials`) contain 437 sentences in a variety the ePark site lists separately from Toda Seediq; we call it East Toda. It is not a dialect FormosanBank recognizes, so its file is labelled Toda (`dialect="Duda"`) and kept in its own folder, `Seediq/East_Toda/`, so that it can be analysed separately. It differs regularly from the other Toda file: for example `d` → `j` (diyax → jiyax), `u` → `aw` (musa → mawsa), `i` → `ey` (hiya → heyya).
+
 - The sound files corresponding to individual words in `jiu_jie_jiao_cai_nine_level_materials` are iffy. The original datasource had some errors in it. We cleaned it up quite a bit, but it is likely some inaccuracies remain. Use with caution.
 
 ## Reproduction and processing
 
 ### How to reproduce
 
-ePark predates POL-047: it has no `CodeAndDocs/generate_xml.sh` (it is listed in
-`generate_xml_pending.txt`) and no `CodeAndDocs/provenance.json` (it is listed in
-`provenance_pending.txt`). The build is the sequence of manual steps below, run
-by hand in the order given under "What each step does".
+From the root of a FormosanBank checkout:
 
-The scripts and the received source data (`ePark_1/`, `ePark_2/`, `ePark_3/`) are
-in [CodeAndDocs/](CodeAndDocs/). Run the scripts from inside `CodeAndDocs/`:
-several open relative paths (`Final_XML`, `Final_audio`) and
-`update_xml_ids.py` only accepts paths that begin with `Final_XML`.
+```bash
+source .venv/bin/activate
+bash Corpora/ePark/CodeAndDocs/generate_xml.sh
+```
 
-#### Installation
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/FormosanBank/Formosan-ePark
-   cd ePark
-   ```
-
-   (That is the corpus's original development repository; the same scripts are
-   now in `CodeAndDocs/` of this folder.)
-
-2. Set up a virtual environment (optional but recommended):
-
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate
-   ```
-
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-   `requirements.txt` lists only `requests` and `tqdm`; several scripts also
-   import `lxml`, which the FormosanBank `.venv` provides. The shared steps need
-   a FormosanBank checkout (`QC/`, `Orthographies/`). The audio steps need `sox`
-   and `ffmpeg`.
-
-#### Project Structure
-
-- **ePark_1**, **ePark_2**, **ePark_3**: Directories containing the source data files from the ePark dataset, organized by different parts. eParks 2 and 3 contain multiple topics. Data in the different ePark folders are structured differently, and so the code is in this repo is catered to deal with these different structures to process the code.
-- **XML**: Canonical published data in FormosanBank XML format. The older build scripts use `Final_XML` as their local output directory before the result is ported here.
-- **epark_dialects.py**: Which registered dialect each numbered ePark edition is. The dialect names and glottocodes themselves are read from FormosanBank's `dialects.csv`, at the repository root.
-- **ePark1and2.py**: Script to process and convert the data in `ePark_1` and `ePark_2` directories into the FormosanBank XML format.
-- **ePark3.py**: Script to process and convert the data in the `ePark_3` directory into the FormosanBank XML format.
-- **failed_audio.csv**: A record of audio files that could not be downloaded during the data collection process. There is a failed_audio.csv file in each of the ePark topics in the FinalXML Folder
-- **requirements.txt**: Lists the Python libraries required to run the processing scripts.
-- **add_dialects**: script to add the dialect information to the XML files
-- **update_audio.py**: script to update the XML files and remove the <AUDIO> tags associated with audio files that weren't downloaded successfully
-- **update_xml_ids.py**: update the id attribute in the <TEXT> tags in XML files to ensure the ids are unique
-- **learning_vocabulary_audio_urls.py**: normalizes the learning-vocabulary provider's former audio route during generation and reproducibly migrates published XML links.
-- **split_word_lists.py**: marks the word-list files and moves each lesson's vocabulary into a word-list file of its own (step 14).
-
-Other files in `CodeAndDocs/` that no step below runs: `check_word_count_mismatches.py`
-and `fix_word_segmentation.py` (find and fix sentences whose `W` count does not
-match their word count), `check_missing_symlinks.py` and `check_missing_audio.sh`
-(diagnostics for missing audio), `convert_mp3_to_wav_efficient.sh` (an alternative
-to `convert_mp3_to_wav_fast.sh`), and the logs/reports `conversion.log` and
-`missing_audio_files.txt`.
-
-#### Output Explaination
-
-All the output will be in the Final_XML folder. in the folder, there will be subfolder, coming from different ePark data. Each subfolder will start with ep[ver] followed by the topic name. in each folder, there will be a folder for each of the languages, and inside each of these folders, an XML file for each dialect and an audio folder for the audio files associated with the XML files.
-
-(The scripts write audio to a parallel `Final_audio/` tree, at
-`Final_audio/<topic>/<Language>/<Dialect>_<Language>/`.)
+- **Needs** Python 3 with `lxml` (the FormosanBank `.venv` has it) and the FormosanBank
+  checkout that contains this folder: the build runs that checkout's shared tools
+  (`QC/cleaning/clean_xml.py`, `QC/utilities/standardize.py`, `QC/utilities/add_phonology.py`,
+  `QC/cleaning/suppress_transl_annotations.py`) and reads its `Orthographies/`. Use a
+  current checkout. `PYTHON=<interpreter>` selects the Python; `REPORTS=<folder>` keeps the
+  cleaners' warning reports (default: a new temporary folder).
+- **Reads** only committed files: the source data received from ILRDF
+  (`CodeAndDocs/ePark_1/`, `ePark_2/`, `ePark_3/`), the tables in `CodeAndDocs/` named in
+  the steps below, and `CodeAndDocs/frozen/audio_layer.tsv.gz`. It needs no network access
+  and downloads no audio.
+- **Writes** every file under `XML/` (all old XML files are deleted first) and
+  `CodeAndDocs/provenance.json`, which records the FormosanBank commit the build ran
+  against. Nothing checks that commit.
+- Takes about 15 minutes.
 
 ### What each step does
 
-#### Usage
-
-The steps in the order they were run. Paths are relative to `CodeAndDocs/`;
-`../FormosanBank` and `path/to/FormosanBankRepo` stand for a FormosanBank checkout.
-
-#### 1. Process ePark 1 and 2 Data
-
-Run `ePark1and2.py` to process the source data in `ePark_1` and `ePark_2` directories:
-```bash
-python ePark1and2.py
-```
-
-**_Output_**
-The processed data in XML format will be saved in the `Final_XML` directory.
-
-The received learning-vocabulary CSVs retain the provider's historical
-`ilrdc.tw/tow/2022` URLs as source evidence. `ePark1and2.py` normalizes those
-values to the current `web.klokah.tw/vocabulary` route when it builds XML, so
-the raw snapshot remains unchanged while regenerated XML stays usable.
-
-For each topic folder it reads every CSV whose name starts with a number, looks
-the number up in `epark_dialects.py` to get the dialect and language, and writes
-`Final_XML/ep<1|2>_<topic>/<Language>/<Dialect>_<Language>.xml`. Each row becomes an
-`S` with an original `FORM`, a `zho` `TRANSL` (and an `eng` `TRANSL` when the row has
-more than three columns) and an `AUDIO` element with the file name and source URL.
-In ePark 1, rows whose audio file name contains `C` are words of the preceding
-sentence and become `W` elements inside it. It downloads each audio file into
-`Final_audio/` (500 threads), skipping files already present, and appends each
-failed download to `failed_audio.csv` in the topic folder.
-
-#### 2. Process ePark 3 Data
-
-Run `ePark3.py` to process the source data in the `ePark_3` directory:
-
-```bash
-python ePark3.py
-```
-
-**_Output_**
-The processed data in XML format will be saved in the `Final_XML` directory.
-
-Some ePark picture-book records are illustration-only pages: the source row has an
-ID and page order, but no Formosan text (the Chinese translation is blank or a
-placeholder such as `(無文字)`). `ePark3.py` skips these rows so they do not become empty `<S />` elements in `Final_XML`. Skipped rows are recorded in `skipped_blank_rows.csv` in the generated topic directory.
-
-`main()` processes four ePark 3 topics: 句型篇國中 and 句型篇高中 (the
-sentence-pattern subcorpora, read from the source XML files and with audio copied
-from the source `sound/` folder), and 圖畫故事篇 and 繪本平台 (read from CSV, with
-audio downloaded from `https://web.klokah.tw/text/sound/`). Topics 4 to 8 are not
-generated here: the code comment says their published subcorpora come from the
-equivalent ePark 2 topics, and the ePark 3 source for them was not retained.
-`clean_text()` normalizes whitespace and sentence-punctuation spacing, and strips
-the instructional boilerplate 如果會話只有兩句本欄位請勿更動 from translations.
-Failed downloads are written to `failed_audio_download.csv`, and an `S` whose audio
-failed to download gets no `AUDIO` element.
-
-#### 3. Remove audio tags associated with failed downloads
-
-This could have been done in the previous steps but the conventions hadn't been decided yet. So it is done as a separate step.
-
-```bash
-python update_audio.py
-```
-
-**_Output_**
-This edits the XML in the `Final_XML` directory to remove audio tags with failed downloads.
-
-It reads `failed_audio.csv` in each topic folder (written only by `ePark1and2.py`)
-and removes the `AUDIO` element of each listed `S` or `W`.
-
-#### 4. Adding dialect information
-
-This could have been done in the previous steps but the conventions hadn't been decided yet. So it is done as a separate step.
-
-```bash
-python add_dialects.py --final_xml_dir Final_XML
-```
-
-**_Output_**
-
-- This edits the XML in the `Final_XML` directory.
-- The name of the of the dialect (if any) is read from the filename and stored in XML root as the `dialect` attribute.
-- The corresponding glottocode in FormosanBank's `dialects.csv` (at the repository root), if any, is stored in the XML root as the `glottocode` attribute.
-
-For a file named `<Dialect>_<Language>.xml` the `dialect` value is the part before
-the underscore; for a single-dialect file (`<Language>.xml`) it is the language
-name. When `dialects.csv` has no glottocode the script still writes the attribute,
-as `glottocode=""`.
-
-#### 5. Updating the XML files ids
-
-```bash
-python update_xml_ids.py
-```
-
-**_Output_**
-This edits the XML in the `Final_XML` directory to update the id attribute for <TEXT> tags.
-
-The new id is `<topic folder>_<file name>`, for example
-`hui_ben_ping_tai_picture_book_platform_Coastal_Amis`. The script takes no
-arguments; it always processes `Final_XML` under the current directory.
-
-#### 6. Re-apply recorded hand edits
-
-One-off source corrections that no rule should make are recorded in
-`CodeAndDocs/manual_edits.xml` (changelog: `CodeAndDocs/manual_edits.md`) and
-re-applied here, before any cleaning:
-
-   ```bash
-   python path/to/FormosanBankRepo/QC/cleaning/apply_manual_edits.py --corpora_path Final_XML --manual_file path/to/FormosanBankRepo/Corpora/ePark/CodeAndDocs/manual_edits.xml
-   ```
-
-Currently one record: `wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml`
-S 246, where the source typed two of its four quotation marks as `''`
-(`vavayan''`, `''imu''`); the next sentence, S 247, is the same template typed
-with `"` throughout (maintainer, 2026-10-14: "a one-off that should not have a
-rule").
-
-#### 7. Clean XML and standardize punctuation
-
-   ```bash
-   python path/to/FormosanBankRepo/QC/cleaning/clean_xml.py --corpora_path path/to/FormosanePark/Final_XML
-   ```
-
-There were some problems with the CSVs for jiu_jie_jiao_cai_nine_level_materials, where sometimes there are entries for words that consist only of punctuation. The following will, for any <W /> element where the text does not include any alphanumeric characters AND there is no value for `file` in the corresponding <AUDIO /> element, remove that <W /> element:
-
-   ```bash
-   python cleanup_empty_words.py
-   ```
-
-This will also address some known issues:
-
-
-   ```bash
-   python fix_question_mark_spacing.py
-   ```
-
-(`fix_question_mark_spacing.py` works on every `FORM` and `PHON` in `Final_XML`:
-it removes whitespace before `?`, `!`, `,` and `.`, adds a space after them, and
-adds a space between one of them and a following word that begins with a glottal
-stop.)
-
-**Outputs**
-
-- This will update the XML files.
-
-**Notes**
-
-- This removes empty XML elements
-- It also standardizes orthography (more-or-less), though a lot of this was done in previous steps (not documented above)
-- Unicode is flattened so that diacritics are merged with the characters they modify
-- HTML escape codes are replaced with the corresponding characters
-
-#### 8. Standardize XML, Part 2; Also add IPA
-
-Different subcorpora appear to use different orthographies, so they need to be standardized one at a time, using `standardize.py`. This involves a lot of commands, so we don't write them here. Here is our determination of which subcorpora use which orthographies (note that when an earlier orthography matches better but standardization wouldn't change anything, we use Ortho113; this is usually because Ortho113 has additional letteres that aren't used in the corpus):
-
-* hui_ben_ping_tai_picture_book_platform: Ortho113, except Amis, which uses Ortho113Liberal. Note that the Puyuma text appears to have a large number of loanwords resulting in unexpected letters. 
-* jiu_jie_jiao_cai_nine_level_materials: Amis (Ortho113Liberal), Atayal (Ortho94), Puyuma (Ortho94), Rukai (Ortho94), and the rest are Ortho113. 
-* ju_xing_pian_guo_zhong_sentence_patterns_junior_high: Seems to all be Ortho113, though Wanshan Rukai is missing a number of expected letters (dr, r, u, w, y)
-* ju_xing_pian_gao_zhong_sentence_patterns_senior_high: Some dialects of Amis (not Southern) might be Church (there are a small number of `g`s, but no `u`s.) Rukai is probably Ortho113, though some dialects (esp. Dona) are plausibly Ortho94. Otherwise, everything seems to be Ortho113.
-* qing_jing_zu_yu_contextual_indigenous_language: The orthographies are pretty irregular for this one, with an unusual number of (low-frequency) unexpected characters. The most striking is Jianhe Puyuma, which may be using an unknown orthography or including a lot of loan words. Amis is probably Ortho113Liberal.
-* tu_hua_gu_shi_pian_picture_story: All Ortho113
-* sheng_huo_hui_hua_pian_daily_conversation: All Ortho113
-* wen_hua_pian_cultural_section: All Ortho113
-* xue_xi_ci_biao_learning_vocabulary: All Ortho113
-* yue_du_shu_xie_pian_reading_writing: All Ortho113
-* zu_yu_duan_wen_indigenous_language_essays: All Ortho113
-
-```bash
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/hui_ben_ping_tai_picture_book_platform --copy
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/hui_ben_ping_tai_picture_book_platform/Amis --tsv_path ../FormosanBank/Orthographies/ConversionTables/Amis_113lib_113.tsv
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/hui_ben_ping_tai_picture_book_platform --orthography Ortho113
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/hui_ben_ping_tai_picture_book_platform/Amis --orthography Ortho113Liberal
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials --copy
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials/Amis --tsv_path ../FormosanBank/Orthographies/ConversionTables/Amis_113lib_113.tsv
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials/Atayal --tsv_path ../FormosanBank/Orthographies/ConversionTables/Atayal_94_113.tsv
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma --tsv_path ../FormosanBank/Orthographies/ConversionTables/Puyuma_94_113.tsv
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials/Rukai --tsv_path ../FormosanBank/Orthographies/ConversionTables/Rukai_94_113.tsv
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials --orthography Ortho113
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials/Rukai --orthography Ortho94
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials/Atayal --orthography Ortho94
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma --orthography Ortho94
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/ju_xing_pian_gao_zhong_sentence_patterns_senior_high --copy
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/ju_xing_pian_gao_zhong_sentence_patterns_senior_high --orthography Ortho113
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/ju_xing_pian_guo_zhong_sentence_patterns_junior_high --copy
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/ju_xing_pian_guo_zhong_sentence_patterns_junior_high --orthography Ortho113
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/qing_jing_zu_yu_contextual_indigenous_language --copy
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/qing_jing_zu_yu_contextual_indigenous_language/Amis
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/qing_jing_zu_yu_contextual_indigenous_language/Amis --orthography Ortho113Liberal
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/qing_jing_zu_yu_contextual_indigenous_language --orthography Ortho113
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/tu_hua_gu_shi_pian_picture_story --copy
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/tu_hua_gu_shi_pian_picture_story --orthography Ortho113
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/wen_hua_pian_cultural_section --copy
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/wen_hua_pian_cultural_section --orthography Ortho113
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/xue_xi_ci_biao_learning_vocabulary --copy
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/xue_xi_ci_biao_learning_vocabulary --orthography Ortho113
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/yue_du_shu_xie_pian_reading_writing --copy
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/yue_du_shu_xie_pian_reading_writing --orthography Ortho113
-
-   python ../FormosanBank/QC/utilities/standardize.py --corpora_path Final_XML/zu_yu_duan_wen_indigenous_language_essays --copy
-   python ../FormosanBank/QC/utilities/add_phonology.py --corpora_path Final_XML/zu_yu_duan_wen_indigenous_language_essays --orthography Ortho113
-```
-
-Two gaps in this list, as recorded: the `qing_jing_zu_yu_contextual_indigenous_language/Amis`
-`standardize.py` line names no `--copy` or `--tsv_path` (the current `standardize.py`
-refuses that; which conversion table was used is not recorded), and there are no
-commands for `sheng_huo_hui_hua_pian_daily_conversation`, although its XML has
-standard `FORM` and `PHON` tiers.
-
-#### 9. Drop fully unmapped original-tier PHON
-
-After `add_phonology`, drop the original-tier PHON elements that came out fully
-unmapped. Some dialect/orthography combinations have no letter→IPA mapping (most
-notably YilanZeaol Atayal in `jiu_jie_jiao_cai`, phonologized with Ortho94 whose
-YilanZeaol column is entirely `NA`), so `add_phonology` emits placeholder strings
-like `"**** ****"`. This removes any `PHON[@kindOf="original"]` whose content is
-only `*` placeholders (the standard-tier PHON, built from the mappable
-standardized text, is kept):
-
-```bash
-   python drop_unmapped_phon.py --final_xml_dir Final_XML
-```
-
-#### 10. Add the missing space around inline parentheticals
-
-Next, **add the missing space around inline parentheticals**. The ePark source
-frequently runs a word straight into a following parenthetical gloss/alternate
-with no separating space (e.g. `manokos(manakboz)`, `madagdag(apnezak)`,
-`saleman(100)`). This is present verbatim in the source CSVs — it is *not*
-introduced by our processing — so it is corrected here as a reproducible step.
-`fix_parenthetical_spacing.py` inserts a space before `(` and after `)` at word
-boundaries in `FORM` and `PHON` only. `TRANSL` is deliberately left untouched:
-the `zho` translations use CJK parenthetical conventions (e.g. `Dahu(拉荷)`) where
-a space is not wanted. It also **skips word-segmented sentences** (those with
-`<W>` children, all in `jiu_jie_jiao_cai_nine_level_materials`): there the
-parenthetical is a single word token aligned across the sentence `FORM` and the
-`W` tier (e.g. one `<W>` `apnezak(pepnezak)`), so spacing the sentence `FORM`
-would split it into two whitespace tokens while the `W` tier keeps one, breaking
-`FORM`↔`W` alignment (`validate_glosses` V060). Those ~100 glossed cases are left
-as-is on purpose. The script defaults to a dry run that previews every change;
-pass `--apply` to write. It serializes with lxml (matching `clean_xml.py`) so the
-diff contains only the text edits, not a whole-file reserialization:
-
-```bash
-   python fix_parenthetical_spacing.py --final_xml_dir Final_XML --apply
-```
-
-#### 11. Re-run clean_xml.py
-
-Finally, **re-run `clean_xml.py` now that the standard tier exists**. The earlier
-`clean_xml` pass (step "Clean XML and standardize punctuation" above) ran *before*
-`standardize.py` created the `kindOf="standard"` FORM tier, so its standard-tier
-cleanups never touched it: `standardize --copy` produces the standard tier as a
-verbatim copy of the original, inheriting its hyphens and curly apostrophes. A
-second `clean_xml` pass strips `-` from the standard tier where the orthography
-doesn't use it as a letter (kept for Bunun/Thao per C012) and normalizes smart
-quotes `’→'` in both FORM tiers (otherwise validate_text flags V110/V127/V133):
-
-```bash
-   python ../FormosanBank/QC/cleaning/clean_xml.py --corpora_path Final_XML
-```
-
-#### 12. More
-
-So ePark is a very complex datasource. It contains repeated names. It also contains a lot of Chinese in filenames, which are problems for some computers. We have a series of scripts that clean this up. It would be better to do this much earlier in the process. Feel free to submit a pull request!
-
-  ```bash
-   python add_audio_saisiyat.py
-   python clean_source_prefixes.py
-   python clean_audio_filenames.py
-   python update_xml_ids.py
-   ```
-
-What these do: `add_audio_saisiyat.py` adds an `AUDIO` element (file name only) to
-S 0 to 85 of `sheng_huo_hui_hua_pian_daily_conversation/Saisiyat/Saisiyat.xml`
-where one is missing; `clean_source_prefixes.py` removes the leading `ePark1 `,
-`ePark2 ` or `ePark3 ` from each `TEXT/@source`; `clean_audio_filenames.py`
-replaces a Chinese prefix in each `AUDIO/@file` with the topic folder name (and
-turns `<topic>/` into `<topic>_`); `update_xml_ids.py` recomputes the `TEXT` ids
-from the now-romanized folder names.
-
-You will then need to edit the top-level folders for the audio files so that the names match. That is, they come with some Chinese. You need to replace with Romanizations. But be careful because some of these top-level folders have the same names once the "ep1", "ep2", etc., are removed. You should be able to figure this out. 
-
-Then run:
-
-  ```bash
-   python rename_audio_files.py
-   ```
-
-(`rename_audio_files.py` renames each audio file under `Final_audio/` whose name
-begins with Chinese characters, replacing that prefix with the topic folder name.)
-
-At this point, run:
-  ```bash
-   python verify_audio_files.py
-   ```
-
-This will check to make sure all the audio files exist and are where they are supposed to be. However, if any are missing, they will end up in `missing_audio_files.txt`. 
-
-As the script now stands it reads XML from `XML/` and looks for audio under
-`Audio/` (both relative to where it is run), not `Final_XML/` and `Final_audio/`
-as its docstring says.
-
-For the published corpus, restore missing audio with `../download_audio_data.sh`,
-which uses the pinned Hugging Face archives. `download_missing_audio.py` is a
-legacy reproduction helper for local build outputs; it now normalizes former
-learning-vocabulary URLs before requesting the source file.
-
-Now, we need to convert the mp3s to wav files. Run
-
-```bash
-   ./convert_mp3_to_wav_fast.sh
-   ./update_xml_mp3_to_wav_fast.sh
-```
-
-(`convert_mp3_to_wav_fast.sh` converts every `.mp3` under `Final_audio/` to a 16 kHz
-mono `.wav` beside it with `sox`, skipping existing `.wav` files, and logs to
-`conversion.log`; `update_xml_mp3_to_wav_fast.sh` rewrites `file="….mp3"` to
-`file="….wav"` in every XML file under `Final_XML/`. It calls `sed -i ''`, the
-macOS/BSD form; GNU `sed` reads the `''` as a file name.)
-
-Confirm that this ran correctly and that all files have been updated by running:
-
-  ```bash
-   python verify_audio_files.py
-   ```
-
-When I ran this, there were 8 missing files. 6 of the mp3s were actually m4a files, which sox can't convert. I solved with the following (it specifies the files specifically, so it may not work for you if you have different problems):
-
-  ```bash
-   ./convert_missing_m4a.sh
-   ```
-
-(It converts those six files with `ffmpeg`, 16 kHz mono.)
-
-The 2 remaining missing files appear not to exist in the original source, so I deleted their audio tags from the corresponding XML.
-
-#### 13. Migrate published learning-vocabulary audio URLs
-
-`learning_vocabulary_audio_urls.py` also works on the published XML: by default it
-scans `XML/xue_xi_ci_biao_learning_vocabulary`, reports how many `AUDIO/@url`
-values still use the retired `https://ilrdc.tw/tow/2022/audio/word/` route, and
-with `--apply` rewrites them to `https://web.klokah.tw/vocabulary/audio/word/`
-(`--check` exits 1 if any retired URL remains). It refuses any vocabulary URL of an
-unexpected shape.
-
-#### 14. Separate the word lists
-
-```
-python split_word_lists.py --xml-dir ../XML
-```
-
-`split_word_lists.py` works on the published XML (or on `Final_XML` with
-`--xml-dir`). It:
-
-- marks every file of `xue_xi_ci_biao_learning_vocabulary` with `dictionary="yes"`;
-- in the five lesson subcorpora listed under "Languages and dialects", moves the rows
-  that the source itself marks as vocabulary out of the lesson file into
-  `<file name>_vocabulary.xml` beside it. For `sheng_huo_hui_hua_pian_daily_conversation`,
-  `yue_du_shu_xie_pian_reading_writing` and `wen_hua_pian_cultural_section` a row is
-  vocabulary when its line in the source CSV (`ePark_2/<section>/<edition> <name>.csv`;
-  the `S` id is the line number) links a word recording (a URL containing `/word/` or
-  ending `_V<n>.mp3`). For the two `ju_xing_pian` subcorpora a row is vocabulary when
-  its source item (`ePark_3/<section>/xml/<edition>/<file>.xml`) has `typeId` 1, "word".
-  The new file copies the lesson file's `TEXT` attributes, adds `_vocabulary` to its
-  id and carries `dictionary="yes"`; the moved records keep their ids and content,
-  and their recordings sit in a `<file name>_vocabulary/` folder on Hugging Face (and
-  under `Audio/` after download), beside the lesson file's folder;
-- gives `bound="yes"` to a word-list entry whose original `FORM` begins or ends with a
-  hyphen or is wholly in angle brackets.
-
-It keeps each file's XML declaration, final line break and spelling of `"` as
-`&quot;`, so a record that does not move is unchanged byte for byte. A second run
-changes nothing.
-
-#### Not produced by any script here
-
-These properties of the published XML are made by no script in `CodeAndDocs/`:
-
-- the rename of the `Final_XML` topic folders from `ep<N>_<Chinese topic name>` to
-  the romanized names (table below); `apply_manual_edits.py` (step 6) and
-  `cleanup_empty_words.py` (step 7) already use the romanized paths, so the rename
-  comes after step 5 and before step 6;
-- the `start` and `end` attributes on `AUDIO` elements;
-- the "later dedup step" that the `ePark3.py` code comment says removed duplicate
-  subcorpora.
-
-The folder rename is a fixed one-to-one mapping. The Chinese topic name is also the
-first word of each built file's `TEXT/@source` (for example `九階教材 Coastal_Amis`):
-
-| Folder written by the build | Published folder |
+`generate_xml.sh` prints each step's number and name as it runs. The work happens in
+`CodeAndDocs/Final_XML/`, which the last steps move to `XML/`.
+
+| Step | Script (and the table it reads) | What it does |
+| --- | --- | --- |
+| 1 | `ePark1and2.py` | Turns the ePark 1 and 2 source CSVs into XML: one file per dialect and topic, one `S` per row with the Formosan text, its Mandarin (and, where the CSV has it, English) translation and an `AUDIO` element; in ePark 1, rows whose audio file name contains `C` are words of the sentence before them and become its `W` elements. |
+| 2 | `ePark3.py` | Turns the ePark 3 source (XML for the two sentence-pattern subcorpora, CSV for the picture story and picture book subcorpora) into XML the same way. Picture-book pages with no Formosan text are skipped. |
+| 3 | `add_dialects.py` | Puts `dialect` and `glottocode` on each `TEXT`, from the file name and FormosanBank's `dialects.csv`. Which numbered ePark edition is which dialect is in `epark_dialects.py`. |
+| 4 | (in `generate_xml.sh`) | Renames the topic folders from `ep<N>_<Chinese name>` to the romanized names (table below). |
+| 5 | `clean_source_prefixes.py`, `update_xml_ids.py` | Removes the `ePark1`/`ePark2`/`ePark3` prefix from `TEXT/@source` and sets each `TEXT` id to `<subcorpus>_<file name>`. |
+| 6 | `apply_corrections.py` (`corrections.tsv`) | Corrects the original tier and the translations where they differ from what ePark prints. One row per change; a row whose old text is not found stops the build. |
+| 7 | `QC/cleaning/clean_xml.py` | FormosanBank's standard cleaning (whitespace, punctuation, characters). |
+| 8 | `apply_audio_layer.py` (`frozen/audio_layer.tsv.gz`) | Gives every sentence and word its `AUDIO` element from the frozen audio layer: the file names, source URLs and times of the recordings published on Hugging Face. |
+| 8b | `apply_senior_recordings.py` (`senior_high_recordings.tsv`) | In the senior-high sentence patterns, gives each sentence its own recording where the source gave one recording to two different sentences. |
+| 8c | `apply_site_text.py` (`site_text.tsv`) | Puts the ePark website's current text into the original tier for the sentences listed (and, in the nine-level materials, the site's word list with it). |
+| 8e | `apply_word_recordings.py` (`word_recordings.tsv`) | For the nine-level words the website respelled or replaced: the site's recording where the site changed it, otherwise the recording already published. |
+| 8e2 | `apply_rewritten_recordings.py` (`rewritten_recordings.tsv`) | The site's sentence and word recordings for the 248 nine-level sentences the website has rewritten. The recordings published before for these sentences become untranscribed audio (step 16b). |
+| 8e3 | `apply_east_toda.py` (`east_toda.tsv`) | Writes the 437 East Toda nine-level sentences, with their words and recordings, to `jiu_jie_jiao_cai_nine_level_materials/Seediq/East_Toda/Duda_Seediq.xml` (see Notes and caveats). |
+| 8f | `apply_vocabulary.py` (`vocabulary.tsv`) | Brings the learning vocabulary in line with the website: the site's spelling, Chinese and level for each entry, one entry per alternative where an entry gives several, the site's remarks as entries of their own, entries the site has and the source did not. |
+| 8d | `QC/cleaning/clean_xml.py` | Cleans the website's text brought in by steps 8c to 8f. |
+| 9 | `fix_audio_urls.py` | Removes the doubled slash in picture-book recording URLs (`sound//` → `sound/`). |
+| 10 | `fix_question_mark_spacing.py` | Spacing around `?`, `!`, `,` and `.`. |
+| 10b | `resolve_alternatives.py` | Resolves the alternatives ePark prints inside sentences and words (`a/b`, `a(b)`), drops word rows that are only punctuation, and removes the space before `;` `:` `!` `?` `,`. |
+| 10c | `drop_mismatched_words.py` | Drops the word rows of nine-level sentences whose word rows are not that sentence's words; their recordings become untranscribed audio. |
+| 10d | `split_word_lists.py` | Marks the word lists with `dictionary="yes"` and moves each lesson's vocabulary into a `_vocabulary.xml` file beside the lesson file (see Languages and dialects); gives `bound="yes"` to affix entries. |
+| 11 | `standardize_and_phonology.py` (`standard_restores.tsv`, `glottal_pairs.tsv`, `bunun_glottal_reference.tsv`) | Makes the standard tier with `QC/utilities/standardize.py` (one conversion table per file, listed below; a word-list file can take a different table from its lesson file) and the `PHON` tiers with `QC/utilities/add_phonology.py`. |
+| 12 | `drop_unmapped_phon.py` | Removes an original-tier `PHON` that came out as nothing but `*` (no sound values for that dialect's source spelling). |
+| 13 | `fix_parenthetical_spacing.py` | Adds the missing space before an inline parenthesis (`manokos(manakboz)` → `manokos (manakboz)`). |
+| 14 | `QC/cleaning/clean_xml.py` | Cleans again, now that the standard tier exists. |
+| 15 | `QC/cleaning/suppress_transl_annotations.py` | Marks the annotations inside translations (FormosanBank's shared rule). |
+| 16b | `untranscribed_companions.py` | Moves recordings that belong to no sentence into a `<file name>_untranscribed.xml` file beside the file they came from. |
+| 16c | `add_swadesh_ids.py` (`vocabulary.tsv`) | Gives each learning-vocabulary entry `swadesh_id="epark-vocabulary:<code>"`, where the code is the website's own item number for that word, the same in all 42 dialects. Entries made from a remark get none. |
+| 17 | (in `generate_xml.sh`) | One XML declaration for every file; moves `Final_XML/` to `XML/`. |
+| 18 | (in `generate_xml.sh`) | Writes `provenance.json`. |
+
+Each script's opening comment says in full what it does and which of the
+maintainer's decisions it carries out.
+
+#### Topic folder names (step 4)
+
+The Chinese topic name is also the first word of each file's `TEXT/@source` (for
+example `九階教材 Coastal_Amis`).
+
+| Folder written by steps 1 and 2 | Published folder |
 | --- | --- |
 | `ep1_九階教材` | `jiu_jie_jiao_cai_nine_level_materials` |
 | `ep2_學習詞表` | `xue_xi_ci_biao_learning_vocabulary` |
@@ -620,6 +233,53 @@ first word of each built file's `TEXT/@source` (for example `九階教材 Coasta
 | `ep3_句型篇高中` | `ju_xing_pian_gao_zhong_sentence_patterns_senior_high` |
 | `ep3_圖畫故事篇` | `tu_hua_gu_shi_pian_picture_story` |
 | `ep3_繪本平台` | `hui_ben_ping_tai_picture_book_platform` |
+
+#### Conversion table per file (step 11)
+
+The standard tier is the original tier converted with one table from
+`Orthographies/ConversionTables/` (or copied unchanged, "copy"). The original-tier `PHON`
+uses the sound values of the original spelling (Ortho94 = the 2005 writing system,
+Ortho113 = the 2024 one); the standard-tier `PHON` always uses Ortho113.
+
+| Files | Standard tier | Original `PHON` |
+| --- | --- | --- |
+| Amis in the picture-book, nine-level and contextual subcorpora | `Amis_113lib_113` | Ortho113Liberal |
+| Five Amis files written the 2005 way | `Amis_94_113` | Ortho94 |
+| Every Nanwang Puyuma file | `Puyuma_94_113` (`lr` → `ll`) | Ortho94 |
+| Seediq Delu Valley and Tegudaya | copy | Ortho94 |
+| The 25 Bunun files written the 2005 way: both sentence-pattern subcorpora, and the daily-conversation vocabulary files | `Bunun_94_113`, plus the hyphen rule below | Ortho94 |
+| Every Tsou file | `Tsou_113_113` (`x` → `ʉ`) | Ortho113 |
+| Everything else | copy | Ortho113 |
+
+The 2005 Bunun writing system uses `-` both to separate syllables and, in some
+words, where the 2024 system writes the glottal stop `'`. In the 25 Bunun files, a
+word's letter-to-letter hyphens become `'` in the standard tier where other Bunun
+texts of the same dialect write the word with `'` at least three times as often as
+with `-`; every other hyphen is left as it is. The counts are in
+`CodeAndDocs/bunun_glottal_reference.tsv`, made from the Bunun files in FormosanBank
+that use `'` and seldom `-` by
+`python QC/utilities/hyphen_glottal.py --language bnn --corpora_path Corpora --out Corpora/ePark/CodeAndDocs/bunun_glottal_reference.tsv`;
+the file is committed and the build does not remake it.
+
+Two tables then edit the standard tier, each row matching exactly once:
+`standard_restores.tsv` puts back words a conversion table wrongly respells, and
+`glottal_pairs.tsv` gives a nine-level sentence and its word row the same spelling
+where they differ only by a glottal stop and the language's dictionaries give only
+one of the two.
+
+#### Files in `CodeAndDocs/` that the build does not run
+
+- `snapshot_audio_layer.py` wrote `frozen/audio_layer.tsv.gz` from the published XML.
+- Audio preparation, used when the recordings were first collected: `download_missing_audio.py`,
+  `add_audio_saisiyat.py`, `clean_audio_filenames.py`, `rename_audio_files.py`,
+  `verify_audio_files.py`, `check_missing_audio.sh`, `check_missing_symlinks.py`,
+  `convert_missing_m4a.sh`, `convert_mp3_to_wav_fast.sh`, `convert_mp3_to_wav_efficient.sh`,
+  `update_xml_mp3_to_wav_fast.sh`, and their logs `conversion.log` and `missing_audio_files.txt`.
+- `check_word_count_mismatches.py` and `fix_word_segmentation.py`: find and fix sentences
+  whose number of `W` elements differs from their number of words.
+- `original_build_reports/`: reports from earlier builds.
+- `requirements.txt`: `requests` and `tqdm`, needed by the download code in steps 1 and 2
+  (the build itself sets `EPARK_NO_AUDIO_DOWNLOAD=1`).
 
 #### Code breakdown
 

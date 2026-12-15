@@ -12,9 +12,10 @@ the item. Every value must be a row of QC/validation/swadesh_registry.tsv (set e
 code, or an S with no row in vocabulary.tsv, stops the build. Other ePark subcorpora get no swadesh_id here (not ruled
 for this re-port).
 
-    python add_swadesh_ids.py --xml-dir Final_XML --table vocabulary.tsv --registry <FB>/QC/validation/swadesh_registry.tsv
+    python add_swadesh_ids.py --xml-dir Final_XML --table vocabulary.tsv --formosanbank <FormosanBank checkout>
 """
-import argparse, collections, csv, sys
+import argparse
+import os, collections, csv, sys
 from pathlib import Path
 from lxml import etree
 
@@ -25,11 +26,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--xml-dir', required=True)
     ap.add_argument('--table', required=True)
-    ap.add_argument('--registry', required=True)
+    ap.add_argument('--formosanbank', required=True, help='the FormosanBank checkout; its QC/validation/swadesh_registry.tsv is read')
     a = ap.parse_args()
     code = {(r['file'], r['id']): r['code'] for r in csv.DictReader(open(a.table, encoding='utf-8'), delimiter='\t')
             if r['action'] != 'remove'}
-    reg = {r['swadesh_id'] for r in csv.DictReader(open(a.registry, encoding='utf-8'), delimiter='\t')}
+    reg = {r['swadesh_id'] for r in csv.DictReader(open(os.path.join(a.formosanbank, 'QC', 'validation', 'swadesh_registry.tsv'), encoding='utf-8'), delimiter='\t')}
     c, errors = collections.Counter(), []
     base = Path(a.xml_dir) / SECTION
     for path in sorted(base.glob('*/*.xml')):
