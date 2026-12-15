@@ -102,6 +102,13 @@ languages:
           - name: 北部阿美
             from: the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74), as recorded in QC/utilities/dialect_detector/hints.py
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["Nu i amisan a suwal", "I amisay a Pangcah", "南勢阿美語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 01 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -129,9 +136,29 @@ languages:
             from: the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74), as recorded in QC/utilities/dialect_detector/hints.py
         villages:
           - name: 鳳林
-            basis: The Cuerq & Pourrias dictionary labels entries {F} 鳳林話 ("Fenglin speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+            spellings: ["鳳林鎮"]
+            location: Hualien County
+            basis: >-
+              The Cuerq & Pourrias dictionary labels entries {F} 鳳林話 ("Fenglin speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+              The government's table of the 42 official dialects (臺灣原住民族16族語42個方言之分布參考表) lists 鳳林鎮 under 秀姑巒阿美語.
           - name: 富田
-            basis: The Cuerq & Pourrias dictionary labels entries {T} 富田語 ("Futian speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+            spellings: ["Tafalong", "太巴塱", "Tafalog"]
+            location: 光復鄉 (Guangfu), Hualien County
+            basis: >-
+              The Cuerq & Pourrias dictionary labels entries {T} 富田語 ("Futian speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+              The same book identifies the place as Tafalong ("Tafalog：花蓮縣光復鄉富田村"), as does Fey's dictionary ("tafalong" = 花蓮縣光復鄉富田部落名).
+              Maintainer decision, 2026-12-15, for the Namoh Rata (吳明義) dictionary's 太巴塱語 (Tafalong Dialect) and 馬太鞍語 (Fata'an Dialect) labels:
+              "Let's assume Tafalong and Fata'an are Xiuguluan, but use the subdialect mechanism as suggested", so the variety is kept as `subdialect`.
+              The government's table of the 42 official dialects lists 光復鄉 under 秀姑巒阿美語. Linguists classify differently: Glottolog and Tsuchida treat
+              Tavalong-Vata'an as a group of its own beside Central Amis.
+          - name: Fata'an
+            spellings: ["馬太鞍", "馬太安"]
+            location: 光復鄉 (Guangfu), Hualien County
+            basis: >-
+              Maintainer decision, 2026-12-15, for the Namoh Rata (吳明義) dictionary's 馬太鞍語 (Fata'an Dialect) label:
+              "Let's assume Tafalong and Fata'an are Xiuguluan, but use the subdialect mechanism as suggested", so the variety is kept as `subdialect`.
+              The government's table of the 42 official dialects lists 光復鄉 under 秀姑巒阿美語. The Cuerq & Pourrias dictionary places it in Guangfu
+              ("Fata'an：花蓮縣光復鄕馬太安村"). Linguists treat Tavalong-Vata'an as a group of its own (see 富田).
           - name: Fuyuan to Fuli
             basis: Fey's dictionary (introduction, printed p. 13) gives this as part of the range of its "Standard Central Dialect".
           - name: Fengbin to Iwan
@@ -139,6 +166,13 @@ languages:
               Fey's dictionary (introduction, printed p. 13) gives this as the other part of the range of its "Standard Central Dialect".
               This stretch is on the coast, which elsewhere we call Coastal (豐濱 is listed there for the Cuerq & Pourrias dictionary); the whole Fey dictionary is nonetheless labelled Xiuguluan.
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["O sowal no Siwkolan", "Siwkolan 'Amis", "秀姑巒阿美語", "阿美秀姑巒語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 02 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -181,12 +215,40 @@ languages:
           - name: Madawdaw
             spellings: ["麻荖漏部落"]
             location: Chenggong Township
-            basis: The Council of Indigenous Peoples' community index lists Madawdaw under Coastal Amis (海岸阿美語), and the Taiwan Indigenous Peoples Encyclopedia says the same.
+            basis: >-
+              The Council of Indigenous Peoples' community index lists Madawdaw under Coastal Amis (海岸阿美語), and the Taiwan Indigenous Peoples Encyclopedia says the same.
+              The Namoh Rata (吳明義) dictionary labels entries 成功地區語 ("(Mw) 成功地區語(Madawdaw Dialect)(臺東縣成功鎮地區方言)" in its key);
+              maintainer decision, 2026-12-15, for those entries: "Coastal, subdialect per village", with the note "Memorialize on our dialects standardization page."
+          - name: 都歷
+            spellings: ["Torik"]
+            location: Chenggong Township (成功鎮), Taitung County
+            basis: >-
+              The Namoh Rata (吳明義) dictionary labels entries "Tr" (its key: "(Tr.) 都歷語(Torik Dialect)(臺東縣成功鎮都歷方言)").
+              Maintainer decision, 2026-12-15: "Coastal, subdialect per village", with the note "Memorialize on our dialects standardization page."
+          - name: 三仙
+            spellings: ["Pisirian"]
+            location: Chenggong Township (成功鎮), Taitung County
+            basis: >-
+              The Namoh Rata (吳明義) dictionary labels entries "Pr" (its key: "(Pr.) 三仙語(Pisirian Dialect)(臺東縣成功鎮三仙部落方言)").
+              Maintainer decision, 2026-12-15: "Coastal, subdialect per village", with the note "Memorialize on our dialects standardization page."
+          - name: 真柄
+            spellings: ["Makerahay"]
+            location: Changpin Township (長濱鄉), Taitung County
+            basis: >-
+              The Namoh Rata (吳明義) dictionary labels entries 真柄語 (its key: "(Mk) 真柄語(Makerahay Dialect)(臺東縣長濱鄉真柄部落方言)").
+              Maintainer decision, 2026-12-15: "Coastal, subdialect="真柄"", with the note "Memorialize on our dialects standardization page."
           - name: 豐濱
             basis: A place on the coast that the Cuerq & Pourrias dictionary uses as a label on a reading.
           - name: Tingalaw
             basis: A place on the coast that the Cuerq & Pourrias dictionary uses as a label on a reading.
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["O sowal no pasawali", "海岸阿美語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 03 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -221,11 +283,26 @@ languages:
 
       - name: Malan
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["Farangaway a ’Amis", "馬蘭阿美語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 04 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
 
       - name: Hengchun
+        villages:
+          - name: 池上
+            spellings: ["Fanaw"]
+            location: Chishang Township (池上鄉), Taitung County
+            basis: >-
+              The Namoh Rata (吳明義) dictionary labels entries 池上語 (its key: "(Fn) 池上語(Fanaw Dialect)(臺東縣池上鄉地區特殊方言)").
+              The government dialect-distribution table (page 3, as checked in another FormosanBank session) lists 池上鄉 at the head of the
+              恆春阿美語 block and under no other Amis dialect. Maintainer decision, 2026-12-15: "Hengchun, subdialect="池上"".
         sources:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 05 is this dialect.
@@ -261,6 +338,13 @@ languages:
     dialects:
       - name: Sekolik
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["ke Squliq Tayal", "Squliq Atayal", "賽考利克泰雅語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 06 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -289,6 +373,13 @@ languages:
           - name: Mayrinax
             from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["kayi’ na Matu’uwal", "汶水泰雅語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 08 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -303,6 +394,13 @@ languages:
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: FourSeasons
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["ke na Cquliq Tayal", "四季泰雅語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 10 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -337,6 +435,13 @@ languages:
           - name: Toda
             from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["Kari Sediq Toda", "都達賽德克語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 15 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -355,6 +460,13 @@ languages:
           - name: 南豐
             basis: Chang (2000) says the 霧社 (Wushe) dialect it describes is spoken in 南豐 and 互助 villages (printed p. 37).
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["kari Seediq Tgdaya", "德固達雅賽德克語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 16 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -388,6 +500,13 @@ languages:
           - name: 德鹿谷
             from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["Kari Seejiq Truku", "德鹿谷賽德克語", "德路固賽德克語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 17 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -417,6 +536,13 @@ languages:
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Kaqun
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["Bunun takibakha qalinga", "卡群布農語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 19 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -427,6 +553,13 @@ languages:
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
       - name: Luanqun
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["MalasTakbanuaz", "巒群布農語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 21 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -435,6 +568,13 @@ languages:
           - name: Isbukun
             from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["Bubukun", "郡群布農語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 22 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -539,6 +679,13 @@ languages:
               Not matched to a present-day place in our records. The label Northern is carried over from the earlier published version of
               One Hundred Paiwan Texts, and the scholar we consulted in December 2026 also puts Kapayuanan in Northern. (Ferrell's table has a Kapaiwanan, 筏灣; whether this is the same village has not been checked.)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["na senavalj a kai", "seviri a pinaywanan a kai", "北排灣語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 24 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -604,6 +751,13 @@ languages:
               泰武鄉 is placed differently by different sources (Northern in two, Central in one). FormosanBank follows the 臺灣原住民族事典, so 泰武鄉 is Central
               (maintainer decision, 2026-12-01). The scholar's grouping does not mention this village.
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["pinaiwanan a penucunugan", "文樂方言"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 25 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -664,6 +818,13 @@ languages:
               Not matched to a present-day place in our records. The label Southern is carried over from the earlier published version of
               One Hundred Paiwan Texts, and the scholar we consulted in December 2026 also puts Qatsiɫay in Southern. (Ferrell's Tjuaqatsiɫay is 石門村; whether this is the same village has not been checked.)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["na se navalj a ai", "南排灣語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 26 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -728,6 +889,13 @@ languages:
             location: 達仁鄉, 臺東 (moved from 大谷 to 森永村 in 1953)
             basis: 達仁鄉 is Eastern in all three sources. This is a village in Ferrell's dialect table; no published corpus cites it.
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["nasekacedas a pinaiwanan a kai", "東排灣語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 23 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -805,6 +973,13 @@ languages:
           - name: Vedrai
             from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["Ngudradrekay", "霧台魯凱語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 28 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -826,6 +1001,13 @@ languages:
             evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
       - name: Dawu
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["tailailabuwana", "大武魯凱語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 29 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -834,6 +1016,13 @@ languages:
           - name: Tona
             from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["swadrekay wathakongadavane", "lrekai zoko wathakongadavadavane", "多納魯凱語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 30 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -847,6 +1036,13 @@ languages:
           - name: Maga
             from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["teldrɨdrɨkanɨ", "茂林魯凱語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 31 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -860,6 +1056,13 @@ languages:
           - name: Mantauran
             from: the alternative-names column formerly in dialects.csv (this file replaces it)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["’Oponoho Drekai vaha", "萬山魯凱語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 32 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -869,6 +1072,13 @@ languages:
     dialects:
       - name: Nanwang
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["Pinuyumayan ngaiyan i Puyuma", "Puyuma Ngaiyan", "南王卑南語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 38 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -896,6 +1106,13 @@ languages:
           - name: 初鹿
             from: the alternative-names column formerly in dialects.csv (this file replaces it); also the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74)
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["na piningaiyan kana Pinuyumayan i zaya", "西群卑南語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 40 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
@@ -907,6 +1124,13 @@ languages:
             evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
       - name: Jianhe
         sources:
+          - corpus: ILRDF_Tousvusvutu_Kita
+            names: ["tinarakasavakan a pinuyumayan", "piningaiyan a Kasavakan", "建和卑南語"]
+            basis: >-
+              Each article prints its language and dialect in a heading near the top of its first page; the dialect is the one that heading names.
+              The heading of every article is recorded, with the dialect it names, in article_headings.csv. The dictionary file of a dialect holds the vocabulary boxes of that dialect's articles.
+            evidence: Corpora/ILRDF_Tousvusvutu_Kita/CodeAndDocs/Metadata/article_headings.csv
+
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 41 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)

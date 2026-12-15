@@ -38,11 +38,14 @@ import collections
 import csv
 import json
 import re
+import sys
 import unicodedata
 from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import swadesh_sets  # noqa: E402
 SRC = HERE / "source"
 CONFIG = json.loads((HERE / "corpus_config.json").read_text(encoding="utf-8"))
 
@@ -54,6 +57,11 @@ REPORT: collections.Counter = collections.Counter()
 # CodeAndDocs/tests/test_source_accounting.py checks that every source unit is emitted or listed here).
 REJECTED: dict[str, str] = {}
 LISTS: dict[str, list] = collections.defaultdict(list)
+# id(record) -> its swadesh_id (swadesh_sets.py, POL-069)
+SWADESH: dict[int, str] = {}
+# ids of records made from a labelled sense printed as another source's word with its own
+# gloss (`crayfish; Q {taɫumayar} small shrimp or lobster`); see drop_repeated_labelled_forms
+LABELLED_FORMS: set[str] = set()
 
 
 # Ferrell's own focus marks: [AF] (OF) after a gloss, or the short (A) (O) (R) (I) in the sketch's gloss lines.
@@ -463,6 +471,38 @@ def letters(form: str) -> str:
 
 # Printed line -> the file its records go to instead of the one its source mark gives (dialect_overrides.tsv).
 DIALECT_FILE: dict[str, str] = {}
+# Margin line with no mark -> the one mark every line printed under it carries (find_headings_of_one_source).
+HEADING_SOURCE: dict[str, str] = {}
+
+
+def find_headings_of_one_source(rows: list[dict]) -> None:
+    """A margin word printed with no mark and no meaning of its own, under which only one other
+    source's words are printed, is that source's word, not a Kulalao one (maintainer, 2026-12-15:
+    "Refile them, as described"). Ferrell prints such a heading, e.g. `pitseq (= OD {pitsuq})` with
+    only `W ma-pitse-pitseq` under it, to hold another source's derived forms; it carries no mark
+    because the mark is printed on each line under it. "No meaning of its own": no definition, or a
+    definition that is only a pointer to another word (`(cf. X)`, `(= X)`, `(variant X)`).
+    Every line printed under it must carry one and the same single mark.
+    """
+    i = 0
+    while i < len(rows):
+        if rows[i]["level"] != "0":
+            i += 1
+            continue
+        j = i + 1
+        while j < len(rows) and rows[j]["level"] != "0":
+            j += 1
+        r, under = rows[i], rows[i + 1:j]
+        defn = nfc(r["definition"]).strip()
+        marks = {nfc(x["labels"]).replace(",", "/").replace(" ", "") for x in under}
+        if (r["form"] and not nfc(r["labels"]).strip() and (not defn or POINTER.match(defn)) and len(marks) == 1):
+            m = next(iter(marks))
+            if m in CONFIG["labels"] and m:
+                HEADING_SOURCE[r["id"]] = m
+                REPORT[f"margin words with no mark filed under the one mark of the lines under them ({m})"] += 1
+                LISTS["margin words with no mark filed under the one mark of the lines under them"].append(
+                    {"id": r["id"], "form": nfc(r["form"]), "definition": defn, "mark": m, "lines under it": len(under)})
+        i = j
 # One row per printed line: what the heading of its block is (filled by parse_dictionary).
 ROW_INFO: dict[str, dict] = {}
 PRINTED_ROOT = re.compile(r"\(\{([^}]+)\}\s*[^()]*(?:\([^()]*\)[^()]*)*\)\s*$")
@@ -567,6 +607,14 @@ def parse_dictionary(rows: list[dict], alt_spellings: dict[str, str]) -> list[En
                 LISTS["labelled variant forms given the entry's gloss"].append(
                     {"id": row["id"], "printed": f"{form} {defn}", "record": f"{slabel} {vm.group(1)}: {senses[0][1]}"})
                 tform, tgloss = vm.group(1), senses[0][1]
+            # `mayar : saɫumayar crayfish; Q {taɫumayar} small shrimp or lobster`: the label introduces
+            # that source's word with a gloss of its own, so the record is that word with that gloss
+            wm = re.fullmatch(r"\{([^}]+)\}\s+([^{}]+)", tgloss.strip())
+            labelled_form = bool(si and wm)
+            if labelled_form:
+                LISTS["labelled forms printed with their own gloss"].append(
+                    {"id": row["id"], "printed": f"{form} {defn}", "record": f"{slabel} {wm.group(1)}: {wm.group(2)}"})
+                tform, tgloss = wm.group(1), wm.group(2)
             glosses = [clean_gloss(g, strip_outer_parens=is_cross) for g in split_senses(tgloss)] if tgloss else []
             glosses = [g for g in glosses if g]
             # A line that prints no meaning, only a reference to another word: the reference is a
@@ -595,6 +643,8 @@ def parse_dictionary(rows: list[dict], alt_spellings: dict[str, str]) -> list[En
                 rid = row["id"] + (f"_{'abcdefgh'[ti]}" if len(targets) > 1 else "") \
                     + (f"_{slabel.replace('/', '')}{si}" if si else "") + osuffix
                 pm = PRINTED_ROOT.search(defn) if level else None
+                if labelled_form:
+                    LABELLED_FORMS.add(rid)
                 entries.append(Entry(
                     notes=list(notes), head=None, key="", sub="", sid="",
                     row=row["id"], level=level, is_cross=is_cross, head_row=head_row, alts=list(alts), roots=[],
@@ -640,6 +690,9 @@ def place(entries: list[Entry]) -> list[Entry]:
         if is_affix(e.form):
             LISTS["bound forms kept as entries"].append({"id": e.id, "form": e.form, "translation": "; ".join(e.glosses)})
         labs = e.labels.split("/")
+        if e.row in HEADING_SOURCE and e.level == 0 and not e.labels:
+            labs = [HEADING_SOURCE[e.row]]
+            e.kind = (e.kind + "; " if e.kind else "") + f"filed under {labs[0]}, the mark of every line printed under it"
         phrase = " " in e.form.strip()
         for lab in labs:
             key, sub = CONFIG["labels"][lab]
@@ -713,11 +766,12 @@ def assign_roots(entries: list[Entry]) -> list[Entry]:
                 else:
                     if x not in made:
                         phrase = " " in x.strip()
-                        key = ("Phrases" if phrase else "") + CONFIG["labels"][""][0]
-                        r = Entry(id=e.head_row + "_root", form=x, root=x, homonym="", labels="", glosses=[],
+                        lab = HEADING_SOURCE.get(e.head_row, "")
+                        key = ("Phrases" if phrase else "") + CONFIG["labels"][lab][0]
+                        r = Entry(id=e.head_row + "_root", form=x, root=x, homonym="", labels=lab, glosses=[],
                                   pdf_page=info["pdf_page"], printed_page=info["printed_page"], voice="",
                                   kind="root; printed only as the left side of a cross-listing", notes=[], head=None,
-                                  key=key, sub=CONFIG["labels"][""][1], sid=CONFIG["texts"][key]["id"] + "_" + e.head_row + "_root",
+                                  key=key, sub=CONFIG["labels"][lab][1], sid=CONFIG["texts"][key]["id"] + "_" + e.head_row + "_root",
                                   row=e.head_row, level=0, is_cross=False, head_row=e.head_row, alts=[], roots=[],
                                   extra_transl=[], printed_root="", noroot=False)
                         made[x] = r
@@ -814,6 +868,29 @@ def assign_roots(entries: list[Entry]) -> list[Entry]:
                 continue
         kept.append(e)
     return kept
+
+
+def drop_repeated_labelled_forms(entries: list[Entry]) -> list[Entry]:
+    """A labelled word printed with its own gloss inside another entry (`mayar : saɫumayar crayfish;
+    Q {taɫumayar} small shrimp or lobster`) that the book also prints as an entry of its own, in the
+    same source with the same definition (`taɫumayar Q small shrimp or lobster`), is one record: the
+    entry of its own, which takes the root of the line it was cited on where it has none.
+    """
+    mine = [e for e in entries if e.id in LABELLED_FORMS or e.id.rsplit("_", 1)[0] in LABELLED_FORMS]
+    plain = lambda e: {same_definition(g) for g in e.glosses}
+    drop = set()
+    for e in mine:
+        twin = next((t for t in entries if t is not e and t not in mine and t.key == e.key
+                     and t.form == e.form and plain(t) == plain(e)), None)
+        if twin is None:
+            continue
+        drop.add(id(e))
+        if e.roots and twin.roots in ([], [twin]):
+            twin.roots = list(e.roots)
+        REPORT["labelled forms printed with their own gloss that repeat an entry (one record)"] += 1
+        LISTS["labelled forms printed with their own gloss that repeat an entry"].append(
+            {"dropped": e.id, "form": e.form, "kept": twin.id, "root given to the kept entry": [r.form for r in twin.roots if r is not twin]})
+    return [e for e in entries if id(e) not in drop]
 
 
 REFERENCE = re.compile(r"^(?:cf\.|=|see\b)")
@@ -1035,6 +1112,8 @@ def write_dictionary(entries: list[Entry], out_dir: Path) -> None:
             if e.roots and c.get("dictionary"):
                 attrs += f' original_root={quoteattr(", ".join(r.form for r in e.roots))}'
                 attrs += f' root_id={quoteattr(", ".join(r.sid for r in e.roots))}'
+            if id(e) in SWADESH:
+                attrs += f" swadesh_id={quoteattr(SWADESH[id(e)])}"
             if c.get("dictionary") and is_bound_form(e.form):
                 # A bound form that has a record (the affixes were left out above) is tagged
                 # (maintainer, 2026-12-11: "Let's add a "bound" attribute specifically for dictionary
@@ -1263,12 +1342,22 @@ def main() -> None:
             if row is None or nfc(row["form"]) != nfc(c["form"]) or nfc(row["labels"]) != c["mark"] or c["names"] not in row["definition"]:
                 raise SystemExit(f"dialect_overrides.tsv: {c['id']} is no longer {c['form']!r} marked {c['mark']} naming {c['names']}")
             DIALECT_FILE[c["id"]] = c["file"]
+    # before resolve_equivalents: the rule reads the definition as the book prints it
+    find_headings_of_one_source(rows)
+    # Ferrell's equivalence statements, read from the definitions as printed (before resolve_equivalents)
+    stmts = swadesh_sets.statements(rows)
     resolve_equivalents(rows)
     with open(SRC / "alternate_spellings.tsv", encoding="utf-8", newline="") as f:
         alt_spellings = {c["id"]: nfc(c["printed_form"]) for c in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
-    entries = assign_roots(place(parse_dictionary(rows, alt_spellings)))
+    entries = drop_repeated_labelled_forms(assign_roots(place(parse_dictionary(rows, alt_spellings))))
     REPORT["sketch items read"] = len(items)
     entries = merge_sketch_words(items, entries)
+    source = {(lab_key, lab_sub): lab or "K" for lab, (lab_key, lab_sub) in CONFIG["labels"].items()}
+    SWADESH.update(swadesh_sets.assign(
+        entries, stmts, swadesh_sets.read_rulings(SRC / "swadesh_rulings.tsv"),
+        source_of=lambda e: source[(e.key.removeprefix("Phrases"), e.sub)],
+        gloss_of=lambda e: [g for g in (strip_focus(t) for t in e.glosses + [x for x, _ in e.extra_transl]) if g],
+        to_form=lambda x: infix_to_angle(nfc(x)), report=REPORT, lists=LISTS))
     ids = [e.id for e in entries]
     dup = [i for i, n in collections.Counter(ids).items() if n > 1]
     if dup:

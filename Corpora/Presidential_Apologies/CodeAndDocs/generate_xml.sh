@@ -42,6 +42,9 @@ done
 
 mkdir -p "$ROOT/XML"
 rsync -a --delete "$STAGE/XML/" "$ROOT/XML/"
+
+# swadesh_id (POL-069): the source's own cross-language equivalents; see the script.
+"$PY" "$HERE/add_swadesh_ids.py"
 "$PY" - "$FB" "$HERE/provenance.json" <<'PY'
 import json
 import subprocess

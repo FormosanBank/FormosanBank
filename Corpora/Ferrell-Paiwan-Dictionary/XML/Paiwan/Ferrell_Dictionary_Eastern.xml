@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <TEXT id="Ferrell_1982_Paiwan_Dictionary_Eastern" citation="Ferrell, Raleigh. 1982. Paiwan dictionary. Pacific Linguistics, Series C, No. 73. Canberra: Pacific Linguistics, The Australian National University." BibTeX_citation="@book{ferrell1982paiwan, author={Ferrell, Raleigh}, title={Paiwan dictionary}, series={Pacific Linguistics, Series C}, number={73}, publisher={Pacific Linguistics, The Australian National University}, address={Canberra}, year={1982}, doi={10.15144/PL-C73}}" copyright="CC BY-SA 4.0" xml:lang="pwn" dialect="Eastern" glottocode="paiw1248" source="Ferrell 1982, Paiwan dictionary (Pacific Linguistics C-73), DOI 10.15144/PL-C73; Paiwan-English dictionary, printed pp. 53-364: entries labelled T (the original dialect of Tjuabar)" dictionary="yes">
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p059_31_T1" source="printed p. 59 (PDF p. 69); sub-entry; sense labelled T inside the entry" original_root="asak" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p059_30" standard_root="asak">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p059_31_T1" source="printed p. 59 (PDF p. 69); sub-entry; sense labelled T inside the entry" original_root="asak" root_id="Ferrell_1982_Paiwan_Dictionary_Unknown_p059_30" standard_root="asak">
         <FORM kindOf="original">m-asak</FORM>
         <PHON kindOf="original">masak</PHON>
         <FORM kindOf="standard">masak</FORM>
@@ -133,7 +133,7 @@
             <PHON kindOf="standard">qadupu</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p069_30" source="printed p. 69 (PDF p. 79); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p069_30" source="printed p. 69 (PDF p. 79); root" swadesh_id="ferrell-paiwan:p069_30">
         <FORM kindOf="original" notes="= kamuraw">djabung</FORM>
         <PHON kindOf="original">ɉabuŋ</PHON>
         <FORM kindOf="standard">djabung</FORM>
@@ -197,7 +197,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p082_26" source="printed p. 82 (PDF p. 92)" original_root="ḍanga" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p082_26_root" standard_root="dranga">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p082_26" source="printed p. 82 (PDF p. 92)" original_root="ḍanga" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p082_26_root" swadesh_id="ferrell-paiwan:p082_26" standard_root="dranga">
         <FORM kindOf="original" notes="= ki-rivu-an">ḍ&lt;m&gt;a-ḍanga</FORM>
         <PHON kindOf="original">ɖmaɖaŋa</PHON>
         <FORM kindOf="standard">drmadranga</FORM>
@@ -228,7 +228,19 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p083_12" source="printed p. 83 (PDF p. 93); sub-entry" original_root="ḍapu" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p083_11" standard_root="drapu">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p083_11" source="printed p. 83 (PDF p. 93); root; filed under T, the mark of every line printed under it" original_root="ḍapu" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p083_11" standard_root="drapu">
+        <FORM kindOf="original">ḍapu</FORM>
+        <PHON kindOf="original">ɖapu</PHON>
+        <FORM kindOf="standard">drapu</FORM>
+        <PHON kindOf="standard">ɖapu</PHON>
+        <W id="Ferrell_1982_Paiwan_Dictionary_Eastern_p083_11.W1">
+            <FORM kindOf="original">ḍapu</FORM>
+            <PHON kindOf="original">ɖapu</PHON>
+            <FORM kindOf="standard">drapu</FORM>
+            <PHON kindOf="standard">ɖapu</PHON>
+        </W>
+    </S>
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p083_12" source="printed p. 83 (PDF p. 93); sub-entry" original_root="ḍapu" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p083_11" standard_root="drapu">
         <FORM kindOf="original">ma-ḍapu</FORM>
         <PHON kindOf="original">maɖapu</PHON>
         <FORM kindOf="standard">madrapu</FORM>
@@ -303,7 +315,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p087_17_T" source="printed p. 87 (PDF p. 97); root; printed with the marks T, W">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p087_17_T" source="printed p. 87 (PDF p. 97); root; printed with the marks T, W" swadesh_id="ferrell-paiwan:p087_17">
         <FORM kindOf="original" notes="= ɫaketj">ḍiu</FORM>
         <PHON kindOf="original">ɖiu</PHON>
         <FORM kindOf="standard">driu</FORM>
@@ -341,7 +353,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p096_02" source="printed p. 96 (PDF p. 106); root" original_root="guat" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p096_02" standard_root="guat">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p096_02" source="printed p. 96 (PDF p. 106); root" original_root="guat" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p096_02" swadesh_id="ferrell-paiwan:p096_02" standard_root="guat">
         <FORM kindOf="original" notes="= gadiw">guat</FORM>
         <PHON kindOf="original">guat</PHON>
         <FORM kindOf="standard">guat</FORM>
@@ -460,7 +472,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p101_01" source="printed p. 101 (PDF p. 111); root" original_root="ina" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p101_01" standard_root="ina">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p101_01" source="printed p. 101 (PDF p. 111); root" original_root="ina" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p101_01" swadesh_id="ferrell-paiwan:p101_01" standard_root="ina">
         <FORM kindOf="original" notes="= kina">ina</FORM>
         <PHON kindOf="original">ina</PHON>
         <FORM kindOf="standard">ina</FORM>
@@ -504,7 +516,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p108_05_T" source="printed p. 108 (PDF p. 118); root; printed with the marks T, Q" original_root="kala" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p108_05_T" standard_root="kala">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p108_05_T" source="printed p. 108 (PDF p. 118); root; printed with the marks T, Q" original_root="kala" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p108_05_T" swadesh_id="ferrell-paiwan:p108_05" standard_root="kala">
         <FORM kindOf="original" notes="= alay">kala</FORM>
         <PHON kindOf="original">kaɭa</PHON>
         <FORM kindOf="standard">kala</FORM>
@@ -543,7 +555,7 @@
             <PHON kindOf="standard">kaʦakaʦ</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p121_25" source="printed p. 121 (PDF p. 131); root" original_root="kipkip" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p121_25" standard_root="kipkip">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p121_25" source="printed p. 121 (PDF p. 131); root" original_root="kipkip" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p121_25" swadesh_id="ferrell-paiwan:p114_27" standard_root="kipkip">
         <FORM kindOf="original" notes="cf. kip">kipkip</FORM>
         <PHON kindOf="original">kipkip</PHON>
         <FORM kindOf="standard">kipkip</FORM>
@@ -556,7 +568,7 @@
             <PHON kindOf="standard">kipkip</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p126_19" source="printed p. 126 (PDF p. 136); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p126_19" source="printed p. 126 (PDF p. 136); root" swadesh_id="ferrell-paiwan:p126_19">
         <FORM kindOf="original" notes="= suɫa">kuli</FORM>
         <PHON kindOf="original">kuɭi</PHON>
         <FORM kindOf="standard">kuli</FORM>
@@ -646,7 +658,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p137_15" source="printed p. 137 (PDF p. 147); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p137_15" source="printed p. 137 (PDF p. 147); root" swadesh_id="ferrell-paiwan:p137_15">
         <FORM kindOf="original" notes="= navatj">ɫaves</FORM>
         <PHON kindOf="original">ʎavəs</PHON>
         <FORM kindOf="standard">ljaves</FORM>
@@ -659,7 +671,7 @@
             <PHON kindOf="standard">ʎavəs</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p137_36" source="printed p. 137 (PDF p. 147); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p137_36" source="printed p. 137 (PDF p. 147); root" swadesh_id="ferrell-paiwan:p137_36">
         <FORM kindOf="original" notes="= qutsapungan, ɫuguy">ɫavuan</FORM>
         <PHON kindOf="original">ʎavuan</PHON>
         <FORM kindOf="standard">ljavuan</FORM>
@@ -685,7 +697,7 @@
             <PHON kindOf="standard">ʎawʎaw</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p146_29" source="printed p. 146 (PDF p. 156); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p146_29" source="printed p. 146 (PDF p. 156); root" swadesh_id="ferrell-paiwan:p137_36">
         <FORM kindOf="original" notes="= qutsapungan">ɫuguy</FORM>
         <PHON kindOf="original">ʎuguj</PHON>
         <FORM kindOf="standard">ljuguy</FORM>
@@ -698,7 +710,7 @@
             <PHON kindOf="standard">ʎuguj</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p146_33" source="printed p. 146 (PDF p. 156); root" original_root="ɫukay" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p146_33" standard_root="ljukay">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p146_33" source="printed p. 146 (PDF p. 156); root" original_root="ɫukay" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p146_33" swadesh_id="ferrell-paiwan:p146_33" standard_root="ljukay">
         <FORM kindOf="original" notes="= ɫakay">ɫukay</FORM>
         <PHON kindOf="original">ʎukaj</PHON>
         <FORM kindOf="standard">ljukay</FORM>
@@ -711,7 +723,7 @@
             <PHON kindOf="standard">ʎukaj</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p148_21" source="printed p. 148 (PDF p. 158); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p148_21" source="printed p. 148 (PDF p. 158); root" swadesh_id="ferrell-paiwan:p148_21">
         <FORM kindOf="original" notes="= berung">ɫuva</FORM>
         <PHON kindOf="original">ʎuva</PHON>
         <FORM kindOf="standard">ljuva</FORM>
@@ -786,7 +798,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p170_10_T" source="printed p. 170 (PDF p. 180); root; printed with the marks T, Q">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p170_10_T" source="printed p. 170 (PDF p. 180); root; printed with the marks T, Q" swadesh_id="ferrell-paiwan:p170_10">
         <FORM kindOf="original" notes="= varukur">lutung</FORM>
         <PHON kindOf="original">ɭutuŋ</PHON>
         <FORM kindOf="standard">lutung</FORM>
@@ -889,7 +901,19 @@
             <PHON kindOf="standard">qaɭuvu</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p233_28" source="printed p. 233 (PDF p. 243); sub-entry" original_root="quɫizar" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p233_27" standard_root="quljizar">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p233_27" source="printed p. 233 (PDF p. 243); root; filed under T, the mark of every line printed under it" original_root="ɫizar" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p146_01_root" standard_root="ljizar">
+        <FORM kindOf="original">quɫizar</FORM>
+        <PHON kindOf="original">quʎizar</PHON>
+        <FORM kindOf="standard">quljizar</FORM>
+        <PHON kindOf="standard">quʎizar</PHON>
+        <W id="Ferrell_1982_Paiwan_Dictionary_Eastern_p233_27.W1">
+            <FORM kindOf="original">quɫizar</FORM>
+            <PHON kindOf="original">quʎizar</PHON>
+            <FORM kindOf="standard">quljizar</FORM>
+            <PHON kindOf="standard">quʎizar</PHON>
+        </W>
+    </S>
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p233_28" source="printed p. 233 (PDF p. 243); sub-entry" original_root="quɫizar" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p233_27" standard_root="quljizar">
         <FORM kindOf="original">quɫiza-ɫizar</FORM>
         <PHON kindOf="original">quʎizaʎizar</PHON>
         <FORM kindOf="standard">quljizaljizar</FORM>
@@ -978,7 +1002,7 @@
             <PHON kindOf="standard">raju</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p248_36" source="printed p. 248 (PDF p. 258); root" original_root="ruats" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p248_36" standard_root="ruac">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p248_36" source="printed p. 248 (PDF p. 258); root" original_root="ruats" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p248_36" swadesh_id="ferrell-paiwan:p248_36" standard_root="ruac">
         <FORM kindOf="original" notes="= uats">ruats</FORM>
         <PHON kindOf="original">ruaʦ</PHON>
         <FORM kindOf="standard">ruac</FORM>
@@ -991,7 +1015,7 @@
             <PHON kindOf="standard">ruaʦ</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p250_07" source="printed p. 250 (PDF p. 260); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p250_07" source="printed p. 250 (PDF p. 260); root" swadesh_id="ferrell-paiwan:p250_07">
         <FORM kindOf="original" notes="= kurung">rutuk</FORM>
         <PHON kindOf="original">rutuk</PHON>
         <FORM kindOf="standard">rutuk</FORM>
@@ -1004,7 +1028,7 @@
             <PHON kindOf="standard">rutuk</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p250_10" source="printed p. 250 (PDF p. 260); root" original_root="ruvu" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p250_10" standard_root="ruvu">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p250_10" source="printed p. 250 (PDF p. 260); root" original_root="ruvu" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p250_10" swadesh_id="ferrell-paiwan:p330_31" standard_root="ruvu">
         <FORM kindOf="original" notes="= vuvu-an; OD uvu-uvu; cf. also ka-uvu something tangled; qaruvu W things all in a mess; tjuruvu many people">ruvu</FORM>
         <PHON kindOf="original">ruvu</PHON>
         <FORM kindOf="standard">ruvu</FORM>
@@ -1017,7 +1041,7 @@
             <PHON kindOf="standard">ruvu</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p260_02" source="printed p. 260 (PDF p. 270); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p260_02" source="printed p. 260 (PDF p. 270); root" swadesh_id="ferrell-paiwan:p160_31">
         <FORM kindOf="original" notes="= likalik">sedsed</FORM>
         <PHON kindOf="original">sədsəd</PHON>
         <FORM kindOf="standard">sedsed</FORM>
@@ -1043,7 +1067,7 @@
             <PHON kindOf="standard">səduŋ</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p262_11" source="printed p. 262 (PDF p. 272); root" original_root="sema" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p262_11" standard_root="sema">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p262_11" source="printed p. 262 (PDF p. 272); root" original_root="sema" root_id="Ferrell_1982_Paiwan_Dictionary_Eastern_p262_11" swadesh_id="ferrell-paiwan:p262_11" standard_root="sema">
         <FORM kindOf="original" notes="= liḍaliḍ">sema</FORM>
         <PHON kindOf="original">səma</PHON>
         <FORM kindOf="standard">sema</FORM>
@@ -1081,7 +1105,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p264_12" source="printed p. 264 (PDF p. 274); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p264_12" source="printed p. 264 (PDF p. 274); root" swadesh_id="ferrell-paiwan:p264_12">
         <FORM kindOf="original" notes="= pa-tseris">seriḍ</FORM>
         <PHON kindOf="original">səriɖ</PHON>
         <FORM kindOf="standard">seridr</FORM>
@@ -1094,7 +1118,7 @@
             <PHON kindOf="standard">səriɖ</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p264_16" source="printed p. 264 (PDF p. 274); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p264_16" source="printed p. 264 (PDF p. 274); root" swadesh_id="ferrell-paiwan:p264_16">
         <FORM kindOf="original" notes="= serep">serup</FORM>
         <PHON kindOf="original">sərup</PHON>
         <FORM kindOf="standard">serup</FORM>
@@ -1260,7 +1284,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p289_17" source="printed p. 289 (PDF p. 299); root" original_root="kuḍang" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p124_17_root" standard_root="kudrang">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p289_17" source="printed p. 289 (PDF p. 299); root" original_root="kuḍang" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p124_17_root" swadesh_id="ferrell-paiwan:p289_17" standard_root="kudrang">
         <FORM kindOf="original">tjakuḍang</FORM>
         <PHON kindOf="original">cakuɖaŋ</PHON>
         <FORM kindOf="standard">tjakudrang</FORM>
@@ -1388,7 +1412,7 @@
             <PHON kindOf="standard">vaʎəcuk</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p348_03" source="printed p. 348 (PDF p. 358); root" original_root="tseqel" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p315_18_root" standard_root="ceqel">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p348_03" source="printed p. 348 (PDF p. 358); root" original_root="tseqel" root_id="Ferrell_1982_Paiwan_Dictionary_Central_p315_18_root" swadesh_id="ferrell-paiwan:p348_03" standard_root="ceqel">
         <FORM kindOf="original" notes="= ḍeqer">vetseqel</FORM>
         <PHON kindOf="original">vəʦəqəɭ</PHON>
         <FORM kindOf="standard">veceqel</FORM>
@@ -1439,7 +1463,7 @@
             </M>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p355_07" source="printed p. 355 (PDF p. 365); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p355_07" source="printed p. 355 (PDF p. 365); root" swadesh_id="ferrell-paiwan:p355_07">
         <FORM kindOf="original" notes="= vurati">vurasi</FORM>
         <PHON kindOf="original">vurasi</PHON>
         <FORM kindOf="standard">vurasi</FORM>
@@ -1478,7 +1502,7 @@
             <PHON kindOf="standard">vuʦəɭaj</PHON>
         </W>
     </S>
-    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p357_06" source="printed p. 357 (PDF p. 367); root">
+    <S id="Ferrell_1982_Paiwan_Dictionary_Eastern_p357_06" source="printed p. 357 (PDF p. 367); root" swadesh_id="ferrell-paiwan:p357_06">
         <FORM kindOf="original" notes="= kuka">vuyu</FORM>
         <PHON kindOf="original">vuju</PHON>
         <FORM kindOf="standard">vuyu</FORM>

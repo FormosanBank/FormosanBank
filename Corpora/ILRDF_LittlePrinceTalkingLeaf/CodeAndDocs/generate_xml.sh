@@ -93,6 +93,9 @@ done
 # disappears from XML/ too (nothing stale survives a rebuild).
 rm -rf "$CORPUS/XML"; cp -r "$STAGE/XML" "$CORPUS/XML"
 
+# swadesh_id (POL-069): the source's own cross-language equivalents; see the script.
+"$PY" "$HERE/add_swadesh_ids.py"
+
 # Provenance (POL-052): which FormosanBank commit produced these bytes. Reporting
 # only — nothing reads it to decide what to do.
 "$PY" - "$FB" "$HERE/provenance.json" <<'PYEOF'

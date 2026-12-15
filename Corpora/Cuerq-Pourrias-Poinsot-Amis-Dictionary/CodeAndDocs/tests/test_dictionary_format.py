@@ -280,14 +280,36 @@ def test_known_entries():
 
 
 def test_no_two_definition_less_records_of_one_spelling_in_one_dialect():
-    dialect = {"unmarked": "Xiuguluan", "F": "Xiuguluan", "T": "Xiuguluan"}
+    # the F, T and unmarked records (one dialect, Xiuguluan) are in one file, so this also checks that file
     seen = {}
-    for path, _, s in entries():
+    for _, root, s in entries():
         if s.find("TRANSL") is None:
-            label = re.search(r"poinsot_chinese_(.+)_headwords", path).group(1)
-            key = (dialect.get(label, label), s.find("FORM").text)
+            key = (root.get("dialect"), s.find("FORM").text)
             assert key not in seen, (key, seen.get(key), s.get("id"))
             seen[key] = s.get("id")
+
+
+def test_published_files_one_pair_per_dialect_and_subdialect_per_record():
+    # maintainer, 2026-12-15: "A. Rebuild Poinsot one file per dialect"; {F} "A. 鳳林", {T} 富田,
+    # "B. No subdialect on unmarked entries" (POL-067)
+    names = sorted(str(p.relative_to(XML_DIR)) for p in XML_DIR.rglob("*.xml"))
+    assert names == ["Amis/poinsot_chinese_Coastal_headwords.xml",
+                     "Amis/poinsot_chinese_N_examples.xml", "Amis/poinsot_chinese_N_headwords.xml",
+                     "Amis/poinsot_chinese_S_examples.xml", "Amis/poinsot_chinese_S_headwords.xml",
+                     "Amis/poinsot_chinese_Xiuguluan_examples.xml", "Amis/poinsot_chinese_Xiuguluan_headwords.xml",
+                     "Sakizaya/poinsot_chinese_Z_examples.xml", "Sakizaya/poinsot_chinese_Z_headwords.xml"]
+    want = {"F": "鳳林", "T": "富田"}
+    labels = set()
+    for path in sorted(XML_DIR.rglob("*.xml")):
+        root = etree.parse(str(path)).getroot()
+        for s in root.iter("S"):
+            label = s.get("id").split("-", 1)[0]
+            labels.add((path.name, label))
+            for el in s:
+                if el.tag in ("FORM", "TRANSL"):
+                    assert el.get("subdialect") == want.get(label), (s.get("id"), el.tag, el.get("subdialect"))
+    assert {l for n, l in labels if n.startswith("poinsot_chinese_Xiuguluan_")} == {"F", "T", "unmarked"}
+    assert not {l for n, l in labels if not n.startswith("poinsot_chinese_Xiuguluan_")} & {"F", "T", "unmarked"}
 
 
 def test_ruled_record_fixes():

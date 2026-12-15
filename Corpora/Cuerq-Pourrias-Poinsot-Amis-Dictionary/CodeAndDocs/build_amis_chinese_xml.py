@@ -9,10 +9,14 @@ Sources (committed under CodeAndDocs/, pinned by commit and SHA-256; CodeAndDocs
 
 Rulings this build follows are quoted in FormosanBank/claudeplans/sweep-qa-decision-log.md
 ("Poinsot" entries of 2026-10-16/17). In short:
-  * one file pair (headwords, examples) per source label S, N, F, T, Z and "unmarked";
+  * one file pair (headwords, examples) per dialect: S, N, Z and Coastal each have their own; F, T and "unmarked"
+    share one Xiuguluan pair (maintainer, 2026-12-15: "A. Rebuild Poinsot one file per dialect");
     Z -> XML/Sakizaya (szy, dialect Sakizaya); the rest -> XML/Amis (ami);
     N -> dialect Southern (FormosanBank's label for 南勢 Amis); S -> dialect unknown (maintainer, 2026-12-01:
     "We're going to treat his "Southern" as "unknown""); F, T, unmarked -> dialect Xiuguluan;
+    in the Xiuguluan pair the T records carry subdialect="富田" and the F records subdialect="鳳林" on every FORM and
+    TRANSL (POL-067; maintainer, 2026-12-15, "富田 (Recommended)" and "A. 鳳林"); unmarked records carry none
+    (maintainer, 2026-12-15, "B. No subdialect on unmarked entries");
   * an item marked with several dialects goes to each of their files; a reading marked for one
     dialect gets its own entry in that file only;
   * one S per defined form (derived forms and equivalents); a root is never an entry, and is named
@@ -55,6 +59,13 @@ DIALECT_CODES = ("S", "N", "F", "T", "Z")
 LABELS = DIALECT_CODES + ("unmarked", "Coastal")
 FILE_DIALECT = {"S": "unknown", "N": "Southern", "F": "Xiuguluan", "T": "Xiuguluan",
                 "unmarked": "Xiuguluan", "Z": "Sakizaya", "Coastal": "Coastal"}
+# The file each label's records are written to: F, T and unmarked (all Xiuguluan) share one file pair
+# (maintainer, 2026-12-15: "A. Rebuild Poinsot one file per dialect"); every other label has its own.
+FILE_OF_LABEL = {"F": "Xiuguluan", "T": "Xiuguluan", "unmarked": "Xiuguluan"}
+FILES = tuple(dict.fromkeys(FILE_OF_LABEL.get(label, label) for label in LABELS))
+# POL-067: the variety within the dialect, written on every FORM and TRANSL of the label's records
+# (maintainer, 2026-12-15: "富田 (Recommended)" for {T}, "A. 鳳林" for {F}; unmarked records carry none)
+SUBDIALECT = {"F": "鳳林", "T": "富田"}
 BORROWING = {"J": "Japanese", "Tw": "Hokkien", "Ch": "Mandarin", "英語": "English",
              "希臘文": "Greek", "希伯來語": "Hebrew"}
 PLACE_LABELS = {"豐濱", "玉里", "光復鄉", "Tingalaw"}
@@ -1250,31 +1261,38 @@ def attach_french(records: list[Record], entries: list[Entry], source_lines: dic
 
 # ------------------------------------------------------------------ writing
 
-def file_path(out_dir: Path, label: str, kind: str) -> Path:
-    folder = "Sakizaya" if label == "Z" else "Amis"
-    return out_dir / folder / f"poinsot_chinese_{label}_{kind}.xml"
+def file_path(out_dir: Path, name: str, kind: str) -> Path:
+    """name: a file of FILES ("Xiuguluan" for the F, T and unmarked records, otherwise the label)."""
+    folder = "Sakizaya" if name == "Z" else "Amis"
+    return out_dir / folder / f"poinsot_chinese_{name}_{kind}.xml"
 
 
 def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], int]:
     src_commit = SOURCE_TXT_COMMIT
     db_commit = SOURCE_DB_COMMIT
     counts = {}
-    for label in LABELS:
+    for name in FILES:
+        labels = [label for label in LABELS if FILE_OF_LABEL.get(label, label) == name]
+        dialects = {FILE_DIALECT[label] for label in labels}
+        assert len(dialects) == 1, (name, labels)      # one file pair per dialect
+        dialect = dialects.pop()
+        label_text = (f"source label {labels[0]}" if len(labels) == 1 else
+                      "source labels " + ", ".join(labels[:-1]) + f" and {labels[-1]}")
         for kind in ("headwords", "examples"):
             root = ET.Element("TEXT", {
-                "id": f"poinsot_chinese_{label}_{kind}",
+                "id": f"poinsot_chinese_{name}_{kind}",
                 "citation": CITATION,
                 "BibTeX_citation": BIBTEX,
                 "copyright": COPYRIGHT,
-                XML_LANG: "szy" if label == "Z" else "ami",
+                XML_LANG: "szy" if name == "Z" else "ami",
                 "source": (f"wildjcrt/amis-chinese-poinsot-onefile@{src_commit} pourrias-poinsot.txt; printed page/line "
-                           f"from miaoski/amis-chinese-poinsot@{db_commit} toufu.sq3; source label {label}"),
-                "glottocode": "saki1247" if label == "Z" else "amis1246",
-                "dialect": FILE_DIALECT[label],
+                           f"from miaoski/amis-chinese-poinsot@{db_commit} toufu.sq3; {label_text}"),
+                "glottocode": "saki1247" if name == "Z" else "amis1246",
+                "dialect": dialect,
             })
             if kind == "headwords":
                 root.set("dictionary", "yes")
-            mine = [r for r in records if r.label == label and r.kind == kind]
+            mine = [r for r in records if r.label in labels and r.kind == kind]
             if not mine:
                 continue        # no empty files (Coastal has head words only); the tests list the expected files
             mine.sort(key=lambda r: r.sid)
@@ -1317,11 +1335,15 @@ def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], i
                         attrs["ver"] = "alt"
                     t = ET.SubElement(s, "TRANSL", attrs)
                     t.text = fr
-            path = file_path(out_dir, label, kind)
+                if r.label in SUBDIALECT:
+                    for el in s:
+                        if el.tag in ("FORM", "TRANSL"):
+                            el.set("subdialect", SUBDIALECT[r.label])
+            path = file_path(out_dir, name, kind)
             path.parent.mkdir(parents=True, exist_ok=True)
             ET.indent(root, space="  ")
             path.write_bytes(ET.tostring(root, encoding="utf-8", xml_declaration=True) + b"\n")
-            counts[(label, kind)] = len(mine)
+            counts[(name, kind)] = len(mine)
     return counts
 
 

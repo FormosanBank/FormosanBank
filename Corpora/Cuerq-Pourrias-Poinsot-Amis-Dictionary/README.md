@@ -18,15 +18,35 @@ as Southern (FormosanBank's label for 南勢 Amis), {S} as unknown (see "Notes a
 entries as Xiuguluan, and two readings labelled with places on the coast
 (豐濱, Tingalaw) as Coastal.
 
-13 files under `XML/`, one head-word file and one example file per source label:
+The {F}, {T} and unmarked entries are one file pair, `XML/Amis/poinsot_chinese_Xiuguluan_*.xml` (maintainer,
+2026-12-15: "A. Rebuild Poinsot one file per dialect"). Each `S` keeps the book's label as the first part of its id
+(`F-…`, `T-…`, `unmarked-…`), and the {F} and {T} entries name their variety in `subdialect` on every `FORM` and
+`TRANSL` (POL-067):
+
+| Label in the book | Meaning (book's own key) | `subdialect` | `S` (head words + examples) |
+|---|---|---|---|
+| {F} | 鳳林話 | 鳳林 | 1,020 (958 + 62) |
+| {T} | 富田語 | 富田 | 384 (349 + 35) |
+| (none) | — | none | 22,698 (18,788 + 3,910) |
+
+- 富田 is the book's own name for the variety, and the book places it at Tafalong (太巴塱), in Guangfu (光復鄉):
+  "Tafalog：花蓮縣光復鄉富田村". Maintainer, 2026-12-15: "Let's assume Tafalong and Fata'an are Xiuguluan, but use the
+  subdialect mechanism as suggested", with the value 富田, the book's own name.
+- 鳳林 is the place name in the book's 鳳林話, without 話 (maintainer, 2026-12-15: "A. 鳳林").
+- Unmarked entries carry no `subdialect`: the book gives them to no single variety (maintainer, 2026-12-15:
+  "B. No subdialect on unmarked entries").
+
+No other file carries the attribute. An item the book gives to more than one of these labels is one `S` per label,
+each with its own id and the same text: 34 head words marked both {F} and {T} (two `S` each), and 62 examples printed
+under head words of more than one label (two or three `S` each).
+
+9 files under `XML/`, one head-word file and one example file per dialect:
 
 | Label in the book | Meaning (book's own key) | Files | `xml:lang` | `dialect` |
 |---|---|---|---|---|
 | {S} | 南方話 | `XML/Amis/poinsot_chinese_S_*.xml` | ami | unknown |
 | {N} | 北方話 | `XML/Amis/poinsot_chinese_N_*.xml` | ami | Southern |
-| {F} | 鳳林話 | `XML/Amis/poinsot_chinese_F_*.xml` | ami | Xiuguluan |
-| {T} | 富田語 | `XML/Amis/poinsot_chinese_T_*.xml` | ami | Xiuguluan |
-| (none) | — | `XML/Amis/poinsot_chinese_unmarked_*.xml` | ami | Xiuguluan |
+| {F}, {T}, (none) | 鳳林話, 富田語, — | `XML/Amis/poinsot_chinese_Xiuguluan_*.xml` | ami | Xiuguluan |
 | {豐濱}, {Tingalaw} | places | `XML/Amis/poinsot_chinese_Coastal_headwords.xml` (2 entries; no examples) | ami | Coastal |
 | {Z} | Zakiraya 話 | `XML/Sakizaya/poinsot_chinese_Z_*.xml` | szy | Sakizaya |
 
@@ -81,7 +101,7 @@ head-word entry names its root in `original_root`, `standard_root` and `root_id`
 [Notes and caveats](#notes-and-caveats)): 12,253 entries have root attributes, 4,740 of them as their own root (the 2,841 root records and 1,899 others), and
 11,163 have none.
 
-`S` ids name the file's label and the source line: `<label>-L<line>-<nn>` for head words, `<label>-L<line>-e<nn>` for
+`S` ids name the book's label (`S`, `N`, `F`, `T`, `Z`, `unmarked` or `Coastal`) and the source line: `<label>-L<line>-<nn>` for head words, `<label>-L<line>-e<nn>` for
 examples (with `-1`, `-2` for alternative sentences), `-s<part>` after the line number for an entry split off a source
 line, `-r<nn>` in place of the number for the record of a root that has no entry of its own (on the first line that
 names it), and `<label>-FR-<French id>` for French entries kept separate.
@@ -151,7 +171,7 @@ the one whose definition shares the most with it.
 | 10 | Step 7 again for the roots not yet mapped. | 179 mapped (89; 90); 31 entries their own root |
 | 11 | The equivalents still held back become entries, each first tried against the entries made just before it. | 3,013 entries; 196 merged |
 | 12 | Step 7 again. | 751 mapped (519; 232); 2 by the table below; 399 entries their own root |
-| 13 | A named root still unmapped gets a record with a form and no translation, one per spelling in each dialect (the unmarked, F and T files are one dialect). The record is in the unmarked file if an entry there names the root, otherwise in the file of the first entry that names it. | 2,841 records (239 spelled like an entry whose definition is unrelated; 48 named from more than one file of a dialect) |
+| 13 | A named root still unmapped gets a record with a form and no translation, one per spelling in each dialect (the unmarked, F and T entries are one dialect). The record takes the label unmarked if an unmarked entry names the root, otherwise the label of the first entry that names it; its id and `subdialect` follow that label. | 2,841 records (239 spelled like an entry whose definition is unrelated; 48 named from more than one label of a dialect) |
 
 An entry that names no root and is the root of nothing has no root attributes (11,163 entries). A phrase of several words is never a root: the 26 entries whose book root is a
 phrase (`paao ao` under `ao ao`) take no root from it, and no entry of several words is its own root. Where the book
@@ -222,14 +242,15 @@ no validator. `refresh_source.sh` needs GitHub access; it is never called by `ge
    "uncertain; need to check"); splits off the entries marked `split` in `data/line_splits.tsv` (158; it stops if a
    split point is no longer found); adds the 59 lines of `data/restored_lines.tsv`; closes dangling parentheses; drops
    the 10 lines of `data/exclusions.tsv`; parses each entry into head forms, senses and examples; assigns each item to
-   its label's file; merges alternative forms (except the pairs of `data/alternates_kept_apart.tsv`, 4); applies
+   its label; merges alternative forms (except the pairs of `data/alternates_kept_apart.tsv`, 4); applies
    `data/card_rulings.json` (32 lines) and `data/record_fixes.json` (33 fixes on 32 lines); attaches French pages 1–4
    from `data/french_pages_1_4.json` and `data/french_decisions.tsv`; puts the head-word records into the dictionary
-   format (`dictionary_format.py`, described under "How the build reads the book"); and writes one file per label and
-   kind (head words, examples), skipping empty ones. `--report <file>` writes what the dictionary-format step did to
+   format (`dictionary_format.py`, described under "How the build reads the book"); and writes one file per dialect and
+   kind (head words, examples), skipping empty ones; the {F}, {T} and unmarked records go to the Xiuguluan pair, the
+   {F} and {T} records with their `subdialect`. `--report <file>` writes what the dictionary-format step did to
    each record, as CSV. Every `TEXT` gets the citation, BibTeX citation, `copyright="CC BY-NC 4.0"`,
    `xml:lang` (`ami`, or `szy` for {Z}), glottocode, dialect, and a `source` attribute naming both pinned commits and
-   the label. The SHA-256 of the two source files is checked by the corpus tests, not by the build. The rules it
+   the label or labels. The SHA-256 of the two source files is checked by the corpus tests, not by the build. The rules it
    applies are listed under "How the build reads the book" below.
 2. `QC/cleaning/apply_manual_edits.py` (a no-op: there are no manual edits). Flags: `--corpora_path <staging>/XML
    --manual_file CodeAndDocs/manual_edits.xml --allow-missing`. There is no `CodeAndDocs/manual_edits.xml`, so it
@@ -278,11 +299,11 @@ All the rules below were set by the maintainer, card by card, on the decision pa
   read that has no row stops the build. Every table row names an id and the text it expects, and the build stops if a row
   no longer matches.
 - **Dialect markers.** Before the colon, a marker belongs to its `=` group. After the colon, it belongs to its `；` piece.
-  An item marked with several dialects goes into each of their files, and a reading marked for one dialect goes into
-  that file only.
+  An item marked with several dialects gets one `S` under each of their labels, and a reading marked for one dialect
+  gets an `S` under that label only.
 - **Inheritance.** Words written after the colon of a marked head word, with no marker of their own, take the head
   word's dialect. Example: `ciyak - {N}：西瓜：cak, lidaw, kacawas, sinar` puts all five in the N file.
-- **Alternative forms.** Within one entry and one dialect file, forms that differ by at most 2 characters and have
+- **Alternative forms.** Within one entry and one label, forms that differ by at most 2 characters and have
   identical translations become one `S`. The first form is the main `FORM`, the others `FORM ver="alt"`. A form with
   notes of its own, such as a borrowing marker, is not merged.
 - **Borrowings.** {J} → note "Japanese borrowing", {Tw} → "Hokkien borrowing", {Ch} → "Mandarin borrowing", and so on.
@@ -383,7 +404,7 @@ It reads the tree as it is before the dictionary-format step, which it builds in
 `CodeAndDocs/tests/test_source_accounting.py` checks that every one of the source's 17,930 lines is in `XML/` (17,178),
 rejected with a reason (64: 10 ruled exclusions in `exclusions.tsv`, 54 printed continuations joined to the line
 above in `line_wraps.tsv`), or a line whose every record the dictionary-format step removed or combined into another
-line's entry (688, named in that step's report). Current result: **94 of 96 pass**. The 2 failing tests
+line's entry (688, named in that step's report). Current result: **97 of 99 pass**. The 2 failing tests
 (`test_mixed_marker_pieces_are_accounted_for`, `test_every_item_in_a_dialect_file_was_marked_with_that_dialect`) are the
 25 unruled mixed-marker lines listed under “Known gaps” in Notes and caveats. They are expected to fail until those lines are decided.
 

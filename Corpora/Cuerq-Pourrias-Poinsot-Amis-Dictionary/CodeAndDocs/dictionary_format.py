@@ -33,7 +33,8 @@ is checked to point to a head-word (dictionary) record.
 are at least a third of the characters of the shorter definition. "Overlap by a fifth": they share a character, and
 the shared characters are at least a fifth of the shorter definition. Where a form could go to several entries, it
 goes to the one whose definition overlaps most. A merge never repeats a definition. Forms are matched within their
-own file; roots are looked for in the entry's own file first, then in the others.
+own source label (S, N, F, T, Z, unmarked, Coastal; F, T and unmarked share one file pair but stay apart here); roots
+are looked for under the entry's own label first, then under the others.
 
 Every table row names an id and the text it expects; a row that no longer matches stops the build.
 """
@@ -441,8 +442,8 @@ def step11(left: list, run: Run) -> None:
             run.counts["11 set-aside equivalents made entries"] += 1
 
 
-# The dialect of each file (build_amis_chinese_xml.FILE_DIALECT; a test keeps the two the same). unmarked, F and T are
-# all Xiuguluan.
+# The dialect of each source label (build_amis_chinese_xml.FILE_DIALECT; a test keeps the two the same). unmarked, F
+# and T are all Xiuguluan, and their records are written to one file pair.
 FILE_DIALECT = {"S": "unknown", "N": "Southern", "F": "Xiuguluan", "T": "Xiuguluan",
                 "unmarked": "Xiuguluan", "Z": "Sakizaya", "Coastal": "Coastal"}
 FILE_ORDER = ("unmarked", "F", "T", "N", "S", "Z", "Coastal")
@@ -451,8 +452,8 @@ FILE_ORDER = ("unmarked", "F", "T", "N", "S", "Z", "Coastal")
 def step13(run: Run) -> list:
     """One root record per spelling per dialect (2026-12-11: "Confirm that we don't have cases with 2 same-spelling
     roots that lack definitions. Those should be merged"; "cross-dialect repeats are fine. Those are separate
-    dictionaries anyway."). The record goes in the unmarked file if an entry there names the root, otherwise in the
-    file of the first entry, in source order, that names it."""
+    dictionaries anyway."). The record takes the label unmarked if an unmarked entry names the root, otherwise the
+    label of the first entry, in source order, that names it."""
     def order(r) -> tuple:
         m = re.match(r"L(\d{5})", line_tag(r.sid))
         return (int(m.group(1)) if m else 0, line_tag(r.sid), FILE_ORDER.index(r.label), r.sid)
