@@ -1161,3 +1161,22 @@ def test_C029_math_tilde_and_wave_dash_become_ascii(
     transl = _transl_texts(work)
     assert transl[0] == "RED~walk"
     assert "∼" not in " ".join(orig + transl)
+
+
+def test_original_root_apostrophes_are_straightened_like_the_entry(tmp_path):
+    """A dictionary entry's original_root gets the POL-010 apostrophe canonicalization its root's FORM gets, so the
+    root keeps matching its own entry (V167 root_exists)."""
+    d = tmp_path / "XML"
+    d.mkdir()
+    (d / "dict.xml").write_text(
+        '<TEXT id="t" xml:lang="ami" dictionary="yes">'
+        '<S id="r"><FORM kindOf="original">ma\u2019ulah</FORM></S>'
+        '<S id="d" original_root="ma\u2019ulah,ka\u02bcen" root_id="r,k"><FORM kindOf="original">mi-ma\u2019ulah</FORM></S>'
+        '<S id="k"><FORM kindOf="original">ka\u02bcen</FORM></S>'
+        '</TEXT>', encoding="utf-8")
+    proc = _run_clean(tmp_path)
+    assert proc.returncode == 0, proc.stderr
+    root = etree.parse(str(d / "dict.xml")).getroot()
+    forms = {s.get("id"): s.find("FORM").text for s in root.iter("S")}
+    assert forms == {"r": "ma'ulah", "d": "mi-ma'ulah", "k": "ka'en"}
+    assert root.find(".//S[@id='d']").get("original_root") == "ma'ulah,ka'en"
