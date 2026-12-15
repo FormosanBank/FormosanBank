@@ -18,6 +18,11 @@ as Southern (FormosanBank's label for 南勢 Amis), {S} as unknown (see "Notes a
 entries as Xiuguluan, and two readings labelled with places on the coast
 (豐濱, Tingalaw) as Coastal.
 
+The {T} files carry `subdialect="富田"` on every FORM and TRANSL (POL-067): 富田 is the book's own name for the variety,
+and the book places it at Tafalong (太巴塱), in Guangfu (光復鄉): "Tafalog：花蓮縣光復鄉富田村". Maintainer, 2026-12-15:
+"Let's assume Tafalong and Fata'an are Xiuguluan, but use the subdialect mechanism as suggested", with the value 富田,
+the book's own name. No other file carries the attribute.
+
 13 files under `XML/`, one head-word file and one example file per source label:
 
 | Label in the book | Meaning (book's own key) | Files | `xml:lang` | `dialect` |
