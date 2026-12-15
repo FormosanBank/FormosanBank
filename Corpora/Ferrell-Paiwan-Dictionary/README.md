@@ -102,7 +102,7 @@ PL."
 
 ## Notes and caveats
 
-- **Roots.** A dictionary record that has a root names it in `original_root` (and `standard_root`) and the id of the root's own record in `root_id`. A line printed under a margin heading has that heading as its root. A heading the book cross-lists under another root (`naw : djanaw`) has that root; cross-listed under several roots, it lists them all, separated by commas. Any other heading is its own root where another record has it as its root (2,946 records), and has no root attributes where none does (1,345). A root the book prints with no definition, or only as the left side of a cross-listing, has a record with a FORM and no TRANSL.
+- **Roots.** A dictionary record that has a root names it in `original_root` (and `standard_root`) and the id of the root's own record in `root_id`. A line printed under a margin heading has that heading as its root. A heading the book cross-lists under another root (`naw : djanaw`) has that root; cross-listed under several roots, it lists them all, separated by commas. Any other heading is its own root where another record has it as its root (2,946 records), and has no root attributes where none does (1,344). A root the book prints with no definition, or only as the left side of a cross-listing, has a record with a FORM and no TRANSL.
 - **Numbered homograph headings.** `abar (1)` and `abar (2)` are both `original_root="abar"`; `root_id` says which one a line is printed under.
 - **Morphemes come from Ferrell's hyphens and infix marks, and are not glossed.** Every record has a W tier; a word gets Ms only where Ferrell marks its morpheme boundaries, so a word without Ms may still have several morphemes. The book glosses whole entries, not morphemes, so neither the Ms nor the Ws of a dictionary record have a TRANSL (the record's translation is on the S).
 - **Affixes have no record.** The book's affix headings (`ka-`, `-an`, `/m/`) and the affixes cited in the grammar sketch are left out. A short bound form glossed in plain words (`ru-` "to do habitually", `ke-` "to eat, consume, drink") is left out where it was judged an affix and kept where it was judged a bound root; the list is `CodeAndDocs/source/affix_rulings.tsv`. A bound form that is kept (`ki-` "get, obtain (thing)", `-maza` "here") carries `bound="yes"` on its record. A word printed under an affix heading has no root, unless the line itself prints one in parentheses.
@@ -214,6 +214,11 @@ stops if a row no longer matches.
      (14 lines).
    - A sense marked for another source (`small bird (sp.); W puppy`) is a
      record of its own in that source's file (494 definitions, 500 records). A
+     sense that is that source's word with a gloss of its own (`mayar :
+     saɫumayar crayfish; Q taɫumayar small shrimp or lobster`) is a record
+     of that word; where the book also prints the word as an entry of its own,
+     in the same source with the same definition, the two are one record, the
+     entry, with the root of the line the word was cited on (1). A
      line printed with two source marks (`T/Q`) is one record per mark (8).
    - Each record is filed by its source mark (see Languages and dialects); 4
      records are filed by `dialect_overrides.tsv`, and the records of 449
@@ -235,8 +240,8 @@ stops if a row no longer matches.
    either edge, or is an infix alone, gets `bound="yes"`.
 
    *Words and morphemes.*
-   - Every record has a W tier, one W per word of its form (15,050 W in
-     13,353 records). A token with no letter (`...`) is not a word.
+   - Every record has a W tier, one W per word of its form (15,049 W in
+     13,352 records). A token with no letter (`...`) is not a word.
    - A word Ferrell writes with morpheme boundaries gets an M tier from them
      (7,626 words, 19,024 M): `ri-adam-an` gives `ri`, `adam`, `an`; an infix
      gives the host with `-` where the infix goes, then the infix:
@@ -255,7 +260,7 @@ stops if a row no longer matches.
    *Roots* (`original_root`, `root_id`).
    - A sub-entry's root is its heading. A heading that is the root of another
      record is its own root (2,946); a heading that is the root of no other
-     record has no root attributes (1,345).
+     record has no root attributes (1,344).
    - The record made from a cross-listing `x : y` has root `x`; so does `y`'s
      own entry, where it has one. Cross-listed under several roots, an entry
      lists them all (71 records). Where the margin word is the longer one
