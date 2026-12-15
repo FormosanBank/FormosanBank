@@ -88,8 +88,8 @@ Amis/Coastal_Amis.xml	69	keep	icowaay	entry	icowaay	Learning Vocab Level 1		哪�
 Amis/Coastal_Amis.xml	70	keep	icowa	entry	icowa	Learning Vocab Level 1		哪裡		where		keep				03-07	identical
 Amis/Coastal_Amis.xml	71	keep	nimaay	entry	nimaay	Learning Vocab Level 4		是誰的		Whose is it?		keep				03-08	identical
 Amis/Coastal_Amis.xml	72	keep	mamanay	entry	mamanay	Learning Vocab Level 1		怎麼		what		keep				03-09	identical
-Amis/Coastal_Amis.xml	73	keep	pina	entry	pina	Learning Vocab Level 1 | 數物		多少(歲；物)		how much		keep				03-10	r13-v (site form); Chinese in the form -> notes
-Amis/Coastal_Amis.xml	74	keep	papina	entry	papina	Learning Vocab Level 1 | 數人		多少(程度大小)		how much (degree size)		keep				03-11	r13-v (site form); Chinese in the form -> notes
+Amis/Coastal_Amis.xml	73	keep	pina	entry	pina	Learning Vocab Level 1		多少(歲；物)	數物	how much		keep				03-10	r13-v (site form); Chinese in the form -> notes
+Amis/Coastal_Amis.xml	74	keep	papina	entry	papina	Learning Vocab Level 1		多少(程度大小)	數人	how much (degree size)		keep				03-11	r13-v (site form); Chinese in the form -> notes
 Amis/Coastal_Amis.xml	75	keep	sakacowa	entry	sakacowa	Learning Vocab Level 1		什麼地方		where		keep				03-12	identical
 Amis/Coastal_Amis.xml	76	keep	ihacowa	entry	ihacowa	Learning Vocab Level 1	"[[""hacowa"", ""指何時""]]"	何時(已發生)		when (has happened)		keep				03-13	identical; r15-rem3
 Amis/Coastal_Amis.xml	76-r1	new		remark	hakowa	ePark remark | 指多少。		何時(已發生)		when (has happened)		none					remark
@@ -1432,7 +1432,7 @@ Amis/Hengchun_Amis.xml	37-r1	new		remark	cakahakowa	ePark remark		沒多少				n
 Amis/Hengchun_Amis.xml	38	keep	kinacecay	entry	kinacecay	Learning Vocab Level 3		一次		once		keep				01-39	identical
 Amis/Hengchun_Amis.xml	39	keep	faliling/lolong	entry	faliling	Learning Vocab Level 3 | 一串香蕉cecay faliling 一把cecay lolong		一串(香蕉)		bunch		untranscribed				01-40	r13-v (site form); r13-z (site Chinese); r13-rem (other -> notes)
 Amis/Hengchun_Amis.xml	40	keep	kalopinaloma	entry	kalopinaloma	Learning Vocab Level 3		種類		kind		keep				01-41	identical
-Amis/Hengchun_Amis.xml	41	keep	mala'api/malakapi	entry	mala'api	Learning Vocab Level 3 | 一雙mala’api 一對malakapi	"[[""malakapi"", """"]]"	一對		pair		untranscribed				01-42	r13-v-apos (no change); r13-z (site Chinese); r13-rem (other -> notes)
+Amis/Hengchun_Amis.xml	41	keep	mala'api/malakapi	entry	mala'api	Learning Vocab Level 3 | 一雙mala’api 一對malakapi	"[[""malakapi"", """"]]"	一對		pair		keep				01-42	r13-v-apos (no change); r13-z (site Chinese); r13-rem (other -> notes)
 Amis/Hengchun_Amis.xml	42	keep	maemin/mapolong	entry	maemin	Learning Vocab Level 1		全部		entire		untranscribed				01-43	identical
 Amis/Hengchun_Amis.xml	42-2	new		slash	mapolong	Learning Vocab Level 1		全部		entire		none				01-43	slash
 Amis/Hengchun_Amis.xml	43	keep	miming	entry	miming	Learning Vocab Level 3		一點點		a little bit		keep				01-44	identical; r13-z (site Chinese)
@@ -1517,7 +1517,7 @@ Amis/Hengchun_Amis.xml	104	keep	fai	entry	fai	Learning Vocab Level 1 | renaf/cok
 Amis/Hengchun_Amis.xml	105	keep	ngangan	entry	ngangan	Learning Vocab Level 1		名字		name		keep				05-01	identical
 Amis/Hengchun_Amis.xml	106	keep	fa'inayan a wawa	entry	fa'inayan a wawa	Learning Vocab Level 1		男孩		boy		keep				05-02	r13-v-apos (no change)
 Amis/Hengchun_Amis.xml	107	keep	fafahiyan a wawa	entry	fafahiyan a wawa	Learning Vocab Level 1		女孩		girl		keep				05-03	identical
-Amis/Hengchun_Amis.xml	108	keep	widang/idang	entry	widang	Learning Vocab Level 1	"[[""idang"", """"]]"	朋友		friend		untranscribed				05-04	identical
+Amis/Hengchun_Amis.xml	108	keep	widang/idang	entry	widang	Learning Vocab Level 1	"[[""idang"", """"]]"	朋友		friend		keep				05-04	identical
 Amis/Hengchun_Amis.xml	109	keep	kaemangat/wawa	entry	kaemangat	Learning Vocab Level 1 | wawa 為孩子的統稱		孩童		child		untranscribed				05-05	identical; r15-rem3
 Amis/Hengchun_Amis.xml	109-2	new		slash	wawa	Learning Vocab Level 1		孩童		child		none				05-05	slash
 Amis/Hengchun_Amis.xml	110	keep	malitengay	entry	malitengay	Learning Vocab Level 1		老人家		elderly people		keep				05-06	identical; r13-z (site Chinese)
@@ -1955,12 +1955,12 @@ Amis/Hengchun_Amis.xml	481-2	new		slash	hatini	Learning Vocab Level 1		現在		n
 Amis/Hengchun_Amis.xml	482	keep	kahofocan	entry	kahofocan	Learning Vocab Level 1		生日		birthday		keep				13-31	identical
 Amis/Hengchun_Amis.xml	483	keep	laloma'	entry	laloma'	Learning Vocab Level 2		裡面		inside		keep				14-01	r13-v-apos (no change); r13-z (site Chinese)
 Amis/Hengchun_Amis.xml	484	keep	I sakacowa	entry	I sakacowa	Learning Vocab Level 2		在某處		somewhere		keep				14-02	identical
-Amis/Hengchun_Amis.xml	485	keep	kafekang/fafekang	entry	kafekang	Learning Vocab Level 2	"[[""fafekang"", """"]]"	上面		above		untranscribed				14-03	identical
+Amis/Hengchun_Amis.xml	485	keep	kafekang/fafekang	entry	kafekang	Learning Vocab Level 2	"[[""fafekang"", """"]]"	上面		above		keep				14-03	identical
 Amis/Hengchun_Amis.xml	486	keep	ka'ayaw	entry	ka'ayaw	Learning Vocab Level 2		前面		front		keep				14-04	r13-v-apos (no change)
 Amis/Hengchun_Amis.xml	487	keep	laeno	entry	laeno	Learning Vocab Level 2	"[[""la^no"", """"]]"	下面		below		keep				14-05	identical; r14 REMARK2 kind 1
 Amis/Hengchun_Amis.xml	488	keep	tenok	entry	tenok	Learning Vocab Level 3 | 之間la’ed		中間		middle		keep				14-06	identical; r13-rem (other -> notes)
 Amis/Hengchun_Amis.xml	489	keep	papotal	entry	papotal	Learning Vocab Level 2		外面		outside		keep				14-07	identical; r13-z (site Chinese)
-Amis/Hengchun_Amis.xml	490	keep	tatihi/katihi	entry	tatihi	Learning Vocab Level 2	"[[""katihi"", """"]]"	旁邊		side		untranscribed				14-08	identical
+Amis/Hengchun_Amis.xml	490	keep	tatihi/katihi	entry	tatihi	Learning Vocab Level 2	"[[""katihi"", """"]]"	旁邊		side		keep				14-08	identical
 Amis/Hengchun_Amis.xml	491	keep	sapitiker	entry	satokoan	Learning Vocab Level 3		頂(部)		top		keep				14-09	r13-v (site form); r13-z (site Chinese)
 Amis/Hengchun_Amis.xml	492	keep	kawanan	entry	kawanan	Learning Vocab Level 2		右邊		the right side		keep				14-10	identical
 Amis/Hengchun_Amis.xml	493	keep	kawili	entry	kawili	Learning Vocab Level 4		左邊		the left side		keep				14-11	identical
@@ -2168,7 +2168,7 @@ Amis/Hengchun_Amis.xml	662-2	new		slash	malaliyas	Learning Vocab Level 3		分開
 Amis/Hengchun_Amis.xml	663	keep	hawikid	entry	hawikid	Learning Vocab Level 1		攜帶(如帶傘)		carry (e.g. with umbrella)		keep				25-39	identical
 Amis/Hengchun_Amis.xml	664	keep	ciriko'	entry	ciriko'	Learning Vocab Level 1		穿(如穿衣服)		put on (e.g. cloth)		keep				25-40	r13-v-apos (no change)
 Amis/Hengchun_Amis.xml	665	keep	cikafong	entry	cikafong	Learning Vocab Level 1 | ci+物件，有穿戴之意，例ciriko’ 穿衣服，cikafong戴帽子		戴(如戴帽子)		wear (e.g. hat)		keep				25-41	identical; r13-rem (other -> notes)
-Amis/Hengchun_Amis.xml	666	keep	mahadak/masadak	entry	mahadak	Learning Vocab Level 1	"[[""masadak"", """"]]"	出現		appear		untranscribed				25-42	identical
+Amis/Hengchun_Amis.xml	666	keep	mahadak/masadak	entry	mahadak	Learning Vocab Level 1	"[[""masadak"", """"]]"	出現		appear		keep				25-42	identical
 Amis/Hengchun_Amis.xml	667	keep	aro'	entry	aro'	Learning Vocab Level 1		坐著		sitting		keep				25-43	r13-v-apos (no change)
 Amis/Hengchun_Amis.xml	668	keep	tomireng	entry	tomireng	Learning Vocab Level 1		站著		standing		keep				25-44	identical
 Amis/Hengchun_Amis.xml	669	keep	'edef	entry	'edef	Learning Vocab Level 1		關(門；窗)		shut (e.g. door,window)		keep				25-45	r13-v-apos (no change)
@@ -2594,7 +2594,7 @@ Amis/Hengchun_Amis.xml	1002	keep	tanestes	entry	tanestes	Learning Vocab Level 1	
 Amis/Hengchun_Amis.xml	1003	keep	mahaen	entry	mahaen	Learning Vocab Level 4		應該		should		keep				33-01	identical
 Amis/Hengchun_Amis.xml	1004	keep	caka ka eca	entry	caka ka eca	Learning Vocab Level 4		一定		certain		keep				33-02	identical
 Amis/Hengchun_Amis.xml	1005	keep	maedengay	entry	maedengay	Learning Vocab Level 4		能夠		able		keep				33-03	identical
-Amis/Hengchun_Amis.xml	1006	keep	alatek/latek	entry	alatek	Learning Vocab Level 4	"[[""latek"", """"]]"	可能		possible		untranscribed				33-04	identical
+Amis/Hengchun_Amis.xml	1006	keep	alatek/latek	entry	alatek	Learning Vocab Level 4	"[[""latek"", """"]]"	可能		possible		keep				33-04	identical
 Amis/Hengchun_Amis.xml	1007	keep	maacang	entry	maacang	Learning Vocab Level 2		慶祝		celebrate		keep				33-05	identical
 Amis/Hengchun_Amis.xml	1008	keep	sisit	entry	sisit	Learning Vocab Level 2		擦拭		wipe		keep				33-06	identical
 Amis/Hengchun_Amis.xml	1009	keep	ocolen	entry	ocolen	Learning Vocab Level 3		使喚		call		keep				33-07	identical
@@ -2941,7 +2941,7 @@ Amis/Malan_Amis.xml	221-2	new		slash	okang	Learning Vocab Level 4		雄性	動物
 Amis/Malan_Amis.xml	221-r1	new		remark	tangalawan	ePark remark		公雞				none					remark
 Amis/Malan_Amis.xml	222	keep	ciciw	entry	ciciw	Learning Vocab Level 3		乳豬		suckling pig		keep				07-37	identical
 Amis/Malan_Amis.xml	223	keep	maymay	entry	maymay	Learning Vocab Level 4		鴨		duck		keep				07-38	identical
-Amis/Malan_Amis.xml	224	keep	arikak/atikak	entry	arikak	Learning Vocab Level 2	"[[""atikak"", """"]]"	蚯蚓		earthworm		untranscribed				07-39	identical
+Amis/Malan_Amis.xml	224	keep	arikak/atikak	entry	arikak	Learning Vocab Level 2	"[[""atikak"", """"]]"	蚯蚓		earthworm		keep				07-39	identical
 Amis/Malan_Amis.xml	225	keep	tina'i	entry	tina'i	Learning Vocab Level 3		動物的內臟		animal giblets		keep				07-40	r13-v-apos (no change)
 Amis/Malan_Amis.xml	226	keep	facacenal	entry	facacenal	Learning Vocab Level 4		土蜂		wasp		keep				07-41	identical
 Amis/Malan_Amis.xml	227	keep	afar	entry	'afar	Learning Vocab Level 2		蝦		shrimp		keep				07-42	r13-v (site form)
@@ -5254,7 +5254,7 @@ Amis/Xiuguluan_Amis.xml	209-2	new		slash	ma^cel	Learning Vocab Level 3		山羌		
 Amis/Xiuguluan_Amis.xml	210	keep	dadipis	entry	dadipis	Learning Vocab Level 3		蟑螂		cockroach		keep				07-25	identical
 Amis/Xiuguluan_Amis.xml	211	keep	fecacido'	entry	fecacido'	Learning Vocab Level 3		蜻蜓		dragonfly		keep				07-26	r13-v-apos (no change)
 Amis/Xiuguluan_Amis.xml	212	keep	'adipangpang	entry	'adipangpang	Learning Vocab Level 3		蝴蝶		butterfly		keep				07-27	r13-v-apos (no change)
-Amis/Xiuguluan_Amis.xml	213	keep	felalotong/folalotong/falalotong	entry	felalotong	Learning Vocab Level 3	"[[""folalotong"", """"], [""falalotong"", """"]]"	蜘蛛		spider		untranscribed				07-28	identical
+Amis/Xiuguluan_Amis.xml	213	keep	felalotong/folalotong/falalotong	entry	felalotong	Learning Vocab Level 3	"[[""folalotong"", """"], [""falalotong"", """"]]"	蜘蛛		spider		keep				07-28	identical
 Amis/Xiuguluan_Amis.xml	214	keep	panga^	entry	panga^	Learning Vocab Level 4		雄性動物生殖器官		male reproductive organs		keep				07-29	identical
 Amis/Xiuguluan_Amis.xml	215	keep	fohet	entry	fohet	Learning Vocab Level 3		松鼠		squirrel		keep				07-30	identical
 Amis/Xiuguluan_Amis.xml	216	keep	malafaw	entry	malafaw	Learning Vocab Level 3		田鼠		vole		keep				07-31	identical
@@ -5305,7 +5305,7 @@ Amis/Xiuguluan_Amis.xml	253	keep	kilang	entry	kilang	Learning Vocab Level 4		樹
 Amis/Xiuguluan_Amis.xml	254	keep	tali^	entry	tali^	Learning Vocab Level 2		芋頭		taro		keep				08-04	identical
 Amis/Xiuguluan_Amis.xml	255	keep	tefos	entry	tefos	Learning Vocab Level 2		甘蔗		sugar cane		keep				08-05	identical
 Amis/Xiuguluan_Amis.xml	256	keep	papah	entry	papah	Learning Vocab Level 2		葉子		leaf		keep				08-06	identical
-Amis/Xiuguluan_Amis.xml	257	keep	fonga / konga	entry	fonga	Learning Vocab Level 4	"[[""konga"", """"]]"	甘藷		sweet potato		untranscribed				08-07	identical
+Amis/Xiuguluan_Amis.xml	257	keep	fonga / konga	entry	fonga	Learning Vocab Level 4	"[[""konga"", """"]]"	甘藷		sweet potato		keep				08-07	identical
 Amis/Xiuguluan_Amis.xml	258	keep	mami^ / mami'	entry	mami^	Learning Vocab Level 2		柑橘		tangerine		untranscribed				08-08	r13-v-apos (no change)
 Amis/Xiuguluan_Amis.xml	258-2	new		slash	mami'	Learning Vocab Level 2		柑橘		tangerine		none				08-08	slash
 Amis/Xiuguluan_Amis.xml	259	keep	rohayan	entry	rohayan	Learning Vocab Level 4		花朵		flower		keep				08-09	identical
@@ -5335,7 +5335,7 @@ Amis/Xiuguluan_Amis.xml	282	keep	lokot	entry	lokot	Learning Vocab Level 3		山�
 Amis/Xiuguluan_Amis.xml	283	keep	nin-cin	entry	nin-cin	Learning Vocab Level 4		胡蘿蔔		carrot		keep				08-33	identical
 Amis/Xiuguluan_Amis.xml	284	keep	in-cay	entry	in-cay	Learning Vocab Level 4		空心菜		cabbage		keep				08-34	identical
 Amis/Xiuguluan_Amis.xml	285	keep	kalitang	entry	kalitang	Learning Vocab Level 3		長豆		yard-long bean		keep				08-35	identical
-Amis/Xiuguluan_Amis.xml	286	keep	naniwac/aniwac	entry	naniwac	Learning Vocab Level 3	"[[""aniwac"", """"]]"	綠豆		green bean		untranscribed				08-36	identical
+Amis/Xiuguluan_Amis.xml	286	keep	naniwac/aniwac	entry	naniwac	Learning Vocab Level 3	"[[""aniwac"", """"]]"	綠豆		green bean		keep				08-36	identical
 Amis/Xiuguluan_Amis.xml	287	keep	edid	entry	edid	Learning Vocab Level 4		麥		wheat		keep				08-37	identical
 Amis/Xiuguluan_Amis.xml	288	keep	kenaw	entry	kenaw	Learning Vocab Level 3		蔥		green onion		keep				08-38	identical
 Amis/Xiuguluan_Amis.xml	289	keep	cengo' no naniwac	entry	cengo' no naniwac	Learning Vocab Level 4		豆芽		bean sprout		keep				08-39	r13-v-apos (no change)
@@ -5356,7 +5356,7 @@ Amis/Xiuguluan_Amis.xml	302-2	new		slash	wirok	Learning Vocab Level 3		柚子		g
 Amis/Xiuguluan_Amis.xml	303	keep	tamako^	entry	tamako^	Learning Vocab Level 3		菸草		tobacco		keep				08-53	identical
 Amis/Xiuguluan_Amis.xml	304	keep	damdam	entry	damdam	Learning Vocab Level 2		辣椒(通稱)		pepper (generic term)		keep				08-54	identical
 Amis/Xiuguluan_Amis.xml	305	keep	parok	entry	parok	Learning Vocab Level 4		棉花		cotton		keep				08-55	identical
-Amis/Xiuguluan_Amis.xml	306	keep	fonga / konga	entry	fonga	Learning Vocab Level 1	"[[""konga"", """"]]"	地瓜		sweet potato		untranscribed				08-56	identical
+Amis/Xiuguluan_Amis.xml	306	keep	fonga / konga	entry	fonga	Learning Vocab Level 1	"[[""konga"", """"]]"	地瓜		sweet potato		keep				08-56	identical
 Amis/Xiuguluan_Amis.xml	307	keep	kiyafes	entry	kiyafes	Learning Vocab Level 1		番石榴		guava		keep				08-57	identical
 Amis/Xiuguluan_Amis.xml	308	keep	codad	entry	codad	Learning Vocab Level 1		書		book		keep				09-01	identical
 Amis/Xiuguluan_Amis.xml	309	keep	pida^	entry	pida^	Learning Vocab Level 1		錢		money		keep				09-02	identical
@@ -5512,7 +5512,7 @@ Amis/Xiuguluan_Amis.xml	435	keep	sasingaran	entry	sasingaran	Learning Vocab Leve
 Amis/Xiuguluan_Amis.xml	436	keep	fawahan/pa^nan	entry	fawahan	Learning Vocab Level 1		門		door		untranscribed				12-03	identical
 Amis/Xiuguluan_Amis.xml	436-2	new		slash	pa^nan	Learning Vocab Level 1		門		door		none				12-03	slash
 Amis/Xiuguluan_Amis.xml	437	keep	picodadan	entry	picodadan	Learning Vocab Level 1		學校		school		keep				12-04	identical
-Amis/Xiuguluan_Amis.xml	438	keep	fokeloh / fakeloh	entry	fokeloh	Learning Vocab Level 2	"[[""fakeloh"", """"]]"	石頭		stone		untranscribed				12-05	identical
+Amis/Xiuguluan_Amis.xml	438	keep	fokeloh / fakeloh	entry	fokeloh	Learning Vocab Level 2	"[[""fakeloh"", """"]]"	石頭		stone		keep				12-05	identical
 Amis/Xiuguluan_Amis.xml	439	keep	fadahong	entry	fadahong	Learning Vocab Level 2		屋頂		roof		keep				12-06	identical
 Amis/Xiuguluan_Amis.xml	440	keep	kayakay	entry	kayakay	Learning Vocab Level 2		橋樑		bridge		keep				12-07	identical
 Amis/Xiuguluan_Amis.xml	441	keep	talo'an	entry	talo'an	Learning Vocab Level 3		工寮		shack		keep				12-08	r13-v-apos (no change)
@@ -5566,7 +5566,7 @@ Amis/Xiuguluan_Amis.xml	482	keep	matini	entry	matini	Learning Vocab Level 1		現
 Amis/Xiuguluan_Amis.xml	483	keep	kasofocan a romi'ad	entry	kasofocan a romi'ad	Learning Vocab Level 1		生日		birthday		keep				13-31	r13-v-apos (no change)
 Amis/Xiuguluan_Amis.xml	484	keep	laloma'	entry	laloma'	Learning Vocab Level 2		裡面		inside		keep				14-01	r13-v-apos (no change)
 Amis/Xiuguluan_Amis.xml	485	keep	ico:wa^	entry	ico:wa^	Learning Vocab Level 2		在某處		somewhere		keep				14-02	identical
-Amis/Xiuguluan_Amis.xml	486	keep	fafaed/fafaled	entry	fafaed	Learning Vocab Level 2	"[[""fafaled"", """"]]"	上面		above		untranscribed				14-03	identical
+Amis/Xiuguluan_Amis.xml	486	keep	fafaed/fafaled	entry	fafaed	Learning Vocab Level 2	"[[""fafaled"", """"]]"	上面		above		keep				14-03	identical
 Amis/Xiuguluan_Amis.xml	487	keep	ka'ayaw	entry	ka'ayaw	Learning Vocab Level 2		前面		front		keep				14-04	r13-v-apos (no change)
 Amis/Xiuguluan_Amis.xml	488	keep	laeno	entry	laeno	Learning Vocab Level 2		下面		below		keep				14-05	identical
 Amis/Xiuguluan_Amis.xml	489	keep	terong/sifo'	entry	terong	Learning Vocab Level 3		中間		middle		untranscribed				14-06	r13-v-apos (no change)
@@ -5636,7 +5636,7 @@ Amis/Xiuguluan_Amis.xml	541	keep	macicih/matepong	entry	macicih	Learning Vocab L
 Amis/Xiuguluan_Amis.xml	541-2	new		slash	matepong	Learning Vocab Level 4		破掉		torn		none				18-08	slash
 Amis/Xiuguluan_Amis.xml	542	keep	dadinas/safinalan	entry	dadinas	Learning Vocab Level 3		頭飾		headdress		untranscribed				18-09	identical
 Amis/Xiuguluan_Amis.xml	542-2	new		slash	safinalan	Learning Vocab Level 3		頭飾		headdress		none				18-09	slash
-Amis/Xiuguluan_Amis.xml	543	keep	sakanit/sakawit	entry	sakanit	Learning Vocab Level 4	"[[""sakawit"", """"]]"	編網針		netting needle		untranscribed				18-10	identical
+Amis/Xiuguluan_Amis.xml	543	keep	sakanit/sakawit	entry	sakanit	Learning Vocab Level 4	"[[""sakawit"", """"]]"	編網針		netting needle		keep				18-10	identical
 Amis/Xiuguluan_Amis.xml	544	keep	safatel	entry	safatel	Learning Vocab Level 2		腰帶		belt		keep				18-11	identical
 Amis/Xiuguluan_Amis.xml	545	keep	keliw	entry	keliw	Learning Vocab Level 2		苧麻		ramie		keep				18-12	identical
 Amis/Xiuguluan_Amis.xml	546	keep	micengel	entry	micengel	Learning Vocab Level 2		染色		stain		keep				18-13	identical
@@ -6170,7 +6170,7 @@ Amis/Xiuguluan_Amis.xml	995	keep	halafhafay	entry	halafhafay	Learning Vocab Leve
 Amis/Xiuguluan_Amis.xml	996	keep	ta'ang /kifetol	entry	ta'ang	Learning Vocab Level 2		粗(物)		coarse		untranscribed				32-73	r13-v-apos (no change)
 Amis/Xiuguluan_Amis.xml	996-2	new		slash	kifetol	Learning Vocab Level 2		粗(物)		coarse		none				32-73	slash
 Amis/Xiuguluan_Amis.xml	997	keep	karaya'ay	entry	karaya'	Learning Vocab Level 2		長		long		keep				32-74	r13-v (site form)
-Amis/Xiuguluan_Amis.xml	998	keep	kihpic / kohpic	entry	kihpic	Learning Vocab Level 4	"[[""kohpic"", """"]]"	細		fine		untranscribed				32-75	r13-v-apos (no change)
+Amis/Xiuguluan_Amis.xml	998	keep	kihpic / kohpic	entry	kihpic	Learning Vocab Level 4	"[[""kohpic"", """"]]"	細		fine		keep				32-75	r13-v-apos (no change)
 Amis/Xiuguluan_Amis.xml	999	keep	poyo'	entry	poyo'	Learning Vocab Level 4		短		short		keep				32-76	r13-v-apos (no change)
 Amis/Xiuguluan_Amis.xml	1000	keep	faedet	entry	faedet	Learning Vocab Level 1		炎熱		hot		keep				32-77	identical
 Amis/Xiuguluan_Amis.xml	1001	keep	marohem	entry	marohem	Learning Vocab Level 1		成熟(果實)		ripen		keep				32-78	identical
@@ -9391,7 +9391,7 @@ Atayal/Wanda_Atayal.xml	231	keep	caciret	entry	caciret	Learning Vocab Level 4		�
 Atayal/Wanda_Atayal.xml	232	keep	mahitung	entry	mahitung	Learning Vocab Level 3		百步蛇		hundred-pace snake		keep				07-48	identical
 Atayal/Wanda_Atayal.xml	233	keep	alihuṟ	entry	alihuṟ	Learning Vocab Level 3		翅膀		wing		keep				07-49	identical
 Atayal/Wanda_Atayal.xml	234	keep	ṟakarit	entry	ṟakarit	Learning Vocab Level 3		蝙蝠		bat		keep				07-50	identical
-Atayal/Wanda_Atayal.xml	235	keep	tatacumuri'/katacumuri'	entry	tatacumuri'	Learning Vocab Level 4	"[[""katacumuri'"", """"]]"	蝸牛		snail		untranscribed				07-51	r13-v-apos (no change)
+Atayal/Wanda_Atayal.xml	235	keep	tatacumuri'/katacumuri'	entry	tatacumuri'	Learning Vocab Level 4	"[[""katacumuri'"", """"]]"	蝸牛		snail		keep				07-51	r13-v-apos (no change)
 Atayal/Wanda_Atayal.xml	236	keep	piluw	entry	piluw	Learning Vocab Level 3		麻雀		sparrow		keep				07-52	identical
 Atayal/Wanda_Atayal.xml	237	keep	ngatu'	entry	ngatu'	Learning Vocab Level 4		鍬形蟲		stag beetle		keep				07-53	r13-v-apos (no change)
 Atayal/Wanda_Atayal.xml	238	keep	ṟuk	entry	ṟuk	Learning Vocab Level 4		老鷹		eagle		keep				07-54	identical
@@ -9410,7 +9410,7 @@ Atayal/Wanda_Atayal.xml	250	keep	ga'iloh	entry	ga'iloh	Learning Vocab Level 2		�
 Atayal/Wanda_Atayal.xml	251	keep	pagiy	entry	pagiy	Learning Vocab Level 2		稻穀		paddy		keep				08-02	identical
 Atayal/Wanda_Atayal.xml	252	keep	kahuni'	entry	kahuni'	Learning Vocab Level 4		樹		tree		keep				08-03	r13-v-apos (no change)
 Atayal/Wanda_Atayal.xml	253	keep	cehuṟ	entry	cehuṟ	Learning Vocab Level 2		芋頭		taro		keep				08-04	identical
-Atayal/Wanda_Atayal.xml	254	keep	cabilus/cabilis	entry	cabilus	Learning Vocab Level 2	"[[""cabilis"", """"]]"	甘蔗		sugar cane		untranscribed				08-05	identical
+Atayal/Wanda_Atayal.xml	254	keep	cabilus/cabilis	entry	cabilus	Learning Vocab Level 2	"[[""cabilis"", """"]]"	甘蔗		sugar cane		keep				08-05	identical
 Atayal/Wanda_Atayal.xml	255	keep	abaw	entry	abaw	Learning Vocab Level 2		葉子		leaf		keep				08-06	identical
 Atayal/Wanda_Atayal.xml	256	keep	ngahi'	entry	ngahi'	Learning Vocab Level 4		甘藷		sweet potato		keep				08-07	r13-v-apos (no change)
 Atayal/Wanda_Atayal.xml	257	keep	namuru'	entry	namuru'	Learning Vocab Level 2		柑橘		tangerine		keep				08-08	r13-v-apos (no change)
@@ -9525,7 +9525,7 @@ Atayal/Wanda_Atayal.xml	360	keep	sisiy	entry	sisiy	Learning Vocab Level 2		濾�
 Atayal/Wanda_Atayal.xml	361	keep	hahiluk	entry	hahiluk	Learning Vocab Level 2		梳子		comb		keep				09-56	identical
 Atayal/Wanda_Atayal.xml	362	keep	paling	entry	wakili'	Learning Vocab Level 3		揹帶(包包的帶子)		sling		keep				09-57	r13-v (site form); r13-z (site Chinese)
 Atayal/Wanda_Atayal.xml	363	keep	tatapis	entry	tatapis	Learning Vocab Level 3		扇子		fan		keep				09-58	identical
-Atayal/Wanda_Atayal.xml	364	keep	tepeh/tipeh	entry	tepeh	Learning Vocab Level 3	"[[""tipeh"", """"]]"	湯鍋		stockpot		untranscribed				09-59	identical; r14 REMARK2 kind 1
+Atayal/Wanda_Atayal.xml	364	keep	tepeh/tipeh	entry	tepeh	Learning Vocab Level 3	"[[""tipeh"", """"]]"	湯鍋		stockpot		keep				09-59	identical; r14 REMARK2 kind 1
 Atayal/Wanda_Atayal.xml	365	keep	hita'	entry	hita'	Learning Vocab Level 2		水瓢(舀水用)		water ladle (for scooping water up)		keep				09-60	r13-v-apos (no change)
 Atayal/Wanda_Atayal.xml	366	keep	pingsyang	entry	pingsyang	Learning Vocab Level 3		電冰箱		refrigerator		keep				09-61	identical
 Atayal/Wanda_Atayal.xml	367	keep	tensu'/terebi	entry	tensu'	Learning Vocab Level 4 | terebi(日語)		電視		television		untranscribed				09-62	r13-v-apos (no change); r15-rem-loan
@@ -9675,7 +9675,7 @@ Atayal/Wanda_Atayal.xml	501	keep	mamuhi'pagiy	entry	mamuhi'	Learning Vocab Level
 Atayal/Wanda_Atayal.xml	501-2	new		slash	rumol	Learning Vocab Level 4		種苗(動作)		seedling (action)		none				15-04	slash
 Atayal/Wanda_Atayal.xml	502	keep	ṟaṟawa'	entry	baluku'	Learning Vocab Level 4		穀物乾燥簍		grain drying box		keep				15-05	r13-v (site form)
 Atayal/Wanda_Atayal.xml	503	keep	ot	entry	ot	Learning Vocab Level 4		犁		rake		keep				15-06	identical
-Atayal/Wanda_Atayal.xml	504	keep	kaweh/keweh	entry	kaweh	Learning Vocab Level 2	"[[""keweh"", """"]]"	鐮刀		scythe		untranscribed				15-07	identical
+Atayal/Wanda_Atayal.xml	504	keep	kaweh/keweh	entry	kaweh	Learning Vocab Level 2	"[[""keweh"", """"]]"	鐮刀		scythe		keep				15-07	identical
 Atayal/Wanda_Atayal.xml	505	keep	pinah/lalabah	entry	pinah	Learning Vocab Level 2 | 小		鋤頭		backhoe		untranscribed				15-08	identical; r14 REMARK2 kind 2
 Atayal/Wanda_Atayal.xml	505-2	new		slash	lalabah	Learning Vocab Level 2 | 大		鋤頭		backhoe		none				15-08	slash
 Atayal/Wanda_Atayal.xml	506	keep	soko'	entry	soko'	Learning Vocab Level 3		倉庫		warehouse		keep				15-09	r13-v-apos (no change)
@@ -10414,7 +10414,7 @@ Atayal/Wenshui_Atayal.xml	66	keep	nanuwan	entry	nanuwan	Learning Vocab Level 1		
 Atayal/Wenshui_Atayal.xml	67	keep	humicuwa'	entry	humicuwa'	Learning Vocab Level 2		如何		how		keep				03-03	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	68	keep	kanuwan	entry	kanuwan	Learning Vocab Level 4		何時(未發生)		when (not happening)		keep				03-04	identical
 Atayal/Wenshui_Atayal.xml	69	keep	ima'	entry	ima'	Learning Vocab Level 1		誰		who		keep				03-05	r13-v-apos (no change)
-Atayal/Wenshui_Atayal.xml	70	keep	yani ku inu'/ yani ku aynu'	entry	yani ku aynu'	Learning Vocab Level 1		哪一個(物)		which one		untranscribed				03-06	r13-v (site form); r13-z (site Chinese)
+Atayal/Wenshui_Atayal.xml	70	keep	yani ku inu'/ yani ku aynu'	entry	yani ku aynu'	Learning Vocab Level 1		哪一個(物)		which one		keep				03-06	r13-v (site form); r13-z (site Chinese)
 Atayal/Wenshui_Atayal.xml	71	keep	inu'/ aynu'	entry	inu'	Learning Vocab Level 1		哪裡		where		untranscribed				03-07	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	71-2	new		slash	aynu'	Learning Vocab Level 1		哪裡		where		none				03-07	slash
 Atayal/Wenshui_Atayal.xml	72	keep	ima' tinu	entry	yani ku ima'	Learning Vocab Level 4		是誰的		Whose is it?		untranscribed				03-08	r13-v (site form)
@@ -10666,7 +10666,7 @@ Atayal/Wenshui_Atayal.xml	271	keep	wahi	entry	wahi	Learning Vocab Level 4		藤�
 Atayal/Wenshui_Atayal.xml	272	keep	qaym	entry	qaym	Learning Vocab Level 3		桃子		peach		keep				08-22	identical
 Atayal/Wenshui_Atayal.xml	273	keep	pilikaway	entry	pilikaway	Learning Vocab Level 4		李子		plum		keep				08-23	identical
 Atayal/Wenshui_Atayal.xml	274	keep	uquuqu'	entry	uquuqu'	Learning Vocab Level 4		水果		fruit		keep				08-24	r13-v-apos (no change)
-Atayal/Wenshui_Atayal.xml	275	keep	taqiyng na kahuneq/ taqiyng na kahuy	entry	taqiyng na kahuneq	Learning Vocab Level 4 | 男	"[[""taqiyng na kahuy"", ""女""]]"	樹頭		treetop		untranscribed				08-25	identical; r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	275	keep	taqiyng na kahuneq/ taqiyng na kahuy	entry	taqiyng na kahuneq	Learning Vocab Level 4 | 男	"[[""taqiyng na kahuy"", ""女""]]"	樹頭		treetop		keep				08-25	identical; r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	276	keep	qaqlung	entry	qaqlung	Learning Vocab Level 3		木耳		agaric		keep				08-26	identical
 Atayal/Wenshui_Atayal.xml	277	keep	autaq	entry	autaq	Learning Vocab Level 4		蕃茄		tomatoe		keep				08-27	identical
 Atayal/Wenshui_Atayal.xml	278	keep	gamil na kahuneq/gamil na kahuy	entry	gamil na kahuneq	Learning Vocab Level 3 | 男		樹根		root		untranscribed				08-28	identical; r14 REMARK2 kind 2
@@ -10710,7 +10710,7 @@ Atayal/Wenshui_Atayal.xml	312	keep	kayi' na qanawan/ tiyenxuwa'	entry	kayi' na q
 Atayal/Wenshui_Atayal.xml	312-2	new		slash	tiyenxuwa'	Learning Vocab Level 1 | loanword		電話		telephone		none				09-05	slash
 Atayal/Wenshui_Atayal.xml	313	keep	papateq/ papatas	entry	papateq	Learning Vocab Level 1 | 男		筆		pen		untranscribed				09-06	identical; r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	313-2	new		slash	papatas	Learning Vocab Level 1 | 女		筆		pen		none				09-06	slash
-Atayal/Wenshui_Atayal.xml	314	keep	tathunakan/ tahunakan	entry	tathunakan	Learning Vocab Level 1 | 男	"[[""tahunakan"", ""女""]]"	椅子		chair		untranscribed				09-07	identical; r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	314	keep	tathunakan/ tahunakan	entry	tathunakan	Learning Vocab Level 1 | 男	"[[""tahunakan"", ""女""]]"	椅子		chair		keep				09-07	identical; r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	315	keep	iyu'	entry	iyu'	Learning Vocab Level 1		藥物		medicine		keep				09-08	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	316	keep	tiyennaw	entry	tiyennaw	Learning Vocab Level 1 | 音譯		電腦		computer		keep				09-09	identical; r13-rem (Chinese only -> notes)
 Atayal/Wenshui_Atayal.xml	317	keep	hawsuwa/ tabakuy	entry	hawsuwa	Learning Vocab Level 1		雨傘		umbrella		untranscribed				09-10	identical
@@ -10788,7 +10788,7 @@ Atayal/Wenshui_Atayal.xml	373-r1	new		remark	taang	loanword, Hakka		鐵釘		Iron
 Atayal/Wenshui_Atayal.xml	374	keep	cingaq	entry	cingaq	Learning Vocab Level 3		卡在牙縫之物		the thing stuck between the teeth		keep				09-67	identical
 Atayal/Wenshui_Atayal.xml	375	keep	saliwa'	entry	saliwa'	Learning Vocab Level 4		菜刀		cleaver		keep				09-68	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	376	keep	aaying cu quleh	entry	aaying cu quleh	Learning Vocab Level 2		魚網		fishing net		keep				09-69	identical
-Atayal/Wenshui_Atayal.xml	377	keep	papawng cu pinateq/ papawng cu pinatas	entry	papawng cu pinateq	Learning Vocab Level 1 | 男	"[[""papawng cu pinatas"", ""女""]]"	橡皮擦		eraser		untranscribed				09-70	identical; r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	377	keep	papawng cu pinateq/ papawng cu pinatas	entry	papawng cu pinateq	Learning Vocab Level 1 | 男	"[[""papawng cu pinatas"", ""女""]]"	橡皮擦		eraser		keep				09-70	identical; r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	378	keep	wawa'	entry	taka	Learning Vocab Level 1		簍子(魚簍)		basket		keep				09-71	r13-v (site form); r13-z (site Chinese)
 Atayal/Wenshui_Atayal.xml	379	keep	raneq/ raan	entry	raneq	Learning Vocab Level 2 | 男		道路		road		untranscribed				10-01	identical; r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	379-2	new		slash	raan	Learning Vocab Level 2 | 女		道路		road		none				10-01	slash
@@ -10845,7 +10845,7 @@ Atayal/Wenshui_Atayal.xml	425	keep	gabagan ka tikay	entry	gabagan ka tikay	Learn
 Atayal/Wenshui_Atayal.xml	426	keep	siyag na baru'/ aping na baru'	entry	siyag na baru'	Learning Vocab Level 3		海邊		seaside		untranscribed				11-26	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	426-2	new		slash	aping na baru'	Learning Vocab Level 3		海邊		seaside		none				11-26	slash
 Atayal/Wenshui_Atayal.xml	427	keep	qamisan ka tikay	entry	qamisan ka tikay	Learning Vocab Level 1		秋天		autumn		keep				11-27	identical
-Atayal/Wenshui_Atayal.xml	428	keep	hakri' na Utux/ hakaw na Utux	entry	hakri' na Utux	Learning Vocab Level 1 | 男	"[[""hakaw na Utux"", ""女""]]"	彩虹		rainbow		untranscribed				11-28	r13-v-space (no change); r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	428	keep	hakri' na Utux/ hakaw na Utux	entry	hakri' na Utux	Learning Vocab Level 1 | 男	"[[""hakaw na Utux"", ""女""]]"	彩虹		rainbow		keep				11-28	r13-v-space (no change); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	429	keep	mubaaq a wagi'	entry	mubaaq a wagi'	Learning Vocab Level 1		日落		sunset		keep				11-29	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	430	keep	mahantan a kaal la/ ini' saluwi a kaal la	entry	mahantan a kaal	Learning Vocab Level 1		天黑		dusk		untranscribed				11-30	r13-v (site form); r13-z (site Chinese)
 Atayal/Wenshui_Atayal.xml	430-2	new		slash	ini' saluwi a kaal	Learning Vocab Level 1		天黑		dusk		none				11-30	slash
@@ -10856,7 +10856,7 @@ Atayal/Wenshui_Atayal.xml	434	keep	imuwag/imu	entry	imuwag	Learning Vocab Level 
 Atayal/Wenshui_Atayal.xml	434-2	new		slash	imug	Learning Vocab Level 1 | 女		家		home		none				12-01	slash
 Atayal/Wenshui_Atayal.xml	435	keep	tuhung	entry	tuhung	Learning Vocab Level 1		窗戶		window		keep				12-02	identical
 Atayal/Wenshui_Atayal.xml	436	keep	balihun	entry	balihun	Learning Vocab Level 1		門		door		keep				12-03	identical
-Atayal/Wenshui_Atayal.xml	437	keep	papatiqan/ papatasan	entry	papatiqan	Learning Vocab Level 1 | 男	"[[""papatasan"", ""女""]]"	學校		school		untranscribed				12-04	identical; r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	437	keep	papatiqan/ papatasan	entry	papatiqan	Learning Vocab Level 1 | 男	"[[""papatasan"", ""女""]]"	學校		school		keep				12-04	identical; r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	438	keep	batunux	entry	batunux	Learning Vocab Level 2		石頭		stone		keep				12-05	identical
 Atayal/Wenshui_Atayal.xml	439	keep	rinamuwag	entry	rinamuwag	Learning Vocab Level 2 | 男		屋頂		roof		untranscribed				12-06	r13-v (site form); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	439-2	new		slash	rinamug	Learning Vocab Level 2 | 女		屋頂		roof		none				12-06	slash
@@ -10950,7 +10950,7 @@ Atayal/Wenshui_Atayal.xml	505	keep	tatabul	entry	tatabul	Learning Vocab Level 4	
 Atayal/Wenshui_Atayal.xml	506	keep	sasiliyat	entry	sasiliyat	Learning Vocab Level 2		鐮刀		scythe		keep				15-07	identical
 Atayal/Wenshui_Atayal.xml	507	keep	kawsu'/ pakaroh	entry	kawsu'	Learning Vocab Level 2 | 短寬		鋤頭		backhoe		untranscribed				15-08	r13-v-apos (no change); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	507-2	new		slash	pakaroh	Learning Vocab Level 2 | 窄長		鋤頭		backhoe		none				15-08	slash
-Atayal/Wenshui_Atayal.xml	508	keep	wakhul/ wakbul	entry	wakhul	Learning Vocab Level 3 | 高腳倉庫wakhul(男)/ wakbul(女)	"[[""wakbul"", """"]]"	倉庫		warehouse		untranscribed				15-09	r13-v-space (no change); r13-z (site Chinese); r13-rem (other -> notes)
+Atayal/Wenshui_Atayal.xml	508	keep	wakhul/ wakbul	entry	wakhul	Learning Vocab Level 3 | 高腳倉庫wakhul(男)/ wakbul(女)	"[[""wakbul"", """"]]"	倉庫		warehouse		keep				15-09	r13-v-space (no change); r13-z (site Chinese); r13-rem (other -> notes)
 Atayal/Wenshui_Atayal.xml	509	keep	sumiatu'	entry	sumiatu'	Learning Vocab Level 3		開墾		Open up		keep				15-10	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	510	keep	xiriyu	entry	xiriyu	Learning Vocab Level 4 | (借自日語)		肥料		manure		keep				15-11	identical; r13-rem (Chinese only -> notes)
 Atayal/Wenshui_Atayal.xml	511	keep	tatapus/ tatapsan	entry	tatapus	Learning Vocab Level 4		篩穀器具		grain sifters		untranscribed				15-12	identical
@@ -10985,7 +10985,7 @@ Atayal/Wenshui_Atayal.xml	529	keep	kiyukay	entry	kiyukay	Learning Vocab Level 3	
 Atayal/Wenshui_Atayal.xml	530	keep	Gaga' na tatubunan cu Utux na nanabakis	entry	Gaga' na tatubunan cu Utux na Nanabakis	Learning Vocab Level 3		祖靈祭		pas-vake		keep				17-05	r13-v (site form)
 Atayal/Wenshui_Atayal.xml	531	keep	Gaga' na tumubux	entry	Gaga' na tumubux	Learning Vocab Level 3		播種祭		misalisin		keep				17-06	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	532	keep	Utux	entry	Utux	Learning Vocab Level 2		鬼魂		ghost		keep				17-07	identical
-Atayal/Wenshui_Atayal.xml	533	keep	hahgub/ hahgup	entry	hahgub	Learning Vocab Level 4 | 男	"[[""hahgup"", ""女""]]"	法器(巫醫治病用)		witchcarft appliance (witch doctor use it for treatment)		untranscribed				17-08	identical; r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	533	keep	hahgub/ hahgup	entry	hahgub	Learning Vocab Level 4 | 男	"[[""hahgup"", ""女""]]"	法器(巫醫治病用)		witchcarft appliance (witch doctor use it for treatment)		keep				17-08	identical; r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	534	keep	qabubing/ qabubu'	entry	qabubing	Learning Vocab Level 1 | 男		帽子		hat		untranscribed				18-01	r13-v-space (no change); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	534-2	new		slash	qabubu'	Learning Vocab Level 1 | 女		帽子		hat		none				18-01	slash
 Atayal/Wenshui_Atayal.xml	535	keep	situwing/ siyatu'	entry	situwing	Learning Vocab Level 1 | 男		衣服		dress		untranscribed				18-02	r13-v-space (no change); r14 REMARK2 kind 2
@@ -11062,7 +11062,7 @@ Atayal/Wenshui_Atayal.xml	594	keep	hyi' na bawwak	entry	hii' na bawwak	Learning 
 Atayal/Wenshui_Atayal.xml	595	keep	waay	entry	waay	Learning Vocab Level 2		麵		noodle		keep				21-21	identical
 Atayal/Wenshui_Atayal.xml	596	keep	siyuyu	entry	siyuyu	Learning Vocab Level 4 | (借自日語)		醬油		soy sauce		keep				21-22	identical; r13-rem (Chinese only -> notes)
 Atayal/Wenshui_Atayal.xml	597	keep	bulaseh	entry	bulaseh	Learning Vocab Level 3		在來米		indica rice		keep				21-23	identical
-Atayal/Wenshui_Atayal.xml	598	keep	ibhung/ iblung	entry	ibhung	Learning Vocab Level 3 | 男	"[[""iblung"", ""女""]]"	米糠		rice bran		untranscribed				21-24	r13-v-space (no change); r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	598	keep	ibhung/ iblung	entry	ibhung	Learning Vocab Level 3 | 男	"[[""iblung"", ""女""]]"	米糠		rice bran		keep				21-24	r13-v-space (no change); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	599	keep	miyenfun	entry	kuna'	Learning Vocab Level 4 | 音譯		麵粉		flour		keep				21-25	r13-v (site form); r13-rem (Chinese only -> notes)
 Atayal/Wenshui_Atayal.xml	600	keep	mauba'	entry	mauba'	Learning Vocab Level 1		白色的		white		keep				22-01	r13-v-apos (no change); r13-z (site Chinese)
 Atayal/Wenshui_Atayal.xml	601	keep	magalawa'/ magauu'	entry	magalawa'	Learning Vocab Level 1 | 男		黑色的		black		untranscribed				22-02	r13-v-space (no change); r13-z (site Chinese); r14 REMARK2 kind 2
@@ -11074,7 +11074,7 @@ Atayal/Wenshui_Atayal.xml	604	keep	magturakis	entry	magturakis	Learning Vocab Le
 Atayal/Wenshui_Atayal.xml	605	keep	maru'	entry	maru'	Learning Vocab Level 4		咖啡色的		brown		keep				22-06	r13-v-apos (no change); r13-z (site Chinese)
 Atayal/Wenshui_Atayal.xml	606	keep	maaboh/ magqabuli'	entry	magaboh	Learning Vocab Level 4		灰色的		grey		untranscribed				22-07	r13-v (site form); r13-z (site Chinese)
 Atayal/Wenshui_Atayal.xml	606-2	new		slash	magqabuli'	Learning Vocab Level 4		灰色的		grey		none				22-07	slash
-Atayal/Wenshui_Atayal.xml	607	keep	mataseq/ mawaseq	entry	mataseq	Learning Vocab Level 3 | 男	"[[""mawaseq"", ""女""]]"	綠色的		green		untranscribed				22-08	r13-v-space (no change); r13-z (site Chinese); r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	607	keep	mataseq/ mawaseq	entry	mataseq	Learning Vocab Level 3 | 男	"[[""mawaseq"", ""女""]]"	綠色的		green		keep				22-08	r13-v-space (no change); r13-z (site Chinese); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	608	keep	iru'	entry	iru'	Learning Vocab Level 1 | (借自日語)		顏色		color		keep				22-09	r13-v-apos (no change); r13-rem (Chinese only -> notes)
 Atayal/Wenshui_Atayal.xml	609	keep	paluwatux	entry	paluwatux	Learning Vocab Level 3		狗吠聲		dog bark		keep				23-01	identical
 Atayal/Wenshui_Atayal.xml	610	keep	quwas	entry	quwas	Learning Vocab Level 2		歌		song		keep				23-02	identical
@@ -11120,7 +11120,7 @@ Atayal/Wenshui_Atayal.xml	635-2	new		slash	uwah	Learning Vocab Level 1		來		com
 Atayal/Wenshui_Atayal.xml	636	keep	kabaxan/ kabaxaw/ kabawx	entry	kabaawx	Learning Vocab Level 2 | (命令式-usa’ kabawx 去借-片語).		借		lend		untranscribed				25-09	r13-v (site form); r15-rem-loan
 Atayal/Wenshui_Atayal.xml	636-r1	new		remark	usa' kabawx	loanword		借		lend		none					remark
 Atayal/Wenshui_Atayal.xml	637	keep	humakay	entry	humakay	Learning Vocab Level 1		走路		walk		keep				25-10	identical
-Atayal/Wenshui_Atayal.xml	638	keep	pagiyay/ magiyay	entry	pagiyay	Learning Vocab Level 4	"[[""magiyay"", """"]]"	走(離開)		go (away)		untranscribed				25-11	identical
+Atayal/Wenshui_Atayal.xml	638	keep	pagiyay/ magiyay	entry	pagiyay	Learning Vocab Level 4	"[[""magiyay"", """"]]"	走(離開)		go (away)		keep				25-11	identical
 Atayal/Wenshui_Atayal.xml	639	keep	manbahag	entry	manbahaag	Learning Vocab Level 2		飛		fly		keep				25-12	r13-v (site form)
 Atayal/Wenshui_Atayal.xml	640	keep	paktaliyum	entry	paktaliyum	Learning Vocab Level 2		跑	祈使	run	imperatives	untranscribed				25-13	r13-v (site form); r13-e
 Atayal/Wenshui_Atayal.xml	640-2	new		slash	taliyum	Learning Vocab Level 2		跑	祈使	run	imperatives	none				25-13	slash
@@ -11141,7 +11141,7 @@ Atayal/Wenshui_Atayal.xml	649	keep	rumakiyas/ maanrakiyas	entry	rumakiyas	Learni
 Atayal/Wenshui_Atayal.xml	649-2	new		slash	maanrakiyas	Learning Vocab Level 2		(植物)生長		growth		none				25-22	slash
 Atayal/Wenshui_Atayal.xml	650	keep	kura'/ siqa'	entry	kura'	Learning Vocab Level 3		讓開		get out of the way		untranscribed				25-23	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	650-2	new		slash	siqa'	Learning Vocab Level 3		讓開		get out of the way		none				25-23	slash
-Atayal/Wenshui_Atayal.xml	651	keep	pugagay/ pagagay	entry	pugagay	Learning Vocab Level 4	"[[""pagagay"", """"]]"	贈送(禮物)		present		untranscribed				25-24	identical
+Atayal/Wenshui_Atayal.xml	651	keep	pugagay/ pagagay	entry	pugagay	Learning Vocab Level 4	"[[""pagagay"", """"]]"	贈送(禮物)		present		keep				25-24	identical
 Atayal/Wenshui_Atayal.xml	652	keep	galgan ku ragiyax	entry	galgalgan ku ragragiyax	Learning Vocab Level 3		沿著山巒		along the mountains		keep				25-25	r13-v (site form)
 Atayal/Wenshui_Atayal.xml	653	keep	masihwaw/ masiqru'	entry	masihwaw	Learning Vocab Level 4		(植物的果實)掉落		drop		untranscribed				25-26	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	653-2	new		slash	masiqru'	Learning Vocab Level 4		(植物的果實)掉落		drop		none				25-26	slash
@@ -11279,7 +11279,7 @@ Atayal/Wenshui_Atayal.xml	738-2	new		slash	mawiwi'	Learning Vocab Level 4		晃�
 Atayal/Wenshui_Atayal.xml	739	keep	pubuwax	entry	pubuwax	Learning Vocab Level 3		剝(花生；豆類)		peel (peanuts; beans)		keep				26-60	identical
 Atayal/Wenshui_Atayal.xml	740	keep	kumulax cu qusiya'	entry	kumulax cu qusiya'	Learning Vocab Level 3		涉水而過		wade across the water		untranscribed				26-61	r13-v (site form)
 Atayal/Wenshui_Atayal.xml	740-2	new		slash	gumawwag cu qusiya'	Learning Vocab Level 3		涉水而過		wade across the water		none				26-61	slash
-Atayal/Wenshui_Atayal.xml	741	keep	maslaglag/ manlaglag	entry	maslaglag	Learning Vocab Level 4	"[[""manlaglag"", """"]]"	振動		vibrate		untranscribed				26-62	identical
+Atayal/Wenshui_Atayal.xml	741	keep	maslaglag/ manlaglag	entry	maslaglag	Learning Vocab Level 4	"[[""manlaglag"", """"]]"	振動		vibrate		keep				26-62	identical
 Atayal/Wenshui_Atayal.xml	742	keep	cabuun	entry	cabuun	Learning Vocab Level 2		打包		packing		untranscribed				26-63	r13-v (site form)
 Atayal/Wenshui_Atayal.xml	742-2	new		slash	cumabu'	Learning Vocab Level 2		打包		packing		none				26-63	slash
 Atayal/Wenshui_Atayal.xml	743	keep	lumamu'/ qumapar/ kumloh	entry	lumamu'	Learning Vocab Level 3		採收		harvest		untranscribed				26-64	r13-v (site form)
@@ -11292,7 +11292,7 @@ Atayal/Wenshui_Atayal.xml	748	keep	mataku/ mubqa	entry	mataku	Learning Vocab Lev
 Atayal/Wenshui_Atayal.xml	748-2	new		slash	mubqa	Learning Vocab Level 3		倒(下)		fall		none				26-69	slash
 Atayal/Wenshui_Atayal.xml	749	keep	pirayun/ patpirayun	entry	pirayun	Learning Vocab Level 3		扭轉		twist		untranscribed				26-70	identical
 Atayal/Wenshui_Atayal.xml	749-2	new		slash	patpirayun	Learning Vocab Level 3		扭轉		twist		none				26-70	slash
-Atayal/Wenshui_Atayal.xml	750	keep	pacaarxun/ pacaqarxun	entry	pacaarxun	Learning Vocab Level 3 | 男	"[[""pacaqarxun"", ""女""]]"	豎立		stand		untranscribed				26-71	r13-v-space (no change); r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	750	keep	pacaarxun/ pacaqarxun	entry	pacaarxun	Learning Vocab Level 3 | 男	"[[""pacaqarxun"", ""女""]]"	豎立		stand		keep				26-71	r13-v-space (no change); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	751	keep	pehlan	entry	pehlan	Learning Vocab Level 3		踩踏		trample on		keep				26-72	identical
 Atayal/Wenshui_Atayal.xml	752	keep	panpahiyaw	entry	panpahiyaw	Learning Vocab Level 4		跨過		cross over		keep				26-73	identical
 Atayal/Wenshui_Atayal.xml	753	keep	kutan	entry	kutan	Learning Vocab Level 2		割斷		cut		keep				26-74	identical; r13-z (site Chinese)
@@ -11332,8 +11332,8 @@ Atayal/Wenshui_Atayal.xml	778	keep	huluy	entry	humuluy	Learning Vocab Level 3		�
 Atayal/Wenshui_Atayal.xml	779	keep	kumayhu na qaba'/ kumayi' na qaba'	entry	kumayhu	Learning Vocab Level 2		(用手)挖掘		dig		untranscribed				26-100	r13-v (site form); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	779-2	new		slash	kumayi'	Learning Vocab Level 2		(用手)挖掘		dig		none				26-100	slash
 Atayal/Wenshui_Atayal.xml	779-r1	new		remark	kumayhu na qaba'	ePark remark | 男	"[[""kumayi' na qaba'"", ""女""]]"	(用手)挖掘		dig		none					remark
-Atayal/Wenshui_Atayal.xml	780	keep	qumali' cu qali' na kahuneq/ qumali' cu qali' na kahuy	entry	qumali' cu qali' na kahuneq	Learning Vocab Level 2 | 男	"[[""qumali' cu qali' na kahuy"", ""女""]]"	剝樹皮		peeling the bark of a tree		untranscribed				26-101	r13-v-space (no change); r14 REMARK2 kind 2
-Atayal/Wenshui_Atayal.xml	781	keep	mateq cu qalimu'/ matas cu qalimu'	entry	mateq cu qalimu'	Learning Vocab Level 1 | 男	"[[""matas cu qalimu'"", ""女""]]"	畫圖		draw		untranscribed				26-102	r13-v-apos (no change); r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	780	keep	qumali' cu qali' na kahuneq/ qumali' cu qali' na kahuy	entry	qumali' cu qali' na kahuneq	Learning Vocab Level 2 | 男	"[[""qumali' cu qali' na kahuy"", ""女""]]"	剝樹皮		peeling the bark of a tree		keep				26-101	r13-v-space (no change); r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	781	keep	mateq cu qalimu'/ matas cu qalimu'	entry	mateq cu qalimu'	Learning Vocab Level 1 | 男	"[[""matas cu qalimu'"", ""女""]]"	畫圖		draw		keep				26-102	r13-v-apos (no change); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	782	keep	galgan ku kisleq/ anahmuhmut	entry	galgan ku kisleq	Learning Vocab Level 1		隨意		arbitrary		untranscribed				26-103	identical
 Atayal/Wenshui_Atayal.xml	782-2	new		slash	anahmuhmut	Learning Vocab Level 1		隨意		arbitrary		none				26-103	slash
 Atayal/Wenshui_Atayal.xml	783	keep	mansakaw kumtatari'	entry	mansakaw kumtatari'	Learning Vocab Level 1		蹲下		squat down		keep				26-104	r13-v-apos (no change)
@@ -11369,7 +11369,7 @@ Atayal/Wenshui_Atayal.xml	808	keep	mikmi'/ ikmi'	entry	mikmi'	Learning Vocab Lev
 Atayal/Wenshui_Atayal.xml	809	keep	sumawk	entry	sumawk	Learning Vocab Level 2		聞(如聞味道)		smell (as in smell)		keep				28-07	identical
 Atayal/Wenshui_Atayal.xml	810	keep	umaboh/abuhan/ tumung/ tungun	entry	tumung	Learning Vocab Level 4		觸摸(物品)		touch		untranscribed				28-08	r13-v (site form)
 Atayal/Wenshui_Atayal.xml	810-2	new		slash	tungun	Learning Vocab Level 4		觸摸(物品)		touch		none				28-08	slash
-Atayal/Wenshui_Atayal.xml	811	keep	kumurungun/ kumurungu'	entry	kumurungun	Learning Vocab Level 4	"[[""kumurungu'"", """"]]"	邀請		invite		untranscribed				28-09	r13-v-apos (no change)
+Atayal/Wenshui_Atayal.xml	811	keep	kumurungun/ kumurungu'	entry	kumurungun	Learning Vocab Level 4	"[[""kumurungu'"", """"]]"	邀請		invite		keep				28-09	r13-v-apos (no change)
 Atayal/Wenshui_Atayal.xml	812	keep	linanglung/ kisleq	entry	lumanglung	Learning Vocab Level 4		思念		feel		untranscribed				28-10	r13-v (site form); r13-z (site Chinese)
 Atayal/Wenshui_Atayal.xml	812-2	new		slash	lungulungun	Learning Vocab Level 4		思念		feel		none				28-10	slash
 Atayal/Wenshui_Atayal.xml	813	keep	kumaal/ panqaquu'	entry	kaal	Learning Vocab Level 3		告訴(別人)		tell		untranscribed				28-11	r13-v (site form)
@@ -11387,7 +11387,7 @@ Atayal/Wenshui_Atayal.xml	821-2	new		slash	muung	Learning Vocab Level 1		聽		li
 Atayal/Wenshui_Atayal.xml	822	keep	humihip	entry	humihip	Learning Vocab Level 3		舔		lick		keep				28-20	identical
 Atayal/Wenshui_Atayal.xml	823	keep	sumbil	entry	sumbil...	Learning Vocab Level 3		交代(事情)		tell		keep				28-21	r13-v (site form)
 Atayal/Wenshui_Atayal.xml	824	keep	makugawah a rawweq	entry	makugawah a rawweq	Learning Vocab Level 3		睜眼		open your eyes		keep				28-22	r13-v-apos (no change)
-Atayal/Wenshui_Atayal.xml	825	keep	palangaag/ palangagan	entry	palangaag	Learning Vocab Level 3	"[[""palangagan"", """"]]"	瞄準		aim		untranscribed				28-23	identical
+Atayal/Wenshui_Atayal.xml	825	keep	palangaag/ palangagan	entry	palangaag	Learning Vocab Level 3	"[[""palangagan"", """"]]"	瞄準		aim		keep				28-23	identical
 Atayal/Wenshui_Atayal.xml	826	keep	pasibaq	entry	pasibaq	Learning Vocab Level 3		教(如教人寫字)		teach (e.g. teaching someone to write)		keep				28-24	identical
 Atayal/Wenshui_Atayal.xml	827	keep	lumanglung	entry	lumanglung	Learning Vocab Level 1		想(思考)		think		keep				28-25	identical
 Atayal/Wenshui_Atayal.xml	828	keep	mitaal	entry	talatalan	Learning Vocab Level 4		觀察		observe		untranscribed				28-26	r13-v (site form)
@@ -11490,7 +11490,7 @@ Atayal/Wenshui_Atayal.xml	902	keep	kumayhu/ kumayi'	entry	kumayhu	Learning Vocab
 Atayal/Wenshui_Atayal.xml	902-2	new		slash	kumayi'	Learning Vocab Level 2 | 女		(用鋤具)挖掘		dig		none				30-62	slash
 Atayal/Wenshui_Atayal.xml	903	keep	makiya	entry	makiya	Learning Vocab Level 2		(居)住		live		keep				30-63	identical
 Atayal/Wenshui_Atayal.xml	904	keep	maquwas	entry	maquwas	Learning Vocab Level 1		唱歌		sing		keep				30-64	identical
-Atayal/Wenshui_Atayal.xml	905	keep	magunawu'/ mugunawu'	entry	magunawu'	Learning Vocab Level 1 | 男	"[[""mugunawu'"", ""女""]]"	玩耍		play		untranscribed				30-65	r13-v-apos (no change); r14 REMARK2 kind 2
+Atayal/Wenshui_Atayal.xml	905	keep	magunawu'/ mugunawu'	entry	magunawu'	Learning Vocab Level 1 | 男	"[[""mugunawu'"", ""女""]]"	玩耍		play		keep				30-65	r13-v-apos (no change); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	906	keep	manahuqil	entry	manahuqil	Learning Vocab Level 4		死亡		death		keep				31-01	identical
 Atayal/Wenshui_Atayal.xml	907	keep	muxaal cubalay/ mawxa' cubalay	entry	muxaal cubalay	Learning Vocab Level 3 | 男		好痛		ouch		untranscribed				31-02	r13-v-space (no change); r14 REMARK2 kind 2
 Atayal/Wenshui_Atayal.xml	907-2	new		slash	mawxa' cubalay	Learning Vocab Level 3 | 女		好痛		ouch		none				31-02	slash
@@ -11634,7 +11634,7 @@ Atayal/Wenshui_Atayal.xml	1018	keep	kumapah	entry	kumapah	Learning Vocab Level 3
 Atayal/Wenshui_Atayal.xml	1019	keep	imagan cu …	entry	imagan cu …	Learning Vocab Level 4		混以某物		mix sth. with sth.		keep				34-07	identical
 Atayal/Wenshui_Atayal.xml	1020	keep	siwiwi'/ siwitwit	entry	siwiwi'	Learning Vocab Level 2		(搖)動		shaken		untranscribed				34-08	r13-v-apos (no change); r13-z (site Chinese)
 Atayal/Wenshui_Atayal.xml	1020-2	new		slash	siwitwit	Learning Vocab Level 2		(搖)動		shaken		none				34-08	slash
-Atayal/Wenshui_Atayal.xml	1021	keep	gusugusun/ gurugurun	entry	gusugusun	Learning Vocab Level 4	"[[""gurugurun"", """"]]"	刷除		erase		untranscribed				34-09	identical
+Atayal/Wenshui_Atayal.xml	1021	keep	gusugusun/ gurugurun	entry	gusugusun	Learning Vocab Level 4	"[[""gurugurun"", """"]]"	刷除		erase		keep				34-09	identical
 Atayal/Wenshui_Atayal.xml	1022	keep	sipacpung/ pasiahag	entry	sipacpung	Learning Vocab Level 4		依賴		depend		untranscribed				34-10	identical
 Atayal/Wenshui_Atayal.xml	1022-2	new		slash	pasiahag	Learning Vocab Level 4		依賴		depend		none				34-10	slash
 Atayal/Wenshui_Atayal.xml	1023	keep	hyi'/ hiani/ cuweq/ cuwiqani	entry	hianan	Learning Vocab Level 3		倒入		pour		untranscribed				34-11	r13-v (site form)
@@ -11668,7 +11668,7 @@ Atayal/Wenshui_Atayal.xml	1038-2	new		slash	tumqleqqleh	Learning Vocab Level 4		
 Atayal/Wenshui_Atayal.xml	1039	keep	kabalay	entry	kabalay	Learning Vocab Level 2		製作(物品)		make		keep				34-27	identical
 Atayal/Wenshui_Atayal.xml	1040	keep	luwan	entry	luwan	Learning Vocab Level 3		找到		find		keep				34-28	identical
 Atayal/Wenshui_Atayal.xml	1041	keep	lpug/ lumpug	entry	lumpug	Learning Vocab Level 2		數(計算)		number (calculation)		untranscribed				34-29	r13-v (site form)
-Atayal/Wenshui_Atayal.xml	1042	keep	truwiqun/ tiruwiqun	entry	truwiqun	Learning Vocab Level 4	"[[""tiruwiqun"", """"]]"	(獵物掉入陷阱)陷中		trapped		untranscribed				34-30	identical
+Atayal/Wenshui_Atayal.xml	1042	keep	truwiqun/ tiruwiqun	entry	truwiqun	Learning Vocab Level 4	"[[""tiruwiqun"", """"]]"	(獵物掉入陷阱)陷中		trapped		keep				34-30	identical
 Atayal/Wenshui_Atayal.xml	1043	keep	pasnatuing ca ...	entry	pasnatuting ca …	Learning Vocab Level 4		撞擊某物		bang		untranscribed				34-31	r13-v (site form)
 Atayal/Wenshui_Atayal.xml	1043-2	new		slash	pasnachu' ca ...	Learning Vocab Level 4		撞擊某物		bang		none				34-31	slash
 Atayal/Wenshui_Atayal.xml	1044	keep	matkayran	entry	matupiray	Learning Vocab Level 4	"[[""patupiray"", """"]]"	旋轉		rotate		keep				34-32	r13-v (site form)
@@ -14038,7 +14038,7 @@ Atayal/Zeaol_Atayal.xml	123-r3	new		remark	plmukan	ePark remark		閩南人		Min 
 Atayal/Zeaol_Atayal.xml	124	keep	sining	entry	mrkyas	Learning Vocab Level 4		青年		young people		untranscribed				05-20	r13-v (site form)
 Atayal/Zeaol_Atayal.xml	124-2	new		slash	sining	Learning Vocab Level 4		青年		young people		none				05-20	slash
 Atayal/Zeaol_Atayal.xml	124-3	new		slash	marakiyas	Learning Vocab Level 4		青年		young people		none				05-20	slash
-Atayal/Zeaol_Atayal.xml	125	keep	sunbu/sunfu	entry	sunbu	Learning Vocab Level 4	"[[""sunfu"", """"]]"	神父		(spiritual) father		untranscribed				05-21	identical; r14 REMARK2 kind 1
+Atayal/Zeaol_Atayal.xml	125	keep	sunbu/sunfu	entry	sunbu	Learning Vocab Level 4	"[[""sunfu"", """"]]"	神父		(spiritual) father		keep				05-21	identical; r14 REMARK2 kind 1
 Atayal/Zeaol_Atayal.xml	125-r1	new		remark	snbu	ePark remark		神父		(spiritual) father		none					remark
 Atayal/Zeaol_Atayal.xml	126	keep	syuni	entry	syuni	Learning Vocab Level 3		修女		sister		keep				05-22	identical
 Atayal/Zeaol_Atayal.xml	127	keep	Tahayluw	entry	Tahayluw	Learning Vocab Level 3		外省人		mainlander		untranscribed				05-23	r13-v (site form); r14 REMARK2 kind 1
@@ -14473,7 +14473,7 @@ Atayal/Zeaol_Atayal.xml	352	keep	la'aw	entry	la'aw	Learning Vocab Level 3		梗		
 Atayal/Zeaol_Atayal.xml	352-r1	new		remark	turu 'tbihi	ePark remark | 新生部落		梗		stalk		none					remark
 Atayal/Zeaol_Atayal.xml	353	keep	riwan	entry	riwan	Learning Vocab Level 3		鏡子		mirror		keep				09-46	identical; r14 REMARK2 kind 1
 Atayal/Zeaol_Atayal.xml	353-r1	new		remark	kkita	ePark remark	"[[""pkita"", """"]]"	鏡子		mirror		none					remark
-Atayal/Zeaol_Atayal.xml	354	keep	ye'aya / ya'aya	entry	ye'aya	Learning Vocab Level 3	"[[""ya'aya"", """"]]"	工具		tool		untranscribed				09-47	r13-v-apos (no change); r14 REMARK2 kind 2
+Atayal/Zeaol_Atayal.xml	354	keep	ye'aya / ya'aya	entry	ye'aya	Learning Vocab Level 3	"[[""ya'aya"", """"]]"	工具		tool		keep				09-47	r13-v-apos (no change); r14 REMARK2 kind 2
 Atayal/Zeaol_Atayal.xml	354-r1	new		remark	ya'yuwaw	ePark remark		工具		tool		none					remark
 Atayal/Zeaol_Atayal.xml	354-r2	new		remark	ptyogun	ePark remark | 新生部落		工具		tool		none					remark
 Atayal/Zeaol_Atayal.xml	355	keep	zibaw	entry	supih	Learning Vocab Level 4 | supih(小) zibaw(中) tbali(大)/supix/limuk(新生部落)		弧形(底)鍋		wok		untranscribed				09-48	r13-v (site form); r13-rem (other -> notes)
@@ -16239,7 +16239,7 @@ Bunun/Junqun_Bunun.xml	92	keep	pakatuszang/tastumapadangi	entry	pakatuszang	Lear
 Bunun/Junqun_Bunun.xml	92-2	new		slash	tastupadangi	Learning Vocab Level 3	"[[""tastumapadangi"", ""高雄慣用""]]"	夫妻		husband and wife		none				04-14	slash
 Bunun/Junqun_Bunun.xml	93	keep	bananaz	entry	mabananaz	Learning Vocab Level 4 | mabananaz 高雄慣用		丈夫		husband		keep				04-15	r13-v (site form); r15-rem3
 Bunun/Junqun_Bunun.xml	94	keep	mavala	entry	mavala	Learning Vocab Level 4		姻親		in-law		keep				04-16	identical
-Bunun/Junqun_Bunun.xml	95	keep	tas'an/tas'an	entry	tas'aan	Learning Vocab Level 1 | Tas'an 高雄慣用	"[[""tas'an"", ""南投慣用""]]"	兄弟姊妹		sibling		untranscribed				04-17	r13-v (site form); r13-z (site Chinese); r15-rem3
+Bunun/Junqun_Bunun.xml	95	keep	tas'an/tas'an	entry	tas'aan	Learning Vocab Level 1 | Tas'an 高雄慣用	"[[""tas'an"", ""南投慣用""]]"	兄弟姊妹		sibling		keep				04-17	r13-v (site form); r13-z (site Chinese); r15-rem3
 Bunun/Junqun_Bunun.xml	96	keep	tuhasmabananaz	entry	tuhasnanaz	Learning Vocab Level 4		兄長		brother		keep				04-18	r13-v (site form); r15-rem3
 Bunun/Junqun_Bunun.xml	96-r1	new		remark	tuhasmabananaz	ePark remark | 南投慣用		兄長		brother		none					remark
 Bunun/Junqun_Bunun.xml	96-r2	new		remark	masitutuhas tu mabananaz	ePark remark | 南投慣用		兄長		brother		none					remark
@@ -16652,7 +16652,7 @@ Bunun/Junqun_Bunun.xml	409	keep	talabal	entry	talabal	Learning Vocab Level 1		�
 Bunun/Junqun_Bunun.xml	410	keep	bilva	entry	tamahudas	Learning Vocab Level 2		雷		thunder		keep				11-10	r13-v (site form)
 Bunun/Junqun_Bunun.xml	411	keep	damuh	entry	damuh	Learning Vocab Level 4		露水		dew		keep				11-11	identical
 Bunun/Junqun_Bunun.xml	412	keep	lu'um	entry	luum	Learning Vocab Level 1		雲		cloud		keep				11-12	r13-v (site form)
-Bunun/Junqun_Bunun.xml	413	keep	husul/hus'ul	entry	husul	Learning Vocab Level 3	"[[""hus'ul"", """"]]"	煙		smoke		untranscribed				11-13	r13-v-apos (no change)
+Bunun/Junqun_Bunun.xml	413	keep	husul/hus'ul	entry	husul	Learning Vocab Level 3	"[[""hus'ul"", """"]]"	煙		smoke		keep				11-13	r13-v-apos (no change)
 Bunun/Junqun_Bunun.xml	414	keep	sandimal	entry	bilva	Learning Vocab Level 3		閃電		lightning		keep				11-14	r13-v (site form); r15-rem3
 Bunun/Junqun_Bunun.xml	414-r1	new		remark	sanbilva	ePark remark | 東部慣用		閃電		lightning		none					remark
 Bunun/Junqun_Bunun.xml	414-r2	new		remark	dimal	ePark remark | 南投慣用		閃電		lightning		none					remark
@@ -16661,7 +16661,7 @@ Bunun/Junqun_Bunun.xml	415	keep	asimazavan/mabukzavan	entry	huma	Learning Vocab 
 Bunun/Junqun_Bunun.xml	415-r1	new		remark	pasimazavan	ePark remark | 高雄慣用		旱田		dry land		none					remark
 Bunun/Junqun_Bunun.xml	416	keep	lu'uman	entry	lu'uman	Learning Vocab Level 3		陰天		cloudy day		keep				11-16	r13-v-apos (no change)
 Bunun/Junqun_Bunun.xml	417	keep	sapuz	entry	sapuz	Learning Vocab Level 2		火		fire		keep				11-17	identical
-Bunun/Junqun_Bunun.xml	418	keep	paav/pa'av	entry	paav	Learning Vocab Level 3 | paav 高雄慣用	"[[""pa'av"", """"]]"	冰		ice		untranscribed				11-18	r13-v-apos (no change); r15-rem3
+Bunun/Junqun_Bunun.xml	418	keep	paav/pa'av	entry	paav	Learning Vocab Level 3 | paav 高雄慣用	"[[""pa'av"", """"]]"	冰		ice		keep				11-18	r13-v-apos (no change); r15-rem3
 Bunun/Junqun_Bunun.xml	419	keep	unul	entry	unul	Learning Vocab Level 2		地震		earthquake		keep				11-19	identical; r15-rem3
 Bunun/Junqun_Bunun.xml	419-r1	new		remark	unulan	ePark remark | 高雄慣用		地震		earthquake		none					remark
 Bunun/Junqun_Bunun.xml	420	keep	haningu	entry	haningu	Learning Vocab Level 2 | 電影、圖片		影子		shadow		keep				11-20	identical; r13-rem (Chinese only -> notes)
@@ -16791,7 +16791,7 @@ Bunun/Junqun_Bunun.xml	512	keep	pacindiav	entry	pacinsasak	Learning Vocab Level 
 Bunun/Junqun_Bunun.xml	512-r1	new		remark	pacindiav	ePark remark		催熟(果實)		accelerate the ripening (of fruit)		none					remark
 Bunun/Junqun_Bunun.xml	513	keep	cinpazan	entry	cinpaazan	Learning Vocab Level 4		稻草		straw		keep				15-14	r13-v (site form)
 Bunun/Junqun_Bunun.xml	514	keep	busulkavi	entry	busulkavi	Learning Vocab Level 2		弓		bow		keep				16-01	identical
-Bunun/Junqun_Bunun.xml	515	keep	bungan/baungan	entry	bungan	Learning Vocab Level 2 | (台東baungan)	"[[""baungan"", """"]]"	矛		spear		untranscribed				16-02	identical; r13-rem (other -> notes)
+Bunun/Junqun_Bunun.xml	515	keep	bungan/baungan	entry	bungan	Learning Vocab Level 2 | (台東baungan)	"[[""baungan"", """"]]"	矛		spear		keep				16-02	identical; r13-rem (other -> notes)
 Bunun/Junqun_Bunun.xml	516	keep	savishapzan	entry	hatnga	Learning Vocab Level 3		箭矢		arrow		keep				16-03	r13-v (site form)
 Bunun/Junqun_Bunun.xml	517	keep	ispalkaun	entry	ispalkaun	Learning Vocab Level 3	"[[""sinpalkaun"", ""高雄慣用""]]"	餌		bait		keep				16-04	identical; r15-rem3
 Bunun/Junqun_Bunun.xml	518	keep	busul	entry	busul	Learning Vocab Level 4		槍		gun		keep				16-05	identical
@@ -16958,7 +16958,7 @@ Bunun/Junqun_Bunun.xml	641	keep	tunadiip	entry	taunadiip	Learning Vocab Level 2	
 Bunun/Junqun_Bunun.xml	642	keep	masatu	entry	masatu	Learning Vocab Level 2		送(客人)		see a visitor out		keep				25-15	identical
 Bunun/Junqun_Bunun.xml	643	keep	macisbai	entry	macisbai	Learning Vocab Level 2		逃跑		flee		keep				25-16	identical
 Bunun/Junqun_Bunun.xml	644	keep	kungadah	entry	kaungadah	Learning Vocab Level 2		進入		enter		keep				25-17	r13-v (site form)
-Bunun/Junqun_Bunun.xml	645	keep	matunghaz/mutunghaz	entry	matunghaz	Learning Vocab Level 4	"[[""mutunghaz"", """"]]"	翻倒		overturn		untranscribed				25-18	identical
+Bunun/Junqun_Bunun.xml	645	keep	matunghaz/mutunghaz	entry	matunghaz	Learning Vocab Level 4	"[[""mutunghaz"", """"]]"	翻倒		overturn		keep				25-18	identical
 Bunun/Junqun_Bunun.xml	646	keep	madas	entry	ma'adas	Learning Vocab Level 2		帶		bring		keep				25-19	r13-v (site form); r15-rem3
 Bunun/Junqun_Bunun.xml	646-r1	new		remark	adasun	ePark remark | 東部/高雄慣用		帶		bring		none					remark
 Bunun/Junqun_Bunun.xml	647	keep	pudanun	entry	mapudaan	Learning Vocab Level 3		趕走		get rid of...		keep				25-20	r13-v (site form)
@@ -17027,7 +17027,7 @@ Bunun/Junqun_Bunun.xml	701	keep	mabusziah	entry	mabusziah	Learning Vocab Level 3
 Bunun/Junqun_Bunun.xml	702	keep	ansahan	entry	ansahan	Learning Vocab Level 2		扛		carry on one's shoulder		keep				26-23	identical
 Bunun/Junqun_Bunun.xml	703	keep	masuhaz/suhazun	entry	masuhaz	Learning Vocab Level 2		翻動		flip		untranscribed				26-24	identical
 Bunun/Junqun_Bunun.xml	703-2	new		slash	suhazun	Learning Vocab Level 2		翻動		flip		none				26-24	slash
-Bunun/Junqun_Bunun.xml	704	keep	muzu'azu /mu'azu'azu	entry	mu'azu'azu	Learning Vocab Level 4 | Muzu’azu高雄慣用/pistauntaun；mulungku南投慣用		滾落		roll down		untranscribed				26-25	r13-v (site form); r13-rem (other -> notes)
+Bunun/Junqun_Bunun.xml	704	keep	muzu'azu /mu'azu'azu	entry	mu'azu'azu	Learning Vocab Level 4 | Muzu’azu高雄慣用/pistauntaun；mulungku南投慣用		滾落		roll down		keep				26-25	r13-v (site form); r13-rem (other -> notes)
 Bunun/Junqun_Bunun.xml	705	keep	pabtuh	entry	paptuh	Learning Vocab Level 3		撞到		bump into		keep				26-26	r13-v (site form)
 Bunun/Junqun_Bunun.xml	706	keep	malkaput	entry	malkaput	Learning Vocab Level 2		抱著		hold		keep				26-27	identical; r15-rem3
 Bunun/Junqun_Bunun.xml	706-r1	new		remark	maliba	ePark remark | 南投/高雄慣用		抱著		hold		none					remark
@@ -17351,7 +17351,7 @@ Bunun/Junqun_Bunun.xml	967	keep	babas	entry	babaas	Learning Vocab Level 4		毒		
 Bunun/Junqun_Bunun.xml	968	keep	masial kaunun	entry	masial kaunun	Learning Vocab Level 2		很好吃		delicious		keep				32-43	identical; r15-rem3
 Bunun/Junqun_Bunun.xml	968-r1	new		remark	ma'ansum kaunun	ePark remark | 高雄慣用		很好吃		delicious		none					remark
 Bunun/Junqun_Bunun.xml	969	keep	mahsial	entry	mahdial	Learning Vocab Level 4	"[[""mahsial"", """"]]"	滑		smooth		keep				32-44	r13-v (site form)
-Bunun/Junqun_Bunun.xml	970	keep	mapais/mapa'is	entry	mapa'is	Learning Vocab Level 1		苦		bitter		untranscribed				32-45	r13-v (site form)
+Bunun/Junqun_Bunun.xml	970	keep	mapais/mapa'is	entry	mapa'is	Learning Vocab Level 1		苦		bitter		keep				32-45	r13-v (site form)
 Bunun/Junqun_Bunun.xml	971	keep	mataislah	entry	mabutu	Learning Vocab Level 4		脆弱(如這根鐵絲易斷裂)		fragile (e.g. this wire is prone to breakage)		keep				32-46	r13-v (site form); r15-rem3
 Bunun/Junqun_Bunun.xml	971-r1	new		remark	mabusuk	ePark remark | 南投慣用		脆弱(如這根鐵絲易斷裂)		fragile (e.g. this wire is prone to breakage)		none					remark
 Bunun/Junqun_Bunun.xml	972	keep	niang talnahtung	entry	matah	Learning Vocab Level 4		未成熟的(果實)		unripe		keep				32-47	r13-v (site form); r15-rem3
@@ -17433,7 +17433,7 @@ Bunun/Junqun_Bunun.xml	1035	keep	mapalaiza kai'unian	entry	mapinsia	Learning Voc
 Bunun/Junqun_Bunun.xml	1036	keep	kitngab	entry	kitngaab	Learning Vocab Level 2		開始		begin		keep				34-24	r13-v (site form)
 Bunun/Junqun_Bunun.xml	1037	keep	kanahtung	entry	kanahtung	Learning Vocab Level 2		完成		complete		keep				34-25	identical
 Bunun/Junqun_Bunun.xml	1038	keep	kilimkuang/kamanau	entry	kinkukuang	Learning Vocab Level 4		找碴		pick on		untranscribed				34-26	r13-v (site form)
-Bunun/Junqun_Bunun.xml	1039	keep	kauni/ka'uni	entry	ka'uni	Learning Vocab Level 2		製作(物品)		make		untranscribed				34-27	r13-v (site form)
+Bunun/Junqun_Bunun.xml	1039	keep	kauni/ka'uni	entry	ka'uni	Learning Vocab Level 2		製作(物品)		make		keep				34-27	r13-v (site form)
 Bunun/Junqun_Bunun.xml	1040	keep	inkaduan	entry	inkaduan	Learning Vocab Level 3		找到		find		keep				34-28	identical
 Bunun/Junqun_Bunun.xml	1041	keep	masipul	entry	masipul	Learning Vocab Level 2		數(計算)		number (calculation)		keep				34-29	identical
 Bunun/Junqun_Bunun.xml	1042	keep	cis'ahu	entry	cis'ahu	Learning Vocab Level 4		(獵物掉入陷阱)陷中		trapped		keep				34-30	r13-v-apos (no change)
@@ -18154,8 +18154,8 @@ Bunun/Kaqun_Bunun.xml	535	keep	matin'un	entry	matin'un	Learning Vocab Level 3		�
 Bunun/Kaqun_Bunun.xml	536	keep	kuling	entry	kuling	Learning Vocab Level 4		胸袋		belly band		keep				18-04	identical; r13-z (site Chinese)
 Bunun/Kaqun_Bunun.xml	537	keep	tainang'an	entry	tainang'an	Learning Vocab Level 4		男用耳環		men's earring		keep				18-05	r13-v-apos (no change)
 Bunun/Kaqun_Bunun.xml	538	keep	tainang'an	entry	tainang'an	Learning Vocab Level 4		女用耳環		women's earring		keep				18-06	r13-v-apos (no change)
-Bunun/Kaqun_Bunun.xml	539	keep	vaqun	entry	vaqun	Learning Vocab Level 4 | 男褲		褲子		pants		untranscribed				18-07	r13-v (site form); Chinese in the form -> notes
-Bunun/Kaqun_Bunun.xml	539-2	new		slash	mumpi'	Learning Vocab Level 4 | 女褲		褲子		pants		none				18-07	slash
+Bunun/Kaqun_Bunun.xml	539	keep	vaqun	entry	vaqun	Learning Vocab Level 4		男褲		men's pants		untranscribed				18-07	r13-v (site form); Chinese in the form -> notes
+Bunun/Kaqun_Bunun.xml	539-2	new		slash	mumpi'	Learning Vocab Level 4		女褲		women's pants		none				18-07	slash
 Bunun/Kaqun_Bunun.xml	540	keep	muliqliq	entry	mulatlat	Learning Vocab Level 4 | mutaltal、musingsing脫線		破掉		torn		untranscribed				18-08	r13-v (site form); r13-rem (other -> notes)
 Bunun/Kaqun_Bunun.xml	540-2	new		slash	muleqleq	Learning Vocab Level 4		破掉		torn		none				18-08	slash
 Bunun/Kaqun_Bunun.xml	541	keep	tikdas	entry	tikdas	Learning Vocab Level 3		頭飾		headdress		keep				18-09	identical
@@ -18362,7 +18362,7 @@ Bunun/Kaqun_Bunun.xml	701	keep	ancaqan	entry	ancaqan	Learning Vocab Level 2		扛
 Bunun/Kaqun_Bunun.xml	702	keep	makazkaz/mahuzak	entry	makazkaz	Learning Vocab Level 2		翻動		flip		untranscribed				26-24	identical
 Bunun/Kaqun_Bunun.xml	702-2	new		slash	mahuzak	Learning Vocab Level 2		翻動		flip		none				26-24	slash
 Bunun/Kaqun_Bunun.xml	703	keep	mulingku	entry	mulingku	Learning Vocab Level 4		滾落		roll down		keep				26-25	identical
-Bunun/Kaqun_Bunun.xml	704	keep	pantungtung/palatungtung	entry	pantungtung	Learning Vocab Level 3	"[[""palatungtung"", """"]]"	撞到		bump into		untranscribed				26-26	identical
+Bunun/Kaqun_Bunun.xml	704	keep	pantungtung/palatungtung	entry	pantungtung	Learning Vocab Level 3	"[[""palatungtung"", """"]]"	撞到		bump into		keep				26-26	identical
 Bunun/Kaqun_Bunun.xml	705	keep	malibah	entry	maliba	Learning Vocab Level 2		抱著		hold		keep				26-27	r13-v (site form)
 Bunun/Kaqun_Bunun.xml	706	keep	ma'iup	entry	ma'iup	Learning Vocab Level 4		吹		blow		keep				26-28	r13-v-apos (no change)
 Bunun/Kaqun_Bunun.xml	707	keep	makai	entry	makai	Learning Vocab Level 3		挖掘		dig		untranscribed				26-29	r13-v (site form)
@@ -18943,7 +18943,7 @@ Bunun/Luanqun_Bunun.xml	31-r1	new		remark	mavo-un	ePark remark		八十		eighty		
 Bunun/Luanqun_Bunun.xml	32	keep	masiva'un	entry	masiva'un	Learning Vocab Level 1	"[[""masiva-un"", """"]]"	九十		ninety		keep				01-33	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	33	keep	sabah	entry	sabah	Learning Vocab Level 3		百		hundred		keep				01-34	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	33-r1	new		remark	tastusaba	ePark remark		百		hundred		none					remark
-Bunun/Luanqun_Bunun.xml	34	keep	tas'a sabah/ tastusabah	entry	tas'a sabah	Learning Vocab Level 4	"[[""tastusabah"", """"], [""tas-asaba"", """"]]"	一百		one hundred		untranscribed				01-35	r13-v-apos (no change); r14 REMARK2 kind 1
+Bunun/Luanqun_Bunun.xml	34	keep	tas'a sabah/ tastusabah	entry	tas'a sabah	Learning Vocab Level 4	"[[""tastusabah"", """"], [""tas-asaba"", """"]]"	一百		one hundred		keep				01-35	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	35	keep	dusa sabah	entry	dusa sabah	Learning Vocab Level 2	"[[""dusasaba"", """"]]"	兩百		two hundred		keep				01-36	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	36	keep	tas'a linuqus	entry	tas'a linuqus	Learning Vocab Level 3		一千		one thousand		keep				01-37	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	36-r1	new		remark	mas-ansaba	ePark remark		一千		one thousand		none					remark
@@ -19009,7 +19009,7 @@ Bunun/Luanqun_Bunun.xml	64-r1	new		remark	paaq pu-un	ePark remark		(像)這樣		
 Bunun/Luanqun_Bunun.xml	64-r2	new		remark	mopa ta	ePark remark		(像)這樣		(like) this		none					remark
 Bunun/Luanqun_Bunun.xml	65	keep	piaq	entry	piaq	Learning Vocab Level 2		多少		how much		keep				03-01	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	66	keep	ma'aq	entry	ma'aq	Learning Vocab Level 1	"[[""ma-aq"", """"]]"	什麼		what		keep				03-02	r13-v-apos (no change); r14 REMARK2 kind 1
-Bunun/Luanqun_Bunun.xml	67	keep	maku'aq / miku'aq	entry	maku'aq	Learning Vocab Level 2	"[[""miku'aq"", """"], [""maku-aq"", """"], [""miku-aq"", """"]]"	如何		how		untranscribed				03-03	r13-v-apos (no change); r14 REMARK2 kind 1
+Bunun/Luanqun_Bunun.xml	67	keep	maku'aq / miku'aq	entry	maku'aq	Learning Vocab Level 2	"[[""miku'aq"", """"], [""maku-aq"", """"], [""miku-aq"", """"]]"	如何		how		keep				03-03	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	68	keep	laku'aq	entry	laku'aq	Learning Vocab Level 4	"[[""laku-aq"", """"]]"	何時(未發生)		when (not happening)		keep				03-04	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	69	keep	simaq	entry	simaq	Learning Vocab Level 1		誰		who		keep				03-05	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	70	keep	simaq / isaq / ma'aq	entry	simaq	Learning Vocab Level 1		哪一個	人	which one		untranscribed				03-06	r13-v-apos (no change); r13-z (site Chinese); r14 REMARK2 kind 1
@@ -19060,7 +19060,7 @@ Bunun/Luanqun_Bunun.xml	95-2	new		slash	tais'aan	Learning Vocab Level 1		兄弟�
 Bunun/Luanqun_Bunun.xml	95-r1	new		remark	tes-aan	ePark remark		兄弟姊妹		sibling		none					remark
 Bunun/Luanqun_Bunun.xml	96	keep	masituqas / tuqas	entry	masituqas	Learning Vocab Level 4		兄長		brother		untranscribed				04-18	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	96-2	new		slash	tuqas	Learning Vocab Level 4		兄長		brother		none				04-18	slash
-Bunun/Luanqun_Bunun.xml	97	keep	tuqasnanaz / tuqasnau'az	entry	tuqasnanaz	Learning Vocab Level 4	"[[""tuqasnau'az"", """"]]"	(哥哥；姊姊)通稱		brother and sister		untranscribed				04-19	r13-v-apos (no change); r14 REMARK2 kind 1
+Bunun/Luanqun_Bunun.xml	97	keep	tuqasnanaz / tuqasnau'az	entry	tuqasnanaz	Learning Vocab Level 4	"[[""tuqasnau'az"", """"]]"	(哥哥；姊姊)通稱		brother and sister		keep				04-19	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	97-r1	new		remark	masituqas	ePark remark		(哥哥；姊姊)通稱		brother and sister		none					remark
 Bunun/Luanqun_Bunun.xml	98	keep	tuqasnau'az	entry	tuqasnau'az	Learning Vocab Level 1	"[[""tuqasno-az"", """"]]"	姊姊		older sister		keep				04-20	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	98-r1	new		remark	masituqas	ePark remark		姊姊		older sister		none					remark
@@ -19283,7 +19283,7 @@ Bunun/Luanqun_Bunun.xml	243	keep	sinuk	entry	sinuk	Learning Vocab Level 3		窩�
 Bunun/Luanqun_Bunun.xml	244	keep	baqusaz	entry	baqusaz	Learning Vocab Level 4		虎頭蜂		hornet		keep				07-59	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	244-r1	new		remark	baqusazlinku	ePark remark		虎頭蜂		hornet		none					remark
 Bunun/Luanqun_Bunun.xml	245	keep	tumbi	entry	tumbi	Learning Vocab Level 3	"[[""tunbi"", """"]]"	跳蚤		flea		keep				07-60	identical; r14 REMARK2 kind 1
-Bunun/Luanqun_Bunun.xml	246	keep	tinsusupak / tinsusuak	entry	tinsusupak	Learning Vocab Level 3	"[[""tinsusuak"", """"]]"	眼鏡蛇		cobra		untranscribed				07-61	identical; r14 REMARK2 kind 1
+Bunun/Luanqun_Bunun.xml	246	keep	tinsusupak / tinsusuak	entry	tinsusupak	Learning Vocab Level 3	"[[""tinsusuak"", """"]]"	眼鏡蛇		cobra		keep				07-61	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	247	keep	aaq / akaak	entry	aaq	Learning Vocab Level 3		烏鴉		crow		untranscribed				07-62	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	247-2	new		slash	akaak	Learning Vocab Level 3		烏鴉		crow		none				07-62	slash
 Bunun/Luanqun_Bunun.xml	247-r1	new		remark	aq-aaq	ePark remark		烏鴉		crow		none					remark
@@ -19306,7 +19306,7 @@ Bunun/Luanqun_Bunun.xml	260	keep	bahat	entry	bahat	Learning Vocab Level 3		南�
 Bunun/Luanqun_Bunun.xml	261	keep	ismuut	entry	ismuut	Learning Vocab Level 3		雜草		weed		keep				08-11	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	262	keep	pu'i	entry	pu'i	Learning Vocab Level 4	"[[""pu-i"", """"]]"	玉米		corn		keep				08-12	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	263	keep	saviki	entry	saviki	Learning Vocab Level 3		檳榔		betel nut		keep				08-13	identical; r14 REMARK2 kind 1
-Bunun/Luanqun_Bunun.xml	264	keep	kakunanan桂竹 takan 麻竹 talum箭竹	entry	kakunanan	Learning Vocab Level 4	"[[""kankunanan"", """"]]"	竹子(桂竹)		bamboo		untranscribed				08-14	r13-v (site form); r13-z (site Chinese); r15-rem3; r11-v264 note (an S with variants has no recording)
+Bunun/Luanqun_Bunun.xml	264	keep	kakunanan桂竹 takan 麻竹 talum箭竹	entry	kakunanan	Learning Vocab Level 4	"[[""kankunanan"", """"]]"	竹子(桂竹)		bamboo		keep				08-14	r13-v (site form); r13-z (site Chinese); r15-rem3
 Bunun/Luanqun_Bunun.xml	264-r1	new		remark	batakan	ePark remark		麻竹				none					remark
 Bunun/Luanqun_Bunun.xml	264-r2	new		remark	talum	ePark remark		箭竹				none					remark
 Bunun/Luanqun_Bunun.xml	264-r3	new		remark	kaunan	ePark remark		孟宗竹				none					remark
@@ -19360,7 +19360,7 @@ Bunun/Luanqun_Bunun.xml	294-r1	new		remark	qoqsa	ePark remark		種子		seed		non
 Bunun/Luanqun_Bunun.xml	295	keep	mulas	entry	mulas	Learning Vocab Level 3		野草莓		wild strawberry		keep				08-45	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	295-r1	new		remark	mulasmulas	ePark remark		野草莓		wild strawberry		none					remark
 Bunun/Luanqun_Bunun.xml	295-r2	new		remark	mumulas	ePark remark		野草莓		wild strawberry		none					remark
-Bunun/Luanqun_Bunun.xml	296	keep	banuaz / bunuaz	entry	banuaz	Learning Vocab Level 4	"[[""bunuaz"", """"]]"	梅子		plum		untranscribed				08-46	identical; r14 REMARK2 kind 1
+Bunun/Luanqun_Bunun.xml	296	keep	banuaz / bunuaz	entry	banuaz	Learning Vocab Level 4	"[[""bunuaz"", """"]]"	梅子		plum		keep				08-46	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	296-r1	new		remark	bunuazbusul	ePark remark		梅子		plum		none					remark
 Bunun/Luanqun_Bunun.xml	297	keep	li'li'	entry	li'li'	Learning Vocab Level 4	"[[""li'li"", """"]]"	過貓		vegetable fern		keep				08-47	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	298	keep	dandan	entry	dandan	Learning Vocab Level 4		山櫻花		Taiwan cherry		keep				08-48	identical; r14 REMARK2 kind 1
@@ -19764,7 +19764,7 @@ Bunun/Luanqun_Bunun.xml	537	keep	kulin	entry	kulin	Learning Vocab Level 4	"[[""k
 Bunun/Luanqun_Bunun.xml	538	keep	kamau	entry	kamau	Learning Vocab Level 4		男用耳環		men's earring		keep				18-05	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	539	keep	tainga'un	entry	tainga'un	Learning Vocab Level 4		女用耳環		women's earring		keep				18-06	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	539-r1	new		remark	tenga-un	ePark remark		女用耳環		women's earring		none					remark
-Bunun/Luanqun_Bunun.xml	540	keep	isvaqun / sisvaqun	entry	isvaqun	Learning Vocab Level 4	"[[""sisvaqun"", """"]]"	褲子		pants		untranscribed				18-07	identical; r14 REMARK2 kind 1
+Bunun/Luanqun_Bunun.xml	540	keep	isvaqun / sisvaqun	entry	isvaqun	Learning Vocab Level 4	"[[""sisvaqun"", """"]]"	褲子		pants		keep				18-07	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	541	keep	muliqliq / mubuat	entry	muliqliq	Learning Vocab Level 4		破掉		torn		untranscribed				18-08	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	541-2	new		slash	mubuat	Learning Vocab Level 4		破掉		torn		none				18-08	slash
 Bunun/Luanqun_Bunun.xml	542	keep	tikdas	entry	tikdas	Learning Vocab Level 3		頭飾		headdress		keep				18-09	identical; r14 REMARK2 kind 1
@@ -20490,7 +20490,7 @@ Bunun/Luanqun_Bunun.xml	967	keep	babaas	entry	babaas	Learning Vocab Level 4		毒
 Bunun/Luanqun_Bunun.xml	968	keep	mahansum / manambuq	entry	mahansum	Learning Vocab Level 2		很好吃		delicious		untranscribed				32-43	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	968-2	new		slash	manambuq	Learning Vocab Level 2		很好吃		delicious		none				32-43	slash
 Bunun/Luanqun_Bunun.xml	968-r1	new		remark	masihal konun	ePark remark		很好吃		delicious		none					remark
-Bunun/Luanqun_Bunun.xml	969	keep	maqsiam / maqsial	entry	maqsiam	Learning Vocab Level 4	"[[""maqsial"", """"], [""maqziam"", """"]]"	滑		smooth		untranscribed				32-44	identical; r14 REMARK2 kind 1
+Bunun/Luanqun_Bunun.xml	969	keep	maqsiam / maqsial	entry	maqsiam	Learning Vocab Level 4	"[[""maqsial"", """"], [""maqziam"", """"]]"	滑		smooth		keep				32-44	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	970	keep	mapa'is	entry	mapa'is	Learning Vocab Level 1	"[[""mapa-is"", """"]]"	苦		bitter		keep				32-45	r13-v-apos (no change); r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	971	keep	mabutu	entry	mabutu	Learning Vocab Level 4		脆弱(如這根鐵絲易斷裂)		fragile (e.g. this wire is prone to breakage)		keep				32-46	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	972	keep	mat'aq	entry	mat'aq	Learning Vocab Level 4	"[[""mat-aq"", """"]]"	未成熟的(果實)		unripe		keep				32-47	r13-v-apos (no change); r14 REMARK2 kind 1
@@ -20579,7 +20579,7 @@ Bunun/Luanqun_Bunun.xml	1021-r1	new		remark	masitsit	ePark remark		刷除		erase
 Bunun/Luanqun_Bunun.xml	1022	keep	sisdang / liskidaz	entry	sisdang	Learning Vocab Level 4		依賴		depend		untranscribed				34-10	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	1022-2	new		slash	liskidaz	Learning Vocab Level 4		依賴		depend		none				34-10	slash
 Bunun/Luanqun_Bunun.xml	1023	keep	kistutu	entry	kistutu	Learning Vocab Level 3		倒入		pour		keep				34-11	identical
-Bunun/Luanqun_Bunun.xml	1024	keep	laqdutan / taqdutan	entry	laqdutan	Learning Vocab Level 3	"[[""taqdutan"", """"]]"	阻擋		block		untranscribed				34-12	identical; r14 REMARK2 kind 1
+Bunun/Luanqun_Bunun.xml	1024	keep	laqdutan / taqdutan	entry	laqdutan	Learning Vocab Level 3	"[[""taqdutan"", """"]]"	阻擋		block		keep				34-12	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	1024-r1	new		remark	malaqdut	ePark remark		阻擋		block		none					remark
 Bunun/Luanqun_Bunun.xml	1025	keep	mapala	entry	mapala	Learning Vocab Level 3		留下		stay		keep				34-13	identical; r14 REMARK2 kind 1
 Bunun/Luanqun_Bunun.xml	1026	keep	sing'av	entry	sing'av	Learning Vocab Level 4	"[[""seng-av"", """"]]"	聲響		sound		keep				34-14	r13-v-apos (no change); r14 REMARK2 kind 1
@@ -20827,7 +20827,7 @@ Bunun/Tanqun_Bunun.xml	85	keep	pakatuszang	entry	pakatuszang	Learning Vocab Leve
 Bunun/Tanqun_Bunun.xml	86	keep	mavala	entry	mavala	Learning Vocab Level 3		女婿		daughter's husband		keep				04-08	identical
 Bunun/Tanqun_Bunun.xml	87	keep	pantais'anun	entry	pantais'anun	Learning Vocab Level 4		舅子		wife's brother		keep				04-09	r13-v-apos (no change)
 Bunun/Tanqun_Bunun.xml	88	keep	nauba-nau'az	entry	naubanau'az	Learning Vocab Level 3		弟媳		sister-in-law		keep				04-10	r13-v (site form)
-Bunun/Tanqun_Bunun.xml	89	keep	toqas-nau'az/tuqas-nau'az	entry	tuqasnau'az	Learning Vocab Level 3	"[[""toqasnau'az"", """"]]"	嫂嫂		older brother's wife		untranscribed				04-11	r13-v (site form)
+Bunun/Tanqun_Bunun.xml	89	keep	toqas-nau'az/tuqas-nau'az	entry	tuqasnau'az	Learning Vocab Level 3	"[[""toqasnau'az"", """"]]"	嫂嫂		older brother's wife		keep				04-11	r13-v (site form)
 Bunun/Tanqun_Bunun.xml	90	keep	pinilumaq	entry	pinilumaq	Learning Vocab Level 3		媳婦		daughter-in-law		keep				04-12	identical
 Bunun/Tanqun_Bunun.xml	91	keep	ma'ngu	entry	ma'ngu	Learning Vocab Level 3		孫子/孫女		grandchild		untranscribed				04-13	r13-v (site form)
 Bunun/Tanqun_Bunun.xml	91-2	new		slash	mailalangna	Learning Vocab Level 3		孫子/孫女		grandchild		none				04-13	slash
@@ -20836,10 +20836,10 @@ Bunun/Tanqun_Bunun.xml	92	keep	pakatuszang	entry	pakatuszang	Learning Vocab Leve
 Bunun/Tanqun_Bunun.xml	93	keep	bananaz	entry	bananaz	Learning Vocab Level 4 | 男生		丈夫		husband		keep				04-15	identical; r13-rem (Chinese only -> notes)
 Bunun/Tanqun_Bunun.xml	94	keep	pakasmavala	entry	pakasmavala	Learning Vocab Level 4		姻親		in-law		keep				04-16	identical
 Bunun/Tanqun_Bunun.xml	95	keep	tustus-tais'aan	entry	tais'aan	Learning Vocab Level 1		兄弟姊妹		sibling		keep				04-17	r13-v (site form)
-Bunun/Tanqun_Bunun.xml	96	keep	toqas/tuqas	entry	toqas	Learning Vocab Level 4 | 哥哥	"[[""tuqas"", """"]]"	兄長		brother		untranscribed				04-18	identical; r13-rem (Chinese only -> notes)
-Bunun/Tanqun_Bunun.xml	97	keep	masitoqas/masituqas	entry	masitoqas	Learning Vocab Level 4	"[[""masituqas"", """"]]"	(哥哥；姊姊)通稱		brother and sister		untranscribed				04-19	identical
-Bunun/Tanqun_Bunun.xml	98	keep	toqas-nau'az/tuqas-nau'az	entry	tuqasnau'az	Learning Vocab Level 1	"[[""toqasnau'az"", """"]]"	姊姊		older sister		untranscribed				04-20	r13-v (site form)
-Bunun/Tanqun_Bunun.xml	99	keep	toqas-nanaz/tuqas-nanaz	entry	tuqasnanaz	Learning Vocab Level 1	"[[""toqasnanaz"", """"]]"	哥哥		older brother		untranscribed				04-21	r13-v (site form)
+Bunun/Tanqun_Bunun.xml	96	keep	toqas/tuqas	entry	toqas	Learning Vocab Level 4 | 哥哥	"[[""tuqas"", """"]]"	兄長		brother		keep				04-18	identical; r13-rem (Chinese only -> notes)
+Bunun/Tanqun_Bunun.xml	97	keep	masitoqas/masituqas	entry	masitoqas	Learning Vocab Level 4	"[[""masituqas"", """"]]"	(哥哥；姊姊)通稱		brother and sister		keep				04-19	identical
+Bunun/Tanqun_Bunun.xml	98	keep	toqas-nau'az/tuqas-nau'az	entry	tuqasnau'az	Learning Vocab Level 1	"[[""toqasnau'az"", """"]]"	姊姊		older sister		keep				04-20	r13-v (site form)
+Bunun/Tanqun_Bunun.xml	99	keep	toqas-nanaz/tuqas-nanaz	entry	tuqasnanaz	Learning Vocab Level 1	"[[""toqasnanaz"", """"]]"	哥哥		older brother		keep				04-21	r13-v (site form)
 Bunun/Tanqun_Bunun.xml	100	keep	masinauba	entry	masinauba	Learning Vocab Level 1		(弟弟；妹妹)通稱		brother and sister		keep				04-22	identical
 Bunun/Tanqun_Bunun.xml	101	keep	nauba-nanaz	entry	naubananaz	Learning Vocab Level 1		弟弟		younger brother		keep				04-23	r13-v (site form)
 Bunun/Tanqun_Bunun.xml	102	keep	nauba-nau'az	entry	naubanau'az	Learning Vocab Level 1		妹妹		younger sister		keep				04-24	r13-v (site form)
@@ -22159,7 +22159,7 @@ Bunun/Zhuoqun_Bunun.xml	60-r1	new		remark	macka'	ePark remark		那個		that		non
 Bunun/Zhuoqun_Bunun.xml	60-r2	new		remark	naipa'	ePark remark		那個		that		none					remark
 Bunun/Zhuoqun_Bunun.xml	61	keep	dii	entry	dii	Learning Vocab Level 1		這個		this one		keep				02-17	identical
 Bunun/Zhuoqun_Bunun.xml	62	keep	haan dii / ha'an dii , ihaan dii / iha'an dii	entry	haan dii	Learning Vocab Level 1 | 在這裡ihaan dii / ihaʼan dii	"[[""ha'an dii"", """"]]"	這裡		here		untranscribed				02-18	r13-v (site form); r13-rem (other -> notes)
-Bunun/Zhuoqun_Bunun.xml	63	keep	haan aiza / ha'an aiza	entry	haan aiza	Learning Vocab Level 1 | 同ihaan aiza./iha’an aiza.	"[[""ha'an aiza"", """"], [""ihaan aiza"", """"]]"	那裡		there		untranscribed				02-19	r13-v-apos (no change); r13-z (site Chinese); r15-rem-also
+Bunun/Zhuoqun_Bunun.xml	63	keep	haan aiza / ha'an aiza	entry	haan aiza	Learning Vocab Level 1 | 同ihaan aiza./iha’an aiza.	"[[""ha'an aiza"", """"], [""ihaan aiza"", """"]]"	那裡		there		keep				02-19	r13-v-apos (no change); r13-z (site Chinese); r15-rem-also
 Bunun/Zhuoqun_Bunun.xml	64	keep	maupa	entry	maupa	Learning Vocab Level 3		(像)這樣		(like) this		keep				02-20	identical; r14 REMARK2 kind 2
 Bunun/Zhuoqun_Bunun.xml	64-r1	new		remark	maupati'	ePark remark | 近	"[[""maupata'"", ""遠""]]"	(像)這樣		(like) this		none					remark
 Bunun/Zhuoqun_Bunun.xml	64-r2	new		remark	maupatun	ePark remark | 中		(像)這樣		(like) this		none					remark
@@ -25017,7 +25017,7 @@ Kavalan/Kavalan.xml	292	keep	sakula	entry	sakula	Learning Vocab Level 4		山櫻�
 Kavalan/Kavalan.xml	293	keep	pelating	entry	pelating	Learning Vocab Level 4		咬人貓		stinging nettle		keep				08-49	identical
 Kavalan/Kavalan.xml	294	keep	imus	entry	imus	Learning Vocab Level 4		山胡椒		mountain litsea		keep				08-50	identical
 Kavalan/Kavalan.xml	295	keep	daung	entry	daung	Learning Vocab Level 4		樹豆		pigeon pea		keep				08-51	identical
-Kavalan/Kavalan.xml	296	keep	tebaqan/ tubaqan	entry	tebaqan	Learning Vocab Level 3 | 新社部落說法：tebaqan 立德部落說法：tubaqan	"[[""tubaqan"", """"]]"	柚子		grapefruit		untranscribed				08-52	r13-v-space (no change); r13-rem (other -> notes)
+Kavalan/Kavalan.xml	296	keep	tebaqan/ tubaqan	entry	tebaqan	Learning Vocab Level 3 | 新社部落說法：tebaqan 立德部落說法：tubaqan	"[[""tubaqan"", """"]]"	柚子		grapefruit		keep				08-52	r13-v-space (no change); r13-rem (other -> notes)
 Kavalan/Kavalan.xml	297	keep	tebaku	entry	tebaku	Learning Vocab Level 3 | tebaku 菸		菸草		tobacco		keep				08-53	identical; r15-rem3
 Kavalan/Kavalan.xml	298	keep	sidi'	entry	sidi'	Learning Vocab Level 2		辣椒(通稱)		pepper (generic term)		keep				08-54	r13-v-apos (no change)
 Kavalan/Kavalan.xml	299	keep	kepuwa'	entry	kepuwa	Learning Vocab Level 4		棉花		cotton		keep				08-55	r13-v (site form)
@@ -26197,7 +26197,7 @@ Paiwan/Central_Paiwan.xml	336-r1	new		remark	hutung	ePark remark		棉被		quilt	
 Paiwan/Central_Paiwan.xml	337	keep	kisi	entry	kisi	Learning Vocab Level 2		碗		bowl		untranscribed				09-33	r13-v (site form)
 Paiwan/Central_Paiwan.xml	337-2	new		slash	'isi	Learning Vocab Level 2		碗		bowl		none				09-33	slash
 Paiwan/Central_Paiwan.xml	338	keep	ami / bangtjay	entry	bangtja	Learning Vocab Level 4	"[[""bangtjay"", ""文樂部落""]]"	網子		net		untranscribed				09-34	r13-v (site form); r14 REMARK2 kind 2
-Paiwan/Central_Paiwan.xml	339	keep	sangpulu / cangpulu	entry	sangpulu	Learning Vocab Level 4	"[[""cangpulu"", """"]]"	飯鍋		rice cooker		untranscribed				09-35	identical; r14 REMARK2 kind 1
+Paiwan/Central_Paiwan.xml	339	keep	sangpulu / cangpulu	entry	sangpulu	Learning Vocab Level 4	"[[""cangpulu"", """"]]"	飯鍋		rice cooker		keep				09-35	identical; r14 REMARK2 kind 1
 Paiwan/Central_Paiwan.xml	339-r1	new		remark	cangepulu	ePark remark		飯鍋		rice cooker		none					remark
 Paiwan/Central_Paiwan.xml	340	keep	ridraridr	entry	ridraridr	Learning Vocab Level 2		鋸子		saw		keep				09-36	identical
 Paiwan/Central_Paiwan.xml	341	keep	laqulj / qadupu	entry	qadupu	Learning Vocab Level 3		紙張		paper		untranscribed				09-37	r13-v (site form); r14 REMARK2 kind 1
@@ -26439,7 +26439,7 @@ Paiwan/Central_Paiwan.xml	506-2	new		slash	puiliav	Learning Vocab Level 4		肥�
 Paiwan/Central_Paiwan.xml	507	keep	paparatan	entry	tja'az	Learning Vocab Level 4		篩穀器具		grain sifters		keep				15-12	r13-v (site form)
 Paiwan/Central_Paiwan.xml	508	keep	lemum	entry	lemum	Learning Vocab Level 4		催熟(果實)		accelerate the ripening (of fruit)		keep				15-13	identical
 Paiwan/Central_Paiwan.xml	509	keep	djamiya	entry	djamiyang	Learning Vocab Level 4		稻草		straw		keep				15-14	r13-v (site form)
-Paiwan/Central_Paiwan.xml	510	keep	vetjelatan/vetelatan	entry	vetjelatan	Learning Vocab Level 2		弓		bow		untranscribed				16-01	r13-v (site form)
+Paiwan/Central_Paiwan.xml	510	keep	vetjelatan/vetelatan	entry	vetjelatan	Learning Vocab Level 2		弓		bow		keep				16-01	r13-v (site form)
 Paiwan/Central_Paiwan.xml	511	keep	vuluq	entry	vuluq	Learning Vocab Level 2		矛		spear		keep				16-02	identical
 Paiwan/Central_Paiwan.xml	512	keep	vakela	entry	va'ela	Learning Vocab Level 3		箭矢		arrow		keep				16-03	r13-v (site form)
 Paiwan/Central_Paiwan.xml	513	keep	sipupapan	entry	pan	Learning Vocab Level 3		餌		bait		untranscribed				16-04	r13-v (site form)
@@ -26464,7 +26464,7 @@ Paiwan/Central_Paiwan.xml	525	keep	kiyukay	entry	kiukay	Learning Vocab Level 3		
 Paiwan/Central_Paiwan.xml	526	keep	qayaljingan	entry	qayaljingan	Learning Vocab Level 3		祖靈祭		pas-vake		untranscribed				17-05	r13-v (site form)
 Paiwan/Central_Paiwan.xml	526-2	new		slash	maljeveq	Learning Vocab Level 3		祖靈祭		pas-vake		none				17-05	slash
 Paiwan/Central_Paiwan.xml	527	keep	kitimitim / kiciluq	entry	masutjugut	Learning Vocab Level 3		播種祭		misalisin		untranscribed				17-06	r13-v (site form)
-Paiwan/Central_Paiwan.xml	528	keep	gemalalj / gumalalj	entry	gumalalj	Learning Vocab Level 2		鬼魂		ghost		untranscribed				17-07	r13-v (site form)
+Paiwan/Central_Paiwan.xml	528	keep	gemalalj / gumalalj	entry	gumalalj	Learning Vocab Level 2		鬼魂		ghost		keep				17-07	r13-v (site form)
 Paiwan/Central_Paiwan.xml	529	keep	kikapalisi	entry	kanupetj	Learning Vocab Level 4	"[[""'anupetj"", """"]]"	法器盒(巫醫治病等用)		witchcarft appliance (witch doctor use it for treatment)		keep				17-08	r13-v (site form); r13-z (site Chinese)
 Paiwan/Central_Paiwan.xml	530	keep	tjalupung	entry	tjalupung	Learning Vocab Level 1		帽子		hat		keep				18-01	identical
 Paiwan/Central_Paiwan.xml	531	keep	itung	entry	itung	Learning Vocab Level 1		衣服		dress		keep				18-02	identical; r14 REMARK2 kind 1
@@ -26553,7 +26553,7 @@ Paiwan/Central_Paiwan.xml	593	keep	lavu	entry	lavu	Learning Vocab Level 3		米�
 Paiwan/Central_Paiwan.xml	594	keep	qemu / lamug	entry	qemu	Learning Vocab Level 4		麵粉		flour		untranscribed				21-25	identical
 Paiwan/Central_Paiwan.xml	594-2	new		slash	lamug	Learning Vocab Level 4		麵粉		flour		none				21-25	slash
 Paiwan/Central_Paiwan.xml	595	keep	vuqavuqalj / vucelacelay	entry	vuqavuqalj	Learning Vocab Level 1		白色		white		untranscribed				22-01	r13-v (site form)
-Paiwan/Central_Paiwan.xml	596	keep	qacengecengel / qucengecengel	entry	qacengecengel	Learning Vocab Level 1	"[[""qucengecengel"", """"]]"	黑色		black		untranscribed				22-02	identical
+Paiwan/Central_Paiwan.xml	596	keep	qacengecengel / qucengecengel	entry	qacengecengel	Learning Vocab Level 1	"[[""qucengecengel"", """"]]"	黑色		black		keep				22-02	identical
 Paiwan/Central_Paiwan.xml	597	keep	qudjidjilj	entry	qudjidjilj	Learning Vocab Level 1		紅色		red		keep				22-03	identical
 Paiwan/Central_Paiwan.xml	598	keep	ljumeljumeg	entry	ljumeljumeg	Learning Vocab Level 4		紫色的		purple		untranscribed				22-04	r13-v (site form)
 Paiwan/Central_Paiwan.xml	598-2	new		slash	kinziung	Learning Vocab Level 4		紫色的		purple		none				22-04	slash
@@ -26655,7 +26655,7 @@ Paiwan/Central_Paiwan.xml	665	keep	naqemiladj	entry	naqemiladj	Learning Vocab Le
 Paiwan/Central_Paiwan.xml	666	keep	namigacalj	entry	namigacalj	Learning Vocab Level 1		站立		standing		untranscribed				25-44	r13-v (site form); r13-z (site Chinese)
 Paiwan/Central_Paiwan.xml	666-2	new		slash	natjiljegel	Learning Vocab Level 1		站立		standing		none				25-44	slash
 Paiwan/Central_Paiwan.xml	667	keep	qemeljev	entry	qemeljev	Learning Vocab Level 1		關(門；窗)		shut (e.g. door,window)		keep				25-45	identical
-Paiwan/Central_Paiwan.xml	668	keep	muri mangtjez / uri mangetjez	entry	uri mangetjez	Learning Vocab Level 1		要來		coming		untranscribed				25-46	r13-v (site form)
+Paiwan/Central_Paiwan.xml	668	keep	muri mangtjez / uri mangetjez	entry	uri mangetjez	Learning Vocab Level 1		要來		coming		keep				25-46	r13-v (site form)
 Paiwan/Central_Paiwan.xml	669	keep	kasimazanga	entry	namangetjez	Learning Vocab Level 1		來過		have been here before		untranscribed				25-47	r13-v (site form)
 Paiwan/Central_Paiwan.xml	669-2	new		slash	'asimazaanga	Learning Vocab Level 1		來過		have been here before		none				25-47	slash
 Paiwan/Central_Paiwan.xml	670	keep	vaikanga	entry	navaik	Learning Vocab Level 1	"[[""navai'"", """"]]"	去了		gone		keep				25-48	r13-v (site form)
@@ -26916,7 +26916,7 @@ Paiwan/Central_Paiwan.xml	852-2	new		slash	galaljen	Learning Vocab Level 3		做�
 Paiwan/Central_Paiwan.xml	853	keep	cemakav	entry	cemakav	Learning Vocab Level 4	"[[""cema'av"", """"]]"	偷竊		steal		keep				30-18	r13-v (site form)
 Paiwan/Central_Paiwan.xml	854	keep	semanljaceng	entry	semandjamay	Learning Vocab Level 2		煮(菜)		cook		keep				30-19	r13-v (site form)
 Paiwan/Central_Paiwan.xml	855	keep	ljemama	entry	ljemama	Learning Vocab Level 2		燒(如燒稻草)		burn (like straw)		keep				30-20	identical
-Paiwan/Central_Paiwan.xml	856	keep	mesuav / misuav	entry	misuav	Learning Vocab Level 4		打哈欠		yawn		untranscribed				30-21	r13-v (site form)
+Paiwan/Central_Paiwan.xml	856	keep	mesuav / misuav	entry	misuav	Learning Vocab Level 4		打哈欠		yawn		keep				30-21	r13-v (site form)
 Paiwan/Central_Paiwan.xml	857	keep	kemuljav	entry	kemuljav	Learning Vocab Level 2	"[[""'emuljav"", """"]]"	烤(如烤地瓜)		roast		keep				30-22	r13-v (site form)
 Paiwan/Central_Paiwan.xml	858	keep	kemesa	entry	kemesa	Learning Vocab Level 4	"[[""'emesa"", """"]]"	烹煮(飯／肉／地瓜)		cook (rice/meat/yams)		keep				30-23	r13-v (site form)
 Paiwan/Central_Paiwan.xml	859	keep	kiljaljava / kitjakaljava	entry	kiljaljava	Learning Vocab Level 3	"[[""'iljaljava"", """"]]"	等待		wait		untranscribed				30-24	r13-v (site form)
@@ -28128,7 +28128,7 @@ Paiwan/Eastern_Paiwan.xml	857	keep	nakuya sepi	entry	misepi ta nakuya	Learning V
 Paiwan/Eastern_Paiwan.xml	858	keep	cemakaw	entry	cemakaw	Learning Vocab Level 4		偷竊		steal		keep				30-18	identical
 Paiwan/Eastern_Paiwan.xml	859	keep	semandjamay	entry	semandjamay	Learning Vocab Level 2		煮(菜)		cook		keep				30-19	identical
 Paiwan/Eastern_Paiwan.xml	860	keep	ljemama	entry	ljemama	Learning Vocab Level 2		燒(如燒稻草)		burn (like straw)		keep				30-20	identical
-Paiwan/Eastern_Paiwan.xml	861	keep	mesuaw / misuaw	entry	mesuwaw	Learning Vocab Level 4	"[[""misuwaw"", """"]]"	打哈欠		yawn		untranscribed				30-21	r13-v (site form)
+Paiwan/Eastern_Paiwan.xml	861	keep	mesuaw / misuaw	entry	mesuwaw	Learning Vocab Level 4	"[[""misuwaw"", """"]]"	打哈欠		yawn		keep				30-21	r13-v (site form)
 Paiwan/Eastern_Paiwan.xml	862	keep	kemuljaw	entry	kemuljaw	Learning Vocab Level 2		烤(如烤地瓜)		roast		untranscribed				30-22	r13-v (site form)
 Paiwan/Eastern_Paiwan.xml	862-2	new		slash	cemapa	Learning Vocab Level 2		烤(如烤地瓜)		roast		none				30-22	slash
 Paiwan/Eastern_Paiwan.xml	863	keep	kemesa	entry	kemesa	Learning Vocab Level 4		烹煮(飯／肉／地瓜)		cook (rice/meat/yams)		keep				30-23	identical
@@ -30085,7 +30085,7 @@ Paiwan/Southern_Paiwan.xml	288	keep	tukisu	entry	tukisu	Learning Vocab Level 4		
 Paiwan/Southern_Paiwan.xml	289	keep	qaqilj	entry	qaqilj	Learning Vocab Level 3		山藥		yam		keep				08-41	identical
 Paiwan/Southern_Paiwan.xml	290	keep	taleng/sugi	entry	taleng	Learning Vocab Level 4		檜木		cypress		untranscribed				08-42	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	291	keep	vunavun	entry	vunavun	Learning Vocab Level 3		苗		seedling		keep				08-43	identical; r13-z (site Chinese)
-Paiwan/Southern_Paiwan.xml	292	keep	vusam/gusam	entry	vusam	Learning Vocab Level 3	"[[""gusam"", """"]]"	種子		seed		untranscribed				08-44	r13-v-space (no change)
+Paiwan/Southern_Paiwan.xml	292	keep	vusam/gusam	entry	vusam	Learning Vocab Level 3	"[[""gusam"", """"]]"	種子		seed		keep				08-44	r13-v-space (no change)
 Paiwan/Southern_Paiwan.xml	293	keep	tjavuvuk	entry	tjavuvuk	Learning Vocab Level 3		野草莓		wild strawberry		keep				08-45	identical
 Paiwan/Southern_Paiwan.xml	294	keep	qudis	entry	qudis	Learning Vocab Level 4		梅子		plum		keep				08-46	identical
 Paiwan/Southern_Paiwan.xml	295	keep	mukaw	entry	mukaw	Learning Vocab Level 4		過貓		vegetable fern		keep				08-47	identical
@@ -30130,7 +30130,7 @@ Paiwan/Southern_Paiwan.xml	325	keep	siqunu	entry	siqunu	Learning Vocab Level 4		
 Paiwan/Southern_Paiwan.xml	326	keep	varukur	entry	varukur	Learning Vocab Level 4		船隻		ship		keep				09-21	identical
 Paiwan/Southern_Paiwan.xml	327	keep	sipitj	entry	sipitj	Learning Vocab Level 3		剪刀		scissor		keep				09-22	identical
 Paiwan/Southern_Paiwan.xml	328	keep	qidung	entry	qidung	Learning Vocab Level 4		木炭		charcoal		keep				09-23	identical
-Paiwan/Southern_Paiwan.xml	329	keep	bakicu / vakicu	entry	bakicu	Learning Vocab Level 3	"[[""vakicu"", """"]]"	水桶		bucket		untranscribed				09-24	identical
+Paiwan/Southern_Paiwan.xml	329	keep	bakicu / vakicu	entry	bakicu	Learning Vocab Level 3	"[[""vakicu"", """"]]"	水桶		bucket		keep				09-24	identical
 Paiwan/Southern_Paiwan.xml	330	keep	latjuwan	entry	latjuan	Learning Vocab Level 3		釣竿		fishing rod		keep				09-25	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	331	keep	katjutjung/tjuljung	entry	katjutjung	Learning Vocab Level 4		竹筒		bamboo tube		untranscribed				09-26	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	332	keep	dingki	entry	dingki	Learning Vocab Level 4		電燈		light		keep				09-27	identical
@@ -30242,7 +30242,7 @@ Paiwan/Southern_Paiwan.xml	419-2	new		slash	buhu	Learning Vocab Level 4		颱風	
 Paiwan/Southern_Paiwan.xml	420	keep	sulja	entry	ljaqas	Learning Vocab Level 4		霜		frost		keep				11-22	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	421	keep	dalek	entry	dalek	Learning Vocab Level 3		水滴		drip		keep				11-23	identical
 Paiwan/Southern_Paiwan.xml	422	keep	zemaljum	entry	zemaljum	Learning Vocab Level 2		水災		flood		keep				11-24	identical; r13-z (site Chinese)
-Paiwan/Southern_Paiwan.xml	423	keep	Kaljavuvuwan/ kaljavevean	entry	kaljavuvuan	Learning Vocab Level 1		春天		spring		untranscribed				11-25	r13-v (site form)
+Paiwan/Southern_Paiwan.xml	423	keep	Kaljavuvuwan/ kaljavevean	entry	kaljavuvuan	Learning Vocab Level 1		春天		spring		keep				11-25	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	424	keep	ljemavekan	entry	ljemavekan	Learning Vocab Level 3		海邊		seaside		keep				11-26	identical
 Paiwan/Southern_Paiwan.xml	425	keep	kaljaqudjaljan/kaljakiceragan	entry	kaljakiceragan	Learning Vocab Level 1		秋天		autumn		untranscribed				11-27	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	426	keep	quljivangraw	entry	quljivangraw	Learning Vocab Level 1		彩虹		rainbow		keep				11-28	identical
@@ -30349,7 +30349,7 @@ Paiwan/Southern_Paiwan.xml	509	keep	sirisir/sara	entry	sirisir	Learning Vocab Le
 Paiwan/Southern_Paiwan.xml	509-2	new		slash	sara	Learning Vocab Level 4		篩穀器具		grain sifters		none				15-12	slash
 Paiwan/Southern_Paiwan.xml	510	keep	lemum/papalum	entry	lemum	Learning Vocab Level 4		催熟(果實)		accelerate the ripening (of fruit)		untranscribed				15-13	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	510-2	new		slash	papelum	Learning Vocab Level 4		催熟(果實)		accelerate the ripening (of fruit)		none				15-13	slash
-Paiwan/Southern_Paiwan.xml	511	keep	djamiyang/ljamiyang	entry	djamiang	Learning Vocab Level 4	"[[""ljamiang"", """"]]"	稻草		straw		untranscribed				15-14	r13-v (site form)
+Paiwan/Southern_Paiwan.xml	511	keep	djamiyang/ljamiyang	entry	djamiang	Learning Vocab Level 4	"[[""ljamiang"", """"]]"	稻草		straw		keep				15-14	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	512	keep	vetjeljatan	entry	vetjeljatan	Learning Vocab Level 2		弓		bow		keep				16-01	identical
 Paiwan/Southern_Paiwan.xml	513	keep	vuluq	entry	vuluq	Learning Vocab Level 2		矛		spear		keep				16-02	identical
 Paiwan/Southern_Paiwan.xml	514	keep	vakela	entry	vakela	Learning Vocab Level 3		箭矢		arrow		keep				16-03	identical
@@ -30373,7 +30373,7 @@ Paiwan/Southern_Paiwan.xml	528	keep	maljeveq	entry	maljeveq	Learning Vocab Level
 Paiwan/Southern_Paiwan.xml	529	keep	sitjugutjugutan	entry	masutjugut	Learning Vocab Level 3		播種祭		misalisin		keep				17-06	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	530	keep	galalj	entry	galalj	Learning Vocab Level 2		鬼魂		ghost		untranscribed				17-07	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	530-2	new		slash	vatingan	Learning Vocab Level 2		鬼魂		ghost		none				17-07	slash
-Paiwan/Southern_Paiwan.xml	531	keep	kanupetj / kanupitj	entry	kanupetj	Learning Vocab Level 4	"[[""kanupitj"", """"]]"	法器盒(巫醫治病等用)		witchcarft appliance (witch doctor use it for treatment)		untranscribed				17-08	identical; r13-z (site Chinese)
+Paiwan/Southern_Paiwan.xml	531	keep	kanupetj / kanupitj	entry	kanupetj	Learning Vocab Level 4	"[[""kanupitj"", """"]]"	法器盒(巫醫治病等用)		witchcarft appliance (witch doctor use it for treatment)		keep				17-08	identical; r13-z (site Chinese)
 Paiwan/Southern_Paiwan.xml	532	keep	tjalupung	entry	tjalupung	Learning Vocab Level 1		帽子		hat		keep				18-01	identical
 Paiwan/Southern_Paiwan.xml	533	keep	itung/kava	entry	itung	Learning Vocab Level 1		衣服		dress		untranscribed				18-02	r13-v-space (no change)
 Paiwan/Southern_Paiwan.xml	533-2	new		slash	kava	Learning Vocab Level 1		衣服		dress		none				18-02	slash
@@ -30419,7 +30419,7 @@ Paiwan/Southern_Paiwan.xml	564	keep	kadrangudrangu/qarurung	entry	kadrangu	Learn
 Paiwan/Southern_Paiwan.xml	564-2	new		slash	kaljaudjur	Learning Vocab Level 2		女用揹籃		bamboom back basket		none				19-01	slash
 Paiwan/Southern_Paiwan.xml	565	keep	purur	entry	tjakaz	Learning Vocab Level 3		圓形(盤)竹簍		round bamboo basket		keep				19-02	r13-v (site form); r13-z (site Chinese)
 Paiwan/Southern_Paiwan.xml	566	keep	basu	entry	basu	Learning Vocab Level 4		公車		bus		keep				20-01	identical
-Paiwan/Southern_Paiwan.xml	567	keep	zidingsiya/didinsiya	entry	zidingsiya	Learning Vocab Level 3	"[[""didinsiya"", """"]]"	腳踏車		bicycle		untranscribed				20-02	r13-v-space (no change)
+Paiwan/Southern_Paiwan.xml	567	keep	zidingsiya/didinsiya	entry	zidingsiya	Learning Vocab Level 3	"[[""didinsiya"", """"]]"	腳踏車		bicycle		keep				20-02	r13-v-space (no change)
 Paiwan/Southern_Paiwan.xml	568	keep	sasekezan	entry	sasekezan	Learning Vocab Level 3		車站		station		keep				20-03	identical
 Paiwan/Southern_Paiwan.xml	569	keep	tjukutjuku	entry	tjukutjuku	Learning Vocab Level 4		輪胎		tire		keep				20-04	identical
 Paiwan/Southern_Paiwan.xml	570	keep	varukur	entry	varukur	Learning Vocab Level 4		船		ship		keep				20-05	identical
@@ -30556,7 +30556,7 @@ Paiwan/Southern_Paiwan.xml	671	keep	uri mangetjez/zangazanga	entry	uri mangetjez
 Paiwan/Southern_Paiwan.xml	672	keep	namangetjezanga/ nakasimazanga	entry	kasimazanga	Learning Vocab Level 1		來過		have been here before		untranscribed				25-47	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	673	keep	vaikanga	entry	navaik	Learning Vocab Level 1		去了		gone		keep				25-48	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	674	keep	mavavuy	entry	mavavuvavuy	Learning Vocab Level 1		爬行		crawl		keep				25-49	r13-v (site form)
-Paiwan/Southern_Paiwan.xml	675	keep	nutjapacunen/ nutjapacunan	entry	nu tja pacunan	Learning Vocab Level 1		看起來		look like...		untranscribed				25-50	r13-v (site form)
+Paiwan/Southern_Paiwan.xml	675	keep	nutjapacunen/ nutjapacunan	entry	nu tja pacunan	Learning Vocab Level 1		看起來		look like...		keep				25-50	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	676	keep	kivala	entry	kivala	Learning Vocab Level 1		拜訪		visit		untranscribed				25-51	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	676-2	new		slash	paljilji	Learning Vocab Level 1		拜訪		visit		none				25-51	slash
 Paiwan/Southern_Paiwan.xml	677	keep	macasaw	entry	macasaw	Learning Vocab Level 1		出去		go out		untranscribed				25-52	r13-v (site form)
@@ -30574,7 +30574,7 @@ Paiwan/Southern_Paiwan.xml	685	keep	penangul	entry	penangul	Learning Vocab Level
 Paiwan/Southern_Paiwan.xml	686	keep	venakalj/venukevuk	entry	vinukevuk	Learning Vocab Level 3		刺		sting		untranscribed				26-09	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	687	keep	kemuang	entry	kinuang	Learning Vocab Level 2	"[[""'inuang"", """"]]"	射擊		shoot		keep				26-10	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	688	keep	sekulilj/sekarabang /setjakedrus	entry	maipuq	Learning Vocab Level 4		跌倒		stumble		untranscribed				26-11	r13-v (site form)
-Paiwan/Southern_Paiwan.xml	689	keep	tjemadrek/tjemidrik	entry	tjemadrek	Learning Vocab Level 3	"[[""tjemidrik"", """"]]"	踢		kick		untranscribed				26-12	r13-v-space (no change)
+Paiwan/Southern_Paiwan.xml	689	keep	tjemadrek/tjemidrik	entry	tjemadrek	Learning Vocab Level 3	"[[""tjemidrik"", """"]]"	踢		kick		keep				26-12	r13-v-space (no change)
 Paiwan/Southern_Paiwan.xml	690	keep	zemurung	entry	sizurung	Learning Vocab Level 2		推		push		keep				26-13	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	691	keep	semeqas	entry	ljemicek	Learning Vocab Level 2		砍伐		felled		keep				26-14	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	692	keep	lemegeleg	entry	legelegen	Learning Vocab Level 3		搖動		shake		keep				26-15	r13-v (site form)
@@ -30690,7 +30690,7 @@ Paiwan/Southern_Paiwan.xml	782	keep	migacalj	entry	gacalju	Learning Vocab Level 
 Paiwan/Southern_Paiwan.xml	782-2	new		slash	iziyu	Learning Vocab Level 1		起立		stand up		none				26-105	slash
 Paiwan/Southern_Paiwan.xml	783	keep	keman	entry	keman	Learning Vocab Level 1		吃		eat		untranscribed				27-01	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	783-2	new		slash	'eman	Learning Vocab Level 1		吃		eat		none				27-01	slash
-Paiwan/Southern_Paiwan.xml	784	keep	semeljup/semiljup	entry	semiljup	Learning Vocab Level 3	"[[""semeljup"", """"]]"	吸		suck in		untranscribed				27-02	r13-v (site form)
+Paiwan/Southern_Paiwan.xml	784	keep	semeljup/semiljup	entry	semiljup	Learning Vocab Level 3	"[[""semeljup"", """"]]"	吸		suck in		keep				27-02	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	785	keep	temekel	entry	temekel	Learning Vocab Level 3	"[[""teme'el"", """"]]"	喝		drink		keep				27-03	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	786	keep	mutjaq	entry	mutjaq	Learning Vocab Level 2		吐		vomit		keep				27-04	identical
 Paiwan/Southern_Paiwan.xml	787	keep	kemac	entry	kemac	Learning Vocab Level 2		咬		bite		untranscribed				27-05	r13-v (site form)
@@ -30707,7 +30707,7 @@ Paiwan/Southern_Paiwan.xml	796	keep	maculja	entry	maculja	Learning Vocab Level 2
 Paiwan/Southern_Paiwan.xml	797	keep	keman	entry	kakanen	Learning Vocab Level 1		吃	東西	eat		untranscribed				27-15	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	797-2	new		slash	'a'anen	Learning Vocab Level 1		吃	東西	eat		none				27-15	slash
 Paiwan/Southern_Paiwan.xml	798	keep	kenama	entry	kenama	Learning Vocab Level 1	"[[""'enama"", """"]]"	吃早餐		have breakfast		keep				27-16	r13-v (site form)
-Paiwan/Southern_Paiwan.xml	799	keep	kencengelj/kincengelj	entry	kencengelj	Learning Vocab Level 1	"[[""'incengelj"", """"]]"	吃午餐		have lunch		untranscribed				27-17	r13-v (site form)
+Paiwan/Southern_Paiwan.xml	799	keep	kencengelj/kincengelj	entry	kencengelj	Learning Vocab Level 1	"[[""'incengelj"", """"]]"	吃午餐		have lunch		keep				27-17	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	800	keep	kemaiv	entry	kaiv	Learning Vocab Level 1		吃晚餐		have dinner		untranscribed				27-18	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	800-2	new		slash	'aiv	Learning Vocab Level 1		吃晚餐		have dinner		none				27-18	slash
 Paiwan/Southern_Paiwan.xml	801	keep	secevung	entry	secevung	Learning Vocab Level 3		遇到		come across		keep				28-01	identical
@@ -30787,7 +30787,7 @@ Paiwan/Southern_Paiwan.xml	855	keep	misepi ta nakuya	entry	misepi ta nakuya	Lear
 Paiwan/Southern_Paiwan.xml	856	keep	cemakaw	entry	cemakaw	Learning Vocab Level 4	"[[""cema'aw"", """"]]"	偷竊		steal		keep				30-18	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	857	keep	semandjamay	entry	semandjamay	Learning Vocab Level 2		煮(菜)		cook		keep				30-19	identical
 Paiwan/Southern_Paiwan.xml	858	keep	ljemama	entry	ljemama	Learning Vocab Level 2		燒(如燒稻草)		burn (like straw)		keep				30-20	identical
-Paiwan/Southern_Paiwan.xml	859	keep	mesuaw/misuaw	entry	mesuaw	Learning Vocab Level 4	"[[""misuaw"", """"]]"	打哈欠		yawn		untranscribed				30-21	r13-v-space (no change)
+Paiwan/Southern_Paiwan.xml	859	keep	mesuaw/misuaw	entry	mesuaw	Learning Vocab Level 4	"[[""misuaw"", """"]]"	打哈欠		yawn		keep				30-21	r13-v-space (no change)
 Paiwan/Southern_Paiwan.xml	860	keep	cemapa	entry	kemuljaw	Learning Vocab Level 2		烤(如烤地瓜)		roast		untranscribed				30-22	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	860-2	new		slash	cemapa	Learning Vocab Level 2		烤(如烤地瓜)		roast		none				30-22	slash
 Paiwan/Southern_Paiwan.xml	861	keep	kemesa	entry	kemesa	Learning Vocab Level 4		烹煮(飯／肉／地瓜)		cook (rice/meat/yams)		keep				30-23	identical
@@ -30909,7 +30909,7 @@ Paiwan/Southern_Paiwan.xml	955-2	new		slash	zumuzumul	Learning Vocab Level 2		�
 Paiwan/Southern_Paiwan.xml	956	keep	dungdung /dudut	entry	dungdung	Learning Vocab Level 3		近		near		untranscribed				32-33	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	956-2	new		slash	dut	Learning Vocab Level 3		近		near		none				32-33	slash
 Paiwan/Southern_Paiwan.xml	957	keep	maculju	entry	maculju	Learning Vocab Level 4		燙		hot		keep				32-34	identical
-Paiwan/Southern_Paiwan.xml	958	keep	makapalak/mapalak	entry	makapalak	Learning Vocab Level 2	"[[""ma'apalak"", """"]]"	壞掉		spoiled		untranscribed				32-35	r13-v (site form)
+Paiwan/Southern_Paiwan.xml	958	keep	makapalak/mapalak	entry	makapalak	Learning Vocab Level 2	"[[""ma'apalak"", """"]]"	壞掉		spoiled		keep				32-35	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	959	keep	macam	entry	macam	Learning Vocab Level 2		辣		spicy		keep				32-36	identical
 Paiwan/Southern_Paiwan.xml	960	keep	cemadja	entry	cadja	Learning Vocab Level 3		遠		far		keep				32-37	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	961	keep	minvalak	entry	minevalak	Learning Vocab Level 4		腫		swelling		keep				32-38	r13-v (site form)
@@ -31035,9 +31035,9 @@ Paiwan/Southern_Paiwan.xml	1074	keep	ui? /paqulid?	entry	ui	Learning Vocab Level
 Paiwan/Southern_Paiwan.xml	1075	keep	anan	entry	inianan	Learning Vocab Level 4		還(尚未)		still (not yet)		keep				36-21	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	1076	keep	nu	entry	nu	Learning Vocab Level 4		如果		if		keep				36-22	identical
 Paiwan/Southern_Paiwan.xml	1077	keep	aravac	entry	aravac	Learning Vocab Level 4		很		very		keep				36-23	identical
-Paiwan/Southern_Paiwan.xml	1078	keep	namayatucu/numaitucu	entry	numayatucu	Learning Vocab Level 3		如此		so		untranscribed				36-24	r13-v (site form)
+Paiwan/Southern_Paiwan.xml	1078	keep	namayatucu/numaitucu	entry	numayatucu	Learning Vocab Level 3		如此		so		keep				36-24	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	1079	keep	uta/auta	entry	uta	Learning Vocab Level 3		也		also		untranscribed				36-25	r13-v (site form)
-Paiwan/Southern_Paiwan.xml	1080	keep	kasauni/tasauni	entry	tasauni	Learning Vocab Level 2		剛才		just now		untranscribed				36-26	r13-v (site form)
+Paiwan/Southern_Paiwan.xml	1080	keep	kasauni/tasauni	entry	tasauni	Learning Vocab Level 2		剛才		just now		keep				36-26	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	1081	keep	taqadavan/puraketj a qadaw /kisuqadaw	entry	puraketj	Learning Vocab Level 3		整天		whole day		untranscribed				36-27	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	1082	keep	masavid	entry	savid	Learning Vocab Level 3		都		both		keep				36-28	r13-v (site form)
 Paiwan/Southern_Paiwan.xml	1083	keep	amin.....sakamayan	entry	amin sakamayan	Learning Vocab Level 4		僅僅		only		keep				36-29	r13-v (site form); r13-z (site Chinese)
@@ -31120,13 +31120,13 @@ Puyuma/Jianhe_Puyuma.xml	49	keep	mi/iniyam	entry	iniyam	Learning Vocab Level 1		
 Puyuma/Jianhe_Puyuma.xml	50	keep	nadu	entry	nadu	Learning Vocab Level 1		他們		they		keep				02-06	identical
 Puyuma/Jianhe_Puyuma.xml	51	keep	nanmu	entry	nanmu	Learning Vocab Level 1		你們的		yours		keep				02-07	identical
 Puyuma/Jianhe_Puyuma.xml	52	keep	naniyam	entry	naniyam	Learning Vocab Level 1		我們的		our		keep				02-08	identical
-Puyuma/Jianhe_Puyuma.xml	53	keep	nantaw/nintaw	entry	nantaw	Learning Vocab Level 1	"[[""nintaw"", """"]]"	他們的		their		untranscribed				02-09	identical
+Puyuma/Jianhe_Puyuma.xml	53	keep	nantaw/nintaw	entry	nantaw	Learning Vocab Level 1	"[[""nintaw"", """"]]"	他們的		their		keep				02-09	identical
 Puyuma/Jianhe_Puyuma.xml	54	keep	nannu/ninmu	entry	nannu	Learning Vocab Level 1		你的		your		untranscribed				02-10	r13-v (site form)
-Puyuma/Jianhe_Puyuma.xml	55	keep	nangku/ningku	entry	nanku	Learning Vocab Level 1	"[[""ninku"", """"]]"	我的		mine		untranscribed				02-11	r13-v (site form)
-Puyuma/Jianhe_Puyuma.xml	56	keep	nantu/nintu	entry	nantu	Learning Vocab Level 1	"[[""nintu"", """"]]"	他的		his		untranscribed				02-12	identical
+Puyuma/Jianhe_Puyuma.xml	55	keep	nangku/ningku	entry	nanku	Learning Vocab Level 1	"[[""ninku"", """"]]"	我的		mine		keep				02-11	r13-v (site form)
+Puyuma/Jianhe_Puyuma.xml	56	keep	nantu/nintu	entry	nantu	Learning Vocab Level 1	"[[""nintu"", """"]]"	他的		his		keep				02-12	identical
 Puyuma/Jianhe_Puyuma.xml	57	keep	mi	entry	iniyam	Learning Vocab Level 4		我們(排除式)		we (excluded)		keep				02-13	r13-v (site form)
 Puyuma/Jianhe_Puyuma.xml	58	keep	ta	entry	inta	Learning Vocab Level 1		我們(包含式)		let's (inclusive)		keep				02-14	r13-v (site form); r13-z (site Chinese)
-Puyuma/Jianhe_Puyuma.xml	59	keep	nanta/ninta	entry	nanta	Learning Vocab Level 1	"[[""ninta"", """"]]"	我們的(咱們的)		ours		untranscribed				02-15	identical; r13-z (site Chinese)
+Puyuma/Jianhe_Puyuma.xml	59	keep	nanta/ninta	entry	nanta	Learning Vocab Level 1	"[[""ninta"", """"]]"	我們的(咱們的)		ours		keep				02-15	identical; r13-z (site Chinese)
 Puyuma/Jianhe_Puyuma.xml	60	keep	idu	entry	idu	Learning Vocab Level 1 | 單數		那個		that		keep				02-16	identical; r13-rem (Chinese only -> notes)
 Puyuma/Jianhe_Puyuma.xml	61	keep	ini	entry	ini	Learning Vocab Level 1 | 單數		這個		this one		keep				02-17	identical; r13-rem (Chinese only -> notes)
 Puyuma/Jianhe_Puyuma.xml	62	keep	kani	entry	kani	Learning Vocab Level 1		這裡		here		keep				02-18	identical
@@ -33113,7 +33113,7 @@ Puyuma/Nanwang_Puyuma.xml	827	keep	saigu	entry	saigu	Learning Vocab Level 1		會
 Puyuma/Nanwang_Puyuma.xml	828	keep	kianun	entry	kianun	Learning Vocab Level 1		禱告		pray		keep				28-28	identical
 Puyuma/Nanwang_Puyuma.xml	829	keep	sagar	entry	sagar	Learning Vocab Level 1		喜歡		like		keep				28-29	identical
 Puyuma/Nanwang_Puyuma.xml	830	keep	enepaw	entry	aenep	Learning Vocab Level 4		珍愛;大愛		cherish; love greatly		keep				29-01	r13-v (site form)
-Puyuma/Nanwang_Puyuma.xml	831	keep	inedang/minedang	entry	inedang	Learning Vocab Level 3	"[[""minedang"", """"]]"	害怕		fear		untranscribed				29-02	identical
+Puyuma/Nanwang_Puyuma.xml	831	keep	inedang/minedang	entry	inedang	Learning Vocab Level 3	"[[""minedang"", """"]]"	害怕		fear		keep				29-02	identical
 Puyuma/Nanwang_Puyuma.xml	832	keep	matrangis	entry	matrangis	Learning Vocab Level 3		哭		cry		keep				29-03	identical
 Puyuma/Nanwang_Puyuma.xml	833	keep	lraman	entry	llaman	Learning Vocab Level 3		疼愛;愛護		loving		keep				29-04	r13-v (site form)
 Puyuma/Nanwang_Puyuma.xml	834	keep	semangal	entry	semangal	Learning Vocab Level 2		高興		happy		keep				29-05	identical
@@ -33555,7 +33555,7 @@ Puyuma/Xiqun_Puyuma.xml	149	keep	'iyav	entry	'iyav	Learning Vocab Level 2		肩�
 Puyuma/Xiqun_Puyuma.xml	150	keep	timiz	entry	timiz	Learning Vocab Level 2		下巴		chin		keep				06-21	identical
 Puyuma/Xiqun_Puyuma.xml	151	keep	likuzan	entry	likuzan	Learning Vocab Level 2		背部		back		keep				06-22	identical
 Puyuma/Xiqun_Puyuma.xml	152	keep	luvitr	entry	luvitr	Learning Vocab Level 2		皮		skin		keep				06-23	identical
-Puyuma/Xiqun_Puyuma.xml	153	keep	taherang/taharang	entry	taherang	Learning Vocab Level 2	"[[""taharang"", """"]]"	胸腔		thoracic cavity		untranscribed				06-24	identical
+Puyuma/Xiqun_Puyuma.xml	153	keep	taherang/taharang	entry	taherang	Learning Vocab Level 2	"[[""taharang"", """"]]"	胸腔		thoracic cavity		keep				06-24	identical
 Puyuma/Xiqun_Puyuma.xml	154	keep	'utilr	entry	'utilr	Learning Vocab Level 3		男性生殖器(睪丸)		male genitalia		keep				06-25	r13-v-apos (no change); r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	155	keep	kuti	entry	kuti	Learning Vocab Level 4		女性生殖器(陰部)		female genitalia		keep				06-26	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	156	keep	kunvuwan/vara'	entry	kunvuwan	Learning Vocab Level 2		肺		lung		untranscribed				06-27	r13-v-apos (no change)
@@ -33656,7 +33656,7 @@ Puyuma/Xiqun_Puyuma.xml	231	keep	lralrlralr/lraslras	entry	lralrlralr	Learning V
 Puyuma/Xiqun_Puyuma.xml	231-2	new		slash	lraslras	Learning Vocab Level 4		蟬		cicada		none				07-47	slash
 Puyuma/Xiqun_Puyuma.xml	232	keep	ma'izang/temuwan	entry	ma'izang	Learning Vocab Level 3		百步蛇		hundred-pace snake		untranscribed				07-48	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	232-2	new		slash	temuwan	Learning Vocab Level 3		百步蛇		hundred-pace snake		none				07-48	slash
-Puyuma/Xiqun_Puyuma.xml	233	keep	pakpak/pakipak	entry	pakpak	Learning Vocab Level 3	"[[""pakipak"", """"]]"	翅膀		wing		untranscribed				07-49	identical
+Puyuma/Xiqun_Puyuma.xml	233	keep	pakpak/pakipak	entry	pakpak	Learning Vocab Level 3	"[[""pakipak"", """"]]"	翅膀		wing		keep				07-49	identical
 Puyuma/Xiqun_Puyuma.xml	234	keep	lalapit/kalapit/lrapilrapitr	entry	lalapit	Learning Vocab Level 3	"[[""kalapit"", """"]]"	蝙蝠		bat		untranscribed				07-50	identical
 Puyuma/Xiqun_Puyuma.xml	234-2	new		slash	lrapilrapitr	Learning Vocab Level 3		蝙蝠		bat		none				07-50	slash
 Puyuma/Xiqun_Puyuma.xml	235	keep	tamurarang/sekiw/semuli	entry	tamurarang	Learning Vocab Level 4		蝸牛		snail		untranscribed				07-51	identical
@@ -33699,7 +33699,7 @@ Puyuma/Xiqun_Puyuma.xml	256	keep	'asiru	entry	'asiru	Learning Vocab Level 2		柑
 Puyuma/Xiqun_Puyuma.xml	257	keep	'aputr	entry	'aputr	Learning Vocab Level 4		花朵		flower		keep				08-09	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	258	keep	siyak	entry	siyak	Learning Vocab Level 3		南瓜		pumpkin		keep				08-10	identical
 Puyuma/Xiqun_Puyuma.xml	259	keep	tralutralun	entry	tralutralun	Learning Vocab Level 3		雜草		weed		keep				08-11	identical
-Puyuma/Xiqun_Puyuma.xml	260	keep	kudumu/kadumu	entry	kudumu	Learning Vocab Level 4	"[[""kadumu"", """"]]"	玉米		corn		untranscribed				08-12	identical
+Puyuma/Xiqun_Puyuma.xml	260	keep	kudumu/kadumu	entry	kudumu	Learning Vocab Level 4	"[[""kadumu"", """"]]"	玉米		corn		keep				08-12	identical
 Puyuma/Xiqun_Puyuma.xml	261	keep	puran	entry	puran	Learning Vocab Level 3		檳榔		betel nut		keep				08-13	identical
 Puyuma/Xiqun_Puyuma.xml	262	keep	vasikaw	entry	vasikaw	Learning Vocab Level 4		竹子		bamboo		keep				08-14	identical
 Puyuma/Xiqun_Puyuma.xml	263	keep	sa'az	entry	sa'az	Learning Vocab Level 4		樹枝		branch		keep				08-15	r13-v-apos (no change)
@@ -33720,7 +33720,7 @@ Puyuma/Xiqun_Puyuma.xml	274	keep	tanungen	entry	tanungen	Learning Vocab Level 3	
 Puyuma/Xiqun_Puyuma.xml	275	keep	kanabit/sapupulran	entry	tomato	Learning Vocab Level 4		蕃茄		tomatoe		untranscribed				08-27	r13-v (site form); r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	276	keep	rami	entry	rami	Learning Vocab Level 3		樹根		root		keep				08-28	identical
 Puyuma/Xiqun_Puyuma.xml	277	keep	lruwasa	entry	lruwasa	Learning Vocab Level 3		野百合		wild lily		keep				08-29	identical
-Puyuma/Xiqun_Puyuma.xml	278	keep	ki'adeng/si'adeng	entry	ki'adeng	Learning Vocab Level 2	"[[""si'adeng"", """"]]"	姑婆芋		giant elephant's ear		untranscribed				08-30	r13-v-apos (no change)
+Puyuma/Xiqun_Puyuma.xml	278	keep	ki'adeng/si'adeng	entry	ki'adeng	Learning Vocab Level 2	"[[""si'adeng"", """"]]"	姑婆芋		giant elephant's ear		keep				08-30	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	279	keep	ilid	entry	sikuy	Learning Vocab Level 4		胡瓜；大黃瓜		cucumber		keep				08-31	r13-v (site form); r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	280	keep	lukutr	entry	lukutr	Learning Vocab Level 3		山蘇		bird-nest fern		keep				08-32	identical
 Puyuma/Xiqun_Puyuma.xml	281	keep	ninzing	entry	ninzing	Learning Vocab Level 4		胡蘿蔔		carrot		keep				08-33	identical
@@ -33884,7 +33884,7 @@ Puyuma/Xiqun_Puyuma.xml	418-2	new		slash	'alriwang	Learning Vocab Level 2		影�
 Puyuma/Xiqun_Puyuma.xml	419	keep	variw	entry	variw	Learning Vocab Level 4		颱風		typhoon		keep				11-21	identical
 Puyuma/Xiqun_Puyuma.xml	420	keep	renav	entry	renav	Learning Vocab Level 4		霜		frost		keep				11-22	identical
 Puyuma/Xiqun_Puyuma.xml	421	keep	matu'etu'	entry	matu'etu'	Learning Vocab Level 3		水滴		drip		keep				11-23	r13-v-apos (no change)
-Puyuma/Xiqun_Puyuma.xml	422	keep	valenan/velenan	entry	valenan	Learning Vocab Level 2	"[[""velenan"", """"]]"	水患		flood		untranscribed				11-24	identical
+Puyuma/Xiqun_Puyuma.xml	422	keep	valenan/velenan	entry	valenan	Learning Vocab Level 2	"[[""velenan"", """"]]"	水患		flood		keep				11-24	identical
 Puyuma/Xiqun_Puyuma.xml	423	keep	kaseveran	entry	kaseveran	Learning Vocab Level 1		春天		spring		keep				11-25	identical
 Puyuma/Xiqun_Puyuma.xml	424	keep	lrevelrevek	entry	lrevelrevek	Learning Vocab Level 3		海邊		seaside		keep				11-26	identical
 Puyuma/Xiqun_Puyuma.xml	425	keep	venetratrili/kautrerahan/'emami	entry	venetratrili	Learning Vocab Level 1		秋天		autumn		untranscribed				11-27	r13-v-apos (no change)
@@ -34145,12 +34145,12 @@ Puyuma/Xiqun_Puyuma.xml	638-r1	new		remark	meredek	ePark remark		抵達		arrival
 Puyuma/Xiqun_Puyuma.xml	639	keep	atez	entry	atez	Learning Vocab Level 2		送;寄		see a visitor out		keep				25-15	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	640	keep	pusar	entry	pusar	Learning Vocab Level 2		逃離		flee		keep				25-16	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	641	keep	musavak	entry	usavak	Learning Vocab Level 2		進入		enter		keep				25-17	r13-v (site form)
-Puyuma/Xiqun_Puyuma.xml	642	keep	salipiyang/salupiyang	entry	salipiyang	Learning Vocab Level 4	"[[""salupiyang"", """"]]"	翻倒		overturn		untranscribed				25-18	identical
+Puyuma/Xiqun_Puyuma.xml	642	keep	salipiyang/salupiyang	entry	salipiyang	Learning Vocab Level 4	"[[""salupiyang"", """"]]"	翻倒		overturn		keep				25-18	identical
 Puyuma/Xiqun_Puyuma.xml	643	keep	urung	entry	urung	Learning Vocab Level 2		帶		bring		keep				25-19	identical
 Puyuma/Xiqun_Puyuma.xml	644	keep	puveruk	entry	puveruk	Learning Vocab Level 3		趕走		get rid of...		keep				25-20	identical
 Puyuma/Xiqun_Puyuma.xml	645	keep	veliyas	entry	veliyas	Learning Vocab Level 4		折返		turn back		keep				25-21	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	646	keep	ma'a'izang	entry	ma'a'izang	Learning Vocab Level 2		(植物)生長		growth		keep				25-22	r13-v-apos (no change)
-Puyuma/Xiqun_Puyuma.xml	647	keep	usannin/usaynin	entry	usannin	Learning Vocab Level 3	"[[""usaynin"", """"]]"	讓開		get out of the way		untranscribed				25-23	identical
+Puyuma/Xiqun_Puyuma.xml	647	keep	usannin/usaynin	entry	usannin	Learning Vocab Level 3	"[[""usaynin"", """"]]"	讓開		get out of the way		keep				25-23	identical
 Puyuma/Xiqun_Puyuma.xml	648	keep	veray	entry	veray	Learning Vocab Level 4		贈送(禮物)		present		keep				25-24	identical
 Puyuma/Xiqun_Puyuma.xml	649	keep	makazenazenan	entry	makazenazenan	Learning Vocab Level 3		沿著山巒		along the mountains		keep				25-25	identical
 Puyuma/Xiqun_Puyuma.xml	650	keep	mutrerah	entry	mutrerah	Learning Vocab Level 4		掉落		drop		keep				25-26	identical; r13-z (site Chinese)
@@ -34276,7 +34276,7 @@ Puyuma/Xiqun_Puyuma.xml	754-r1	new		remark	'emevang	ePark remark		捕抓		arrest
 Puyuma/Xiqun_Puyuma.xml	755	keep	viyatr	entry	viyatr	Learning Vocab Level 4		撬開		pry open		keep				26-79	identical
 Puyuma/Xiqun_Puyuma.xml	756	keep	de'de'	entry	de'de'	Learning Vocab Level 4		(用腳)踏		step		keep				26-80	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	757	keep	kenipi	entry	kenipi	Learning Vocab Level 3		壓扁		squash		keep				26-81	identical
-Puyuma/Xiqun_Puyuma.xml	758	keep	ungas/'ungas	entry	ungas	Learning Vocab Level 3	"[[""'ungas"", """"]]"	剝皮		skin		untranscribed				26-82	r13-v-apos (no change)
+Puyuma/Xiqun_Puyuma.xml	758	keep	ungas/'ungas	entry	ungas	Learning Vocab Level 3	"[[""'ungas"", """"]]"	剝皮		skin		keep				26-82	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	759	keep	zeli	entry	zeli	Learning Vocab Level 3 | 擦(如口紅；粉)		擦(如口紅；油漆)		rub (e.g. lipstick; paint)		keep				26-83	identical; r13-rem (Chinese only -> notes)
 Puyuma/Xiqun_Puyuma.xml	760	keep	vasuk	entry	vasuk	Learning Vocab Level 3		亂翻		flipping		keep				26-84	identical
 Puyuma/Xiqun_Puyuma.xml	761	keep	lrutrelrutr	entry	lrutrelrutr	Learning Vocab Level 4		揉搓(衣物)		tumble		keep				26-85	identical
@@ -34286,7 +34286,7 @@ Puyuma/Xiqun_Puyuma.xml	764	keep	kidir	entry	kidir	Learning Vocab Level 2		側�
 Puyuma/Xiqun_Puyuma.xml	765	keep	kulitr	entry	kulitr	Learning Vocab Level 3		削(水果)		skin		keep				26-89	identical
 Puyuma/Xiqun_Puyuma.xml	766	keep	trematrali/maeres	entry	trematrali	Learning Vocab Level 2		捻線		twisting		untranscribed				26-90	identical
 Puyuma/Xiqun_Puyuma.xml	766-2	new		slash	maeres	Learning Vocab Level 2		捻線		twisting		none				26-90	slash
-Puyuma/Xiqun_Puyuma.xml	767	keep	heretim/haretim	entry	heretim	Learning Vocab Level 4	"[[""haretim"", """"]]"	剪		cut		untranscribed				26-91	identical
+Puyuma/Xiqun_Puyuma.xml	767	keep	heretim/haretim	entry	heretim	Learning Vocab Level 4	"[[""haretim"", """"]]"	剪		cut		keep				26-91	identical
 Puyuma/Xiqun_Puyuma.xml	768	keep	dangdang	entry	dangdang	Learning Vocab Level 2		砍除		cut off		keep				26-92	identical
 Puyuma/Xiqun_Puyuma.xml	769	keep	tuwap/paiz	entry	tuwap	Learning Vocab Level 2		招手		wave		untranscribed				26-93	identical
 Puyuma/Xiqun_Puyuma.xml	769-2	new		slash	paiz	Learning Vocab Level 2		招手		wave		none				26-93	slash
@@ -34298,7 +34298,7 @@ Puyuma/Xiqun_Puyuma.xml	774	keep	helrep	entry	helrep	Learning Vocab Level 4		低
 Puyuma/Xiqun_Puyuma.xml	775	keep	kezeng	entry	kezeng	Learning Vocab Level 3		拉;牽		pull (up)		keep				26-99	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	776	keep	kulrkulr/kerutr	entry	kulrkulr	Learning Vocab Level 2		挖掘		dig		untranscribed				26-100	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	776-2	new		slash	kerutr	Learning Vocab Level 2		挖掘		dig		none				26-100	slash
-Puyuma/Xiqun_Puyuma.xml	777	keep	ungas/'ungas	entry	ungas	Learning Vocab Level 2	"[[""'ungas"", """"]]"	剝樹皮		peeling the bark of a tree		untranscribed				26-101	r13-v-apos (no change)
+Puyuma/Xiqun_Puyuma.xml	777	keep	ungas/'ungas	entry	ungas	Learning Vocab Level 2	"[[""'ungas"", """"]]"	剝樹皮		peeling the bark of a tree		keep				26-101	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	778	keep	turi	entry	turi	Learning Vocab Level 1		畫圖		draw		keep				26-102	identical
 Puyuma/Xiqun_Puyuma.xml	779	keep	pasevang	entry	pasevang	Learning Vocab Level 1		很隨便		arbitrary		keep				26-103	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	780	keep	matuhutuh	entry	matuhutuh	Learning Vocab Level 1		蹲下		squat down		keep				26-104	identical
@@ -34339,13 +34339,13 @@ Puyuma/Xiqun_Puyuma.xml	812	keep	kiumalr	entry	kiumalr	Learning Vocab Level 2		�
 Puyuma/Xiqun_Puyuma.xml	813	keep	tuvang	entry	tuvang	Learning Vocab Level 2		答應;回應		agree		keep				28-14	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	814	keep	pakutatena'	entry	pakutatena'	Learning Vocab Level 2		相信;信任		believe		keep				28-15	r13-v-apos (no change); r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	815	keep	venavarang	entry	varang	Learning Vocab Level 3		謾罵		curse		keep				28-16	r13-v (site form)
-Puyuma/Xiqun_Puyuma.xml	816	keep	sihiw/sehiw	entry	sihiw	Learning Vocab Level 4	"[[""sehiw"", """"]]"	觸碰		touch (as in touching the body)		untranscribed				28-17	identical; r13-z (site Chinese)
+Puyuma/Xiqun_Puyuma.xml	816	keep	sihiw/sehiw	entry	sihiw	Learning Vocab Level 4	"[[""sehiw"", """"]]"	觸碰		touch (as in touching the body)		keep				28-17	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	817	keep	tuvang	entry	tuvang	Learning Vocab Level 3		回應		respond		keep				28-18	identical
 Puyuma/Xiqun_Puyuma.xml	818	keep	kinger	entry	kinger	Learning Vocab Level 1		聽		listen		keep				28-19	identical
 Puyuma/Xiqun_Puyuma.xml	819	keep	'alev	entry	'alev	Learning Vocab Level 3		舔		lick		keep				28-20	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	820	keep	paturu	entry	paturu	Learning Vocab Level 3		交代;叮嚀		tell		keep				28-21	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	821	keep	li'atr	entry	li'atr	Learning Vocab Level 3		睜眼		open your eyes		keep				28-22	r13-v-apos (no change)
-Puyuma/Xiqun_Puyuma.xml	822	keep	melringitr/meringitr	entry	melringitr	Learning Vocab Level 3	"[[""meringitr"", """"]]"	瞄準		aim		untranscribed				28-23	identical
+Puyuma/Xiqun_Puyuma.xml	822	keep	melringitr/meringitr	entry	melringitr	Learning Vocab Level 3	"[[""meringitr"", """"]]"	瞄準		aim		keep				28-23	identical
 Puyuma/Xiqun_Puyuma.xml	823	keep	panadam	entry	panadam	Learning Vocab Level 3		教導		teach (e.g. teaching someone to write)		keep				28-24	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	824	keep	ranger	entry	sare'ez	Learning Vocab Level 1		想念;思念		think		keep				28-25	r13-v (site form); r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	825	keep	mena'una'u	entry	na'una'u	Learning Vocab Level 4		觀察		observe		keep				28-26	r13-v (site form); r14 REMARK2 kind 1
@@ -34413,7 +34413,7 @@ Puyuma/Xiqun_Puyuma.xml	879	keep	ilran	entry	ilran	Learning Vocab Level 2		照�
 Puyuma/Xiqun_Puyuma.xml	880	keep	kitingting	entry	kitingting	Learning Vocab Level 3 | 剪(女生頭髮)		剪齊;修齊		cut (hair)		keep				30-43	identical; r13-z (site Chinese); r13-rem (Chinese only -> notes)
 Puyuma/Xiqun_Puyuma.xml	881	keep	zerem	entry	zerem	Learning Vocab Level 2		浸泡		soak		keep				30-44	identical
 Puyuma/Xiqun_Puyuma.xml	882	keep	kietrav	entry	kiyutrav	Learning Vocab Level 4		掀開		lift off (as in lift off the lid).		keep				30-45	r13-v (site form); r13-z (site Chinese)
-Puyuma/Xiqun_Puyuma.xml	883	keep	suvuk/sevuk	entry	suvuk	Learning Vocab Level 4	"[[""sevuk"", """"]]"	掩埋		bury		untranscribed				30-46	identical
+Puyuma/Xiqun_Puyuma.xml	883	keep	suvuk/sevuk	entry	suvuk	Learning Vocab Level 4	"[[""sevuk"", """"]]"	掩埋		bury		keep				30-46	identical
 Puyuma/Xiqun_Puyuma.xml	884	keep	valis	entry	valis	Learning Vocab Level 2		替換		change (cloth)		keep				30-47	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	885	keep	tra'tra'	entry	tra'tra'	Learning Vocab Level 3		鎖上		lock up		keep				30-48	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	886	keep	sa'esa'	entry	sa'esa'	Learning Vocab Level 4		鋪		make the bed		keep				30-49	r13-v-apos (no change); r13-z (site Chinese)
@@ -34595,20 +34595,20 @@ Puyuma/Xiqun_Puyuma.xml	1042	keep	litrung	entry	litrung	Learning Vocab Level 4		
 Puyuma/Xiqun_Puyuma.xml	1043	keep	'inava	entry	'inavayan	Learning Vocab Level 4		你好!/大家好(問候語)		okay		keep				34-34	r13-v (site form); r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	1044	keep	lrayuwan	entry	lrayuwan	Learning Vocab Level 1		謝謝		thank you		keep				34-35	identical
 Puyuma/Xiqun_Puyuma.xml	1045	keep	ikaira	entry	ikaira	Learning Vocab Level 2		不客氣		you're welcome		keep				34-36	identical
-Puyuma/Xiqun_Puyuma.xml	1046	keep	iniyan/uniyan	entry	iniyan	Learning Vocab Level 1	"[[""uniyan"", """"]]"	沒有		no		untranscribed				34-37	identical
+Puyuma/Xiqun_Puyuma.xml	1046	keep	iniyan/uniyan	entry	iniyan	Learning Vocab Level 1	"[[""uniyan"", """"]]"	沒有		no		keep				34-37	identical
 Puyuma/Xiqun_Puyuma.xml	1047	keep	mayman lra/kakuda lra	entry	mayman lra	Learning Vocab Level 2		沒關係		it's okay		untranscribed				34-38	identical
 Puyuma/Xiqun_Puyuma.xml	1047-2	new		slash	kakuda lra	Learning Vocab Level 2		沒關係		it's okay		none				34-38	slash
 Puyuma/Xiqun_Puyuma.xml	1048	keep	amanan	entry	amanan	Learning Vocab Level 1		不要		don't		keep				35-01	identical
 Puyuma/Xiqun_Puyuma.xml	1049	keep	'azi	entry	'azi	Learning Vocab Level 1		不可以		can't		keep				35-02	r13-v-apos (no change); r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	1050	keep	amelri	entry	amelri	Learning Vocab Level 1		不是(回答用)		no (for reply)		keep				35-03	identical
-Puyuma/Xiqun_Puyuma.xml	1051	keep	iniyan/uniyan	entry	iniyan	Learning Vocab Level 1	"[[""uniyan"", """"]]"	沒有(表擁有的否定詞)		none (negative of possession)		untranscribed				35-04	identical
+Puyuma/Xiqun_Puyuma.xml	1051	keep	iniyan/uniyan	entry	iniyan	Learning Vocab Level 1	"[[""uniyan"", """"]]"	沒有(表擁有的否定詞)		none (negative of possession)		keep				35-04	identical
 Puyuma/Xiqun_Puyuma.xml	1052	keep	i-	entry	i-	Learning Vocab Level 1		不要(祈使句用)		don't (for the imperative)		keep				35-05	identical
 Puyuma/Xiqun_Puyuma.xml	1053	keep	ma'ulid	entry	ma'ulid	Learning Vocab Level 1		不知道		don't know		keep				35-06	r13-v-apos (no change); r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	1054	keep	tatena'	entry	tatena'	Learning Vocab Level 1		真的		really		keep				36-01	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	1055	keep	penauwa za	entry	penauwa za	Learning Vocab Level 1 | 適當、恰好		正在		in the process of (doing something or happening)		keep				36-02	identical; r13-rem (Chinese only -> notes)
 Puyuma/Xiqun_Puyuma.xml	1056	keep	kurelrang za anger	entry	kurelrang za anger	Learning Vocab Level 3		隨意、都可以		arbitrary		keep				36-03	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	1057	keep	ai	entry	ai	Learning Vocab Level 4		好的、是的		okay		keep				36-04	identical; r13-z (site Chinese)
-Puyuma/Xiqun_Puyuma.xml	1058	keep	'alra na/'alra nu	entry	'alra na	Learning Vocab Level 2	"[[""'alra nu"", """"]]"	因為		because		untranscribed				36-05	r13-v-apos (no change)
+Puyuma/Xiqun_Puyuma.xml	1058	keep	'alra na/'alra nu	entry	'alra na	Learning Vocab Level 2	"[[""'alra nu"", """"]]"	因為		because		keep				36-05	r13-v-apos (no change)
 Puyuma/Xiqun_Puyuma.xml	1059	keep	nu kemuda lra mu	entry	nu kemuda lra mu	Learning Vocab Level 4		不論		whether		keep				36-06	identical
 Puyuma/Xiqun_Puyuma.xml	1060	keep	payas	entry	payas	Learning Vocab Level 3		立即、直接		immediately		keep				36-07	identical; r13-z (site Chinese)
 Puyuma/Xiqun_Puyuma.xml	1061	keep	karuwa	entry	karuwa	Learning Vocab Level 3		足夠;可以		enough		keep				36-08	identical; r13-z (site Chinese)
@@ -34671,7 +34671,7 @@ Puyuma/Zhiben_Puyuma.xml	25	keep	telu pulu'	entry	telu pulu'	Learning Vocab Leve
 Puyuma/Zhiben_Puyuma.xml	26	keep	telu pulu'sa	entry	telu pulu' sa	Learning Vocab Level 4 | 數數		三十一		thirty one		keep				01-27	r13-v (site form); r13-rem (Chinese only -> notes)
 Puyuma/Zhiben_Puyuma.xml	27	keep	pat pulu'	entry	pat pulu'	Learning Vocab Level 1 | 數數		四十		forty		keep				01-28	r13-v-apos (no change); r13-rem (Chinese only -> notes)
 Puyuma/Zhiben_Puyuma.xml	28	keep	lima pulu'	entry	lima pulu'	Learning Vocab Level 1 | 數數		五十		fifty		keep				01-29	r13-v-apos (no change); r13-rem (Chinese only -> notes)
-Puyuma/Zhiben_Puyuma.xml	29	keep	unem pulu'/nem pulu'	entry	unem pulu'	Learning Vocab Level 1 | 數數	"[[""nem pulu'"", """"]]"	六十		sixty		untranscribed				01-30	r13-v-apos (no change); r13-rem (Chinese only -> notes)
+Puyuma/Zhiben_Puyuma.xml	29	keep	unem pulu'/nem pulu'	entry	unem pulu'	Learning Vocab Level 1 | 數數	"[[""nem pulu'"", """"]]"	六十		sixty		keep				01-30	r13-v-apos (no change); r13-rem (Chinese only -> notes)
 Puyuma/Zhiben_Puyuma.xml	30	keep	pitu pulu'	entry	pitu pulu'	Learning Vocab Level 1 | 數數		七十		seventy		keep				01-31	r13-v-apos (no change); r13-rem (Chinese only -> notes)
 Puyuma/Zhiben_Puyuma.xml	31	keep	walu pulu'	entry	walu pulu'	Learning Vocab Level 1 | 數數		八十		eighty		keep				01-32	r13-v-apos (no change); r13-rem (Chinese only -> notes)
 Puyuma/Zhiben_Puyuma.xml	32	keep	iwa pulu'	entry	iwa pulu'	Learning Vocab Level 1 | 數數		九十		ninety		keep				01-33	r13-v-apos (no change); r13-rem (Chinese only -> notes)
@@ -34712,7 +34712,7 @@ Puyuma/Zhiben_Puyuma.xml	66	keep	eman	entry	eman	Learning Vocab Level 1		什麼	
 Puyuma/Zhiben_Puyuma.xml	67	keep	kemudakuda	entry	kemuda	Learning Vocab Level 2		怎麼		how		keep				03-03	r13-v (site form); r13-z (site Chinese)
 Puyuma/Zhiben_Puyuma.xml	68	keep	nu aidan	entry	nu aidan	Learning Vocab Level 4		何時(未發生)		when (not happening)		keep				03-04	identical
 Puyuma/Zhiben_Puyuma.xml	69	keep	i eman	entry	i eman	Learning Vocab Level 1		誰		who		keep				03-05	identical
-Puyuma/Zhiben_Puyuma.xml	70	keep	na iyan/nay iyan	entry	na i iyan	Learning Vocab Level 1		哪一個		which one		untranscribed				03-06	r13-v (site form)
+Puyuma/Zhiben_Puyuma.xml	70	keep	na iyan/nay iyan	entry	na i iyan	Learning Vocab Level 1		哪一個		which one		keep				03-06	r13-v (site form)
 Puyuma/Zhiben_Puyuma.xml	71	keep	iyan	entry	iyan	Learning Vocab Level 1		哪裡；何處		where		keep				03-07	identical; r13-z (site Chinese)
 Puyuma/Zhiben_Puyuma.xml	72	keep	ni eman	entry	ni eman	Learning Vocab Level 4		是誰的		Whose is it?		keep				03-08	identical
 Puyuma/Zhiben_Puyuma.xml	73	keep	kemazu	entry	kemazu	Learning Vocab Level 1		如何		what		keep				03-09	identical; r13-z (site Chinese)
@@ -37909,7 +37909,7 @@ Rukai/Dona_Rukai.xml	881	keep	watanee	entry	watanee	Learning Vocab Level 2		浸�
 Rukai/Dona_Rukai.xml	882	keep	wa'otoloboko	entry	wa'otoloboko	Learning Vocab Level 4		掀開(如掀開蓋子)		lift off (as in lift off the lid).		keep				30-45	r13-v-apos (no change); r15-rem3
 Rukai/Dona_Rukai.xml	882-r1	new		remark	wa'opicingi	ePark remark		剝皮				none					remark
 Rukai/Dona_Rukai.xml	883	keep	wa'abolo	entry	wa'abolo	Learning Vocab Level 4		掩埋		bury		keep				30-46	r13-v-apos (no change)
-Rukai/Dona_Rukai.xml	884	keep	wabaythi/pabaythi	entry	wabaythi	Learning Vocab Level 2	"[[""pabaythi"", """"]]"	替換(衣服)		change (cloth)		untranscribed				30-47	identical
+Rukai/Dona_Rukai.xml	884	keep	wabaythi/pabaythi	entry	wabaythi	Learning Vocab Level 2	"[[""pabaythi"", """"]]"	替換(衣服)		change (cloth)		keep				30-47	identical
 Rukai/Dona_Rukai.xml	885	keep	wasawsi	entry	wasawsi	Learning Vocab Level 3		鎖上		lock up		keep				30-48	identical
 Rukai/Dona_Rukai.xml	886	keep	wasapa'a/wasekeseke	entry	wasapa'a	Learning Vocab Level 4 | wasapa’a/wasekeseke墊		鋪床		make the bed		untranscribed				30-49	r13-v-apos (no change); r13-rem (other -> notes)
 Rukai/Dona_Rukai.xml	886-2	new		slash	wasekeseke	Learning Vocab Level 4		鋪床		make the bed		none				30-49	slash
@@ -38059,7 +38059,7 @@ Rukai/Dona_Rukai.xml	1005	keep	nodoo	entry	nodoo	Learning Vocab Level 4		能夠	
 Rukai/Dona_Rukai.xml	1006	keep	kadromane	entry	kadromane	Learning Vocab Level 4		可能		possible		keep				33-04	identical
 Rukai/Dona_Rukai.xml	1007	keep	takaabeabeane	entry	takaabeabeane	Learning Vocab Level 2		慶祝		celebrate		keep				33-05	identical; r15-rem3
 Rukai/Dona_Rukai.xml	1007-r1	new		remark	talegesane	ePark remark		祭典				none					remark
-Rukai/Dona_Rukai.xml	1008	keep	wadrisidrisi/sadrisidrisi	entry	wadrisidrisi	Learning Vocab Level 2	"[[""sadrisidrisi"", """"]]"	擦拭		wipe		untranscribed				33-06	identical
+Rukai/Dona_Rukai.xml	1008	keep	wadrisidrisi/sadrisidrisi	entry	wadrisidrisi	Learning Vocab Level 2	"[[""sadrisidrisi"", """"]]"	擦拭		wipe		keep				33-06	identical
 Rukai/Dona_Rukai.xml	1009	keep	wasoko'o	entry	wasoko'o	Learning Vocab Level 3		使喚		call		keep				33-07	r13-v-apos (no change); r15-rem3
 Rukai/Dona_Rukai.xml	1009-r1	new		remark	paepe	ePark remark		協助				none					remark
 Rukai/Dona_Rukai.xml	1010	keep	waitipi	entry	waitipi	Learning Vocab Level 4		摺疊		fold		keep				34-01	identical
@@ -38130,7 +38130,7 @@ Rukai/Dona_Rukai.xml	1057-r1	new		remark	wadoo	ePark remark		可以/能夠				no
 Rukai/Dona_Rukai.xml	1058	keep	nikwani	entry	nikwani	Learning Vocab Level 2		因為		because		keep				36-05	identical; r15-rem3
 Rukai/Dona_Rukai.xml	1058-r1	new		remark	laninga	ePark remark		所以				none					remark
 Rukai/Dona_Rukai.xml	1059	keep	kwamini	entry	kwamini	Learning Vocab Level 4		不論		whether		keep				36-06	identical
-Rukai/Dona_Rukai.xml	1060	keep	padodaw'o / wadodaw'o	entry	padodaw'o	Learning Vocab Level 3	"[[""wadodaw'o"", """"]]"	立即		immediately		untranscribed				36-07	r13-v-apos (no change); r15-rem3
+Rukai/Dona_Rukai.xml	1060	keep	padodaw'o / wadodaw'o	entry	padodaw'o	Learning Vocab Level 3	"[[""wadodaw'o"", """"]]"	立即		immediately		keep				36-07	r13-v-apos (no change); r15-rem3
 Rukai/Dona_Rukai.xml	1060-r1	new		remark	paibongo	ePark remark		很快				none					remark
 Rukai/Dona_Rukai.xml	1061	keep	mwaebate	entry	mwaebate	Learning Vocab Level 3		足夠		enough		keep				36-08	identical
 Rukai/Dona_Rukai.xml	1062	keep	kelea/ lawa/ no…la	entry	kelea	Learning Vocab Level 2		再(取/拿)		again		untranscribed				36-09	identical; r13-z (site Chinese)
@@ -39268,7 +39268,7 @@ Rukai/Eastern_Rukai.xml	1040	keep	lritrong	entry	lritrong	Learning Vocab Level 4
 Rukai/Eastern_Rukai.xml	1041	keep	mwadringadringai	entry	mwadringadringai	Learning Vocab Level 4		好		good		keep				34-34	identical
 Rukai/Eastern_Rukai.xml	1042	keep	maelanenga	entry	maelanenga	Learning Vocab Level 1		謝謝		thank you		keep				34-35	identical
 Rukai/Eastern_Rukai.xml	1043	keep	sikaino	entry	sikaino	Learning Vocab Level 2		不客氣		you're welcome		keep				34-36	identical
-Rukai/Eastern_Rukai.xml	1044	keep	kadrwa/kadrowa	entry	kadroa	Learning Vocab Level 1		沒有		no		untranscribed				34-37	r13-v (site form)
+Rukai/Eastern_Rukai.xml	1044	keep	kadrwa/kadrowa	entry	kadroa	Learning Vocab Level 1		沒有		no		keep				34-37	r13-v (site form)
 Rukai/Eastern_Rukai.xml	1045	keep	kadro kiyatoma	entry	kadrokiyatoma	Learning Vocab Level 2		沒關係		it's okay		keep				34-38	r13-v (site form)
 Rukai/Eastern_Rukai.xml	1046	keep	kadro kiyomaw	entry	kadrokiyomaw	Learning Vocab Level 1		不要		don't		keep				35-01	r13-v (site form)
 Rukai/Eastern_Rukai.xml	1047	keep	kadro kalalekete	entry	kadrokalalekete	Learning Vocab Level 1		不可以		can't		keep				35-02	r13-v (site form)
@@ -39845,7 +39845,7 @@ Rukai/Maolin_Rukai.xml	483	keep	kétvalka	entry	kétɨvalɨkɨ na vienɨ	Learnin
 Rukai/Maolin_Rukai.xml	484	keep	adringi	entry	adringi	Learning Vocab Level 2		裡面		inside		keep				14-01	identical
 Rukai/Maolin_Rukai.xml	485	keep	ikétékadra	entry	ikétékadra	Learning Vocab Level 2		在某處		somewhere		keep				14-02	identical
 Rukai/Maolin_Rukai.xml	486	keep	rɨgarɨ / garɨ	entry	garɨ	Learning Vocab Level 2		上面		above		untranscribed				14-03	r13-v (site form)
-Rukai/Maolin_Rukai.xml	487	keep	tulucubunga / talucubunga	entry	tulucubunga	Learning Vocab Level 2		前面		front		untranscribed				14-04	r13-v (site form)
+Rukai/Maolin_Rukai.xml	487	keep	tulucubunga / talucubunga	entry	tulucubunga	Learning Vocab Level 2		前面		front		keep				14-04	r13-v (site form)
 Rukai/Maolin_Rukai.xml	488	keep	rodru dida	entry	rodru	Learning Vocab Level 2		下面		below		keep				14-05	r13-v (site form)
 Rukai/Maolin_Rukai.xml	489	keep	bcerka/bcɨcerka	entry	bɨcerɨka	Learning Vocab Level 3		中間		middle		untranscribed				14-06	r13-v (site form)
 Rukai/Maolin_Rukai.xml	490	keep	blatɨ/tbalta	entry	bɨlatɨ	Learning Vocab Level 2		外面		outside		untranscribed				14-07	r13-v (site form)
@@ -41669,7 +41669,7 @@ Rukai/Wanshan_Rukai.xml	1037	keep	lroholo	entry	lroholo	Learning Vocab Level 4		
 Rukai/Wanshan_Rukai.xml	1038	keep	mataadhi'i	entry	mataadhi'i	Learning Vocab Level 4		好		good		keep				34-34	r13-v-apos (no change); r13-z (site Chinese)
 Rukai/Wanshan_Rukai.xml	1039	keep	icongoonga'o	entry	icongoonga'o	Learning Vocab Level 1 | 表示「謝謝你」tovilriingaa'o		謝謝		thank you		keep				34-35	r13-v-apos (no change); r13-rem (other -> notes)
 Rukai/Wanshan_Rukai.xml	1040	keep	ka'inoe'o	entry	ka'inoe'o	Learning Vocab Level 2		不客氣		you're welcome		keep				34-36	r13-v-apos (no change)
-Rukai/Wanshan_Rukai.xml	1041	keep	akaodho/ikaodho/okaodho	entry	akaodho	Learning Vocab Level 1 | 亦作：ikaodho、okaodho	"[[""ikaodho"", """"], [""okaodho"", """"]]"	沒有		no		untranscribed				34-37	identical; r15-rem-also
+Rukai/Wanshan_Rukai.xml	1041	keep	akaodho/ikaodho/okaodho	entry	akaodho	Learning Vocab Level 1 | 亦作：ikaodho、okaodho	"[[""ikaodho"", """"], [""okaodho"", """"]]"	沒有		no		keep				34-37	identical; r15-rem-also
 Rukai/Wanshan_Rukai.xml	1042	keep	makoakai ka	entry	makoakai ka	Learning Vocab Level 2		沒關係		it's okay		keep				34-38	identical
 Rukai/Wanshan_Rukai.xml	1043	keep	'aina	entry	'aina	Learning Vocab Level 1		不要		don't		keep				35-01	r13-v-apos (no change)
 Rukai/Wanshan_Rukai.xml	1044	keep	dholroka'o ka	entry	ka odholrokai	Learning Vocab Level 1		不可以		can't		keep				35-02	r13-v (site form)
@@ -42622,7 +42622,7 @@ Rukai/Wutai_Rukai.xml	794	keep	mabucuku	entry	mabucuku	Learning Vocab Level 3		�
 Rukai/Wutai_Rukai.xml	795	keep	wataetaelre	entry	taetaelre	Learning Vocab Level 4		咀嚼		chew		keep				27-11	r13-v (site form)
 Rukai/Wutai_Rukai.xml	796	keep	makadhame	entry	makadhame	Learning Vocab Level 2		渴		thirsty		keep				27-12	identical
 Rukai/Wutai_Rukai.xml	797	keep	wangucungucu	entry	ngadrengedre	Learning Vocab Level 4		啃		nibble		untranscribed				27-13	r13-v (site form); Chinese in the form -> notes
-Rukai/Wutai_Rukai.xml	797-2	new		slash	bgudrungudru	Learning Vocab Level 4 | 動物		啃		nibble		none				27-13	slash
+Rukai/Wutai_Rukai.xml	797-2	new		slash	bgudrungudru	Learning Vocab Level 4		啃	動物	nibble		none				27-13	slash
 Rukai/Wutai_Rukai.xml	798	keep	masilraw	entry	masilraw	Learning Vocab Level 2		餓		hungry		keep				27-14	identical
 Rukai/Wutai_Rukai.xml	799	keep	wakane	entry	kane	Learning Vocab Level 1		吃	東西	eat		keep				27-15	r13-v (site form)
 Rukai/Wutai_Rukai.xml	800	keep	twakwalre	entry	tuakualre	Learning Vocab Level 1		吃早餐		have breakfast		keep				27-16	r13-v (site form)
@@ -44134,7 +44134,7 @@ Saisiyat/Saisiyat.xml	67	keep	'inowan	entry	'inowan	Learning Vocab Level 4		何�
 Saisiyat/Saisiyat.xml	67-r1	new		remark	ka'inowan	ePark remark | 表過去		何時(未發生)		when (not happening)		none					remark
 Saisiyat/Saisiyat.xml	68	keep	hiya'	entry	hiya'	Learning Vocab Level 1		誰		who		keep				03-05	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	69	keep	hayno' 'aehae'	entry	hayno' 'aehae'	Learning Vocab Level 1		哪一個		which one		keep				03-06	r13-v-apos (no change)
-Saisiyat/Saisiyat.xml	70	keep	hayno' / rayno'	entry	hayno'	Learning Vocab Level 1	"[[""rayno'"", """"]]"	哪裡		where		untranscribed				03-07	r13-v-apos (no change)
+Saisiyat/Saisiyat.xml	70	keep	hayno' / rayno'	entry	hayno'	Learning Vocab Level 1	"[[""rayno'"", """"]]"	哪裡		where		keep				03-07	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	71	keep	'in hiya' a	entry	'in hiya' a	Learning Vocab Level 4	"[[""'an hiya' a"", """"]]"	是誰的		Whose is it?		keep				03-08	r13-v-apos (no change); r14 REMARK2 kind 1
 Saisiyat/Saisiyat.xml	72	keep	'ampowa' /nak'ino'	entry	'ampowa'	Learning Vocab Level 1		怎麼		what		untranscribed				03-09	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	72-2	new		slash	nak'ino'	Learning Vocab Level 1		怎麼		what		none				03-09	slash
@@ -44210,8 +44210,8 @@ Saisiyat/Saisiyat.xml	135	keep	basang	entry	basang	Learning Vocab Level 1		身�
 Saisiyat/Saisiyat.xml	136	keep	kangeselan	entry	kangeselan	Learning Vocab Level 1		鼻子		nose		keep				06-10	identical
 Saisiyat/Saisiyat.xml	137	keep	'ae'ay	entry	'ae'ay	Learning Vocab Level 1		腳		foot		keep				06-11	r13-v-apos (no change); r14 REMARK2 kind 2
 Saisiyat/Saisiyat.xml	137-r1	new		remark	tatakay	ePark remark | 動物用詞		腳		foot		none					remark
-Saisiyat/Saisiyat.xml	138	keep	nepen / ngepen	entry	nepen	Learning Vocab Level 4	"[[""ngepen"", """"]]"	牙齒		teeth		untranscribed				06-12	identical
-Saisiyat/Saisiyat.xml	139	keep	bekeS / bokeS	entry	bekeS	Learning Vocab Level 4	"[[""bokeS"", """"]]"	頭髮		hair		untranscribed				06-13	identical
+Saisiyat/Saisiyat.xml	138	keep	nepen / ngepen	entry	nepen	Learning Vocab Level 4	"[[""ngepen"", """"]]"	牙齒		teeth		keep				06-12	identical
+Saisiyat/Saisiyat.xml	139	keep	bekeS / bokeS	entry	bekeS	Learning Vocab Level 4	"[[""bokeS"", """"]]"	頭髮		hair		keep				06-13	identical
 Saisiyat/Saisiyat.xml	140	keep	ramo'	entry	ramo'	Learning Vocab Level 2		血		blood		keep				06-14	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	141	keep	bori:	entry	bori:	Learning Vocab Level 2		肉		meat		keep				06-15	identical; r14 REMARK2 kind 1
 Saisiyat/Saisiyat.xml	141-r1	new		remark	'ayam	ePark remark		肉		meat		none					remark
@@ -44254,7 +44254,7 @@ Saisiyat/Saisiyat.xml	172	keep	rarang	entry	rarang	Learning Vocab Level 2		汗�
 Saisiyat/Saisiyat.xml	173	keep	wareng	entry	wareng	Learning Vocab Level 2		脖子		neck		keep				06-47	identical
 Saisiyat/Saisiyat.xml	174	keep	ngesel	entry	ngesel	Learning Vocab Level 3		鼻涕		nasal mucus		keep				06-48	identical
 Saisiyat/Saisiyat.xml	175	keep	linotor	entry	linotor	Learning Vocab Level 3		關節		joint		keep				06-49	identical
-Saisiyat/Saisiyat.xml	176	keep	tezek / tozek	entry	tezek	Learning Vocab Level 3	"[[""tozek"", """"]]"	臀部		buttocks		untranscribed				06-50	identical; r14 REMARK2 kind 1
+Saisiyat/Saisiyat.xml	176	keep	tezek / tozek	entry	tezek	Learning Vocab Level 3	"[[""tozek"", """"]]"	臀部		buttocks		keep				06-50	identical; r14 REMARK2 kind 1
 Saisiyat/Saisiyat.xml	176-r1	new		remark	'apaeh	ePark remark		臀部		buttocks		none					remark
 Saisiyat/Saisiyat.xml	177	keep	rapal	entry	rapal	Learning Vocab Level 3		腳掌		the sole of the foot		keep				06-51	identical
 Saisiyat/Saisiyat.xml	178	keep	wareng	entry	wareng	Learning Vocab Level 4		頸子		neck		keep				06-52	identical
@@ -44306,7 +44306,7 @@ Saisiyat/Saisiyat.xml	217-r1	new		remark	boya'	ePark remark		蜜蜂		honeybee		n
 Saisiyat/Saisiyat.xml	218	keep	balaS	entry	balaS	Learning Vocab Level 4		雄性	動物	male (animal)		keep				07-36	identical
 Saisiyat/Saisiyat.xml	219	keep	kilkilo' noka baboy	entry	kilkilo' noka baboy	Learning Vocab Level 3		乳豬		suckling pig		keep				07-37	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	220	keep	bibi:	entry	bibi:	Learning Vocab Level 4		鴨		duck		keep				07-38	identical
-Saisiyat/Saisiyat.xml	221	keep	hewel / hoewel	entry	hewel	Learning Vocab Level 2	"[[""hoewel"", """"]]"	蚯蚓		earthworm		untranscribed				07-39	identical
+Saisiyat/Saisiyat.xml	221	keep	hewel / hoewel	entry	hewel	Learning Vocab Level 2	"[[""hoewel"", """"]]"	蚯蚓		earthworm		keep				07-39	identical
 Saisiyat/Saisiyat.xml	222	keep	ma'asay	entry	ma'asay	Learning Vocab Level 3		動物的內臟		animal giblets		keep				07-40	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	223	keep	babnal	entry	babnal	Learning Vocab Level 4		土蜂		wasp		keep				07-41	identical
 Saisiyat/Saisiyat.xml	224	keep	'oeson	entry	'oeson	Learning Vocab Level 2		蝦		shrimp		keep				07-42	r13-v-apos (no change)
@@ -44344,7 +44344,7 @@ Saisiyat/Saisiyat.xml	248	keep	tawmo'	entry	tawmo'	Learning Vocab Level 2		香�
 Saisiyat/Saisiyat.xml	249	keep	ka:mez	entry	ka:mez	Learning Vocab Level 2		稻穀		paddy		keep				08-02	identical
 Saisiyat/Saisiyat.xml	250	keep	kaehoy	entry	kaehoy	Learning Vocab Level 4		樹		tree		keep				08-03	identical
 Saisiyat/Saisiyat.xml	251	keep	rokol	entry	rokol	Learning Vocab Level 2		芋頭		taro		keep				08-04	identical
-Saisiyat/Saisiyat.xml	252	keep	kaSboS / katboS	entry	kaSboS	Learning Vocab Level 2	"[[""katboS"", """"]]"	甘蔗		sugar cane		untranscribed				08-05	identical
+Saisiyat/Saisiyat.xml	252	keep	kaSboS / katboS	entry	kaSboS	Learning Vocab Level 2	"[[""katboS"", """"]]"	甘蔗		sugar cane		keep				08-05	identical
 Saisiyat/Saisiyat.xml	253	keep	biyae'	entry	biyae'	Learning Vocab Level 2		葉子		leaf		keep				08-06	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	254	keep	'aewpir	entry	'aewpir	Learning Vocab Level 4		甘藷		sweet potato		keep				08-07	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	255	keep	'iyok	entry	'iyok	Learning Vocab Level 2		柑橘		tangerine		keep				08-08	r13-v-apos (no change)
@@ -44892,7 +44892,7 @@ Saisiyat/Saisiyat.xml	689	keep	kontotol	entry	kontotol	Learning Vocab Level 2		�
 Saisiyat/Saisiyat.xml	690	keep	kinmaeh	entry	kinmaeh	Learning Vocab Level 2		砍伐		felled		keep				26-14	identical
 Saisiyat/Saisiyat.xml	691	keep	lalengeS	entry	lalengeS	Learning Vocab Level 3		搖動		shake		keep				26-15	identical; r14 REMARK2 kind 1
 Saisiyat/Saisiyat.xml	691-r1	new		remark	haehlih	ePark remark		搖動		shake		none					remark
-Saisiyat/Saisiyat.xml	692	keep	tipoetoeh / ti'oetoeh	entry	tipoetoeh	Learning Vocab Level 3	"[[""ti'oetoeh"", """"]]"	折斷		break		untranscribed				26-16	r13-v-apos (no change)
+Saisiyat/Saisiyat.xml	692	keep	tipoetoeh / ti'oetoeh	entry	tipoetoeh	Learning Vocab Level 3	"[[""ti'oetoeh"", """"]]"	折斷		break		keep				26-16	r13-v-apos (no change)
 Saisiyat/Saisiyat.xml	693	keep	mantete:	entry	mantete:	Learning Vocab Level 4		發抖		tremble		keep				26-17	identical; r14 REMARK2 kind 1
 Saisiyat/Saisiyat.xml	693-r1	new		remark	kekeke:	ePark remark		發抖		tremble		none					remark
 Saisiyat/Saisiyat.xml	694	keep	kaka:aw	entry	kaka:aw	Learning Vocab Level 2		抓癢		scratch itching		keep				26-18	identical
@@ -45291,7 +45291,7 @@ Saisiyat/Saisiyat.xml	1002	keep	tomal a tomal	entry	tomal a tomal	Learning Vocab
 Saisiyat/Saisiyat.xml	1002-r1	new		remark	kayzaeh ka sin'elan	ePark remark		英俊		handsome		none					remark
 Saisiyat/Saisiyat.xml	1003	keep	ma' 'am nak'isa:a'	entry	ma' 'am nak'isa:a'	Learning Vocab Level 4		應該		should		keep				33-01	r13-v-apos (no change); r14 REMARK2 kind 1
 Saisiyat/Saisiyat.xml	1003-r1	new		remark	paknak'isaza	ePark remark		應該		should		none					remark
-Saisiyat/Saisiyat.xml	1004	keep	sa'owaz / sa'iwaz	entry	sa'owaz	Learning Vocab Level 4	"[[""sa'iwaz"", """"]]"	一定		certain		untranscribed				33-02	r13-v-apos (no change); r14 REMARK2 kind 1
+Saisiyat/Saisiyat.xml	1004	keep	sa'owaz / sa'iwaz	entry	sa'owaz	Learning Vocab Level 4	"[[""sa'iwaz"", """"]]"	一定		certain		keep				33-02	r13-v-apos (no change); r14 REMARK2 kind 1
 Saisiyat/Saisiyat.xml	1004-r1	new		remark	Sapang a tomal	ePark remark		一定		certain		none					remark
 Saisiyat/Saisiyat.xml	1005	keep	kayzaeh	entry	kayzaeh	Learning Vocab Level 4		能夠		able		keep				33-03	identical
 Saisiyat/Saisiyat.xml	1006	keep	ra:amen	entry	ra:amen	Learning Vocab Level 4		可能		possible		keep				33-04	identical
@@ -49560,7 +49560,7 @@ Seediq/Tegudaya_Seediq.xml	118	keep	kesacu	entry	kesacu	Learning Vocab Level 4		
 Seediq/Tegudaya_Seediq.xml	119	keep	Khabu	entry	Khabu	Learning Vocab Level 3		平埔族群		"ethnic group (Taiwan), ""plain tribes"""		keep				05-16	identical; r13-z (site Chinese); r13-e
 Seediq/Tegudaya_Seediq.xml	120	keep	Khilang	entry	Khilang	Learning Vocab Level 4		客家人		Hakka people		keep				05-17	identical
 Seediq/Tegudaya_Seediq.xml	121	keep	koco	entry	koco	Learning Vocab Level 2		校長		principal		keep				05-18	identical
-Seediq/Tegudaya_Seediq.xml	122	keep	Plmukan/Klmukan	entry	Plmukan	Learning Vocab Level 2	"[[""Klmukan"", """"]]"	閩南人		Min Nan (Taiwanese)		untranscribed				05-19	identical
+Seediq/Tegudaya_Seediq.xml	122	keep	Plmukan/Klmukan	entry	Plmukan	Learning Vocab Level 2	"[[""Klmukan"", """"]]"	閩南人		Min Nan (Taiwanese)		keep				05-19	identical
 Seediq/Tegudaya_Seediq.xml	123	keep	riso	entry	riso	Learning Vocab Level 4		青年		young people		keep				05-20	identical
 Seediq/Tegudaya_Seediq.xml	124	keep	singhu	entry	singhu	Learning Vocab Level 4		神父		(spiritual) father		keep				05-21	identical
 Seediq/Tegudaya_Seediq.xml	125	keep	sujo	entry	sujo	Learning Vocab Level 3		修女		sister		keep				05-22	identical
@@ -49612,7 +49612,7 @@ Seediq/Tegudaya_Seediq.xml	167	keep	pahung	entry	pahung	Learning Vocab Level 4		
 Seediq/Tegudaya_Seediq.xml	168	keep	baki baga	entry	tama baga	Learning Vocab Level 3		大拇指		thumb		keep				06-40	r13-v (site form); r13-z (site Chinese)
 Seediq/Tegudaya_Seediq.xml	169	keep	gelu	entry	gelu	Learning Vocab Level 2		喉嚨		throat		keep				06-41	identical
 Seediq/Tegudaya_Seediq.xml	170	keep	hema	entry	hema	Learning Vocab Level 2		舌頭		tongue		keep				06-42	identical
-Seediq/Tegudaya_Seediq.xml	171	keep	hwinuk/hginuk	entry	hwinuk	Learning Vocab Level 2	"[[""hginuk"", """"]]"	腰部		waist		untranscribed				06-43	identical
+Seediq/Tegudaya_Seediq.xml	171	keep	hwinuk/hginuk	entry	hwinuk	Learning Vocab Level 2	"[[""hginuk"", """"]]"	腰部		waist		keep				06-43	identical
 Seediq/Tegudaya_Seediq.xml	172	keep	kexil baga	entry	kexil baga	Learning Vocab Level 2		手指		finger		keep				06-44	identical
 Seediq/Tegudaya_Seediq.xml	173	keep	rulun	entry	rulun	Learning Vocab Level 4		門牙		front tooth		keep				06-45	identical
 Seediq/Tegudaya_Seediq.xml	174	keep	mering	entry	mering	Learning Vocab Level 2		汗水		sweat		keep				06-46	identical
@@ -51751,7 +51751,7 @@ Truku/Truku.xml	89	keep	ata	entry	ata	Learning Vocab Level 3		嫂嫂		older brot
 Truku/Truku.xml	90	keep	ina	entry	ina	Learning Vocab Level 3		媳婦		daughter-in-law		keep				04-12	identical
 Truku/Truku.xml	91	keep	laqi laqi	entry	laqi laqi	Learning Vocab Level 3 | 借詞 magu		孫子		grandchild		keep				04-13	identical; r15-rem-loan
 Truku/Truku.xml	91-r1	new		remark	magu	loanword		孫子		grandchild		none					remark
-Truku/Truku.xml	92	keep	msdungus/ mddungus	entry	msdungus	Learning Vocab Level 3		夫妻		husband and wife		untranscribed				04-14	r13-v (site form); r14 REMARK2 kind 2
+Truku/Truku.xml	92	keep	msdungus/ mddungus	entry	msdungus	Learning Vocab Level 3		夫妻		husband and wife		keep				04-14	r13-v (site form); r14 REMARK2 kind 2
 Truku/Truku.xml	92-r1	new		remark	ms-	ePark remark | 自稱		夫妻		husband and wife		none					remark
 Truku/Truku.xml	92-r2	new		remark	md-	ePark remark | 人稱		夫妻		husband and wife		none					remark
 Truku/Truku.xml	93	keep	snaw	entry	snaw	Learning Vocab Level 4		丈夫		husband		keep				04-15	identical
@@ -51776,7 +51776,7 @@ Truku/Truku.xml	107	keep	laqi kuyuh	entry	laqi kuyuh	Learning Vocab Level 1		女
 Truku/Truku.xml	108	keep	lupung	entry	lupung	Learning Vocab Level 1		朋友		friend		keep				05-04	identical
 Truku/Truku.xml	109	keep	laqi	entry	laqi	Learning Vocab Level 1		孩童		child		keep				05-05	identical
 Truku/Truku.xml	110	keep	rudan	entry	rudan	Learning Vocab Level 1		老人家		elderly people		keep				05-06	identical
-Truku/Truku.xml	111	keep	kuyuh/kuyuh	entry	kuyuh	Learning Vocab Level 1 | 或女性		妻子		female		untranscribed				05-07	r13-v (site form); r13-z (site Chinese); r13-rem (Chinese only -> notes)
+Truku/Truku.xml	111	keep	kuyuh/kuyuh	entry	kuyuh	Learning Vocab Level 1 | 或女性		妻子		female		keep				05-07	r13-v (site form); r13-z (site Chinese); r13-rem (Chinese only -> notes)
 Truku/Truku.xml	112	keep	snaw	entry	snaw	Learning Vocab Level 1 | 或男性		丈夫		male		keep				05-08	identical; r13-z (site Chinese); r13-rem (Chinese only -> notes)
 Truku/Truku.xml	113	keep	seejiq	entry	seejiq	Learning Vocab Level 1		人		people		keep				05-09	identical
 Truku/Truku.xml	114	keep	msapuh	entry	msapuh	Learning Vocab Level 1 | 亦有'祭司'之意		醫生		doctor		keep				05-10	identical; r13-rem (Chinese only -> notes)
@@ -52829,7 +52829,7 @@ Tsou/Tsou.xml	30	keep	mpʉtvʉhʉ	entry	mpʉtvʉhʉ	Learning Vocab Level 1		七�
 Tsou/Tsou.xml	31	keep	mvoevʉhʉ	entry	mvoevʉhʉ	Learning Vocab Level 1		八十		eighty		keep				01-32	identical
 Tsou/Tsou.xml	32	keep	msiohʉ	entry	msiohʉ	Learning Vocab Level 1		九十		ninety		keep				01-33	identical
 Tsou/Tsou.xml	33	keep	se'conia /se'conza	entry	se'-	Learning Vocab Level 3		百		hundred		untranscribed				01-34	r13-v (site form)
-Tsou/Tsou.xml	34	keep	se'conia/ se'conza	entry	se'conia	Learning Vocab Level 4 | se'conia 達邦說法 | se'conza 特富野說法	"[[""se'conza"", """"]]"	一百		one hundred		untranscribed				01-35	r13-v-apos (no change); r15-rem3
+Tsou/Tsou.xml	34	keep	se'conia/ se'conza	entry	se'conia	Learning Vocab Level 4 | se'conia 達邦說法 | se'conza 特富野說法	"[[""se'conza"", """"]]"	一百		one hundred		keep				01-35	r13-v-apos (no change); r15-rem3
 Tsou/Tsou.xml	35	keep	se'eicha	entry	se'eicha	Learning Vocab Level 2		兩百		two hundred		keep				01-36	r13-v-apos (no change)
 Tsou/Tsou.xml	36	keep	posifou	entry	posifou	Learning Vocab Level 3		一千		one thousand		keep				01-37	identical
 Tsou/Tsou.xml	37	keep	mio pio	entry	ake'i	Learning Vocab Level 4		一些		some		keep				01-38	r13-v (site form); r13-z (site Chinese)
@@ -52848,7 +52848,7 @@ Tsou/Tsou.xml	49	keep	mimia / mimza	entry	a'mia	Learning Vocab Level 1 | a'mia �
 Tsou/Tsou.xml	49-2	new		slash	a'mi	Learning Vocab Level 1		我們		us		none				02-05	slash
 Tsou/Tsou.xml	50	keep	mihin'i	entry	hin'i	Learning Vocab Level 1		他們		they		keep				02-06	r13-v (site form)
 Tsou/Tsou.xml	51	keep	nuumu	entry	nuumu	Learning Vocab Level 1		你們的		yours		keep				02-07	identical
-Tsou/Tsou.xml	52	keep	nuumia/ nuumza	entry	nuumia	Learning Vocab Level 1	"[[""nuumza"", """"]]"	我們的		our		untranscribed				02-08	r13-v-space (no change)
+Tsou/Tsou.xml	52	keep	nuumia/ nuumza	entry	nuumia	Learning Vocab Level 1	"[[""nuumza"", """"]]"	我們的		our		keep				02-08	r13-v-space (no change)
 Tsou/Tsou.xml	53	keep	nuuhin'i	entry	nuuhin'i	Learning Vocab Level 1		他們的		their		keep				02-09	r13-v-apos (no change)
 Tsou/Tsou.xml	54	keep	nuusu	entry	nuusu	Learning Vocab Level 1		你的		your		keep				02-10	identical
 Tsou/Tsou.xml	55	keep	nuu'u	entry	nuu'u	Learning Vocab Level 1		我的		mine		keep				02-11	r13-v-apos (no change)
@@ -53086,8 +53086,8 @@ Tsou/Tsou.xml	281	keep	tofʉ	entry	tofʉ	Learning Vocab Level 4		葫蘆瓜		cucu
 Tsou/Tsou.xml	282	keep	efohʉ	entry	efohʉ	Learning Vocab Level 3		山蘇		bird-nest fern		keep				08-32	identical
 Tsou/Tsou.xml	283	keep	taikong	entry	taikong	Learning Vocab Level 4 | 借自日語		胡蘿蔔		carrot		keep				08-33	identical; r13-rem (Chinese only -> notes)
 Tsou/Tsou.xml	284	keep	micifeongo	entry	mici feongo	Learning Vocab Level 4		空心菜		cabbage		keep				08-34	r13-v (site form)
-Tsou/Tsou.xml	285	keep	tahia ceo'ʉ/tahza ceo'ʉ	entry	tahia no ceo'ʉ	Learning Vocab Level 3 | tahia no ceo'ʉ 達邦說法 | tahza no ceo'ʉ 特富野說法	"[[""tahza no ceo'ʉ"", """"]]"	長豆		yard-long bean		untranscribed				08-35	r13-v (site form); r15-rem3
-Tsou/Tsou.xml	286	keep	tahia enghova/tahza enghova	entry	tahia no enghova	Learning Vocab Level 3 | tahia no enghova 達邦說法 | tahza no enghova 特富野說法	"[[""tahza no enghova"", """"]]"	綠豆		green bean		untranscribed				08-36	r13-v (site form); r15-rem3
+Tsou/Tsou.xml	285	keep	tahia ceo'ʉ/tahza ceo'ʉ	entry	tahia no ceo'ʉ	Learning Vocab Level 3 | tahia no ceo'ʉ 達邦說法 | tahza no ceo'ʉ 特富野說法	"[[""tahza no ceo'ʉ"", """"]]"	長豆		yard-long bean		keep				08-35	r13-v (site form); r15-rem3
+Tsou/Tsou.xml	286	keep	tahia enghova/tahza enghova	entry	tahia no enghova	Learning Vocab Level 3 | tahia no enghova 達邦說法 | tahza no enghova 特富野說法	"[[""tahza no enghova"", """"]]"	綠豆		green bean		keep				08-36	r13-v (site form); r15-rem3
 Tsou/Tsou.xml	287	keep	heome	entry	heome	Learning Vocab Level 4 | 借自日語		麥		wheat		keep				08-37	identical; r13-rem (Chinese only -> notes)
 Tsou/Tsou.xml	288	keep	nengi	entry	nengi	Learning Vocab Level 3 | 借自日語		蔥		green onion		keep				08-38	identical; r13-rem (Chinese only -> notes)
 Tsou/Tsou.xml	289	keep	cʉfeʉ	entry	cʉfeʉ	Learning Vocab Level 4		豆芽		bean sprout		keep				08-39	identical
@@ -53166,7 +53166,7 @@ Tsou/Tsou.xml	361	keep	savungu	entry	savungu	Learning Vocab Level 2		肥皂		soa
 Tsou/Tsou.xml	362	keep	tʉpʉ	entry	tʉpʉ	Learning Vocab Level 2		濾酒渣網		filter net		keep				09-55	identical
 Tsou/Tsou.xml	363	keep	koekopsʉpsʉ	entry	koekopsʉpsʉ	Learning Vocab Level 2		梳子		comb		keep				09-56	identical
 Tsou/Tsou.xml	364	keep	sosvinana	entry	sosvinana	Learning Vocab Level 3		揹帶		sling		keep				09-57	identical
-Tsou/Tsou.xml	365	keep	eopoepiana/eopoepzana	entry	eopoepeana	Learning Vocab Level 3 | eopoepeana 達邦說法 | eopoepzana 特富野說法	"[[""eopoepzana"", """"]]"	扇子		fan		untranscribed				09-58	r13-v (site form); r15-rem3
+Tsou/Tsou.xml	365	keep	eopoepiana/eopoepzana	entry	eopoepeana	Learning Vocab Level 3 | eopoepeana 達邦說法 | eopoepzana 特富野說法	"[[""eopoepzana"", """"]]"	扇子		fan		keep				09-58	r13-v (site form); r15-rem3
 Tsou/Tsou.xml	366	keep	tngoo no siyu	entry	tngoo	Learning Vocab Level 3		湯鍋		stockpot		keep				09-59	r13-v (site form)
 Tsou/Tsou.xml	367	keep	hopi	entry	hopi	Learning Vocab Level 2		水瓢(葫蘆製)		water ladle (for scooping water up)		keep				09-60	identical; r13-z (site Chinese)
 Tsou/Tsou.xml	368	keep	tvoyuhoa	entry	tenpingsian	Learning Vocab Level 3 | 借自華語		電冰箱		refrigerator		keep				09-61	r13-v (site form); r13-rem (Chinese only -> notes)
@@ -53243,13 +53243,13 @@ Tsou/Tsou.xml	438	keep	fatu	entry	fatu	Learning Vocab Level 2		石頭		stone		ke
 Tsou/Tsou.xml	439	keep	sofʉ	entry	sofʉ	Learning Vocab Level 2		屋頂		roof		keep				12-06	identical
 Tsou/Tsou.xml	440	keep	hiapeoza	entry	hiapeoza	Learning Vocab Level 2		橋樑		bridge		keep				12-07	identical
 Tsou/Tsou.xml	441	keep	teova	entry	teova	Learning Vocab Level 3		工寮		shack		keep				12-08	identical
-Tsou/Tsou.xml	442	keep	tote'ia/ tote'za	entry	tote'ia	Learning Vocab Level 3 | tote'ia 達邦說法 | tote'za 特富野說法	"[[""tote'za"", """"]]"	廁所		toilet		untranscribed				12-09	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	442	keep	tote'ia/ tote'za	entry	tote'ia	Learning Vocab Level 3 | tote'ia 達邦說法 | tote'za 特富野說法	"[[""tote'za"", """"]]"	廁所		toilet		keep				12-09	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	443	keep	sʉesʉ	entry	sʉesʉ	Learning Vocab Level 2		柱子		pillar		keep				12-10	identical
 Tsou/Tsou.xml	444	keep	fafatu	entry	coe'a ci fatu	Learning Vocab Level 3		石堆		rock pile		keep				12-11	r13-v (site form)
 Tsou/Tsou.xml	445	keep	emonoteo'ua	entry	emoo no teo'ua	Learning Vocab Level 4		雞寮		chicken coop		keep				12-12	r13-v (site form)
 Tsou/Tsou.xml	446	keep	p'etotonga	entry	tai'to'tohungva	Learning Vocab Level 3		樓梯		stair		keep				12-13	r13-v (site form)
 Tsou/Tsou.xml	447	keep	coca	entry	coca	Learning Vocab Level 2		庭院		courtyard		keep				12-14	identical
-Tsou/Tsou.xml	448	keep	tonghifa /tonghifza	entry	tonghifa	Learning Vocab Level 3 | tonghifa 達邦說法 | tonghifza 特富野社說法	"[[""tonghifza"", """"]]"	牆壁		wall		untranscribed				12-15	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	448	keep	tonghifa /tonghifza	entry	tonghifa	Learning Vocab Level 3 | tonghifa 達邦說法 | tonghifza 特富野社說法	"[[""tonghifza"", """"]]"	牆壁		wall		keep				12-15	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	449	keep	ketbʉ / tvo'oanʉa	entry	patuyangi	Learning Vocab Level 3		穀倉		barn		untranscribed				12-16	r13-v (site form)
 Tsou/Tsou.xml	450	keep	smofʉ	entry	smofʉ	Learning Vocab Level 3		蓋屋頂		roofing		keep				12-17	identical
 Tsou/Tsou.xml	451	keep	mʉyʉ'pʉ	entry	mʉyʉ'pʉ	Learning Vocab Level 4		搭建圍籬		building a fence		keep				12-18	r13-v-apos (no change)
@@ -53278,7 +53278,7 @@ Tsou/Tsou.xml	473	keep	ho noana'o	entry	ho noana'o	Learning Vocab Level 3		未�
 Tsou/Tsou.xml	474	keep	feʉngna	entry	feʉngna	Learning Vocab Level 3		夜		night		keep				13-22	identical
 Tsou/Tsou.xml	475	keep	ne…foinana	entry	ne mon'a foinana	Learning Vocab Level 3		在…年輕時		at an early age		keep				13-23	r13-v (site form); r13-z (site Chinese)
 Tsou/Tsou.xml	476	keep	akameosʉ	entry	akameosʉ	Learning Vocab Level 3		一下子		in a short while		keep				13-24	identical
-Tsou/Tsou.xml	477	keep	ta'esi no cohzona/atavei no cohiona	entry	ta'esi no cohiona	Learning Vocab Level 1 | ta'esi no cohiona 達邦說法 | ta'esi no cohzona 特富野說法	"[[""ta'esi no cohzona"", """"]]"	下午		afternoon		untranscribed				13-25	r13-v (site form); r15-rem3
+Tsou/Tsou.xml	477	keep	ta'esi no cohzona/atavei no cohiona	entry	ta'esi no cohiona	Learning Vocab Level 1 | ta'esi no cohiona 達邦說法 | ta'esi no cohzona 特富野說法	"[[""ta'esi no cohzona"", """"]]"	下午		afternoon		keep				13-25	r13-v (site form); r15-rem3
 Tsou/Tsou.xml	478	keep	maspio / ma'hipio	entry	micu maspio	Learning Vocab Level 1		(幾)點鐘		o'clock		untranscribed				13-26	r13-v (site form)
 Tsou/Tsou.xml	479	keep	maikayo	entry	maikayo	Learning Vocab Level 1		星期日		sunday		keep				13-27	identical
 Tsou/Tsou.xml	480	keep	tonsoha	entry	tonsoha	Learning Vocab Level 1		(一)年		year		keep				13-28	identical; r13-z (site Chinese)
@@ -53316,7 +53316,7 @@ Tsou/Tsou.xml	511	keep	apngu	entry	apngu	Learning Vocab Level 4		篩穀器具		g
 Tsou/Tsou.xml	512	keep	m'otacʉmʉ	entry	m'otacʉmʉ	Learning Vocab Level 4		催熟(果實)		accelerate the ripening (of fruit)		keep				15-13	r13-v-apos (no change)
 Tsou/Tsou.xml	513	keep	yas'i	entry	yas'i	Learning Vocab Level 4		稻草		straw		keep				15-14	r13-v-apos (no change)
 Tsou/Tsou.xml	514	keep	yanosuyu	entry	yanosuyu	Learning Vocab Level 2		弓		bow		keep				16-01	identical
-Tsou/Tsou.xml	515	keep	mengiu / mengzu	entry	mengiu	Learning Vocab Level 2	"[[""mengzu"", """"]]"	矛		spear		untranscribed				16-02	r13-v-space (no change)
+Tsou/Tsou.xml	515	keep	mengiu / mengzu	entry	mengiu	Learning Vocab Level 2	"[[""mengzu"", """"]]"	矛		spear		keep				16-02	r13-v-space (no change)
 Tsou/Tsou.xml	516	keep	tʉ'sʉ	entry	tʉ'sʉ	Learning Vocab Level 3		箭矢		arrow		keep				16-03	r13-v-apos (no change)
 Tsou/Tsou.xml	517	keep	topana	entry	topana	Learning Vocab Level 3		餌		bait		keep				16-04	identical
 Tsou/Tsou.xml	518	keep	fsuyu	entry	fsuyu	Learning Vocab Level 4		槍		gun		keep				16-05	identical
@@ -53342,7 +53342,7 @@ Tsou/Tsou.xml	537	keep	keoe'i	entry	keoe'i	Learning Vocab Level 4		肚兜		belly
 Tsou/Tsou.xml	537-2	new		slash	keo'i	Learning Vocab Level 4		肚兜		belly band		none				18-04	slash
 Tsou/Tsou.xml	538	keep	svʉyʉ no haahocngʉ	entry	svʉyʉ	Learning Vocab Level 4		男用耳環		men's earring		keep				18-05	r13-v (site form)
 Tsou/Tsou.xml	539	keep	svʉyʉ no maamespingi	entry	svʉyʉ	Learning Vocab Level 4		女用耳環		women's earring		keep				18-06	r13-v (site form)
-Tsou/Tsou.xml	540	keep	pooyoyo / poyoyo	entry	pooyoyo	Learning Vocab Level 4		褲子		pants		untranscribed				18-07	r13-v (site form)
+Tsou/Tsou.xml	540	keep	pooyoyo / poyoyo	entry	pooyoyo	Learning Vocab Level 4		褲子		pants		keep				18-07	r13-v (site form)
 Tsou/Tsou.xml	541	keep	aekieki	entry	aekieki	Learning Vocab Level 4		破掉		torn		keep				18-08	identical
 Tsou/Tsou.xml	542	keep	paiftonga	entry	paiftonga	Learning Vocab Level 3		頭飾		headdress		keep				18-09	identical
 Tsou/Tsou.xml	543	keep	hosu	entry	hosu	Learning Vocab Level 4		編網針		netting needle		keep				18-10	identical
@@ -53359,7 +53359,7 @@ Tsou/Tsou.xml	553	keep	sapiei	entry	sapiei	Learning Vocab Level 4		鞋子		shoe	
 Tsou/Tsou.xml	554	keep	sosvinana	entry	sosvinana	Learning Vocab Level 3		揹小孩的背帶		baby carrier		keep				18-22	identical
 Tsou/Tsou.xml	555	keep	keito	entry	keito	Learning Vocab Level 4 | 借自日語		毛線		yarn		keep				18-23	identical; r13-rem (Chinese only -> notes)
 Tsou/Tsou.xml	556	keep	taf'u	entry	taf'u	Learning Vocab Level 4		裙子		skirt		keep				18-24	r13-v-apos (no change); r13-z (site Chinese)
-Tsou/Tsou.xml	557	keep	psohia /psohza	entry	psohia	Learning Vocab Level 4 | psohia 達邦說法 | psohza 特富野說法	"[[""psohza"", """"]]"	男用遮陰布		codpiece		untranscribed				18-25	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	557	keep	psohia /psohza	entry	psohia	Learning Vocab Level 4 | psohia 達邦說法 | psohza 特富野說法	"[[""psohza"", """"]]"	男用遮陰布		codpiece		keep				18-25	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	558	keep	keʉpʉ	entry	keʉpʉ	Learning Vocab Level 2		網袋		men's mesh bag		keep				18-26	identical
 Tsou/Tsou.xml	559	keep	keoe'i	entry	keoe'i	Learning Vocab Level 4		擋胸巾		breastplate		untranscribed				18-27	r13-v (site form)
 Tsou/Tsou.xml	559-2	new		slash	keo'i	Learning Vocab Level 4		擋胸巾		breastplate		none				18-27	slash
@@ -53389,7 +53389,7 @@ Tsou/Tsou.xml	581	keep	fcuyu	entry	fcuyu	Learning Vocab Level 2		蛋		egg		keep	
 Tsou/Tsou.xml	582	keep	hʉsʉ	entry	hʉsʉ	Learning Vocab Level 4		油		oil		keep				21-10	identical
 Tsou/Tsou.xml	583	keep	na'auna	entry	na'ausna	Learning Vocab Level 4		味道		taste		keep				21-11	r13-v (site form)
 Tsou/Tsou.xml	584	keep	siyu	entry	sieu	Learning Vocab Level 2		湯		soup		keep				21-12	r13-v (site form)
-Tsou/Tsou.xml	585	keep	tahia / tahza	entry	tahia	Learning Vocab Level 4 | tahia 達邦說法 | tahza 特富野說法	"[[""tahza"", """"]]"	豆類		beans		untranscribed				21-13	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	585	keep	tahia / tahza	entry	tahia	Learning Vocab Level 4 | tahia 達邦說法 | tahza 特富野說法	"[[""tahza"", """"]]"	豆類		beans		keep				21-13	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	586	keep	taikong	entry	taikong	Learning Vocab Level 4 | 借自日語		白蘿蔔		daikon		keep				21-14	identical; r13-rem (Chinese only -> notes)
 Tsou/Tsou.xml	587	keep	fʉesʉ	entry	pai	Learning Vocab Level 2 | 米粒/米		穀粒		grain		keep				21-15	r13-v (site form); r13-rem (Chinese only -> notes)
 Tsou/Tsou.xml	588	keep	pai hohʉ'eʉca	entry	pai hohʉ'eʉca	Learning Vocab Level 3		糯米		glutinous rice		keep				21-16	r13-v-apos (no change)
@@ -53402,7 +53402,7 @@ Tsou/Tsou.xml	594	keep	soo'iu	entry	soo'iu	Learning Vocab Level 4 | 借自日語
 Tsou/Tsou.xml	595	keep	pai smoesuhcu	entry	fʉesʉ	Learning Vocab Level 3		米		indica rice		keep				21-23	r13-v (site form); r13-z (site Chinese)
 Tsou/Tsou.xml	596	keep	h'isi	entry	h'isi	Learning Vocab Level 3		米糠		rice bran		keep				21-24	r13-v-apos (no change)
 Tsou/Tsou.xml	597	keep	mienfʉn	entry	menfun	Learning Vocab Level 4		麵粉		flour		keep				21-25	r13-v (site form)
-Tsou/Tsou.xml	598	keep	fʉecʉ'ia / fʉecʉ'za	entry	fʉecʉ'ia	Learning Vocab Level 1 | fʉecʉ'ia 達邦說法	"[[""fʉecʉ'za"", """"]]"	白色		white		untranscribed				22-01	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	598	keep	fʉecʉ'ia / fʉecʉ'za	entry	fʉecʉ'ia	Learning Vocab Level 1 | fʉecʉ'ia 達邦說法	"[[""fʉecʉ'za"", """"]]"	白色		white		keep				22-01	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	598-r1	new		remark	fuecʉ'za	ePark remark | 特富野社說法		白色		white		none					remark
 Tsou/Tsou.xml	599	keep	kua'onga	entry	kua'onga	Learning Vocab Level 1		黑色		black		keep				22-02	r13-v-apos (no change)
 Tsou/Tsou.xml	600	keep	fʉhngoya	entry	fʉhngoya	Learning Vocab Level 1		紅色		red		keep				22-03	identical
@@ -53606,7 +53606,7 @@ Tsou/Tsou.xml	793	keep	ma'kakoi	entry	ma'kakoi	Learning Vocab Level 4		啃		nibb
 Tsou/Tsou.xml	794	keep	sieo	entry	sieo	Learning Vocab Level 2		餓		hungry		keep				27-14	identical
 Tsou/Tsou.xml	795	keep	ana	entry	ana	Learning Vocab Level 1		吃	東西	eat		keep				27-15	identical; r13-z (site Chinese)
 Tsou/Tsou.xml	796	keep	otaseoni	entry	otaseoni	Learning Vocab Level 1		吃早餐		have breakfast		keep				27-16	identical
-Tsou/Tsou.xml	797	keep	ocohioni/ ocohzoni	entry	ocohiona	Learning Vocab Level 1 | ocohiona 達說法	"[[""ocohzona"", """"]]"	吃午餐		have lunch		untranscribed				27-17	r13-v (site form); r15-rem3
+Tsou/Tsou.xml	797	keep	ocohioni/ ocohzoni	entry	ocohiona	Learning Vocab Level 1 | ocohiona 達說法	"[[""ocohzona"", """"]]"	吃午餐		have lunch		keep				27-17	r13-v (site form); r15-rem3
 Tsou/Tsou.xml	797-r1	new		remark	ocohzoni	ePark remark | 特富野說法		吃午餐		have lunch		none					remark
 Tsou/Tsou.xml	798	keep	oyofonʉ	entry	oyofonʉ	Learning Vocab Level 1		吃晚餐		have dinner		keep				27-18	identical
 Tsou/Tsou.xml	799	keep	lʉa	entry	lʉa	Learning Vocab Level 3		遇到		come across		keep				28-01	identical
@@ -53642,15 +53642,15 @@ Tsou/Tsou.xml	827	keep	ʉmnʉa	entry	ʉmnʉa	Learning Vocab Level 1		喜歡		lik
 Tsou/Tsou.xml	828	keep	ʉm'ʉmnʉa	entry	ʉmnʉa	Learning Vocab Level 4		喜愛		joy		keep				29-01	r13-v (site form)
 Tsou/Tsou.xml	829	keep	smoyo	entry	smoyo	Learning Vocab Level 3		害怕		fear		keep				29-02	identical
 Tsou/Tsou.xml	830	keep	mongsi	entry	mongsi	Learning Vocab Level 3		哭		cry		keep				29-03	identical
-Tsou/Tsou.xml	831	keep	ngohia /ngohza	entry	ngohia	Learning Vocab Level 3 | ngohia 達邦說法 | ngohza 特富野說法	"[[""ngohza"", """"]]"	疼愛		love		untranscribed				29-04	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	831	keep	ngohia /ngohza	entry	ngohia	Learning Vocab Level 3 | ngohia 達邦說法 | ngohza 特富野說法	"[[""ngohza"", """"]]"	疼愛		love		keep				29-04	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	832	keep	kaebʉ	entry	kokaekaebʉ	Learning Vocab Level 2		高興；開心		happy		keep				29-05	r13-v (site form); r13-z (site Chinese)
 Tsou/Tsou.xml	833	keep	sʉ'no	entry	sʉ'no	Learning Vocab Level 2		生氣		angry		keep				29-06	r13-v-apos (no change)
 Tsou/Tsou.xml	834	keep	aʉlʉlʉa	entry	aʉlʉlʉa	Learning Vocab Level 4		愛護		love and care		keep				29-07	identical
-Tsou/Tsou.xml	835	keep	yohiʉ / yohzʉ	entry	yohiʉ	Learning Vocab Level 3 | yohiʉ 達邦說法 | yohzʉ 特富野說法	"[[""yohzʉ"", """"]]"	嚇一跳		shocked		untranscribed				29-08	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	835	keep	yohiʉ / yohzʉ	entry	yohiʉ	Learning Vocab Level 3 | yohiʉ 達邦說法 | yohzʉ 特富野說法	"[[""yohzʉ"", """"]]"	嚇一跳		shocked		keep				29-08	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	836	keep	kokaekaebʉ	entry	kokaekaebʉ	Learning Vocab Level 2		快樂		happy		keep				29-09	identical
-Tsou/Tsou.xml	837	keep	tasucia / tasucza	entry	tasucia	Learning Vocab Level 3 | tasucia 達邦說法 | tasucza 特富野說法	"[[""tasucza"", """"]]"	整理		sort out		untranscribed				30-01	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	837	keep	tasucia / tasucza	entry	tasucia	Learning Vocab Level 3 | tasucia 達邦說法 | tasucza 特富野說法	"[[""tasucza"", """"]]"	整理		sort out		keep				30-01	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	838	keep	tufku	entry	tufku	Learning Vocab Level 1		洗(衣服)		wash (cloth)		keep				30-02	identical; r13-z (site Chinese)
-Tsou/Tsou.xml	839	keep	yaahioai/yaahioa	entry	yaahioai	Learning Vocab Level 1	"[[""yaahioa"", """"]]"	工作		work		untranscribed				30-03	identical
+Tsou/Tsou.xml	839	keep	yaahioai/yaahioa	entry	yaahioai	Learning Vocab Level 1	"[[""yaahioa"", """"]]"	工作		work		keep				30-03	identical
 Tsou/Tsou.xml	840	keep	tosvo	entry	tosvo	Learning Vocab Level 1		停止		stop		keep				30-04	identical
 Tsou/Tsou.xml	841	keep	a'hi'h'isi	entry	auhi'hisi	Learning Vocab Level 1		浪費		waste		keep				30-05	r13-v (site form)
 Tsou/Tsou.xml	842	keep	yʉc'ʉ	entry	yʉc'ʉ	Learning Vocab Level 1		起床		get up		keep				30-06	r13-v-apos (no change)
@@ -53659,7 +53659,7 @@ Tsou/Tsou.xml	844	keep	sifu	entry	sifu	Learning Vocab Level 4		小便		urinate		
 Tsou/Tsou.xml	845	keep	oengʉtʉ	entry	oengʉtʉ	Learning Vocab Level 1		睡覺		sleep		keep				30-09	identical
 Tsou/Tsou.xml	846	keep	cmuhu	entry	cmuhu	Learning Vocab Level 2		殺(牲畜)		killing animals		keep				30-10	identical
 Tsou/Tsou.xml	847	keep	t'ee	entry	te'i	Learning Vocab Level 3		大便		feces		keep				30-11	r13-v (site form)
-Tsou/Tsou.xml	848	keep	amiocni / amzocni	entry	amiocni	Learning Vocab Level 4 | amiocni 達邦說法 | amzocni 特富野說法	"[[""amzocni"", """"]]"	休息		rest		untranscribed				30-12	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	848	keep	amiocni / amzocni	entry	amiocni	Learning Vocab Level 4 | amiocni 達邦說法 | amzocni 特富野說法	"[[""amzocni"", """"]]"	休息		rest		keep				30-12	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	849	keep	soehʉpʉ	entry	soehʉpʉ	Learning Vocab Level 2		睏(想睡覺)		sleepy		keep				30-13	identical
 Tsou/Tsou.xml	850	keep	tusi'ngi	entry	tusi'ngi	Learning Vocab Level 3		打掃		clean		keep				30-14	r13-v-apos (no change)
 Tsou/Tsou.xml	851	keep	aʉsvʉtʉ	entry	aʉsvʉsvʉtʉ	Learning Vocab Level 2		學習		learn		keep				30-15	r13-v (site form)
@@ -53701,7 +53701,7 @@ Tsou/Tsou.xml	886	keep	sum'um'a	entry	sum'um'u	Learning Vocab Level 3		燒(如�
 Tsou/Tsou.xml	887	keep	toa ehʉngʉa	entry	toa ehʉngʉ	Learning Vocab Level 3		剝葉		leaf stripping		keep				30-51	r13-v (site form)
 Tsou/Tsou.xml	888	keep	mici sifu	entry	na'no mici sifu	Learning Vocab Level 4		尿急		urge urination		keep				30-52	r13-v (site form)
 Tsou/Tsou.xml	889	keep	svʉti	entry	svʉtʉ	Learning Vocab Level 4		量測		measure		keep				30-53	r13-v (site form)
-Tsou/Tsou.xml	890	keep	yuniou / yunzou	entry	yuniou	Learning Vocab Level 4	"[[""yunzou"", """"]]"	燃燒		burning		untranscribed				30-54	r13-v-space (no change)
+Tsou/Tsou.xml	890	keep	yuniou / yunzou	entry	yuniou	Learning Vocab Level 4	"[[""yunzou"", """"]]"	燃燒		burning		keep				30-54	r13-v-space (no change)
 Tsou/Tsou.xml	891	keep	ngov'eni	entry	ngov'eni	Learning Vocab Level 4		懸掛	祈使	hang	imperatives	keep				30-55	r13-v-apos (no change); r13-e; r15-rem3
 Tsou/Tsou.xml	891-r1	new		remark	ngov'o	ePark remark		懸掛(主事)				none					remark
 Tsou/Tsou.xml	892	keep	momaemaezo	entry	momaemaezo	Learning Vocab Level 3		模仿		imitate		keep				30-56	identical
@@ -53756,7 +53756,7 @@ Tsou/Tsou.xml	940	keep	ocmʉyʉ	entry	ocmʉyʉ	Learning Vocab Level 2		厚的		t
 Tsou/Tsou.xml	941	keep	mato	entry	mato	Learning Vocab Level 3		未熟的		undercooked (if this piece of meat is raw)		keep				32-20	identical; r13-z (site Chinese)
 Tsou/Tsou.xml	942	keep	hipsi	entry	hipsi	Learning Vocab Level 2		薄的		thin		keep				32-21	identical
 Tsou/Tsou.xml	943	keep	ca'i	entry	ca'i	Learning Vocab Level 4		髒		dirty		keep				32-22	r13-v-apos (no change)
-Tsou/Tsou.xml	944	keep	lue'amamia/lue'amamza	entry	lue'amamia	Learning Vocab Level 1 | lue'amamia 達邦說法 | lue'amamza 特富野說法	"[[""lue'amamza"", """"]]"	懶惰		lazy		untranscribed				32-23	r13-v-apos (no change); r15-rem3
+Tsou/Tsou.xml	944	keep	lue'amamia/lue'amamza	entry	lue'amamia	Learning Vocab Level 1 | lue'amamia 達邦說法 | lue'amamza 特富野說法	"[[""lue'amamza"", """"]]"	懶惰		lazy		keep				32-23	r13-v-apos (no change); r15-rem3
 Tsou/Tsou.xml	945	keep	cofkoya	entry	cofkoya	Learning Vocab Level 3		乾淨		clean		keep				32-24	identical
 Tsou/Tsou.xml	946	keep	na'no mayahe	entry	mayahe	Learning Vocab Level 3		很快		soon		keep				32-25	r13-v (site form)
 Tsou/Tsou.xml	947	keep	cingkoya	entry	tiskova	Learning Vocab Level 4		明亮		bright		keep				32-26	r13-v (site form)
@@ -53772,7 +53772,7 @@ Tsou/Tsou.xml	956	keep	kuzo	entry	kuzo	Learning Vocab Level 2		壞掉		spoiled		
 Tsou/Tsou.xml	957	keep	sʉmʉ	entry	sʉmʉ	Learning Vocab Level 2		辣		spicy		keep				32-36	identical
 Tsou/Tsou.xml	958	keep	covhi	entry	covhi	Learning Vocab Level 3		遠		far		keep				32-37	identical
 Tsou/Tsou.xml	959	keep	yuofeo'ʉ	entry	yuofeo'ʉ	Learning Vocab Level 4		腫		swelling		keep				32-38	r13-v-apos (no change)
-Tsou/Tsou.xml	960	keep	kengiu /kengzu	entry	kengiu	Learning Vocab Level 4 | kengiu 達邦說法 | kengzu 特富野說法	"[[""kengzu"", """"]]"	彎曲		bend		untranscribed				32-39	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	960	keep	kengiu /kengzu	entry	kengiu	Learning Vocab Level 4 | kengiu 達邦說法 | kengzu 特富野說法	"[[""kengzu"", """"]]"	彎曲		bend		keep				32-39	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	961	keep	noana'o	entry	nona'o	Learning Vocab Level 4		久的		long		keep				32-40	r13-v (site form)
 Tsou/Tsou.xml	962	keep	bʉkngʉ	entry	bʉkngʉ	Learning Vocab Level 3		瞎		blind		keep				32-41	identical; r13-z (site Chinese)
 Tsou/Tsou.xml	963	keep	mahiz 'o	entry	mahi'o	Learning Vocab Level 4 | mahi'o 達邦社說法 | mahiz'o 特富野說法	"[[""mahiz'o"", """"]]"	毒		poison		keep				32-42	r13-v (site form); r15-rem3
@@ -53851,7 +53851,7 @@ Tsou/Tsou.xml	1034	keep	buekeematmohʉ	entry	'afeo'fu'u	Learning Vocab Level 4 |
 Tsou/Tsou.xml	1035	keep	mooyai	entry	mooyai	Learning Vocab Level 2		製作(物品)		make		keep				34-27	identical
 Tsou/Tsou.xml	1036	keep	elʉa	entry	elʉa	Learning Vocab Level 3		找到		find		keep				34-28	identical
 Tsou/Tsou.xml	1037	keep	tasvʉta	entry	tasvʉta	Learning Vocab Level 2		數(計算)		number (calculation)		keep				34-29	identical
-Tsou/Tsou.xml	1038	keep	mumio /mumzo	entry	mumio	Learning Vocab Level 4 | mumio 達邦說法 | mumzo 特富野說法	"[[""mumzo"", """"]]"	(獵物掉入陷阱)陷中		trapped		untranscribed				34-30	r13-v-space (no change); r15-rem3
+Tsou/Tsou.xml	1038	keep	mumio /mumzo	entry	mumio	Learning Vocab Level 4 | mumio 達邦說法 | mumzo 特富野說法	"[[""mumzo"", """"]]"	(獵物掉入陷阱)陷中		trapped		keep				34-30	r13-v-space (no change); r15-rem3
 Tsou/Tsou.xml	1039	keep	smoftongʉ	entry	smoftongʉ	Learning Vocab Level 4		撞擊某物		bang		keep				34-31	identical
 Tsou/Tsou.xml	1040	keep	tmaikukuyungu	entry	tmaikukuyungu	Learning Vocab Level 4		旋轉		rotate		keep				34-32	identical
 Tsou/Tsou.xml	1041	keep	paikuyungvi	entry	paikuyungvi	Learning Vocab Level 4		圍著某物		surround		keep				34-33	identical

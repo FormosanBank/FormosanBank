@@ -33,7 +33,11 @@ rulings it applies (decision page "ePark Update List", rounds 9-15; option texts
 - r11-split: "Split all 2,102; the entry's recording becomes untranscribed audio (TEXT level), as for card D": the
   first alternative keeps the entry's id, the others take id-2, id-3. r14-aslash: "Fine as ruled", with the
   maintainer's note "Make sure this applies to all slash alternatives regardless of when in processing they are
-  split": an entry the site's form splits loses its recording to TEXT level too.
+  split": an entry the site's form splits loses its recording to TEXT level too. r12-varrec (2026-12-15): "When it's
+  ruled a spelling variant, it can use the audio. It's when we split out to different S's that the audio has to move to
+  untranscribed.": an entry that stays one S keeps its recording when every spelling of its 2024 form is on the S or a
+  spelling variant (r14-alt) of a form on it; if one of them is a different word the S no longer has, the recording
+  stays at TEXT level (r14-aslash, as built).
 - r14-alt: "Rule A, the 25% rule I ruled for Safolu": a second form whose letters differ in fewer than 25% of both
   forms' letters is a variant FORM (ver="alt") of the S, otherwise its own S. Applies to slash alternatives and to
   every form taken from a remark.
@@ -50,6 +54,9 @@ rulings it applies (decision page "ePark Update List", rounds 9-15; option texts
 - r11-vhan, r11-vwai, r11-vids (2026-12-15) approve as built: Chinese printed inside a site form goes in that form's
   notes; a "(外)" label in a Luanqun Bunun remark is written "loanword"; ids of added S are the entry's id + -2, -3
   (slash), + -r1, -r2 (remark), and the next integer after the file's highest id (new site words).
+- r12-vhan (2026-12-15): "C for the first two and last one. For the two clothing ones, the Chinese/English definitions
+  are 男褲/men's pants and 女褲/women's pants, respectively.": Coastal Amis S 73 數物, S 74 數人 and Wutai Rukai S 797-2
+  動物 go in the Chinese TRANSL's notes; Kaqun Bunun S 539 and 539-2 are glossed 男褲 / men's pants, 女褲 / women's pants.
 - r13-lvl: the original FORM's notes begin "Learning Vocab Level N" (the item's level on the site).
 - r13-rem, r14 REMARK2, r15-rem3 (A), r15-rem-also, r15-rem-loan: the site's remarks become forms (by r14-alt) or
   notes. A new S from a remark has no recording and no level; its FORM's notes say "ePark remark" (and a bracketed
