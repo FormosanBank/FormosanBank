@@ -76,6 +76,9 @@ step "8b senior-high: each sentence its own recording (apply_senior_recordings.p
 step "8c the ePark website's text where ruled, nine-level word rows with it (apply_site_text.py site_text.tsv)"
 "$PY" apply_site_text.py --xml-dir Final_XML --table site_text.tsv
 
+step "8e recordings of the words the website respelled in place (apply_word_recordings.py word_recordings.tsv)"
+"$PY" apply_word_recordings.py --xml-dir Final_XML --table word_recordings.tsv
+
 # The website's text arrives after step 7, so it is cleaned here, before step 11 copies the original tier into the
 # standard tier; otherwise the standard tier keeps what step 14 later cleans out of the original (e.g. the site's
 # 'e--lja-': original 'e-lja-', standard 'e--lja-').
