@@ -76,6 +76,13 @@ step "8b senior-high: each sentence its own recording (apply_senior_recordings.p
 step "8c the ePark website's text where ruled, nine-level word rows with it (apply_site_text.py site_text.tsv)"
 "$PY" apply_site_text.py --xml-dir Final_XML --table site_text.tsv
 
+# The website's text arrives after step 7, so it is cleaned here, before step 11 copies the original tier into the
+# standard tier; otherwise the standard tier keeps what step 14 later cleans out of the original (e.g. the site's
+# 'e--lja-': original 'e-lja-', standard 'e--lja-').
+step "8d clean_xml on the website's text (before the standard tier is made)"
+"$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path Final_XML --warnings_dir "$REPORTS/clean_xml_8d" \
+    > "$REPORTS/08d_clean_xml.log"
+
 # README step 7 also runs cleanup_empty_words.py here. It is left out: step 10b drops every punctuation-only word
 # row (card r3-punct), with or without a recording, and step 16b keeps the recordings as untranscribed audio.
 step "9  picture-book recording URLs: sound// -> sound/ (fix_audio_urls.py)"
