@@ -13,6 +13,8 @@ Rulings this build follows are quoted in FormosanBank/claudeplans/sweep-qa-decis
     Z -> XML/Sakizaya (szy, dialect Sakizaya); the rest -> XML/Amis (ami);
     N -> dialect Southern (FormosanBank's label for 南勢 Amis); S -> dialect unknown (maintainer, 2026-12-01:
     "We're going to treat his "Southern" as "unknown""); F, T, unmarked -> dialect Xiuguluan;
+    the T files carry subdialect="富田" on every FORM and TRANSL (POL-067; maintainer, 2026-12-15, "富田 (Recommended)":
+    the book's own name for its {T} 富田語, which the book places at Tafalong, "Tafalog：花蓮縣光復鄉富田村");
   * an item marked with several dialects goes to each of their files; a reading marked for one
     dialect gets its own entry in that file only;
   * one S per defined form (derived forms and equivalents); a root is never an entry, and is named
@@ -55,6 +57,8 @@ DIALECT_CODES = ("S", "N", "F", "T", "Z")
 LABELS = DIALECT_CODES + ("unmarked", "Coastal")
 FILE_DIALECT = {"S": "unknown", "N": "Southern", "F": "Xiuguluan", "T": "Xiuguluan",
                 "unmarked": "Xiuguluan", "Z": "Sakizaya", "Coastal": "Coastal"}
+# POL-067: the variety within the file's dialect, written on every FORM and TRANSL of the label's files
+FILE_SUBDIALECT = {"T": "富田"}
 BORROWING = {"J": "Japanese", "Tw": "Hokkien", "Ch": "Mandarin", "英語": "English",
              "希臘文": "Greek", "希伯來語": "Hebrew"}
 PLACE_LABELS = {"豐濱", "玉里", "光復鄉", "Tingalaw"}
@@ -1317,6 +1321,10 @@ def write_files(records: list[Record], out_dir: Path) -> dict[tuple[str, str], i
                         attrs["ver"] = "alt"
                     t = ET.SubElement(s, "TRANSL", attrs)
                     t.text = fr
+            if label in FILE_SUBDIALECT:
+                for el in root.iter():
+                    if el.tag in ("FORM", "TRANSL"):
+                        el.set("subdialect", FILE_SUBDIALECT[label])
             path = file_path(out_dir, label, kind)
             path.parent.mkdir(parents=True, exist_ok=True)
             ET.indent(root, space="  ")
