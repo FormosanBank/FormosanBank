@@ -66,6 +66,7 @@ the validator names on its `Details:` line, never to the terminal.
 | V171 | `homograph_as_root` | HARD | file | In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, has another word as its root, or has no root (POL-065). |
 | V172 | `segmented_original_needs_M_tier` | HARD | file | frequent segmentation in the original tier with no M tier. |
 | V173 | `file_audio_beside_sentence_audio` | SOFT | file | A TEXT with an AUDIO child whose S or W also carry AUDIO. An AUDIO directly under TEXT is a recording of the whole file (POL-068); beside clips of its own sentences it is usually a leftover clip, which belongs in <name>_untranscribed.xml. |
+| V174 | `swadesh_id_registered` | HARD | file | Every S/@swadesh_id and W/@swadesh_id is listed in QC/validation/swadesh_registry.tsv (POL-069). |
 
 ## `validate_text.py` — text and typography
 
@@ -148,4 +149,11 @@ the validator names on its `Details:` line, never to the terminal.
 | G018 | `latin_gloss_on_chinese_tier` | SOFT | file | W/M glosses declared Chinese (xml:lang="zho") that are Latin letters only — an English word or a Leipzig code in the Chinese column. |
 | G019 | `han_or_kana_in_form` | SOFT | file | S original FORMs that carry kana (Japanese) or three or more Han characters (Chinese or Japanese), one finding per file and script. |
 
-113 rules.
+## `validate_swadesh.py` — swadesh_id registry and shared items
+
+| Rule | Mnemonic | Severity | Scope | Checks |
+| --- | --- | --- | --- | --- |
+| V175 | `swadesh_registry_valid` | HARD | corpus | the registry lists each swadesh_id once, as `<set>:<key>`, with its set in swadesh_sets.tsv (POL-069). |
+| V176 | `swadesh_translations_agree` | SOFT | corpus | in at least one language, an item's translation overlaps at least 80% with that language's most common translation among the items sharing its swadesh_id (POL-069). |
+
+116 rules.

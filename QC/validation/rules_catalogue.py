@@ -37,11 +37,12 @@ VALIDATORS: list[tuple[str, str, list[str]]] = [
     ("validate_text.py", "text and typography", ["text"]),
     ("validate_glosses.py", "word/morpheme glossing", ["gloss"]),
     ("audit_gloss_scrape.py", "scrape-vs-source audit", ["gloss_scrape"]),
+    ("validate_swadesh.py", "swadesh_id registry and shared items", ["swadesh"]),
 ]
 
 # Modules whose name fixes the severity of everything in them. text, gloss and
 # gloss_scrape mix severities and state them in the docstring instead.
-MODULE_SEVERITY = {"hard": "HARD", "soft": "SOFT", "warn": "WARN"}
+MODULE_SEVERITY = {"hard": "HARD", "soft": "SOFT", "warn": "WARN"}  # swadesh states it per rule
 
 _ID = re.compile(r"^([vg]\d+)_(.*)$")
 _SEVERITY = re.compile(r"\b(HARD|SOFT|WARN)\b")
