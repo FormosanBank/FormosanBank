@@ -3,8 +3,12 @@
 These encode the maintainer's rulings of 2026-10-17 (quoted in
 FormosanBank/claudeplans/sweep-qa-decision-log.md, "Poinsot round 2"):
 
-- one file pair (head words, example sentences) per source label S, N, F, T, Z
-  and "unmarked" (everything not marked S, N, F, T or Z);
+- one file pair (head words, example sentences) per source label S, N, Z and Coastal; the labels F, T and
+  "unmarked" (everything not marked S, N, F, T or Z), all Xiuguluan, share one file pair (maintainer, 2026-12-15:
+  "A. Rebuild Poinsot one file per dialect"); a record's label is the first part of its id;
+- in that Xiuguluan pair, every FORM and TRANSL of a T record carries subdialect="富田" and of an F record
+  subdialect="鳳林"; unmarked records carry none (maintainer, 2026-12-15: "富田 (Recommended)", "A. 鳳林",
+  "B. No subdialect on unmarked entries"); no other file carries the attribute;
 - Z is Sakizaya (xml:lang="szy", dialect="Sakizaya") under XML/Sakizaya/;
   everything else is Amis under XML/Amis/;
 - N -> dialect="Southern" (FormosanBank's label for 南勢 Amis); F, T and unmarked -> dialect="Xiuguluan";
@@ -84,9 +88,14 @@ BORROWING = {
     "希臘文": "Greek",
     "希伯來語": "Hebrew",
 }
+# The file each label's records are in: F, T and unmarked share the Xiuguluan pair; every other label has its own
+FILE_OF_LABEL = {"F": "Xiuguluan", "T": "Xiuguluan", "unmarked": "Xiuguluan"}
+FILE_NAMES = tuple(dict.fromkeys(FILE_OF_LABEL.get(l, l) for l in LABELS))
+NAME_DIALECT = {FILE_OF_LABEL.get(l, l): d for l, d in FILE_DIALECT.items()}
+SUBDIALECT = {"F": "鳳林", "T": "富田"}
 KINDS = ("headwords", "examples")
 # Every file pair, except Coastal examples: the two Coastal readings are head words, so that file would be empty
-FILES = [(l, k) for l in LABELS for k in KINDS if (l, k) != ("Coastal", "examples")]
+FILES = [(n, k) for n in FILE_NAMES for k in KINDS if (n, k) != ("Coastal", "examples")]
 
 # French pages 1-4 records the maintainer ruled "separate" (rounds 3-4). Placement follows the rulings: a French
 # example goes where its French parent entry's markers send it (S003_0104's parent is "adidi' - {N.Z.} = mimig").
@@ -114,9 +123,10 @@ ID_FRENCH = re.compile(r"-FR-(S\d{3}_\d{4})$")  # French-only entries kept separ
 
 # ---------------------------------------------------------------- helpers
 
-def file_path(label: str, kind: str) -> Path:
-    folder = "Sakizaya" if label == "Z" else "Amis"
-    return XML_DIR / folder / f"poinsot_chinese_{label}_{kind}.xml"
+def file_path(name: str, kind: str) -> Path:
+    """name: one of FILE_NAMES (a label, or "Xiuguluan" for the F, T and unmarked records)."""
+    folder = "Sakizaya" if name == "Z" else "Amis"
+    return XML_DIR / folder / f"poinsot_chinese_{name}_{kind}.xml"
 
 
 @functools.lru_cache(maxsize=None)
@@ -212,9 +222,10 @@ def pieces(text: str) -> set[str]:
 class Record:
     """One <S> as the tests see it."""
 
-    def __init__(self, label: str, kind: str, s: ET.Element):
-        self.label, self.kind = label, kind
+    def __init__(self, kind: str, s: ET.Element):
+        self.kind = kind
         self.id = s.get("id")
+        self.label = (self.id or "").split("-", 1)[0]     # the source label the id names
         m = ID_LINE.search(self.id or "")
         self.line = int(m.group(1)) if m else None
         self.part = int(m.group(2)) if m and m.group(2) else 0
@@ -237,11 +248,12 @@ _CACHE: dict = {}
 
 
 def load_all() -> dict[tuple[str, str], tuple[ET.Element, list[Record]]]:
+    """(file name, kind) -> (TEXT, records); see FILE_NAMES."""
     if "all" not in _CACHE:
         out = {}
-        for label, kind in FILES:
-            root = ET.parse(file_path(label, kind)).getroot()
-            out[(label, kind)] = (root, [Record(label, kind, s) for s in root.iter("S")])
+        for name, kind in FILES:
+            root = ET.parse(file_path(name, kind)).getroot()
+            out[(name, kind)] = (root, [Record(kind, s) for s in root.iter("S")])
         _CACHE["all"] = out
     return _CACHE["all"]
 
@@ -397,7 +409,7 @@ class SourceIsPinned(unittest.TestCase):
 
 
 class FileLayout(unittest.TestCase):
-    """Ruling: two folders, one file pair per label, language and dialect per label."""
+    """Ruling: two folders, one file pair per dialect, language and dialect per file; subdialect per record."""
 
     def test_exactly_the_expected_files(self) -> None:
         expected = {file_path(l, k).relative_to(XML_DIR) for l, k in FILES}
@@ -405,10 +417,32 @@ class FileLayout(unittest.TestCase):
         self.assertEqual(found, expected)
 
     def test_language_and_dialect(self) -> None:
-        for (label, kind), (root, _) in load_all().items():
-            with self.subTest(label=label, kind=kind):
-                self.assertEqual(root.get(XML_LANG), "szy" if label == "Z" else "ami")
-                self.assertEqual(root.get("dialect"), FILE_DIALECT[label])
+        for (name, kind), (root, _) in load_all().items():
+            with self.subTest(name=name, kind=kind):
+                self.assertEqual(root.get(XML_LANG), "szy" if name == "Z" else "ami")
+                self.assertEqual(root.get("dialect"), NAME_DIALECT[name])
+
+    def test_every_record_is_in_its_labels_file(self) -> None:
+        for (name, kind), (_, rs) in load_all().items():
+            with self.subTest(name=name, kind=kind):
+                bad = [r.id for r in rs if r.label not in LABELS or FILE_OF_LABEL.get(r.label, r.label) != name]
+                self.assertEqual(bad[:10], [])
+
+    def test_subdialect_on_every_form_and_translation_of_f_and_t_records_only(self) -> None:
+        """POL-067: F records 鳳林, T records 富田, on every FORM and TRANSL; unmarked and other files none."""
+        seen = set()
+        for (name, kind), (root, rs) in load_all().items():
+            with self.subTest(name=name, kind=kind):
+                problems = []
+                for s in root.iter("S"):
+                    label = s.get("id").split("-", 1)[0]
+                    for el in s:
+                        want = SUBDIALECT.get(label) if el.tag in ("FORM", "TRANSL") else None
+                        if el.get("subdialect") != want:
+                            problems.append(f"{s.get('id')} {el.tag} {el.get('subdialect')!r} (want {want!r})")
+                        seen.add((label, el.get("subdialect")))
+                self.assertEqual(problems[:10], [], f"{len(problems)} elements")
+        self.assertTrue({("F", "鳳林"), ("T", "富田"), ("unmarked", None)} <= seen)
 
     def test_citation_names_both_volumes(self) -> None:
         for (label, kind), (root, _) in load_all().items():
