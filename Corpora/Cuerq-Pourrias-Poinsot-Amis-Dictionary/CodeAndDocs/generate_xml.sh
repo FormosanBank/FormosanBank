@@ -41,7 +41,10 @@ mkdir -p "$REPORTS"
 
 # PARSE_STAGE_ONLY=1 with XML_OUT_DIR=<dir> writes the tree as it is before the dictionary-format step, for the
 # corpus tests that check the parse; nothing under the corpus is touched then.
-"$PY" "$HERE/build_amis_chinese_xml.py" --xml-out-dir "$STAGE/XML" ${PARSE_STAGE_ONLY:+--parse-stage-only}
+# build_report.csv (in the reports folder): what the dictionary-format step did to each record, and each record joined
+# into the identical record of another mark (joined id -> kept id)
+"$PY" "$HERE/build_amis_chinese_xml.py" --xml-out-dir "$STAGE/XML" --report "$REPORTS/build_report.csv" \
+    ${PARSE_STAGE_ONLY:+--parse-stage-only}
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path "$STAGE/XML" \
     --manual_file "$HERE/manual_edits.xml" --allow-missing
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$STAGE/XML" --warnings_dir "$REPORTS"
