@@ -1,0 +1,246 @@
+base_urls:
+  ilrdf: "https://www.ilrdf.org.tw"
+  ep2go: "https://www.ep2go.net"
+
+retrieval_date: "2026-05-14"
+
+source_families:
+  tousvusvutu:
+    index_url: "https://www.ilrdf.org.tw/basic/?node=10100"
+    issue_ids:
+      - "toxsvxsvxtx01"
+      - "toxsvxsvxtx02"
+      - "toxsvxsvxtx03"
+      - "toxsvxsvxtx04"
+  kita:
+    index_url: "https://www.ilrdf.org.tw/basic/?node=10146"
+    issue_ids:
+      - "Kita1"
+      - "Kita2"
+      - "Kita3"
+
+issues:
+  toxsvxsvxtx01:
+    source_family: "tousvusvutu"
+    issue_number: 1
+    issue_title_formosan: "buacou ci h’oeungsova"
+    issue_title_chinese: "《toʉsvʉsvʉtʉ》談論雜誌第1期: 族語生活"
+    theme_formosan: "buacou ci h’oeungsova"
+    theme_chinese: "族語生活"
+    publication_year: 2022
+    publication_month: 3
+    e_book_root_url: "https://www.ilrdf.org.tw/webpage/toxsvxsvxtx01/"
+    ep2go_root_url: "https://www.ep2go.net/webebook/offical/toxsvxsvxtx01/index.html"
+    expected_pages_if_known: 80
+    article_spans:
+      - {title: "董事長摩奧悟吉納: 《toʉsvʉsvʉtʉ 討論》雜誌發行中!", start: 4, end: 7}
+      - {title: "toʉsvʉsvʉtʉ 工作站: 期盼成為南島語言之重要發展樞紐", start: 8, end: 11}
+      - {title: "厚植行政制度運作，提升整體業務量能", start: 12, end: 15}
+      - {title: "踏實業務職掌，拓展研發的藍圖計劃", start: 16, end: 21}
+      - {title: "透過遊戲和活動輕鬆學族語", start: 22, end: 25}
+      - {title: "從生活累積族語文的使用，從測驗檢視族語文能力的提升", start: 26, end: 29}
+      - {title: "toʉsvʉsvʉtʉ 生活話: 職場族語―用族語主持會議", start: 30, end: 33}
+      - {title: "千萬別吃魚尾巴，不然考試會最後一名喔!", start: 34, end: 35}
+      - {title: "toʉsvʉsvʉtʉ 最前線: 文字的書寫與保存推廣", start: 36, end: 39}
+      - {title: "2020 年原住民族幼兒族語學習教具", start: 40, end: 43}
+      - {title: "認證測驗", start: 44, end: 47}
+      - {title: "國際母語日", start: 48, end: 51}
+      - {title: "國際族語復振推動新聞", start: 52, end: 55}
+      - {title: "toʉsvʉsvʉtʉ 這樣說: 一起這樣說", start: 56, end: 59}
+      - {title: "語言推動顧問與委員 湯愛玉", start: 60, end: 63}
+      - {title: "族語顧問、委員及教會口譯 朱清義", start: 64, end: 67}
+      - {title: "族語學習員 Tuwaq", start: 68, end: 71}
+      - {title: "toʉsvʉsvʉtʉ 進行式: 刻在你心底的名字", start: 72, end: 75}
+      - {title: "聽見歌 再唱", start: 76, end: 77}
+  toxsvxsvxtx02:
+    source_family: "tousvusvutu"
+    issue_number: 2
+    issue_title_formosan: "Cucufnu no bua mav’ov’o ci e’e, koa I’mi ta h’oma’cohio ho sakai ho yupa titiou"
+    issue_title_chinese: "《toʉsvʉsvʉtʉ》談論雜誌第2期: 鼓勵使用多種語文，促進教育和社會包容性"
+    theme_formosan: "Cucufnu no bua mav’ov’o ci e’e, koa I’mi ta h’oma’cohio ho sakai ho yupa titiou"
+    theme_chinese: "鼓勵使用多種語文，促進教育和社會包容性"
+    publication_year: 2023
+    publication_month: 1
+    e_book_root_url: "https://www.ilrdf.org.tw/webpage/toxsvxsvxtx02/"
+    ep2go_root_url: "https://www.ep2go.net/webebook/offical/toxsvxsvxtx02/index.html"
+    article_spans:
+      - {title: "讓族語扎根，增進多元視野，《toʉsvʉsvʉtʉ談論》第二期來了！", start: 6, end: 9}
+      - {title: "miaacara 語你一起，百工說族語，在日常中探尋族語實踐的人物故事", start: 10, end: 15}
+      - {title: "從公務用語到生活用語，讓新詞的創制成為族語復興的地基", start: 16, end: 21}
+      - {title: "原住民族語多語認證，讓族語得以推廣並傳承", start: 22, end: 27}
+      - {title: "用族語去旅行，旅遊時就這樣說！", start: 28, end: 33}
+      - {title: "不像疤痕是擦不掉的：達悟族人的智慧與包容", start: 34, end: 35}
+      - {title: "從「夫妻」詞彙談賽德克族的婚姻價值", start: 36, end: 39}
+      - {title: "背上登山包，打開應用程式，隨著 Ngarrindjeri 族群踏上傳說與語言之旅", start: 40, end: 45}
+      - {title: "在公共領域看見本土語言，奇異果開課啦！", start: 46, end: 51}
+      - {title: "2022 年南島語言復振論壇", start: 52, end: 57}
+      - {title: "對孩子開口說族語，族語家庭的實踐與挑戰", start: 58, end: 65}
+      - {title: "在博屋瑪重拾民族語言與文化，成為真正具有泰雅靈魂的人", start: 66, end: 71}
+      - {title: "原住民族語活躍數位世界，在社群媒體點燃傳承之火", start: 72, end: 77}
+      - {title: "如果我不會講族語的話，那就用唱的好了。跨越世代距離，族語也可以很創新", start: 78, end: 83}
+      - {title: "以動畫重建千萬年時空場域，族語配音讓布農神話活靈活現", start: 84, end: 89}
+      - {title: "語言是上帝給的，講自己的語言是基本人權，在教會看見本土語言曙光", start: 90, end: 97}
+  toxsvxsvxtx03:
+    source_family: "tousvusvutu"
+    issue_number: 3
+    issue_title_formosan: "titheni nomo ohsuhcu ci hioa ho aʉsvʉsvʉta nomo mav’ov’o ci e’e : miothomi ho seoseolʉ"
+    issue_title_chinese: "《toʉsvʉsvʉtʉ》談論雜誌第3期: 利用技術促進多語言學習：挑戰與機遇"
+    theme_formosan: "titheni nomo ohsuhcu ci hioa ho aʉsvʉsvʉta nomo mav’ov’o ci e’e : miothomi ho seoseolʉ"
+    theme_chinese: "利用技術促進多語言學習：挑戰與機遇"
+    publication_year: 2023
+    publication_month: 11
+    # The staff spread follows the Amis editorial and has Tsou department labels.
+    # Append its key so the existing eighteen article keys remain stable.
+    additional_article_spans:
+      - {title: "工作團隊", start: 10, end: 11, language_label: "鄒語"}
+    e_book_root_url: "https://www.ilrdf.org.tw/webpage/toxsvxsvxtx03/"
+    ep2go_root_url: "https://www.ep2go.net/webebook/offical/toxsvxsvxtx03/index.html"
+    english_version_url_if_any: "https://www.ilrdf.org.tw/archive/file/%E3%80%8Ato%CA%89sv%CA%89sv%CA%89t%CA%89%E3%80%8B%E8%AB%87%E8%AB%96%E9%9B%9C%E8%AA%8C%E7%AC%AC%E4%B8%89%E6%9C%9F%28%E8%8B%B1%E6%96%87%E7%89%88%29.pdf"
+  toxsvxsvxtx04:
+    source_family: "tousvusvutu"
+    issue_number: 4
+    issue_title_formosan: "pa’teni na hi’hioa ho micu toeimoha ’e tposʉno toʉsvʉsvʉt ta chai-toan-fa-zen ci-cin-hoe no momau’to’tohʉngʉ ho psoyom’o no h’oc’ea ta aesi cou"
+    issue_title_chinese: "《toʉsvʉsvʉtʉ》談論雜誌第4期: 財團法人原住民族語言研究發展基金會5周年成果特刊"
+    theme_formosan: "pa’teni na hi’hioa ho micu toeimoha ’e tposʉno toʉsvʉsvʉt ta chai-toan-fa-zen ci-cin-hoe no momau’to’tohʉngʉ ho psoyom’o no h’oc’ea ta aesi cou"
+    theme_chinese: "財團法人原住民族語言研究發展基金會5周年成果特刊"
+    publication_year: 2024
+    publication_month: 12
+    e_book_root_url: "https://www.ilrdf.org.tw/webpage/toxsvxsvxtx04/"
+    ep2go_root_url: "https://www.ep2go.net/webebook/offical/toxsvxsvxtx04/index.html"
+    expected_pages_if_known: 96
+    english_version_url_if_any: "https://www.ilrdf.org.tw/archive/file/%E3%80%8Ato%CA%89sv%CA%89sv%CA%89t%CA%89%E3%80%8B%E8%AB%87%E8%AB%96%E9%9B%9C%E8%AA%8C%E7%AC%AC%E5%9B%9B%E6%9C%9F(%E8%8B%B1%E6%96%87%E7%89%88).pdf"
+    # Front pages 3-4: the Tsou dedication (p. 3) and the note on the magazine's
+    # Tsou name (p. 4), each printed with a Chinese translation. Appended so the
+    # existing article numbers stay put. Maintainer, 2026-12-12 (front-matter
+    # card): "Add them as a small Tsou text". The contents list on p. 4 is excluded
+    # in source_block_components.jsonl.
+    additional_article_spans:
+      - {title: "封面裡：獻詞與刊名說明", start: 3, end: 4, language_label: "鄒語"}
+    # The flipbook's embedded toc.json was copied from issue 3. These spans
+    # follow issue 4's printed section headings and explicit language labels.
+    article_spans:
+      - {title: "董事長的話：扎根土地，讓屬於我們的語言開出美麗的花朵", start: 8, end: 11, language_label: "秀姑巒阿美語"}
+      - {title: "關於本會、組織架構與大事記", start: 12, end: 23, language_label: "卡群布農語"}
+      - {title: "原住民族語 E 樂園", start: 24, end: 29, language_label: "德鹿谷賽德克語"}
+      - {title: "原住民族語言能力認證測驗", start: 30, end: 37, language_label: "大武魯凱語"}
+      - {title: "2020 年原住民族語專業人才培訓工作坊", start: 38, end: 39, language_label: "鄒語"}
+      - {title: "2023 年至 2024 年中高級命題人才培訓暨優良試題徵選", start: 40, end: 43, language_label: "撒奇萊雅語"}
+      - {title: "原住民族語言新媒體推廣使用", start: 46, end: 47, language_label: "邵語"}
+      - {title: "原住民族語言推廣活動競賽", start: 48, end: 50, language_label: "卡那卡那富語"}
+      - {title: "原語會 × PaGamO 平臺", start: 51, end: 53, language_label: "拉阿魯哇語"}
+      - {title: "2024 年台北國際書展－Pafatis 閱讀共響", start: 54, end: 55, language_label: "雅美語"}
+      - {title: "原住民族語言資料庫", start: 58, end: 61, language_label: "四季泰雅語"}
+      - {title: "原住民族語言線上辭典", start: 62, end: 67, language_label: "賽夏語"}
+      - {title: "原住民族語言學習教具", start: 68, end: 73, language_label: "太魯閣語"}
+      - {title: "原住民族語言出版品", start: 74, end: 79, language_label: "東排灣語"}
+      - {title: "原住民族語 ChatGPT 行不行？打造族語 AI 的挑戰與期許", start: 80, end: 89, language_label: "噶瑪蘭語"}
+      - {title: "原住民族語言學習資源平臺", start: 90, end: 93, language_label: "南王卑南語"}
+  Kita1:
+    source_family: "kita"
+    issue_number: 1
+    issue_title_formosan: ""
+    issue_title_chinese: "《Kita!說族語》族語學習型刊物第1期"
+    theme_formosan: ""
+    theme_chinese: "族語學習型刊物"
+    publication_year: 2025
+    publication_month: 9
+    e_book_root_url: "https://www.ilrdf.org.tw/webpage/Kita1/"
+    ep2go_root_url: "https://www.ep2go.net/webebook/offical/Kita1/index.html"
+    article_spans:
+      - {title: "O pakayraan a minanam 學習指南", start: 4, end: 5, language_label: "秀姑巒阿美語"}
+      - {title: "seppaw tu lazing 海祭", start: 7, end: 9, language_label: "噶瑪蘭語"}
+      - {title: "O maan ko SDGs hananay? SDGs 是什麼？", start: 11, end: 17, language_label: "秀姑巒阿美語"}
+      - {title: "備好你的防災包，把平安打包！", start: 19, end: 25, language_label: "南勢阿美語"}
+      - {title: "用族語聊棒球，一起為中華隊加油！", start: 27, end: 33, language_label: "馬蘭阿美語"}
+      - {title: "撒奇萊雅傳統歌謠－《火神祭》", start: 35, end: 39, language_label: "撒奇萊雅語"}
+      - {title: "坐上族語桌，一起認識雅美（達悟）族的田野文化！", start: 41, end: 45, language_label: "雅美(達悟)語"}
+  Kita2:
+    source_family: "kita"
+    issue_number: 2
+    issue_title_formosan: ""
+    issue_title_chinese: "《Kita!說族語》族語學習型刊物第2期"
+    theme_formosan: ""
+    theme_chinese: "族語學習型刊物"
+    publication_year: 2025
+    publication_month: 12
+    e_book_root_url: "https://www.ilrdf.org.tw/webpage/Kita2/"
+    ep2go_root_url: "https://www.ep2go.net/webebook/offical/Kita2/index.html"
+    article_spans:
+      - {title: "pgleng pqbaq 學習指南", start: 5, end: 5, language_label: "賽考利克泰雅語"}
+      - {title: "SaySiyat ki ta’ay kinbazae’an 賽夏族與 ta’ay 的傳說故事", start: 6, end: 11, language_label: "賽夏語"}
+      - {title: "Dmuuy knkla snalu seejiq AI tbrinah ptutuy kari pusu kneudus 運用 AI 科技喚醒語言生命", start: 12, end: 17, language_label: "太魯閣語"}
+      - {title: "Sduuy kari seejiq meuyas uyas qrasun ni pqblaiq Elug smyahan Kumu Basaw 用族語唱出讚美與祝福", start: 18, end: 23, language_label: "賽德克語"}
+      - {title: "Kurismas ckawas ga, soya su musa inu? 今年聖誕節，你想去哪？", start: 24, end: 31, language_label: "泰雅語"}
+      - {title: "kinbaqan tmmyan na Tayal, mami, cimu, qulih balay 泰雅族的醃製智慧：米飯、鹽、苦花魚", start: 32, end: 37, language_label: "賽考利克泰雅語"}
+      - {title: "makibaq cu kayi’, makibaq uwi cu qaqiyanux — papa’uwah cu mati’ na kayi’ nku Pato’ kawcung 學語言，也學生活", start: 38, end: 43, language_label: "汶水泰雅語"}
+      - {title: "Uyas Hako Utux 彩虹橋之歌", start: 44, end: 49, language_label: "賽德克語"}
+  Kita3:
+    source_family: "kita"
+    issue_number: 3
+    issue_title_formosan: ""
+    issue_title_chinese: "《Kita!說族語》族語學習型刊物第3期"
+    theme_formosan: ""
+    theme_chinese: "族語學習型刊物"
+    publication_year: 2026
+    publication_month: 5
+    e_book_root_url: "https://www.ilrdf.org.tw/webpage/kita3/"
+    # Titles as printed on the contents page (PDF p. 3), spaces included:
+    # maintainer, 2026-12-14, card r8-titles "Fix all six as printed"; Thao
+    # lhfaanan-thuini, card r8-lhfaanan "lhfaanan-thuini (keep the hyphen)".
+    article_spans:
+      - {title: "miakuza ya aminfazaq 學習指南", start: 4, end: 5, language_label: "Thau a lalawa 邵語"}
+      - {title: "Mugamut 婦女除草完工祭(慶)", start: 6, end: 13, language_label: "Pinuyumayan ngaiyan i Puyuma 南王卑南語"}
+      - {title: "’aamadhalae Drekai omale 魯凱族傳統歌謠", start: 14, end: 19, language_label: "’Oponoho Drekai vaha 萬山魯凱語"}
+      - {title: "miniahala inai a thau qbit a lalawa mun-haaq a lhfaanan-thuini maqitan a lalawa tiruqan a pinatash 原住民族語文學獎－現代詩入選作品", start: 20, end: 25, language_label: "Thau a lalawa 邵語"}
+      - {title: "ni puljaljuyan a taciuran “natjemukulj a sema’inaljan a kakedrian” 布拉瑞揚舞團《跳進部落的孩子》", start: 26, end: 31, language_label: "na senavalj a kai 北排灣語"}
+      - {title: "kcarisia bikéta ku satiparvké na skéng 原住民族語言能力認證測驗", start: 32, end: 39, language_label: "teldrɨdrɨkanɨ 茂林魯凱語"}
+      - {title: "syakay na thenay silape na mapa’a magange na kidredreme- kokomi gako- wathenay ka dangtai 用歌聲找回自信－Tathenay 歌謠隊", start: 40, end: 49, language_label: "swadrekay wathakongadavane 多納魯凱語"}
+      - {title: "undukay na ’anasepaiwananga i ’acauan 世界原住民族傳統運動會", start: 50, end: 55, language_label: "pinaiwanan a penucunugan 排灣語文樂方言"}
+      - {title: "tu pinarepauwa da kimadayaran data piningiyan na AI AI族語對話系統", start: 56, end: 61, language_label: "tinarakasavakan a pinuyumayan 建和卑南語"}
+
+announcement_pages:
+  - "https://www.ilrdf.org.tw/basic/?mode=detail&node=614"
+  - "https://www.ilrdf.org.tw/basic/?mode=detail&node=617"
+  - "https://www.ilrdf.org.tw/basic/?mode=detail&node=618"
+  - "https://www.ilrdf.org.tw/basic/?mode=detail&node=1481"
+  - "https://www.ilrdf.org.tw/basic/?mode=detail&node=1495"
+
+extraction:
+  rate_limit_seconds: 0.05
+  max_retries: 5
+  timeout_seconds: 30
+  fast_max_workers: 24
+  user_agent: "FormosanBankILRDFEBookExtractor/1.0 private-research authorized"
+  use_playwright_if_needed: true
+  download_audio: true
+  download_images: false
+  download_pdf_or_epub_if_present: true
+  max_page_probe: 220
+  stop_after_consecutive_404: 8
+
+alignment:
+  prefer_adjacent_block_alignment: true
+  prefer_paragraph_alignment: true
+  fallback_to_page_level: true
+  fallback_to_article_level: true
+
+xml:
+  output_dir: "XML"
+  include_source_families:
+    - "tousvusvutu"
+    - "kita"
+  validate_strict: true
+  include_audio_tags: true
+  include_english_if_source_published: true
+  translation_lang: "zho"
+
+overlap:
+  check_existing_ilrdf_dicts: true
+  check_existing_ilrdf_youtube: true
+  repositories:
+    - "../Formosan-ILRDF_Dicts"
+    - "../Formosan-ILRDF-YouTube-Videos"
+    - "../Formosan-ePark"
+    - "../Formosan-Glosbe"
+    - "../Formosan-Wikipedias"
+    - "../FormosanBankGitBook"
