@@ -147,7 +147,9 @@
           from (POL-067): a village's speech or one of the source's
           named sources. The value is the source's own name or mark for
           it. Used only in a file whose dialect has several
-          subdialects, and then on every FORM and TRANSL of that file.
+          subdialects, and then on every FORM and TRANSL of that file,
+          except an S the source gives to no single variety, which carries
+          none.
           `TEXT/@dialect` still names the file's dialect.
         </xs:documentation>
       </xs:annotation>
@@ -208,7 +210,9 @@
           belongs to (POL-067): a village's speech or one of the source's
           named sources. The value is the source's own name or mark for
           it. Used only in a file whose dialect has several
-          subdialects, and then on every FORM and TRANSL of that file.
+          subdialects, and then on every FORM and TRANSL of that file,
+          except an S the source gives to no single variety, which carries
+          none.
           `TEXT/@dialect` still names the file's dialect.
         </xs:documentation>
       </xs:annotation>
