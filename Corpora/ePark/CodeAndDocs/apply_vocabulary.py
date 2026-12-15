@@ -12,7 +12,9 @@ vocabulary.tsv has one row per S of the result, in file order, and one row per r
   eng_notes
   audio           keep (the entry's recording stays on it); untranscribed (the entry's recording moves to TEXT level);
                   site (the site's recording: audio_file, audio_url, start 0, audio_end); site_untranscribed (the
-                  same, at TEXT level); pending (the site's recording is not downloaded yet: no AUDIO); none
+                  same, at TEXT level); untranscribed_site (the entry's recording moves to TEXT level and the site's
+                  current recording goes on the S: r13-varrec2, the site re-recorded the word under the same URL);
+                  pending (the site's recording is not downloaded yet: no AUDIO); none
   code            the site's item code (word_code), for the parallel identifier
   rule            the rulings applied
 Every S of a vocabulary file must be named by exactly one keep or remove row; anything else stops the build.
@@ -123,10 +125,10 @@ def main():
                     errors.append(f"{rel} S {r['id']}: original FORM is {form.text!r}, the table expects {r['was_form']!r}")
                     continue
                 au = s.find('AUDIO')
-                if (au is not None) != (r['audio'] in ('keep', 'untranscribed')):
+                if (au is not None) != (r['audio'] in ('keep', 'untranscribed', 'untranscribed_site')):
                     errors.append(f"{rel} S {r['id']}: recording {'present' if au is not None else 'absent'}, "
                                   f"the table says {r['audio']!r}"); continue
-                if r['audio'] == 'untranscribed':
+                if r['audio'] in ('untranscribed', 'untranscribed_site'):
                     s.remove(au); loose.append(au); counts['recordings -> untranscribed (TEXT level)'] += 1
                 if r['action'] == 'remove':
                     counts[f"S removed ({r['rule']})"] += 1
@@ -146,6 +148,8 @@ def main():
                 S.append(old[r['id']].find('AUDIO')); counts['recordings kept on their entry'] += 1
             elif r['audio'] == 'site':
                 S.append(audio(r)); counts["the site's recording put on the entry"] += 1
+            elif r['audio'] == 'untranscribed_site':
+                S.append(audio(r)); counts["the site's new recording put on the entry (ours untranscribed; r13-varrec2)"] += 1
             elif r['audio'] == 'site_untranscribed':
                 loose.append(audio(r)); counts["the site's recording, untranscribed (the entry is split)"] += 1
             elif r['audio'] == 'pending':
