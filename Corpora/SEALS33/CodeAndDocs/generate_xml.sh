@@ -33,3 +33,6 @@ fi
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$ROOT/XML"
 "$PY" "$FB/QC/utilities/standardize.py" --remove_accents --corpora_path "$ROOT/XML"
 "$PY" "$FB/QC/utilities/add_phonology.py" --corpora_path "$ROOT/XML" --orthography Ortho94
+
+# swadesh_id (POL-069): the source's own cross-language equivalents; see the script.
+"$PY" "$HERE/add_swadesh_ids.py"

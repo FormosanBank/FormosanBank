@@ -19,3 +19,6 @@ test -f "$FB/QC/cleaning/clean_xml.py"
     --path "$ROOT/XML" \
     --table "$FB/Glossing/ConversionTables/Huteson-Rukai-Survey.tsv" \
     --rules "$FB/Glossing/ConversionTables/Huteson-Rukai-Survey.rules.tsv" --write
+
+# swadesh_id (POL-069): the source's own cross-language equivalents; see the script.
+"$PY" "$HERE/add_swadesh_ids.py"

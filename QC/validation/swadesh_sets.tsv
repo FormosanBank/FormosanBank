@@ -1,2 +1,7 @@
 set	corpora	key_source	description
 epark-vocabulary	ePark	the lesson-item code LL-NN in each entry's klokah audio URL (https://web.klokah.tw/vocabulary/audio/word/<dialect>/LL-NN.wav)	ePark learning vocabulary (學習詞表): the same word list in 42 dialects; label = the most common Chinese / English across dialects
+seals33	SEALS33	the section's place on the page, which is each S id	The SEALS 33 (2024) organizing committee's national-languages page: each section in Saisiyat and Seediq; label = the most common Chinese / English
+presidential-apology	Presidential_Apologies	the section of the 2016 apology (S id; Kanakanavu mapped by identical Mandarin in the corpus's add_swadesh_ids.py)	The 2016 presidential apology, one text translated into 16 languages; label = the most common Chinese / English
+ilrdf-littleprince	ILRDF_LittlePrinceTalkingLeaf	the section number of ILRDF's Little Prince, which is each S id	ILRDF's Little Prince in 15 languages; label = the most common Chinese
+ilrdf-talkingleaf	ILRDF_LittlePrinceTalkingLeaf	the section number of ILRDF's Talking Leaf, which is each S id	ILRDF's Talking Leaf in 15 languages; label = the most common Chinese
+huteson-rukai	Huteson-Rukai-Survey	1-5 in Maga order: the five imitation-test sentences Huteson gives the same English in Maga and Tona	Huteson 2003 Rukai imitation tests; label = Huteson's English
