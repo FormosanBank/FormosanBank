@@ -26,6 +26,9 @@ The maintainer's words (decision page "ePark Update List"):
   be careful about glottal stops. Obviously we are still using '."; r10-r2 chose "Take all except Wutai Rukai"
   (1,243); r11-wr chose "Take the site's text for all 332" (Wutai Rukai). The card said: "Taking a sentence means
   taking the site's word list for it too."
+- r10-r3 (2026-12-13) chose "Take all 248, after the site's recordings are downloaded and checked": the 248
+  nine-level sentences the site rewrote (text and word list here; their recordings in step 8e2,
+  apply_rewritten_recordings.py).
 - Missed site changes (decision page "ePark re-port: build questions", round 10, 2026-12-15): the 2026-12-11
   comparison covered only some dialects of the culture, contextual-language, reading-writing and essay sections; the
   2026-12-12 scrape covers all 42, and these rows come from it. r10-site-spell chose "Apply r10-h to these too (take

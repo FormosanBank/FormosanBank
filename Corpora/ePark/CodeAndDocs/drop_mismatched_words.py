@@ -75,7 +75,7 @@ def main():
     a = ap.parse_args()
     rows, n_words, n_audio = [], 0, 0
     xml_dir = Path(a.xml_dir).resolve()
-    for path in sorted(glob.glob(str(xml_dir / NINE / '*' / '*.xml'))):
+    for path in sorted(glob.glob(str(xml_dir / NINE / '**' / '*.xml'), recursive=True)):   # incl. Seediq/East_Toda/
         tree = etree.parse(path)
         root = tree.getroot()
         is_word = word_list_test(xml_dir, path)

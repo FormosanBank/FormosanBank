@@ -16,6 +16,14 @@ Which conversion table each file takes (README "8. Standardize XML, Part 2"), wi
 - Seediq Delu Valley and Tegudaya: --copy (the Seediq 94->113 table is empty) with the 2005 (Ortho94) sound values;
   Duda stays Ortho113 (maintainer, 2026-12-16, card r14-o-seediq: chose "B. Ortho94 for Delu Valley and Tegudaya;
   Duda stays Ortho113 (ey in every subcorpus)");
+- the 25 Bunun files written the 2005 way (both sentence-pattern subcorpora, and the daily-conversation vocabulary
+  files): Bunun_94_113 (no letter rules) with the hyphen-glottal reference bunun_glottal_reference.tsv, and the
+  2005 (Ortho94) sound values (maintainer, 2026-12-16, card r15-bunun-hyphen: chose "B. Standard tier only: hyphen
+  -> ' ...", note "Where the same dialect's reference writes ' at least thrice as often as -; everything else
+  unchanged. Beyond that, treat as Ortho94."). The reference was made with
+  `python QC/utilities/hyphen_glottal.py --language bnn --corpora_path Corpora --out
+  Corpora/ePark/CodeAndDocs/bunun_glottal_reference.tsv` on this branch (66 Bunun files that write ' and rarely
+  '-'; the 25 are not among them); it is committed, not rebuilt by the build;
 - every Tsou file: Tsou_113_113, x -> ʉ (maintainer, 2026-12-14, card r16-tsou3: "the Tsou builds whose source is
   Ortho113 (ePark, ...) pass it; FTX restored in ePark");
 - everything else: --copy.
@@ -51,7 +59,8 @@ AMIS_113LIB_SUBCORPORA = {'hui_ben_ping_tai_picture_book_platform', 'jiu_jie_jia
 
 def plan_for(rel):
     """(standardize arguments, add_phonology orthography) for one file, path relative to the XML dir."""
-    sub, lang, fname = rel.split('/')
+    parts = rel.split('/')                         # <subcorpus>/<Language>/[East_Toda/]<file>
+    sub, lang, fname = parts[0], parts[1], parts[-1]
     if lang == 'Tsou':
         return ('table', 'Tsou_113_113.tsv'), 'Ortho113'
     if lang == 'Puyuma' and fname.startswith('Nanwang_'):
@@ -60,6 +69,9 @@ def plan_for(rel):
         return ('table', 'Amis_94_113.tsv'), 'Ortho94'
     if lang == 'Amis' and sub in AMIS_113LIB_SUBCORPORA:
         return ('table', 'Amis_113lib_113.tsv'), 'Ortho113Liberal'
+    if lang == 'Bunun' and (sub.startswith('ju_xing_pian_') or
+                            (sub == 'sheng_huo_hui_hua_pian_daily_conversation' and fname.endswith('_vocabulary.xml'))):
+        return ('table-hyphen', 'Bunun_94_113.tsv'), 'Ortho94'
     if lang == 'Seediq' and fname.split('_')[0] in ('DeluValley', 'Tegudaya'):
         return ('copy', None), 'Ortho94'
     return ('copy', None), 'Ortho113'
@@ -104,7 +116,7 @@ def main():
     a = ap.parse_args()
     fb = a.formosanbank
     tables = fb / 'Orthographies' / 'ConversionTables'
-    files = sorted(str(p.relative_to(a.xml_dir)) for p in a.xml_dir.glob('*/*/*.xml'))
+    files = sorted(str(p.relative_to(a.xml_dir)) for p in a.xml_dir.rglob('*.xml'))
     missing = AMIS_94_FILES - set(files)
     if missing:
         sys.exit(f'Amis_94_113 files not in the build: {sorted(missing)}')
@@ -131,13 +143,26 @@ def main():
 
     for target, (mode, table), ortho in calls:
         tally[(mode, table, ortho)] += 1
-        print(f'{target}: standardize {"--copy" if mode == "copy" else table}; add_phonology {ortho}', flush=True)
+        print(f'{target}: standardize {"--copy" if mode == "copy" else table}'
+              f'{" + hyphen-glottal reference" if mode == "table-hyphen" else ""}; add_phonology {ortho}', flush=True)
     if a.dry_run:
         return
     for target, (mode, table), ortho in calls:
         path = a.xml_dir / target
         cmd = [a.python, str(fb / 'QC/utilities/standardize.py'), '--corpora_path', str(path)]
-        run(cmd + (['--copy'] if mode == 'copy' else ['--tsv_path', str(tables / table)]))
+        if mode == 'copy':
+            cmd += ['--copy']
+        else:
+            cmd += ['--tsv_path', str(tables / table)]
+        if mode == 'table-hyphen':
+            cmd += ['--hyphen-glottal-reference', str(Path(__file__).resolve().parent / 'bunun_glottal_reference.tsv')]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode:
+            sys.stdout.write(r.stdout[-3000:]); sys.stderr.write(r.stderr[-3000:])
+            sys.exit(f'failed: {" ".join(cmd)}')
+        for line in r.stdout.splitlines():
+            if line.startswith("hyphen -> '"):
+                print('  ' + line.replace(str(a.xml_dir) + '/', ''), flush=True)
         # standardize.py writes its warnings next to --corpora_path; keep them out of the XML tree.
         for w in [path / 'standardize_warnings.csv', path.parent / 'standardize_warnings.csv']:
             if w.exists():

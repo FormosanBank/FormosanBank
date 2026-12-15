@@ -79,6 +79,12 @@ step "8c the ePark website's text where ruled, nine-level word rows with it (app
 step "8e recordings of the words the website respelled in place (apply_word_recordings.py word_recordings.tsv)"
 "$PY" apply_word_recordings.py --xml-dir Final_XML --table word_recordings.tsv
 
+step "8e2 the site's recordings for the 248 rewritten nine-level sentences (apply_rewritten_recordings.py rewritten_recordings.tsv)"
+"$PY" apply_rewritten_recordings.py --xml-dir Final_XML --table rewritten_recordings.tsv
+
+step "8e3 East Toda: 437 nine-level sentences in their own folder, Seediq/East_Toda/ (apply_east_toda.py east_toda.tsv)"
+"$PY" apply_east_toda.py --xml-dir Final_XML --table east_toda.tsv
+
 step "8f learning vocabulary: site forms, Chinese, levels, splits, remarks, new words (apply_vocabulary.py vocabulary.tsv)"
 "$PY" apply_vocabulary.py --xml-dir Final_XML --table vocabulary.tsv
 
@@ -126,6 +132,9 @@ step "16 word lists into their own files (split_word_lists.py)"
 
 step "16b recordings that belong to no sentence -> <name>_untranscribed.xml (untranscribed_companions.py)"
 "$PY" untranscribed_companions.py --xml-dir Final_XML
+
+step "16c swadesh_id on the learning vocabulary (add_swadesh_ids.py vocabulary.tsv)"
+"$PY" add_swadesh_ids.py --xml-dir Final_XML --table vocabulary.tsv --registry "$FB/QC/validation/swadesh_registry.tsv"
 
 # One XML declaration for every file: the minidom writers (ePark1and2.py, update_audio.py) write
 # <?xml version="1.0" ?>, the lxml ones <?xml version='1.0' encoding='UTF-8'?>.
