@@ -611,7 +611,8 @@ its `TEXT`, and each entry names its root in three optional `S` attributes:
 - **Homographs are not each other's root.** Entries with the same form
   (including entries made by splitting out the senses of one form) each have
   something else as their root or are their own root.
-- **Affixes do not get entries.**
+- **Affixes do not get entries.** An affix that the source names as the root of
+  other entries keeps its entry.
 - **A bound form that has an entry carries `bound="yes"` on its `S`.** A bound
   form is one that does not occur as a word by itself: a bound root, or another
   bound form the dictionary gives an entry. The attribute is for dictionary
