@@ -782,6 +782,9 @@ within the file's dialect, that the form or translation is from.
 - An S that the source gives to two or more varieties of the file's dialect is
   one S whose subdialect lists them all, comma-separated
   (`subdialect="太巴塱,馬太鞍"`).
+- An S that the source gives to no single variety (for example a term it marks
+  as general to several dialects) carries no `subdialect`, even in a file that
+  uses the attribute.
 
 Maintainer (2026-11-30): *"We can add an optional 'subdialect' attribute that
 specifies what subdialect a particular alternative is from (optional in general,
@@ -791,7 +794,9 @@ dialect. So only Central subdialects within Central. And we label the subdialect
 on every FORM and TRANSL."* And on where it is used: *"Subdialects are only used
 when the same dialect has multiple subdialects."* On an S from two varieties
 (2026-12-15): *"If separate dialects, then one S each. For same-dialect, they
-should just specify both subdialects in their subdialect attribute."*
+should just specify both subdialects in their subdialect attribute."* On an S
+that the source gives to no single variety (2026-12-15): *"B. No subdialect, and
+amend POL-067"*; for unmarked entries: *"B. No subdialect on unmarked entries"*.
 
 The attribute is declared in `QC/validation/xml_template.xsd` (POL-053). No
 validator rule checks it.
