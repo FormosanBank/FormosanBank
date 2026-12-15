@@ -81,6 +81,20 @@ the bottom with their ruling.
 - **NTU full-form voice labels without rows** (from PR #351): 參考焦點 ×66, 受惠焦點 ×34; labels fused to a
   lexical gloss with no separator (主事焦點吃 etc., ~25); 受事/處所焦點 with a half-width slash ×2.
 
+- **Wild-Lehmann Kanakanavu `RP` ×352 (the particle *sua* ×350, *cu* ×2): no case mapping** (2026-11-24).
+  RP = "referencial phrase" (as printed) per Wild's own abbreviations, *A Grammar of Kanakanavu*
+  pp. XIV–XV (scanned index: dev repo `CodeAndDocs/glossIndex.png`); her abbreviation list contains
+  no case labels at all, so the corpus has zero `NOM` atoms by labeling convention. The same
+  particle *sua* is glossed nominative by every other source: ILCAA `NOM` ×559 (`OBL` ×16),
+  NTU `NOM` ×823 (`OBL` ×4), Song `NOM` ×149, and 卡那卡那富語語法概論 interlinears 主格.
+  Maintainer 2026-11-24: "I want to confirm its occasional glossing as OBL is noise, not signal."
+  Standardization is NOT the source of the OBL tokens: all 20 carry OBL in the original tier
+  (ILCAA writes `OBL` itself; NTU writes 斜格 with `OBL` as its English twin — e.g. ILCAA
+  Shooting-the-Sun S0044 *kaisisiaikani sua cau sua taniare sumuavung* 'People worshiped the sun…',
+  NTU 3_S_373-opt *Nimiapacai sua cau sua tutui* 那人殺了那豬). In those sentences the OBL-glossed
+  *sua* sits on the non-subject NP per the translations. Found via the NOM-expectation audit
+  (voice repo `src/lemma/nom_expectation.py`), where Wild-Lehmann contributed 0 expected
+  nominatives; until ruled, exclude Wild-Lehmann from NOM-based analyses or treat RP separately.
 - **Amis locative `i` (NTU 處格/LOC, ×192/×191).** No approved mapping
   (maintainer, 2026-11-11). Reason: disagreement between NTU and the
   reference grammar — NTU glosses `i` as a locative case (處格/LOC), while
