@@ -3,6 +3,7 @@ import os
 import xml.etree.ElementTree as ET
 import argparse
 import re
+import collections
 import csv
 import sys
 import unicodedata
@@ -31,6 +32,7 @@ from QC.validation._dialect_inventory import (  # noqa: E402
 )
 from QC.cleaning.clean_xml import CleanerWarnings  # noqa: E402
 from QC.corpus_counts import LANG_CODE_TO_NAME as _ISO_TO_LANG_NAME  # noqa: E402  (languages.csv, POL-039)
+from QC.utilities import hyphen_glottal  # noqa: E402
 
 
 
@@ -571,6 +573,11 @@ def main(args):
 
     warnings = CleanerWarnings(Path(args.corpora_path) / "standardize_warnings.csv")
 
+    # Hyphens that stand for a glottal stop (QC/utilities/hyphen_glottal.py): only with a conversion table.
+    hyphen_reference = (hyphen_glottal.load_reference(args.hyphen_glottal_reference)
+                        if getattr(args, "hyphen_glottal_reference", None) else None)
+    hyphen_tally = collections.Counter()
+
     to_explore = get_exploration_targets(args.corpora_path, args.corpus)
 
     for corpus in to_explore:
@@ -715,10 +722,16 @@ def main(args):
                                 el, lang_code, args.ortho_path,
                                 args.hard_remove_segmentation, warnings, file,
                                 args.segmented_without_m_tier or segmented)
+                            if hyphen_reference is not None:
+                                hyphen_tally[file] += hyphen_glottal.apply_to_element(
+                                    el, hyphen_reference, el.get("dialect") or root.get("dialect"),
+                                    args.hyphen_glottal_ratio, args.hyphen_glottal_count_solid)
 
                         for element in root.findall('.//FORM/..'):
                             process(element)
                             derive_standard_root(element, process)
+                        if hyphen_reference is not None:
+                            print(f"hyphen -> ' (hyphen-glottal reference): {hyphen_tally[file]} words in {file}")
                         
                     try:
                         xml_string = prettify(root)
@@ -760,11 +773,25 @@ if __name__ == "__main__":
                              "(MontgomeryTexts, Nowbucyang-Truku-Thesis)")
     parser.add_argument("--ortho-path", dest="ortho_path", default=None,
                         help="orthography dir for the hyphen-is-letter check (default Ortho113)")
+    parser.add_argument("--hyphen-glottal-reference", dest="hyphen_glottal_reference", default=None,
+                        help="with --tsv_path: a reference TSV from QC/utilities/hyphen_glottal.py; in the standard "
+                             "tier (S and W), a word's letter-hyphen-letter hyphens become ' when the reference of "
+                             "the file's dialect writes the word with ' at least --hyphen-glottal-ratio times as "
+                             "often as with the hyphen (Bunun written the 2005 way)")
+    parser.add_argument("--hyphen-glottal-ratio", dest="hyphen_glottal_ratio", type=float, default=3,
+                        help="see --hyphen-glottal-reference (default 3)")
+    parser.add_argument("--hyphen-glottal-count-solid", dest="hyphen_glottal_count_solid", action="store_true",
+                        help="also count the word's solid spelling (hyphens dropped) against ' (default: only the "
+                             "hyphen spelling, as ruled 2026-12-16)")
     args = parser.parse_args()
 
     # Validate required arguments
     if sum([bool(args.copy), bool(args.remove_accents), bool(args.tsv_path)]) != 1:
         parser.error("Exactly one of --copy, --remove_accents, or --tsv_path is required.")
+    if args.hyphen_glottal_reference and not args.tsv_path:
+        parser.error("--hyphen-glottal-reference needs --tsv_path (it is part of a conversion, e.g. Bunun_94_113).")
+    if args.hyphen_glottal_reference and not os.path.exists(args.hyphen_glottal_reference):
+        parser.error(f"The hyphen-glottal reference doesn't exist: {args.hyphen_glottal_reference}")
     if args.tsv_path and not os.path.exists(args.tsv_path):
         parser.error(f"The TSV file doesn't exist: {args.tsv_path}")
     if not args.corpora_path:

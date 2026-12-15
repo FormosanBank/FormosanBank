@@ -36,6 +36,15 @@ python QC/utilities/standardize.py \
 
 The TSV must include an `original` column and a target column such as `standard` or a dialect name. Replacements are applied globally and sequentially with Python string replacement, so review the diff after running it.
 
+Bunun written the 2005 way (Ortho94) uses `-` both as a syllable separator and where a glottal stop is heard (Ortho113 Bunun note 1). A letter table cannot tell the two apart, so `Bunun_94_113` conversions can add a word-by-word reference: in the standard tier, a word's hyphens become `'` when texts of the same dialect that write the glottal stop with `'` write the word with `'` at least three times as often as with `-` (maintainer, 2026-12-16).
+
+```bash
+python QC/utilities/hyphen_glottal.py --language bnn --corpora_path Corpora --out bunun_glottal_reference.tsv
+python QC/utilities/standardize.py --corpora_path /path/to/Final_XML \
+  --tsv_path Orthographies/ConversionTables/Bunun_94_113.tsv \
+  --hyphen-glottal-reference bunun_glottal_reference.tsv
+```
+
 Generate original and standard sentence-level PHON after the FORM tiers are
 ready:
 
