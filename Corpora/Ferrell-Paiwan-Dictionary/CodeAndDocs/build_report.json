@@ -3,7 +3,7 @@
   "English misspellings corrected": 45,
   "M written": 19024,
   "W with an M tier (segmented by Ferrell's marks)": 7626,
-  "W written": 15046,
+  "W written": 15050,
   "affix lines left out (affixes get no record)": 80,
   "bound forms tagged bound=yes": 54,
   "cross-listing lines (root : form)": 866,
@@ -28,6 +28,10 @@
   "lines under an affix heading merged into the rooted entry with the same form, both wordings kept": 67,
   "lines with alternative forms split (POL-027)": 3,
   "lines with two spellings made one record with a variant FORM": 4,
+  "margin words with no mark filed under the one mark of the lines under them (OD)": 1,
+  "margin words with no mark filed under the one mark of the lines under them (Q)": 110,
+  "margin words with no mark filed under the one mark of the lines under them (T)": 2,
+  "margin words with no mark filed under the one mark of the lines under them (W)": 336,
   "multi-word entries moved to phrase files": 733,
   "optional material expanded into two records": 14,
   "own root and the root of no other entry, so no root attributes (cross-listing whose margin word contains the word listed)": 60,
@@ -39,14 +43,14 @@
   "records with more than one root": 71,
   "records with no definition": 2,
   "records with no root (under an affix heading)": 125,
-  "records written: Ferrell_Dictionary_Central.xml": 9642,
-  "records written: Ferrell_Dictionary_Eastern.xml": 87,
+  "records written: Ferrell_Dictionary_Central.xml": 9197,
+  "records written: Ferrell_Dictionary_Eastern.xml": 89,
   "records written: Ferrell_Dictionary_Northern.xml": 4,
   "records written: Ferrell_Dictionary_Phrases_Central.xml": 610,
   "records written: Ferrell_Dictionary_Phrases_Southern.xml": 8,
   "records written: Ferrell_Dictionary_Phrases_Unknown.xml": 115,
-  "records written: Ferrell_Dictionary_Southern.xml": 348,
-  "records written: Ferrell_Dictionary_Unknown.xml": 2434,
+  "records written: Ferrell_Dictionary_Southern.xml": 458,
+  "records written: Ferrell_Dictionary_Unknown.xml": 2771,
   "records written: Ferrell_Sketch_Sentences.xml": 117,
   "references (cf., =, see) moved from a translation to the FORM's note": 574,
   "root headings with no definition (record with no translation)": 873,
@@ -86,12 +90,3165 @@
   "sketch words whose form has several entries: added to the one entry with that meaning": 12,
   "sketch words whose form has several entries: new entry": 8,
   "sketch words: affixes left out (affixes get no record)": 57,
-  "sketch words: new entry": 256,
+  "sketch words: new entry": 260,
   "sketch words: same form and translation as a dictionary entry (dropped)": 156,
-  "sketch words: translation added to the dictionary entry with the same form": 321,
-  "source units with no record of their own (rejected.tsv)": 1325
+  "sketch words: translation added to the dictionary entry with the same form": 317,
+  "source units with no record of their own (rejected.tsv)": 1321,
+  "swadesh: records given a swadesh_id": 244,
+  "swadesh: sets": 101,
+  "swadesh: statements left out (different meaning, swadesh_rulings.tsv)": 2,
+  "swadesh: statements left out (leave out, swadesh_rulings.tsv)": 1,
+  "swadesh: statements left out (not yet answered, swadesh_rulings.tsv)": 3,
+  "swadesh: statements used": 130,
+  "swadesh: statements whose two words are from one source once filed (not cross-dialect)": 1,
+  "swadesh: statements with no record at one end": 8
  },
  "lists": {
+  "margin words with no mark filed under the one mark of the lines under them": [
+   {
+    "id": "p053_20",
+    "form": "adjum",
+    "definition": "(cf. djum, {djaum} needle, {idjum} point)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p053_33",
+    "form": "agu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p057_39",
+    "form": "amuts",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p059_30",
+    "form": "asak",
+    "definition": "(cf. {vasak} to clear the way)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p060_21",
+    "form": "avak",
+    "definition": "(cf. {vavak} soul)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p064_31",
+    "form": "bisbis",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p065_09",
+    "form": "buay",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p066_15",
+    "form": "burbur",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p066_28",
+    "form": "burus",
+    "definition": "(cf. {bures})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p067_15",
+    "form": "dali",
+    "definition": "(cf. {djali})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p067_25",
+    "form": "daqay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p067_32",
+    "form": "datar",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p068_10",
+    "form": "depeɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p068_15",
+    "form": "det",
+    "definition": "(= {dut}, q.v.)",
+    "mark": "W",
+    "lines under it": 5
+   },
+   {
+    "id": "p068_30",
+    "form": "dimu",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p068_33",
+    "form": "dingsel",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p069_07",
+    "form": "disadis",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p071_19",
+    "form": "djaɫuq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p071_41",
+    "form": "djali",
+    "definition": "(cf. {dali})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p073_05",
+    "form": "djangu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p075_07",
+    "form": "djayadjay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p076_04",
+    "form": "djeɫem",
+    "definition": "(cf. {qudjeɫem} smooth)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p077_13",
+    "form": "djerakuts",
+    "definition": "(cf. {djakuts} grab)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p077_25",
+    "form": "djerets",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p077_27",
+    "form": "djeringats",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p078_13",
+    "form": "djiɫing",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p078_27",
+    "form": "djingesel",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p080_14",
+    "form": "djum",
+    "definition": "(= {adjum}; cf. also {idjum}, {djaum})",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p081_17",
+    "form": "ḍaḍaw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p082_14",
+    "form": "ḍali",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p083_04",
+    "form": "ḍapḍap",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p083_11",
+    "form": "ḍapu",
+    "definition": "",
+    "mark": "T",
+    "lines under it": 1
+   },
+   {
+    "id": "p083_23",
+    "form": "ḍaray",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p085_10",
+    "form": "ḍengal",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p085_20",
+    "form": "ḍepeɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p085_31",
+    "form": "ḍerem",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p085_33",
+    "form": "ḍerep",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p085_35",
+    "form": "ḍereq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p086_08",
+    "form": "ḍia",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p086_28",
+    "form": "ḍilas",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p087_13",
+    "form": "ḍisaḍis",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p087_15",
+    "form": "ḍisiḍis",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p087_21",
+    "form": "ḍiur",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p088_11",
+    "form": "ḍumuk",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p088_13",
+    "form": "ḍumul",
+    "definition": "(cf. {ḍimul} fist)",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p088_30",
+    "form": "ḍuquɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p091_06",
+    "form": "gaga",
+    "definition": "(cf. {gaɫ})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p091_13",
+    "form": "gagua",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p092_02",
+    "form": "galits",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p092_05",
+    "form": "gamgam",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p093_17",
+    "form": "gelemes",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p094_11",
+    "form": "gesges",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p094_27",
+    "form": "getsgets",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p094_39",
+    "form": "giɫgiɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p096_13",
+    "form": "guɫats",
+    "definition": "(cf. {gumats} scratch)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p096_16",
+    "form": "guɫu",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p097_11",
+    "form": "gurits",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p097_33",
+    "form": "guyu",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p099_15",
+    "form": "idja",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p100_11",
+    "form": "iɫang",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p102_16",
+    "form": "iraw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p103_13",
+    "form": "izi",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p104_06",
+    "form": "kabi",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p105_01",
+    "form": "kaḍa",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p105_25",
+    "form": "kaḍeng",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p107_19",
+    "form": "kaɫavutan",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 4
+   },
+   {
+    "id": "p109_13",
+    "form": "kamer",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p113_03",
+    "form": "kavatj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p113_11",
+    "form": "kavitj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p115_41",
+    "form": "keɫip",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p116_15",
+    "form": "kelaz",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p116_36",
+    "form": "kelkel",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p118_08",
+    "form": "kerumuɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p118_20",
+    "form": "ketket",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p118_27",
+    "form": "ketjab",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p118_35",
+    "form": "ketsi",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p119_05",
+    "form": "ketsu",
+    "definition": "(cf. {kats} bite)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p119_12",
+    "form": "kezeng",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p121_22",
+    "form": "kip",
+    "definition": "(cf. {kipkip} ibid; {kelip} drowsy)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p122_31",
+    "form": "kivit",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p123_11",
+    "form": "kuap",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p123_18",
+    "form": "kubing",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p126_12",
+    "form": "kulaw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p126_14",
+    "form": "kuletj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p128_08",
+    "form": "kuruts",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p130_01",
+    "form": "kuyats",
+    "definition": "(cf. {kuya} bad)",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p130_22",
+    "form": "ɫabus",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p131_12",
+    "form": "ɫakev",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p131_25",
+    "form": "ɫakits",
+    "definition": "(cf. {ɫaketj} button)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p132_17",
+    "form": "ɫaɫinga",
+    "definition": "(cf. {ɫinga} desire)",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p135_03",
+    "form": "ɫaquy",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p135_07",
+    "form": "ɫasar",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p135_32",
+    "form": "ɫauɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p138_13",
+    "form": "ɫayang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p138_35",
+    "form": "ɫeḍe",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p139_11",
+    "form": "ɫeked",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p139_13",
+    "form": "ɫekel",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p139_30",
+    "form": "ɫemeng",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p140_08",
+    "form": "ɫengetj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p140_11",
+    "form": "ɫengis",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p140_15",
+    "form": "ɫepɫep",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p140_17",
+    "form": "ɫepuk",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p140_24",
+    "form": "ɫeqer",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p141_20",
+    "form": "ɫetsul",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p141_23",
+    "form": "ɫevang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p142_20",
+    "form": "ɫigeraw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p142_23",
+    "form": "ɫikay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 5
+   },
+   {
+    "id": "p142_30",
+    "form": "ɫikɫik",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p144_02",
+    "form": "ɫiqad",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p145_35",
+    "form": "ɫiver",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p147_34",
+    "form": "ɫupɫup",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p148_22",
+    "form": "ɫuvaq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p148_25",
+    "form": "ɫuvɫuv",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p149_04",
+    "form": "ladenga",
+    "definition": "(= {langeda})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p149_06",
+    "form": "ladja",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p149_12",
+    "form": "ladju",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p150_30",
+    "form": "lakutuɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p150_38",
+    "form": "laɫats",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p151_06",
+    "form": "laɫuay",
+    "definition": "(cf. {ɫaluay})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p151_21",
+    "form": "laluq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p151_30",
+    "form": "lamequdj",
+    "definition": "(cf. {lamedj})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p153_09",
+    "form": "lapesay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p153_16",
+    "form": "lapit",
+    "definition": "(= {latip}, {labits}, {latsip})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p153_33",
+    "form": "laqits",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p154_09",
+    "form": "latuq",
+    "definition": "(cf. {laqut}, {laqit})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p154_15",
+    "form": "latjuk",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p154_25",
+    "form": "laub",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p156_08",
+    "form": "lavuk",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p157_05",
+    "form": "ledled",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p157_16",
+    "form": "legitjem",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p157_25",
+    "form": "lekeɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p157_28",
+    "form": "lekes",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p158_24",
+    "form": "leqes",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p158_27",
+    "form": "lequts",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p160_07",
+    "form": "liḍang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p160_14",
+    "form": "ligiɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p160_32",
+    "form": "like",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p161_01",
+    "form": "liklik",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p161_06",
+    "form": "likutsuɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p161_26",
+    "form": "liɫay",
+    "definition": "(= {riɫay})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p162_21",
+    "form": "limu",
+    "definition": "(cf. {limudj})",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p162_30",
+    "form": "lindu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p162_32",
+    "form": "linuq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p164_02",
+    "form": "lipats",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p164_07",
+    "form": "liplip",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p164_14",
+    "form": "liqas",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p164_33",
+    "form": "lislis",
+    "definition": "(= {ɫisɫis})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p166_02",
+    "form": "livang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p166_26",
+    "form": "liwliw",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p167_21",
+    "form": "luḍay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p169_22",
+    "form": "lupi",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p170_34",
+    "form": "luvluv",
+    "definition": "(= {levlev})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p171_25",
+    "form": "maḍa",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p174_19",
+    "form": "medeng",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p175_10",
+    "form": "mequdj",
+    "definition": "(cf. {lamedj} to swallow; {meqe}, {mequ})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p175_15",
+    "form": "meresemak",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p175_18",
+    "form": "mermer",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p175_21",
+    "form": "meseng",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p175_30",
+    "form": "metseɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p177_06",
+    "form": "-mitja",
+    "definition": "(= {itjen} we)",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p178_05",
+    "form": "mulit",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p178_24",
+    "form": "murmur",
+    "definition": "(cf. {murumur})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p178_26",
+    "form": "murumur",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p180_01",
+    "form": "nanang",
+    "definition": "(= {panang})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p180_05",
+    "form": "nangnang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p181_30",
+    "form": "nesi",
+    "definition": "(cf. {nasi} breath, life)",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p182_26",
+    "form": "nunu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p183_40",
+    "form": "ngaɫi",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p184_01",
+    "form": "ngaɫiq",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p184_04",
+    "form": "ngalay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p184_08",
+    "form": "nganga",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p184_22",
+    "form": "ngasngas",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p184_28",
+    "form": "ngats",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p186_13",
+    "form": "ngepuk",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p186_18",
+    "form": "ngernger",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p187_06",
+    "form": "ngiangi",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p187_11",
+    "form": "ngibu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p187_22",
+    "form": "ngilang",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p188_05",
+    "form": "ngitsing",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p189_03",
+    "form": "nguḍaw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p189_09",
+    "form": "nguɫaw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p189_14",
+    "form": "nguru",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p189_33",
+    "form": "padis",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p190_05",
+    "form": "padji",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p190_17",
+    "form": "paḍes",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p191_06",
+    "form": "paivatj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p193_23",
+    "form": "panang",
+    "definition": "(= {nanang})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p194_33",
+    "form": "paqpaq",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p197_27",
+    "form": "pegpeg",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p197_30",
+    "form": "peɫet",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p199_11",
+    "form": "pered",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p199_13",
+    "form": "peridak",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p199_15",
+    "form": "perper",
+    "definition": "(cf. {petspets} flap wings)",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p200_34",
+    "form": "pikpik",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p200_37",
+    "form": "piɫaq",
+    "definition": "(= {piɫay})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p202_02",
+    "form": "pitseq",
+    "definition": "(= OD {pitsuq})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p202_07",
+    "form": "pitsipits",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p202_19",
+    "form": "pitsuq",
+    "definition": "(= W {pitseq})",
+    "mark": "OD",
+    "lines under it": 2
+   },
+   {
+    "id": "p203_10",
+    "form": "puḍpuḍ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p203_16",
+    "form": "puḍuk",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p205_17",
+    "form": "punged",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p210_04",
+    "form": "qaɫapit",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p210_06",
+    "form": "qaɫaqaɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p211_25",
+    "form": "qalem",
+    "definition": "(= {qam})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p213_03",
+    "form": "qanipi",
+    "definition": "(cf. {qaripi} W squashed flat)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p213_30",
+    "form": "qapuqap",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p215_03",
+    "form": "qaraw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p215_24",
+    "form": "qaruvu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p215_26",
+    "form": "qas",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p216_02",
+    "form": "qat",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p219_09",
+    "form": "qavus",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p220_01",
+    "form": "qazaɫa",
+    "definition": "(= {qaɫaɫay})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p220_17",
+    "form": "qedem",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p220_33",
+    "form": "qedjen",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p221_02",
+    "form": "qeḍalus",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p221_06",
+    "form": "qeḍat",
+    "definition": "(= {qedat})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p221_08",
+    "form": "qeḍeng",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p221_19",
+    "form": "qeɫepetj",
+    "definition": "(cf. {qepez} to hold breath)",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p221_23",
+    "form": "qeɫetsem",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p221_34",
+    "form": "qeɫi",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p222_23",
+    "form": "qelas",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p222_25",
+    "form": "qelaw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p223_01",
+    "form": "qemed",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p223_25",
+    "form": "qepez",
+    "definition": "(= {qeɫepetj})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p224_11",
+    "form": "qeretj",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p224_18",
+    "form": "qeritits",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p224_32",
+    "form": "qesev",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p225_16",
+    "form": "qetjqetj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p226_30",
+    "form": "qevaw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p226_36",
+    "form": "qevets",
+    "definition": "(cf. {qevet} embrace)",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p227_21",
+    "form": "qezqez",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p228_06",
+    "form": "qiḍes",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p229_19",
+    "form": "qim",
+    "definition": "(= {kim})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p229_33",
+    "form": "qiper",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p230_12",
+    "form": "qirqir",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p230_18",
+    "form": "qitaw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p230_20",
+    "form": "qitjqitj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p231_35",
+    "form": "qudjereɫ",
+    "definition": "(= {qudjiɫ})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p232_10",
+    "form": "quḍesing",
+    "definition": "(= {ḍuqesing})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p232_12",
+    "form": "quḍquḍ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p232_18",
+    "form": "quɫabus",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p232_30",
+    "form": "quɫets",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p233_02",
+    "form": "quɫimetju",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p233_08",
+    "form": "quɫiquɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p233_23",
+    "form": "quɫivaḍa",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p233_27",
+    "form": "quɫizar",
+    "definition": "",
+    "mark": "T",
+    "lines under it": 1
+   },
+   {
+    "id": "p234_11",
+    "form": "qulev",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p234_29",
+    "form": "qulipespes",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p236_29",
+    "form": "quruqur",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p237_03",
+    "form": "qusuy",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p237_05",
+    "form": "qutela",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p237_09",
+    "form": "qutjaqitj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p238_09",
+    "form": "quvung",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p238_19",
+    "form": "quzem",
+    "definition": "(cf. {zem} dark)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p238_30",
+    "form": "quzuɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p239_13",
+    "form": "raḍas",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p241_09",
+    "form": "raprap",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p241_11",
+    "form": "rapuɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p241_16",
+    "form": "raqaɫi",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p241_19",
+    "form": "raqits",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p242_30",
+    "form": "rauts",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p244_38",
+    "form": "rengez",
+    "definition": "(cf. {raung} ambush)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p245_09",
+    "form": "reqes",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p245_11",
+    "form": "rer",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p245_25",
+    "form": "retjretj",
+    "definition": "(= {regreg})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p245_27",
+    "form": "retjeg",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p245_32",
+    "form": "rezrez",
+    "definition": "(cf. {retjretj}, {regreg})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p246_07",
+    "form": "ridjay",
+    "definition": "(= {riɫay})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p247_05",
+    "form": "ringring",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p247_15",
+    "form": "ripung",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p247_17",
+    "form": "riqas",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p247_23",
+    "form": "riqay",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p247_33",
+    "form": "ritjengits",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p248_01",
+    "form": "ritsarits",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p248_31",
+    "form": "ruag",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p249_01",
+    "form": "rudrud",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p250_02",
+    "form": "rusrus",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p250_20",
+    "form": "ruzung",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p251_30",
+    "form": "saday",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 4
+   },
+   {
+    "id": "p252_14",
+    "form": "saki",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p252_31",
+    "form": "saɫiuk",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p253_24",
+    "form": "salaw",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p253_26",
+    "form": "salay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p253_39",
+    "form": "saling",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p254_36",
+    "form": "saluts",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p254_40",
+    "form": "samaz",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p256_15",
+    "form": "sapa",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p256_35",
+    "form": "sapu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p257_33",
+    "form": "sasa",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p258_22",
+    "form": "saud",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p258_35",
+    "form": "savaqu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p259_26",
+    "form": "sayap",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p260_03",
+    "form": "seduak",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p260_14",
+    "form": "sedjep",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p261_25",
+    "form": "selak",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p262_08",
+    "form": "seluts",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p262_15",
+    "form": "semsem",
+    "definition": "(= {sengseng})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p262_20",
+    "form": "senaw",
+    "definition": "(cf. {vanaw} bathe)",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p262_34",
+    "form": "sengetj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p264_01",
+    "form": "seqseq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p264_13",
+    "form": "serig",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p265_01",
+    "form": "sevus",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p266_10",
+    "form": "sigsig",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p266_23",
+    "form": "siɫar",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p266_28",
+    "form": "siɫup",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p267_14",
+    "form": "simsim",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p268_15",
+    "form": "sirar",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p268_24",
+    "form": "sitasit",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p268_27",
+    "form": "sitssits",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p269_01",
+    "form": "siup",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p270_26",
+    "form": "sukub",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p271_19",
+    "form": "sulid",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p272_15",
+    "form": "suqem",
+    "definition": "(cf. {subek} cover for mouth and nostrils)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p272_18",
+    "form": "suqut",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p272_27",
+    "form": "surup",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p275_21",
+    "form": "taktak",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p275_25",
+    "form": "taɫava",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p275_28",
+    "form": "taɫebuq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p276_01",
+    "form": "taɫtaɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p278_09",
+    "form": "tapez",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p280_02",
+    "form": "tavang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p282_05",
+    "form": "teledj",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p282_14",
+    "form": "temu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p282_22",
+    "form": "tepeled",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p282_32",
+    "form": "teqteq",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p283_06",
+    "form": "tetsek",
+    "definition": "(cf. {tsetek} OD ibid.)",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p284_25",
+    "form": "tiɫequ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p285_22",
+    "form": "tuaqits",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p285_25",
+    "form": "tudur",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p286_10",
+    "form": "tuɫedj",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p286_31",
+    "form": "tuqits",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p287_13",
+    "form": "tuveɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p288_10",
+    "form": "tjabuad",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p290_10",
+    "form": "tjaɫudj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 3
+   },
+   {
+    "id": "p290_14",
+    "form": "tjaɫuḍ",
+    "definition": "(= W {tjaɫudj})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p292_20",
+    "form": "tjapuḍa",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p293_14",
+    "form": "tjavaɫu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p294_14",
+    "form": "tjazek",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p294_24",
+    "form": "tjeḍtjeḍ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p295_08",
+    "form": "tjeɫak",
+    "definition": "(cf. {tselaq} split)",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p295_22",
+    "form": "tjeɫuq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p295_26",
+    "form": "tjelay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p295_34",
+    "form": "tjemataq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p296_20",
+    "form": "tjepes",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p296_22",
+    "form": "tjepuɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p296_33",
+    "form": "tjeres",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p297_27",
+    "form": "tjezuq",
+    "definition": "(= {tezu})",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p298_04",
+    "form": "tjiḍik",
+    "definition": "(= W {tjazek})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p298_12",
+    "form": "tjigian",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p298_21",
+    "form": "tjikiday",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p298_26",
+    "form": "tjiɫev",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p299_01",
+    "form": "tjimutj",
+    "definition": "(cf. {mutjmutj} suckle)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p299_15",
+    "form": "tjiptjip",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p299_29",
+    "form": "tjizuɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p300_19",
+    "form": "tjubing",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p300_21",
+    "form": "tjubek",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p300_24",
+    "form": "tjubtjub",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p300_28",
+    "form": "tjudjur",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p302_20",
+    "form": "tjuneq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p302_26",
+    "form": "tjungu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p302_28",
+    "form": "tjunguɫ",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p302_30",
+    "form": "tjupaiḍ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p303_12",
+    "form": "tjuqutjuq",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p303_18",
+    "form": "tjurinang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p304_06",
+    "form": "tjuzanay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p305_02",
+    "form": "tsaga",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p305_21",
+    "form": "tsairag",
+    "definition": "(cf. OD {sairag})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p305_37",
+    "form": "tsakitsak",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p306_11",
+    "form": "tsaɫesiq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p306_13",
+    "form": "tsaɫeteq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p306_16",
+    "form": "tsaɫup",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p307_27",
+    "form": "tsangit",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p307_29",
+    "form": "tsangitj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p307_37",
+    "form": "tsapeɫar",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p308_13",
+    "form": "tsaputsap",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p310_40",
+    "form": "tsavulid",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p310_42",
+    "form": "tsazek",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p312_14",
+    "form": "tsekelay",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p312_16",
+    "form": "tseker",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p314_25",
+    "form": "tsepe",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p314_36",
+    "form": "tseperak",
+    "definition": "(cf. {perak} to spread, ooze)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p314_38",
+    "form": "tsepes",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p315_20",
+    "form": "tseqit",
+    "definition": "(= {teqits})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p315_25",
+    "form": "tserag",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p315_27",
+    "form": "tseraqut",
+    "definition": "(= {tselaqut}; see under {laqut})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p315_29",
+    "form": "tseratsak",
+    "definition": "(cf. {tsarak} startled)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p315_31",
+    "form": "tserev",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p315_37",
+    "form": "tsetek",
+    "definition": "(= {tetsek})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p316_01",
+    "form": "tsetuq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p316_17",
+    "form": "tseveng",
+    "definition": "(= {tsevung})",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p317_05",
+    "form": "tsiad",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p317_15",
+    "form": "tsidjing",
+    "definition": "(= {tsiɫik}, {tsiɫing})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p318_12",
+    "form": "tsiling",
+    "definition": "(variant {tsingil})",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p318_26",
+    "form": "tsimed",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p319_09",
+    "form": "tsingil",
+    "definition": "(variant {tsiling})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p319_20",
+    "form": "tsingul",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p319_22",
+    "form": "tsipaɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p320_05",
+    "form": "tsiqir",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p321_22",
+    "form": "tsugar",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p322_13",
+    "form": "tsuɫiqerqer",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p323_39",
+    "form": "tsunguɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 4
+   },
+   {
+    "id": "p324_01",
+    "form": "tsupiɫaq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p324_03",
+    "form": "tsupuk",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p327_01",
+    "form": "uɫem",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p328_44",
+    "form": "unang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p329_02",
+    "form": "unay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p329_24",
+    "form": "urag",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p332_16",
+    "form": "vaitjuk",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p336_14",
+    "form": "valingay",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p337_11",
+    "form": "valuɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p338_28",
+    "form": "vaqir",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p339_15",
+    "form": "varasiw",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p341_11",
+    "form": "vatseng",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p341_30",
+    "form": "vaut",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p341_32",
+    "form": "vauvaɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p343_19",
+    "form": "vedar",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p343_26",
+    "form": "vekeɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p344_21",
+    "form": "veɫung",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p345_02",
+    "form": "velasuk",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p345_25",
+    "form": "veliuq",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p346_29",
+    "form": "veriɫats",
+    "definition": "(cf. {beriɫats} torn up)",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p346_40",
+    "form": "veseng",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p347_01",
+    "form": "veseqitj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p347_04",
+    "form": "vetenik",
+    "definition": "(= {vetjenik})",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p347_10",
+    "form": "vetjang",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p347_26",
+    "form": "vetjun",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p347_28",
+    "form": "vetjus",
+    "definition": "(= {etses})",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p348_33",
+    "form": "viar",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p349_11",
+    "form": "viɫits",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p350_09",
+    "form": "vingus",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p350_22",
+    "form": "virengits",
+    "definition": "(see also under {rengets} wrinkle)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p352_17",
+    "form": "vukay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p352_30",
+    "form": "vuɫi",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p353_12",
+    "form": "vuleqed",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p353_18",
+    "form": "vuling",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p353_25",
+    "form": "vulivul",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p353_31",
+    "form": "vulukuy",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p354_28",
+    "form": "vunguy",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p355_08",
+    "form": "vurat",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 1
+   },
+   {
+    "id": "p355_12",
+    "form": "vuriad",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p358_06",
+    "form": "zaɫzaɫ",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p358_17",
+    "form": "zalu",
+    "definition": "(cf. {saɫu} satisfied, in agreement)",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p358_23",
+    "form": "zamu",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p358_25",
+    "form": "zanay : tjuzanay",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p359_38",
+    "form": "zar",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p361_35",
+    "form": "zepetj",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   },
+   {
+    "id": "p362_04",
+    "form": "zeqar",
+    "definition": "",
+    "mark": "Q",
+    "lines under it": 2
+   },
+   {
+    "id": "p363_33",
+    "form": "zuker",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 2
+   },
+   {
+    "id": "p363_43",
+    "form": "zulek",
+    "definition": "",
+    "mark": "W",
+    "lines under it": 1
+   }
+  ],
   "equivalents left as printed": [
    {
     "id": "p068_15",
@@ -7744,24 +10901,6 @@
     "entry has": []
    },
    {
-    "sketch": "p47_025",
-    "form": "retjretj",
-    "added": [
-     "to cut with a sawing motion"
-    ],
-    "entry": "p245_25",
-    "entry has": []
-   },
-   {
-    "sketch": "p47_026",
-    "form": "rezrez",
-    "added": [
-     "to cut with a sawing motion"
-    ],
-    "entry": "p245_32",
-    "entry has": []
-   },
-   {
     "sketch": "p47_029",
     "form": "b<in>iqu",
     "added": [
@@ -7872,15 +11011,6 @@
     ]
    },
    {
-    "sketch": "p48_008",
-    "form": "ɫakev",
-    "added": [
-     "to protect, ward off attack"
-    ],
-    "entry": "p131_12",
-    "entry has": []
-   },
-   {
     "sketch": "p48_009",
     "form": "lakup",
     "added": [
@@ -7890,15 +11020,6 @@
     "entry has": [
      "a covering (as new bark which grows over scar on tree)"
     ]
-   },
-   {
-    "sketch": "p48_010",
-    "form": "laub",
-    "added": [
-     "to cover (as water covers ground)"
-    ],
-    "entry": "p154_25",
-    "entry has": []
    },
    {
     "sketch": "p48_011",
@@ -8397,6 +11518,901 @@
   ],
   "sense numbers left as printed": [
    "cause blowing to occur: (1) be reason for blowing (2) be object of blowing"
+  ],
+  "swadesh: statements whose two words are from one source once filed": [
+   "p063_31 beriɫats : ma-beriɫats torn to bits (cf. {veriɫats} ibid.)  ->  veriɫats"
+  ],
+  "swadesh: statements with no record at one end": [
+   "p102_37 -itjen we (includes person addressed; contrast -{amen}) (cf. T {-itja} ibid.)  ->  itja",
+   "p140_18 mi-ɫepu-ɫepuk to pulsate (OD {mi-nepuk})  ->  mi-nepuk",
+   "p159_41 lidam tip of flame; W tongue (OD {lidjam} tongue)  ->  lidjam",
+   "p170_02 lutia Chinese (OD {lautia}, {lautjia}) (Min.)  ->  lautia",
+   "p170_02 lutia Chinese (OD {lautia}, {lautjia}) (Min.)  ->  lautjia",
+   "p206_23 putsul a knuckle; knot in wood (OD {putsu}) (cf. {pitsul} joint)  ->  putsu",
+   "p248_36 ruats blood vein: sinew (= {uats}) (other dialects: {vuats})  ->  vuats",
+   "p250_10 ruvu a nest (= {vuvu-an}; OD {uvu-uvu}) (cf. also {ka-uvu} something tangled; {qaruvu} W things all in a mess; {tjuruvu} many people)  ->  uvu-uvu"
+  ],
+  "swadesh: statements left out by swadesh_rulings.tsv": [
+   {
+    "statement": "p132_02 ɫaɫedje thorny shrub (sp.) (= {ɫaɫudju})  ->  ɫaɫudju",
+    "ruling": "not yet answered"
+   },
+   {
+    "statement": "p173_24 mayar : saɫumayar crayfish; Q {taɫumayar} small shrimp or lobster  ->  taɫumayar",
+    "ruling": "not yet answered"
+   },
+   {
+    "statement": "p203_34 li-puku-puku spherical (= {li-kupu-kupu})  ->  li-kupu-kupu",
+    "ruling": "different meaning"
+   },
+   {
+    "statement": "p216_22 qatitan lowest class of four (Tjimul) (={qaqetitan})  ->  qaqetitan",
+    "ruling": "different meaning"
+   },
+   {
+    "statement": "p288_17 tjadjtjadj stair (= {tadaɫ}, {tjaɫtjaɫ})  ->  tjaɫtjaɫ",
+    "ruling": "not yet answered"
+   },
+   {
+    "statement": "p298_04 tjiḍik (= W {tjazek})  ->  tjazek",
+    "ruling": "leave out"
+   }
+  ],
+  "swadesh sets": [
+   {
+    "swadesh_id": "ferrell-paiwan:p053_19",
+    "label": "ceremonial place (especially ground where dj/m/uɫat is held)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p053_19 adjaq (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p305_24 tsakar (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p058_23",
+    "label": "mouth",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p058_23 angan (OD)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p058_16 angaɫ (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p172_17 angaɫ (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p066_34",
+    "label": "foam, lather, suds",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p066_34 butsaq (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p206_21 putsaq (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p069_30",
+    "label": "pomelo, Citrus maxima (Burm. f)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p069_30 djabung (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p109_18 kamuraw (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p178_23 kamuraw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p070_07",
+    "label": "crape myrtle, Ligustrum japonicum, Lagerstroemia subcostata [wood excellent for charcoal]",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p070_07 djakas (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p073_27 djaqas (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p076_35",
+    "label": "natural compost; wilderness, uncultivated land",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p076_35 djemeɫ (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p322_01 tsuɫ (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p077_15",
+    "label": "rock-bed",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p077_15 djerapaɫ (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p075_37 djeɫapar (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p134_19 djeɫapar (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p078_14",
+    "label": "to lick",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p078_14 dj<m>iɫing (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p078_15 djilaq (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p079_05",
+    "label": "be sticky, gelatinous",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p079_05 djuay (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p075_07 djayadjay (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p082_26",
+    "label": "to berate",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p082_26 ḍ<m>a-ḍanga (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p248_19 ki-rivu-an (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p085_05",
+    "label": "thick",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p085_05 keḍemel (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p085_05_W1 kuḍemel (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p124_22 kuḍemel (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p114_34 keḍemel (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p087_17",
+    "label": "a button",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p087_17_T ḍiu (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p131_10 ɫaketj (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p087_17_W ḍiu (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p090_06",
+    "label": "six",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p090_06 enem (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p329_04 unem (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p090_32",
+    "label": "mountain",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p090_32 gade (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p091_01 gadu (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p095_05",
+    "label": "small coin (sp.) (Min.)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p095_05 gimpia (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p095_07 ginpian (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p096_02",
+    "label": "hoarseness",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p096_02 guat (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p090_33 gadiw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p096_12",
+    "label": "dog-louse",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p096_12 guɫaɫaw (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p091_26 ga-gaɫaw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p097_18",
+    "label": "small seeds for sowing [millet, rice]",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p097_18 gusam (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p355_22 vusam (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p100_20",
+    "label": "to fly",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p100_20 ilayap (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p102_06_root inglayap (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p101_01",
+    "label": "mother",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p101_01 ina (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p121_03 kina (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p103_12",
+    "label": "goat; Formosan Serow, Capricornis crispis swinhoii",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p103_12 iyu (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p269_11 sizi (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p108_05",
+    "label": "thread",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p108_05_T kala (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p056_27 alay (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p108_05_Q kala (Q)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p114_27",
+    "label": "eyelash",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p114_27 kedjip (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p121_25 kipkip (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p121_22 kip (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p124_08",
+    "label": "astringent",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p124_08 kudjepal (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p077_05 qudjepal (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p231_34 qudjepal (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p126_19",
+    "label": "ice; snow",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p126_19 kuli (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p270_35 suɫa (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p127_12",
+    "label": "rabbit, hare",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p127_12 kuning (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p170_11 lutjuk (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p128_31",
+    "label": "loin-cloth (Jap.?)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p128_31 kutsits (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p128_11 kusits (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p129_18",
+    "label": "a defect, a rip, a tear",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p129_18 kuya (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p064_28 birits (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p131_01",
+    "label": "oak",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p131_01 ɫair (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p133_35 ɫangir (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p134_17",
+    "label": "maize, Indian corn; Zea mays",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p134_17 ɫapanay (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p202_40 puday (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p193_29 ɫapanay (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p339_06 vaqu-vaqu (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p137_15",
+    "label": "guava, Psidium guajava",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p137_15 ɫaves (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p180_26 navatj (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p137_36",
+    "label": "very long beans (sp.)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p137_36 ɫavuan (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p237_23 qutsapungan (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p308_12 qutsapungan (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p146_29 ɫuguy (T)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p138_14",
+    "label": "inform; cause understanding",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p138_14 pa-ɫayang (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p115_24 pa-keɫang (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p138_34",
+    "label": "Paliurus ramosissimus",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p138_34 ɫaɫedje (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p132_21 ɫaɫudju (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p146_27 ɫaɫudju (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p142_39",
+    "label": "red mulberry, Morus australis [fruit is liɫuk; leaves used as viaq in rites]",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p142_39 kaɫiɫem (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p144_11 ɫisu (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p143_17",
+    "label": "be clear (water)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p143_17 ɫimetsaw (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p133_11 ɫametsaw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p146_33",
+    "label": "a swing",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p146_33 ɫukay (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p131_06 ɫakay (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p148_21",
+    "label": "a hole",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p148_21 ɫuva (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p064_01 berung (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p156_07",
+    "label": "milky-way",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p156_07 tja-ki-lavu (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p156_10 lavung (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p156_32",
+    "label": "plain; village in plain",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p156_32 lazek (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p138_29 ɫazek (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p166_32 lizuk (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p157_06",
+    "label": "a belt",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p157_06 pa-ledled (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p249_25 runain (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p160_31",
+    "label": "tiny hot pepper (sp.)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p160_31 likalik (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p260_02 sedsed (T)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p164_16",
+    "label": "neck, throat",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p164_16 liqe (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p164_22 liqu (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p164_35",
+    "label": "shady place; eaves; shady side (of mountain)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p164_35 lisu (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p161_29 liɫing (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p166_01",
+    "label": "bark of areca palm; bark of bamboo",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p166_01 livaɫung (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p166_21 livuɫung (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p353_02_a livuɫung (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p170_10",
+    "label": "small boat, canoe; pig-feeding trough",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p170_10_T lutung (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p249_09 varukur (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p339_25 varukur (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p170_10_Q lutung (Q)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p173_25",
+    "label": "duck, goose",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p173_25 maymay (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p064_14 bibi (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p243_22 raymay (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p177_07",
+    "label": "we (independent form)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p177_07 ti-mitja (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p102_38 ti-tjen (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p177_08",
+    "label": "ours",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p177_08 ni-mitja (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p103_01 ni-tjen (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p187_10",
+    "label": "to meow (of cat)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p187_10 pa-ngiaw (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p186_17 pa-ngeraw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p188_10",
+    "label": "be good, auspicious (OD -ngaq)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p188_10 -nguaq (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p184_13_root ngaq (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p190_16",
+    "label": "basket (sp.)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p190_16 paḍek (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p190_20 paḍuk (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p201_25",
+    "label": "be startled",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p201_25 pinetjus (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p176_34 pingetjus (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p177_03 pingetjus (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p186_29 pingetjus (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p202_02",
+    "label": "pitseq / pitsuq",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p202_02 pitseq (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p202_19 pitsuq (OD)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p203_19",
+    "label": "a twist of grass (used as claim-marker, as near bee tree)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p203_19 puḍung (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p206_33 puzung (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p210_33",
+    "label": "crown of head (where hair whorls)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p210_33 qaɫimumudan (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p203_03 quɫipapuduan (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p233_06 quɫipapuduan (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p205_09 qulipapunu (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p234_28 qulipapunu (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p212_21",
+    "label": "pangolin, ant-eater (OD qalem)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p212_21 qam (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p211_25 qalem (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p216_28",
+    "label": "earthworm",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p216_28 qatjulaɫ (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p216_27 qatjuḍay (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p300_30 qatjuḍay (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p302_10 qatjulaɫ (Q)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p220_30",
+    "label": "soot, lamp-black",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p220_30 qedud (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p220_37 qedjiɫ (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p233_31",
+    "label": "color, complexion; characteristics",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p233_31 quɫung (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p232_24 quɫaw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p236_17",
+    "label": "clouds",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p236_17 qurepus (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p224_09 qerepus (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p245_04_a qerepus (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p248_36",
+    "label": "vein, blood vessel; sinew",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p248_36 ruats (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p325_07 uats (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p250_07",
+    "label": "wooden frame (for carrying firewood)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p250_07 rutuk (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p128_07 kurung (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p251_26",
+    "label": "an orchid",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p251_26 sabulu (OD)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p304_23 tsabulu (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p252_10",
+    "label": "(other dialect tsairag)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p252_10 sairag (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p305_21 tsairag (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p255_01",
+    "label": "carved \"ancestor\" figure",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p255_01 samiang (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p294_16 tjazi (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p258_01",
+    "label": "outdoors, outside (OD sasaw)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p258_01 sasaw (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p309_09 tsasaw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p262_11",
+    "label": "tongue",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p262_11 sema (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p160_05 liḍaliḍ (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p264_12",
+    "label": "safety matches",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p264_12 seriḍ (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p315_34 pa-tseris (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p264_16",
+    "label": "to slurp, take liquid noisily into mouth",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p264_16 serup (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p264_10 serep (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p264_20",
+    "label": "flesh, lean meat",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p264_20 seti (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p356_11 vutjuɫ (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p273_17",
+    "label": "peanut, Arachis hypogaea",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p273_17 sutjaw (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p118_29 paketjaw (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p191_23 paketjaw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p285_06",
+    "label": "a bow (weapon)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p285_06 tiveɫatan (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p295_10 vetjeɫatan (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p347_20 vetjeɫatan (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p343_37 veɫatan (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p286_09",
+    "label": "brightness; light (natural)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p286_09 tuɫar (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p281_32 teɫar (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p288_09",
+    "label": "butt of firearm",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p288_09 tjabaka (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p288_08 tjabak (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p288_17",
+    "label": "ladder; stairs",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p288_17 tjadjtjadj (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p274_42 tadaɫ (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p288_29",
+    "label": "short bitter grass (sp.)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p288_29 tjaimuaw (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p177_14 tjaimuay (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p288_30",
+    "label": "short bitter grass (sp.)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p288_30 tjaimuay (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p177_13 tjaimuaw (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p289_17",
+    "label": "bridge",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p289_17 tjakuḍang (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p119_10_a tjekeza (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p294_33 tjekeza (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p290_04",
+    "label": "tree sp.",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p290_04 tjaɫipasay (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p195_33 tjaɫupasay (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p290_18 tjaɫupasay (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p290_14",
+    "label": "tjaɫuḍ / tjaɫudj",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p290_14 tjaɫuḍ (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p290_10 tjaɫudj (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p290_34",
+    "label": "a hat, cap",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p290_34 tjalupun (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p290_35 tjalupung (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p303_02 tjalupung (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p291_20",
+    "label": "tomato; Lycopersicum esculentum",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p291_20 tjamuni (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p258_29 saurig (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p330_07 saurig (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p298_14",
+    "label": "black kite (bird sp.)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p298_14 tjikanga (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p289_01 tjakanga (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p299_21",
+    "label": "a wagtail (bird)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p299_21 tjitjik (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p320_11 tsitsiw (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p299_22 tjitjiw (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p305_01",
+    "label": "bandit (Min.) (OD saḍ)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p305_01 tsaḍ (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p251_41 saḍ (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p306_04",
+    "label": "a sprout from a root (OD taɫats)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p306_04 tsaɫas (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p275_24 taɫats (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p308_15",
+    "label": "knife sheath",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p308_15 tsaqeɫap (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p221_14 tseqeɫap (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p315_13 tseqeɫap (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p320_03 tsiqeɫap (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p311_23",
+    "label": "a nail, spike",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p311_23 tsegtseg (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p119_16 kezkez (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p318_06",
+    "label": "to raise hand; to lift something up",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p318_06 tsiɫing (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p317_15 tsidjing (W)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p320_25",
+    "label": "(a person alone)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p320_25 tsiziɫ (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p317_11 tsidiɫ (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p326_19",
+    "label": "to run",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p326_19 ukeɫ (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p089_30 ekeɫ (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p174_24 ekeɫ (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p330_31",
+    "label": "bird's nest",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p330_31 uvuvu (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p351_18 vu-vu-an (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p250_10 ruvu (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p351_17 vu (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p330_30 uvu (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p339_14",
+    "label": "ballast, small stones used in making cement, etc. (Jap.-Eng.)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p339_14 varas (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p063_05 baras (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p341_34",
+    "label": "millet beer; beer, wine, alcoholic beverage",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p341_34 vava (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p342_40 vawa (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p348_03",
+    "label": "necklace of rectangular shell discs with beads between",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p348_03 vetseqel (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p085_25 ḍeqer (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p348_25",
+    "label": "fresh shoots of tree",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p348_25 vevu (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p348_22 veve (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p348_36",
+    "label": "ribs (OD variant viguat)",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p348_36 viduat (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p349_01 viguat (OD)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p069_11_a viduat (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p355_07",
+    "label": "sweet-potato (gen.); Ipomoea batatas",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p355_07 vurasi (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p355_10 vurati (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p356_10",
+    "label": "pale",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p356_10 vutjelaq (Q)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p312_34 vutselay (K)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p357_06",
+    "label": "chicken",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Eastern_p357_06 vuyu (T)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p124_35 kuka (K)"
+    ]
+   }
+  ],
+  "swadesh sets with no translation (label = the words)": [
+   "ferrell-paiwan:p202_02",
+   "ferrell-paiwan:p290_14"
   ],
   "records with parentheses or a slash in a word (no W tier written)": [
    "Ferrell_1982_Paiwan_Dictionary_Central_sketch_p19_022: ken(e)-",
