@@ -94,6 +94,8 @@ def v052_audio_single_file_mode_requires_start_end(
     Per the canonical spec:
       - If <AUDIO> has its own @file attribute, the whole referenced file
         IS the clip — start/end are NOT required.
+        If they are given, they say where the clip was cut from the
+        source recording (url or TEXT/@audio); see the schema.
       - If <AUDIO> has no @file attribute, the audio is shared across the
         XML (the file is named at TEXT/@audio); start and end pinpoint
         the clip within that file and are required (single-file mode).

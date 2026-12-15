@@ -249,7 +249,13 @@
     <xs:attribute name="start" type="xs:double">
       <xs:annotation>
         <xs:documentation>
-          Start offset in seconds within the referenced audio file.
+          Start, in seconds, of this element's stretch of its source
+          recording. The source recording is `url` if given; otherwise
+          the recording named by `TEXT/@audio` (a filename or URL, not
+          "segmented" or "diarized"); otherwise `file`. When `file` is
+          given and the source is another recording, `file` is the clip
+          cut from the source at `start`–`end`: inside `file` the
+          stretch runs from 0 to `end` − `start`.
           Typed `xs:double`, so non-numeric values fail at schema time.
         </xs:documentation>
       </xs:annotation>
@@ -257,8 +263,8 @@
     <xs:attribute name="end" type="xs:double">
       <xs:annotation>
         <xs:documentation>
-          End offset in seconds within the referenced audio file. Must
-          be greater than `start` (V054).
+          End, in seconds, of the same stretch of the source
+          recording (see `start`). Must be greater than `start` (V054).
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>

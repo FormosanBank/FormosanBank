@@ -83,10 +83,10 @@ regenerated catalogue, and a policy entry (POL-053).
 
 | Attribute | Use | Allowed values | Meaning |
 | --- | --- | --- | --- |
-| `end` | optional | `xs:double` | End offset in seconds within the referenced audio file. Must be greater than `start` (V054). |
+| `end` | optional | `xs:double` | End, in seconds, of the same stretch of the source recording (see `start`). Must be greater than `start` (V054). |
 | `file` | optional | `xs:string` | Name of the audio file this element refers to. Audio files are gitignored and fetched per corpus by `download_audio_data.sh`. |
 | `source` | optional | `xs:string` | Provenance of the recording — for example the video or broadcast a clip was extracted from. |
-| `start` | optional | `xs:double` | Start offset in seconds within the referenced audio file. Typed `xs:double`, so non-numeric values fail at schema time. |
+| `start` | optional | `xs:double` | Start, in seconds, of this element's stretch of its source recording. The source recording is `url` if given; otherwise the recording named by `TEXT/@audio` (a filename or URL, not "segmented" or "diarized"); otherwise `file`. When `file` is given and the source is another recording, `file` is the clip cut from the source at `start`–`end`: inside `file` the stretch runs from 0 to `end` − `start`. Typed `xs:double`, so non-numeric values fail at schema time. |
 | `url` | optional | `xs:string` | URL the audio can be fetched from, where it is addressed remotely rather than by filename. |
 
 39 attributes across 8 elements.
