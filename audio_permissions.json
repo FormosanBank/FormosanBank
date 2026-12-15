@@ -164,6 +164,24 @@
       ]
     },
     {
+      "permission_id": "ilrdf-tousvusvutu-kita",
+      "corpus": "ILRDF_Tousvusvutu_Kita",
+      "source": "Article recordings of the ILRDF magazines toʉsvʉsvʉtʉ and Kita!說族語 (the e-books' audio, joined into one recording per article)",
+      "status": "published_public",
+      "license": "CC BY-NC 4.0",
+      "hf_license": "cc-by-nc-4.0",
+      "version_basis": "latest_version_per_publication_policy",
+      "basis": "The XML is published in FormosanBank. Audio uses the XML license, and publication approval is recorded on the corresponding Basecamp corpus card.",
+      "xml_path": "Corpora/ILRDF_Tousvusvutu_Kita/XML",
+      "approval_record": "Corresponding FormosanBank corpus card in Basecamp",
+      "hf_repositories": [
+        {
+          "repo_id": "FormosanBank/ILRDF_Tousvusvutu_Kita",
+          "access": "public"
+        }
+      ]
+    },
+    {
       "permission_id": "ntu-formosan-grammar",
       "corpus": "NTUFormosanCorpus",
       "source": "NTU Formosan Corpus grammar recordings",
