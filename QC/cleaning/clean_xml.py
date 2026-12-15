@@ -427,6 +427,17 @@ def decode_entity_residue(
     return text
 
 
+#: POL-010's typographic apostrophes (the single-quote rows of swap_punctuation), all -> ASCII '.
+_APOSTROPHES = str.maketrans({c: "'" for c in "\u2018\u2019\u02c8`\u02bc\u02bb"})
+
+
+def straighten_root_apostrophes(text):
+    """S/@original_root names the word's root as its entry spells it (POL-065), so it gets the same POL-010 apostrophe
+    canonicalization the entry's FORM gets in clean_text; otherwise the root no longer matches its own entry and the
+    validator's root_exists rule (V167) fails. Only the apostrophes: the attribute is a comma-separated list."""
+    return text.translate(_APOSTROPHES)
+
+
 def swap_punctuation(text):
     """
     Replaces specific non-ASCII punctuation with their ASCII equivalents.
@@ -789,6 +800,14 @@ def analyze_and_modify_xml_file(
                                 for i, ch in enumerate(cleaned_form_text):
                                     if ch == "*":
                                         warnings.add("c022", xml_file, sentence.get("id"), ch, i)
+
+                    # The root a dictionary entry names must keep matching that root's own (cleaned) FORM.
+                    root_name = sentence.get("original_root")
+                    if root_name:
+                        straight = straighten_root_apostrophes(root_name)
+                        if straight != root_name:
+                            sentence.set("original_root", straight)
+                            modified = True
 
                     # Clean <TRANSL> elements
                     for transl in sentence.findall('TRANSL'):
