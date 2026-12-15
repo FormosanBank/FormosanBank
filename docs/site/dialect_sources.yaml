@@ -201,7 +201,28 @@ languages:
           - name: Madawdaw
             spellings: ["麻荖漏部落"]
             location: Chenggong Township
-            basis: The Council of Indigenous Peoples' community index lists Madawdaw under Coastal Amis (海岸阿美語), and the Taiwan Indigenous Peoples Encyclopedia says the same.
+            basis: >-
+              The Council of Indigenous Peoples' community index lists Madawdaw under Coastal Amis (海岸阿美語), and the Taiwan Indigenous Peoples Encyclopedia says the same.
+              The Namoh Rata (吳明義) dictionary labels entries 成功地區語 ("(Mw) 成功地區語(Madawdaw Dialect)(臺東縣成功鎮地區方言)" in its key);
+              maintainer decision, 2026-12-15, for those entries: "Coastal, subdialect per village", with the note "Memorialize on our dialects standardization page."
+          - name: 都歷
+            spellings: ["Torik"]
+            location: Chenggong Township (成功鎮), Taitung County
+            basis: >-
+              The Namoh Rata (吳明義) dictionary labels entries "Tr" (its key: "(Tr.) 都歷語(Torik Dialect)(臺東縣成功鎮都歷方言)").
+              Maintainer decision, 2026-12-15: "Coastal, subdialect per village", with the note "Memorialize on our dialects standardization page."
+          - name: 三仙
+            spellings: ["Pisirian"]
+            location: Chenggong Township (成功鎮), Taitung County
+            basis: >-
+              The Namoh Rata (吳明義) dictionary labels entries "Pr" (its key: "(Pr.) 三仙語(Pisirian Dialect)(臺東縣成功鎮三仙部落方言)").
+              Maintainer decision, 2026-12-15: "Coastal, subdialect per village", with the note "Memorialize on our dialects standardization page."
+          - name: 真柄
+            spellings: ["Makerahay"]
+            location: Changpin Township (長濱鄉), Taitung County
+            basis: >-
+              The Namoh Rata (吳明義) dictionary labels entries 真柄語 (its key: "(Mk) 真柄語(Makerahay Dialect)(臺東縣長濱鄉真柄部落方言)").
+              Maintainer decision, 2026-12-15: "Coastal, subdialect="真柄"", with the note "Memorialize on our dialects standardization page."
           - name: 豐濱
             basis: A place on the coast that the Cuerq & Pourrias dictionary uses as a label on a reading.
           - name: Tingalaw
