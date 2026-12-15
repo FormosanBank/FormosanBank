@@ -129,9 +129,29 @@ languages:
             from: the renaming notes of the 2024 official orthography (Ortho113.pdf, appendix p. 74), as recorded in QC/utilities/dialect_detector/hints.py
         villages:
           - name: 鳳林
-            basis: The Cuerq & Pourrias dictionary labels entries {F} 鳳林話 ("Fenglin speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+            spellings: ["鳳林鎮"]
+            location: Hualien County
+            basis: >-
+              The Cuerq & Pourrias dictionary labels entries {F} 鳳林話 ("Fenglin speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+              The government's table of the 42 official dialects (臺灣原住民族16族語42個方言之分布參考表) lists 鳳林鎮 under 秀姑巒阿美語.
           - name: 富田
-            basis: The Cuerq & Pourrias dictionary labels entries {T} 富田語 ("Futian speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+            spellings: ["Tafalong", "太巴塱", "Tafalog"]
+            location: 光復鄉 (Guangfu), Hualien County
+            basis: >-
+              The Cuerq & Pourrias dictionary labels entries {T} 富田語 ("Futian speech"); those entries were assigned to Xiuguluan by maintainer decision (2026-10-17).
+              The same book identifies the place as Tafalong ("Tafalog：花蓮縣光復鄉富田村"), as does Fey's dictionary ("tafalong" = 花蓮縣光復鄉富田部落名).
+              Maintainer decision, 2026-12-15, for the Namoh Rata (吳明義) dictionary's 太巴塱語 (Tafalong Dialect) and 馬太鞍語 (Fata'an Dialect) labels:
+              "Let's assume Tafalong and Fata'an are Xiuguluan, but use the subdialect mechanism as suggested", so the variety is kept as `subdialect`.
+              The government's table of the 42 official dialects lists 光復鄉 under 秀姑巒阿美語. Linguists classify differently: Glottolog and Tsuchida treat
+              Tavalong-Vata'an as a group of its own beside Central Amis.
+          - name: Fata'an
+            spellings: ["馬太鞍", "馬太安"]
+            location: 光復鄉 (Guangfu), Hualien County
+            basis: >-
+              Maintainer decision, 2026-12-15, for the Namoh Rata (吳明義) dictionary's 馬太鞍語 (Fata'an Dialect) label:
+              "Let's assume Tafalong and Fata'an are Xiuguluan, but use the subdialect mechanism as suggested", so the variety is kept as `subdialect`.
+              The government's table of the 42 official dialects lists 光復鄉 under 秀姑巒阿美語. The Cuerq & Pourrias dictionary places it in Guangfu
+              ("Fata'an：花蓮縣光復鄕馬太安村"). Linguists treat Tavalong-Vata'an as a group of its own (see 富田).
           - name: Fuyuan to Fuli
             basis: Fey's dictionary (introduction, printed p. 13) gives this as part of the range of its "Standard Central Dialect".
           - name: Fengbin to Iwan
