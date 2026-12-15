@@ -1775,7 +1775,7 @@
         <PHON kindOf="original">toŋiŋi</PHON>
         <FORM kindOf="standard">tongingi</FORM>
         <PHON kindOf="standard">toŋiŋi</PHON>
-        <TRANSL xml:lang="zho">老鼠</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">老鼠</TRANSL>
         <TRANSL xml:lang="eng" notes="collectively">mice</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_196.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/07-11.wav" start="0" end="1.12"/>
     </S>
@@ -1829,7 +1829,7 @@
         <PHON kindOf="original">ku[r|ɾ]ai</PHON>
         <FORM kindOf="standard">kurai</FORM>
         <PHON kindOf="standard">ku[r|ɾ]ai</PHON>
-        <TRANSL xml:lang="zho">蟲</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">蟲</TRANSL>
         <TRANSL xml:lang="eng" notes="collectively">insect</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_202.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/07-17.wav" start="0" end="0.99"/>
     </S>
@@ -2000,7 +2000,7 @@
         <PHON kindOf="original">sa[r|ɾ]unai</PHON>
         <FORM kindOf="standard">sarunai</FORM>
         <PHON kindOf="standard">sa[r|ɾ]unai</PHON>
-        <TRANSL xml:lang="zho">雄性</TRANSL>
+        <TRANSL xml:lang="zho" notes="動物">雄性</TRANSL>
         <TRANSL xml:lang="eng">male (animal)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_221.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/07-36.wav" start="0" end="1.6"/>
     </S>
@@ -2081,7 +2081,7 @@
         <PHON kindOf="original">nanakɨ</PHON>
         <FORM kindOf="standard">nanakʉ</FORM>
         <PHON kindOf="standard">nanakɨ</PHON>
-        <TRANSL xml:lang="zho">雌性</TRANSL>
+        <TRANSL xml:lang="zho" notes="動物">雌性</TRANSL>
         <TRANSL xml:lang="eng">female (animal)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_230.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/07-45.wav" start="0" end="1.17"/>
     </S>
@@ -4730,12 +4730,21 @@
         <TRANSL xml:lang="eng">hunting knife</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_519.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/16-06.wav" start="0" end="1.15"/>
     </S>
+    <S id="520">
+        <FORM kindOf="original" notes="Learning Vocab Level 4 | 通常掛在胸口">tapining</FORM>
+        <PHON kindOf="original">tapiniŋ</PHON>
+        <FORM kindOf="standard">tapining</FORM>
+        <PHON kindOf="standard">tapiniŋ</PHON>
+        <TRANSL xml:lang="zho">小刀</TRANSL>
+        <TRANSL xml:lang="eng">straight hunting knife</TRANSL>
+        <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_520.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/16-07.wav" start="0" end="2.85"/>
+    </S>
     <S id="521">
         <FORM kindOf="original" notes="Learning Vocab Level 2">niaracakanʉa</FORM>
         <PHON kindOf="original">nia[r|ɾ]aʦakanɨa</PHON>
         <FORM kindOf="standard">niaracakanʉa</FORM>
         <PHON kindOf="standard">nia[r|ɾ]aʦakanɨa</PHON>
-        <TRANSL xml:lang="zho">獵物</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">獵物</TRANSL>
         <TRANSL xml:lang="eng" notes="collectively">prey</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_521.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/16-08.wav" start="0" end="4.01"/>
     </S>
@@ -5128,6 +5137,33 @@
         <TRANSL xml:lang="zho">頭帶(女用背籃用)</TRANSL>
         <TRANSL xml:lang="eng">headband (for women's backpack)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_562.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/18-30.wav" start="0" end="1.48"/>
+    </S>
+    <S id="564">
+        <FORM kindOf="original" notes="Learning Vocab Level 4">siakisikisi ra'u</FORM>
+        <PHON kindOf="original">siakisikisi [r|ɾ]aʔu</PHON>
+        <FORM kindOf="standard">siakisikisi ra'u</FORM>
+        <PHON kindOf="standard">siakisikisi [r|ɾ]aʔu</PHON>
+        <TRANSL xml:lang="zho">刮苧麻</TRANSL>
+        <TRANSL xml:lang="eng">scrape ramie</TRANSL>
+        <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_564.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/18-32.wav" start="0" end="4.74"/>
+    </S>
+    <S id="565">
+        <FORM kindOf="original" notes="Learning Vocab Level 2">tapi</FORM>
+        <PHON kindOf="original">tapi</PHON>
+        <FORM kindOf="standard">tapi</FORM>
+        <PHON kindOf="standard">tapi</PHON>
+        <TRANSL xml:lang="zho">背簍；揹籃</TRANSL>
+        <TRANSL xml:lang="eng">bamboom back basket</TRANSL>
+        <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_565.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/19-01.wav" start="0" end="2.2"/>
+    </S>
+    <S id="566">
+        <FORM kindOf="original" notes="Learning Vocab Level 3">ca'a</FORM>
+        <PHON kindOf="original">ʦaʔa</PHON>
+        <FORM kindOf="standard">ca'a</FORM>
+        <PHON kindOf="standard">ʦaʔa</PHON>
+        <TRANSL xml:lang="zho">揹柴架</TRANSL>
+        <TRANSL xml:lang="eng">round bamboo basket</TRANSL>
+        <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_566.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/19-02.wav" start="0" end="2.37"/>
     </S>
     <S id="567">
         <FORM kindOf="original" notes="Learning Vocab Level 4">pasu</FORM>
@@ -5802,7 +5838,7 @@
         <PHON kindOf="original">a[r|ɾ]apanaʔɨa</PHON>
         <FORM kindOf="standard">arapana'ʉa</FORM>
         <PHON kindOf="standard">a[r|ɾ]apanaʔɨa</PHON>
-        <TRANSL xml:lang="zho">跑</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">跑</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">run</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_638.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/25-13.wav" start="0" end="2.11"/>
     </S>
@@ -5928,7 +5964,7 @@
         <PHON kindOf="original">matɨnɨsɨ</PHON>
         <FORM kindOf="standard">matʉnʉsʉ</FORM>
         <PHON kindOf="standard">matɨnɨsɨ</PHON>
-        <TRANSL xml:lang="zho">接</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">接</TRANSL>
         <TRANSL xml:lang="eng">call for</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_652.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/25-28.wav" start="0" end="2.47"/>
     </S>
@@ -5946,7 +5982,7 @@
         <PHON kindOf="original">makinai</PHON>
         <FORM kindOf="standard">makinai</FORM>
         <PHON kindOf="standard">makinai</PHON>
-        <TRANSL xml:lang="zho">向人家要</TRANSL>
+        <TRANSL xml:lang="zho" notes="東西">向人家要</TRANSL>
         <TRANSL xml:lang="eng">ask</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_654.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/25-30.wav" start="0" end="1.28"/>
     </S>
@@ -6237,7 +6273,7 @@
         <PHON kindOf="original">ma[r|ɾ]ivu[r|ɾ]aʔɨ</PHON>
         <FORM kindOf="standard">marivura'ʉ</FORM>
         <PHON kindOf="standard">ma[r|ɾ]ivu[r|ɾ]aʔɨ</PHON>
-        <TRANSL xml:lang="zho">打</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">打</TRANSL>
         <TRANSL xml:lang="eng">punch (e.g. people)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_684.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/26-08.wav" start="0" end="2.65"/>
     </S>
@@ -6361,7 +6397,7 @@
         <PHON kindOf="original">mava</PHON>
         <FORM kindOf="standard">mava</FORM>
         <PHON kindOf="standard">mava</PHON>
-        <TRANSL xml:lang="zho">揹</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">揹</TRANSL>
         <TRANSL xml:lang="eng">carry (somebody)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_697.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/26-21.wav" start="0" end="0.84"/>
     </S>
@@ -6496,14 +6532,14 @@
         <PHON kindOf="original">mava</PHON>
         <FORM kindOf="standard">mava</FORM>
         <PHON kindOf="standard">mava</PHON>
-        <TRANSL xml:lang="zho">揹</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">揹</TRANSL>
     </S>
     <S id="712">
         <FORM kindOf="original" notes="Learning Vocab Level 2">sovungu</FORM>
         <PHON kindOf="original">sovuŋu</PHON>
         <FORM kindOf="standard">sovungu</FORM>
         <PHON kindOf="standard">sovuŋu</PHON>
-        <TRANSL xml:lang="zho">分</TRANSL>
+        <TRANSL xml:lang="zho" notes="東西">分</TRANSL>
         <TRANSL xml:lang="eng">divide</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_712.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/26-36.wav" start="0" end="1.08"/>
     </S>
@@ -7345,7 +7381,7 @@
         <PHON kindOf="original">[r|ɾ]oimi</PHON>
         <FORM kindOf="standard">roimi</FORM>
         <PHON kindOf="standard">[r|ɾ]oimi</PHON>
-        <TRANSL xml:lang="zho">忘記</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">忘記</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">forget</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_804.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/28-05.wav" start="0" end="0.7"/>
     </S>
@@ -7920,7 +7956,7 @@
         <PHON kindOf="original">ma[r|ɾ]itanuku</PHON>
         <FORM kindOf="standard">maritanuku</FORM>
         <PHON kindOf="standard">ma[r|ɾ]itanuku</PHON>
-        <TRANSL xml:lang="zho">以杓汲水</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">以杓汲水</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">draw water with a ladle</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_864.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/30-27.wav" start="0" end="2.22"/>
     </S>
@@ -8044,7 +8080,7 @@
         <PHON kindOf="original">ʦumaʦa[r|ɾ]ɨʔɨ</PHON>
         <FORM kindOf="standard">cumacarʉ'ʉ</FORM>
         <PHON kindOf="standard">ʦumaʦa[r|ɾ]ɨʔɨ</PHON>
-        <TRANSL xml:lang="zho">醃漬</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">醃漬</TRANSL>
         <TRANSL xml:lang="eng">pickle</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_877.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/30-40.wav" start="0" end="1.64"/>
     </S>
@@ -8170,7 +8206,7 @@
         <PHON kindOf="original">tumatini</PHON>
         <FORM kindOf="standard">tumatini</FORM>
         <PHON kindOf="standard">tumatini</PHON>
-        <TRANSL xml:lang="zho">懸掛</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">懸掛</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">hang</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_891.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/30-55.wav" start="0" end="1.88"/>
     </S>
@@ -8934,7 +8970,7 @@
         <PHON kindOf="original">kaʦaua</PHON>
         <FORM kindOf="standard">kacaua</FORM>
         <PHON kindOf="standard">kaʦaua</PHON>
-        <TRANSL xml:lang="zho">眾多</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">眾多</TRANSL>
         <TRANSL xml:lang="eng">numerous</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_969.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/32-49.wav" start="0" end="0.97"/>
     </S>
@@ -9976,7 +10012,7 @@
         <PHON kindOf="original">ka[r|ɾ]a</PHON>
         <FORM kindOf="standard">kara</FORM>
         <PHON kindOf="standard">ka[r|ɾ]a</PHON>
-        <TRANSL xml:lang="zho">嗎</TRANSL>
+        <TRANSL xml:lang="zho" notes="用在問句">嗎</TRANSL>
         <TRANSL xml:lang="eng">(used in a question)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_1080.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/36-31.wav" start="0" end="0.73"/>
     </S>
@@ -9985,7 +10021,7 @@
         <PHON kindOf="original">sua</PHON>
         <FORM kindOf="standard">sua</FORM>
         <PHON kindOf="standard">sua</PHON>
-        <TRANSL xml:lang="zho">主格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">主格標記</TRANSL>
         <TRANSL xml:lang="eng">main marker (in all ethnic languages)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_1081.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/36-32.wav" start="0" end="0.83"/>
     </S>
@@ -9994,7 +10030,7 @@
         <PHON kindOf="original">na</PHON>
         <FORM kindOf="standard">na</FORM>
         <PHON kindOf="standard">na</PHON>
-        <TRANSL xml:lang="zho">受格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">受格標記</TRANSL>
         <TRANSL xml:lang="eng">marked (in all ethnic languages)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_1082.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/36-33.wav" start="0" end="0.78"/>
     </S>
@@ -10003,7 +10039,7 @@
         <PHON kindOf="original">ia</PHON>
         <FORM kindOf="standard">ia</FORM>
         <PHON kindOf="standard">ia</PHON>
-        <TRANSL xml:lang="zho">主題標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">主題標記</TRANSL>
         <TRANSL xml:lang="eng">genre marker (in all ethnic languages)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Kanakanavu_1083.wav" url="https://web.klokah.tw/vocabulary/audio/word/36/36-34.wav" start="0" end="0.6"/>
     </S>

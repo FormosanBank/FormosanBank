@@ -970,7 +970,7 @@
         <PHON kindOf="original">ɕimaq</PHON>
         <FORM kindOf="standard">simaq</FORM>
         <PHON kindOf="standard">ɕimaq</PHON>
-        <TRANSL xml:lang="zho">哪一個</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">哪一個</TRANSL>
         <TRANSL xml:lang="eng">which one</TRANSL>
     </S>
     <S id="70-2">
@@ -978,7 +978,7 @@
         <PHON kindOf="original">isaq</PHON>
         <FORM kindOf="standard">isaq</FORM>
         <PHON kindOf="standard">isaq</PHON>
-        <TRANSL xml:lang="zho">哪一個</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">哪一個</TRANSL>
         <TRANSL xml:lang="eng">which one</TRANSL>
     </S>
     <S id="70-3">
@@ -988,7 +988,7 @@
         <FORM kindOf="standard">ma'aq</FORM>
         <PHON kindOf="standard">maʔaq</PHON>
         <FORM kindOf="standard" ver="alt">ma-aq</FORM>
-        <TRANSL xml:lang="zho">哪一個</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">哪一個</TRANSL>
         <TRANSL xml:lang="eng">which one</TRANSL>
     </S>
     <S id="70-r1">
@@ -996,7 +996,7 @@
         <PHON kindOf="original">iisaq</PHON>
         <FORM kindOf="standard">i-isaq</FORM>
         <PHON kindOf="standard">iisaq</PHON>
-        <TRANSL xml:lang="zho">哪一個</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">哪一個</TRANSL>
         <TRANSL xml:lang="eng">which one</TRANSL>
     </S>
     <S id="71">
@@ -2660,7 +2660,7 @@
         <PHON kindOf="original">qamutis</PHON>
         <FORM kindOf="standard">qamutis</FORM>
         <PHON kindOf="standard">qamutis</PHON>
-        <TRANSL xml:lang="zho">老鼠</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">老鼠</TRANSL>
         <TRANSL xml:lang="eng" notes="collectively">mice</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_196.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/07-11.wav" start="0" end="0.82"/>
     </S>
@@ -2731,7 +2731,7 @@
         <PHON kindOf="original">ivutað</PHON>
         <FORM kindOf="standard">ivutaz</FORM>
         <PHON kindOf="standard">ivutað</PHON>
-        <TRANSL xml:lang="zho">蟲</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">蟲</TRANSL>
         <TRANSL xml:lang="eng" notes="collectively">insect</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_202.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/07-17.wav" start="0" end="0.8"/>
     </S>
@@ -2956,7 +2956,7 @@
         <PHON kindOf="original">pantauʔan</PHON>
         <FORM kindOf="standard">pantau'an</FORM>
         <PHON kindOf="standard">pantauʔan</PHON>
-        <TRANSL xml:lang="zho">雄性</TRANSL>
+        <TRANSL xml:lang="zho" notes="動物">雄性</TRANSL>
         <TRANSL xml:lang="eng">male (animal)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_221.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/07-36.wav" start="0" end="0.87"/>
     </S>
@@ -2965,7 +2965,7 @@
         <PHON kindOf="original">pantoan</PHON>
         <FORM kindOf="standard">pantoan</FORM>
         <PHON kindOf="standard">pantoan</PHON>
-        <TRANSL xml:lang="zho">雄性</TRANSL>
+        <TRANSL xml:lang="zho" notes="動物">雄性</TRANSL>
         <TRANSL xml:lang="eng">male (animal)</TRANSL>
     </S>
     <S id="222">
@@ -3093,7 +3093,7 @@
         <PHON kindOf="original">istina</PHON>
         <FORM kindOf="standard">istina</FORM>
         <PHON kindOf="standard">istina</PHON>
-        <TRANSL xml:lang="zho">雌性</TRANSL>
+        <TRANSL xml:lang="zho" notes="動物">雌性</TRANSL>
         <TRANSL xml:lang="eng">female (animal)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_230.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/07-45.wav" start="0" end="0.87"/>
     </S>
@@ -3102,7 +3102,7 @@
         <PHON kindOf="original">istinaað</PHON>
         <FORM kindOf="standard">istina-az</FORM>
         <PHON kindOf="standard">istinaað</PHON>
-        <TRANSL xml:lang="zho">雌性</TRANSL>
+        <TRANSL xml:lang="zho" notes="動物">雌性</TRANSL>
         <TRANSL xml:lang="eng">female (animal)</TRANSL>
     </S>
     <S id="231">
@@ -3524,28 +3524,14 @@
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_263.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/08-13.wav" start="0" end="0.83"/>
     </S>
     <S id="264">
-        <FORM kindOf="original" notes="Learning Vocab Level 4 | talum 箭竹">kakunanan</FORM>
+        <FORM kindOf="original" notes="Learning Vocab Level 4">kakunanan</FORM>
         <PHON kindOf="original">kakunanan</PHON>
+        <FORM kindOf="original" ver="alt">kankunanan</FORM>
         <FORM kindOf="standard">kakunanan</FORM>
         <PHON kindOf="standard">kakunanan</PHON>
-        <TRANSL xml:lang="zho">竹子（桂竹）</TRANSL>
-        <TRANSL xml:lang="eng">bamboo (makino bamboo)</TRANSL>
-    </S>
-    <S id="264-2">
-        <FORM kindOf="original" notes="Learning Vocab Level 4">takan</FORM>
-        <PHON kindOf="original">takan</PHON>
-        <FORM kindOf="standard">takan</FORM>
-        <PHON kindOf="standard">takan</PHON>
-        <TRANSL xml:lang="zho">竹子（麻竹）</TRANSL>
-        <TRANSL xml:lang="eng">bamboo (ma bamboo)</TRANSL>
-    </S>
-    <S id="264-3">
-        <FORM kindOf="original" notes="Learning Vocab Level 4">talum</FORM>
-        <PHON kindOf="original">talum</PHON>
-        <FORM kindOf="standard">talum</FORM>
-        <PHON kindOf="standard">talum</PHON>
-        <TRANSL xml:lang="zho">竹子（箭竹）</TRANSL>
-        <TRANSL xml:lang="eng">bamboo (arrow bamboo)</TRANSL>
+        <FORM kindOf="standard" ver="alt">kankunanan</FORM>
+        <TRANSL xml:lang="zho">竹子(桂竹)</TRANSL>
+        <TRANSL xml:lang="eng">bamboo</TRANSL>
     </S>
     <S id="264-r1">
         <FORM kindOf="original" notes="ePark remark">batakan</FORM>
@@ -3555,6 +3541,13 @@
         <TRANSL xml:lang="zho">麻竹</TRANSL>
     </S>
     <S id="264-r2">
+        <FORM kindOf="original" notes="ePark remark">talum</FORM>
+        <PHON kindOf="original">talum</PHON>
+        <FORM kindOf="standard">talum</FORM>
+        <PHON kindOf="standard">talum</PHON>
+        <TRANSL xml:lang="zho">箭竹</TRANSL>
+    </S>
+    <S id="264-r3">
         <FORM kindOf="original" notes="ePark remark">kaunan</FORM>
         <PHON kindOf="original">kaunan</PHON>
         <FORM kindOf="standard">kaunan</FORM>
@@ -5385,7 +5378,7 @@
         <PHON kindOf="original">huhul</PHON>
         <FORM kindOf="standard">huhul</FORM>
         <PHON kindOf="standard">huhul</PHON>
-        <TRANSL xml:lang="zho">洞穴</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">洞穴</TRANSL>
         <TRANSL xml:lang="eng">cave</TRANSL>
     </S>
     <S id="389-2">
@@ -5393,7 +5386,7 @@
         <PHON kindOf="original">luak</PHON>
         <FORM kindOf="standard">luak</FORM>
         <PHON kindOf="standard">luak</PHON>
-        <TRANSL xml:lang="zho">洞穴</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">洞穴</TRANSL>
         <TRANSL xml:lang="eng">cave</TRANSL>
     </S>
     <S id="390">
@@ -7206,7 +7199,7 @@
         <PHON kindOf="original">titi</PHON>
         <FORM kindOf="standard">titi</FORM>
         <PHON kindOf="standard">titi</PHON>
-        <TRANSL xml:lang="zho">獵物</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">獵物</TRANSL>
         <TRANSL xml:lang="eng" notes="collectively">prey</TRANSL>
     </S>
     <S id="521-2">
@@ -7214,7 +7207,7 @@
         <PHON kindOf="original">qinanup</PHON>
         <FORM kindOf="standard">qinanup</FORM>
         <PHON kindOf="standard">qinanup</PHON>
-        <TRANSL xml:lang="zho">獵物</TRANSL>
+        <TRANSL xml:lang="zho" notes="統稱">獵物</TRANSL>
         <TRANSL xml:lang="eng" notes="collectively">prey</TRANSL>
     </S>
     <S id="522">
@@ -8920,7 +8913,7 @@
         <PHON kindOf="original">tindaŋkula</PHON>
         <FORM kindOf="standard">tindangkula</FORM>
         <PHON kindOf="standard">tindaŋkula</PHON>
-        <TRANSL xml:lang="zho">跑</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">跑</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">run</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_640.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/25-13.wav" start="0" end="1.55"/>
     </S>
@@ -9137,7 +9130,7 @@
         <PHON kindOf="original">anpasduu</PHON>
         <FORM kindOf="standard">anpasduu</FORM>
         <PHON kindOf="standard">anpasduu</PHON>
-        <TRANSL xml:lang="zho">接</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">接</TRANSL>
         <TRANSL xml:lang="eng">call for</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_655.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/25-28.wav" start="0" end="0.95"/>
     </S>
@@ -9157,7 +9150,7 @@
         <PHON kindOf="original">makisaiv</PHON>
         <FORM kindOf="standard">makisaiv</FORM>
         <PHON kindOf="standard">makisaiv</PHON>
-        <TRANSL xml:lang="zho">向人家要</TRANSL>
+        <TRANSL xml:lang="zho" notes="東西">向人家要</TRANSL>
         <TRANSL xml:lang="eng">ask</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_657.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/25-30.wav" start="0" end="0.96"/>
     </S>
@@ -9647,7 +9640,7 @@
         <PHON kindOf="original">maludaq</PHON>
         <FORM kindOf="standard">maludaq</FORM>
         <PHON kindOf="standard">maludaq</PHON>
-        <TRANSL xml:lang="zho">打</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">打</TRANSL>
         <TRANSL xml:lang="eng">punch (e.g. people)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_687.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/26-08.wav" start="0" end="1.34"/>
     </S>
@@ -9844,7 +9837,7 @@
         <PHON kindOf="original">mama</PHON>
         <FORM kindOf="standard">mama</FORM>
         <PHON kindOf="standard">mama</PHON>
-        <TRANSL xml:lang="zho">揹</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">揹</TRANSL>
         <TRANSL xml:lang="eng">carry (somebody)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_700.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/26-21.wav" start="0" end="0.69"/>
     </S>
@@ -10031,7 +10024,7 @@
         <PHON kindOf="original">maquɕil</PHON>
         <FORM kindOf="standard">maqusil</FORM>
         <PHON kindOf="standard">maquɕil</PHON>
-        <TRANSL xml:lang="zho">分</TRANSL>
+        <TRANSL xml:lang="zho" notes="東西">分</TRANSL>
         <TRANSL xml:lang="eng">divide</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_715.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/26-36.wav" start="0" end="1.56"/>
     </S>
@@ -11265,7 +11258,7 @@
         <FORM kindOf="standard">ma'un</FORM>
         <PHON kindOf="standard">maʔun</PHON>
         <FORM kindOf="standard" ver="alt">ma-un</FORM>
-        <TRANSL xml:lang="zho">吃</TRANSL>
+        <TRANSL xml:lang="zho" notes="東西">吃</TRANSL>
         <TRANSL xml:lang="eng">eat</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_799.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/27-15.wav" start="0" end="0.72"/>
     </S>
@@ -11373,7 +11366,7 @@
         <PHON kindOf="original">ɕipuŋul</PHON>
         <FORM kindOf="standard">sipungul</FORM>
         <PHON kindOf="standard">ɕipuŋul</PHON>
-        <TRANSL xml:lang="zho">忘記</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">忘記</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">forget</TRANSL>
     </S>
     <S id="807-2">
@@ -11383,7 +11376,7 @@
         <FORM kindOf="standard">panpungul</FORM>
         <PHON kindOf="standard">panpuŋul</PHON>
         <FORM kindOf="standard" ver="alt">panpungulav</FORM>
-        <TRANSL xml:lang="zho">忘記</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">忘記</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">forget</TRANSL>
     </S>
     <S id="807-r1">
@@ -11391,7 +11384,7 @@
         <PHON kindOf="original">ɕipuŋulav</PHON>
         <FORM kindOf="standard">sipungulav</FORM>
         <PHON kindOf="standard">ɕipuŋulav</PHON>
-        <TRANSL xml:lang="zho">忘記</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">忘記</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">forget</TRANSL>
     </S>
     <S id="808">
@@ -12307,7 +12300,7 @@
         <PHON kindOf="original">mahasul</PHON>
         <FORM kindOf="standard">mahasul</FORM>
         <PHON kindOf="standard">mahasul</PHON>
-        <TRANSL xml:lang="zho">以杓汲水</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">以杓汲水</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">draw water with a ladle</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_867.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/30-27.wav" start="0" end="1.0"/>
     </S>
@@ -12500,7 +12493,7 @@
         <FORM kindOf="standard">mapitbu</FORM>
         <PHON kindOf="standard">mapitbu</PHON>
         <FORM kindOf="standard" ver="alt">maputbu</FORM>
-        <TRANSL xml:lang="zho">醃漬</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">醃漬</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">pickle</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_880.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/30-40.wav" start="0" end="1.05"/>
     </S>
@@ -12509,7 +12502,7 @@
         <PHON kindOf="original">mapinqeðu</PHON>
         <FORM kindOf="standard">mapinqezu</FORM>
         <PHON kindOf="standard">mapinqeðu</PHON>
-        <TRANSL xml:lang="zho">醃漬</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">醃漬</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">pickle</TRANSL>
     </S>
     <S id="881">
@@ -12693,7 +12686,7 @@
         <PHON kindOf="original">mavilis</PHON>
         <FORM kindOf="standard">mavilis</FORM>
         <PHON kindOf="standard">mavilis</PHON>
-        <TRANSL xml:lang="zho">懸掛</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">懸掛</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">hang</TRANSL>
     </S>
     <S id="895-2">
@@ -12701,7 +12694,7 @@
         <PHON kindOf="original">makaiha</PHON>
         <FORM kindOf="standard">makaiha</FORM>
         <PHON kindOf="standard">makaiha</PHON>
-        <TRANSL xml:lang="zho">懸掛</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">懸掛</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">hang</TRANSL>
     </S>
     <S id="895-r1">
@@ -12709,7 +12702,7 @@
         <PHON kindOf="original">makeha</PHON>
         <FORM kindOf="standard">makeha</FORM>
         <PHON kindOf="standard">makeha</PHON>
-        <TRANSL xml:lang="zho">懸掛</TRANSL>
+        <TRANSL xml:lang="zho" notes="祈使">懸掛</TRANSL>
         <TRANSL xml:lang="eng" notes="imperatives">hang</TRANSL>
     </S>
     <S id="896">
@@ -13805,7 +13798,7 @@
         <PHON kindOf="original">papia</PHON>
         <FORM kindOf="standard">papia</FORM>
         <PHON kindOf="standard">papia</PHON>
-        <TRANSL xml:lang="zho">眾多</TRANSL>
+        <TRANSL xml:lang="zho" notes="人">眾多</TRANSL>
         <TRANSL xml:lang="eng">numerous</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_974.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/32-49.wav" start="0" end="0.7"/>
     </S>
@@ -15574,7 +15567,7 @@
         <PHON kindOf="original">a</PHON>
         <FORM kindOf="standard">a</FORM>
         <PHON kindOf="standard">a</PHON>
-        <TRANSL xml:lang="zho">主格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">主格標記</TRANSL>
         <TRANSL xml:lang="eng">main marker (in all ethnic languages)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_1087.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/36-32.wav" start="0" end="0.35"/>
     </S>
@@ -15583,7 +15576,7 @@
         <PHON kindOf="original">ka</PHON>
         <FORM kindOf="standard">ka</FORM>
         <PHON kindOf="standard">ka</PHON>
-        <TRANSL xml:lang="zho">主格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">主格標記</TRANSL>
         <TRANSL xml:lang="eng">main marker (in all ethnic languages)</TRANSL>
     </S>
     <S id="1088">
@@ -15591,7 +15584,7 @@
         <PHON kindOf="original">ðakuʔun</PHON>
         <FORM kindOf="standard">zaku'un</FORM>
         <PHON kindOf="standard">ðakuʔun</PHON>
-        <TRANSL xml:lang="zho">受格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">受格標記</TRANSL>
         <TRANSL xml:lang="eng">marked (in all ethnic languages)</TRANSL>
         <AUDIO file="xue_xi_ci_biao_learning_vocabulary_Luanqun_Bunun_1088.wav" url="https://web.klokah.tw/vocabulary/audio/word/21/36-33.wav" start="0" end="1.56"/>
     </S>
@@ -15600,7 +15593,7 @@
         <PHON kindOf="original">un</PHON>
         <FORM kindOf="standard">un</FORM>
         <PHON kindOf="standard">un</PHON>
-        <TRANSL xml:lang="zho">受格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">受格標記</TRANSL>
         <TRANSL xml:lang="eng">marked (in all ethnic languages)</TRANSL>
     </S>
     <S id="1088-r2">
@@ -15608,7 +15601,7 @@
         <PHON kindOf="original">kun</PHON>
         <FORM kindOf="standard">kun</FORM>
         <PHON kindOf="standard">kun</PHON>
-        <TRANSL xml:lang="zho">受格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">受格標記</TRANSL>
         <TRANSL xml:lang="eng">marked (in all ethnic languages)</TRANSL>
     </S>
     <S id="1089">
@@ -15616,7 +15609,7 @@
         <PHON kindOf="original">i</PHON>
         <FORM kindOf="standard">i</FORM>
         <PHON kindOf="standard">i</PHON>
-        <TRANSL xml:lang="zho">屬格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">屬格標記</TRANSL>
         <TRANSL xml:lang="eng">genre marker (in all ethnic languages)</TRANSL>
     </S>
     <S id="1089-2">
@@ -15624,7 +15617,7 @@
         <PHON kindOf="original">ki</PHON>
         <FORM kindOf="standard">ki</FORM>
         <PHON kindOf="standard">ki</PHON>
-        <TRANSL xml:lang="zho">屬格標記</TRANSL>
+        <TRANSL xml:lang="zho" notes="各族用語">屬格標記</TRANSL>
         <TRANSL xml:lang="eng">genre marker (in all ethnic languages)</TRANSL>
     </S>
     <S id="1090">
