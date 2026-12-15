@@ -357,7 +357,13 @@ For a segment within one document-level recording, set `TEXT/@audio` and provide
 </TEXT>
 ```
 
-For separate clips, use `file`. Start and end may describe the used region of that clip:
+For separate clips, use `file`. If the clip was cut from a longer recording, `start` and `end` say where it was cut: they are positions in that longer recording (named by `url`, or by `TEXT/@audio`), not in the clip, which itself runs from 0 to `end` − `start`:
+
+```xml
+<AUDIO url="https://example.org/story.mp3" start="3.05" end="6.98" file="story_S1.mp3"/>
+```
+
+If the clip is a recording of its own, give `start="0"` and `end` = its length, or leave both out:
 
 ```xml
 <AUDIO start="0" end="4.23" file="sentence1.wav"/>
