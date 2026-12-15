@@ -815,6 +815,12 @@ the same value.** A word-list slot recorded in 42 dialects, or a sentence of a
 text translated into several languages, is one item with one identifier,
 whatever the files' own `id`s are.
 
+- **The identifier records the source's own claim.** It goes only on items that
+  the creator of a resource explicitly marked as equivalents across languages or
+  dialects: the same slot of a word list, the same item of a lesson, a
+  dictionary's own cross-reference. FormosanBank never assigns one by matching
+  items itself, and never links items of one source to those of another: each
+  set comes from one source.
 - Values are `<set>:<key>`, where the key is the source's own key wherever the
   source has one (e.g. `epark-vocabulary:05-07`, the item code in the ePark
   vocabulary's audio URLs).
@@ -839,7 +845,10 @@ or English translations of parallel items should be highly similar (>80%
 overlap). This is a soft warning."* He approved the design (registry, sets
 list, `set:key` values, the three checks below) on 2026-12-13, and named the
 attribute on 2026-12-15: *"OK, let's use `swadesh_id`. Go ahead and build
-it."*
+it."* On what it claims (2026-12-15): *"The swadesh_id is a claim that the
+creator of some resource explicitly marked two or more items as being
+cross-language/dialect equivalents. We make no assumptions about whether these
+match other items in other source!"*
 
 Enforced as HARD **V174** (`swadesh_id_registered`) in `validate_xml.py`, and by
 `validate_swadesh.py`: HARD **V175** (`swadesh_registry_valid`, each id listed
