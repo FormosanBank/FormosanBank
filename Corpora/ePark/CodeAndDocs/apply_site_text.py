@@ -26,7 +26,14 @@ The maintainer's words (decision page "ePark Update List"):
   be careful about glottal stops. Obviously we are still using '."; r10-r2 chose "Take all except Wutai Rukai"
   (1,243); r11-wr chose "Take the site's text for all 332" (Wutai Rukai). The card said: "Taking a sentence means
   taking the site's word list for it too."
-Punctuation-only and spacing-only differences elsewhere are not taken (no ruling takes them). The site's text is
+- Missed site changes (decision page "ePark re-port: build questions", round 10, 2026-12-15): the 2026-12-11
+  comparison covered only some dialects of the culture, contextual-language, reading-writing and essay sections; the
+  2026-12-12 scrape covers all 42, and these rows come from it. r10-site-spell chose "Apply r10-h to these too (take
+  the site's text)" (1,854, 2024 spelling only); r10-site-other chose "Take them all, as r10-m2" (1,815 other letter
+  changes); r10-site-wdiv chose "Take the site's word division" (291); r10-site-punct chose "Take only the 9
+  improvements and 34 quote fixes, as r10-r1" (43 of the 3,605 punctuation-only changes; of the rest, 3,045 end
+  identical after cleaning and 517 are not taken). One more Duda Seediq sentence is under r6-h.
+Other punctuation-only and spacing-only differences are not taken (no ruling takes them). The site's text is
 trimmed and runs of spaces made one, and in a site word row (one word) the spaces around a slash are dropped, in the
 word and in the sentence ('mimia / mimza' -> 'mimia/mimza', Tsou S 9), so step 10b treats it like any other slash
 alternative; the maintainer's words on the vocabulary card r13-v-space: "spaces at the edges and around / are not
