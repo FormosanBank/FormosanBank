@@ -25,6 +25,13 @@ Four W entries whose definition names Tjimul (三地), a Northern village, are i
 a file of their own with `dialect="Northern"`
 (`CodeAndDocs/source/dialect_overrides.tsv`).
 
+A margin word printed with no mark and no meaning of its own (no definition,
+or only a pointer such as `(= OD {pitsuq})`), under which every line carries
+one and the same other mark, is filed under that mark: Ferrell prints it to
+hold that source's derived forms, and the mark is on each line under it.
+`pitseq (= OD pitsuq)`, with only `W ma-pitse-pitseq` "jointed" under it, is a
+W record. 449 margin words are filed this way (W 336, Q 110, T 2, OD 1).
+
 `subdialect` is used only where one file holds several sources: in
 the two unknown-dialect files, on every FORM and TRANSL. A line printed with
 two marks (`T/Q`, `W-OD`) is one record per mark.
@@ -105,6 +112,7 @@ PL."
 - **One headword has its infix notation corrected:** the book prints `ts/maɫeqiɫ-an` ("to be stubborn, hard-headed", p. 306) with one slash, where an infix is written between two; the entry is `ts<m>aɫeqiɫ-an`, with the printed form in its note (`headword_rulings.tsv`).
 - **The W forms are in Whitehorn's cross-dialect spelling.** Whitehorn wrote one spelling for all dialects: by his own account he took "the commonest combination - i.e. velar (k) and uvular (q) - ... as standard", and "where the north-west dialects have the fricative in final position, other dialects have the continuant". So a W form, and the PHON generated from it, shows that standard spelling (q, final w) and not how his north-western speakers pronounced the word (glottal stop, final v). The conversion to the standard orthography changes Ferrell's letters only and does not undo this.
 - **References to other entries are notes, not translation.** A bracketed pointer after a definition (`prison (cf. qatsang pigpen)`, `to lick (= djilaq)`, `flag, banner (see laya)`) is the FORM's note, and the translation is the English definition alone. A line that prints only such a pointer (`aqup (see pinaqup wash face)`) has no translation. Paiwan words used inside English text or an English comment stay in the translation.
+- **Four words are both Central and W.** The grammar sketch is taken to describe Kulalao, so its single words are Central records. Four of them, `ɫakev`, `laub`, `retjretj` and `rezrez`, are also dictionary margin words printed with no mark of their own and only W lines under them, which are filed W. The corpus therefore takes both Central and W to have these forms, and each has a record in both files.
 
 ## Reproduction and processing
 
@@ -149,6 +157,7 @@ The inputs, all in `CodeAndDocs/source/`:
 | `alternate_spellings.tsv` | printed alternate spellings, written as `ver="alt"` FORMs (4) |
 | `dialect_overrides.tsv` | records filed under a dialect other than their mark's (4) |
 | `affix_rulings.tsv` | short bound forms judged an affix or an entry, one by one |
+| `swadesh_rulings.tsv` | Ferrell's equivalence statements decided one by one: a pair kept or left out, or the record a word means (7) |
 
 Every correction table is checked against the text it was made on: the build
 stops if a row no longer matches.
@@ -207,7 +216,9 @@ stops if a row no longer matches.
      record of its own in that source's file (494 definitions, 500 records). A
      line printed with two source marks (`T/Q`) is one record per mark (8).
    - Each record is filed by its source mark (see Languages and dialects); 4
-     records are filed by `dialect_overrides.tsv`.
+     records are filed by `dialect_overrides.tsv`, and the records of 449
+     unmarked margin words by the one mark of the lines under them (with the
+     record made for the left side of `zanay : tjuzanay`).
    - A line of more than one word goes to the phrase file of its dialect
      (733). The phrase files are not `dictionary="yes"` and carry no root.
    - Numbered homograph headings (`abar (1)`, `abar (2)`) keep their number as
@@ -224,8 +235,8 @@ stops if a row no longer matches.
    either edge, or is an infix alone, gets `bound="yes"`.
 
    *Words and morphemes.*
-   - Every record has a W tier, one W per word of its form (15,046 W in
-     13,349 records). A token with no letter (`...`) is not a word.
+   - Every record has a W tier, one W per word of its form (15,050 W in
+     13,353 records). A token with no letter (`...`) is not a word.
    - A word Ferrell writes with morpheme boundaries gets an M tier from them
      (7,626 words, 19,024 M): `ri-adam-an` gives `ri`, `adam`, `an`; an infix
      gives the host with `-` where the infix goes, then the infix:
@@ -266,9 +277,9 @@ stops if a row no longer matches.
      have the word-by-word gloss line the sketch prints, as glosses of their
      W tier. The others have a W tier without glosses.
    - Its glossed single words join the Central dictionary file: 156 that
-     repeat an entry's form and translation are dropped; 321 add their
+     repeat an entry's form and translation are dropped; 317 add their
      translation to the entry with the same form
-     (`notes="grammar sketch, printed p. N"`); 256 are entries of their own,
+     (`notes="grammar sketch, printed p. N"`); 260 are entries of their own,
      with no root. Where a form has several entries, the word goes to the one
      with that meaning (12) or becomes a new entry (8).
    - Not included: 335 forms listed without a gloss and 133 with no gloss or
@@ -277,8 +288,27 @@ stops if a row no longer matches.
      the dialect-comparison table; 14 analysis formulas; 10 starred forms; 4
      words given only as "in various dialects".
 
+   *Cross-dialect equivalents* (`swadesh_id`, POL-069). Where Ferrell states
+   that a word of one source is another source's word for the same thing, the
+   records of both get one `swadesh_id`, `ferrell-paiwan:<line>` (the printed
+   line of the set's first statement). The statements counted:
+   `(= {X})`, a source mark before the word (`(W {X})`, `(OD variant {X})`),
+   `(cf. {X} ibid.)`, `(other dialects {X})`, `(see variants T {X}, W {Y})`,
+   and `; W {X}` outside brackets; a bare `(cf. {X})` is not counted. The
+   other word's source is the mark printed before it, else the marks it is
+   printed with. A word with several records is matched by the source named,
+   then by meaning (English words in common, plurals folded); the pairs
+   decided one by one are in `swadesh_rulings.tsv`. Statements chain into sets.
+   No other source is consulted: the identifier records only Ferrell's own
+   claim. 145 statements name a word of another source; 133 are used, giving
+   102 sets of 2 to 5 records (248 records). Left out: 8 with no record at one
+   end, 1 whose two words are from one source once filed, and 3 by
+   `swadesh_rulings.tsv`. The sets and their
+   labels are listed in `build_report.json` (`swadesh sets`); the labels go to
+   `QC/validation/swadesh_registry.tsv`.
+
    It writes `rejected.tsv` (every source line with no record of its own, and
-   why: 1,325) and `build_report.json`.
+   why: 1,321) and `build_report.json`.
 2. **`QC/cleaning/clean_xml.py`**: the shared cleaning. Its report is kept out
    of `XML/`.
 3. **`QC/utilities/standardize.py --tsv_path Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv --segmented-without-m-tier`**:
