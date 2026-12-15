@@ -808,6 +808,60 @@ fix."*
 Enforced as SOFT finding **V173** (`file_audio_beside_sentence_audio`) in
 `validate_xml.py`.
 
+### POL-069 · RULED · 2026-12-15 · items that are the same across languages
+**An S or W that is the same item as an S or W in another language, dialect or
+corpus carries an optional `swadesh_id`, and every one of those items carries
+the same value.** A word-list slot recorded in 42 dialects, or a sentence of a
+text translated into several languages, is one item with one identifier,
+whatever the files' own `id`s are.
+
+- **The identifier records the source's own claim.** It goes only on items that
+  the creator of a resource explicitly marked as equivalents across languages or
+  dialects: the same slot of a word list, the same item of a lesson, a
+  dictionary's own cross-reference. FormosanBank never assigns one by matching
+  items itself, and never links items of one source to those of another: each
+  set comes from one source.
+- Values are `<set>:<key>`, where the key is the source's own key wherever the
+  source has one (e.g. `epark-vocabulary:05-07`, the item code in the ePark
+  vocabulary's audio URLs).
+- Every value is a row of `QC/validation/swadesh_registry.tsv` (`swadesh_id`,
+  `set`, `label`), listed once; each set is a row of
+  `QC/validation/swadesh_sets.tsv` (`set`, `corpora`, `key_source`,
+  `description`). A new set, or a new item in one, is added there first.
+- Several items in one file may share a value (e.g. the alternatives of one
+  vocabulary entry, split into separate S). A dialect that lacks an item simply
+  has no S carrying its value.
+- The translations of the items sharing a value should agree: in at least one
+  language, at least 80% overlap with that language's most common translation.
+  Each language is compared only with itself; text in Chinese, Japanese or
+  Korean script counts characters, other text counts words; English leaves out
+  to/a/an/the/be/of and anything in parentheses; the shared units are divided
+  by the shorter of the two translations.
+
+Maintainer (2026-12-13): *"Let's start a bankwide-mechanism for parallel
+corpora. There will need to be a registry in FormosanBank QC: a list of unique
+identifiers. We'll need an optional attribute for any S or W that can contain
+an identifier. All items in any language that are undestood to be
+cross-linguistic/-dialect equivalents should share the same value for that
+identifier."* *"We will obviously need validators on uniqueness."* *"Mandarin
+or English translations of parallel items should be highly similar (>80%
+overlap). This is a soft warning."* He approved the design (registry, sets
+list, `set:key` values, the three checks below) on 2026-12-13, and named the
+attribute on 2026-12-15: *"OK, let's use `swadesh_id`. Go ahead and build
+it."* On what it claims (2026-12-15): *"The swadesh_id is a claim that the
+creator of some resource explicitly marked two or more items as being
+cross-language/dialect equivalents. We make no assumptions about whether these
+match other items in other source!"* On the measure (2026-12-15, decision
+page): chose *"B. Divide by the shorter translation"*, note *"But drop
+to/a/an/the/be/of and parentheses from English."*; and *"Every translation
+language, each compared with itself"*.
+
+Enforced as HARD **V174** (`swadesh_id_registered`) in `validate_xml.py`, and by
+`validate_swadesh.py`: HARD **V175** (`swadesh_registry_valid`, each id listed
+once as `<set>:<key>` with a known set and a label) and SOFT **V176**
+(`swadesh_translations_agree`, an item none of whose translations reaches
+80%). V176 compares items across the whole bank.
+
 ---
 
 ## 4. Process

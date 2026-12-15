@@ -68,6 +68,7 @@ The validator suite is a **staged pipeline** of separate executables that share 
 | 1 | `QC/validation/validate_dialect.py` | (n/a — informational) | Prints a `(xml:lang, dialect) -> count` summary. Run right after `validate_xml.py`; requires human eyeballing to confirm the distribution looks right. |
 | 2 | `QC/validation/validate_glosses.py` | `QC/validation/rules/gloss.py` | Gloss artifacts: V060–V065. SOFT rules emit warnings; HARD rules cause nonzero exit. |
 | 2 | `QC/validation/validate_text.py` | `QC/validation/rules/text.py` | Text content of `FORM`/`TRANSL`: punctuation, character set, null/segmentation markers (consolidated the retired `validate_punct.py` + `non_ascii_counts.py` in B9.4). |
+| 2 | `QC/validation/validate_swadesh.py` | `QC/validation/rules/swadesh.py` | `swadesh_id` (POL-069): the registry is valid (V175, HARD) and the items sharing an id, across the whole bank, have Mandarin or English translations that agree at least 80% (V176, SOFT). Run it on any corpus that carries `swadesh_id`; `--path` adds a dev repo's XML to the published items. V174 (every id used is registered) runs in `validate_xml.py`. |
 
 Gloss validation can be **run on any corpus**, including unsegmented ones — rules naturally no-op when iterating empty `W`/`M` lists. SOFT rules (V060/V061/V065) are review-not-gate: they surface candidate cleanups without blocking the build.
 

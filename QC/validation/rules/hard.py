@@ -20,6 +20,7 @@ from QC.validation._corpus_index import CorpusIndex
 from QC.validation._dialect_inventory import valid_dialects
 from QC.validation._finding import Finding, Severity
 from QC.validation._rights import load_rights_vocabulary
+from QC.validation._swadesh import registered_ids as registered_swadesh_ids
 from QC.validation.rules._form_text import form_text as whole_form_text
 from QC.validation.rules.soft import (
     _carries_parsing, _children, _original_base_form, _sentence_words, _tree_language,
@@ -1766,6 +1767,29 @@ def v166_voice_attribute(
     return findings
 
 
+def v174_swadesh_id_registered(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """Every S/@swadesh_id and W/@swadesh_id is listed in QC/validation/swadesh_registry.tsv (POL-069)."""
+    known = registered_swadesh_ids()
+    findings: list[Finding] = []
+    for elem in tree.getroot().iter("S", "W"):
+        value = elem.get("swadesh_id")
+        if value is None or value in known:
+            continue
+        findings.append(Finding(
+            rule_id="V174",
+            severity=Severity.HARD,
+            message=(f"swadesh_id={value!r} is not in QC/validation/swadesh_registry.tsv "
+                     f"(add the id to the registry, or correct it; POL-069)"),
+            path=path,
+            location=f"{elem.tag}[@id={elem.get('id')!r}]",
+        ))
+    return findings
+
+
 RULES: list = [
     v145_degenerate_all_single_M_tier,  # POL-023/POL-057, HARD since 2026-10-17
     v172_segmented_original_needs_M_tier,  # maintainer 2026-12-12
@@ -1806,5 +1830,7 @@ RULES: list = [
     # POL-065 roots (2026-12-01)
     v167_root_exists,
     v171_homograph_as_root,
+    # POL-069 swadesh_id (2026-12-15)
+    v174_swadesh_id_registered,
 ]
 CROSS_FILE_RULES: list = [v081_text_id_unique_across_published_corpora]
