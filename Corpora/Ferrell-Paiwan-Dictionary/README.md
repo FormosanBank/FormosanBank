@@ -157,7 +157,7 @@ The inputs, all in `CodeAndDocs/source/`:
 | `alternate_spellings.tsv` | printed alternate spellings, written as `ver="alt"` FORMs (4) |
 | `dialect_overrides.tsv` | records filed under a dialect other than their mark's (4) |
 | `affix_rulings.tsv` | short bound forms judged an affix or an entry, one by one |
-| `swadesh_rulings.tsv` | Ferrell's equivalence statements decided one by one: a pair left out, or the record a word means (7) |
+| `swadesh_rulings.tsv` | Ferrell's equivalence statements decided one by one: a pair kept or left out, or the record a word means (7) |
 
 Every correction table is checked against the text it was made on: the build
 stops if a row no longer matches.
@@ -300,10 +300,10 @@ stops if a row no longer matches.
    then by meaning (English words in common, plurals folded); the pairs
    decided one by one are in `swadesh_rulings.tsv`. Statements chain into sets.
    No other source is consulted: the identifier records only Ferrell's own
-   claim. 145 statements name a word of another source; 130 are used, giving
-   101 sets of 2 to 5 records (244 records). Left out: 8 with no record at one
-   end, 1 whose two words are from one source once filed, and the 6 in
-   `swadesh_rulings.tsv` (3 of them not yet decided). The sets and their
+   claim. 145 statements name a word of another source; 133 are used, giving
+   102 sets of 2 to 5 records (248 records). Left out: 8 with no record at one
+   end, 1 whose two words are from one source once filed, and 3 by
+   `swadesh_rulings.tsv`. The sets and their
    labels are listed in `build_report.json` (`swadesh sets`); the labels go to
    `QC/validation/swadesh_registry.tsv`.
 

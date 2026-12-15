@@ -159,6 +159,9 @@ def assign(entries: list, stmts: list[dict], rulings: dict, source_of, gloss_of,
             report["swadesh: statements with no record at one end"] += 1
             lists["swadesh: statements with no record at one end"].append(what)
             continue
+        # a statement is about the word printed on the line, not the margin word of a cross-listing
+        # `mayar : saɫumayar crayfish; Q {taɫumayar}`, which has a record of its own made for it
+        L = [e for e in L if not e.id.endswith("_root")]
         L = [e for e in L if source_of(e) in s["own"]] or L
         T = [e for e in T if source_of(e) in s["other"]] or T
         if ruling and ruling["ruling"] == "this record":

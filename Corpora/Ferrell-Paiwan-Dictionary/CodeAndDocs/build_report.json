@@ -94,12 +94,11 @@
   "sketch words: same form and translation as a dictionary entry (dropped)": 156,
   "sketch words: translation added to the dictionary entry with the same form": 317,
   "source units with no record of their own (rejected.tsv)": 1321,
-  "swadesh: records given a swadesh_id": 244,
-  "swadesh: sets": 101,
+  "swadesh: records given a swadesh_id": 248,
+  "swadesh: sets": 102,
   "swadesh: statements left out (different meaning, swadesh_rulings.tsv)": 2,
   "swadesh: statements left out (leave out, swadesh_rulings.tsv)": 1,
-  "swadesh: statements left out (not yet answered, swadesh_rulings.tsv)": 3,
-  "swadesh: statements used": 130,
+  "swadesh: statements used": 133,
   "swadesh: statements whose two words are from one source once filed (not cross-dialect)": 1,
   "swadesh: statements with no record at one end": 8
  },
@@ -11534,24 +11533,12 @@
   ],
   "swadesh: statements left out by swadesh_rulings.tsv": [
    {
-    "statement": "p132_02 ɫaɫedje thorny shrub (sp.) (= {ɫaɫudju})  ->  ɫaɫudju",
-    "ruling": "not yet answered"
-   },
-   {
-    "statement": "p173_24 mayar : saɫumayar crayfish; Q {taɫumayar} small shrimp or lobster  ->  taɫumayar",
-    "ruling": "not yet answered"
-   },
-   {
     "statement": "p203_34 li-puku-puku spherical (= {li-kupu-kupu})  ->  li-kupu-kupu",
     "ruling": "different meaning"
    },
    {
     "statement": "p216_22 qatitan lowest class of four (Tjimul) (={qaqetitan})  ->  qaqetitan",
     "ruling": "different meaning"
-   },
-   {
-    "statement": "p288_17 tjadjtjadj stair (= {tadaɫ}, {tjaɫtjaɫ})  ->  tjaɫtjaɫ",
-    "ruling": "not yet answered"
    },
    {
     "statement": "p298_04 tjiḍik (= W {tjazek})  ->  tjazek",
@@ -11801,6 +11788,16 @@
     ]
    },
    {
+    "swadesh_id": "ferrell-paiwan:p132_02",
+    "label": "Paliurus ramosissimus",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p132_02 ɫaɫedje (W)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p132_21 ɫaɫudju (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p146_27 ɫaɫudju (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Unknown_p138_34 ɫaɫedje (W)"
+    ]
+   },
+   {
     "swadesh_id": "ferrell-paiwan:p134_17",
     "label": "maize, Indian corn; Zea mays",
     "records": [
@@ -11834,15 +11831,6 @@
     "records": [
      "Ferrell_1982_Paiwan_Dictionary_Unknown_p138_14 pa-ɫayang (W)",
      "Ferrell_1982_Paiwan_Dictionary_Central_p115_24 pa-keɫang (K)"
-    ]
-   },
-   {
-    "swadesh_id": "ferrell-paiwan:p138_34",
-    "label": "Paliurus ramosissimus",
-    "records": [
-     "Ferrell_1982_Paiwan_Dictionary_Unknown_p138_34 ɫaɫedje (W)",
-     "Ferrell_1982_Paiwan_Dictionary_Central_p132_21 ɫaɫudju (K)",
-     "Ferrell_1982_Paiwan_Dictionary_Central_p146_27 ɫaɫudju (K)"
     ]
    },
    {
@@ -11943,6 +11931,14 @@
      "Ferrell_1982_Paiwan_Dictionary_Central_p249_09 varukur (K)",
      "Ferrell_1982_Paiwan_Dictionary_Central_p339_25 varukur (K)",
      "Ferrell_1982_Paiwan_Dictionary_Southern_p170_10_Q lutung (Q)"
+    ]
+   },
+   {
+    "swadesh_id": "ferrell-paiwan:p173_24",
+    "label": "crayfish",
+    "records": [
+     "Ferrell_1982_Paiwan_Dictionary_Central_p173_24 saɫumayar (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Southern_p276_03 taɫumayar (Q)"
     ]
    },
    {
@@ -12194,7 +12190,8 @@
     "label": "ladder; stairs",
     "records": [
      "Ferrell_1982_Paiwan_Dictionary_Southern_p288_17 tjadjtjadj (Q)",
-     "Ferrell_1982_Paiwan_Dictionary_Central_p274_42 tadaɫ (K)"
+     "Ferrell_1982_Paiwan_Dictionary_Central_p274_42 tadaɫ (K)",
+     "Ferrell_1982_Paiwan_Dictionary_Central_p290_08 tjaɫtjaɫ (K)"
     ]
    },
    {
