@@ -326,6 +326,22 @@ def test_V168_reports_one_edit_and_more_than_one_edit(tmp_path):
     assert any("not within one edit" in m and "c4" in m for m in messages)
 
 
+def test_V168_accepts_a_root_split_by_an_infix_of_up_to_two_letters(tmp_path):
+    """POL-065, maintainer 2026-12-16: the root may break into two pieces, both in the form, with no
+    more than two letters between them (cengaw in comengaw, kamkam in kalamkam); three letters
+    between the pieces is still a finding."""
+    found = _corpus_findings(
+        tmp_path,
+        central=(_entry("c1", "cengaw", "cengaw", "c1")
+                 + _entry("c2", "comengaw", "cengaw", "c1")           # c + om + engaw: 2 letters
+                 + _entry("c3", "kamkam", "kamkam", "c3")
+                 + _entry("c4", "kalamkam", "kamkam", "c3")           # ka + la + mkam: 2 letters
+                 + _entry("c5", "kalaxmkam", "kamkam", "c3")))        # ka + lax + mkam: 3 letters
+    messages = found.get("V168", [])
+    assert len(messages) == 1, messages
+    assert "c5" in messages[0]
+
+
 def test_V169_fires_on_an_entry_with_two_roots(tmp_path):
     found = _corpus_findings(
         tmp_path,

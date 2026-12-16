@@ -690,6 +690,12 @@ the same steps as the entry's standard FORM. The rules, all for
   hyphens, stress accents and infixes in angle brackets; the message says
   whether the root is within one letter (inserted, deleted or replaced) of a
   substring of the form.
+  A root also counts as inside the form when it breaks into two pieces that
+  are both in the form, in order, with no more than two letters between them
+  (an infix). Maintainer (2026-12-16): *"So if the root is a substring of the
+  headword OR the root can be broken into two pieces, each of which are
+  substrings of the headword with no more than two letters between them, the
+  pass."*
 - V169 (SOFT): an entry with several roots.
 - V170 (HARD): an entry that has the markup of a bound form (an original FORM
   that begins or ends with a hyphen, or is wholly in angle brackets) and is
