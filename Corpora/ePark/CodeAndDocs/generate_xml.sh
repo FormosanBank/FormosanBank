@@ -142,6 +142,9 @@ step "16b recordings that belong to no sentence -> <name>_untranscribed.xml (unt
 step "16c swadesh_id on the learning vocabulary (add_swadesh_ids.py vocabulary.tsv)"
 "$PY" add_swadesh_ids.py --xml-dir Final_XML --table vocabulary.tsv --formosanbank "$FB"
 
+step "16d swadesh_id on the sentence sets (add_swadesh_sentences.py swadesh_sentences.tsv)"
+"$PY" add_swadesh_sentences.py --xml-dir Final_XML --table swadesh_sentences.tsv --formosanbank "$FB"
+
 # One XML declaration for every file: the minidom writers (ePark1and2.py, update_audio.py) write
 # <?xml version="1.0" ?>, the lxml ones <?xml version='1.0' encoding='UTF-8'?>.
 step "17 XML declaration, then Final_XML -> XML/"
