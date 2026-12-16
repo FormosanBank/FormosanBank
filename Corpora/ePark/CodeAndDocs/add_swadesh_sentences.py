@@ -10,7 +10,9 @@ has a sentence key, use it"; r15-par5: "Give the three sentences the key whose C
 swadesh_sentences.tsv (xml, s_id, swadesh_id) is written by claudeplans/2026-12-16-epark-swadesh-sent/build_sets.py:
 sentence patterns by the source's class + order (ePark_3 XML); keyed essays by the site's picture key; contextual
 lessons and the other essays by lesson order and identical Chinese; in every set an id goes only on sentences whose
-Chinese is the most common Chinese of their key, shared by at least two dialects. Every row must find its S exactly
+Chinese is the most common Chinese of their key, shared by at least two dialects. A sentence-pattern S "<id>-alt" (an item's
+second alternative, split off by step 10b) takes the id of its base S (card r17-alt, 2026-12-16: chose "B. Give each
+the id of its base S (when the base has one)"). Every row must find its S exactly
 once, the S must have no swadesh_id yet, and every value must be a row of the FormosanBank registry.
 
     python add_swadesh_sentences.py --xml-dir Final_XML --table swadesh_sentences.tsv --formosanbank <checkout>
