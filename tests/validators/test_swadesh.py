@@ -61,6 +61,25 @@ def test_V174_fires_on_an_unregistered_id_on_W(tmp_path):
     assert "V174" in _validate_xml(tmp_path, "", 'swadesh_id="no-such-set:1"')
 
 
+def test_V174_silent_on_several_registered_ids(tmp_path):
+    rules = _validate_xml(tmp_path, 'swadesh_id="epark-vocabulary:01-01,epark-vocabulary:01-02"')
+    assert "V174" not in rules and "V000" not in rules
+
+
+def test_V174_fires_when_one_of_several_ids_is_unregistered(tmp_path):
+    _validate_xml(tmp_path, 'swadesh_id="epark-vocabulary:01-01, epark-vocabulary:99-99"')
+    rows = [r for r in _findings(tmp_path / "findings.csv") if r["rule_id"] == "V174"]
+    assert len(rows) == 1 and "epark-vocabulary:99-99" in rows[0]["message"]
+    assert "'epark-vocabulary:01-01'" not in rows[0]["message"]
+
+
+def test_split_ids():
+    from QC.validation._swadesh import split_ids
+    assert split_ids(None) == [] and split_ids("") == []
+    assert split_ids("a:1") == ["a:1"]
+    assert split_ids("a:1, b:2,") == ["a:1", "b:2"]
+
+
 def test_the_real_registry_is_valid():
     rows = read_tsv(REGISTRY, REGISTRY_COLUMNS)
     assert rows, "registry is empty"
@@ -159,3 +178,29 @@ def test_validate_swadesh_runs_on_extra_files(tmp_path):
                   ["--corpora", str(tmp_path / "none"), "--path", str(xml_dir), "--csv", str(csv_path)])
     rows = _findings(csv_path)
     assert [(r["rule_id"], Path(r["file"]).name) for r in rows] == [("V176", "f2.xml")]
+
+
+def test_validate_swadesh_reads_each_of_several_ids(tmp_path):
+    # f0 is the same item as f1 under one meaning (01-01) and as f2 under another (01-02): each id is
+    # checked on its own, so neither group mixes the two meanings
+    xml_dir = tmp_path / "dev" / "XML"
+    rows_ = [("epark-vocabulary:01-01,epark-vocabulary:01-02", "一 ‖ 二"), ("epark-vocabulary:01-01", "一"),
+             ("epark-vocabulary:01-02", "二")]
+    for n, (ids, zho) in enumerate(rows_):
+        tr = "".join(f'<TRANSL xml:lang="zho"{" ver=" + chr(34) + "alt" + chr(34) if k else ""}>{z}</TRANSL>'
+                     for k, z in enumerate(zho.split(" ‖ ")))
+        _write(xml_dir, f"f{n}.xml", f'<S id="s1" swadesh_id="{ids}"><FORM kindOf="original">x</FORM>{tr}</S>')
+    csv_path = tmp_path / "findings.csv"
+    run_qc_script("QC/validation/validate_swadesh.py",
+                  ["--corpora", str(tmp_path / "none"), "--path", str(xml_dir), "--csv", str(csv_path)])
+    assert _findings(csv_path) == []
+
+
+def test_V176_an_item_with_several_ids_offers_every_translation():
+    import dataclasses
+    two = dataclasses.replace(_item(1, ["一", "二"]), swadesh_id="x:2", several=True)
+    others = [dataclasses.replace(_item(n, ["二"]), swadesh_id="x:2") for n in (2, 3)]
+    assert v176_swadesh_translations_agree([two] + others) == []
+    # counted from its first translation only (one id), 一 would be the most common of x:2 on a tie
+    one = dataclasses.replace(_item(1, ["一", "二"]), swadesh_id="x:2")
+    assert v176_swadesh_translations_agree([one, others[0]]) != []

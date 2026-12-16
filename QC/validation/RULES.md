@@ -66,7 +66,7 @@ the validator names on its `Details:` line, never to the terminal.
 | V171 | `homograph_as_root` | HARD | file | In a dictionary="yes" file, homographs are not each other's root: an id in S/@root_id that names a different S with the same original FORM as the entry. A homograph is its own root, has another word as its root, or has no root (POL-065). |
 | V172 | `segmented_original_needs_M_tier` | HARD | file | frequent segmentation in the original tier with no M tier. |
 | V173 | `file_audio_beside_sentence_audio` | SOFT | file | A TEXT with an AUDIO child whose S or W also carry AUDIO. An AUDIO directly under TEXT is a recording of the whole file (POL-068); beside clips of its own sentences it is usually a leftover clip, which belongs in <name>_untranscribed.xml. |
-| V174 | `swadesh_id_registered` | HARD | file | Every S/@swadesh_id and W/@swadesh_id is listed in QC/validation/swadesh_registry.tsv (POL-069). |
+| V174 | `swadesh_id_registered` | HARD | file | Every S/@swadesh_id and W/@swadesh_id (each value, when several are comma-separated) is listed in QC/validation/swadesh_registry.tsv (POL-069). |
 
 ## `validate_text.py` — text and typography
 

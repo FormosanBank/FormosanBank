@@ -848,6 +848,10 @@ whatever the files' own `id`s are.
 - Several items in one file may share a value (e.g. the alternatives of one
   vocabulary entry, split into separate S). A dialect that lacks an item simply
   has no S carrying its value.
+- An item the source makes the equivalent of different items under different
+  meanings carries one value for each meaning, comma-separated (as the roots of
+  POL-065), so that the items of one meaning are not joined to those of
+  another. Each value is registered and checked on its own.
 - The translations of the items sharing a value should agree: in at least one
   language, at least 80% overlap with that language's most common translation.
   Each language is compared only with itself; text in Chinese, Japanese or

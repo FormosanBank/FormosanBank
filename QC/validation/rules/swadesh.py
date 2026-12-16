@@ -37,6 +37,7 @@ class Item:
     path: Path
     location: str
     translations: tuple[tuple[str, tuple[str, ...]], ...]
+    several: bool = False   # the S or W carries other ids too: its first translation may be another meaning's
 
 
 def language(code: str) -> str:
@@ -113,7 +114,9 @@ def v176_swadesh_translations_agree(items: list[Item]) -> list[Finding]:
     over the shorter of the two (see units()). An item is flagged when it has a
     translation in a language that other items of its id also have, and no
     such language reaches 80%. Items with no such language, and ids carried by
-    one item only, are not checked.
+    one item only, are not checked. An item whose S or W carries several ids
+    (one per meaning) counts each of its translations towards the most common
+    one, since its first translation may belong to another of its ids.
     """
     by_id: dict[str, list[Item]] = {}
     for item in items:
@@ -125,9 +128,11 @@ def v176_swadesh_translations_agree(items: list[Item]) -> list[Finding]:
         texts: dict[str, Counter] = {}
         for item in group:
             for lang, ts in item.translations:
-                key = " ".join(units(ts[0], lang))
-                if key:
-                    texts.setdefault(lang, Counter())[key] += 1
+                # an item with several ids offers every translation: its first may belong to another id
+                for t in (ts if item.several else ts[:1]):
+                    key = " ".join(units(t, lang))
+                    if key:
+                        texts.setdefault(lang, Counter())[key] += 1
         modes = {lang: (c.most_common(1)[0][0].split(" ")) for lang, c in texts.items()}
         for item in group:
             scores, shown = {}, {}

@@ -382,7 +382,9 @@
           the same entry of a parallel list (a word list slot, a
           sentence of a parallel text) carries the same value. Values
           are `set:key`, listed in QC/validation/swadesh_registry.tsv
-          (V174); several items in one file may share a value.
+          (V174); several items in one file may share a value. An item
+          that is the equivalent of different items under different
+          meanings carries one value per meaning, comma-separated.
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
@@ -489,7 +491,9 @@
           the same entry of a parallel list (a word list slot, a
           sentence of a parallel text) carries the same value. Values
           are `set:key`, listed in QC/validation/swadesh_registry.tsv
-          (V174); several items in one file may share a value.
+          (V174); several items in one file may share a value. An item
+          that is the equivalent of different items under different
+          meanings carries one value per meaning, comma-separated.
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
