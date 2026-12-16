@@ -127,6 +127,7 @@ the validator names on its `Details:` line, never to the terminal.
 | V154 | `gloss_script_matches_language` | SOFT | file | a gloss whose script its neighbours agree is wrong. |
 | V155 | `gloss_language_set_incomplete` | SOFT | file | a glossed word should carry every gloss language the file uses. |
 | V164 | `W_form_only_punctuation` | SOFT | file | a W FORM made only of punctuation or symbols is not a word. |
+| V177 | `W_gloss_rebuilds_from_M_glosses` | SOFT | file | the M glosses of a W should rebuild the W gloss. |
 
 ## `audit_gloss_scrape.py` — scrape-vs-source audit
 
@@ -156,4 +157,4 @@ the validator names on its `Details:` line, never to the terminal.
 | V175 | `swadesh_registry_valid` | HARD | corpus | the registry lists each swadesh_id once, as `<set>:<key>`, with its set in swadesh_sets.tsv (POL-069). |
 | V176 | `swadesh_translations_agree` | SOFT | corpus | in at least one language, an item's translation overlaps at least 80% with that language's most common translation among the items sharing its swadesh_id (POL-069). |
 
-116 rules.
+117 rules.
