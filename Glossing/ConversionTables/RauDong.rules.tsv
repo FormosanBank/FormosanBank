@@ -4,7 +4,6 @@ pattern	replacement	description
 =	KEEP-SEPARATOR	equals = clitic boundary (LGR Rule 2) — split
 <([^<>]+)>	KEEP-BRACKETS	angle brackets = infix (LGR Rule 9) — keep brackets, look up inner atom(s)
 x(CODE)	RULE7-PARENS	maintainer 2026-11-15 (unvoiced-verbs audit, unv_notation_r4 "Rule 7 (see(AV)), with an exception to the 2026-11-11 parentheses ruling…"; unv_tool_r5 "Yes, as described"): a parenthesis attached to a gloss and holding only codes (die(AV), 打（AF）) is a Leipzig Rule 7 category — converted, not residue
-x(lexical)	LEXICAL-PARENS	maintainer 2026-12-16 (infix-gloss page, round 3, card raudong_std_parens: chose "Write lexical X(Y) as X.Y in RauDong's standard tier; bring me how, with before/after", note "Fix the converter. Confirm that it doesn't affect anything it shouldn't."; round 2 note: "if there are two lexical gloss words X and Y, the convention is X.Y not X(Y)"): a parenthesis holding only lexical glosses is joined to its gloss with a period
 [()\[\]（）]	INVESTIGATE	maintainer rules-review 2026-11-11: parens/brackets shouldn't be in glosses; flag occurrences
 …	RESIDUE	anything unsegmentable is copied verbatim and listed in the residue report
 end&=kavos-an	CONTEXT-ADD→LV	maintainer 2026-11-15 (unvoiced-verbs audit, unv_same_stem_r3): "Only when the stem is voice-glossed at least 3 times AND at least twice as often as it is not voice-glossed."
