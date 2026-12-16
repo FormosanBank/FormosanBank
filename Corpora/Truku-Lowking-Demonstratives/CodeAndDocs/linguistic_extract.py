@@ -697,10 +697,34 @@ def split_morpheme_units(text: str) -> list[str]:
     return units
 
 
+def split_two_gloss_hosts(segmented: str, gloss: str) -> tuple[str, str]:
+    """A unit whose one infix sits between two differently glossed pieces
+    ('s<em>kuxul' glossed '動詞化<主事焦點>喜歡') is two morphemes, each with its
+    own gloss: the unit becomes 's-<em>kuxul' / '動詞化-<主事焦點>喜歡', so the
+    infix gloss is no longer deleted into one run-together root gloss
+    ('動詞化喜歡'). Maintainer 2026-12-16, page "Why morpheme glosses disagree
+    with word glosses", card 2: "Split into two morphemes, each with its own
+    source gloss". Units whose gloss sides are equal or empty are unchanged."""
+    forms, glosses = re.split(r"([-=~])", segmented), re.split(r"([-=~])", gloss)
+    if len(forms) != len(glosses):
+        return segmented, gloss
+    for i in range(0, len(forms), 2):
+        f, g = forms[i], glosses[i]
+        if len(re.findall(r"<[^<>]+>", f)) != 1 or len(re.findall(r"<[^<>]+>", g)) != 1:
+            continue
+        fa, fb = re.split(r"<[^<>]+>", f)
+        ga, gb = re.split(r"<[^<>]+>", g)
+        if fa and fb and ga and gb and ga != gb:
+            forms[i] = f.replace("<", "-<", 1)
+            glosses[i] = g.replace("<", "-<", 1)
+    return "".join(forms), "".join(glosses)
+
+
 def aligned_morphemes(segmented: str, gloss: str) -> tuple[Morpheme, ...]:
     if "<" in segmented and ">" in segmented:
         infix_forms = re.findall(r"<([^<>]+)>", segmented)
         infix_glosses = re.findall(r"<([^<>]+)>", gloss)
+        segmented, gloss = split_two_gloss_hosts(segmented, gloss)
         base_form = re.sub(r"<[^<>]+>", "", segmented)
         base_gloss = re.sub(r"<[^<>]+>", "", gloss)
         base_forms = split_morpheme_units(base_form)

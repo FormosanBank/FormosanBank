@@ -206,7 +206,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 # The gloss/word test helpers live in qa/, which is their single home;
 # the builders reuse them rather than carrying a second copy.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "qa"))
-from utils import (resolve_ungrammatical_parens, expand_infixes, linearize_pseudo_infixes,
+from utils import (resolve_ungrammatical_parens, expand_infixes, realign_infix_glosses, linearize_pseudo_infixes,
                    strip_l2m, strip_prosodic_markers, extract_notes)
 from grammar_xml_tests import clitic_alignment, morpheme_count, MARKERS
 from sentence_xml_tests import split_joined_infixes
@@ -1720,6 +1720,10 @@ def build(records: list, text_id: str, steps: set[int], stats: dict,
             parts = [p for p in SPLIT.split(w_form) if p]
             zparts = [p for p in SPLIT.split(zho) if p]
             eparts = [p for p in SPLIT.split(eng) if p]
+            if 17 in steps:
+                # card 4 (maintainer 2026-12-16): brackets written on the other
+                # side of a hyphen from their infix go back to the infix's piece
+                eparts, zparts = realign_infix_glosses(parts, eparts, zparts, report=stats)
             # An infixed word has at least two morphemes even when it carries
             # no '-' or '=' at all ('t<um>ʉpʉ'), so it must enter this loop too.
             has_infix = 17 in steps and bool(re.search(r"<[^>]+>", w_form))
@@ -1735,7 +1739,8 @@ def build(records: list, text_id: str, steps: set[int], stats: dict,
                     piece = parts[j] if j < len(parts) else ""
                     mz = zparts[j] if j < len(zparts) else ""
                     me = eparts[j] if j < len(eparts) else ""
-                    sub = expand_infixes(piece, me, mz) if 17 in steps else []
+                    sub = (expand_infixes(piece, me, mz, ca_reduplication=(language == "Kanakanavu"), report=stats)
+                           if 17 in steps else [])
                     if len(sub) > 1:
                         stats["17 infixes expanded"] = stats.get(
                             "17 infixes expanded", 0) + 1

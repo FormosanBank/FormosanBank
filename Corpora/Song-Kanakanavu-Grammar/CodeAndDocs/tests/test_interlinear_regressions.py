@@ -63,7 +63,7 @@ def test_interlinear_counts_and_positioned_text_boundaries() -> None:
 
     assert len(analyses) == 650
     assert len(words) == 3_477
-    assert sum(len(word.get("morphemes", [])) for word in words) == 5_048
+    assert sum(len(word.get("morphemes", [])) for word in words) == 5_052
 
     assert word_pairs(
         analyses, "song-2018-kanakanavu-S0029"
@@ -299,7 +299,13 @@ def test_morpheme_forms_preserve_infix_gaps_and_clitic_boundaries() -> None:
             if extract_interlinear.INFIX_GAP in form
         ]
         assert len(expected_roots) == 1
-        assert expected_roots[0] in morph_forms
+        # A root glossed differently on each side of its infix is two
+        # morphemes (maintainer 2026-12-16, card 2): 'mati<sap>sapʉ' ->
+        # 'mati', '-sap-', 'sapʉ' instead of 'mati-sapʉ'.
+        before, _, after = expected_roots[0].partition("-")
+        assert expected_roots[0] in morph_forms or (
+            before in morph_forms and after in morph_forms
+        )
 
     clitic_words = [word for word in words if "=" in str(word["form"])]
     assert clitic_words
@@ -365,7 +371,7 @@ def test_generated_xml_respects_shared_segmentation_policy() -> None:
     morphemes = tree.findall(".//M")
 
     assert len(words) == 3_477
-    assert len(morphemes) == 5_048
+    assert len(morphemes) == 5_052
     assert any(
         "=" in (form.text or "")
         for word in words

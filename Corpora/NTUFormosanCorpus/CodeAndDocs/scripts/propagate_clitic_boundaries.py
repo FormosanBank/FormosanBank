@@ -85,6 +85,20 @@ def _select_candidate(units, unit_index, ms):
         candidates = _candidate_indices(ms, root_key)
         occurrence_key = root_key
 
+    if not candidates and _ANGLE.search(target):
+        # A host split in two at its infix (maintainer 2026-12-16, card 2:
+        # 'sa<ta>tasa' -> Ms 'sa' and 'tasa'): the clitic boundary goes on
+        # the first piece, the one before the infix.
+        first_key = _match_key(_ANGLE.split(target)[0])
+        candidates = _candidate_indices(ms, first_key)
+        occurrence_key = first_key
+        if candidates:
+            occurrence = sum(
+                1 for unit in units[: unit_index + 1]
+                if _match_key(_ANGLE.split(unit)[0]) == first_key
+            )
+            return candidates[min(max(0, occurrence - 1), len(candidates) - 1)]
+
     if not candidates:
         return None
 

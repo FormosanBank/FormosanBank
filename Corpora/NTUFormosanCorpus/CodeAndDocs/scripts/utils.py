@@ -791,7 +791,129 @@ def linearize_pseudo_infixes(w_form, eng, zho):
     return w_form, eng, zho, ("; ".join(notes) or None)
 
 
-def expand_infixes(form, en_gloss, zh_gloss):
+_INFIX_SPAN = re.compile(r'<[^>]+>')
+_INFIX_RUN = re.compile(r'(?:<[^>]+>)+')
+
+
+def _host_sides(gloss):
+    """The gloss either side of a gloss's single run of bracket spans, or None."""
+    if len(_INFIX_RUN.findall(gloss)) != 1:
+        return None
+    before, after = _INFIX_RUN.split(gloss)
+    return before.strip('-'), after.strip('-')
+
+
+def _split_glossed_host(form, form_infixes, en_gloss, en_infixes, zh_gloss,
+                        zh_infixes, ca_reduplication, report):
+    """Morphemes for a piece whose infix (or run of adjacent infixes,
+    's<in><ta>tapul') sits inside host letters and whose
+    gloss names the host on BOTH sides of the bracket; None for every other
+    piece (those keep the older split, which glues the two sides together).
+    Maintainer's rulings of 2026-12-16 (page "Why morpheme glosses disagree
+    with word glosses"):
+
+    * card 1, the same gloss both sides ('s<m>malu', 'make<AF>make'): "Gloss
+      the morpheme once (make, not makemake)" -> s-malu 'make';
+    * card 2, two different glosses ('m<n>ddengu', 'AF<PFV>dry'): "Split into
+      two morphemes, each with its own source gloss" -> m 'AF', ddengu 'dry';
+    * card 3, each side glossed by its own letters in Kanakanavu
+      ('k<um>a-kʉn', 'K<AF>A-eat'): "Gloss it Ca / Ca重疊, as the rest of NTU
+      Kanakanavu does" -> k-a 'Ca' / 'Ca重疊' (ca_reduplication=True only for
+      Kanakanavu).
+
+    A piece whose gloss languages disagree on which of these it is, or that
+    glosses by letters outside Kanakanavu, is left to the older split and
+    counted in report."""
+    if len(_INFIX_RUN.findall(form)) != 1:
+        return None
+    if ((en_gloss and len(en_infixes) != len(form_infixes))
+            or (zh_gloss and len(zh_infixes) != len(form_infixes))):
+        return None
+    before_form, after_form = _INFIX_RUN.split(form)
+    if not before_form or not after_form:
+        return None
+    kinds = {}
+    sides = {}
+    for lang, gloss in (('eng', en_gloss), ('zho', zh_gloss)):
+        if not gloss:
+            continue
+        side = _host_sides(gloss)
+        if side is None:
+            return None
+        a, b = side
+        if not a or not b:
+            kinds[lang] = 'one side'
+        elif a == b:
+            kinds[lang] = 'same'
+        elif a.lower() == before_form.lower() and b.lower() == after_form.lower():
+            kinds[lang] = 'letters'
+        else:
+            kinds[lang] = 'different'
+        sides[lang] = side
+    found = set(kinds.values())
+    if not found or found == {'one side'}:
+        return None
+    infix_ms = [(f'<{fi}>', f'<{en_infixes[i]}>' if en_gloss else '',
+                 f'<{zh_infixes[i]}>' if zh_gloss else '')
+                for i, fi in enumerate(form_infixes)]
+    en_a, en_b = sides.get('eng', ('', ''))
+    zh_a, zh_b = sides.get('zho', ('', ''))
+
+    def note(what):
+        if report is not None:
+            report[what] = report.get(what, 0) + 1
+
+    if found == {'same'}:
+        note('host glossed the same both sides: glossed once')
+        return [*infix_ms, (f'{before_form}-{after_form}', en_a, zh_a)]
+    if found == {'letters'} and ca_reduplication:
+        note('host glossed by its letters: Ca / Ca重疊')
+        return [*infix_ms, (f'{before_form}-{after_form}',
+                          'Ca' if en_gloss else '', 'Ca重疊' if zh_gloss else '')]
+    if found == {'different'}:
+        note('host glossed differently either side: split in two')
+        return [*infix_ms, (before_form, en_a, zh_a), (after_form, en_b, zh_b)]
+    note('host glossed both sides, no ruling covers it: left glued '
+         + '/'.join(f'{k}={v}' for k, v in sorted(kinds.items())))
+    return None
+
+
+def realign_infix_glosses(parts, *gloss_parts_lists, report=None):
+    """Move a word's infix gloss brackets onto the pieces that hold the infixes.
+
+    NTU sometimes writes the bracket on the other side of a hyphen from the
+    infix: 'm-<n>angan' glossed '<PFV>AF-take'. Paired at the hyphen, 'm' gets
+    '<PFV>AF' and '<n>angan' gets 'take', and the infix is then glossed with its
+    own letters. Maintainer 2026-12-16, card 4: "Give the bracketed gloss to the
+    infix and the rest to the prefix". Applied only when a gloss has as many
+    pieces and as many brackets as the form but in other pieces; the brackets
+    are moved, in order, to the front of the gloss of the piece whose infix
+    they gloss (or its end, for a piece-final infix). Returns the gloss lists."""
+    f_counts = [len(_INFIX_SPAN.findall(p)) for p in parts]
+    out = []
+    for glosses in gloss_parts_lists:
+        g_counts = [len(_INFIX_SPAN.findall(g)) for g in glosses]
+        if (len(glosses) != len(parts) or g_counts == f_counts
+                or sum(g_counts) != sum(f_counts) or not sum(f_counts)):
+            out.append(glosses)
+            continue
+        spans = [sp for g in glosses for sp in _INFIX_SPAN.findall(g)]
+        stripped = [_INFIX_SPAN.sub('', g) for g in glosses]
+        new = []
+        for p, g, n in zip(parts, stripped, f_counts):
+            take, spans = spans[:n], spans[n:]
+            if take and p.endswith('>') and not p.startswith('<'):
+                new.append(g + ''.join(take))
+            else:
+                new.append(''.join(take) + g)
+        if report is not None:
+            report['infix gloss moved to the infix piece'] = (
+                report.get('infix gloss moved to the infix piece', 0) + 1)
+        out.append(new)
+    return out
+
+
+def expand_infixes(form, en_gloss, zh_gloss, ca_reduplication=False, report=None):
     """Expand a morpheme that carries infix notation into sub-morpheme tuples.
 
     In the NTU corpus, infixes are written inside angle brackets within the
@@ -842,6 +964,11 @@ def expand_infixes(form, en_gloss, zh_gloss):
         en_infixes = [p for x in ep for p in x]
         zh_infixes = [p for x in zp for p in x]
 
+    hosts = _split_glossed_host(form, form_infixes, en_gloss, en_infixes,
+                                zh_gloss, zh_infixes, ca_reduplication, report)
+    if hosts is not None:
+        return hosts
+
     # Replace each run of consecutive infix spans with '-' to mark the
     # embedding point, then strip leading/trailing '-' for word-initial/final
     # infixes (e.g. '<n>apa' → 'apa', 'q<n>qda' → 'q-qda').
@@ -856,6 +983,12 @@ def expand_infixes(form, en_gloss, zh_gloss):
     for i, fi in enumerate(form_infixes):
         ei = en_infixes[i] if i < len(en_infixes) else fi
         zi = zh_infixes[i] if i < len(zh_infixes) else fi
+        if report is not None and ((en_gloss and i >= len(en_infixes))
+                                   or (zh_gloss and i >= len(zh_infixes))):
+            # The gloss has no bracket left for this infix, so it is glossed
+            # with its own letters ('<n>'). Counted for the build report.
+            report['infix glossed with its own letters'] = (
+                report.get('infix glossed with its own letters', 0) + 1)
         result.append((f'<{fi}>', f'<{ei}>', f'<{zi}>'))
 
     result.append((root_form, root_en, root_zh))

@@ -654,6 +654,37 @@ def add_infix_morphemes(word: dict[str, str]) -> dict[str, object]:
         {"form": f"-{form}-", "gloss": gloss}
         for form, gloss in zip(infixes, gloss_infixes, strict=True)
     ]
+    # A root whose one infix sits between two differently glossed pieces
+    # ('mati<sap>sapʉ' glossed '用手<重疊>摸索') is two morphemes, each with its
+    # own gloss, not one morpheme glossed '用手摸索' (maintainer 2026-12-16, page
+    # "Why morpheme glosses disagree with word glosses", card 2: "Split into two
+    # morphemes, each with its own source gloss").
+    gap_glosses = split_gloss_morphemes(
+        re.sub(r"<[^>]+>", INFIX_GAP, word["gloss"]), len(forms)
+    )
+    if (
+        len(infixes) == 1
+        and len(gap_glosses) == len(forms)
+        and gap_glosses[root_index].count(INFIX_GAP) == 1
+        and forms[root_index].count(INFIX_GAP) == 1
+    ):
+        before_gloss, after_gloss = gap_glosses[root_index].split(INFIX_GAP)
+        before_form, after_form = forms[root_index].split(INFIX_GAP)
+        if (
+            before_form.strip("-= ")
+            and after_form.strip("-= ")
+            and before_gloss.strip("-= ")
+            and after_gloss.strip("-= ")
+            and before_gloss.strip("-= ") != after_gloss.strip("-= ")
+        ):
+            result["morphemes"] = [
+                *regular[:root_index],
+                {"form": morpheme_form(before_form), "gloss": before_gloss},
+                *infix_morphemes,
+                {"form": morpheme_form(after_form), "gloss": after_gloss},
+                *regular[root_index + 1 :],
+            ]
+            return result
     result["morphemes"] = [
         *regular[: root_index + 1],
         *infix_morphemes,
