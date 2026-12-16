@@ -1,0 +1,5 @@
+{
+  "V167_root_match_ignores_capitals": {
+    "reason": "The dictionary writes some root entries with a capital (Lamit, Pangi, Leceng, Keristo, ...) while the entries built on them name the root in lower case, so a root is matched to its entry without regard to capitals. Maintainer, 2026-12-15 (decision page round 1, r-capitals): \"A. Link them; set the corpus setting\"."
+  }
+}
