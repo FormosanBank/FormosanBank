@@ -53,8 +53,9 @@ def fix_punctuation_spacing(text):
     text = re.sub(r'!(?!\s|$|["\')\]\},.;:])', '! ', text)
 
     # Add whitespace after "," if not already present and not at end of string
-    # and not followed by common punctuation marks
-    text = re.sub(r',(?!\s|$|["\')\]\}?,.;:])', ', ', text)
+    # and not followed by common punctuation marks; a comma between two digits is a thousands separator
+    # (source "9,220", "10,000") and gets no space
+    text = re.sub(r',(?!\s|$|["\')\]\}?,.;:])(?<!\d,(?=\d))', ', ', text)
     
     # Add whitespace after "." if not already present and not at end of string
     # and not followed by common punctuation marks or digits (for decimals)

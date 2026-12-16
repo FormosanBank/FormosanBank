@@ -320,6 +320,10 @@ def download_audio(save_path, url, file_name):
             success (bool): True if download was successful, False otherwise.
             error_info (str): Error information if download failed.
     """
+    if os.environ.get("EPARK_NO_AUDIO_DOWNLOAD"):
+        # generate_xml.sh sets this: the audio layer comes from frozen/audio_layer.tsv.gz
+        # (apply_audio_layer.py), not from what downloads today.
+        return False, "download skipped (EPARK_NO_AUDIO_DOWNLOAD)"
     if os.path.exists(os.path.join(save_path, file_name)):
         return True, None
     try:

@@ -70,7 +70,7 @@ published from its 2024 scrape.
 | `S` records | 184,106 | 139,993 |
 | Translations (`TRANSL`) | 187,301 | 163,829 |
 | `AUDIO` in an `S` (at most one per `S`) | 130,755 | — |
-| untranscribed `AUDIO` (direct child of `TEXT`) | 1,438 | — |
+| untranscribed `AUDIO` (in `<Language>_untranscribed.xml`, one file per language) | 1,438 | — |
 | Variant readings (`FORM kindOf="original" ver="alt"`) | 2,024 | 494 |
 
 | Language | `S` (sentences) | under a main id | new (GUID id) | of which 2024-only | `AUDIO` in an `S` | untranscribed `AUDIO` | headword entries |
@@ -360,7 +360,7 @@ Re-scraping the API is a separate, deliberate step ([`docs/reproduction.md`](Cod
 **Full regeneration** re-scrapes the ILRDF API first; see
 [CodeAndDocs/docs/reproduction.md](CodeAndDocs/docs/reproduction.md).
 
-**POL-047 deviation:** besides the canonical steps, the build runs five
+**POL-047 deviation:** besides the canonical steps, the build runs six
 corpus-local steps — `generate_dictionary.py` (headword files),
 `build_manual_edits.py` (renders `manual_edits.xml` from the reviewed repair
 table), `split_alternatives.py` (source-side alternatives, after the
@@ -368,7 +368,9 @@ manual edits and before `clean_xml.py`, because the repairs must match the
 unsplit text), `one_recording_per_s.py` (after the split, so that only
 sentences that keep their recordings are split by recording) and
 `tidy_edge_spaces.py` (after `clean_xml.py`, which turns full-width
-`？！．` into ASCII and so exposes some of these spaces).
+`？！．` into ASCII and so exposes some of these spaces) and
+`untranscribed_companions.py` (last: moves the recordings that belong to no
+sentence into a file of their own).
 
 The steps, in order:
 
@@ -385,10 +387,11 @@ The steps, in order:
 9. `QC/utilities/standardize.py --remove_accents --ortho-path Orthographies/Ortho113`, one language at a time; Puyuma with `--tsv_path Orthographies/ConversionTables/Puyuma_94_113.tsv` and Tsou with `--tsv_path Orthographies/ConversionTables/Tsou_113_113.tsv` instead.
 10. `QC/glossing/apply_gloss_standard.py --voice-attribute-only` — headword files: the standard FORM's voice.
 11. `QC/utilities/add_phonology.py --orthography Ortho113`.
+12. `untranscribed_companions.py` — recordings that belong to no sentence into `<Language>_untranscribed.xml`.
 
-`generate_xml.sh` itself prints these as twelve steps ("1/12" to "12/12"),
+`generate_xml.sh` itself prints these as thirteen steps ("1/13" to "13/13"),
 because it counts rendering `manual_edits.xml` and applying it separately.
-The next section follows the script's twelve steps.
+The next section follows the script's thirteen steps.
 
 ### What each step does
 
@@ -398,7 +401,7 @@ differ; nothing stops on it (POL-052). It makes an empty temporary folder for
 step 7 and deletes it on exit. Every corpus script is run from
 `CodeAndDocs/`.
 
-#### Step 1/12: `generate_xml.py generate` (sentence files)
+#### Step 1/13: `generate_xml.py generate` (sentence files)
 
 - Reads `source_data/source_manifest.json` and, for each of the 16 languages,
   its gzipped API snapshot under `source_data/snapshots/`; it stops if the
@@ -450,7 +453,7 @@ step 7 and deletes it on exit. Every corpus script is run from
   It stops if an override or exclusion was never used, or if one recording
   URL belongs to sentences with different texts.
 
-#### Step 2/12: `generate_dictionary.py` (headword files)
+#### Step 2/13: `generate_dictionary.py` (headword files)
 
 For each language, takes every published headword of the snapshot, normalized
 as above, merges headwords with identical text (id `<Language>_d` + the lowest
@@ -463,7 +466,7 @@ and a headword left with no sense is not published. The `TEXT` attributes are
 the sentence file's, with `_dictionary` added to the `id`. Writes
 `XML/<Language>/<Language>_dictionary.xml`.
 
-#### Step 3/12: `build_manual_edits.py --xml-dir XML`
+#### Step 3/13: `build_manual_edits.py --xml-dir XML`
 
 Reads `source_data/source_repairs.json`, ignores the `withdraw` repair
 (handled in step 1), finds every `S` whose original FORM is exactly a repair's
@@ -472,12 +475,12 @@ with an error if a repair finds no target. It runs before the split (step 5)
 because the split rewrites the text a repair matches on (one Thao record is
 both repaired and split).
 
-#### Step 4/12: `QC/cleaning/apply_manual_edits.py --corpora_path XML`
+#### Step 4/13: `QC/cleaning/apply_manual_edits.py --corpora_path XML`
 
 The shared tool re-applies the records in `manual_edits.xml` to the original
 tier (POL-030) and regenerates the changelog `manual_edits.md`.
 
-#### Step 5/12: `split_alternatives.py --apply --xml-dir XML --report docs/split_report.csv`
+#### Step 5/13: `split_alternatives.py --apply --xml-dir XML --report docs/split_report.csv`
 
 Runs over the sentence and headword files. A sentence with `S/@source` (a
 2024-only sentence) is left untouched. A sentence named in
@@ -513,14 +516,14 @@ audio, with `AUDIO/@source` "ILRDF example <id>; its source text prints
 alternatives". A record with no readable fragment is deleted. Every rewritten,
 dropped and ruled record is written to `docs/split_report.csv`.
 
-#### Step 6/12: `one_recording_per_s.py --xml-dir XML --report docs/recording_split_ids.csv`
+#### Step 6/13: `one_recording_per_s.py --xml-dir XML --report docs/recording_split_ids.csv`
 
 In the sentence files only, replaces each `S` that still holds more than one
 `AUDIO` by one copy per recording (same FORMs and TRANSLs, one `AUDIO` each),
 ids `<id>`, `<id>-opt`, `<id>-opt3` …; it stops if such an id already exists.
 The added ids are written to `docs/recording_split_ids.csv`.
 
-#### Step 7/12: `QC/cleaning/clean_xml.py --corpora_path XML --reference_dir <empty folder>`
+#### Step 7/13: `QC/cleaning/clean_xml.py --corpora_path XML --reference_dir <empty folder>`
 
 The shared cleaner: replaces non-breaking spaces, NFC-normalizes, unescapes
 HTML entities and normalizes punctuation and spacing in every non-standard
@@ -530,7 +533,7 @@ FORM (this is where full-width `？！．` become ASCII), and cleans the
 (glottal) correction of the original tier does not run for this corpus. Its
 warnings file is deleted at the end of the build.
 
-#### Step 8/12: `tidy_edge_spaces.py --xml-dir XML --report docs/edge_space_report.csv`
+#### Step 8/13: `tidy_edge_spaces.py --xml-dir XML --report docs/edge_space_report.csv`
 
 On every original FORM (base and `ver="alt"`, sentence and headword files)
 applies, in this order: remove a stray leading period; remove the space after
@@ -539,7 +542,7 @@ that ends the text; remove the space before sentence-final `.` `?` `!`;
 remove the space before closing punctuation at the end. Writes every changed
 form, with the rules that fired, to `docs/edge_space_report.csv`.
 
-#### Step 9/12: `dictionary_format.py --xml-dir XML --report docs/dictionary_format_report.csv`
+#### Step 9/13: `dictionary_format.py --xml-dir XML --report docs/dictionary_format_report.csv`
 
 Headword files only. It runs after the two cleaning steps because its tables
 name each record by the text those steps leave on the original tier. In order:
@@ -609,7 +612,7 @@ Every table row names a record's id and the text it expects; the step stops
 if a row no longer matches. What it did to each record is written to
 `docs/dictionary_format_report.csv`. `S/@standard_root` is written by step 10.
 
-#### Step 10/12: `QC/utilities/standardize.py --remove_accents --ortho-path Orthographies/Ortho113`, once per language; Puyuma and Tsou with `--tsv_path`
+#### Step 10/13: `QC/utilities/standardize.py --remove_accents --ortho-path Orthographies/Ortho113`, once per language; Puyuma and Tsou with `--tsv_path`
 
 Creates the `standard` FORM of every sentence and headword by copying the
 original (variant FORMs get matching standard variants), removes null units
@@ -621,7 +624,7 @@ orthography attests. No letter conversion is applied, except in Puyuma
 used only for the check of whether a hyphen is a letter. Its warnings files,
 one per language, are deleted at the end of the build.
 
-#### Step 11/12: `QC/glossing/apply_gloss_standard.py --voice-attribute-only --write`, once per headword file
+#### Step 11/13: `QC/glossing/apply_gloss_standard.py --voice-attribute-only --write`, once per headword file
 
 Writes `voice` on the standard FORM of each headword entry from the original
 FORM's label, through `Glossing/ConversionTables/ILRDF_Dicts.tsv` (the rules
@@ -629,12 +632,21 @@ file it also needs is `CodeAndDocs/dictionary_format/voice.rules.tsv`). A
 label the table does not convert gets no standard voice. Sentence files are
 not touched.
 
-#### Step 12/12: `QC/utilities/add_phonology.py --corpora_path XML --orthography Ortho113`
+#### Step 12/13: `QC/utilities/add_phonology.py --corpora_path XML --orthography Ortho113`
 
 Generates the original and standard `PHON` from the Ortho113 tables, the IPA
 column chosen by each file's `dialect`.
 
-#### After step 12
+#### Step 13/13: `untranscribed_companions.py --xml-dir XML`
+
+The steps above leave every recording that belongs to no sentence directly
+under the language file's `TEXT`. An `AUDIO` there reads as a recording of
+the whole file, so this step moves them, in order, into
+`<Language>_untranscribed.xml` beside it: the same `TEXT` start tag with
+`_untranscribed` added to its id, and nothing but the `AUDIO` elements
+(1,438 recordings in 16 files). The language file keeps every other byte.
+
+#### After step 13
 
 Deletes `cleaner_warnings.csv`, `html_entities.log` and
 `standardize_warnings.csv` from `XML/` (POL-033: review output, not corpus
@@ -658,6 +670,7 @@ prints the commit and the XML digest.
 | `snapshot_main_xml.py` | one-off: wrote the POL-035 snapshot in `source_data/main_2024/` |
 | `audio_recordings.py` | which recordings each sentence carries, and their file names |
 | `one_recording_per_s.py` | build step: one `S` per distinct recording |
+| `untranscribed_companions.py` | build step: recordings that belong to no sentence into `<Language>_untranscribed.xml` |
 | `tidy_edge_spaces.py` | build step: the space next to punctuation at the start/end of an original FORM |
 | `freeze_audio_fingerprints.py` | one-off: wrote `source_data/audio_fingerprints.tsv` from the fingerprinting run |
 | `audio_upload_manifest.py` | lists referenced audio not yet at its Hugging Face path (`docs/audio_upload_manifest.csv`: new files, and files that only move into the sharded folders), offline, from the frozen listing; uploads nothing |

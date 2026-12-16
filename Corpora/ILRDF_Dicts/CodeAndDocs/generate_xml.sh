@@ -38,43 +38,47 @@ cd "$CODEDOCS"
 
 step() { printf '\n== %s ==\n' "$*"; }
 
-step "1/12  source tiers: sentences (2026 snapshots + main's ids, 2024 withdrawn sentences, audio)"
+# The <Language>_untranscribed.xml files are this build's own output (step 13), which
+# refuses to overwrite one; remove the previous build's before starting.
+find "$XML_PATH" -name '*_untranscribed.xml' -delete
+
+step "1/13  source tiers: sentences (2026 snapshots + main's ids, 2024 withdrawn sentences, audio)"
 "$PYTHON" "$CODEDOCS/generate_xml.py" generate
 
-step "2/12  source tiers: headword dictionaries"
+step "2/13  source tiers: headword dictionaries"
 "$PYTHON" "$CODEDOCS/generate_dictionary.py"
 
 # Repairs come before the split: the split rewrites the very text a repair
 # matches on (one Thao record is both repaired and split).
-step "3/12  render manual_edits.xml from the reviewed repair table"
+step "3/13  render manual_edits.xml from the reviewed repair table"
 "$PYTHON" "$CODEDOCS/build_manual_edits.py" --xml-dir "$XML_PATH"
 
-step "4/12  re-apply recorded manual edits (original tier, POL-030)"
+step "4/13  re-apply recorded manual edits (original tier, POL-030)"
 "$PYTHON" "$FORMOSANBANK/QC/cleaning/apply_manual_edits.py" --corpora_path "$XML_PATH"
 
-step "5/12  source-side alternatives: maintainer rulings, then automatic resolution"
+step "5/13  source-side alternatives: maintainer rulings, then automatic resolution"
 "$PYTHON" "$CODEDOCS/split_alternatives.py" --apply \
     --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/split_report.csv"
 
 # After the split: a record whose source prints alternatives has already had
 # its recordings moved to TEXT level, so only sentences that keep theirs split.
-step "6/12  one S per distinct recording (-opt, -opt3; maintainer ruling 2026-10-17)"
+step "6/13  one S per distinct recording (-opt, -opt3; maintainer ruling 2026-10-17)"
 "$PYTHON" "$CODEDOCS/one_recording_per_s.py" \
     --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/recording_split_ids.csv"
 
-step "7/12  clean_xml"
+step "7/13  clean_xml"
 "$PYTHON" "$FORMOSANBANK/QC/cleaning/clean_xml.py" \
     --corpora_path "$XML_PATH" --reference_dir "$reference_dir"
 
 # After clean_xml: it turns full-width ？！． into ASCII, which is what
 # exposes some of these spaces.
-step "8/12  original tier: no space next to punctuation at the start/end of a FORM (maintainer ruling 2026-10-18)"
+step "8/13  original tier: no space next to punctuation at the start/end of a FORM (maintainer ruling 2026-10-18)"
 "$PYTHON" "$CODEDOCS/tidy_edge_spaces.py" \
     --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/edge_space_report.csv"
 
 # After the cleaning steps: the review tables name each record by the text
 # those steps leave on the original tier.
-step "9/12  dictionary format: roots, voice, merges, affixes (POL-065, POL-066)"
+step "9/13  dictionary format: roots, voice, merges, affixes (POL-065, POL-066)"
 "$PYTHON" "$CODEDOCS/dictionary_format.py" \
     --xml-dir "$XML_PATH" --report "$CODEDOCS/docs/dictionary_format_report.csv"
 
@@ -86,7 +90,7 @@ step "9/12  dictionary format: roots, voice, merges, affixes (POL-065, POL-066)"
 # Tsou_113_113.tsv (x → ʉ) as a shared table ...; the Tsou builds whose source
 # is Ortho113 (ePark, ILRDF_Dicts, Presidential_Apologies,
 # ILRDF_LittlePrinceTalkingLeaf) pass it"). Table mode removes accents too.
-step "10/12  standardize (Ortho113; accents removed; Puyuma and Tsou through their conversion tables)"
+step "10/13  standardize (Ortho113; accents removed; Puyuma and Tsou through their conversion tables)"
 for language_dir in "$XML_PATH"/*/; do
     case "$(basename "$language_dir")" in Puyuma|Tsou) continue ;; esac
     "$PYTHON" "$FORMOSANBANK/QC/utilities/standardize.py" \
@@ -105,7 +109,7 @@ done
 # The standard FORM's voice comes from the original's through the shared
 # conversion table (AV, PV, LV, OV); a label the table does not convert is
 # left to the shared tool. Headword files only.
-step "11/12  standard-tier voice on headword entries (POL-066)"
+step "11/13  standard-tier voice on headword entries (POL-066)"
 for dictionary in "$XML_PATH"/*/*_dictionary.xml; do
     "$PYTHON" "$FORMOSANBANK/QC/glossing/apply_gloss_standard.py" \
         --path "$dictionary" \
@@ -114,9 +118,15 @@ for dictionary in "$XML_PATH"/*/*_dictionary.xml; do
         --voice-attribute-only --write
 done
 
-step "12/12  phonology: original and standard tiers, Ortho113"
+step "12/13  phonology: original and standard tiers, Ortho113"
 "$PYTHON" "$FORMOSANBANK/QC/utilities/add_phonology.py" \
     --corpora_path "$XML_PATH" --orthography Ortho113
+
+# Last: recordings the steps above took off a sentence sit directly under TEXT; an
+# AUDIO there reads as a recording of the whole file, so they get a file of their own
+# (maintainer, 2026-12-14: "they should be in different files").
+step "13/13  recordings that belong to no sentence -> <name>_untranscribed.xml (untranscribed_companions.py)"
+"$PYTHON" "$CODEDOCS/untranscribed_companions.py" --xml-dir "$XML_PATH"
 
 # POL-033: warning CSVs are review output, not corpus data. standardize.py
 # writes one per directory it was pointed at (one per language here).
