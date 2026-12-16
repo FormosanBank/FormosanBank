@@ -1327,3 +1327,65 @@ def test_whole_gloss_accepts_only_a_dialect_condition(tmp_path):
     p = run(d, t, r)
     assert p.returncode != 0
     assert "WHOLE-GLOSS" in (p.stderr + p.stdout) and "+dialect" in (p.stderr + p.stdout)
+
+
+# ---- LEXICAL-PARENS (maintainer 2026-12-16, infix-gloss page round 2: "if there are two lexical gloss words X
+# and Y, the convention is X.Y not X(Y)"; round 3: "Write lexical X(Y) as X.Y in RauDong's standard tier" /
+# "Fix the converter. Confirm that it doesn't affect anything it shouldn't.") ----
+
+LEX_WORDS = {
+    "w1": "home(husband)",            # word(word): folded
+    "w2": "AF-(independent)mature",   # (word)word: folded, AF still converts
+    "w3": "家（夫妻）",                 # full-width parens: folded
+    "w4": "go(AF)",                   # group holds a code: not this rule's business
+    "w5": "NOM(place)",               # group attached to a code: code(word) is not word(word)
+    "w6": "home (husband)",           # standalone group: left as it is
+}
+
+
+def make_lex_corpus(tmp_path, with_directive=True):
+    d = tmp_path / "XML"
+    d.mkdir(parents=True, exist_ok=True)
+    ws = "".join(f'<W id="{i}"><FORM>x</FORM><TRANSL xml:lang="eng" kindOf="original">{g}</TRANSL></W>'
+                 for i, g in LEX_WORDS.items())
+    (d / "a.xml").write_text(f'<TEXT xml:lang="tay" id="t9"><S id="s1"><FORM kindOf="original">x</FORM>{ws}</S></TEXT>',
+                             encoding="utf-8")
+    t = tmp_path / "table.tsv"
+    with open(t, "w", newline="") as h:
+        w = csv.writer(h, delimiter="\t", lineterminator="\n")
+        w.writerow(["source_code", "count", "status", "standard", "basis", "notes", "language_overrides"])
+        w.writerows(TABLE)
+    r = tmp_path / "rules.tsv"
+    with open(r, "w", newline="") as h:
+        w = csv.writer(h, delimiter="\t", lineterminator="\n")
+        w.writerow(["pattern", "replacement", "description"])
+        w.writerows(RULES + ([("x(lexical)", "LEXICAL-PARENS", "lexical parens joined with a period")]
+                             if with_directive else []))
+    return d, t, r
+
+
+def test_lexical_parens_folds_word_word_groups(tmp_path):
+    d, t, r = make_lex_corpus(tmp_path)
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    _, g = glosses(d)
+    assert g["w1"][("standard",)] == "home.husband"
+    assert g["w2"][("standard",)] == "AV-independent.mature"
+    assert g["w3"][("standard",)] == "家.夫妻"
+    assert g["w1"][("original",)] == "home(husband)"   # POL-036: original untouched
+
+
+def test_lexical_parens_leaves_code_groups_code_neighbours_and_standalone_groups(tmp_path):
+    d, t, r = make_lex_corpus(tmp_path)
+    run(d, t, r)
+    _, g = glosses(d)
+    assert g["w4"][("standard",)] == "go(AF)"           # code inside: residue, as without the directive
+    assert g["w5"][("standard",)] == "NOM(place)"       # attached to a code: residue
+    assert g["w6"][("standard",)] == "home (husband)"   # not attached: residue
+
+
+def test_lexical_parens_inert_without_the_directive(tmp_path):
+    d, t, r = make_lex_corpus(tmp_path, with_directive=False)
+    run(d, t, r)
+    _, g = glosses(d)
+    assert {i: g[i][("standard",)] for i in LEX_WORDS} == LEX_WORDS   # every one copied verbatim

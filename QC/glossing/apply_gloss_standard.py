@@ -35,6 +35,10 @@ lexical gloss; the 3,684 on affixes/auxiliaries stay as they are"):
     (``go (AV)`` -> ``go(AV)``); it is per corpus because prose glosses define codes the same way
     (Yedda ``conjunction (CONJ)``). It replaces the former KEEP-PARENS (maintainer, 2026-11-17: "Bracket
     fold: Approved.").
+  * a rules file may declare ``LEXICAL-PARENS``: a parenthesis attached to a gloss and holding only lexical
+    glosses (no code of the table) is joined to it with a period, LGR Rule 4: ``家(夫妻)`` -> ``家.夫妻``,
+    ``(獨立)懂事`` -> ``獨立.懂事`` (maintainer, 2026-12-16: "if there are two lexical gloss words X and Y, the
+    convention is X.Y not X(Y)"; "Fix the converter."). Set per corpus (RauDong).
   * a rules file may declare ``INFIX-GLOSS-BRACKETS``: in a word-level gloss, the gloss of each morpheme
     whose original FORM is an infix written ``-X-`` (POL-014) is put in angle brackets, LGR Rule 9:
     ``AV-talk`` -> ``<AV>talk`` for r-em-eŋaw (maintainer, 2026-11-17: "All this should go into our
@@ -112,6 +116,9 @@ DIALECT_MARK = "#dialect:"   # context mark: the word's dialect, for +dialect=A|
 LEXICAL = re.compile(r"[a-z\u3400-\u9fff]")
 RULE7_GROUP = re.compile(r"(?<=\S)[(（]([^()（）]+)[)）]")
 RULE7_GROUP_SPACED = re.compile(r"\s*[(（]([^()（）]+)[)）]")
+# LEXICAL-PARENS: a parenthesised group of lexical glosses, no whitespace inside (ASCII or full-width parens, mixed).
+LEXICAL_PARENS_GROUP = re.compile(r"[(（]([^()（）\s]+)[)）]")
+_GLOSS_EDGE = re.compile(r"[\s\-=<>~.]")
 INFIX_FORM = re.compile(r"-[^-=\s]+-")
 CHUNK_SPLIT = re.compile(r"([-=<>\s]+)")
 
@@ -265,6 +272,7 @@ class Rules:
         # falls through to the table.
         self.context_rules: list[tuple[str, str, str, str | None]] = []
         self.rule7_parens = False
+        self.lexical_parens = False
         self.rule7_spaced = False
         self.infix_gloss_brackets = False
         self.add_rules: dict[tuple[str, str], str] = {}     # (word stem, morpheme gloss) -> voice
@@ -306,6 +314,9 @@ class Rules:
                     continue
                 if repl == "RULE7-PARENS":
                     self.rule7_parens = True
+                    continue
+                if repl == "LEXICAL-PARENS":
+                    self.lexical_parens = True
                     continue
                 if repl == "RULE7-PARENS-SPACED":
                     self.rule7_parens = self.rule7_spaced = True
@@ -407,6 +418,30 @@ def convert_gloss(gloss: str, table: Table, rules: Rules, language: str,
                 return f"\uE000{len(groups) - 1}\uE001"
             return m.group(0)
         gloss = (RULE7_GROUP_SPACED if rules.rule7_spaced else RULE7_GROUP).sub(keep, gloss)
+    if rules.lexical_parens:
+        # LEXICAL-PARENS (maintainer 2026-12-16, infix-gloss page, round 3: "Write lexical X(Y) as X.Y in
+        # RauDong's standard tier" / "Fix the converter. Confirm that it doesn't affect anything it shouldn't.";
+        # round 2: "if there are two lexical gloss words X and Y, the convention is X.Y not X(Y)"): a
+        # parenthesised group holding only lexical glosses (no code of the table), attached to a gloss on either
+        # side, is joined to it with '.': 家(夫妻) -> 家.夫妻, (獨立)懂事 -> 獨立.懂事. Groups holding or attached to a code are
+        # left to RULE7-PARENS (masked above) or the residue check; a group standing alone is left as it is.
+        def fold(m):
+            inner = [a for a in m.group(1).split(".") if a]
+            if not inner or any(a in table.codes for a in inner):
+                return m.group(0)
+            before, after = m.string[:m.start()], m.string[m.end():]
+            joined_before = bool(before) and not _GLOSS_EDGE.match(before[-1])
+            joined_after = bool(after) and not _GLOSS_EDGE.match(after[0])
+            if not (joined_before or joined_after):
+                return m.group(0)
+            # Only word(word): a group attached to a code (地名(烘柴架), PLN(heating_rack)) is not covered by the
+            # ruling ("lexical X(Y)") and is left as it is.
+            nb_before = re.split(r"[\s\-=<>~.()（）]", before)[-1] if joined_before else ""
+            nb_after = re.split(r"[\s\-=<>~.()（）]", after)[0] if joined_after else ""
+            if nb_before in table.codes or nb_after in table.codes:
+                return m.group(0)
+            return ("." if joined_before else "") + ".".join(inner) + ("." if joined_after else "")
+        gloss = LEXICAL_PARENS_GROUP.sub(fold, gloss)
 
     def std_atom(atom: str) -> str:
         if atom in rules.context_atoms:

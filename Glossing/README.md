@@ -73,6 +73,9 @@ as they are".
   (`go (AV)` → `go(AV)`); it is set per corpus (Wild-Lehmann only), because prose glosses define codes the same
   way (Yedda `conjunction (CONJ)`). It replaced the earlier `KEEP-PARENS` (maintainer, 2026-11-17: "Bracket fold:
   Approved.").
+  `LEXICAL-PARENS` (per corpus, RauDong only) joins a parenthesis holding only lexical glosses to the gloss it is
+  attached to with a period: `家(夫妻)` → `家.夫妻`, `(獨立)懂事` → `獨立.懂事` (maintainer, 2026-12-16: "if there
+  are two lexical gloss words X and Y, the convention is X.Y not X(Y)"; "Fix the converter.").
 - Self-glossed voice affixes (`<form>@<Language>  TWIN-VOICE`, NTU): when a morpheme's gloss only repeats its
   form in one gloss language (`<m>`) and is a voice code in the other (`<AV>`), the voice code replaces the
   self-gloss, for forms that are often voice-glossed (maintainer, 2026-11-17: "If a verb has an affix that is

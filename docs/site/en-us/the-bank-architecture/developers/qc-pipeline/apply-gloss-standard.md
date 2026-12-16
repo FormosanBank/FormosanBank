@@ -19,6 +19,7 @@ For every `W` and `M` gloss (`TRANSL` whose `xml:lang` is a gloss language):
 - **Context rules** (`CONTEXT-CONVERT→X` lines in the rules file) convert an atom only on words whose morphemes include a diagnostic affix; unsegmented words may satisfy an affix pattern by their own shape.
 - **Rule 7 voice**: a gloss fusing one voice code with a lexical gloss (`AV.see`) is written `see(AV)`; a parenthesis attached to a gloss and holding only codes (`die(AV)`) is converted rather than flagged when the rules file declares `RULE7-PARENS` (maintainer, 2026-11-15).
 - **Rule 7 parentheses after a space** (`RULE7-PARENS-SPACED`, per corpus): `go (AV)` → `go(AV)`.
+- **Lexical glosses in parentheses** (`LEXICAL-PARENS`, per corpus): a parenthesis holding only lexical glosses is joined to the gloss it is attached to with a period, `家(夫妻)` → `家.夫妻` (maintainer, 2026-12-16).
 - **Infix glosses in angle brackets** (`INFIX-GLOSS-BRACKETS`, per corpus; LGR Rule 9): in a word gloss, the gloss of a morpheme written `-X-` becomes `<X>`, e.g. `AV-talk` → `<AV>talk`.
 - **Self-glossed voice affixes** (`<form>@<Language>  TWIN-VOICE`): a morpheme glossed as itself in one gloss language takes the other language's voice code, e.g. eng `<m>` → `<AV>` beside zho `<AV>`.
 - **Whole-gloss replacement** (`<exact gloss>  WHOLE-GLOSS→<CODE>` lines): a gloss that is exactly that text becomes `<CODE>`, e.g. `(name)` → `PN` (maintainer, 2026-11-16).
