@@ -32,6 +32,11 @@
 #                        are omitted (POL-021, POL-061). Runs last because the
 #                        shared standardize/add_phonology do not handle
 #                        <UNCLEAR/> inside TRANSL.
+#   4b. restore_word_glosses.py (this corpus's own step): 33 word glosses that
+#                        ran their morpheme glosses together in the delivery
+#                        (``pillarfoot`` over morpheme ``pillar,foot``) get
+#                        the morpheme glosses' commas and parentheses back,
+#                        as listed in restored_word_glosses.tsv.
 #
 # Step 2 replaces the corpus's former bespoke remove_accents.py, which stripped
 # the acute accent from an already-built standard tier after the fact. The
@@ -106,6 +111,9 @@ step "3. add_phonology (original: Ortho94; standard: Ortho113)"
 
 step "4. apply_unclear_glosses (POL-021/POL-061; tables: unclear_glosses.tsv, gloss_notes.tsv)"
 "$PY" "$CODEDOCS/apply_unclear_glosses.py" --corpora_path "$XML"
+
+step "4b. restore_word_glosses (table: restored_word_glosses.tsv)"
+"$PY" "$CODEDOCS/restore_word_glosses.py" --corpora_path "$XML"
 
 step "5. standard gloss tier (POL-036, additive; after step 4, which expects one gloss per language)"
 # Glossing/ConversionTables/RauDong.tsv

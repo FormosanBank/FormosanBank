@@ -883,8 +883,8 @@ def realign_infix_glosses(parts, *gloss_parts_lists, report=None):
 
     NTU sometimes writes the bracket on the other side of a hyphen from the
     infix: 'm-<n>angan' glossed '<PFV>AF-take'. Paired at the hyphen, 'm' gets
-    '<PFV>AF' and '<n>angan' gets 'take', and the infix is then glossed with its
-    own letters. Maintainer 2026-12-16, card 4: "Give the bracketed gloss to the
+    '<PFV>AF' and '<n>angan' gets 'take', and no bracket is left for the infix's
+    own gloss. Maintainer 2026-12-16, card 4: "Give the bracketed gloss to the
     infix and the rest to the prefix". Applied only when a gloss has as many
     pieces and as many brackets as the form but in other pieces; the brackets
     are moved, in order, to the front of the gloss of the piece whose infix
@@ -981,15 +981,19 @@ def expand_infixes(form, en_gloss, zh_gloss, ca_reduplication=False, report=None
 
     result = []
     for i, fi in enumerate(form_infixes):
-        ei = en_infixes[i] if i < len(en_infixes) else fi
-        zi = zh_infixes[i] if i < len(zh_infixes) else fi
+        # An infix with no bracketed gloss left for it gets no gloss in that
+        # language: not its own letters ('<n>'). Maintainer, 2026-12-16, on
+        # the infix-gloss page: "Give the infix no gloss in that language,
+        # like the rest of the word" (the word has no gloss in that language)
+        # and "Give the infix no gloss in that language" (the word gloss has
+        # no bracket for the infix). An empty gloss writes no TRANSL.
+        ei = f'<{en_infixes[i]}>' if i < len(en_infixes) else ''
+        zi = f'<{zh_infixes[i]}>' if i < len(zh_infixes) else ''
         if report is not None and ((en_gloss and i >= len(en_infixes))
                                    or (zh_gloss and i >= len(zh_infixes))):
-            # The gloss has no bracket left for this infix, so it is glossed
-            # with its own letters ('<n>'). Counted for the build report.
-            report['infix glossed with its own letters'] = (
-                report.get('infix glossed with its own letters', 0) + 1)
-        result.append((f'<{fi}>', f'<{ei}>', f'<{zi}>'))
+            report['infix left unglossed: no bracket in the word gloss'] = (
+                report.get('infix left unglossed: no bracket in the word gloss', 0) + 1)
+        result.append((f'<{fi}>', ei, zi))
 
     result.append((root_form, root_en, root_zh))
     return result
