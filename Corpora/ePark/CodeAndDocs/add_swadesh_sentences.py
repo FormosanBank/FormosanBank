@@ -8,17 +8,18 @@ has a sentence key, use it"; r15-par5: "Give the three sentences the key whose C
 525533)".
 
 swadesh_sentences.tsv (xml, s_id, swadesh_id) is written by claudeplans/2026-12-16-epark-swadesh-sent/build_sets.py:
-sentence patterns by the source's class + order (ePark_3 XML); keyed essays by the site's picture key; contextual
-lessons and the other essays by lesson order and identical Chinese. In every set an id goes only on sentences that match
-their item's most common Chinese, in at least two dialects (round 19, 2026-12-16): identical (punctuation aside); the
-same name spelled differently (r19-respelled: "Match"); the same once bracketed notes are removed (r19-noteadded:
-"Match"; r19-different note: "213-1 is a good match, differs only in some annotation in brackets"); in word lists, one
-gloss list a subset of the other (r19-different note: "one set of glosses is a perfect subset of the other, and should
-be match"). Never: a swapped name, people, language or place (r18 note: "rewritten to swap out languages, tribes,
-place-names, people's names, or other proper names, then they do not match"; r19-names-now: "apply"); 不/沒/別 in one
-only, unless the standard PHON is identical (r19-12characters note); the personal-name items 2-11 of class 6 (r19-namelist). A sentence-pattern S "<id>-alt" (an item's
-second alternative, split off by step 10b) takes the id of its base S (card r17-alt, 2026-12-16: chose "B. Give each
-the id of its base S (when the base has one)"). Every row must find its S exactly
+sentence patterns by the source's class + order (ePark_3 XML), contextual lessons by lesson order (r16-par7). The essays
+have no ids (r20-reworded note: "I'm just going to say "essays" is excluded from Swadesh. They just seem too
+different."). Within an item, sets are formed one after another around the most common Chinese still unassigned; each
+set of 2+ dialects gets an id, <key> for the largest, <key>b, <key>c ... for the next (r20-different note: "Each group
+gets their own Swadesh id"). A sentence joins a set if its Chinese is identical to the set's (punctuation aside); the
+same name with o/u, e/i not told apart (r19-respelled); the same apart from a bracketed note, unless both carry
+different notes (r19-noteadded); X = Y(如X) (r20-12characters note); in word lists, one shared gloss (r20-213-4
+"overlap"), unless both carry different bracketed notes on it; or judged a restatement, swadesh_judged.tsv (r20-reworded
+note: "Can you just read these and decide whether they mean the same thing?"). Never: a different name, people,
+language or place (r18 note), different numbers (r20-12characters note), 不/沒/別 in one only (r19-12characters note),
+class 6 personal-name items 2-11 (r19-namelist). Conservative throughout (r20-different note: "misses are better than
+false positives"). A sentence-pattern S "<id>-alt" takes its base S's id (r17-alt). Every row must find its S exactly
 once, the S must have no swadesh_id yet, and every value must be a row of the FormosanBank registry.
 
     python add_swadesh_sentences.py --xml-dir Final_XML --table swadesh_sentences.tsv --formosanbank <checkout>
