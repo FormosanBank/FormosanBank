@@ -570,12 +570,26 @@ def _original_base_form(elem: etree._Element) -> str:
     return ""
 
 
+def _split_root_in_form(root: str, form: str, gap: int = 2) -> bool:
+    """The root breaks into two pieces that are both in the form, in order, with at most
+    `gap` letters between them (an infix: root 'cengaw' in 'comengaw')."""
+    for k in range(1, len(root)):
+        first, second = root[:k], root[k:]
+        start = form.find(first)
+        while start != -1:
+            end = start + len(first)
+            if form.find(second, end, end + gap + len(second)) != -1:
+                return True
+            start = form.find(first, start + 1)
+    return False
+
+
 def v168_root_not_in_form(
     tree: etree._ElementTree,
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """V168 SOFT (POL-065): in a dictionary="yes" file, a root in S/@original_root that is not a substring of the entry's original FORM once hyphens, stress accents and infixes in angle brackets are removed. The message says whether it is within one letter of a substring."""
+    """V168 SOFT (POL-065): in a dictionary="yes" file, a root in S/@original_root that is not a substring of the entry's original FORM once hyphens, stress accents and infixes in angle brackets are removed, and that does not break into two pieces both in the form, in order, with at most two letters between them (an infix). The message says whether it is within one letter of a substring."""
     root = tree.getroot()
     if root.get("dictionary") != "yes":
         return []
@@ -588,7 +602,7 @@ def v168_root_not_in_form(
         for root_form in unicodedata.normalize("NFC", s.get("original_root")).split(","):
             root_form = root_form.strip()
             root_letters = _letters_only(root_form)
-            if not root_letters or root_letters in form_letters:
+            if not root_letters or root_letters in form_letters or _split_root_in_form(root_letters, form_letters):
                 continue
             edits = _edits_to_nearest_substring(root_letters, form_letters)
             how = "within one edit of a substring" if edits <= 1 else "not within one edit of a substring"
