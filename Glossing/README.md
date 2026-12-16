@@ -73,6 +73,13 @@ as they are".
   (`go (AV)` → `go(AV)`); it is set per corpus (Wild-Lehmann only), because prose glosses define codes the same
   way (Yedda `conjunction (CONJ)`). It replaced the earlier `KEEP-PARENS` (maintainer, 2026-11-17: "Bracket fold:
   Approved.").
+- Any other parenthesis no longer stops the conversion. In a gloss that would be residue only because of round or
+  full-width parentheses, the codes convert on both sides of the parentheses and inside them, and the parentheses
+  and every word stay as written: `主事焦點-完成貌-爬(山)` → `AV-PFV-爬(山)`, `（主格）` → `（NOM）`. The gloss is listed
+  in the run's "parentheses kept" report (maintainer, 2026-12-16: "what i meant was to fix the converter to handle
+  codes in parentheses"; "Yes, but not in YeddaPalemeqBlog"). Square brackets still make a gloss residue.
+  `PARENS-RESIDUE-WHOLE` in a rules file copies such glosses whole instead (YeddaPalemeqBlog, whose parenthesised
+  glosses are prose).
 - Self-glossed voice affixes (`<form>@<Language>  TWIN-VOICE`, NTU): when a morpheme's gloss only repeats its
   form in one gloss language (`<m>`) and is a voice code in the other (`<AV>`), the voice code replaces the
   self-gloss, for forms that are often voice-glossed (maintainer, 2026-11-17: "If a verb has an affix that is

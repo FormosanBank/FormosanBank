@@ -31,6 +31,13 @@ lexical gloss; the 3,684 on affixes/auxiliaries stay as they are"):
   * a rules file may declare ``RULE7-PARENS``: parentheses attached to a gloss and holding only codes
     (``die(AV)``, ``打（AF）``) are then a Rule 7 category, converted, and no longer residue; all other
     parentheses stay residue (maintainer, 2026-11-11: "parens/brackets shouldn't be in glosses").
+  * a gloss that would be residue only because of parentheses (round or full-width) still has its codes converted,
+    on either side of the parentheses and inside them; the parentheses and every word stay as written, and the gloss
+    is listed in the "parentheses kept" report (maintainer, 2026-12-16: "what i meant was to fix the converter to
+    handle codes in parentheses"; infix-gloss page round 4, card 1: "Yes, but not in YeddaPalemeqBlog"):
+    ``主事焦點-完成貌-爬(山)`` -> ``AV-PFV-爬(山)``, ``（主格）`` -> ``（NOM）``. Any other residue character
+    (square brackets) still makes the whole gloss residue. A rules file may declare ``PARENS-RESIDUE-WHOLE`` to keep
+    the earlier behavior, copying such glosses whole (YeddaPalemeqBlog, whose parenthesised glosses are prose).
     ``RULE7-PARENS-SPACED`` also accepts whitespace between the gloss and such parentheses and drops it
     (``go (AV)`` -> ``go(AV)``); it is per corpus because prose glosses define codes the same way
     (Yedda ``conjunction (CONJ)``). It replaces the former KEEP-PARENS (maintainer, 2026-11-17: "Bracket
@@ -112,6 +119,7 @@ DIALECT_MARK = "#dialect:"   # context mark: the word's dialect, for +dialect=A|
 LEXICAL = re.compile(r"[a-z\u3400-\u9fff]")
 RULE7_GROUP = re.compile(r"(?<=\S)[(（]([^()（）]+)[)）]")
 RULE7_GROUP_SPACED = re.compile(r"\s*[(（]([^()（）]+)[)）]")
+PAREN_CHARS = re.compile(r"[()（）]")
 INFIX_FORM = re.compile(r"-[^-=\s]+-")
 CHUNK_SPLIT = re.compile(r"([-=<>\s]+)")
 
@@ -267,6 +275,8 @@ class Rules:
         self.rule7_parens = False
         self.rule7_spaced = False
         self.infix_gloss_brackets = False
+        self.parens_whole = False                           # PARENS-RESIDUE-WHOLE
+        self.paren_kept: collections.Counter = collections.Counter()   # glosses converted with parentheses kept
         self.add_rules: dict[tuple[str, str], str] = {}     # (word stem, morpheme gloss) -> voice
         self.whole_gloss: dict[str, str] = {}               # exact whole gloss -> standard
         # exact whole gloss -> [(dialects, standard)]: WHOLE-GLOSS lines limited by +dialect=A|B
@@ -288,6 +298,9 @@ class Rules:
                     if len(run) < 2 or not all(run):
                         raise SystemExit(f"{path}: ATOMS rule needs two or more period-joined atoms: {pat!r}")
                     self.atom_runs.append((run, atoms_to.group(1) if atoms_to else None))
+                    continue
+                if repl == "PARENS-RESIDUE-WHOLE":
+                    self.parens_whole = True
                     continue
                 whole = re.fullmatch(r"WHOLE-GLOSS→(\S+)", repl)
                 if whole:
@@ -367,7 +380,8 @@ class Rules:
 
 
 def convert_gloss(gloss: str, table: Table, rules: Rules, language: str,
-                  context_forms: frozenset = frozenset(), new: bool = True):
+                  context_forms: frozenset = frozenset(), new: bool = True,
+                  report: collections.Counter | None = None):
     """Returns (standard_text, is_residue, note). context_forms are the cores
     of the word's morpheme FORMs, for the rules file's context rules. ``note``
     holds any NOTE-PARENS chunks removed from the text (empty otherwise).
@@ -442,19 +456,29 @@ def convert_gloss(gloss: str, table: Table, rules: Rules, language: str,
             i += 1
         return "".join(out)
 
-    def convert_flat(text: str) -> str:
+    def convert_flat(text: str, split: re.Pattern) -> str:
         out = []
         for part in (re.split(r"(<[^<>]+>)", text)
                      if rules.keep_brackets else [text]):
             if part.startswith("<") and part.endswith(">") and rules.keep_brackets:
-                out.append("<" + convert_tokens(rules.split_re.split(part[1:-1])) + ">")
+                out.append("<" + convert_tokens(split.split(part[1:-1])) + ">")
             else:
-                out.append(convert_tokens(rules.split_re.split(part)))
+                out.append(convert_tokens(split.split(part)))
         return "".join(out)
 
+    split = rules.split_re
     if rules.residue_re and rules.residue_re.search(gloss):
-        return original, True, ""
-    text = convert_flat(gloss).strip()
+        # Parentheses alone no longer make a gloss residue (maintainer 2026-12-16: "what i meant was to fix the
+        # converter to handle codes in parentheses"; infix-gloss page round 4, card 1: "Yes, but not in
+        # YeddaPalemeqBlog"): its codes convert on either side of the parentheses and inside them, the parentheses
+        # stay, and the gloss is reported. Not for new=False (--redo-changed must reproduce the earlier output), not
+        # under PARENS-RESIDUE-WHOLE, and not when any other residue character is left.
+        if not new or rules.parens_whole or rules.residue_re.search(PAREN_CHARS.sub("", gloss)):
+            return original, True, ""
+        split = re.compile(f"({rules.split_re.pattern[1:-1]}|{PAREN_CHARS.pattern})")
+        if report is not None:      # the main conversion only; the context checks call this function too
+            report[original[:60]] += 1
+    text = convert_flat(gloss, split).strip()
     for i, g in enumerate(groups):
         text = text.replace(f"\uE000{i}\uE001", f"({g})")
     if new:
@@ -762,16 +786,19 @@ def _process_element(parent, table, rules, write, stats, residue, language,
         converted_segments = []
         any_res = False
         note_parts = []
+        kept = collections.Counter()    # segments converted with their parentheses kept
         for where, seg in segments:
             if seg.strip():
                 std_seg, is_res, seg_note = convert_gloss(
-                    seg.strip(), table, rules, language, context)
+                    seg.strip(), table, rules, language, context, report=kept)
                 any_res = any_res or is_res
                 if seg_note:
                     note_parts.append(seg_note)
             else:
                 std_seg = seg
             converted_segments.append((where, std_seg))
+        if not any_res:
+            rules.paren_kept.update(kept)
         if any_res:   # any residue segment: the whole gloss copies verbatim
             converted_segments = segments
             stats["residue"] += 1
@@ -858,6 +885,10 @@ def main():
         print(f"residue ({sum(residue.values())} glosses copied verbatim; "
               "top 10):")
         for g, n in residue.most_common(10):
+            print(f"  {g!r} ×{n}")
+    if rules.paren_kept:
+        print(f"parentheses kept, codes converted ({sum(rules.paren_kept.values())} glosses; top 10):")
+        for g, n in rules.paren_kept.most_common(10):
             print(f"  {g!r} ×{n}")
 
 
