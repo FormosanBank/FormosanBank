@@ -127,6 +127,12 @@ languages:
             basis: >-
               ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Nanshi Amis in The Talking Leaves"
             evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
+          - corpus: Namoh-Rata-Amis-Dictionary
+            scope: entries the dictionary marks N or Kn
+            names: ["北部阿美語 (N)", "七腳川 (Kn)"]
+            basis: >-
+              Maintainer decisions, 2026-12-15: N 北部 is FormosanBank's Southern (南勢), subdialect 北部; Kn: "A. Southern, subdialect="七腳川"".
+            evidence: Corpora/Namoh-Rata-Amis-Dictionary/README.md, "Languages and dialects"; Corpora/Namoh-Rata-Amis-Dictionary/CodeAndDocs/tables/labels.tsv
 
       - name: Xiuguluan
         other_names:
@@ -203,6 +209,18 @@ languages:
             basis: >-
               ILRDF named the dialect. Maintainer, 2026-12-14, relaying ILRDF's reply: "Siukulan Amis  in The Little Prince"
             evidence: Corpora/ILRDF_LittlePrinceTalkingLeaf/CodeAndDocs/decisions/dialect_assignments.tsv
+          - corpus: Namoh-Rata-Amis-Dictionary
+            scope: entries the dictionary marks Sn, T, F or K, entries with no code, and the general-term (G) entries
+            names: ["秀姑巒阿美語 (Sn)", "太巴塱語 (T)", "馬太鞍語 (F)", "奇美 (K)"]
+            villages: ["太巴塱", "馬太鞍"]
+            basis: >-
+              The dictionary marks each entry with a code for its variety. Its author's preface names 秀姑巒 as the base variety of the book, so an entry
+              with no code is Xiuguluan, with subdialect 秀姑巒. Maintainer decisions, 2026-12-15: Sn by name ("A. Yes, by name (as drafted)");
+              T and F: "Let's assume Tafalong and Fata'an are Xiuguluan, but use the subdialect mechanism as suggested"; K: "A. Xiuguluan, subdialect="奇美"".
+              Each variety is the `subdialect` of its entries.
+              An entry the book marks G 一般用語 ("general term") has a copy in each of Xiuguluan, Coastal, Malan and Hengchun (maintainer decision,
+              2026-12-15: "A. A copy in Xiuguluan, Coastal, Malan and Hengchun").
+            evidence: Corpora/Namoh-Rata-Amis-Dictionary/README.md, "Languages and dialects"; Corpora/Namoh-Rata-Amis-Dictionary/CodeAndDocs/tables/labels.tsv
 
       - name: Coastal
         other_names:
@@ -280,6 +298,16 @@ languages:
             villages: ["豐濱", "Tingalaw"]
             basis: The two readings are labelled with places on the coast.
             evidence: Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/README.md, "Languages and dialects"
+          - corpus: Namoh-Rata-Amis-Dictionary
+            scope: entries the dictionary marks E, Mw, Mk, Tr. or Pr., and the general-term (G) entries
+            names: ["東海岸 (E)", "成功地區語 (Mw)", "真柄語 (Mk)", "都歷語 (Tr.)", "三仙語 (Pr.)"]
+            villages: ["Madawdaw", "真柄", "都歷", "三仙"]
+            basis: >-
+              Maintainer decisions, 2026-12-15: E by name ("A. Yes, by name (as drafted)"); Mw, Tr. and Pr.: "Coastal, subdialect per village";
+              Mk: "Coastal, subdialect="真柄"". Each variety is the `subdialect` of its entries.
+              An entry the book marks G 一般用語 ("general term") has a copy in each of Xiuguluan, Coastal, Malan and Hengchun (maintainer decision,
+              2026-12-15: "A. A copy in Xiuguluan, Coastal, Malan and Hengchun").
+            evidence: Corpora/Namoh-Rata-Amis-Dictionary/README.md, "Languages and dialects"; Corpora/Namoh-Rata-Amis-Dictionary/CodeAndDocs/tables/labels.tsv
 
       - name: Malan
         sources:
@@ -293,6 +321,14 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 04 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+          - corpus: Namoh-Rata-Amis-Dictionary
+            scope: entries the dictionary marks Fw, and the general-term (G) entries
+            names: ["馬蘭 (Fw)"]
+            basis: >-
+              Maintainer decision, 2026-12-15: Fw by name ("A. Yes, by name (as drafted)"), subdialect 馬蘭.
+              An entry the book marks G 一般用語 ("general term") has a copy in each of Xiuguluan, Coastal, Malan and Hengchun (maintainer decision,
+              2026-12-15: "A. A copy in Xiuguluan, Coastal, Malan and Hengchun").
+            evidence: Corpora/Namoh-Rata-Amis-Dictionary/README.md, "Languages and dialects"; Corpora/Namoh-Rata-Amis-Dictionary/CodeAndDocs/tables/labels.tsv
 
       - name: Hengchun
         villages:
@@ -307,8 +343,22 @@ languages:
           - corpus: ePark
             basis: ePark publishes each of its 42 dialect editions separately, as numbered source files. File number 05 is this dialect.
             evidence: Corpora/ePark/CodeAndDocs/epark_dialects.py (edition number to dialect)
+          - corpus: Namoh-Rata-Amis-Dictionary
+            scope: entries the dictionary marks Fn, and the general-term (G) entries
+            names: ["池上語 (Fn)"]
+            villages: ["池上"]
+            basis: >-
+              Maintainer decision, 2026-12-15: "A. Hengchun, subdialect="池上"" (see the village 池上 above).
+              An entry the book marks G 一般用語 ("general term") has a copy in each of Xiuguluan, Coastal, Malan and Hengchun (maintainer decision,
+              2026-12-15: "A. A copy in Xiuguluan, Coastal, Malan and Hengchun").
+            evidence: Corpora/Namoh-Rata-Amis-Dictionary/README.md, "Languages and dialects"; Corpora/Namoh-Rata-Amis-Dictionary/CodeAndDocs/tables/labels.tsv
 
     unassigned:
+      - corpus: Namoh-Rata-Amis-Dictionary
+        scope: entries the dictionary marks S 南部阿美語 ("southern Amis")
+        basis: >-
+          Maintainer decision, 2026-12-15, agreeing that the dictionary's 南部 goes to unknown: "Agreed." The book does not say where its 南部 variety was recorded.
+        evidence: Corpora/Namoh-Rata-Amis-Dictionary/README.md, "Languages and dialects"; Corpora/Namoh-Rata-Amis-Dictionary/CodeAndDocs/tables/labels.tsv
       - corpus: Cuerq-Pourrias-Poinsot-Amis-Dictionary
         scope: entries the book marks {S} 南方話 ("southern speech")
         basis: >-
