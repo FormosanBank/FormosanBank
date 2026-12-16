@@ -13,10 +13,12 @@ have no ids (r20-reworded note: "I'm just going to say "essays" is excluded from
 different."). Within an item, sets are formed one after another around the most common Chinese still unassigned; each
 set of 2+ dialects gets an id, <key> for the largest, <key>b, <key>c ... for the next (r20-different note: "Each group
 gets their own Swadesh id"). A sentence joins a set if its Chinese is identical to the set's (punctuation aside); the
-same name with o/u, e/i not told apart (r19-respelled); the same apart from a bracketed note, unless both carry
+same name, differing only in capitals, glottal stops or at most one
+edit per three letters (r21-respelled note); the same apart from a bracketed note, unless both carry
 notes that say different things (r19-noteadded); X = Y(如X) (r20-12characters note); in word lists, one shared gloss (r20-213-4
 "overlap"), unless both carry bracketed notes on it that say different things
-(neither contains the other nor is 60% alike, 如 aside: 洗(衣物類) / 洗(如洗澡)); or judged a restatement, swadesh_judged.tsv (r20-reworded
+(neither contains the other nor is 60% alike, 如 aside: 洗(衣物類) / 洗(如洗澡)); or judged a restatement, swadesh_judged.tsv (my reading, with your r21-judged changes: 請, 大家好/同學好
+and 這/那 differences are not restatements) (r20-reworded
 note: "Can you just read these and decide whether they mean the same thing?"). Never: a different name, people,
 language or place (r18 note), different numbers (r20-12characters note), 不/沒/別 in one only (r19-12characters note),
 class 6 personal-name items 2-11 (r19-namelist). Conservative throughout (r20-different note: "misses are better than
