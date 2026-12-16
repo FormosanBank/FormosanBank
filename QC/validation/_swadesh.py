@@ -5,7 +5,8 @@ Two tab-separated files beside this module:
     swadesh_sets.tsv      set, corpora, key_source, description
     swadesh_registry.tsv  swadesh_id, set, label
 
-Every `swadesh_id` an S or W carries must be a row of the registry (V174);
+Every `swadesh_id` an S or W carries (each value, when it holds several
+comma-separated) must be a row of the registry (V174);
 the registry lists each id once and every id is `<set>:<key>` with its set
 in swadesh_sets.tsv (V175). Items that share an id are equivalents across
 languages, dialects and corpora; V176 checks that their translations agree.
@@ -21,6 +22,12 @@ REGISTRY = HERE / "swadesh_registry.tsv"
 SETS = HERE / "swadesh_sets.tsv"
 
 REGISTRY_COLUMNS = ["swadesh_id", "set", "label"]
+
+
+def split_ids(value: str | None) -> list[str]:
+    """The identifiers one swadesh_id attribute holds: one, or several comma-separated (an item that is the
+    equivalent of different items under different meanings carries one per meaning; POL-069)."""
+    return [v.strip() for v in (value or "").split(",") if v.strip()]
 SETS_COLUMNS = ["set", "corpora", "key_source", "description"]
 
 

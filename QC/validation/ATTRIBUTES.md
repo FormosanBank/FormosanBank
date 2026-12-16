@@ -36,7 +36,7 @@ regenerated catalogue, and a policy entry (POL-053).
 | `root_id` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the `id` of the S that is the root's own entry. A root the source prints with no definition still has an S (a FORM and no TRANSL), and an entry the source files under no other root names itself. Where the source gives an entry several roots, the ids are separated by commas, in the order of `original_root`. |
 | `source` | optional | `xs:string` | Sentence-specific provenance — page, column, or editorial note about where this particular sentence came from. |
 | `standard_root` | optional | `xs:string` | Dictionary and word-list entries only (POL-065): the same root as `original_root`, in FormosanBank's common standard orthography (the same orthography as the `standard` FORM). Derived from `original_root`, never written by hand. |
-| `swadesh_id` | optional | `xs:string` | The identifier this sentence or entry shares with its equivalents in other languages, dialects and corpora (POL-069): every item that is the same entry of a parallel list (a word list slot, a sentence of a parallel text) carries the same value. Values are `set:key`, listed in QC/validation/swadesh_registry.tsv (V174); several items in one file may share a value. |
+| `swadesh_id` | optional | `xs:string` | The identifier this sentence or entry shares with its equivalents in other languages, dialects and corpora (POL-069): every item that is the same entry of a parallel list (a word list slot, a sentence of a parallel text) carries the same value. Values are `set:key`, listed in QC/validation/swadesh_registry.tsv (V174); several items in one file may share a value. An item that is the equivalent of different items under different meanings carries one value per meaning, comma-separated. |
 
 ## `<W>`
 
@@ -45,7 +45,7 @@ regenerated catalogue, and a policy entry (POL-053).
 | `class` | optional | `xs:string` | Grammatical class label for the word. The schema imposes no controlled vocabulary. |
 | `id` | required | `xs:string` | Word identifier, unique across all S, W and M within the file (V039). |
 | `sclass` | optional | `xs:string` | Grammatical subclass label for the word. The schema imposes no controlled vocabulary. |
-| `swadesh_id` | optional | `xs:string` | The identifier this word shares with its equivalents in other languages, dialects and corpora (POL-069): every item that is the same entry of a parallel list (a word list slot, a sentence of a parallel text) carries the same value. Values are `set:key`, listed in QC/validation/swadesh_registry.tsv (V174); several items in one file may share a value. |
+| `swadesh_id` | optional | `xs:string` | The identifier this word shares with its equivalents in other languages, dialects and corpora (POL-069): every item that is the same entry of a parallel list (a word list slot, a sentence of a parallel text) carries the same value. Values are `set:key`, listed in QC/validation/swadesh_registry.tsv (V174); several items in one file may share a value. An item that is the equivalent of different items under different meanings carries one value per meaning, comma-separated. |
 
 ## `<M>`
 

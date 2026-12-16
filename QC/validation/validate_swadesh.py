@@ -34,7 +34,7 @@ from lxml import etree  # noqa: E402
 
 from QC.validation._report import report_findings  # noqa: E402
 from QC.validation._swadesh import (  # noqa: E402
-    REGISTRY, REGISTRY_COLUMNS, SETS, SETS_COLUMNS, read_tsv,
+    REGISTRY, REGISTRY_COLUMNS, SETS, SETS_COLUMNS, read_tsv, split_ids,
 )
 from QC.validation.rules.swadesh import (  # noqa: E402
     Item, language, v175_swadesh_registry_valid, v176_swadesh_translations_agree,
@@ -71,10 +71,12 @@ def items_in(path: Path) -> list[Item]:
         root = etree.parse(str(path)).getroot()
     except etree.XMLSyntaxError:
         return []  # validate_xml reports parse errors
-    return [Item(swadesh_id=e.get("swadesh_id"), path=path,
+    # an S or W with several comma-separated values is an item of each (POL-069)
+    return [Item(swadesh_id=value, path=path,
                  location=f"{e.tag}[@id={e.get('id')!r}]",
-                 translations=_translations(e))
-            for e in root.iter("S", "W") if e.get("swadesh_id") is not None]
+                 translations=_translations(e),
+                 several=len(split_ids(e.get("swadesh_id"))) > 1)
+            for e in root.iter("S", "W") for value in split_ids(e.get("swadesh_id"))]
 
 
 def main(argv: list[str] | None = None) -> int:

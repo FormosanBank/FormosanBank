@@ -20,7 +20,7 @@ from QC.validation._corpus_index import CorpusIndex
 from QC.validation._dialect_inventory import valid_dialects
 from QC.validation._finding import Finding, Severity
 from QC.validation._rights import load_rights_vocabulary
-from QC.validation._swadesh import registered_ids as registered_swadesh_ids
+from QC.validation._swadesh import registered_ids as registered_swadesh_ids, split_ids as split_swadesh_ids
 from QC.validation.rules._form_text import form_text as whole_form_text
 from QC.validation.rules.soft import (
     _carries_parsing, _children, _original_base_form, _sentence_words, _tree_language,
@@ -1772,21 +1772,21 @@ def v174_swadesh_id_registered(
     path: Path,
     index: CorpusIndex | None,
 ) -> list[Finding]:
-    """Every S/@swadesh_id and W/@swadesh_id is listed in QC/validation/swadesh_registry.tsv (POL-069)."""
+    """Every S/@swadesh_id and W/@swadesh_id (each value, when several are comma-separated) is listed in QC/validation/swadesh_registry.tsv (POL-069)."""
     known = registered_swadesh_ids()
     findings: list[Finding] = []
     for elem in tree.getroot().iter("S", "W"):
-        value = elem.get("swadesh_id")
-        if value is None or value in known:
-            continue
-        findings.append(Finding(
-            rule_id="V174",
-            severity=Severity.HARD,
-            message=(f"swadesh_id={value!r} is not in QC/validation/swadesh_registry.tsv "
-                     f"(add the id to the registry, or correct it; POL-069)"),
-            path=path,
-            location=f"{elem.tag}[@id={elem.get('id')!r}]",
-        ))
+        for value in split_swadesh_ids(elem.get("swadesh_id")):
+            if value in known:
+                continue
+            findings.append(Finding(
+                rule_id="V174",
+                severity=Severity.HARD,
+                message=(f"swadesh_id={value!r} is not in QC/validation/swadesh_registry.tsv "
+                         f"(add the id to the registry, or correct it; POL-069)"),
+                path=path,
+                location=f"{elem.tag}[@id={elem.get('id')!r}]",
+            ))
     return findings
 
 
