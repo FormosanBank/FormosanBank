@@ -9,8 +9,14 @@ has a sentence key, use it"; r15-par5: "Give the three sentences the key whose C
 
 swadesh_sentences.tsv (xml, s_id, swadesh_id) is written by claudeplans/2026-12-16-epark-swadesh-sent/build_sets.py:
 sentence patterns by the source's class + order (ePark_3 XML); keyed essays by the site's picture key; contextual
-lessons and the other essays by lesson order and identical Chinese; in every set an id goes only on sentences whose
-Chinese is the most common Chinese of their key, shared by at least two dialects. A sentence-pattern S "<id>-alt" (an item's
+lessons and the other essays by lesson order and identical Chinese. In every set an id goes only on sentences that match
+their item's most common Chinese, in at least two dialects (round 19, 2026-12-16): identical (punctuation aside); the
+same name spelled differently (r19-respelled: "Match"); the same once bracketed notes are removed (r19-noteadded:
+"Match"; r19-different note: "213-1 is a good match, differs only in some annotation in brackets"); in word lists, one
+gloss list a subset of the other (r19-different note: "one set of glosses is a perfect subset of the other, and should
+be match"). Never: a swapped name, people, language or place (r18 note: "rewritten to swap out languages, tribes,
+place-names, people's names, or other proper names, then they do not match"; r19-names-now: "apply"); 不/沒/別 in one
+only, unless the standard PHON is identical (r19-12characters note); the personal-name items 2-11 of class 6 (r19-namelist). A sentence-pattern S "<id>-alt" (an item's
 second alternative, split off by step 10b) takes the id of its base S (card r17-alt, 2026-12-16: chose "B. Give each
 the id of its base S (when the base has one)"). Every row must find its S exactly
 once, the S must have no swadesh_id yet, and every value must be a row of the FormosanBank registry.
