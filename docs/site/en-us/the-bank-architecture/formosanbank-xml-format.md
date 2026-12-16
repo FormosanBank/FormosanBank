@@ -97,6 +97,7 @@ All three require an `id`. IDs for S, W, and M elements must be unique within th
 * `audio_url`: A source URL for sentence-level audio.
 * `source`: A sentence-specific provenance note.
 * `original_root`, `standard_root` and `root_id`: In a dictionary file only, the root the source files the entry under, in the source's spelling and in the standard orthography, and the `id` of the root's own entry. See [Dictionaries and word lists](#dictionaries-and-word-lists).
+* `swadesh_id`: The identifier this sentence or entry shares with the same item in other languages, dialects and corpora. See [Items that are the same across languages](#items-that-are-the-same-across-languages).
 
 `<W>` and `<M>` may also have:
 
@@ -104,6 +105,8 @@ All three require an `id`. IDs for S, W, and M elements must be unique within th
 * `sclass`: A grammatical subclass label.
 
 The schema does not impose a controlled vocabulary on `class` or `sclass`.
+
+`<W>` may also have `swadesh_id`, as `<S>` can; `<M>` cannot. See [Items that are the same across languages](#items-that-are-the-same-across-languages).
 
 An `<S>` may be empty when an utterance has not yet been transcribed, although the validator reports this as a soft finding. Every `<W>` and `<M>` must contain at least one `<FORM>`.
 
@@ -145,6 +148,58 @@ A file that is a word list or dictionary list is marked `dictionary="yes"` on `<
 ```
 
 Both root attributes are optional: an entry the source assigns no root has neither, and they are not used outside a `dictionary="yes"` file. A source's example sentences and its word list go in **separate files**: the sentences in ordinary files without the attribute, the entries in `dictionary="yes"` files. See POL-065 in the [policies](policies.md).
+
+***
+
+### Items that are the same across languages
+
+Some sources give the same item in several languages or dialects: a word list recorded in 42 dialects, a lesson taught in every language, a text translated into fifteen languages. Each language or dialect is a separate file with its own `id`s, so the `id`s cannot say which items belong together. The optional `swadesh_id` attribute on `<S>` or `<W>` does: every item that is the same item carries the same value, in whatever file, language, dialect or corpus it is.
+
+* **It records the source's own claim.** A `swadesh_id` goes only on items that the creator of the resource marked as equivalents: the same slot of a word list, the same item of a lesson, a dictionary's own cross-reference. FormosanBank never assigns one by matching items itself, and never links the items of one source to those of another: each set of identifiers comes from one source.
+* **Values are `<set>:<key>`**, where the key is the source's own key wherever the source has one. For example, `epark-vocabulary:05-07` is item 05-07 of the ePark learning vocabulary, the code in that item's audio URL.
+* **Every value is registered.** Each value is a row of [`QC/validation/swadesh_registry.tsv`](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/swadesh_registry.tsv) (`swadesh_id`, `set`, `label`), and each set is a row of [`QC/validation/swadesh_sets.tsv`](https://github.com/FormosanBank/FormosanBank/blob/main/QC/validation/swadesh_sets.tsv) (`set`, `corpora`, `key_source`, `description`), which also says where each set's keys come from. A new set, or a new item in one, is added there before any XML uses it.
+* **Several items in one file may share a value**, for example the alternatives of one vocabulary entry that were split into separate `<S>`. A language or dialect that lacks an item simply has no `<S>` or `<W>` with its value.
+
+The same item, 女性 "female", in three of the 40 ePark learning-vocabulary files that have it (Coastal Amis, Southern Paiwan, Tsou; the `<PHON>` tiers are left out here):
+
+```xml
+<!-- Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Amis/Coastal_Amis.xml -->
+<S id="110" swadesh_id="epark-vocabulary:05-07">
+    <FORM kindOf="original" notes="Learning Vocab Level 1">fafahiyan</FORM>
+    <FORM kindOf="standard">fafahiyan</FORM>
+    <TRANSL xml:lang="zho">女性</TRANSL>
+    <TRANSL xml:lang="eng">female</TRANSL>
+</S>
+
+<!-- Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Paiwan/Southern_Paiwan.xml -->
+<S id="111" swadesh_id="epark-vocabulary:05-07">
+    <FORM kindOf="original" notes="Learning Vocab Level 1">vavayan</FORM>
+    <FORM kindOf="standard">vavayan</FORM>
+    <TRANSL xml:lang="zho">女性</TRANSL>
+    <TRANSL xml:lang="eng">female</TRANSL>
+</S>
+
+<!-- Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Tsou/Tsou.xml -->
+<S id="111" swadesh_id="epark-vocabulary:05-07">
+    <FORM kindOf="original" notes="Learning Vocab Level 1">mamespingi</FORM>
+    <FORM kindOf="standard">mamespingi</FORM>
+    <TRANSL xml:lang="zho">女性</TRANSL>
+    <TRANSL xml:lang="eng">female</TRANSL>
+</S>
+```
+
+Three checks enforce this (POL-069 in the [policies](policies.md)):
+
+* **V174** (hard, in `validate_xml.py`): every `swadesh_id` a file uses is listed in the registry.
+* **V175** (hard, in `validate_swadesh.py`): the registry lists each value once, as `<set>:<key>`, with a set that is in `swadesh_sets.tsv` and a label.
+* **V176** (soft, in `validate_swadesh.py`): the translations of the items that share a value should agree. In at least one translation language, each item must overlap at least 80% with that language's most common translation of the item. Each language is compared only with itself; Chinese, Japanese and Korean text counts characters, other text counts words; English leaves out *to*, *a*, *an*, *the*, *be*, *of* and anything in parentheses; the shared part is divided by the shorter of the two translations.
+
+V175 and V176 compare items across the whole bank, so they run separately from the per-file validator:
+
+```bash
+python QC/validation/validate_swadesh.py                        # everything under Corpora/
+python QC/validation/validate_swadesh.py --path <dir-or-file>   # also compare new XML (e.g. a dev repo's output) with the bank
+```
 
 ***
 
