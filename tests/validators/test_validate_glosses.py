@@ -1775,3 +1775,70 @@ def test_V153_one_stem_glossed_around_its_infix_still_passes():
 def test_V153_infix_reading_does_not_hide_a_real_shortfall():
     xml = _unclear_s(_w("W1", "a-b-c&lt;um&gt;d", {"zho": "甲&lt;主事焦點&gt;丁"}))
     assert len(_findings_for(gloss_rules.v153_gloss_pieces_match_morphemes, xml)) == 1
+
+
+# ---------------------------------------------------------------------------
+# V177: the M glosses rebuild the W gloss (SOFT)
+# ---------------------------------------------------------------------------
+
+def _v177_word(w_glosses: dict, m_glosses: list) -> str:
+    """One W of three Ms; w_glosses = {lang: text}, m_glosses = [{lang: text}, ...]."""
+    def tr(d):
+        return "".join(f'<TRANSL xml:lang="{l}" kindOf="original">{t}</TRANSL>' for l, t in d.items())
+    ms = "".join(f'<M id="W1M{i}"><FORM kindOf="original">m{i}</FORM>{tr(g)}</M>'
+                 for i, g in enumerate(m_glosses))
+    return _TEXT_TEMPLATE.format(body=f"""
+      <S id="S1"><FORM kindOf="original">x</FORM>
+        <W id="W1"><FORM kindOf="original">m&lt;n&gt;ddengu</FORM>{tr(w_glosses)}{ms}</W>
+      </S>""")
+
+
+def test_V177_rebuilding_glosses_no_finding():
+    """W 'AF&lt;PFV&gt;dry' = Ms 'AF' + '&lt;PFV&gt;' + 'dry' (order and brackets ignored)."""
+    xml = _v177_word({"eng": "AF&lt;PFV&gt;dry"},
+                     [{"eng": "&lt;PFV&gt;"}, {"eng": "AF"}, {"eng": "dry"}])
+    assert _findings_for(gloss_rules.v177_W_gloss_rebuilds_from_M_glosses, xml) == []
+
+
+def test_V177_run_together_morpheme_gloss_emits_SOFT():
+    """The infix-gloss defect: the host's morpheme gloss runs 'AF' and 'dry' together."""
+    xml = _v177_word({"eng": "AF&lt;PFV&gt;dry"}, [{"eng": "&lt;PFV&gt;"}, {"eng": "AFdry"}])
+    findings = _findings_for(gloss_rules.v177_W_gloss_rebuilds_from_M_glosses, xml)
+    assert len(findings) == 1
+    assert findings[0].rule_id == "V177"
+    assert findings[0].severity == Severity.SOFT
+    assert "AFdry" in findings[0].message and "(eng)" in findings[0].message
+
+
+def test_V177_word_gloss_lost_comma_emits_SOFT():
+    """RauDong: W 'pillarfoot' over M 'pillar,foot'."""
+    xml = _v177_word({"eng": "pillarfoot"}, [{"eng": "pillar,foot"}])
+    assert len(_findings_for(gloss_rules.v177_W_gloss_rebuilds_from_M_glosses, xml)) == 1
+
+
+def test_V177_each_gloss_language_judged_alone():
+    """English rebuilds, Chinese does not: one finding, for zho."""
+    xml = _v177_word({"eng": "AF-dry", "zho": "主焦-乾"},
+                     [{"eng": "AF", "zho": "主焦乾"}, {"eng": "dry"}])
+    findings = _findings_for(gloss_rules.v177_W_gloss_rebuilds_from_M_glosses, xml)
+    assert len(findings) == 1 and "(zho)" in findings[0].message
+
+
+def test_V177_skips_missing_glosses():
+    """No W gloss, or no M gloss in that language: V064/V065 own those, V177 is silent."""
+    no_m = _v177_word({"eng": "AF-dry"}, [{"zho": "主焦"}, {"zho": "乾"}])
+    no_w = _v177_word({}, [{"eng": "AF"}, {"eng": "dry"}])
+    rule = gloss_rules.v177_W_gloss_rebuilds_from_M_glosses
+    assert _findings_for(rule, no_m) == [] and _findings_for(rule, no_w) == []
+
+
+def test_V177_reads_original_tier_only():
+    """A standard-tier gloss that differs is not compared."""
+    xml = _v177_word({"eng": "AF-dry"}, [{"eng": "AF"}, {"eng": "dry"}]).replace(
+        '<M id="W1M0">', '<M id="W1M0"><TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>', 1)
+    assert _findings_for(gloss_rules.v177_W_gloss_rebuilds_from_M_glosses, xml) == []
+
+
+def test_V177_unclear_reads_as_one_piece_on_both_sides():
+    xml = _v177_word({"eng": "AF-<UNCLEAR/>"}, [{"eng": "AF"}, {"eng": "<UNCLEAR/>"}])
+    assert _findings_for(gloss_rules.v177_W_gloss_rebuilds_from_M_glosses, xml) == []

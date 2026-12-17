@@ -21,6 +21,7 @@ Rules:
 - V066 HARD: '=' (clitic boundary) in a W FORM must appear in at least one child M FORM.
 - V067 HARD: '<' or '>' in an M FORM is forbidden; infix Ms must use '-X-' notation.
 - V164 SOFT: a W FORM made only of punctuation or symbols is not a word.
+- V177 SOFT: the M glosses of a W should rebuild the W gloss.
 
 V062/V064/V065 form the **gloss-presence family**: gloss coverage and
 gloss notation are *reported*, never fatal. Some corpora legitimately
@@ -1238,6 +1239,89 @@ def v164_W_form_only_punctuation(
     return findings
 
 
+# ---------------------------------------------------------------------------
+# V177: the M glosses rebuild the W gloss (SOFT)
+# ---------------------------------------------------------------------------
+
+_GLOSS_PIECE_SPLIT = re.compile(r"[-=<>~\s]+")
+
+
+def _gloss_pieces_set(gloss: str) -> set:
+    return {p for p in _GLOSS_PIECE_SPLIT.split(gloss or "") if p}
+
+
+def _original_gloss(el, lang: str) -> str | None:
+    """The element's original-tier gloss in ``lang`` (an unmarked kindOf counts
+    as original), or None when it has none."""
+    for t in el.findall("TRANSL"):
+        if t.get(_XML_LANG) == lang and t.get("kindOf") in (None, "original"):
+            return gloss_text(t)
+    return None
+
+
+def v177_W_gloss_rebuilds_from_M_glosses(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """V177 SOFT: the M glosses of a W should rebuild the W gloss.
+
+    V068 checks that the morpheme FORMs spell the word; this is the same check
+    for the glosses. Maintainer, 2026-12-16 (infix-gloss page): "Build it as a
+    SOFT rule; bring me the code, tests and findings before merging", after
+    asking for the validator to "confirm you could reproduce the W-level gloss
+    from the M-level gloss: both on the FORM and on the TRANSL".
+
+    For each W with M children and each gloss language, on the original tier:
+    the W gloss and the M glosses are split into pieces at ``- = < > ~`` and
+    whitespace, and the two sets of pieces must be equal. A W with no gloss in
+    that language, or whose Ms have none in it, is skipped (V064/V065 own
+    missing glosses). Each <UNCLEAR/> reads as one "?" piece on both sides.
+
+    It catches a morpheme gloss that runs two pieces of the word gloss
+    together (W ``AF<PFV>dry``, M ``AFdry``) and a word gloss that has lost the
+    morphemes' commas or parentheses (W ``pillarfoot``, M ``pillar,foot``).
+    A word gloss that joins pieces with ``.`` where the morphemes split them
+    (W ``主事焦點.去``, Ms ``主事焦點`` + ``去``) is also reported. One finding per
+    (W, gloss language).
+    """
+    findings: list[Finding] = []
+    for w in tree.iter("W"):
+        ms = [child for child in w if child.tag == "M"]
+        if not ms:
+            continue
+        langs = {t.get(_XML_LANG) for t in w.findall("TRANSL") if t.get(_XML_LANG)}
+        for lang in sorted(langs):
+            w_gloss = _original_gloss(w, lang)
+            if not w_gloss:
+                continue
+            m_glosses = [_original_gloss(m, lang) for m in ms]
+            if not any(m_glosses):
+                continue
+            m_pieces = set().union(*(_gloss_pieces_set(g) for g in m_glosses if g))
+            if _gloss_pieces_set(w_gloss) == m_pieces:
+                continue
+            w_id = w.get("id")
+            parent_s = w.getparent()
+            s_id = parent_s.get("id") if parent_s is not None and parent_s.tag == "S" else None
+            loc = f"W={w_id}" if w_id else "W"
+            if s_id:
+                loc = f"S={s_id} {loc}"
+            shown = " + ".join(g if g else "\u2205" for g in m_glosses)
+            findings.append(Finding(
+                rule_id="V177",
+                severity=Severity.SOFT,
+                message=(
+                    f"W id={w_id!r} ({lang}): the M glosses {shown!r} do not rebuild "
+                    f"the W gloss {w_gloss!r}"
+                ),
+                path=path,
+                location=loc,
+                count=1,
+            ))
+    return findings
+
+
 RULES: list = [
     v060_W_count_matches_word_count,
     v061_M_count_matches_form_segmentation,
@@ -1256,5 +1340,7 @@ RULES: list = [
     v155_gloss_language_set_incomplete,
     # word FORMs that are only punctuation (2026-10-18, NTU review)
     v164_W_form_only_punctuation,
+    # the M glosses rebuild the W gloss (2026-12-16, infix-gloss page)
+    v177_W_gloss_rebuilds_from_M_glosses,
 ]
 CROSS_FILE_RULES: list = []
