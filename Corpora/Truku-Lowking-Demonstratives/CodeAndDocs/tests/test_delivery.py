@@ -42,7 +42,7 @@ class ReviewedDeliveryTests(unittest.TestCase):
                 for record in raw_main
                 for word in record.words
             ),
-            3394,  # port audit D1-D3
+            3395,  # port audit D1-D3; +1: s<em>kuxul split in two (maintainer 2026-12-16, card 2)
         )
 
     def test_canonical_xml_matches_all_reviewed_immutable_tiers(self) -> None:

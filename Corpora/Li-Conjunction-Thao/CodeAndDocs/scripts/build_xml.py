@@ -63,6 +63,30 @@ def _split_base_morphemes(text: str) -> tuple[list[str], list[str]]:
     return values, boundaries
 
 
+def _split_two_gloss_hosts(form: str, gloss: str) -> tuple[str, str]:
+    """A unit whose one infix sits between two differently glossed pieces
+    ('m<in>aɬi' glossed 'AF<PFV>give.birth') is two morphemes, each with its own
+    gloss (maintainer 2026-12-16, page "Why morpheme glosses disagree with word
+    glosses", card 2: "Split into two morphemes, each with its own source
+    gloss"). Returns form and gloss with that infix replaced by a plain '-'
+    boundary ('m-aɬi' / 'AF-give.birth'), so the base morphemes come out as
+    'm' AF and 'aɬi' give.birth; the infix itself is still taken from the
+    unchanged form and gloss. Other units are returned unchanged."""
+    forms, glosses = re.split(r"([-=])", form), re.split(r"([-=])", gloss)
+    if len(forms) != len(glosses):
+        return form, gloss
+    for i in range(0, len(forms), 2):
+        f, g = forms[i], glosses[i]
+        if len(re.findall(r"<[^<>]+>", f)) != 1 or len(re.findall(r"<[^<>]+>", g)) != 1:
+            continue
+        fa, fb = re.split(r"<[^<>]+>", f)
+        ga, gb = re.split(r"<[^<>]+>", g)
+        if fa and fb and ga and gb and ga != gb:
+            forms[i] = f"{fa}-{fb}"
+            glosses[i] = f"{ga}-{gb}"
+    return "".join(forms), "".join(glosses)
+
+
 def parse_morphemes(form: str, gloss: str) -> list[tuple[str, str]]:
     """Return source-supported M form/gloss pairs in canonical infix notation."""
     form_infixes = re.findall(r"<([^<>]+)>", form)
@@ -76,12 +100,13 @@ def parse_morphemes(form: str, gloss: str) -> list[tuple[str, str]]:
     # glossed corpora. A NUL sentinel marks the site through the '-'/'=' split
     # so it is not mistaken for a morpheme boundary, then becomes '-'. The gloss
     # side keeps deleting infix groups (the root gloss is not site-marked).
+    base_form, base_gloss = _split_two_gloss_hosts(form, gloss)
     form_values, form_boundaries = _split_base_morphemes(
-        re.sub(r"<[^<>]+>", INFIX_SITE, form)
+        re.sub(r"<[^<>]+>", INFIX_SITE, base_form)
     )
     form_values = [value.replace(INFIX_SITE, "-") for value in form_values]
     gloss_values, gloss_boundaries = _split_base_morphemes(
-        re.sub(r"<[^<>]+>", "", gloss)
+        re.sub(r"<[^<>]+>", "", base_gloss)
     )
     if len(form_values) != len(gloss_values):
         raise ValueError(f"morpheme mismatch: {form!r} / {gloss!r}")

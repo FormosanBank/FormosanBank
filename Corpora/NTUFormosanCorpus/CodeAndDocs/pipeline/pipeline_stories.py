@@ -53,7 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 # The gloss/word test helpers live in qa/, which is their single home;
 # the builders reuse them rather than carrying a second copy.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "qa"))
-from utils import (code_switch_gloss, expand_infixes, linearize_pseudo_infixes, l2_letter, strip_l2m,  # noqa: E402
+from utils import (code_switch_gloss, expand_infixes, realign_infix_glosses, linearize_pseudo_infixes, l2_letter, strip_l2m,  # noqa: E402
                    strip_prosodic_markers, resolve_ungrammatical_parens)
 from gloss_shift import apply_to_records as apply_shift_repairs  # noqa: E402
 from gloss_shift import load_table as load_shift_repairs  # noqa: E402
@@ -996,6 +996,10 @@ def emit_sentence(root, text_id, sid, body, rows, ori, steps, stats,
             parts = [p for p in SPLIT.split(w_form) if p]
             zparts = [p for p in SPLIT.split(zho) if p]
             eparts = [p for p in SPLIT.split(eng) if p]
+            if 3 in steps:
+                # card 4 (maintainer 2026-12-16): brackets written on the other
+                # side of a hyphen from their infix go back to the infix's piece
+                eparts, zparts = realign_infix_glosses(parts, eparts, zparts, report=stats)
             # A bracket group is an infix only if the word has host letters
             # outside it. '<L2J...L2J>' and '<BREATH>' are code-switch and
             # non-verbal markers, and convert_infix_notation declines them for
@@ -1017,7 +1021,8 @@ def emit_sentence(root, text_id, sid, body, rows, ori, steps, stats,
                     me = eparts[j] if j < len(eparts) else ""
                     expandable = (3 in steps and bool(re.search(r"<[^>]+>", piece))
                                   and bool(WORDY.search(re.sub(r"<[^>]*>", "", piece))))
-                    sub = expand_infixes(piece, me, mz) if expandable else []
+                    sub = (expand_infixes(piece, me, mz, ca_reduplication=(language == "Kanakanavu"), report=stats)
+                           if expandable else [])
                     if len(sub) > 1:
                         stats["3 infixes expanded"] = stats.get("3 infixes expanded", 0) + 1
                         for n, (sf_, se_, sc_) in enumerate(sub):

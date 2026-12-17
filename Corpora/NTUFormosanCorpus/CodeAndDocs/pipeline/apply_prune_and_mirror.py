@@ -87,6 +87,30 @@ def _glossed(m) -> bool:
     return any((t.text or "").strip() for t in m.findall("TRANSL"))
 
 
+def split_hosts(w_form: str, m_forms: list) -> int:
+    """How many of the word's infix hosts the builder split in two.
+
+    A host whose source gloss names it differently on each side of the infix
+    ('m<n>k-seyang', '主事焦點<完成貌>靜態-吵架') is two morphemes, 'm' and 'k'
+    (maintainer 2026-12-16, page "Why morpheme glosses disagree with word
+    glosses", card 2: "Split into two morphemes, each with its own source
+    gloss"), one more than the form's own markers imply. Counted from the Ms
+    themselves: a piece 'X<..>Y' whose X and Y are both Ms and whose 'X-Y' is
+    not."""
+    m_forms = {f.strip("=") for f in m_forms}
+    n = 0
+    for piece in re.split(r"[-=]", re.sub(r"<[^>]+>", lambda m: m.group(0).replace("-", "\x00"), w_form)):
+        piece = piece.replace("\x00", "-")
+        runs = re.findall(r"(?:<[^>]+>)+", piece)
+        if len(runs) != 1:
+            continue
+        before, after = re.split(r"(?:<[^>]+>)+", piece)
+        if (before and after and before in m_forms and after in m_forms
+                and f"{before}-{after}" not in m_forms):
+            n += 1
+    return n
+
+
 def unreconcilable(w) -> str | None:
     """Why this word's morphemes cannot stand, or None if they can."""
     w_form = form_text(w)
@@ -96,7 +120,8 @@ def unreconcilable(w) -> str | None:
     formed = [m for m in ms if form_text(m).strip()]
     if len(formed) != len(ms):
         return "an M with no form"
-    if MARKERS.search(w_form) and len(formed) != morpheme_count(w_form):
+    if MARKERS.search(w_form) and len(formed) != (
+            morpheme_count(w_form) + split_hosts(w_form, [form_text(m) for m in formed])):
         return "M count differs from the form's segmentation"
     unglossed = [m for m in formed if not _glossed(m)]
     # A PARTIAL gap is the misalignment; uniformly unglossed Ms are

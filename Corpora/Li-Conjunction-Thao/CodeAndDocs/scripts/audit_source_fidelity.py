@@ -213,7 +213,7 @@ def _audit_final(root: ET.Element) -> None:
     standards = root.findall('.//FORM[@kindOf="standard"]')
     standard_phon = root.findall('.//PHON[@kindOf="standard"]')
     original_phon = root.findall('.//PHON[@kindOf="original"]')
-    assert len(originals) == len(standards) == len(standard_phon) == len(original_phon) == 408
+    assert len(originals) == len(standards) == len(standard_phon) == len(original_phon) == 410  # +2: m<in>aɬi and m<in>u split in two (maintainer 2026-12-16, card 2)
     assert all("*" not in (node.text or "") for node in standard_phon)
 
     sentences = {sentence.attrib["id"]: sentence for sentence in root.findall("S")}
@@ -250,7 +250,7 @@ def main() -> None:
     root = ET.parse(XML).getroot()
     assert len(root.findall("S")) == 28
     assert len(root.findall(".//W")) == 211
-    assert len(root.findall(".//M")) == 169
+    assert len(root.findall(".//M")) == 171
     _audit_source_anchors(root, records)
     if args.stage == "raw":
         _audit_raw(root)
@@ -259,7 +259,7 @@ def main() -> None:
 
     print(
         f"Source-record audit passed ({args.stage}): 28 records, "
-        "4 page exclusions, 211 W, 169 M; M-coverage ruling remains pending. "
+        "4 page exclusions, 211 W, 171 M; M-coverage ruling remains pending. "
         + ("Official PDF verified." if args.source else "Official PDF not checked in this run.")
     )
 

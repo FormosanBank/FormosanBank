@@ -60,7 +60,7 @@ class PipelineTests(unittest.TestCase):
 
     def test_pending_morphology_does_not_expand(self) -> None:
         self.assertEqual(len(self.root.findall(".//W")), 211)
-        self.assertEqual(len(self.root.findall(".//M")), 169)
+        self.assertEqual(len(self.root.findall(".//M")), 171)  # +2: two infix hosts split in two (maintainer 2026-12-16, card 2)
         self.assertEqual(sum(not word.findall("M") for word in self.root.findall(".//W")), 140)
         self.assertEqual(build_xml.parse_morphemes("masa", "and"), [])
         self.assertEqual(build_xml.parse_morphemes("q<m>aʃiʃi", "catch<AF>"),

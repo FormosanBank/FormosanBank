@@ -122,8 +122,8 @@ def test_residue_copied_verbatim_and_reported(tmp_path):
     d, t, r = make_corpus(tmp_path)
     p = run(d, t, r)
     _, g = glosses(d)
-    assert g["w3"][("standard",)] == "1P(IN)"          # verbatim
-    assert "residue" in p.stdout.lower()
+    assert g["w3"][("standard",)] == "1P(IN)"          # no code of the table in it: unchanged
+    assert "parentheses kept" in p.stdout and "'1P(IN)'" in p.stdout   # still reported
 
 
 def test_preexisting_standard_untouched(tmp_path):
@@ -420,12 +420,12 @@ def test_rule7_voice_fused_with_a_lexical_gloss_moves_into_parentheses(tmp_path)
 def test_rule7_parens_converts_code_parens_and_leaves_others_as_residue(tmp_path):
     d, t, r = make_r7_corpus(tmp_path, [
         _w("w1", "matsai", "die(AF)"),     # codes only in the parentheses: converted, kept as Rule 7
-        _w("w2", "kui", "(name)"),         # anything else in parentheses: residue, copied verbatim
+        _w("w2", "kui", "(name)"),         # anything else in parentheses: kept as written, and reported
     ])
     p = run(d, t, r)
     assert p.returncode == 0, p.stderr
     assert m_standards(d) == {"w1m1": ["die(AV)"], "w2m1": ["(name)"]}
-    assert "residue" in p.stdout and "'(name)'" in p.stdout
+    assert "parentheses kept" in p.stdout and "'(name)'" in p.stdout
 
 
 def test_context_add_gives_voice_only_to_the_bare_word(tmp_path):
@@ -646,12 +646,24 @@ def test_bound_context_pattern(tmp_path):
 
 
 def test_rule7_parens_without_spaced_needs_the_parens_attached(tmp_path):
-    # Without RULE7-PARENS-SPACED a space before the parens keeps the gloss residue: prose glosses define codes
-    # that way (Yedda "conjunction (CONJ)"), so accepting the space is a per-corpus choice.
+    # Without RULE7-PARENS-SPACED a space before the parens is not a Rule 7 group: the space stays, and the code in
+    # the parentheses converts as in any gloss with parentheses (maintainer 2026-12-16, infix-gloss page round 4,
+    # card 1). PARENS-RESIDUE-WHOLE (Yedda, whose prose defines codes that way: "conjunction (CONJ)") copies it whole.
     d, t, r = make_r7_corpus(tmp_path, [_w("w1", "a", "go (AF)"), _w("w2", "b", "go(AF)")])
     p = run(d, t, r)
     assert p.returncode == 0, p.stderr
-    assert m_standards(d) == {"w1m1": ["go (AF)"], "w2m1": ["go(AV)"]}
+    assert m_standards(d) == {"w1m1": ["go (AV)"], "w2m1": ["go(AV)"]}
+
+
+def test_parens_residue_whole_keeps_the_earlier_behavior(tmp_path):
+    d, t, r = make_r7_corpus(tmp_path, [_w("w1", "a", "go (AF)"), _w("w2", "b", "go(AF)")])
+    with open(r, "a", newline="") as h:
+        csv.writer(h, delimiter="\t", lineterminator="\n").writerow(
+            ["x", "PARENS-RESIDUE-WHOLE", "parenthesised glosses are prose: copy them whole"])
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    assert m_standards(d) == {"w1m1": ["go (AF)"], "w2m1": ["go(AV)"]}   # Rule 7 still applies
+    assert "residue" in p.stdout and "'go (AF)'" in p.stdout
 
 
 INFIX_XML = """<TEXT xml:lang="trv" id="t6">
@@ -1327,3 +1339,28 @@ def test_whole_gloss_accepts_only_a_dialect_condition(tmp_path):
     p = run(d, t, r)
     assert p.returncode != 0
     assert "WHOLE-GLOSS" in (p.stderr + p.stdout) and "+dialect" in (p.stderr + p.stdout)
+
+
+# ---- codes in a gloss with parentheses (maintainer 2026-12-16: "what i meant was to fix the converter to handle
+# codes in parentheses"; infix-gloss page round 4, card 1: "Yes, but not in YeddaPalemeqBlog") ----
+
+def test_codes_convert_around_and_inside_parentheses(tmp_path):
+    d, t, r = make_r7_corpus(tmp_path, [
+        _w("w1", "a", "AF-climb(mountain)"),   # words in the parentheses, code outside: AF converts
+        _w("w2", "b", "(PF)here"),              # code inside parentheses not attached after a gloss
+        _w("w3", "c", "PF-(one.after.another)-AF"),
+        _w("w4", "d", "（AF）"),                 # full-width
+    ])
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    assert m_standards(d) == {"w1m1": ["AV-climb(mountain)"], "w2m1": ["(PV)here"],
+                              "w3m1": ["PV-(one.after.another)-AV"], "w4m1": ["（AV）"]}
+    assert "parentheses kept" in p.stdout
+
+
+def test_square_brackets_still_make_the_whole_gloss_residue(tmp_path):
+    d, t, r = make_r7_corpus(tmp_path, [_w("w1", "a", "AF-go[x]"), _w("w2", "b", "AF-go(x)[y]")])
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    assert m_standards(d) == {"w1m1": ["AF-go[x]"], "w2m1": ["AF-go(x)[y]"]}
+    assert "residue" in p.stdout
