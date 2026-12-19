@@ -810,9 +810,9 @@ validator rule checks it.
 
 ### POL-068 · RULED · 2026-12-14 · recordings directly under TEXT
 **An `AUDIO` directly under `TEXT` is a recording of the whole file.** It may
-sit beside sentences only when it is their recording: the file's `S` are its
-transcript and carry no `AUDIO` of their own (e.g. Wild-Lehmann-Kanakanavu's
-stories). A recording that belongs to no sentence (a leftover clip, or the clip
+sit beside sentences when it is their recording, i.e. the file's `S` are its
+transcript (e.g. Wild-Lehmann-Kanakanavu's stories); they may also carry clips of
+their own, which is why V173 is SOFT. A recording that belongs to no sentence (a leftover clip, or the clip
 of a sentence that was removed or split) goes in a file of its own beside its
 source file, `<name>_untranscribed.xml`: its `TEXT` copies the source file's
 attributes, its `id` adds `_untranscribed`, and it holds only `AUDIO` elements.

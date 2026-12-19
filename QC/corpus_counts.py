@@ -126,14 +126,38 @@ COUNT_FIELDS = (
 )
 
 
+SHORT_TEXT_WORDS = 30
+
+
+def file_word_count(root) -> int:
+    """Words in the file, counted as the statistics count them (word_count)."""
+    total = 0
+    for sentence in root.findall(".//S"):
+        text = select_sentence_form(sentence)
+        if text is not None:
+            total += count_words(text)
+    return total
+
+
 def split_audio_elements(root) -> tuple[list, list]:
     """Return (transcribed, untranscribed) AUDIO elements with a file attr.
 
-    Transcribed = nested in S or W; untranscribed = direct child of TEXT."""
+    Transcribed = nested in S or W; untranscribed = direct child of TEXT.
+
+    POL-068: a direct child of TEXT is a recording of the whole file. When the
+    file's sentences carry no recordings of their own and the file has fewer
+    than SHORT_TEXT_WORDS words, that recording is aligned well enough to count
+    as transcribed; otherwise it counts as untranscribed. (Maintainer,
+    2026-12-14: "Only count if total number of words in file is less than 30.
+    Otherwise, it's not sufficiently aligned for purposes of training ASR,
+    which is what that count is for.")"""
     transcribed = [e for e in root.findall(".//S/AUDIO") if "file" in e.attrib]
     transcribed += [e for e in root.findall(".//W/AUDIO") if "file" in e.attrib]
-    untranscribed = [e for e in root.findall("AUDIO") if "file" in e.attrib]
-    return transcribed, untranscribed
+    top = [e for e in root.findall("AUDIO") if "file" in e.attrib]
+    if (top and not transcribed and root.findall(".//S/FORM")
+            and file_word_count(root) < SHORT_TEXT_WORDS):
+        return top, []
+    return transcribed, top
 
 
 def _has_audio_file(sentence) -> bool:
@@ -190,6 +214,11 @@ def analyze_root(root) -> dict:
             record["glossed_words"] += n
 
     transcribed, untranscribed = split_audio_elements(root)
+    # A short text's whole-file recording counts as transcribed (split_audio_elements),
+    # and so do its words (maintainer, 2026-12-14, round 7: "Also count those words as
+    # transcribed words"). Its sentences have no recordings, so none were counted above.
+    if any(e in transcribed for e in root.findall("AUDIO")):
+        record["transcribed_words"] = record["word_count"]
     record["transcribed_audio_count"] = len(transcribed)
     record["untranscribed_audio_count"] = len(untranscribed)
     record["word_elements"] = len(root.findall(".//W"))
