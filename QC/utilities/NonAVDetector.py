@@ -76,11 +76,48 @@ def gen_pron(g, lang):
     return is_gen(g, lang) and is_person(g)
 
 
+_VOICES = VOICE_NONAV | {"AV"}
+_LEXICAL = re.compile(r"[a-z\u4e00-\u9fff]")
+# Maintainer 2026-12-19: "for Tsou, Seediq, and Thao, the final voice suffix determines the voice of the verb" (Thao is
+# not covered by the detector).
+FINAL_SUFFIX_LANGS = {"Seediq", "tsu"}
+
+
+def tier_voices(w):
+    """(voice labels in the word's English standard glosses, in its Chinese ones). Maintainer 2026-12-19: a voice
+    label counts "in either English or Chinese, only excluding cases where the English and Chinese disagree"."""
+    ve, vz = set(), set()
+    for e, z in w.get("tiers", ()):
+        ve |= set(comps(e)) & _VOICES
+        vz |= set(comps(z)) & _VOICES
+    return ve, vz
+
+
+def tiers_disagree(w):
+    ve, vz = tier_voices(w)
+    return bool(ve and vz and ve != vz)
+
+
+def final_suffix_voice(w):
+    """The voice label of the word's final voice suffix, or None: the last morpheme with a voice label must stand
+    after every morpheme that has a meaning gloss, have no meaning gloss itself, and carry exactly one voice label."""
+    t = w.get("tiers", ())
+    if len(t) < 2:
+        return None
+    vs = [(set(comps(e)) | set(comps(z))) & _VOICES for e, z in t]
+    lex = [i for i, (e, z) in enumerate(t) if any(_LEXICAL.search(c) for c in comps(e) + comps(z) if c not in _VOICES)]
+    vi = [i for i, v in enumerate(vs) if v]
+    if not vi or not lex or vi[-1] <= max(lex) or len(vs[vi[-1]]) != 1:
+        return None
+    return next(iter(vs[vi[-1]]))
+
+
 def voice(w):
     c = set()
     for _, g in units(w):
         c |= set(comps(g))
-    return c & (VOICE_NONAV | {"AV"})
+    ve, vz = tier_voices(w)
+    return (c & _VOICES) | ve | vz
 
 
 def has(w, code):
@@ -95,9 +132,15 @@ def gold(w):
     """The glossers' voice for a word: AV, nonAV, mixed (both), or None (no voice label, or nominalised)."""
     if has_nmlz(w):
         return None
+    if tiers_disagree(w):
+        return None
     v = voice(w)
     if not v:
         return None
+    if len(v) > 1 and w.get("lang") in FINAL_SUFFIX_LANGS:
+        fv = final_suffix_voice(w)
+        if fv:
+            v = {fv}
     if v == {"AV"}:
         return "AV"
     if "AV" not in v:
@@ -219,7 +262,9 @@ def read_file(path, rel, keep_unglossed=False):
     out = []
     for s in root.iter("S"):
         ws = [dict(id=w.get("id"), form=_std(w, "FORM"), gloss=_gloss(w),
-                   morphs=[(_std(m, "FORM"), _gloss(m)) for m in w.findall("M")], _v=None) for w in s.findall("W")]
+                   morphs=[(_std(m, "FORM"), _gloss(m)) for m in w.findall("M")], _v=None, lang=lang,
+                   tiers=[(_std(m, "TRANSL", "eng") or "", _std(m, "TRANSL", "zho") or "") for m in w.findall("M")]
+                   or [(_std(w, "TRANSL", "eng") or "", _std(w, "TRANSL", "zho") or "")]) for w in s.findall("W")]
         if ws and (keep_unglossed or any(w["gloss"] or any(g for _, g in w["morphs"]) for w in ws)):
             out.append(dict(corpus=corpus, lang=lang, file=rel, sid=s.get("id"), words=ws))
     return out
@@ -892,6 +937,8 @@ def glossed_voice(w):
     v = voice(w)
     if not v:
         return "none"
+    if len(v) > 1 and w.get("lang") in FINAL_SUFFIX_LANGS and not tiers_disagree(w) and final_suffix_voice(w):
+        v = {final_suffix_voice(w)}
     if v == {"AV"}:
         return "AV"
     return "non-AV" if "AV" not in v else "both"
