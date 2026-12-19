@@ -1,7 +1,7 @@
 # Cuerq & Pourrias (2002) Amis–Chinese Dictionary
 
 The Amis–Chinese dictionary of Gérard Cuerq and Louis Pourrias (2002), with French translations for its first four
-pages from the Poinsot/Pourrias Amis–French dictionary: 27,634 entries and examples in Amis and Sakizaya, each with its
+pages from the Poinsot/Pourrias Amis–French dictionary: 27,524 entries and examples in Amis and Sakizaya, each with its
 Chinese translation, printed page and line. The corpus folder is `Corpora/Cuerq-Pourrias-Poinsot-Amis-Dictionary/`.
 
 **Status:** built, cleaned, standardized, tested and validated (2026-10-18). Open items deliberately left for later are
@@ -26,8 +26,8 @@ The {F}, {T} and unmarked entries are one file pair, `XML/Amis/poinsot_chinese_X
 | Label in the book | Meaning (book's own key) | `subdialect` | `S` (head words + examples) |
 |---|---|---|---|
 | {F} | 鳳林話 | 鳳林 | 1,020 (958 + 62) |
-| {T} | 富田語 | 富田 | 384 (349 + 35) |
-| (none) | — | none | 22,698 (18,788 + 3,910) |
+| {T} | 富田語 | 富田 | 336 (313 + 23) |
+| (none) | — | none | 22,636 (18,788 + 3,848) |
 
 - 富田 is the book's own name for the variety, and the book places it at Tafalong (太巴塱), in Guangfu (光復鄉):
   "Tafalog：花蓮縣光復鄉富田村". Maintainer, 2026-12-15: "Let's assume Tafalong and Fata'an are Xiuguluan, but use the
@@ -36,9 +36,10 @@ The {F}, {T} and unmarked entries are one file pair, `XML/Amis/poinsot_chinese_X
 - Unmarked entries carry no `subdialect`: the book gives them to no single variety (maintainer, 2026-12-15:
   "B. No subdialect on unmarked entries").
 
-No other file carries the attribute. An item the book gives to more than one of these labels is one `S` per label,
-each with its own id and the same text: 34 head words marked both {F} and {T} (two `S` each), and 62 examples printed
-under head words of more than one label (two or three `S` each).
+No other file carries the attribute. A record the book prints identically under more than one of these labels is
+one `S` with the first id in the order {F}, {T}, unmarked and the `subdialect` of every marked copy, `鳳林,富田` where
+it is both (maintainer, 2026-12-15: "A. One S, both marks"; POL-067): 36 head words and 62 examples (an unmarked copy
+adds no `subdialect`). The build report lists each joined id with the id kept.
 
 9 files under `XML/`, one head-word file and one example file per dialect:
 
@@ -59,8 +60,8 @@ dictionary of Maurice Poinsot and Louis Pourrias. The book labels many entries a
 to: 南方話 {S}, 北方話 {N}, 鳳林話 {F}, 富田語 {T} and Zakiraya 話 {Z}.
 
 This corpus contains the dictionary's head words and the derived forms and equivalents listed under them, each with its
-Chinese definition, plus the Amis example sentences printed in the entries with their Chinese translations: 23,416
-head-word entries (2,841 of them records for a root the book names but does not define) and 4,218 examples in all. The text comes from the g0v community's crowd transcription, typed twice
+Chinese definition, plus the Amis example sentences printed in the entries with their Chinese translations: 23,380
+head-word entries (2,841 of them records for a root the book names but does not define) and 4,144 examples in all. The text comes from the g0v community's crowd transcription, typed twice
 (2017 and 2020) line by line against the page scans, and every entry records the printed page and line it came from. The
 French translations of the first four pages, hand-checked upstream, are included alongside the Chinese.
 
@@ -86,7 +87,7 @@ There is no audio: the source is a printed dictionary, and no XML file has an `A
 #### What the XML contains
 
 Every `S` has a `kindOf="original"` `FORM` (the book's spelling), a `kindOf="standard"` `FORM` (Ortho113) and a standard
-`PHON`. All but 2,970 of the 27,634 `S` also have one or more Chinese `TRANSL` (the first is the main reading, the rest
+`PHON`. All but 2,946 of the 27,524 `S` also have one or more Chinese `TRANSL` (the first is the main reading, the rest
 `ver="alt"`). Of the 2,970 without Chinese, 2,841 are records for a root that has no entry of its own. The other 129
 are 108 with no translation at all (91 examples the book prints without a
 translation and 17 head words with no Chinese gloss), 11 with only a French translation (10 from the 9 French entries
@@ -404,7 +405,7 @@ It reads the tree as it is before the dictionary-format step, which it builds in
 `CodeAndDocs/tests/test_source_accounting.py` checks that every one of the source's 17,930 lines is in `XML/` (17,178),
 rejected with a reason (64: 10 ruled exclusions in `exclusions.tsv`, 54 printed continuations joined to the line
 above in `line_wraps.tsv`), or a line whose every record the dictionary-format step removed or combined into another
-line's entry (688, named in that step's report). Current result: **97 of 99 pass**. The 2 failing tests
+line's entry (688, named in that step's report). Current result: **102 of 104 pass**. The 2 failing tests
 (`test_mixed_marker_pieces_are_accounted_for`, `test_every_item_in_a_dialect_file_was_marked_with_that_dialect`) are the
 25 unruled mixed-marker lines listed under “Known gaps” in Notes and caveats. They are expected to fail until those lines are decided.
 
