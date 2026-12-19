@@ -150,7 +150,7 @@ YA	30	UNDECIDED		undocumented; definition needed
 變	30	KEEP		lexical gloss elsewhere; Bunun/Kanakanavu tokens ruled on sep19/sep20		"Bunun→COS (sep19/sep20 2026-11-15: ""Needs to be mapped to COS, and then made separator."" / ""convert 'become' to COS in gloss."") Kanakanavu→COS (same)"
 II	28	UNDECIDED		undocumented; definition needed		
 LUS	28	UNDECIDED		undocumented; definition needed	zho twin: LU×4	
-EXPER	28	UNDECIDED		undocumented; definition needed	zho twin: 經驗×28	
+EXPER	28	UNDECIDED		maintainer 2026-12-19 (chat): "Approve 完成貌 → PFV, 起始貌 → COS, 經驗貌 → EXP. Do NTU's 經驗 / EXPER -> EXP at the same time." EXPER occurs only in NTU's Saisiyat files (28); the mapping is written for Saisiyat so that no other language's dictionary needs the code.	zho twin: 經驗×28	Saisiyat→EXP
 PLACE	28	UNDECIDED		undocumented; definition needed	zho twin: 地方×24; 地方標記×4	
 REAL	27	CONVERT	RLS	"approved on the derivational decision page 2026-11-15 (card M2) — realis twin of the irrealis family (RLS registered) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	zho twin: 實現×27	
 FT	26	CONVERT	TOP	"maintainer 2026-11-18 (case page Rukai note): ""自由主題格/FT -> TOP (Assuming that person is still glossed on these items, so they are recognized as pronouns.)"" — person features are untouched (member-wise conversion: 1S.FT → 1S.TOP); TOP is Leipzig"	zho twin: 自由主題格×26 — free topic pronouns (all Rukai)	
@@ -683,7 +683,7 @@ Ca重疊	782	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng 
 CA重疊	45	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: CA×41	
 且	44	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: CONJ×38	
 未來貌	44	CONVERT	FUT	"approved on the derivational decision page 2026-11-15 (card M5) + analogue sweep per maintainer 2026-11-15: ""we should be looking for the analogous items in other corpora and languages."""	eng twin: FUT×42	
-經驗	44	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: EXPER×28	
+經驗	44	KEEP		maintainer 2026-12-19 (chat): "Approve 完成貌 → PFV, 起始貌 → COS, 經驗貌 → EXP. Do NTU's 經驗 / EXPER -> EXP at the same time." Only Saisiyat's 經驗 is the aspect label (its English twin is EXPER); elsewhere (Seediq 經驗=1EPL.屬格 'our experience') it is the noun and stays as written.	eng twin: EXPER×28	Saisiyat→EXP
 過去貌	42	CONVERT	PST	"zho-tier code; Latin target per g4 pending decision | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 2, card k_past: chose ""Convert all to PST"""	eng twin: PAST×35	
 主焦重疊	39	UNDECIDED		zho-tier code; Latin target per g4 pending decision	eng twin: RED×22; AFRED×13	
 予格	36	UNDECIDED		"maintainer 2026-11-17 (Saisiyat note): ""予格 → DAT"" — Saisiyat-scoped because the lone Tsou token is the benefactive voice suffix -neni (eng twin BF), part of the open Tsou voice question"	eng twin: DAT×34 (Saisiyat); Tsou ×1 = neni/BF	Saisiyat→DAT
