@@ -14,7 +14,7 @@ Each test looks only at the words *around* the verb, never at the verb's own voi
 
 | Test | Fires when |
 |---|---|
-| A | a genitive pronoun is on the verb itself (or on an enclitic written as its own word right after it). Paiwan only: also a genitive pronoun word directly before the verb (the proclitic). In Seediq and Truku the fused pronouns *misu*, *saku*, *maku* (genitive actor + nominative undergoer) also count, on the verb or as the next word, read by spelling. |
+| A | a genitive pronoun is on the verb itself (or on an enclitic written as its own word right after it). Paiwan only: also a genitive pronoun word directly before the verb (the proclitic). In Seediq and Truku the fused pronouns *misu*, *saku*, *maku* (genitive actor + nominative undergoer) also count, on the verb or as the next word, when their gloss is a pronoun (a person code), whatever case it names. |
 | B | a genitive pronoun is on the negator or auxiliary before the verb (up to two pronoun words may stand between). Tsou: the auxiliary may carry a voice label, and up to two particles may stand between auxiliary and verb. |
 | C | the next word is a genitive pronoun. |
 | D | the next word is a genitive case marker. Amis and Paiwan: also a genitive marker inside the next word (`n-i`, `nua-zua`). |
@@ -60,7 +60,7 @@ Thao has voice labels but is not covered: its genitive is fused with the PV/LV s
 `--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank 1a34cb195 (2026-12-20); verbs: verb list.
+Trained on FormosanBank fb64256df (2026-12-20); verbs: verb list.
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->

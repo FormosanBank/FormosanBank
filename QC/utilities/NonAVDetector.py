@@ -521,8 +521,8 @@ OB_LANGS = {"szy", "tsu"}
 # Maintainer 2026-12-20: "Add the fused pronouns misu, saku, maku to the detector" / "Add the three fused forms to the
 # non-AV detector and report current precision and recall." Seediq and Truku have three pronouns that fuse a genitive
 # actor with a nominative undergoer (賽德克語語法概論 table 5.1 p.62; 太魯閣語語法概論 table 5.2 p.74; Lee 2024 p.21: they
-# occur only in non-actor-voice clauses). Read by spelling, glossed or not: on the verb, or as the word right after it,
-# they count for test A like a genitive pronoun on the verb.
+# occur only in non-actor-voice clauses). On the verb, or as the word right after it, they count for test A like a
+# genitive pronoun on the verb, whatever case the gloss gives, provided the gloss is a pronoun's (a person code).
 FUSED_GEN = {"Seediq": {"misu", "saku", "maku"}, "Truku": {"misu", "saku", "maku"}}
 KE_LANGS = {"xnb"}
 KE_FORMS = {"ke", "kee"}
@@ -595,11 +595,12 @@ def rule_A(ws, i, L):
     h = [f for f, g in u if gen_pron(g, L)]
     if L in FUSED_GEN:
         fz = FUSED_GEN[L]
-        own = [p for p in re.split(r"[=]", ws[i]["form"] or "")[1:]] + [f for f, _ in ws[i]["morphs"][1:]]
-        own += [w["form"] for w in clitic_tail(ws, i)]
+        # maintainer 2026-12-20: "remove the fused pronoun tokens from the detector unless they are actually glossed as
+        # pronouns" (Seediq maku after asi is glossed "therefore" or not at all: it is not the pronoun there)
+        own = [(f, g) for f, g in ws[i]["morphs"][1:]] + [x for w in clitic_tail(ws, i) for x in units(w)]
         if i + 1 < len(ws):
-            own.append(ws[i + 1]["form"])
-        h = h + [x for x in own if (x or "").strip("=").lower() in fz and x not in h]
+            own += units(ws[i + 1])
+        h = h + [f for f, g in own if (f or "").strip("=").lower() in fz and g and is_person(g) and f not in h]
     if L in PROCLITIC and i > 0:
         u = units(ws[i - 1])
         if len(u) == 1 and gen_pron(u[0][1], L) and not is_verb(ws[i - 1], "label"):
