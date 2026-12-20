@@ -14,7 +14,7 @@ Each test looks only at the words *around* the verb, never at the verb's own voi
 
 | Test | Fires when |
 |---|---|
-| A | a genitive pronoun is on the verb itself (or on an enclitic written as its own word right after it). Paiwan only: also a genitive pronoun word directly before the verb (the proclitic). |
+| A | a genitive pronoun is on the verb itself (or on an enclitic written as its own word right after it). Paiwan only: also a genitive pronoun word directly before the verb (the proclitic). In Seediq and Truku the fused pronouns *misu*, *saku*, *maku* (genitive actor + nominative undergoer) also count, on the verb or as the next word, read by spelling. |
 | B | a genitive pronoun is on the negator or auxiliary before the verb (up to two pronoun words may stand between). Tsou: the auxiliary may carry a voice label, and up to two particles may stand between auxiliary and verb. |
 | C | the next word is a genitive pronoun. |
 | D | the next word is a genitive case marker. Amis and Paiwan: also a genitive marker inside the next word (`n-i`, `nua-zua`). |
@@ -60,7 +60,7 @@ Thao has voice labels but is not covered: its genitive is fused with the PV/LV s
 `--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank d03502a95 (2026-12-20); verbs: verb list.
+Trained on FormosanBank 1a34cb195 (2026-12-20); verbs: verb list.
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->
@@ -101,7 +101,7 @@ Voice-marked words = training words (AV + non-AV). Precision = non-AV words flag
 <!-- nonav:table:start -->
 | Language | Voice-marked words | Hard tests | Hard precision | Hard recall | Soft tests | Soft precision | Soft recall |
 |---|---|---|---|---|---|---|---|
-| Seediq | 4,474 (3,146 AV, 1,328 non-AV) | A + B | 97.5% | 38.0% | A + B + D | 96.6% | 41.1% |
+| Seediq | 4,474 (3,146 AV, 1,328 non-AV) | A + B | 97.5% | 38.0% | A + B + D | 96.6% | 41.2% |
 | Truku | 606 (455 AV, 151 non-AV) | A | 100.0% | 40.4% | A | 100.0% | 40.4% |
 | Amis | 1,116 (809 AV, 307 non-AV) | E + C | 96.9% | 60.9% | E + C | 96.9% | 60.9% |
 | Sakizaya | 1,820 (1,302 AV, 518 non-AV) | none | — | — | E + D + C | 90.9% | 40.3% |

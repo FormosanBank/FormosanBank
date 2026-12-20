@@ -518,6 +518,12 @@ OB_LANGS = {"szy", "tsu"}
 # (Specifically, add it as a test to be considered and rerun the training; it should end up added)". The form is read by
 # its spelling, glossed or not. Licensed by Zeitoun 2024 (Handbook ch. 48) p.23: "=ke '3.gen.nsa', which only attaches
 # to uv-marked verbs". In the comprehensive verb list it stands on, or right after, 141 verbs: 131 PV, 7 AV, 2 OV, 1 LV.
+# Maintainer 2026-12-20: "Add the fused pronouns misu, saku, maku to the detector" / "Add the three fused forms to the
+# non-AV detector and report current precision and recall." Seediq and Truku have three pronouns that fuse a genitive
+# actor with a nominative undergoer (賽德克語語法概論 table 5.1 p.62; 太魯閣語語法概論 table 5.2 p.74; Lee 2024 p.21: they
+# occur only in non-actor-voice clauses). Read by spelling, glossed or not: on the verb, or as the word right after it,
+# they count for test A like a genitive pronoun on the verb.
+FUSED_GEN = {"Seediq": {"misu", "saku", "maku"}, "Truku": {"misu", "saku", "maku"}}
 KE_LANGS = {"xnb"}
 KE_FORMS = {"ke", "kee"}
 PROCLITIC = {"pwn"}       # pronoun page card pwn_proclitic: "Yes, read a genitive pronoun word directly before the verb (Paiwan only)"
@@ -587,6 +593,13 @@ def clitic_tail(ws, i):
 def rule_A(ws, i, L):
     u = units(ws[i]) + [x for w in clitic_tail(ws, i) for x in units(w)]
     h = [f for f, g in u if gen_pron(g, L)]
+    if L in FUSED_GEN:
+        fz = FUSED_GEN[L]
+        own = [p for p in re.split(r"[=]", ws[i]["form"] or "")[1:]] + [f for f, _ in ws[i]["morphs"][1:]]
+        own += [w["form"] for w in clitic_tail(ws, i)]
+        if i + 1 < len(ws):
+            own.append(ws[i + 1]["form"])
+        h = h + [x for x in own if (x or "").strip("=").lower() in fz and x not in h]
     if L in PROCLITIC and i > 0:
         u = units(ws[i - 1])
         if len(u) == 1 and gen_pron(u[0][1], L) and not is_verb(ws[i - 1], "label"):
