@@ -31,6 +31,7 @@ Each test looks only at the words *around* the verb, never at the verb's own voi
 | SA | a genitive anywhere in the sentence. |
 | SP | a genitive anywhere in a sentence with only one verb. |
 | FW | a genitive pronoun on the sentence's first word, and the verb is the first verb after it. |
+| KE | Kanakanavu: the third-person pronoun *=ke* / *=kee* is on the verb, or *ke* / *kee* is the next word. Read by spelling, glossed or not. Zeitoun 2024 (p.23): *=ke* "only attaches to uv-marked verbs". |
 
 Not every test is used. Each language uses the ones chosen for it (table c). A pronoun counts as genitive only if its form is genitive-only in the language's grammar: forms that the grammar's pronoun table lists as nominative, or as both nominative and genitive, do not count even when glossed GEN, because the label is then the glosser's choice.
 
@@ -59,7 +60,7 @@ Thao has voice labels but is not covered: its genitive is fused with the PV/LV s
 `--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank fed106290 (2026-12-19); verbs: verb list.
+Trained on FormosanBank d03502a95 (2026-12-20); verbs: verb list.
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->
@@ -100,13 +101,13 @@ Voice-marked words = training words (AV + non-AV). Precision = non-AV words flag
 <!-- nonav:table:start -->
 | Language | Voice-marked words | Hard tests | Hard precision | Hard recall | Soft tests | Soft precision | Soft recall |
 |---|---|---|---|---|---|---|---|
-| Seediq | 4,478 (3,148 AV, 1,330 non-AV) | A + B | 97.5% | 37.9% | A + B + D | 96.6% | 41.1% |
+| Seediq | 4,474 (3,146 AV, 1,328 non-AV) | A + B | 97.5% | 38.0% | A + B + D | 96.6% | 41.1% |
 | Truku | 606 (455 AV, 151 non-AV) | A | 100.0% | 40.4% | A | 100.0% | 40.4% |
 | Amis | 1,116 (809 AV, 307 non-AV) | E + C | 96.9% | 60.9% | E + C | 96.9% | 60.9% |
 | Sakizaya | 1,820 (1,302 AV, 518 non-AV) | none | — | — | E + D + C | 90.9% | 40.3% |
 | Kavalan | 2,108 (1,290 AV, 818 non-AV) | A + D | 99.6% | 83.1% | A + D | 99.6% | 83.1% |
 | Atayal | 966 (539 AV, 427 non-AV) | B + A | 96.6% | 26.9% | B + A + D | 95.3% | 33.5% |
-| Kanakanavu | 6,429 (4,498 AV, 1,931 non-AV) | B | 96.4% | 4.1% | B + A | 94.4% | 29.9% |
+| Kanakanavu | 6,429 (4,498 AV, 1,931 non-AV) | B + KE | 95.5% | 11.1% | B + KE + A | 94.5% | 30.4% |
 | Tsou | 2,379 (1,447 AV, 932 non-AV) | F + P1 | 96.3% | 39.4% | F + P1 + P2 | 95.7% | 45.3% |
 | Yami | 1,476 (763 AV, 713 non-AV) | B + E | 98.6% | 29.5% | B + E + C | 96.0% | 47.5% |
 | Paiwan | 3,473 (2,077 AV, 1,396 non-AV) | A + NB + D | 98.4% | 22.3% | A + NB + D | 98.4% | 22.3% |

@@ -179,7 +179,7 @@ def is_verb(w, kind):
 # ---------------------------------------------------------------------------------------------------------------------
 # Tests each language's grammar licenses (2026-11-30 rule: a licensed test is always in the pool).
 LIC = {"Seediq": ["A", "B", "D"], "Truku": ["A", "B"], "ami": ["A", "C"], "szy": ["C", "D"], "ckv": ["A", "C", "D"],
-       "tay": ["A", "B"], "xnb": ["A", "B"], "tsu": ["B", "C", "F"], "tao": ["B", "C"], "pwn": ["A"], "bnn": [], "xsy": []}
+       "tay": ["A", "B"], "xnb": ["A", "B", "KE"], "tsu": ["B", "C", "F"], "tao": ["B", "C"], "pwn": ["A"], "bnn": [], "xsy": []}
 # Maintainer 2026-12-12, card pwn_nb: "Count it as licensed by the grammar (PDF 59): Paiwan hard becomes A+NB+D, 316 / 5".
 NB_LICENSED = {"pwn"}
 FUNC = {"NEG", "AUX", "PFV", "PROG", "PRG", "PST", "PAST", "FUT", "IRR", "HAB", "CFACT", "NFAC", "CONT", "COS", "ASP", "PRF",
@@ -509,10 +509,17 @@ LABEL = {"A": "genitive on the verb",
          "Ep": "genitive between the verb and the next verb or nominative (one must follow), rule (b) applied",
          "NB": "patient (nominative) between the verb and a genitive (Paiwan, Kavalan, Atayal, Bunun)",
          "OB": "oblique between the verb and a genitive (Sakizaya, Tsou)",
-         "FW": "genitive pronoun on the sentence's first word, verb is the first verb after it"}
+         "FW": "genitive pronoun on the sentence's first word, verb is the first verb after it",
+         "KE": "third-person =ke / =kee on the verb, or ke / kee as the next word (Kanakanavu)"}
 NAMES = list(LABEL)
 NB_LANGS = {"pwn", "ckv", "tay", "bnn"}
 OB_LANGS = {"szy", "tsu"}
+# Maintainer 2026-12-20, on Kanakanavu third-person =ke: "we can add it to our non-AV test, if it isn't already in it.
+# (Specifically, add it as a test to be considered and rerun the training; it should end up added)". The form is read by
+# its spelling, glossed or not. Licensed by Zeitoun 2024 (Handbook ch. 48) p.23: "=ke '3.gen.nsa', which only attaches
+# to uv-marked verbs". In the comprehensive verb list it stands on, or right after, 141 verbs: 131 PV, 7 AV, 2 OV, 1 LV.
+KE_LANGS = {"xnb"}
+KE_FORMS = {"ke", "kee"}
 PROCLITIC = {"pwn"}       # pronoun page card pwn_proclitic: "Yes, read a genitive pronoun word directly before the verb (Paiwan only)"
 D_ATTACHED = {"ami", "pwn"}   # card d_att: "For your Amis and Paiwan examples, it seems obvious we should add these to D."
 B_VOICED_SKIP = {"tsu"}   # card tsu_B: "Read voiced auxiliaries and step over up to 2 particles (278 / 11)"
@@ -748,6 +755,17 @@ def test_between(ws, i, L, kind):
     return False
 
 
+def test_KE(ws, i, L):
+    """Kanakanavu =ke / =kee as a clitic of word i (after the word's first morpheme, or written with '='), or the word
+    ke / kee right after it."""
+    def k(f):
+        return (f or "").strip("=").lower() in KE_FORMS
+    parts = [p for p in re.split(r"[=]", ws[i]["form"] or "")[1:]]
+    if any(k(p) for p in parts) or any(k(f) for f, _ in ws[i]["morphs"][1:]) or any(k(w["form"]) for w in clitic_tail(ws, i)):
+        return True
+    return i + 1 < len(ws) and k(ws[i + 1]["form"])
+
+
 def fire(ws0, i, L):
     """The set of tests that flag word i of sentence ws0 (already prepared) as non-AV."""
     if L in O_FILTER and rule_O(mask_a(ws0, i, L), i, L):
@@ -796,6 +814,8 @@ def fire(ws0, i, L):
         f.add("OB")
     if test_Ep(wsb, i, L):
         f.add("Ep")
+    if L in KE_LANGS and test_KE(ws, i, L):
+        f.add("KE")
     return f
 
 
