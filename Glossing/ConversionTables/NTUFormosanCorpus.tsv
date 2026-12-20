@@ -39,7 +39,7 @@ CN	1524	KEEP	CN	maintainer vocabulary ruling v4 2026-11-11 (supplementary_codes.
 POSS	1492	KEEP	POSS	Leipzig: listed; standard tier keeps it	zho twin: 所有格×1217; 可能×72 | approved as possessive; his note's 72 可能 cases investigated: Rukai maka-/law- glossed POSS.MOD ↔ 可能.情態 = POSSIBILITY modal — NTU's POSS covers two categories; the POSS.MOD composite flagged for its own decision | Kanakanavu clitic POSS was GEN from 2026-11-11 until maintainer 2026-12-12, gloss-change results page (MwD3P8RVM8QVrUXg9WgtA4) round 2 card "Possessive → GEN in NTU Kanakanavu and Rukai": chose "Undo both: publish POSS" (chat: "I think I want to undo that..."); Kanakanavu→GEN override removed	
 AV	1468	KEEP	AV	voice: undocumented spelling of AF; same standard	zho twin: 主焦×1309; 主格×5 | row-approved 2026-11-11	Bunun→#AV (maintainer 2026-11-12: av-a-dii words glossed as themselves; # marks a not-understood word glossed as itself)
 STAT	1414	KEEP	STAT	maintainer vocabulary ruling v3 2026-11-11 (supplementary_codes.tsv)	zho twin: 狀態×1134; 靜態×18 | row-approved 2026-11-11	
-KA	1306	UNDECIDED		undocumented; definition needed	zho twin: 耙梳×1	
+KA	1306	UNDECIDED		"maintainer 2026-12-20 (chat): ""For Sakizaya, let's have ma-ka- be AV and take precedence over ma- whenever ka is glossed as #KA (then standardized KA, ka -> #KA)."" (Sakizaya only; in the other languages KA stays undecided)"	zho twin: 耙梳×1	Sakizaya→#KA
 NMLZ	1257	KEEP	NMLZ	Leipzig: listed; standard tier keeps it	zho twin: 名物化×1172; 處所×4 | row-approved 2026-11-11	
 ACC	1183	KEEP	ACC	Leipzig: listed; standard tier keeps it	zho twin: 受格×1166; 受焦×6 | row-approved 2026-11-11 | Kanakanavu ACC folds into OBL per the approved mapping; Bunun via context rules (same fold/drop split as 受格)	Kanakanavu→OBL
 PROG	1110	KEEP	PROG	Leipzig: listed; standard tier keeps it	zho twin: 進行×1022; 進行貌×72 | row-approved 2026-11-11	
@@ -265,7 +265,7 @@ LE	6	UNDECIDED		undocumented; definition needed	zho twin: 了×2
 AAH	6	UNDECIDED		undocumented; definition needed	zho twin: 哎呀×2	
 PARI	6	UNDECIDED		undocumented; definition needed		
 KAAN	6	UNDECIDED		undocumented; definition needed		
-INTJ	6	UNDECIDED		undocumented; definition needed	zho twin: 感嘆×4; 驚嘆×2	
+INTJ	6	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 5, consumed 2026-12-20: chose ""Another code"" on the card ""Kanakanavu (and NTU): INTJ: register it as a code?""; note: ""OK, since ""INT"" is already used fairly commongly, we should use INT not INTJ."" (the label occurs in Kanakanavu only)"	zho twin: 感嘆×4; 驚嘆×2	Kanakanavu→INT
 INH	6	UNDECIDED		undocumented; definition needed	zho twin: 非人×5	
 MUSU	6	UNDECIDED		undocumented; definition needed		
 NUM	6	UNDECIDED		undocumented; definition needed	zho twin: 人×4; 屬人×2	
@@ -277,7 +277,7 @@ MN	4	UNDECIDED		undocumented; definition needed
 1IPLNOM	4	UNDECIDED		"undocumented; definition needed | maintainer 2026-11-29, leftover 格 codes page (ALVq6XwwvoVVG26vseAuug), round 2, card ge-eng-fused-2: chose ""Insert the separators (one row per block)"" + note ""1IPLNOM->1PL.INCL.NOM"""		Seediq→1PL.INCL.NOM Kanakanavu→1PL.INCL.NOM
 MP	4	UNDECIDED		undocumented; definition needed		
 EXIXT	4	UNDECIDED		"undocumented; definition needed | maintainer 2026-12-14, uncoded function glosses page (3jik3GFvB5YVdyPJzDv1LX), round 3, card r3_typo: chose ""Convert them to the code of the label they misspell"""	zho twin: 存在×4 | misspelling of EXIST (Tsou ea)	Tsou→EXIST
-EMPH	4	UNDECIDED		undocumented; definition needed	zho twin: 強調×4	
+EMPH	4	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 5, consumed 2026-12-20: chose ""Approve → EMP"" on the card ""NTU and Rau & Dong: EMPH → EMP, and register EMP?"" (the label occurs in Tsou only)"	zho twin: 強調×4	Tsou→EMP
 NAKI	4	UNDECIDED		undocumented; definition needed		
 TI	4	UNDECIDED		undocumented; definition needed		
 KAU	4	UNDECIDED		undocumented; definition needed		
@@ -811,6 +811,8 @@ Ca	410	CONVERT	CaRED	"maintainer 2026-12-20 (chat), on the label page's new card
 CaRED	66	KEEP	CaRED	"maintainer 2026-12-20 (chat), on the label page's new card about the English-tier Ca / CA / CaRED: ""let's make them all CaRED actually, not CARED. Same for Ca重疊."" (the code was CARED from his label-page note earlier the same day: ""So everywhere, CA重疊->CARED, standing for ""Ca-reduplication"". Only where the glossers don't specify that it is CA reduplication should we use plain RED."")"	zho twin: Ca重疊×65	
 受惠焦點	17	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 3, consumed 2026-12-20: chose ""Approve → OV"" on the cards ""Seediq: 受惠焦點 (5 verb tokens)"" and ""Sakizaya: 受惠焦點 (3 verb tokens)""; voice ruling 2026-11-11 (AV/PV/LV/OV)"	no English twin (no English gloss on these morphemes)	Seediq→OV Sakizaya→OV
 地方標記	2	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 3, consumed 2026-12-20: note on the card ""Kanakanavu: 地方標記 (2 verb tokens)"": ""->PLACE, same as English"""	eng twin: PLACE×2	Kanakanavu→PLACE
-感嘆語氣詞	3	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 4, consumed 2026-12-20: chose ""Another code"" on the card ""Kanakanavu: 感嘆語氣詞 (2 verb tokens)""; note: ""INTJ"""	no English gloss on these morphemes	Kanakanavu→INTJ
+感嘆語氣詞	3	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 4, consumed 2026-12-20: chose ""Another code"" on the card ""Kanakanavu: 感嘆語氣詞 (2 verb tokens)""; note: ""INTJ"" | maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 5, consumed 2026-12-20: chose ""Another code"" on the card ""Kanakanavu (and NTU): INTJ: register it as a code?""; note: ""OK, since ""INT"" is already used fairly commongly, we should use INT not INTJ."""	no English gloss on these morphemes	Kanakanavu→INT
 3單數	2	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 4, consumed 2026-12-20: chose ""Another code"" on the card ""Kanakanavu: 3單數 (2 verb tokens)""; note: ""3SG.GEN"" (the label occurs only as 3單數.屬格; 屬格 already converts to GEN)"	eng twin: 3SG.GEN×2	Kanakanavu→3SG
 使動化	2	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 4, consumed 2026-12-20: chose ""Another code"" on the card ""Seediq: 使動化 (2 verb tokens)""; note: ""CAUS"""	eng twin: p×2 (the morpheme itself)	Seediq→CAUS
+ka	2	UNDECIDED		"maintainer 2026-12-20 (chat): ""For Sakizaya, let's have ma-ka- be AV and take precedence over ma- whenever ka is glossed as #KA (then standardized KA, ka -> #KA)."""	eng-tier spelling of KA on the Sakizaya morpheme ka	Sakizaya→#KA
+非人名標記	64	UNDECIDED		"maintainer 2026-12-20, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), round 5, consumed 2026-12-20: chose ""Approve → CN"" on the card ""Sakizaya: 非人名標記 (2 verb tokens)"""	no English gloss on these morphemes; the same morpheme u is glossed CN 605 times	Sakizaya→CN
