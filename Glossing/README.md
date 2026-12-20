@@ -167,3 +167,10 @@ Run when a corpus's table is seeded:
 Definitions come from the corpus's own documentation and original sources
 first; project-wide design decisions are recorded in
 `claudeplans/2026-11-11-gloss-standardization-design.md`.
+
+## Ruled: do not change
+
+`RuledNoChange.tsv` lists source glosses that look like grammatical labels and that the maintainer has ruled are to stay
+as written (for example a Chinese word that is a real word in one language and a code in another). One row per corpus,
+language and gloss, with the twin gloss that settled it and the maintainer's words. Check it before proposing a code for
+an unmapped gloss, so that a settled question is not asked again. Nothing reads the file automatically.
