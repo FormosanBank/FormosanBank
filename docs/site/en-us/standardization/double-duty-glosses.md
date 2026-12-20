@@ -146,17 +146,18 @@ both cases and stay as the source has them. Counted 2026-12-20.
 | Truku | 我 on a word with the bound pronoun *=mu* → `1SG.GEN` | Nowbucyang-Truku-Thesis | **32** |
 | Truku | 他 on a word with the bound pronoun *=na* → `3SG.GEN` | Nowbucyang-Truku-Thesis | **11** |
 
-### Case on the bound pronoun *na* (Kavalan) → `3.GEN`
+### The bound pronoun *na* (Kavalan) → `3.GEN`, `3.POSS`
 
 Kavalan-Chang-Reference-Grammar glosses the third-person bound pronoun *na* as 他, 他的 or 她的. The Kavalan grammars give
-*=na* as the genitive bound pronoun for third person, singular and plural (噶瑪蘭語語法概論, table 5.2), so on a word
-that carries it the standard gloss is `3.GEN`. Counted 2026-12-20.
+*=na* as the genitive bound pronoun for third person, singular and plural (噶瑪蘭語語法概論, table 5.2). On a word that
+carries it, 他 becomes `3.GEN`; 他的 and 她的, which the source itself writes as possessives, become `3.POSS`. Counted
+2026-12-20.
 
 | Language | Rule | Corpus | Words |
 | --- | --- | --- | --- |
 | Kavalan | 他 on a word with the bound pronoun *na* → `3.GEN` | Kavalan-Chang-Reference-Grammar | **18** |
-| Kavalan | 他的 on a word with the bound pronoun *na* → `3.GEN` | Kavalan-Chang-Reference-Grammar | **10** |
-| Kavalan | 她的 on a word with the bound pronoun *na* → `3.GEN` | Kavalan-Chang-Reference-Grammar | **6** |
+| Kavalan | 他的 on a word with the bound pronoun *na* → `3.POSS` | Kavalan-Chang-Reference-Grammar | **10** |
+| Kavalan | 她的 on a word with the bound pronoun *na* → `3.POSS` | Kavalan-Chang-Reference-Grammar | **6** |
 
 ## What is deliberately *not* expanded
 

@@ -140,6 +140,8 @@ Labelled:
 | *aken*, *sun*, *itjen*/*tjen*, *amen*, *mun* | f.I, f.you(s), f.we(inc), f.we(exc), f.you(p) | `1SG.NOM`, `2SG.NOM`, `1PL.INCL.NOM`, `1PL.EXCL.NOM`, `2PL.NOM` | 737 | every text: the source's `f` is the nominative |
 | *ku*, *tja*, *nia* | I, we(inc), we(exc) | `1SG.GEN`, `1PL.INCL.GEN`, `1PL.EXCL.GEN` | 129 | Central and Northern texts only, and only right before a word with a non-actor-voice affix (the source's pf, lf, if or perf) that is not nominalized |
 | *ke*, *tje* | I, we(inc) | `1SG.NOM`, `1PL.INCL.NOM` | 7 | Northern texts 079 and 092 (Vaɫulu), right after *sa* / *sa-na* "and (then)" |
+| *nua*, *ni*, *nu*, *na* | of | `POSS` | 383 | every text: the source's "of" marks a possessor |
+| *nua*, *ni*, *na* | by | `GEN` | 264 | every text: the source's "by" marks the doer |
 
 The *ku*, *tja*, *nia* row is the doer of a non-actor-voice verb, which the
 grammars of Central Paiwan (the 來義 reference grammar 排灣語語法概論, Ng 2024,
@@ -161,7 +163,7 @@ Left as person-number only (`1SG`, `1PL.INCL`, `2SG`, …):
   ×3), *ne* (3) and *tji* (4), 11 words.
 - Nominative pronouns the source glosses without `f`: 8 words.
 
-Third person is a bare `3`: *ti-madju* `NOM-3`, *ni-madju* `GEN-3`. In Paiwan
+Third person is a bare `3`: *ti-madju* `NOM-3`, *ni-madju* `POSS-3` (the source's "of-3rd.pers") or `GEN-3` ("by-3rd.pers"). In Paiwan
 singular is assumed unless the plural morpheme *a* is present (*ti-a-madju*
 `NOM-PL-3` "they"); all four grammars agree. See "Person codes without a
 number" in `Glossing/README.md`.

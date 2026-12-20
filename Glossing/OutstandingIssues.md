@@ -325,6 +325,13 @@ the bottom with their ruling.
 
 ## Resolved
 
+- **Possessives that standardization had turned into GEN** (maintainer 2026-12-20, chat, on the possessive-vs-genitive
+  audit page FVjo46TJp7rnCsJWpwkxYd: "fix those; they should be POSS not GEN"). One Hundred Paiwan Texts: the source's
+  "of" on *nua, ni, nu, na* → `POSS` (383 morphemes; was `GEN` by the 2026-11-17 ruling; "by" stays `GEN`, 264).
+  Kavalan-Chang-Reference-Grammar: 他的 / 她的 on the bound pronoun *na* → `3.POSS` (16 morphemes; was `3.GEN` by the
+  ruling of the same morning; plain 他 on *na* stays `3.GEN`). Two of the 16 are on patient-voice verbs, where the source
+  itself writes 他的 (打-PF-他的, 想要-PF-他的).
+
 - **HPS bound pronouns: possessive, genitive and nominative labels** (maintainer 2026-12-12, HPS bound-pronoun page
   WCePgX2z1LgZfq84wZh9d6, rounds 1–3; his words are quoted in the rules file's basis column). Possessives *my, your(s),
   your(p), our(inc), our(exc)* → `1SG.POSS`, `2SG.POSS`, `2PL.POSS`, `1PL.INCL.POSS`, `1PL.EXCL.POSS` in every dialect
