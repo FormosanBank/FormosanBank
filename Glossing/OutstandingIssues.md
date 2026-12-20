@@ -342,6 +342,15 @@ the bottom with their ruling.
   glosses changed (word and morpheme level). Chose "Leave alone": Mandarin 的 (*de*), Rukai *madu* 某人的, Sakizaya
   *pulung* 大家的, Seediq-Chang bare 的 on *na*, Yami *ko* 我的.屬格, and seven phrase glosses. Held: the five 誰的 /
   whose rows (who.POSS or 誰.POSS in the Chinese tier).
+- **Round 2 of the possessive-vs-genitive page** (maintainer 2026-12-20, page FVjo46TJp7rnCsJWpwkxYd; each note is
+  quoted in the rule's basis). One Hundred Paiwan Texts: *ku* "I" → `1SG.GEN` in every text ("ku I->1SG should be
+  I->1SG.GEN", on all five dialect cards; 56 more words, 108 in all), which lifts for *ku* the 2026-12-12 limits that
+  still hold for *tja* and *nia*. 誰的 / whose → `who.POSS` in English and `誰.POSS` in Chinese (Seediq and Sakizaya
+  *nima*, Saisiyat *hiya'*, *nihia'*; NTU and Seediq-Chang). Tsou per-gloss fixes: *to* OBL / 屬格 → OBL, *i-he* 3PL.GEN /
+  3SG.屬格 → 3PL.GEN, *mi-mu* 2PL.NOM / 2SG.主格 → 2PL.NOM. Wild-Lehmann, free words only (": -> . / 1.SG -> 1SG /
+  maku/POSS -> POSS.1SG / POSS:1PI->POSS.1PL.INCL"): `POSS:2SG` → `POSS.2SG`, `POSS.1:SG` → `POSS.1SG`, `POSS:1PI` →
+  `POSS.1PL.INCL`, bare `POSS` on *maku* → `POSS.1SG` (17 words). The colon stays in `POSS:3` (bound *-in*, 73 words,
+  and 2 free words), which no answer covered. 180 standard gloss lines changed.
 
 - **HPS bound pronouns: possessive, genitive and nominative labels** (maintainer 2026-12-12, HPS bound-pronoun page
   WCePgX2z1LgZfq84wZh9d6, rounds 1–3; his words are quoted in the rules file's basis column). Possessives *my, your(s),

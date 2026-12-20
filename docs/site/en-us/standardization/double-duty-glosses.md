@@ -127,7 +127,7 @@ unlabelled, and why, is in the corpus README.
 
 | Language | Rule | Corpus | Words |
 | --- | --- | --- | --- |
-| Paiwan | *ku* glossed I, right before a word with a non-actor-voice affix (pf, lf, if, perf) that is not nominalized → `1SG.GEN` | HundredPaiwanStories | **52** |
+| Paiwan | *ku* glossed I → `1SG.GEN`, in every text and position (since 2026-12-20) | HundredPaiwanStories | **108** |
 | Paiwan | *tja* glossed we(inc), same position → `INCL.GEN` (`1PL.INCL.GEN`) | HundredPaiwanStories | **62** |
 | Paiwan | *nia* glossed we(exc), same position → `EXCL.GEN` (`1PL.EXCL.GEN`) | HundredPaiwanStories | **15** |
 | Paiwan | *ke* glossed I after *sa* / *sa-na* (Northern; Whitehorn's sketch) → `1SG.NOM` | HundredPaiwanStories | **5** |

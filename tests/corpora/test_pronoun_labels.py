@@ -98,9 +98,11 @@ def test_ruled_exceptions_are_still_there(corpus):
 # One Hundred Paiwan Texts, 2026-12-12: exactly these word-level standard glosses, and the genitive labels only in
 # Central and Northern texts (maintainer: "please apply these rules ONLY to dialects where we have a grammar for that
 # dialect that justifies them"). Counts from the rebuild on 2026-12-12.
+# 2026-12-20: ku "I" is 1SG.GEN in every text (maintainer, possessive-vs-genitive page, the five pwn-*-pron cards:
+# "ku I->1SG should be I->1SG.GEN"); the dialect limit still holds for tja and nia.
 HPS_EXPECTED = {
     "1SG.POSS": 95, "2SG.POSS": 84, "2PL.POSS": 48, "1PL.INCL.POSS": 104, "1PL.EXCL.POSS": 46,
-    "1SG.GEN": 52, "1PL.INCL.GEN": 62, "1PL.EXCL.GEN": 15,
+    "1SG.GEN": 108, "1PL.INCL.GEN": 62, "1PL.EXCL.GEN": 15,
 }
 
 
@@ -115,7 +117,7 @@ def test_hps_bound_pronoun_labels_counts_and_dialects():
                     text = "".join(t.itertext())
                     if t.get("kindOf") == "standard" and text in found:
                         found[text] += 1
-                        if text.endswith(".GEN") and dialect not in ("Central", "Northern"):
+                        if text.endswith(".GEN") and text != "1SG.GEN" and dialect not in ("Central", "Northern"):
                             bad.append((f.name, w.get("id"), text, dialect))
     assert found == HPS_EXPECTED
     assert bad == []
