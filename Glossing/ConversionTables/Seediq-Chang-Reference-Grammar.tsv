@@ -3,7 +3,7 @@ AF	355	CONVERT	AV	voice ruling 2026-11-11 (AV/PV/LV/OV)
 主格	276	CONVERT	NOM	maintainer 2026-11-18: "Otherwise, this is now all approved and you can rebuild the glossed corpora with the gloss standardization in the pipeline." (case page mapping tables, v36)	proposed → NOM (documented meaning; batch approval pending)	
 PF	143	CONVERT	PV	voice ruling 2026-11-11 (AV/PV/LV/OV)		
 屬格	114	CONVERT	GEN	maintainer 2026-11-17 (Chang brackets): "We will need our standardization to convert to use period notation (他.GEN) during standardization" — his simulated target for 屬格 is GEN	proposed → GEN (documented meaning; batch approval pending)	
-完成貌	73	UNDECIDED			proposed → PFV (documented meaning; batch approval pending)	
+完成貌	73	CONVERT	PFV	maintainer 2026-12-19 (chat): "Approve 完成貌 → PFV, 起始貌 → COS, 經驗貌 → EXP. Do NTU's 經驗 / EXPER -> EXP at the same time."	proposed → PFV (documented meaning; batch approval pending)	
 LF	62	CONVERT	LV	voice ruling 2026-11-11 (AV/PV/LV/OV)		
 RF	42	CONVERT	OV	voice ruling 2026-11-11 (AV/PV/LV/OV)		
 主題	8	UNDECIDED				
@@ -18,3 +18,5 @@ S	2	KEEP	S	Leipzig-listed/composed or registry code
 我們	2	CONVERT	1PL	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p6: chose "Apply, with the map shown"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)		
 你們	2	CONVERT	2PL	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p6: chose "Apply, with the map shown"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)		
 他們	12	CONVERT	3PL	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p6: chose "Apply, with the map shown"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)		
+起始貌	14	CONVERT	COS	maintainer 2026-12-19 (chat): "Approve 完成貌 → PFV, 起始貌 → COS, 經驗貌 → EXP. Do NTU's 經驗 / EXPER -> EXP at the same time."		
+未來式	38	CONVERT	FUT	maintainer 2026-12-19, label decisions page QtLJCaWnNaYTyvHGe6xU6k (c16d036c), consumed 2026-12-19: chose "Approve → FUT" on the Kavalan 未來式 card; note: "未來式->FUT everywhere, all languages/dialects/corpora"		

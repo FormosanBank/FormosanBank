@@ -4,7 +4,7 @@ icon: arrows-split-up-and-left
 
 # Expanded double-duty glosses
 
-**Last updated: 2026-12-14.** This page is written by hand, **not** kept up to date
+**Last updated: 2026-12-20.** This page is written by hand, **not** kept up to date
 automatically; the counts below were measured between 2026-11-30 and that date and
 may be stale. (The
 site build does verify that every expansion rule in the conversion tables has an
@@ -132,6 +132,19 @@ unlabelled, and why, is in the corpus README.
 | Paiwan | *nia* glossed we(exc), same position → `EXCL.GEN` (`1PL.EXCL.GEN`) | HundredPaiwanStories | **15** |
 | Paiwan | *ke* glossed I after *sa* / *sa-na* (Northern; Whitehorn's sketch) → `1SG.NOM` | HundredPaiwanStories | **5** |
 | Paiwan | *tje* glossed we(inc) after *sa* / *sa-na*, not before a non-actor-voice word (Northern) → `INCL.NOM` (`1PL.INCL.NOM`) | HundredPaiwanStories | **2** |
+
+### Case on bound pronouns (Truku) → `1SG.NOM`, `1SG.GEN`, `3SG.GEN`
+
+Nowbucyang-Truku-Thesis glosses the bound pronouns by person alone (*=ku* and *=mu* both 我, *=na* 他). Where the
+form itself decides the case in the Truku grammar's pronoun table (太魯閣語語法概論, table 5.1: *=ku* nominative only;
+*=mu* and *=na* genitive only), the standard gloss adds it. *=su*, *=ta*, *=nami* and *=namu* have the same form in
+both cases and stay as the source has them. Counted 2026-12-20.
+
+| Language | Rule | Corpus | Words |
+| --- | --- | --- | --- |
+| Truku | 我 on a word with the bound pronoun *=ku* → `1SG.NOM` | Nowbucyang-Truku-Thesis | **41** |
+| Truku | 我 on a word with the bound pronoun *=mu* → `1SG.GEN` | Nowbucyang-Truku-Thesis | **32** |
+| Truku | 他 on a word with the bound pronoun *=na* → `3SG.GEN` | Nowbucyang-Truku-Thesis | **11** |
 
 ## What is deliberately *not* expanded
 
