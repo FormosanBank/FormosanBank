@@ -76,11 +76,48 @@ def gen_pron(g, lang):
     return is_gen(g, lang) and is_person(g)
 
 
+_VOICES = VOICE_NONAV | {"AV"}
+_LEXICAL = re.compile(r"[a-z\u4e00-\u9fff]")
+# Maintainer 2026-12-19: "for Tsou, Seediq, and Thao, the final voice suffix determines the voice of the verb" (Thao is
+# not covered by the detector).
+FINAL_SUFFIX_LANGS = {"Seediq", "tsu"}
+
+
+def tier_voices(w):
+    """(voice labels in the word's English standard glosses, in its Chinese ones). Maintainer 2026-12-19: a voice
+    label counts "in either English or Chinese, only excluding cases where the English and Chinese disagree"."""
+    ve, vz = set(), set()
+    for e, z in w.get("tiers", ()):
+        ve |= set(comps(e)) & _VOICES
+        vz |= set(comps(z)) & _VOICES
+    return ve, vz
+
+
+def tiers_disagree(w):
+    ve, vz = tier_voices(w)
+    return bool(ve and vz and ve != vz)
+
+
+def final_suffix_voice(w):
+    """The voice label of the word's final voice suffix, or None: the last morpheme with a voice label must stand
+    after every morpheme that has a meaning gloss, have no meaning gloss itself, and carry exactly one voice label."""
+    t = w.get("tiers", ())
+    if len(t) < 2:
+        return None
+    vs = [(set(comps(e)) | set(comps(z))) & _VOICES for e, z in t]
+    lex = [i for i, (e, z) in enumerate(t) if any(_LEXICAL.search(c) for c in comps(e) + comps(z) if c not in _VOICES)]
+    vi = [i for i, v in enumerate(vs) if v]
+    if not vi or not lex or vi[-1] <= max(lex) or len(vs[vi[-1]]) != 1:
+        return None
+    return next(iter(vs[vi[-1]]))
+
+
 def voice(w):
     c = set()
     for _, g in units(w):
         c |= set(comps(g))
-    return c & (VOICE_NONAV | {"AV"})
+    ve, vz = tier_voices(w)
+    return (c & _VOICES) | ve | vz
 
 
 def has(w, code):
@@ -95,9 +132,15 @@ def gold(w):
     """The glossers' voice for a word: AV, nonAV, mixed (both), or None (no voice label, or nominalised)."""
     if has_nmlz(w):
         return None
+    if tiers_disagree(w):
+        return None
     v = voice(w)
     if not v:
         return None
+    if len(v) > 1 and w.get("lang") in FINAL_SUFFIX_LANGS:
+        fv = final_suffix_voice(w)
+        if fv:
+            v = {fv}
     if v == {"AV"}:
         return "AV"
     if "AV" not in v:
@@ -136,7 +179,7 @@ def is_verb(w, kind):
 # ---------------------------------------------------------------------------------------------------------------------
 # Tests each language's grammar licenses (2026-11-30 rule: a licensed test is always in the pool).
 LIC = {"Seediq": ["A", "B", "D"], "Truku": ["A", "B"], "ami": ["A", "C"], "szy": ["C", "D"], "ckv": ["A", "C", "D"],
-       "tay": ["A", "B"], "xnb": ["A", "B"], "tsu": ["B", "C", "F"], "tao": ["B", "C"], "pwn": ["A"], "bnn": [], "xsy": []}
+       "tay": ["A", "B"], "xnb": ["A", "B", "KE"], "tsu": ["B", "C", "F"], "tao": ["B", "C"], "pwn": ["A"], "bnn": [], "xsy": []}
 # Maintainer 2026-12-12, card pwn_nb: "Count it as licensed by the grammar (PDF 59): Paiwan hard becomes A+NB+D, 316 / 5".
 NB_LICENSED = {"pwn"}
 FUNC = {"NEG", "AUX", "PFV", "PROG", "PRG", "PST", "PAST", "FUT", "IRR", "HAB", "CFACT", "NFAC", "CONT", "COS", "ASP", "PRF",
@@ -219,7 +262,9 @@ def read_file(path, rel, keep_unglossed=False):
     out = []
     for s in root.iter("S"):
         ws = [dict(id=w.get("id"), form=_std(w, "FORM"), gloss=_gloss(w),
-                   morphs=[(_std(m, "FORM"), _gloss(m)) for m in w.findall("M")], _v=None) for w in s.findall("W")]
+                   morphs=[(_std(m, "FORM"), _gloss(m)) for m in w.findall("M")], _v=None, lang=lang,
+                   tiers=[(_std(m, "TRANSL", "eng") or "", _std(m, "TRANSL", "zho") or "") for m in w.findall("M")]
+                   or [(_std(w, "TRANSL", "eng") or "", _std(w, "TRANSL", "zho") or "")]) for w in s.findall("W")]
         if ws and (keep_unglossed or any(w["gloss"] or any(g for _, g in w["morphs"]) for w in ws)):
             out.append(dict(corpus=corpus, lang=lang, file=rel, sid=s.get("id"), words=ws))
     return out
@@ -464,10 +509,23 @@ LABEL = {"A": "genitive on the verb",
          "Ep": "genitive between the verb and the next verb or nominative (one must follow), rule (b) applied",
          "NB": "patient (nominative) between the verb and a genitive (Paiwan, Kavalan, Atayal, Bunun)",
          "OB": "oblique between the verb and a genitive (Sakizaya, Tsou)",
-         "FW": "genitive pronoun on the sentence's first word, verb is the first verb after it"}
+         "FW": "genitive pronoun on the sentence's first word, verb is the first verb after it",
+         "KE": "third-person =ke / =kee on the verb, or ke / kee as the next word (Kanakanavu)"}
 NAMES = list(LABEL)
 NB_LANGS = {"pwn", "ckv", "tay", "bnn"}
 OB_LANGS = {"szy", "tsu"}
+# Maintainer 2026-12-20, on Kanakanavu third-person =ke: "we can add it to our non-AV test, if it isn't already in it.
+# (Specifically, add it as a test to be considered and rerun the training; it should end up added)". The form is read by
+# its spelling, glossed or not. Licensed by Zeitoun 2024 (Handbook ch. 48) p.23: "=ke '3.gen.nsa', which only attaches
+# to uv-marked verbs". In the comprehensive verb list it stands on, or right after, 141 verbs: 131 PV, 7 AV, 2 OV, 1 LV.
+# Maintainer 2026-12-20: "Add the fused pronouns misu, saku, maku to the detector" / "Add the three fused forms to the
+# non-AV detector and report current precision and recall." Seediq and Truku have three pronouns that fuse a genitive
+# actor with a nominative undergoer (賽德克語語法概論 table 5.1 p.62; 太魯閣語語法概論 table 5.2 p.74; Lee 2024 p.21: they
+# occur only in non-actor-voice clauses). On the verb, or as the word right after it, they count for test A like a
+# genitive pronoun on the verb, whatever case the gloss gives, provided the gloss is a pronoun's (a person code).
+FUSED_GEN = {"Seediq": {"misu", "saku", "maku"}, "Truku": {"misu", "saku", "maku"}}
+KE_LANGS = {"xnb"}
+KE_FORMS = {"ke", "kee"}
 PROCLITIC = {"pwn"}       # pronoun page card pwn_proclitic: "Yes, read a genitive pronoun word directly before the verb (Paiwan only)"
 D_ATTACHED = {"ami", "pwn"}   # card d_att: "For your Amis and Paiwan examples, it seems obvious we should add these to D."
 B_VOICED_SKIP = {"tsu"}   # card tsu_B: "Read voiced auxiliaries and step over up to 2 particles (278 / 11)"
@@ -535,6 +593,14 @@ def clitic_tail(ws, i):
 def rule_A(ws, i, L):
     u = units(ws[i]) + [x for w in clitic_tail(ws, i) for x in units(w)]
     h = [f for f, g in u if gen_pron(g, L)]
+    if L in FUSED_GEN:
+        fz = FUSED_GEN[L]
+        # maintainer 2026-12-20: "remove the fused pronoun tokens from the detector unless they are actually glossed as
+        # pronouns" (Seediq maku after asi is glossed "therefore" or not at all: it is not the pronoun there)
+        own = [(f, g) for f, g in ws[i]["morphs"][1:]] + [x for w in clitic_tail(ws, i) for x in units(w)]
+        if i + 1 < len(ws):
+            own += units(ws[i + 1])
+        h = h + [f for f, g in own if (f or "").strip("=").lower() in fz and g and is_person(g) and f not in h]
     if L in PROCLITIC and i > 0:
         u = units(ws[i - 1])
         if len(u) == 1 and gen_pron(u[0][1], L) and not is_verb(ws[i - 1], "label"):
@@ -703,6 +769,17 @@ def test_between(ws, i, L, kind):
     return False
 
 
+def test_KE(ws, i, L):
+    """Kanakanavu =ke / =kee as a clitic of word i (after the word's first morpheme, or written with '='), or the word
+    ke / kee right after it."""
+    def k(f):
+        return (f or "").strip("=").lower() in KE_FORMS
+    parts = [p for p in re.split(r"[=]", ws[i]["form"] or "")[1:]]
+    if any(k(p) for p in parts) or any(k(f) for f, _ in ws[i]["morphs"][1:]) or any(k(w["form"]) for w in clitic_tail(ws, i)):
+        return True
+    return i + 1 < len(ws) and k(ws[i + 1]["form"])
+
+
 def fire(ws0, i, L):
     """The set of tests that flag word i of sentence ws0 (already prepared) as non-AV."""
     if L in O_FILTER and rule_O(mask_a(ws0, i, L), i, L):
@@ -751,6 +828,8 @@ def fire(ws0, i, L):
         f.add("OB")
     if test_Ep(wsb, i, L):
         f.add("Ep")
+    if L in KE_LANGS and test_KE(ws, i, L):
+        f.add("KE")
     return f
 
 
@@ -892,6 +971,8 @@ def glossed_voice(w):
     v = voice(w)
     if not v:
         return "none"
+    if len(v) > 1 and w.get("lang") in FINAL_SUFFIX_LANGS and not tiers_disagree(w) and final_suffix_voice(w):
+        v = {final_suffix_voice(w)}
     if v == {"AV"}:
         return "AV"
     return "non-AV" if "AV" not in v else "both"
