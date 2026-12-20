@@ -294,3 +294,10 @@ become@Sakizaya&mala	CONTEXT-CONVERT→COS	"maintainer 2026-12-13 (chat, relayed
 become@Amis&mala&+dialect=Coastal	CONTEXT-CONVERT→COS	"maintainer 2026-12-14, become/min page TT1xCycUVVNyb7RRJy9mAg card 3, chose ""Convert Coastal mala-"" (15 morphemes; attested as 'become' in the Northern Amis grammar, Bril handbook ch.42, and the Xiuguluan 語法概論; no Coastal grammar). malu- stays"
 成為@Amis&mala&+dialect=Coastal	CONTEXT-CONVERT→COS	"maintainer 2026-12-14, become/min page TT1xCycUVVNyb7RRJy9mAg card 3, chose ""Convert Coastal mala-"" (15 morphemes; attested as 'become' in the Northern Amis grammar, Bril handbook ch.42, and the Xiuguluan 語法概論; no Coastal grammar). malu- stays"
 助動詞>過去	WHOLE-GLOSS→AUX.PST	"maintainer 2026-12-20 (chat): ""Let's standardize 助動詞->AUX throughout the Bank."" One Seediq gloss is written 助動詞>過去 (English twin AUX.PST); the > is not a separator, so the whole gloss is mapped."
+GEN@Tsou&su	CONTEXT-CONVERT→POSS	"maintainer 2026-12-20, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), cards tsu-12sg-aux and tsu-12sg-other, note: ""su/2SG.GEN/2SG.屬格 -> 2SG.POSS"". Both Tsou grammars give -su as possessive or nominative, never genitive (鄒語語法概論 table 5.2; Lin 2024 table 59.5)."
+屬格@Tsou&su	CONTEXT-CONVERT→POSS	zho twin of GEN@Tsou&su (same tokens)
+我的@Kanakanavu&maku	CONTEXT-CONVERT→1SG.POSS	"maintainer 2026-12-20, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), 的 card, row Kanakanavu maku 我的: chose ""→ POSS"""
+his@Rukai&ini	CONTEXT-CONVERT→3SG.POSS	"maintainer 2026-12-20, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), 的 card, row Rukai (Wutai) ini his / 他的: chose ""Both → POSS"""
+他的@Rukai&ini	CONTEXT-CONVERT→3SG.POSS	zho twin of his@Rukai&ini (same token)
+their@Rukai&lini	CONTEXT-CONVERT→3PL.POSS	"maintainer 2026-12-20, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), 的 card, row Rukai (Wutai) lini their / 他們的: chose ""Both → POSS"""
+他們的@Rukai&lini	CONTEXT-CONVERT→3PL.POSS	zho twin of their@Rukai&lini (same token)

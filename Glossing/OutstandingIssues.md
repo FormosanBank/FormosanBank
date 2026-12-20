@@ -331,6 +331,17 @@ the bottom with their ruling.
   Kavalan-Chang-Reference-Grammar: 他的 / 她的 on the bound pronoun *na* → `3.POSS` (16 morphemes; was `3.GEN` by the
   ruling of the same morning; plain 他 on *na* stays `3.GEN`). Two of the 16 are on patient-voice verbs, where the source
   itself writes 他的 (打-PF-他的, 想要-PF-他的).
+- **Possessive glosses with 的, and Tsou -su** (maintainer 2026-12-20, possessive-vs-genitive page
+  FVjo46TJp7rnCsJWpwkxYd, 的 card and Tsou cards; each choice is quoted in the rule's basis). Chose "→ POSS" row by row:
+  Kavalan-Chang 我的 on *-ku* and *zaku* → `1SG.POSS`, 你的 on *-su* → `2SG.POSS`, 我們的 on *-niq* → `1PL.EXCL.POSS`;
+  Seediq-Chang 我的 on *-mu* and *naku* → `1SG.POSS`, 他的 / 它的 on *-na* → `3SG.POSS`, 他們的 / 它們的 on *-daha* →
+  `3PL.POSS`; Song and NTU Kanakanavu 我的 on *=maku* → `1SG.POSS`; NTU Kanakanavu *=in* 3SG.GEN / 他的 → `3SG.POSS` in both
+  languages (2 words, gloss_fixes.tsv); NTU Rukai *ini* his / 他的 → `3SG.POSS`, *lini* their / 他們的 → `3PL.POSS`;
+  Nowbucyang *niya* 他的 → `3SG.POSS`. Tsou (notes "su/2SG.GEN/2SG.屬格 -> 2SG.POSS", "su/2SG/2SG.主格 -> 2SG.NOM",
+  "'o/斜格 -> NOM", "1SG.GEN. -> 1SG.GEN"): *-su* GEN → `2SG.POSS` (5 words), and four per-gloss fixes. 192 standard
+  glosses changed (word and morpheme level). Chose "Leave alone": Mandarin 的 (*de*), Rukai *madu* 某人的, Sakizaya
+  *pulung* 大家的, Seediq-Chang bare 的 on *na*, Yami *ko* 我的.屬格, and seven phrase glosses. Held: the five 誰的 /
+  whose rows (who.POSS or 誰.POSS in the Chinese tier).
 
 - **HPS bound pronouns: possessive, genitive and nominative labels** (maintainer 2026-12-12, HPS bound-pronoun page
   WCePgX2z1LgZfq84wZh9d6, rounds 1–3; his words are quoted in the rules file's basis column). Possessives *my, your(s),

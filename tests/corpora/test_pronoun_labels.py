@@ -60,7 +60,6 @@ KEPT = {   # (pattern, why) -- each must still occur in the standard tier
     "NTUFormosanCorpus": [(atom("HE", "ME", "US"), "self-glosses, not pronouns"), (atom("I"), "I glossing a morpheme i"),
                           (re.compile("其他"), "其他 'other'"), (re.compile("我的|他的"), "possessive (p5)")],
     "ILCAA-Kanakanavu-Texts": [(atom("I"), "I glossing a morpheme i")],
-    "Kavalan-Chang-Reference-Grammar": [(re.compile("我的|你的"), "possessive (p5)")],
 }
 
 
