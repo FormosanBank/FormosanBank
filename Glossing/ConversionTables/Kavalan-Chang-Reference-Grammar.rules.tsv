@@ -19,3 +19,10 @@ x(CODE)	RULE7-PARENS	maintainer 2026-11-15 (unvoiced-verbs audit, unv_notation_r
 我的&zaku	CONTEXT-CONVERT→1SG.POSS	"maintainer 2026-12-20, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), 的 card, row Kavalan zaku 我的: chose ""→ POSS"""
 你的&su	CONTEXT-CONVERT→2SG.POSS	"maintainer 2026-12-20, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), 的 card, row Kavalan su 你的: chose ""→ POSS"""
 我們的&niq	CONTEXT-CONVERT→1PL.EXCL.POSS	"maintainer 2026-12-20, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), 的 card, row Kavalan niq 我們的: chose ""→ POSS""" (shown on the card as 1PL.EXCL.POSS: the grammars give =niq as first person plural exclusive)
+我&ku&n	CONTEXT-CONVERT→1SG.GEN	same ruling as 我&ku&+novoice below: t<n>ayta-ku (看到-完成貌-我), whose voice is the infix -n- that another rule of this file makes PFV.PV, so +novoice would count the word as having no voice code. It is on the card (24 -ku on voice-coded words)
+我&ku&+novoice	CONTEXT-CONVERT→1SG	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), card ckv-bound-chang-voice, note: ""我 → 1SG.GEN / 你 → 2SG.GEN / 我們 → 1PL.GEN"". The card is the bound pronouns -ku, -su, -niq attached to a word that carries a voice code. A rule has no ""host has a voice code"" condition, so the first line of each pair keeps the plain code on a word without one, and the second converts on the remaining multi-part words"
+我&ku&+bound	CONTEXT-CONVERT→1SG.GEN	same ruling as 我&ku&+novoice
+你&su&+novoice	CONTEXT-CONVERT→2SG	same ruling as 我&ku&+novoice
+你&su&+bound	CONTEXT-CONVERT→2SG.GEN	same ruling as 我&ku&+novoice
+我們&niq&+novoice	CONTEXT-CONVERT→1PL	same ruling as 我&ku&+novoice
+我們&niq&+bound	CONTEXT-CONVERT→1PL.GEN	same ruling as 我&ku&+novoice
