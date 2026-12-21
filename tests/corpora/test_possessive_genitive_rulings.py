@@ -1,4 +1,4 @@
-"""The possessive / genitive rulings of 2026-12-20 touch only the items on their cards.
+"""The possessive / genitive rulings of 2026-12-20 and 2026-12-21 touch only the items on their cards.
 
 Maintainer, 2026-12-21: "Please make sure you are applying my decisions on the artifact only to the subset of items on
 each card. Write tests to make sure each rule touches only what it is supposed to and does not touch other, similar
@@ -7,7 +7,8 @@ items from other cards."
 ``data/possessive_genitive_register.tsv`` lists, for each corpus the rulings changed, every kind of morpheme gloss
 that could be confused with a ruled one: every gloss whose original or standard text carries a case (possessive,
 genitive, nominative, oblique, accusative, locative, dative, neutral, ergative, agent, or a Chinese 格 label), is a bare
-person, or one of the source words the rules key on ("of", "by", "I", 我的 ...). One row per corpus, language of the
+person, one of the source words the rules key on ("of", "by", "I", 我的 ...), a modal (MOD / 情態) or a pronoun
+labelled actor / undergoer (1SG.A, 3.U). One row per corpus, language of the
 text (the file's ``xml:lang``), morpheme form,
 attachment (see ``attachment`` below: ``free``, ``aux``, ``voice`` or ``other``), gloss language,
 original gloss and standard gloss, with its count. The ``card`` column names the card or instruction that decided a
@@ -33,7 +34,9 @@ REGISTER = Path(__file__).parent / "data" / "possessive_genitive_register.tsv"
 XL = "{http://www.w3.org/XML/1998/namespace}lang"
 FAMILY = re.compile(
     r"GEN|POSS|CLIT|(?<![A-Za-z])(NOM|OBL|ACC|LOC|DAT|NEU|ERG|AGT)(?![A-Za-z])|格|屬|所有|領屬|whose|belong|\b(my|your|his|her|our|their|of|by|I|we\(inc\)|we\(exc\)|you\(s\)|you\(p\))\b"
-    r"|[我你妳他她它們誰]的|^[=\-]?[我你他她它]$|^[=\-]?(我們|你們|他們|咱們)$|^[=\-]?[123](SG|PL)?(\.(INCL|EXCL))?$")
+    r"|[我你妳他她它們誰]的|^[=\-]?[我你他她它]$|^[=\-]?(我們|你們|他們|咱們)$|^[=\-]?[123](SG|PL)?(\.(INCL|EXCL))?$"
+    # round 6 (2026-12-21): the modal glosses (POSS.MOD is "possible") and Wild & Lehmann's actor / undergoer pronouns
+    r"|(?<![A-Za-z])MOD(?![A-Za-z])|情態|(?<![A-Za-z])[123](SG|PL|PI|PE)?\.[AU](?![A-Za-z])")
 
 
 def norm(form):

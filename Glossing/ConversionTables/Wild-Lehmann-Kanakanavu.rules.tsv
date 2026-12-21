@@ -26,3 +26,28 @@ POSS&maku&+free	CONTEXT-CONVERT→POSS.1SG	"maintainer 2026-12-20, possessive-vs
 POSS:3&in&+free	CONTEXT-CONVERT→3.POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 4, card xnb-psr-free, note: ""POSS:3 -> 3.POSS / CLIT:3:AV -> 3.AV"""
 CLIT:3:AV&in&+free	CONTEXT-CONVERT→3.AV	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 4, card xnb-psr-free, note: ""POSS:3 -> 3.POSS / CLIT:3:AV -> 3.AV"""
 ex-lover-POSS:3	WHOLE-GLOSS→ex_lover-3.POSS	"maintainer 2026-12-21 (chat): ""Wild & Lehmann ex-lover-POSS:3 -> ex_lover-3.POSS"". The word naa-karʉ-'e-in is not split into morphemes, so the hyphen in ex-lover read as a morpheme boundary."
+1SG.A.CONTR	ATOMS-KEEP	kia 1SG.A.CONTR is not on card wl-pron; kept whole so that the rule on A below does not touch it
+1SG.A.COTR	ATOMS-KEEP	kia 1SG.A.COTR (source spelling) is not on card wl-pron; kept whole so that the rule on A below does not touch it
+A&ku	CONTEXT-CONVERT→NOM	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 6, card wl-pron: chose ""Replace A / U by the grammars' case, form by form (suggested)""": ku is nominative in both grammars
+A&iiku	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): iiku is nominative in both grammars
+A&iku	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): iku is nominative in both grammars
+A&kasu	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): kasu is nominative in both grammars
+A&iikasu	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): iikasu is nominative in both grammars
+A&ikasu	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): ikasu is nominative in both grammars
+A&kita	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): kita is nominative in both grammars
+A&ikita	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): ikita is nominative in both grammars
+A&kamu	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): kamu is nominative in both grammars
+A&ikamu	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): ikamu is nominative in both grammars
+A&kimi'ei	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): kimi'ei is nominative in both grammars
+A&kia	CONTEXT-CONVERT→NOM	same ruling as A&ku (card wl-pron): kia is nominative in both grammars
+A&kei	CONTEXT-CONVERT→GEN	same ruling as A&ku (card wl-pron): kei is genitive (doer of an undergoer-voice verb) in both grammars
+U&'inia	CONTEXT-CONVERT→OBL	same ruling as A&ku (card wl-pron): 'inia is oblique in both grammars
+U&inia	CONTEXT-CONVERT→OBL	same ruling as A&ku (card wl-pron): inia is oblique in both grammars
+U&ikua	CONTEXT-CONVERT→OBL	same ruling as A&ku (card wl-pron): ikua is oblique in both grammars
+U&kimia	CONTEXT-CONVERT→OBL	same ruling as A&ku (card wl-pron): kimia is oblique in both grammars
+U&maku	CONTEXT-CONVERT→GEN	same ruling as A&ku (card wl-pron): maku is genitive clitic in both grammars
+U&musu	CONTEXT-CONVERT→GEN	same ruling as A&ku (card wl-pron): musu is genitive clitic in both grammars
+U&su	CONTEXT-CONVERT→GEN	same ruling as A&ku (card wl-pron): su is genitive clitic in both grammars
+U&mita	CONTEXT-CONVERT→GEN	same ruling as A&ku (card wl-pron): mita is genitive clitic in both grammars
+CLIT:1PE:AV&kim	CONTEXT-CONVERT→1PL.EXCL.NOM	same ruling as A&ku (card wl-pron, row CLIT:1PE:AV kim ×3): nominative clitic
+CLIT:2PL:AV&kamu	CONTEXT-CONVERT→2PL.NOM	same ruling as A&ku (card wl-pron, row CLIT:2PL:AV kamu ×1): nominative clitic

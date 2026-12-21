@@ -255,8 +255,8 @@ shared tools because those read only `FORM.text` and would not see
 runs after the build rather than first, and before the standard gloss tier is
 written; it is a no-op, as there is no `CodeAndDocs/manual_edits.xml`. After the
 standard gloss tier is written, `pipeline/apply_gloss_fixes.py` applies
-[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 56 single standard
-glosses the conversion tables cannot produce (the original tier keeps NTU's
+[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 110 rows, the standard
+glosses of 48 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
 glosses), each row quoting its ruling. They are typing slips whose fix is a
 Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那格 → 那個
 'that', Amis *ya*), 和/處所格 → 和/LOC (Kanakanavu *mataa*), 這個屬格 → GEN.這個
@@ -273,11 +273,11 @@ beside 1IPL.POSS (→ 1PL.INCL.POSS), *isu* 處格-2SG.所有格 (→ 2SG.POSS);
 `3.SG.GEN` (→ 3SG.GEN); Kanakanavu *=maku* `SG.GEN` (×2 → 1SG.GEN), *=musu* 2SG.屬格 beside 2SG.POSS and 2SG.屬於 beside
 2SG.GEN (both → 2SG.POSS), *=mia* 1SG.屬格.排除 beside 1PL.GEN.EXCL (→ 1PL.GEN.EXCL), and the one *tamna* glossed
 belong.to in English (→ POSS); and Seediq *=na* 3SG.領屬 (×2 → 3SG.GEN) and *=su* 2SG.主焦 beside 2SG.NOM (→ 2SG.NOM),
-Sakizaya *isu* 3SG.屬格 beside 2SG.GEN (→ 2SG.GEN), Saisiyat *nisia* 3PL.屬格 and 2SG.屬格 beside 3SG.GEN (→ 3SG.GEN). Each row
+Sakizaya *isu* 3SG.屬格 beside 2SG.GEN (→ 2SG.GEN), Saisiyat *nisia* 3PL.屬格 and 2SG.屬格 beside 3SG.GEN (→ 3SG.GEN); and Tsou *titi-si*, whose Chinese gloss is written `3SG屬格` without the period (→ 3SG.POSS, as the rule below gives its English gloss). Each row
 names the element and the text it expects; if NTU's data no longer matches, the
 build stops. The 7 Tsou nominative markers (*'o* ×5, *i'o*, *na*) that NTU
 glosses NOM in English but 主焦 'actor focus' in Chinese get NOM from a rule in
-the conversion table's rules file. No validator runs inside the build.
+the conversion table's rules file. Rules in the same file give two more sets of glosses a standard form of their own: the Tsou bound pronouns *-si*, *-he*, *-mza* and *-mu*, which NTU glosses GEN / 屬格 everywhere, are POSS on a word that is not an auxiliary and has no voice code (68 morphemes, e.g. *fnguu-si* 'head-3SG.POSS') and stay GEN on an auxiliary; and the Rukai modals NEC.MOD / 一定.情態 (*tara*), POSS.MOD / 可能.情態 (*law*, *lau*, *maka*; POSS here is 'possible') and WOD.MOD / WOU.MOD / 想要.情態 (*naw*, *nau*, *=mua*) are `MOD(NECESSARY)`, `MOD(POSSIBLE)` and `MOD(WANT)` in both gloss languages. No validator runs inside the build.
 
 * The corpus is regenerable from NTU's public source data. [`CodeAndDocs/source_release.tsv`](CodeAndDocs/source_release.tsv) names the source: NTU's release of 2026-01-10 (the `gh-pages` branch of [github.com/liao961120/glossParser](https://github.com/liao961120/glossParser)), one row per source file. Three Saisiyat stories are taken from NTU's 2024-04-08 release instead, because the later releases shift their glosses by one word. Five upstream files are deliberately not used; the table gives the reason for each. `CodeAndDocs/refresh_source.sh` fetches the pinned release (`--check` compares the committed files with it). `CodeAndDocs/pipeline/build_subcorpora.sh` takes the 378 source JSONs (52 grammar, 139 sentence, 187 story) to the published XML: a builder per subcorpus, then repair steps and tier construction (alternate readings, morpheme pruning, id alignment, and the standard and phonemic tiers against Ortho94). Each subcorpus is built in a temporary directory and installed only on success. `CodeAndDocs/generate_xml.sh` wraps that build with the re-application of recorded hand edits and the standard gloss tier; `CodeAndDocs/validate.sh` runs the source-coverage audit, validation and a regression check against the recorded QA baseline. Every correction to NTU's data is stored as reviewed data rather than code, so it survives regeneration, and each one checks that the source still holds what it expects: if NTU's data changes, the build stops instead of silently repairing the wrong thing. Step-by-step documentation is in [CodeAndDocs/pipeline/README.md](CodeAndDocs/pipeline/README.md) and the corpus [README](#what-each-step-does).
 
@@ -331,7 +331,7 @@ repair chain.
    `Glossing/ConversionTables/NTUFormosanCorpus.tsv` and its `.rules.tsv`, which
    writes the standard gloss tier (`TRANSL kindOf="standard"`) beside NTU's own
    glosses.
-5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 56 per-gloss fixes in
+5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 110 per-gloss fix rows in
    `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches.
 6. Runs `pipeline/split_word_list.py` on `XML/Grammar`, which moves the records of
    each grammar's appendix 2 (ids `A2_…`: 895 Kanakanavu, 500 Sakizaya, 641 Seediq),

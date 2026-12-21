@@ -27,6 +27,20 @@ the bottom with their ruling.
 - **YeddaPalemeqBlog needs its own standardization mechanism** (maintainer 2026-12-21: "Yedda's blog is probably going to
   require it's own standardization mechanism, not the shared one"). Its glosses are English prose on whole words
   ("my, 1st person singular genitive (GEN)"), which the shared tool copies or leaves without a standard gloss.
+- **A rule cannot say "the host is an auxiliary"** (2026-12-21, possessive-vs-genitive page, round 6, card
+  tsu-same-other-r3). The Tsou rule "*-si* / *-he* / *-mza* / *-mu* GEN → POSS except on an auxiliary or a voice-coded
+  word" is written with the 11 auxiliary forms listed (o, i, la, te, nto, cu, nte, ta, tena, mi, n), each keeping GEN,
+  before a `+bound&+novoice` rule. A new auxiliary form in later NTU data would be read as a noun host;
+  `tests/corpora/test_possessive_genitive_rulings.py` would then fail on the count. Open cards waiting on a
+  "host is voice-coded" condition: ckv-bound-chang-voice, xnb-psr-voice.
+- **An `ATOMS→` rule cannot be limited to one language** (2026-12-21, same page, card mod-form). The Rukai modal rules
+  (`NEC.MOD` → `MOD(NECESSARY)` …) are therefore corpus-wide, and `tests/glossing/test_gloss_dictionaries.py` requires
+  their three codes in all ten NTU language dictionaries, where `MOD` already was; the entries say "NTU Rukai". An exact
+  `WHOLE-GLOSS→` rule was tried instead: it converts the morpheme glosses but not the word-level ones
+  (`NEC.MOD-RED-hunt`), so it was not used.
+- **Wild & Lehmann left over after the A / U ruling** (same page, card wl-pron): `CLIT:3:AV` on *-ini* (1; the card
+  had "3.NOM ?"), `CLIT:2.SG:UV` on *maku* (1; the form is first person), *kia* `1SG.A.CONTR` / `1SG.A.COTR` (5, not on
+  the card), and the table rows `U` (UNDECIDED) and `A` (KEEP) for what is left of them.
 - **NTU Tsou *-ta*: English 3SG.NOM, Chinese 3SG.屬格** (2026-12-20, possessive-vs-genitive page FVjo46TJp7rnCsJWpwkxYd,
   round 3, card tsu-3vis-r3: "Nothing to change"; note: "Fixing the 3SG.GEN/3SG.NOM goes into the todo list for glossing
   standardization"). One token of the bound pronoun *-ta* on a word with no auxiliary or voice code has the standard

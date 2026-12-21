@@ -321,3 +321,107 @@ GEN@Bunun&inaicia&+free	CONTEXT-CONVERT→POSS	same ruling as GEN@Bunun&inak
 屬格@Bunun&inaicia&+free	CONTEXT-CONVERT→POSS	same ruling as GEN@Bunun&inak
 GEN@Bunun&isu&+free	CONTEXT-CONVERT→POSS	same ruling as GEN@Bunun&inak
 屬格@Bunun&isu&+free	CONTEXT-CONVERT→POSS	same ruling as GEN@Bunun&inak
+必要.一定.情態	ATOMS→MOD(NECESSARY)	"maintainer 2026-12-21 (chat): ""we better standardize that to something else. Like MOD(POSSIBLE), MOD(NECESSARY), etc.""; possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 6, card mod-form: chose ""MOD(POSSIBLE), MOD(NECESSARY), MOD(WANT), in both languages; register the three values"". NTU Rukai only" (tara ×2)
+NEC.MOD	ATOMS→MOD(NECESSARY)	same ruling (tara ×74)
+一定.情態	ATOMS→MOD(NECESSARY)	same ruling (tara ×72)
+POSS.MOD	ATOMS→MOD(POSSIBLE)	same ruling (law / lau / maka ×36)
+可能.情態	ATOMS→MOD(POSSIBLE)	same ruling (law / lau / maka ×36)
+WOD.MOD	ATOMS→MOD(WANT)	same ruling (naw / nau ×8)
+WOU.MOD	ATOMS→MOD(WANT)	same ruling (=mua WOU.MOD.go ×1)
+想要.情態	ATOMS→MOD(WANT)	same ruling (naw / nau ×8, =mua 想要.情態.去 ×1)
+GEN@Tsou&si&o	CONTEXT-CONVERT→GEN	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 6, card tsu-same-other-r3: chose ""Do what is suggested"", note: ""Do what is suggested EXCEPT when attached to words glossed with voice codes."" The suggestion: Tsou -si / -he / -mza / -mu glossed GEN on a word that is not an auxiliary and has no voice code (68 morphemes: 56 -si, 7 -he, 2 -mza, 3 -mu) → POSS; on an auxiliary they stay GEN. The standardizer has no ""host is an auxiliary"" condition, so the auxiliary hosts these four forms occur on are listed first and keep GEN (the first matching rule wins), then +bound&+novoice converts the rest"
+屬格@Tsou&si&o	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary o stays GEN
+GEN@Tsou&si&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary i stays GEN
+屬格@Tsou&si&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary i stays GEN
+GEN@Tsou&si&la	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary la stays GEN
+屬格@Tsou&si&la	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary la stays GEN
+GEN@Tsou&si&te	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary te stays GEN
+屬格@Tsou&si&te	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary te stays GEN
+GEN@Tsou&si&nto	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary nto stays GEN
+屬格@Tsou&si&nto	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary nto stays GEN
+GEN@Tsou&si&cu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary cu stays GEN
+屬格@Tsou&si&cu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary cu stays GEN
+GEN@Tsou&si&nte	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary nte stays GEN
+屬格@Tsou&si&nte	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary nte stays GEN
+GEN@Tsou&si&ta	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary ta stays GEN
+屬格@Tsou&si&ta	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary ta stays GEN
+GEN@Tsou&si&tena	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary tena stays GEN
+屬格@Tsou&si&tena	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary tena stays GEN
+GEN@Tsou&si&mi	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary mi stays GEN
+屬格@Tsou&si&mi	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary mi stays GEN
+GEN@Tsou&si&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary n stays GEN
+屬格@Tsou&si&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary n stays GEN
+GEN@Tsou&si&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -si on a word that is not an auxiliary and has no voice code → POSS
+屬格@Tsou&si&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -si on a word that is not an auxiliary and has no voice code → POSS
+GEN@Tsou&he&o	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary o stays GEN
+屬格@Tsou&he&o	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary o stays GEN
+GEN@Tsou&he&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary i stays GEN
+屬格@Tsou&he&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary i stays GEN
+GEN@Tsou&he&la	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary la stays GEN
+屬格@Tsou&he&la	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary la stays GEN
+GEN@Tsou&he&te	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary te stays GEN
+屬格@Tsou&he&te	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary te stays GEN
+GEN@Tsou&he&nto	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary nto stays GEN
+屬格@Tsou&he&nto	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary nto stays GEN
+GEN@Tsou&he&cu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary cu stays GEN
+屬格@Tsou&he&cu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary cu stays GEN
+GEN@Tsou&he&nte	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary nte stays GEN
+屬格@Tsou&he&nte	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary nte stays GEN
+GEN@Tsou&he&ta	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary ta stays GEN
+屬格@Tsou&he&ta	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary ta stays GEN
+GEN@Tsou&he&tena	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary tena stays GEN
+屬格@Tsou&he&tena	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary tena stays GEN
+GEN@Tsou&he&mi	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary mi stays GEN
+屬格@Tsou&he&mi	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary mi stays GEN
+GEN@Tsou&he&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary n stays GEN
+屬格@Tsou&he&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -he on the auxiliary n stays GEN
+GEN@Tsou&he&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -he on a word that is not an auxiliary and has no voice code → POSS
+屬格@Tsou&he&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -he on a word that is not an auxiliary and has no voice code → POSS
+GEN@Tsou&mza&o	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary o stays GEN
+屬格@Tsou&mza&o	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary o stays GEN
+GEN@Tsou&mza&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary i stays GEN
+屬格@Tsou&mza&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary i stays GEN
+GEN@Tsou&mza&la	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary la stays GEN
+屬格@Tsou&mza&la	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary la stays GEN
+GEN@Tsou&mza&te	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary te stays GEN
+屬格@Tsou&mza&te	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary te stays GEN
+GEN@Tsou&mza&nto	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary nto stays GEN
+屬格@Tsou&mza&nto	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary nto stays GEN
+GEN@Tsou&mza&cu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary cu stays GEN
+屬格@Tsou&mza&cu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary cu stays GEN
+GEN@Tsou&mza&nte	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary nte stays GEN
+屬格@Tsou&mza&nte	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary nte stays GEN
+GEN@Tsou&mza&ta	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary ta stays GEN
+屬格@Tsou&mza&ta	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary ta stays GEN
+GEN@Tsou&mza&tena	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary tena stays GEN
+屬格@Tsou&mza&tena	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary tena stays GEN
+GEN@Tsou&mza&mi	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary mi stays GEN
+屬格@Tsou&mza&mi	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary mi stays GEN
+GEN@Tsou&mza&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary n stays GEN
+屬格@Tsou&mza&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mza on the auxiliary n stays GEN
+GEN@Tsou&mza&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -mza on a word that is not an auxiliary and has no voice code → POSS
+屬格@Tsou&mza&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -mza on a word that is not an auxiliary and has no voice code → POSS
+GEN@Tsou&mu&o	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary o stays GEN
+屬格@Tsou&mu&o	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary o stays GEN
+GEN@Tsou&mu&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary i stays GEN
+屬格@Tsou&mu&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary i stays GEN
+GEN@Tsou&mu&la	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary la stays GEN
+屬格@Tsou&mu&la	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary la stays GEN
+GEN@Tsou&mu&te	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary te stays GEN
+屬格@Tsou&mu&te	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary te stays GEN
+GEN@Tsou&mu&nto	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary nto stays GEN
+屬格@Tsou&mu&nto	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary nto stays GEN
+GEN@Tsou&mu&cu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary cu stays GEN
+屬格@Tsou&mu&cu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary cu stays GEN
+GEN@Tsou&mu&nte	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary nte stays GEN
+屬格@Tsou&mu&nte	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary nte stays GEN
+GEN@Tsou&mu&ta	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary ta stays GEN
+屬格@Tsou&mu&ta	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary ta stays GEN
+GEN@Tsou&mu&tena	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary tena stays GEN
+屬格@Tsou&mu&tena	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary tena stays GEN
+GEN@Tsou&mu&mi	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary mi stays GEN
+屬格@Tsou&mu&mi	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary mi stays GEN
+GEN@Tsou&mu&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary n stays GEN
+屬格@Tsou&mu&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary n stays GEN
+GEN@Tsou&mu&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -mu on a word that is not an auxiliary and has no voice code → POSS
+屬格@Tsou&mu&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -mu on a word that is not an auxiliary and has no voice code → POSS
