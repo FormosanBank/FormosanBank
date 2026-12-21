@@ -1,19 +1,19 @@
 {
  "trained_on": {
-  "formosanbank_commit": "8e7a6cb80",
+  "formosanbank_commit": "780faa36b",
   "date": "2026-12-21",
   "verbs": "every word with a voice label (default)"
  },
  "genitive_forms": {
-  "pwn": [
-   "nia",
-   "tja"
-  ],
   "tsu": [
    "he"
   ],
   "xnb": [
    "kee"
+  ],
+  "pwn": [
+   "nia",
+   "tja"
   ]
  },
  "genitive_survey": [
@@ -21,32 +21,32 @@
    "lang": "pwn",
    "form": "'u",
    "case_labelled": 4,
-   "gen": 4,
-   "share": 1.0,
-   "qualifies": true
+   "gen": 2,
+   "share": 0.5,
+   "qualifies": false
   },
   {
    "lang": "pwn",
    "form": "ku",
    "case_labelled": 146,
-   "gen": 46,
-   "share": 0.3150684931506849,
+   "gen": 18,
+   "share": 0.1232876712328767,
    "qualifies": false
   },
   {
    "lang": "pwn",
    "form": "nia",
    "case_labelled": 73,
-   "gen": 25,
-   "share": 0.3424657534246575,
+   "gen": 18,
+   "share": 0.2465753424657534,
    "qualifies": false
   },
   {
    "lang": "pwn",
    "form": "tja",
    "case_labelled": 227,
-   "gen": 122,
-   "share": 0.5374449339207048,
+   "gen": 92,
+   "share": 0.4052863436123348,
    "qualifies": false
   },
   {
@@ -1318,8 +1318,8 @@
      16
     ],
     "SA": [
-     261,
-     224
+     262,
+     225
     ],
     "Ep": [
      34,
@@ -2612,7 +2612,7 @@
     ],
     "W2": [
      105,
-     101
+     99
     ],
     "W1x": [
      48,
@@ -2620,7 +2620,7 @@
     ],
     "W2x": [
      99,
-     82
+     81
     ],
     "P1": [
      22,
@@ -2632,19 +2632,19 @@
     ],
     "PC": [
      85,
-     93
+     92
     ],
     "PA": [
      119,
-     176
+     174
     ],
     "SP": [
      34,
      37
     ],
     "SA": [
-     181,
-     324
+     179,
+     319
     ],
     "Ep": [
      31,

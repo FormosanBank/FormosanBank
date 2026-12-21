@@ -23,23 +23,23 @@ Do not read a bare `3` as singular in any other language.
 ## How much standardization changed the glosses
 
 {% hint style="info" %}
-**A snapshot, counted on 21 December 2026.** These numbers were counted once, from the FormosanBank data at commit `d3b643083`. They are not updated automatically: later changes to the corpora or to the conversion tables are not reflected here until the count is run again.
+**A snapshot, counted on 21 December 2026.** These numbers were counted once, from the FormosanBank data at commit `780faa36b`. They are not updated automatically: later changes to the corpora or to the conversion tables are not reflected here until the count is run again.
 {% endhint %}
 
 The standard gloss tier differs from the original glosses in different ways, and they matter differently for research. Renaming `AF` to `AV` loses nothing; merging two categories a source kept apart does. To show how much of each kind there is, we compared every original gloss with its standard gloss and sorted each difference into one of the kinds below.
 
 One change is one gloss code changed on one morpheme (or on a word that is not split into morphemes), in one gloss language. Corpora that gloss in both English and Chinese count each language separately. A code changed twice (for example by the conversion table and then by a correction) counts once per step.
 
-Altogether, **181,991** changes in **19** corpora.
+Altogether, **182,030** changes in **19** corpora.
 
 | Kind | What it means | Changes | Share |
 | --- | --- | ---: | ---: |
-| Standardization | The same category under the project's code: a different name, spelling or language for one category (`AF` → `AV`, 主事焦點 → `AV`, *he*/*she* → `3SG`), or a formatting change. | 161,887 | 89.0% |
+| Standardization | The same category under the project's code: a different name, spelling or language for one category (`AF` → `AV`, 主事焦點 → `AV`, *he*/*she* → `3SG`), or a formatting change. | 161,909 | 88.9% |
 | Collapsing | Two or more categories the source keeps apart become one standard code, so a distinction the source made is no longer visible in the standard tier (it is still in the original tier). | 10,219 | 5.6% |
-| Splitting | One source label becomes different standard codes depending on the word it is on. | 2,264 | 1.2% |
-| Elaboration | A code is added that the source did not write, for example the voice a morpheme also marks (see [Expanded double-duty glosses](double-duty-glosses.md)). | 4,560 | 2.5% |
+| Splitting | One source label becomes different standard codes depending on the word it is on. | 2,278 | 1.3% |
+| Elaboration | A code is added that the source did not write, for example the voice a morpheme also marks (see [Expanded double-duty glosses](double-duty-glosses.md)). | 4,561 | 2.5% |
 | Reanalysis | The category itself is re-identified, on an explicit ruling (for example Kavalan 處所焦點 → `PV`). | 1,335 | 0.7% |
-| Typo correction | The source gloss was a slip and the standard tier corrects it (how slips are recognized is listed below). | 1,633 | 0.9% |
+| Typo correction | The source gloss was a slip and the standard tier corrects it (how slips are recognized is listed below). | 1,635 | 0.9% |
 | Not classified | A change none of the tests could sort. | 93 | 0.1% |
 
 ### Most frequent changes of each kind
@@ -130,16 +130,16 @@ The five most frequent source label → standard code changes of each kind (coun
 | [Huteson (2003) Rukai Survey](../the-bank-architecture/corpora/huteson-rukai-survey.md) | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 17 |
 | [Li (2014) Conjunction in Thao](../the-bank-architecture/corpora/li-conjunction-thao.md) | 65 | 0 | 0 | 0 | 0 | 0 | 0 | 65 |
 | [Lin (2015) Amis and Kavalan Interrogative Verbs](../the-bank-architecture/corpora/amis-kavalan-lin-interrogative-verbs.md) | 88 | 34 | 0 | 2 | 0 | 0 | 0 | 124 |
-| [NTU Corpus of Formosan Languages](../the-bank-architecture/corpora/NTUFormosanCorpus.md) | 118,110 | 9,396 | 426 | 2,331 | 1,335 | 1,355 | 43 | 132,996 |
+| [NTU Corpus of Formosan Languages](../the-bank-architecture/corpora/NTUFormosanCorpus.md) | 118,112 | 9,396 | 440 | 2,331 | 1,335 | 1,357 | 43 | 133,014 |
 | [Rau-Dong](../the-bank-architecture/corpora/RauDong.md) | 19,192 | 121 | 0 | 70 | 0 | 16 | 0 | 19,399 |
 | [Sung (2018) Kanakanavu Grammar](../the-bank-architecture/corpora/song-kanakanavu-grammar.md) | 2,648 | 172 | 34 | 115 | 0 | 0 | 5 | 2,974 |
 | [The Wakelin Texts](../the-bank-architecture/corpora/WakelinTexts.md) | 226 | 0 | 74 | 131 | 0 | 88 | 4 | 523 |
-| [Truku Word Formation (Hsu Thesis)](../the-bank-architecture/corpora/nowbucyang-truku-thesis.md) | 525 | 0 | 0 | 86 | 0 | 0 | 0 | 611 |
+| [Truku Word Formation (Hsu Thesis)](../the-bank-architecture/corpora/nowbucyang-truku-thesis.md) | 537 | 0 | 0 | 87 | 0 | 0 | 0 | 624 |
 | [Tsukida (2014) Seediq Correlative Clauses](../the-bank-architecture/corpora/naomi-tsukida-correlative-clauses-seediq.md) | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 34 |
 | [Wild-Lehmann (2018) Kanakanavu Texts](../the-bank-architecture/corpora/wild-lehmann-kanakanavu.md) | 203 | 2 | 177 | 112 | 0 | 10 | 2 | 506 |
 | [Wu: Amis Pa-Verbs](../the-bank-architecture/corpora/wu-amis-pa-verbs.md) | 131 | 0 | 0 | 8 | 0 | 1 | 0 | 140 |
-| [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) | 295 | 0 | 0 | 0 | 0 | 54 | 0 | 349 |
-| **All** | **161,887** | **10,219** | **2,264** | **4,560** | **1,335** | **1,633** | **93** | **181,991** |
+| [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) | 303 | 0 | 0 | 0 | 0 | 54 | 0 | 357 |
+| **All** | **161,909** | **10,219** | **2,278** | **4,561** | **1,335** | **1,635** | **93** | **182,030** |
 
 ### How typos were recognized
 
@@ -148,7 +148,7 @@ A change counts as a typo correction if it meets any of these conditions (tested
 | Condition | Changes |
 | --- | ---: |
 | The conversion table records the label as a misspelling of a code (`NMLLZ` → `NMLZ`, 煮格 → 主格). | 28 |
-| The label is rare for this morpheme (at most 10% of its other uses, with 5 or more uses) while the new code is common (over 30%), and the gloss in the other gloss language for the same morpheme disagrees with it and already has the new code. | 530 |
+| The label is rare for this morpheme (at most 10% of its other uses, with 5 or more uses) while the new code is common (over 30%), and the gloss in the other gloss language for the same morpheme disagrees with it and already has the new code. | 532 |
 | The same rarity test, with no gloss in the other language to compare, and the two labels are spelled alike (they differ only in capitals, or share all but a few letters). | 9 |
 | The source left the code out where this morpheme has it at least 90% of the time elsewhere. | 37 |
 | A correction recorded in the corpus's correction file, or a change ruled to be a typo. | 135 |
@@ -162,76 +162,18 @@ Changes made only to the layout of a gloss (moving it to the right morpheme, re-
 ## Genitive and possessive: how many glosses changed label
 
 {% hint style="info" %}
-**A snapshot, counted on 21 December 2026**, from the FormosanBank data at commit `d3b643083`. Not updated automatically.
+**A snapshot, counted on 21 December 2026**, from the FormosanBank data at commit `780faa36b`. Not updated automatically.
 {% endhint %}
 
 In many Formosan languages one form marks both the possessor of a noun and the actor of a non-actor-voice verb, and sources label it genitive in both uses. The standard tier writes `POSS` where a form is a possessor by the grammar of the language, by the source's own wording (*my*, 我的), or by the sentence's free translation, and keeps `GEN` otherwise. This section counts the glosses whose `GEN` / `POSS` label the standard tier changed after the conversion table had translated the source's label, whatever made the change. A gloss is one morpheme (or a word that is not split into morphemes) in one gloss language.
 
-Altogether **5,904** glosses: **4,020** went from `GEN` to `POSS` and **1** from `POSS` to `GEN`; **1,151** gained `POSS` and **614** gained `GEN` where the source had a word or a bare person.
+Altogether **5,922** glosses: **4,034** went from `GEN` to `POSS` and **1** from `POSS` to `GEN`; **1,152** gained `POSS` and **617** gained `GEN` where the source had a word or a bare person.
 
-### By what made the change
+| GEN → POSS | POSS → GEN | POSS added | GEN added | GEN removed | POSS removed | Total |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 4,034 | 1 | 1,152 | 617 | 8 | 110 | 5,922 |
 
-| Made by | GEN → POSS | POSS → GEN | POSS added | GEN added | GEN removed | POSS removed | Total |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| item registry: the free translation shows a possessor, not an argument of a verb | 2,987 | 0 | 2 | 0 | 0 | 0 | 2,989 |
-| rules file (context or whole-gloss rule) | 906 | 0 | 1,136 | 593 | 0 | 0 | 2,635 |
-| item registry: Sakizaya *nu* + *maku* / *misu* / *mita* | 115 | 0 | 0 | 0 | 5 | 110 | 230 |
-| per-gloss fix table (`gloss_fixes.tsv`) | 3 | 0 | 5 | 11 | 3 | 0 | 22 |
-| item registry: a slip in one gloss | 0 | 1 | 0 | 10 | 0 | 0 | 11 |
-| item registry: a possessor-only form a rule cannot reach | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
-| item registry: a fused kin word | 0 | 0 | 8 | 0 | 0 | 0 | 8 |
-| **All** | **4,020** | **1** | **1,151** | **614** | **8** | **110** | **5,904** |
-
-### By language
-
-| Language | GEN → POSS | POSS → GEN | POSS added | GEN added | GEN removed | POSS removed | Total |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Kanakanavu | 1,085 | 0 | 205 | 35 | 0 | 0 | 1,325 |
-| Paiwan | 2 | 0 | 760 | 449 | 0 | 0 | 1,211 |
-| Kavalan | 702 | 0 | 59 | 65 | 0 | 0 | 826 |
-| Seediq | 639 | 0 | 34 | 5 | 0 | 0 | 678 |
-| Yami | 353 | 1 | 79 | 10 | 0 | 0 | 443 |
-| Rukai | 402 | 0 | 4 | 1 | 2 | 0 | 409 |
-| Sakizaya | 232 | 0 | 2 | 1 | 5 | 110 | 350 |
-| Amis | 170 | 0 | 1 | 0 | 0 | 0 | 171 |
-| Tsou | 152 | 0 | 0 | 2 | 1 | 0 | 155 |
-| Atayal | 132 | 0 | 0 | 0 | 0 | 0 | 132 |
-| Truku | 64 | 0 | 1 | 45 | 0 | 0 | 110 |
-| Saisiyat | 64 | 0 | 4 | 0 | 0 | 0 | 68 |
-| Bunun | 23 | 0 | 1 | 1 | 0 | 0 | 25 |
-| Thao | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
-| **All** | **4,020** | **1** | **1,151** | **614** | **8** | **110** | **5,904** |
-
-### By corpus
-
-| Corpus | GEN → POSS | POSS → GEN | POSS added | GEN added | GEN removed | POSS removed | Total |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [NTU Corpus of Formosan Languages](../the-bank-architecture/corpora/NTUFormosanCorpus.md) | 2,927 | 0 | 160 | 11 | 3 | 110 | 3,211 |
-| [100 Paiwan Texts](../the-bank-architecture/corpora/HundredPaiwanTexts.md) | 2 | 0 | 760 | 449 | 0 | 0 | 1,211 |
-| [Asai et al. (2026) Kanakanavu Texts](../the-bank-architecture/corpora/ilcaa-kanakanavu-texts.md) | 537 | 0 | 0 | 0 | 0 | 0 | 537 |
-| [Rau-Dong](../the-bank-architecture/corpora/RauDong.md) | 353 | 1 | 1 | 10 | 0 | 0 | 365 |
-| [Chang (2000) Kavalan Reference Grammar](../the-bank-architecture/corpora/kavalan-chang-reference-grammar.md) | 7 | 0 | 59 | 64 | 0 | 0 | 130 |
-| [Sung (2018) Kanakanavu Grammar](../the-bank-architecture/corpora/song-kanakanavu-grammar.md) | 64 | 0 | 61 | 0 | 0 | 0 | 125 |
-| [The Wakelin Texts](../the-bank-architecture/corpora/WakelinTexts.md) | 0 | 0 | 78 | 0 | 0 | 0 | 78 |
-| [Truku Word Formation (Hsu Thesis)](../the-bank-architecture/corpora/nowbucyang-truku-thesis.md) | 12 | 0 | 1 | 44 | 0 | 0 | 57 |
-| [Hsu (2019) Truku Demonstratives](../the-bank-architecture/corpora/truku-lowking-demonstratives.md) | 52 | 0 | 0 | 1 | 0 | 0 | 53 |
-| [Akiw (2012) Sakizaya Affixes](../the-bank-architecture/corpora/sakizaya-affixes.md) | 48 | 0 | 0 | 0 | 5 | 0 | 53 |
-| [Wild-Lehmann (2018) Kanakanavu Texts](../the-bank-architecture/corpora/wild-lehmann-kanakanavu.md) | 0 | 0 | 0 | 35 | 0 | 0 | 35 |
-| [Chang (2000) Seediq Reference Grammar](../the-bank-architecture/corpora/seediq-chang-reference-grammar.md) | 0 | 0 | 30 | 0 | 0 | 0 | 30 |
-| [Lin (2015) Amis and Kavalan Interrogative Verbs](../the-bank-architecture/corpora/amis-kavalan-lin-interrogative-verbs.md) | 11 | 0 | 0 | 0 | 0 | 0 | 11 |
-| [Tsukida (2014) Seediq Correlative Clauses](../the-bank-architecture/corpora/naomi-tsukida-correlative-clauses-seediq.md) | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| [Huteson (2003) Rukai Survey](../the-bank-architecture/corpora/huteson-rukai-survey.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [Li (2014) Conjunction in Thao](../the-bank-architecture/corpora/li-conjunction-thao.md) | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
-| **All** | **4,020** | **1** | **1,151** | **614** | **8** | **110** | **5,904** |
-
-### Corpora with their own table
-
-These glosses are prose in the source and get a standard gloss only for genitive and possessive words, from a table kept with the corpus, so there is no earlier label to compare with.
-
-| Corpus | Language | `POSS` written | `GEN` written |
-| --- | --- | ---: | ---: |
-| [Blust (2003) Thao Dictionary](../the-bank-architecture/corpora/blust-thao-dictionary.md) | Thao | 15 | 0 |
-| [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) | Paiwan | 19 | 294 |
+Not in these counts: [Blust (2003) Thao Dictionary](../the-bank-architecture/corpora/blust-thao-dictionary.md) (Thao), whose source glosses are prose and whose own table wrote `POSS` on 15 glosses and `GEN` on 0; [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) (Paiwan), whose source glosses are prose and whose own table wrote `POSS` on 144 glosses and `GEN` on 169.
 
 The free-translation rows were judged sentence by sentence by a reader: is the genitive-marked word the possessor that the free translation names, and is it not an argument of a verb in that translation. Only verdicts the reader marked as confident were applied. The original tier keeps every source label.
 

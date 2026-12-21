@@ -60,7 +60,7 @@ Thao has voice labels but is not covered: its genitive is fused with the PV/LV s
 `--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank 8e7a6cb80 (2026-12-21); verbs: every word with a voice label (default).
+Trained on FormosanBank 780faa36b (2026-12-21); verbs: every word with a voice label (default).
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->
