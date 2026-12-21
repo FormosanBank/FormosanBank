@@ -17,6 +17,11 @@ the bottom with their ruling.
   nominative, 1,700 possessive). Two corpora keep their source's case-first order: Wild-Lehmann-Kanakanavu, 116 standard
   glosses (`POSS.3` 47, `POSS.1SG` 14, `mother-POSS.3` 10, `spouse-POSS.3` 9, `child-POSS.3` 6, `POSS.1:SG` 4, …), and
   NTUFormosanCorpus, 16 (`OBL.3PL` 8, `GEN.3SG` 8). Not ruled: whether to flip them too.
+- **NTU Tsou *-ta*: English 3SG.NOM, Chinese 3SG.屬格** (2026-12-20, possessive-vs-genitive page FVjo46TJp7rnCsJWpwkxYd,
+  round 3, card tsu-3vis-r3: "Nothing to change"; note: "Fixing the 3SG.GEN/3SG.NOM goes into the todo list for glossing
+  standardization"). One token of the bound pronoun *-ta* on a word with no auxiliary or voice code has the standard
+  glosses `3SG.NOM` (English) and `3SG.GEN` (Chinese). Both Tsou grammars give *-ta* as nominative or genitive (third
+  person singular, visible); which one this token is has not been decided.
 - **ILRDF Thao 工具** (2026-12-11, ILRDF open questions page 7PFkJYDWr2CoepSkPeWmA2, card "Thao: is there an
   “other voice” (OV)?"). One entry of the ILRDF Thao dictionary, *flhuflhuqan* 洗…的地方／工具, carries the source labels
   處所 + 工具. 工具 converts to OV in the other ILRDF languages; for Thao it is left as the source writes it. Unclear
