@@ -17,6 +17,15 @@ the bottom with their ruling.
   nominative, 1,700 possessive). Two corpora keep their source's case-first order: Wild-Lehmann-Kanakanavu, 116 standard
   glosses (`POSS.3` 47, `POSS.1SG` 14, `mother-POSS.3` 10, `spouse-POSS.3` 9, `child-POSS.3` 6, `POSS.1:SG` 4, …), and
   NTUFormosanCorpus, 16 (`OBL.3PL` 8, `GEN.3SG` 8). Not ruled: whether to flip them too.
+- **NTU's build stops at the per-gloss fix step; NTU XML not yet rebuilt for the 2026-12-20 rulings** (found 2026-12-21).
+  `Corpora/NTUFormosanCorpus/CodeAndDocs/generate_xml.sh` on main 7e52b3bc0 stops in `apply_gloss_fixes.py`: rows 39, 40,
+  43, 44 of `gloss_fixes.tsv` (Sakizaya 05_S_34_W5 and 08_S_4_W2, dated 2026-11-30) expect `CAUS.AV` in the Chinese
+  standard gloss, and the standardization tool now writes `CAUS` there, so nothing is written and the later steps run
+  on unfixed files. The rows for 06_S_32_W0 still match. Until the build runs again, NTU's XML is as on main: the rules
+  and the 21 `gloss_fixes.tsv` rows added on 2026-12-20 for the possessive-vs-genitive page (Tsou *-su* → `2SG.POSS`,
+  Kanakanavu *=maku* 我的 and *=in* 他的 → POSS, Rukai *ini* / *lini*, 誰的 / whose, the Tsou twin fixes) are in the
+  tables but not yet in the XML (53 morpheme and word glosses). The other six corpora of that work were rebuilt with
+  their own `generate_xml.sh` and match it byte for byte.
 - **NTU Tsou *-ta*: English 3SG.NOM, Chinese 3SG.屬格** (2026-12-20, possessive-vs-genitive page FVjo46TJp7rnCsJWpwkxYd,
   round 3, card tsu-3vis-r3: "Nothing to change"; note: "Fixing the 3SG.GEN/3SG.NOM goes into the todo list for glossing
   standardization"). One token of the bound pronoun *-ta* on a word with no auxiliary or voice code has the standard
