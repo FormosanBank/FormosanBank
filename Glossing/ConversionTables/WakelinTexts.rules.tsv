@@ -7,3 +7,18 @@ x(CODE)	RULE7-PARENS	maintainer 2026-11-15 (unvoiced-verbs audit, unv_notation_r
 [()\[\]（）]	INVESTIGATE	maintainer rules-review 2026-11-11: parens/brackets shouldn't be in glosses; flag occurrences
 …	RESIDUE	anything unsegmentable is copied verbatim and listed in the residue report
 \(([^()]+)\)	DISCREPANCY-MARK	source list: '( ) in data, probable discrepancy' — flag, do not strip
+my&ku	CONTEXT-CONVERT→1SG.POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 8, card tao-wak, note: ""rdpl->RED / Convert all possessive pronouns in usual way (e.g., our -> 1PL.POSS) / Keep others as is""" The card is the clitics -na, -da, -ku / -u, -mu, -ta, -namen glossed with an English possessive word; their(dual) and your(pl) are not converted
+my&u	CONTEXT-CONVERT→1SG.POSS	same ruling as my&ku (card tao-wak)
+your&mu	CONTEXT-CONVERT→2SG.POSS	same ruling as my&ku (card tao-wak)
+your&mu?	CONTEXT-CONVERT→2SG.POSS	same ruling as my&ku (card tao-wak)
+your&u	CONTEXT-CONVERT→2SG.POSS	same ruling as my&ku (card tao-wak)
+his&na	CONTEXT-CONVERT→3SG.POSS	same ruling as my&ku (card tao-wak)
+his&a	CONTEXT-CONVERT→3SG.POSS	same ruling as my&ku (card tao-wak)
+his&ne	CONTEXT-CONVERT→3SG.POSS	same ruling as my&ku (card tao-wak)
+her&na	CONTEXT-CONVERT→3SG.POSS	same ruling as my&ku (card tao-wak)
+her&a	CONTEXT-CONVERT→3SG.POSS	same ruling as my&ku (card tao-wak)
+her&ne	CONTEXT-CONVERT→3SG.POSS	same ruling as my&ku (card tao-wak)
+their&da	CONTEXT-CONVERT→3PL.POSS	same ruling as my&ku (card tao-wak)
+their&ta	CONTEXT-CONVERT→3PL.POSS	same ruling as my&ku (card tao-wak)
+our&namen	CONTEXT-CONVERT→1PL.POSS	same ruling as my&ku (card tao-wak)
+our&amen	CONTEXT-CONVERT→1PL.POSS	same ruling as my&ku (card tao-wak)

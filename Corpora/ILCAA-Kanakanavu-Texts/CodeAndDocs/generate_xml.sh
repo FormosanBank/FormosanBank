@@ -52,6 +52,12 @@ for xml in "$XML_STAGE/Kanakanavu/"*.xml; do
     --rules "$BANK/Glossing/ConversionTables/ILCAA-Kanakanavu-Texts.rules.tsv" --write
 done
 
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/ILCAA-Kanakanavu-Texts.tsv
+# (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+"$PY" "$BANK/QC/glossing/apply_gloss_items.py" \
+    --path "$XML_STAGE" \
+    --registry "$BANK/Glossing/ItemRegistry/ILCAA-Kanakanavu-Texts.tsv" --write
+
 # POL-052: say which FormosanBank commit the published bytes were built against. Informational
 # only; the build never compares against it to decide whether to run, and never rewrites it.
 REFERENCE_COMMIT="$(sed -n 's/.*"formosanbank_commit"[[:space:]]*:[[:space:]]*"\([0-9a-f]\{40\}\)".*/\1/p' "$CODEDOCS/provenance.json")"

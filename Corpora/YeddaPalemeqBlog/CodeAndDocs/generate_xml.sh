@@ -39,9 +39,14 @@ mkdir -p "$REPORTS"
     --orthography Ortho113
 
 # Corpus-local, after 5: label the word/morpheme glosses kindOf="original".
-# There is no standard gloss tier: Yedda glosses words in free prose, not in
-# gloss codes (see the script's docstring and the README).
+# Yedda glosses words in free prose, not in gloss codes, so the shared gloss
+# standardizer is not run (see the script's docstring and the README).
 "$PY" "$HERE/scripts/label_original_glosses.py" --corpora_path "$CORPUS_ROOT/XML"
+# Corpus-local, after the labels: the standard gloss of the genitive and
+# possessive words, from standard_glosses.tsv (one row per gloss wording).
+# Stops if a row no longer matches a word.
+"$PY" "$HERE/scripts/add_standard_glosses.py" --corpora_path "$CORPUS_ROOT/XML" \
+    --table "$HERE/standard_glosses.tsv"
 # Corpus-local, after 5: hashes and counts of the output, for validate.sh.
 "$PY" "$HERE/scripts/finalize_manifest.py" > "$REPORTS/manifest.log"
 

@@ -115,6 +115,13 @@ as they are".
   ("Only when the stem is voice-glossed at least 3 times AND at least twice as often as it is not
   voice-glossed."). The stems that did not qualify are listed in `ScopingReview/bare_forms_not_given_voice.tsv`
   (see OutstandingIssues.md).
+- **Per-item registry** (maintainer 2026-12-21: "per-item but not a typo fix. It should be done with a tsv registry and
+  apply after all other gloss standardizations"). `ItemRegistry/<Corpus>.tsv` lists single standard glosses that no
+  table row or rule can decide, one row per element and language: `file · element · language · find · replace ·
+  kind · basis`. `QC/glossing/apply_gloss_items.py --path <XML> --registry <tsv> --write` applies it as the last
+  gloss step of the corpus's `generate_xml.sh` and stops, writing nothing, if any row no longer matches. `kind`
+  names the family of decisions (`free-translation`: a GEN the free translation shows to be a possessor; `typo`: a
+  slip in one gloss, for a corpus with no fix table of its own).
 - `QC/glossing/apply_gloss_standard.py --redo-changed` re-derives existing standard glosses under these rules,
   replacing one only if it is exactly what the tool produced before (hand-made standards are left alone).
 

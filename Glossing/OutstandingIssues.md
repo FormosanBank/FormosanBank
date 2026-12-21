@@ -17,6 +17,39 @@ the bottom with their ruling.
   nominative, 1,700 possessive). Two corpora keep their source's case-first order: Wild-Lehmann-Kanakanavu, 116 standard
   glosses (`POSS.3` 47, `POSS.1SG` 14, `mother-POSS.3` 10, `spouse-POSS.3` 9, `child-POSS.3` 6, `POSS.1:SG` 4, …), and
   NTUFormosanCorpus, 16 (`OBL.3PL` 8, `GEN.3SG` 8). Not ruled: whether to flip them too.
+- **Rulings that depend on the other language's gloss go through per-gloss fixes** (maintainer 2026-12-21: "if we end
+  up needing to look at the other language's gloss a lot, we should revisit adding that functionality to the
+  standardizer"). `apply_gloss_standard.py` converts each gloss language on its own, so a ruling of the form
+  "English X beside Chinese Y → Z" cannot be a rule. On 2026-12-20 the possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd)
+  produced 9 such words in NTU (21 rows of `Corpora/NTUFormosanCorpus/CodeAndDocs/gloss_fixes.tsv`: Tsou *'o* ×2, *to*,
+  *i-he*, *mi-mu*, *mo-su*, Kanakanavu *=in* ×2, and the typing slip `1SG.GEN.`). Its cards flag 141 gloss types in which
+  the two languages' standard glosses disagree, so more are likely. Revisit when the count grows.
+- **YeddaPalemeqBlog: standard glosses only for genitive and possessive words** (maintainer 2026-12-21: "Yedda's blog
+  is probably going to require it's own standardization mechanism, not the shared one"; "Now it should have them so we
+  can have gen & poss! These will be W-level. M-level glosses only for the gen/poss"). Done by the corpus's own step
+  `CodeAndDocs/scripts/add_standard_glosses.py` from `CodeAndDocs/standard_glosses.tsv` (150 gloss wordings; 301 words,
+  261 morphemes). Every other gloss of the blog is prose with no standard gloss. Left without one: *u-cevung-i* (the
+  author is not sure the u- is ku), *tjasevalitan* (unsplit compound), and the one *ni* glossed "a case marker for the
+  possessive …" (card ydd-ni: "others untouched").
+- **A rule cannot say "the host is an auxiliary"** (2026-12-21, possessive-vs-genitive page, round 6, card
+  tsu-same-other-r3). The Tsou rule "*-si* / *-he* / *-mza* / *-mu* GEN → POSS except on an auxiliary or a voice-coded
+  word" is written with the 11 auxiliary forms listed (o, i, la, te, nto, cu, nte, ta, tena, mi, n), each keeping GEN,
+  before a `+bound&+novoice` rule. A new auxiliary form in later NTU data would be read as a noun host;
+  `tests/corpora/test_possessive_genitive_rulings.py` would then fail on the count. Open cards waiting on a
+  "host is voice-coded" condition: ckv-bound-chang-voice, xnb-psr-voice.
+- **An `ATOMS→` rule cannot be limited to one language** (2026-12-21, same page, card mod-form). The Rukai modal rules
+  (`NEC.MOD` → `MOD(NECESSARY)` …) are therefore corpus-wide, and `tests/glossing/test_gloss_dictionaries.py` requires
+  their three codes in all ten NTU language dictionaries, where `MOD` already was; the entries say "NTU Rukai". An exact
+  `WHOLE-GLOSS→` rule was tried instead: it converts the morpheme glosses but not the word-level ones
+  (`NEC.MOD-RED-hunt`), so it was not used.
+- **Wild & Lehmann left over after the A / U ruling** (same page, card wl-pron): `CLIT:3:AV` on *-ini* (1; the card
+  had "3.NOM ?"), `CLIT:2.SG:UV` on *maku* (1; the form is first person), *kia* `1SG.A.CONTR` / `1SG.A.COTR` (5, not on
+  the card), and the table rows `U` (UNDECIDED) and `A` (KEEP) for what is left of them.
+- **NTU Tsou *-ta*: English 3SG.NOM, Chinese 3SG.屬格** (2026-12-20, possessive-vs-genitive page FVjo46TJp7rnCsJWpwkxYd,
+  round 3, card tsu-3vis-r3: "Nothing to change"; note: "Fixing the 3SG.GEN/3SG.NOM goes into the todo list for glossing
+  standardization"). One token of the bound pronoun *-ta* on a word with no auxiliary or voice code has the standard
+  glosses `3SG.NOM` (English) and `3SG.GEN` (Chinese). Both Tsou grammars give *-ta* as nominative or genitive (third
+  person singular, visible); which one this token is has not been decided.
 - **ILRDF Thao 工具** (2026-12-11, ILRDF open questions page 7PFkJYDWr2CoepSkPeWmA2, card "Thao: is there an
   “other voice” (OV)?"). One entry of the ILRDF Thao dictionary, *flhuflhuqan* 洗…的地方／工具, carries the source labels
   處所 + 工具. 工具 converts to OV in the other ILRDF languages; for Thao it is left as the source writes it. Unclear
@@ -324,6 +357,50 @@ the bottom with their ruling.
   'this sweet potato (topic)' with *a icu* as two words, unglossed.
 
 ## Resolved
+
+- **Round 4 of the possessive-vs-genitive page** (maintainer 2026-12-21, page FVjo46TJp7rnCsJWpwkxYd; each note is quoted
+  in the rule's or fix row's basis; every change made by the corpus's own generate_xml.sh). Kanakanavu *tamna* → `POSS`
+  in NTU (130 words in Chinese, 1 in English), Song (59) and ILCAA (11): "all -> POSS", after checking that none of its
+  224 tokens carries voice or tense-aspect. Bunun possessive pronouns *inak, inaak, isaicia, inaicia, isu* glossed GEN →
+  POSS (11 words: "Replace GEN with POSS everywhere"). Wild-Lehmann free words: `POSS:3` → `3.POSS` (1), `CLIT:3:AV` →
+  `3.AV` (2). Sixteen per-gloss fixes in NTU (Bunun 4, Kavalan 4, Kanakanavu 8). Not applied, waiting on the maintainer:
+  the Yedda rules, Tsou POSS on non-auxiliary hosts, Chang's Kavalan 我 / 你 on voice-marked words, the Kanakanavu
+  `1PL.GEN.EXCL` order, NTU *my.father* (two answers disagree).
+- **NTU's build stopped at the per-gloss fix step** (found and fixed 2026-12-21; maintainer: "OK, do the NTU fix").
+  Since ad8d81d75 (Sakizaya 受惠焦點 → OV) the word *sa-pa-kan* has a voice code, the rule that wrote `CAUS.AV` on its
+  *pa-* no longer fires, and the tool writes `CAUS` itself; the four `gloss_fixes.tsv` rows that turned `CAUS.AV` into
+  `CAUS` (05_S_34_W5, 08_S_4_W2, word and morpheme) no longer matched and stopped the build. They are deleted; the two
+  rows for *sa-pa-cakay* (參考焦點, still unconverted for Sakizaya) stay. The full build then ran (65 fixes in 18
+  files). Besides the possessive-page rulings it brought in three earlier table rulings that had never reached glosses
+  holding an `<UNCLEAR/>` child or the Seediq grammar: Sakizaya `KA` → `#KA` (1 word), Bunun `Ca重疊` / `Ca` → `CaRED`
+  (1 word), Seediq 參考焦點 → `OV` with `PFV.PV` → `PFV` (2 words).
+
+- **Possessives that standardization had turned into GEN** (maintainer 2026-12-20, chat, on the possessive-vs-genitive
+  audit page FVjo46TJp7rnCsJWpwkxYd: "fix those; they should be POSS not GEN"). One Hundred Paiwan Texts: the source's
+  "of" on *nua, ni, nu, na* → `POSS` (383 morphemes; was `GEN` by the 2026-11-17 ruling; "by" stays `GEN`, 264).
+  Kavalan-Chang-Reference-Grammar: 他的 / 她的 on the bound pronoun *na* → `3.POSS` (16 morphemes; was `3.GEN` by the
+  ruling of the same morning; plain 他 on *na* stays `3.GEN`). Two of the 16 are on patient-voice verbs, where the source
+  itself writes 他的 (打-PF-他的, 想要-PF-他的).
+- **Possessive glosses with 的, and Tsou -su** (maintainer 2026-12-20, possessive-vs-genitive page
+  FVjo46TJp7rnCsJWpwkxYd, 的 card and Tsou cards; each choice is quoted in the rule's basis). Chose "→ POSS" row by row:
+  Kavalan-Chang 我的 on *-ku* and *zaku* → `1SG.POSS`, 你的 on *-su* → `2SG.POSS`, 我們的 on *-niq* → `1PL.EXCL.POSS`;
+  Seediq-Chang 我的 on *-mu* and *naku* → `1SG.POSS`, 他的 / 它的 on *-na* → `3SG.POSS`, 他們的 / 它們的 on *-daha* →
+  `3PL.POSS`; Song and NTU Kanakanavu 我的 on *=maku* → `1SG.POSS`; NTU Kanakanavu *=in* 3SG.GEN / 他的 → `3SG.POSS` in both
+  languages (2 words, gloss_fixes.tsv); NTU Rukai *ini* his / 他的 → `3SG.POSS`, *lini* their / 他們的 → `3PL.POSS`;
+  Nowbucyang *niya* 他的 → `3SG.POSS`. Tsou (notes "su/2SG.GEN/2SG.屬格 -> 2SG.POSS", "su/2SG/2SG.主格 -> 2SG.NOM",
+  "'o/斜格 -> NOM", "1SG.GEN. -> 1SG.GEN"): *-su* GEN → `2SG.POSS` (5 words), and four per-gloss fixes. 192 standard
+  glosses changed (word and morpheme level). Chose "Leave alone": Mandarin 的 (*de*), Rukai *madu* 某人的, Sakizaya
+  *pulung* 大家的, Seediq-Chang bare 的 on *na*, Yami *ko* 我的.屬格, and seven phrase glosses. Held: the five 誰的 /
+  whose rows (who.POSS or 誰.POSS in the Chinese tier).
+- **Round 2 of the possessive-vs-genitive page** (maintainer 2026-12-20, page FVjo46TJp7rnCsJWpwkxYd; each note is
+  quoted in the rule's basis). One Hundred Paiwan Texts: *ku* "I" → `1SG.GEN` in every text ("ku I->1SG should be
+  I->1SG.GEN", on all five dialect cards; 56 more words, 108 in all), which lifts for *ku* the 2026-12-12 limits that
+  still hold for *tja* and *nia*. 誰的 / whose → `who.POSS` in English and `誰.POSS` in Chinese (Seediq and Sakizaya
+  *nima*, Saisiyat *hiya'*, *nihia'*; NTU and Seediq-Chang). Tsou per-gloss fixes: *to* OBL / 屬格 → OBL, *i-he* 3PL.GEN /
+  3SG.屬格 → 3PL.GEN, *mi-mu* 2PL.NOM / 2SG.主格 → 2PL.NOM. Wild-Lehmann, free words only (": -> . / 1.SG -> 1SG /
+  maku/POSS -> POSS.1SG / POSS:1PI->POSS.1PL.INCL"): `POSS:2SG` → `POSS.2SG`, `POSS.1:SG` → `POSS.1SG`, `POSS:1PI` →
+  `POSS.1PL.INCL`, bare `POSS` on *maku* → `POSS.1SG` (17 words). The colon stays in `POSS:3` (bound *-in*, 73 words,
+  and 2 free words), which no answer covered. 180 standard gloss lines changed.
 
 - **HPS bound pronouns: possessive, genitive and nominative labels** (maintainer 2026-12-12, HPS bound-pronoun page
   WCePgX2z1LgZfq84wZh9d6, rounds 1–3; his words are quoted in the rules file's basis column). Possessives *my, your(s),

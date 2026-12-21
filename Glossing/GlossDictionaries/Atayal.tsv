@@ -43,7 +43,10 @@ IRR	irrealis
 LNK	linker/ligature
 LOC	locative
 LV	locative voice
-MOD	modal (category; follows the value code, e.g. NEC.MOD)
+MOD	modal (category; the value follows in parentheses)
+MOD(NECESSARY)	modal: necessity (NTU Rukai tara)
+MOD(POSSIBLE)	modal: possibility (NTU Rukai law, lau, maka)
+MOD(WANT)	modal: wanting (NTU Rukai naw, nau, =mua)
 NAF	non-actor focus: the NTU source's label (非主焦) on kasau, agan, san; to be revisited
 NEG	negation, negative
 NHUM	non-human

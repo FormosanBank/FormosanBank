@@ -4,11 +4,11 @@ Southern Paiwan examples from Yedda Palemeq's public "Paiwan Every Day" blog
 posts, with English translations, prose word explanations, and recordings. The
 source is [Yedda Palemeq's blog](https://yeddapalemeq.blogspot.com/).
 
-**Many sentences are segmented into morphemes, but nothing is glossed at the
-morpheme level.** The `M` tier records the author's own segmentation; it carries
-no translations, and never has. Word-level glosses are prose explanations rather
-than interlinear glosses, so this corpus has no standard (`kindOf="standard"`)
-gloss tier. See "Notes and caveats" below before using either tier.
+**Many sentences are segmented into morphemes, but the author glosses nothing at
+the morpheme level.** The `M` tier records the author's own segmentation.
+Word-level glosses are prose explanations rather than interlinear glosses, so
+the only standard (`kindOf="standard"`) glosses are those of the genitive and
+possessive words. See "Notes and caveats" below before using either tier.
 
 ## Languages and dialects
 
@@ -34,7 +34,7 @@ inside a word gloss and one more from splitting post 502 (674 in all). Some exam
 sourced FormosanBank collections; they are retained here with their blog
 provenance.
 
-**Many sentences are segmented into morphemes, but nothing is glossed at the morpheme level.** The `<M>` tier records the author's own segmentation and carries no translations — it never has. Word-level glosses are prose explanations rather than interlinear glosses, so there is no standard gloss tier. See *Corpus Notes* below before using either tier.
+**Many sentences are segmented into morphemes, but the author glosses nothing at the morpheme level.** The `<M>` tier records the author's own segmentation. Word-level glosses are prose explanations rather than interlinear glosses, so the only standard glosses are those of the genitive and possessive words (301 words and 261 morphemes). See *Corpus Notes* below before using either tier.
 
 #### Corpus inventory
 
@@ -157,7 +157,7 @@ prohibited without prior written permission.
 #### Corpus notes
 
 * Where the author parsed words into segments, those segments are preserved in `<M>` elements. Within such a sentence, a word we could not find a parse for is assumed to be monomorphemic and gets a single `<M>` — which is almost certainly incorrect in some cases.
-* **There is no standard gloss tier.** Each word gloss is Yedda's own prose, for example `weave net, actor voice (AV). The root is tjenun 'weave'.` (word `tj<em>enun`). Grammatical information (voice, case, aspect, the root and its meaning) is written into those sentences, sometimes about a related word rather than the glossed one, and cannot be converted to standard gloss codes the way other corpora's glosses are. The glosses are kept only as `TRANSL kindOf="original"`; read them as explanations, not as interlinear glosses.
+* **Only genitive and possessive words have a standard gloss.** Each word gloss is Yedda's own prose, for example `weave net, actor voice (AV). The root is tjenun 'weave'.` (word `tj<em>enun`). Grammatical information (voice, case, aspect, the root and its meaning) is written into those sentences, sometimes about a related word rather than the glossed one, and cannot be converted to standard gloss codes the way other corpora's glosses are. The glosses are kept as `TRANSL kindOf="original"`; read them as explanations, not as interlinear glosses. The exception is the genitive and possessive pronouns and markers (*ku*, *su*, *tja*, *nia*, *nu*, *na*, *nua*, *ni*, *nimadju*, *nima* …): where her gloss names the genitive or the possessive (`my, 1st person singular genitive (GEN)`), the word has a `TRANSL kindOf="standard"` such as `1SG.GEN`, `GEN`, `1SG.POSS` or `who.POSS`, and so does its morpheme where the sentence is segmented and the word is one morpheme. Where the genitive is a prefix on a longer word (*tja-kai* 'our language'), only that morpheme has the standard gloss. [`CodeAndDocs/standard_glosses.tsv`](CodeAndDocs/standard_glosses.tsv) lists every gloss wording and its standard gloss (150 rows). The person and number of *ku*, *su*, *tja*, *nia* and *nu* are the same in every row for that word, whatever her wording says (*tja* is always `1PL.INCL`, *nia* `1PL.EXCL`), except the one *nu* she glosses "2nd person singular" (`2SG.GEN`); a gloss worded "of, belonging to, GEN" is `POSS`; a word of this kind whose gloss names neither term has no standard gloss.
 
 ## Reproduction and processing
 
@@ -402,15 +402,20 @@ them:
    using the Ortho113 tables in `Orthographies/`.
 7. **`scripts/label_original_glosses.py --corpora_path XML`** labels every
    word and morpheme gloss `kindOf="original"` (English or Chinese, with text,
-   no `ver`, no `kindOf` yet). No standard gloss is written: see "Notes and
-   caveats".
-8. **`scripts/finalize_manifest.py`** writes
+   no `ver`, no `kindOf` yet).
+8. **`scripts/add_standard_glosses.py --corpora_path XML --table
+   CodeAndDocs/standard_glosses.tsv`** writes the standard gloss of the
+   genitive and possessive words: for each word whose form and gloss match a
+   row of the table, on the word and on its one morpheme element (see "Notes
+   and caveats"). It stops if a row no longer matches any word, and lists the
+   words whose gloss names the genitive or possessive but has no row.
+9. **`scripts/finalize_manifest.py`** writes
    `CodeAndDocs/data/formosanbank_audit/manifest.json`: the SHA-256 of the
    snapshot, of the XML and of each audit file, the element counts (`S`, `W`,
    `M`, `FORM`, `PHON`, `TRANSL`, `AUDIO`) and the fixed review totals. Its
    printout goes to `$BUILD_LOG_DIR/manifest.log`. `validate.sh`'s
    `verify_handoff.py` later checks the XML against this manifest.
-9. **Provenance:** if the FormosanBank checkout is a git repository and its
+10. **Provenance:** if the FormosanBank checkout is a git repository and its
    current commit differs from the one in `CodeAndDocs/provenance.json`, the
    script rewrites that file with the new commit and today's date.
 
