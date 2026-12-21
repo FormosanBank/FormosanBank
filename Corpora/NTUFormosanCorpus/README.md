@@ -255,7 +255,7 @@ shared tools because those read only `FORM.text` and would not see
 runs after the build rather than first, and before the standard gloss tier is
 written; it is a no-op, as there is no `CodeAndDocs/manual_edits.xml`. After the
 standard gloss tier is written, `pipeline/apply_gloss_fixes.py` applies
-[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 50 single standard
+[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 56 single standard
 glosses the conversion tables cannot produce (the original tier keeps NTU's
 glosses), each row quoting its ruling. They are typing slips whose fix is a
 Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那格 → 那個
@@ -264,7 +264,7 @@ Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那�
 or PL.屬格 in Chinese (*i-he*, *o-he*, *nte-he* → 3PL.GEN), Bunun *mas=sia* and
 *tu=sia*, where NTU puts both morphemes' Chinese glosses on the first (斜格處格,
 補語詞處格 → OBL, COMP; *=sia*, which has no Chinese gloss, gets LOC from the
-English), and the English 1.EPL.DAT of Saisiyat *iniya* (→ 1PL.EXCL.DAT). Twenty-seven more make a gloss agree with its twin in the other language: Tsou *'o* glossed NOM in English
+English), and the English 1.EPL.DAT of Saisiyat *iniya* (→ 1PL.EXCL.DAT). Thirty-three more make a gloss agree with its twin in the other language: Tsou *'o* glossed NOM in English
 but 斜格 in Chinese (×2 → NOM), Tsou *mo-su* 2SG beside 2SG.主格 (→ 2SG.NOM), the typing slip `1SG.GEN.`
 (→ 1SG.GEN), Tsou *to* OBL beside 屬格 (→ OBL), *i-he* 3PL.GEN beside 3SG.屬格 (→ 3PL.GEN), *mi-mu* 2PL.NOM beside 2SG.主格
 (→ 2PL.NOM), and Kanakanavu *=in* glossed 3SG.GEN in English but 他的 in Chinese (×2, both → 3SG.POSS). From the same page on 2026-12-21: Bunun *kasu* 2SG.主焦 beside 2SG.NOM (→ 2SG.NOM), *=ku* `1SG.` (→ 1SG.GEN), *imita* 1IPL.處格
@@ -272,7 +272,8 @@ beside 1IPL.POSS (→ 1PL.INCL.POSS), *isu* 處格-2SG.所有格 (→ 2SG.POSS);
 `LOCone-LOC` for three morphemes (→ LOC-one-LOC), *=na* 3複數.屬格 (→ 3PL.GEN), 3PL.NOM beside 3PL.屬格 (→ 3PL.GEN) and
 `3.SG.GEN` (→ 3SG.GEN); Kanakanavu *=maku* `SG.GEN` (×2 → 1SG.GEN), *=musu* 2SG.屬格 beside 2SG.POSS and 2SG.屬於 beside
 2SG.GEN (both → 2SG.POSS), *=mia* 1SG.屬格.排除 beside 1PL.GEN.EXCL (→ 1PL.GEN.EXCL), and the one *tamna* glossed
-belong.to in English (→ POSS). Each row
+belong.to in English (→ POSS); and Seediq *=na* 3SG.領屬 (×2 → 3SG.GEN) and *=su* 2SG.主焦 beside 2SG.NOM (→ 2SG.NOM),
+Sakizaya *isu* 3SG.屬格 beside 2SG.GEN (→ 2SG.GEN), Saisiyat *nisia* 3PL.屬格 and 2SG.屬格 beside 3SG.GEN (→ 3SG.GEN). Each row
 names the element and the text it expects; if NTU's data no longer matches, the
 build stops. The 7 Tsou nominative markers (*'o* ×5, *i'o*, *na*) that NTU
 glosses NOM in English but 主焦 'actor focus' in Chinese get NOM from a rule in
@@ -330,7 +331,7 @@ repair chain.
    `Glossing/ConversionTables/NTUFormosanCorpus.tsv` and its `.rules.tsv`, which
    writes the standard gloss tier (`TRANSL kindOf="standard"`) beside NTU's own
    glosses.
-5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 50 per-gloss fixes in
+5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 56 per-gloss fixes in
    `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches.
 6. Runs `pipeline/split_word_list.py` on `XML/Grammar`, which moves the records of
    each grammar's appendix 2 (ids `A2_…`: 895 Kanakanavu, 500 Sakizaya, 641 Seediq),

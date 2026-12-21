@@ -1553,7 +1553,7 @@ NTUFormosanCorpus	szy	i	free	eng	LOC	LOC	6
 NTUFormosanCorpus	szy	i	free	zho	處格	LOC	5	
 NTUFormosanCorpus	szy	isu	free	eng	2SG.GEN	2SG.GEN	4	
 NTUFormosanCorpus	szy	isu	free	zho	2SG.屬格	2SG.GEN	3	
-NTUFormosanCorpus	szy	isu	free	zho	3SG.屬格	3SG.GEN	1	
+NTUFormosanCorpus	szy	isu	free	zho	3SG.屬格	2SG.GEN	1	szy-gen, round 5 (gloss_fixes)
 NTUFormosanCorpus	szy	isu	free	zho	你.屬格	2SG.GEN	39	
 NTUFormosanCorpus	szy	ita	free	eng	1PL.GEN	1PL.GEN	1	
 NTUFormosanCorpus	szy	ita	free	eng	1PL.GEN.INCL	1PL.GEN.INCL	1	
@@ -2006,7 +2006,7 @@ NTUFormosanCorpus	trv	na	voice	zho	3PL.屬格	3PL.GEN	1
 NTUFormosanCorpus	trv	na	voice	zho	3SG.GEN	3SG.GEN	4	
 NTUFormosanCorpus	trv	na	voice	zho	3SG.主格	3SG.NOM	2	
 NTUFormosanCorpus	trv	na	voice	zho	3SG.屬格	3SG.GEN	189	
-NTUFormosanCorpus	trv	na	voice	zho	3SG.領屬	3SG.領屬	2	
+NTUFormosanCorpus	trv	na	voice	zho	3SG.領屬	3SG.GEN	2	sdq-bound-voice, round 5 (gloss_fixes)
 NTUFormosanCorpus	trv	na	voice	zho	3SG屬格	3SG.GEN	1	
 NTUFormosanCorpus	trv	na	voice	zho	SG.屬格	SG.GEN	2	
 NTUFormosanCorpus	trv	na	voice	zho	他.屬格	3SG.GEN	32	
@@ -2097,6 +2097,7 @@ NTUFormosanCorpus	trv	su	voice	eng	2SG.GEN	2SG.GEN	38
 NTUFormosanCorpus	trv	su	voice	eng	2SG.NOM	2SG.NOM	35	
 NTUFormosanCorpus	trv	su	voice	zho	2S.主格	2SG.NOM	1	
 NTUFormosanCorpus	trv	su	voice	zho	2SG.主格	2SG.NOM	34	
+NTUFormosanCorpus	trv	su	voice	zho	2SG.主焦	2SG.NOM	1	sdq-bound-voice, round 5 (gloss_fixes; was 2SG.AV)
 NTUFormosanCorpus	trv	su	voice	zho	2SG.屬格	2SG.GEN	38	
 NTUFormosanCorpus	trv	su	voice	zho	你	2SG	2	
 NTUFormosanCorpus	trv	su	voice	zho	你.主格	2SG.NOM	11	
@@ -3272,8 +3273,8 @@ NTUFormosanCorpus	xsy	nihiya'	free	zho	誰.屬格	誰.GEN	4
 NTUFormosanCorpus	xsy	nimon	free	eng	2PL.GEN	2PL.GEN	5	
 NTUFormosanCorpus	xsy	nimon	free	zho	2PL.屬格	2PL.GEN	5	
 NTUFormosanCorpus	xsy	nisia	free	eng	3SG.GEN	3SG.GEN	63	
-NTUFormosanCorpus	xsy	nisia	free	zho	2SG.屬格	2SG.GEN	1	
-NTUFormosanCorpus	xsy	nisia	free	zho	3PL.屬格	3PL.GEN	1	
+NTUFormosanCorpus	xsy	nisia	free	zho	2SG.屬格	3SG.GEN	1	xsy-gen, round 5 (gloss_fixes)
+NTUFormosanCorpus	xsy	nisia	free	zho	3PL.屬格	3SG.GEN	1	xsy-gen, round 5 (gloss_fixes)
 NTUFormosanCorpus	xsy	nisia	free	zho	3SG.屬格	3SG.GEN	61	
 NTUFormosanCorpus	xsy	niso	free	eng	2SG.GEN	2SG.GEN	7	
 NTUFormosanCorpus	xsy	niso	free	zho	2SG.屬格	2SG.GEN	7	
