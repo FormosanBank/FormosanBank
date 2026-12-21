@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_027_PANGOLIN" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 4, Text 5, Shigeru Tsuchida, printed pages 154-160, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_027_PANGOLIN_S0001">
         <FORM kindOf="original">tee=pa=ku=kani sii sua siŋsi=maku ia, tee=kani taavalaʔə sua makai isi=mita miana ma-maraŋ, miana ʔaisi=pa ma-maraŋ=mita kanakanavu.</FORM>
@@ -84,7 +84,7 @@
             <FORM kindOf="standard">singsi=maku</FORM>
             <PHON kindOf="standard">siŋsimaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">teacher=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">teacher=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">teacher=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_027_PANGOLIN_S0001_W004_M01">
                 <FORM kindOf="original">siŋsi</FORM>
                 <PHON kindOf="original">ʂiŋʂi</PHON>
@@ -99,7 +99,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_027_PANGOLIN_S0001_W005">
@@ -8340,7 +8340,7 @@
             <FORM kindOf="standard">kari=maku</FORM>
             <PHON kindOf="standard">ka[r|ɾ]imaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">word=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">word=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">word=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_027_PANGOLIN_S0040_W003_M01">
                 <FORM kindOf="original">kari</FORM>
                 <PHON kindOf="original">kari</PHON>
@@ -8355,7 +8355,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
     </S>

@@ -67,6 +67,12 @@ fi
     --table "$formosanbank_path/Glossing/ConversionTables/Kavalan-Chang-Reference-Grammar.tsv" \
     --rules "$formosanbank_path/Glossing/ConversionTables/Kavalan-Chang-Reference-Grammar.rules.tsv" --write
 
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/Kavalan-Chang-Reference-Grammar.tsv
+# (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+"$python_bin" "$formosanbank_path/QC/glossing/apply_gloss_items.py" \
+    --path XML \
+    --registry "$formosanbank_path/Glossing/ItemRegistry/Kavalan-Chang-Reference-Grammar.tsv" --write
+
 after_commit="$(git -C "$formosanbank_path" rev-parse HEAD)"
 after_status="$(dependency_status)"
 if [[ "$after_commit" != "$before_commit" || "$after_status" != "$before_status" ]]; then

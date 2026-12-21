@@ -48,6 +48,12 @@ fi
     --table "$FB/Glossing/ConversionTables/Amis-Kavalan-Lin-Interrogative-Verbs.tsv" \
     --rules "$FB/Glossing/ConversionTables/Amis-Kavalan-Lin-Interrogative-Verbs.rules.tsv" --write
 
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/Amis-Kavalan-Lin-Interrogative-Verbs.tsv
+# (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+"$PY" "$FB/QC/glossing/apply_gloss_items.py" \
+    --path "$STAGE/XML" \
+    --registry "$FB/Glossing/ItemRegistry/Amis-Kavalan-Lin-Interrogative-Verbs.tsv" --write
+
 # per-run reports the shared tools write next to the XML are not published (POL-033)
 find "$STAGE/XML" -name '*.csv' -exec mv -t "$REPORTS" {} +
 if find "$STAGE/XML" -type f ! -name '*.xml' -print -quit | grep -q .; then

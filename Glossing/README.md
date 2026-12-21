@@ -120,8 +120,12 @@ as they are".
   table row or rule can decide, one row per element and language: `file · element · language · find · replace ·
   kind · basis`. `QC/glossing/apply_gloss_items.py --path <XML> --registry <tsv> --write` applies it as the last
   gloss step of the corpus's `generate_xml.sh` and stops, writing nothing, if any row no longer matches. `kind`
-  names the family of decisions (`free-translation`: a GEN the free translation shows to be a possessor; `typo`: a
-  slip in one gloss, for a corpus with no fix table of its own).
+  names the family of decisions: `free-translation` (a GEN the free translation shows to be a possessor and not an
+  argument of a verb, judged sentence by sentence by a reader); `typo` (a slip in one gloss, for a corpus with no fix
+  table of its own); `clusivity-order` (NTU Kanakanavu: INCL / EXCL next to the person); `nu-possessive` (Sakizaya
+  *nu* + *maku / misu / mita*); `fused-kin-term` (NTU Kanakanavu *coomaku* “my father”); `possessor-only-form` (nine
+  ILCAA words a context rule cannot reach). Only the per-word reading of a `free-translation` row is not
+  re-derivable from the repository: the readers' verdict is quoted in its `basis`.
 - `QC/glossing/apply_gloss_standard.py --redo-changed` re-derives existing standard glosses under these rules,
   replacing one only if it is exactly what the tool produced before (hand-made standards are left alone).
 

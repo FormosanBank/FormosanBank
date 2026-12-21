@@ -20,5 +20,11 @@ test -f "$FB/QC/cleaning/clean_xml.py"
     --table "$FB/Glossing/ConversionTables/Huteson-Rukai-Survey.tsv" \
     --rules "$FB/Glossing/ConversionTables/Huteson-Rukai-Survey.rules.tsv" --write
 
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/Huteson-Rukai-Survey.tsv
+# (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+"$PY" "$FB/QC/glossing/apply_gloss_items.py" \
+    --path "$ROOT/XML" \
+    --registry "$FB/Glossing/ItemRegistry/Huteson-Rukai-Survey.tsv" --write
+
 # swadesh_id (POL-069): the source's own cross-language equivalents; see the script.
 "$PY" "$HERE/add_swadesh_ids.py"

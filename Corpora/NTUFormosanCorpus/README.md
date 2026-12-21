@@ -255,8 +255,8 @@ shared tools because those read only `FORM.text` and would not see
 runs after the build rather than first, and before the standard gloss tier is
 written; it is a no-op, as there is no `CodeAndDocs/manual_edits.xml`. After the
 standard gloss tier is written, `pipeline/apply_gloss_fixes.py` applies
-[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 298 rows, the standard
-glosses of 155 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
+[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 336 rows, the standard
+glosses of 175 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
 glosses), each row quoting its ruling. They are typing slips whose fix is a
 Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那格 → 那個
 'that', Amis *ya*), 和/處所格 → 和/LOC (Kanakanavu *mataa*), 這個屬格 → GEN.這個
@@ -331,8 +331,14 @@ repair chain.
    `Glossing/ConversionTables/NTUFormosanCorpus.tsv` and its `.rules.tsv`, which
    writes the standard gloss tier (`TRANSL kindOf="standard"`) beside NTU's own
    glosses.
-5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 298 per-gloss fix rows in
-   `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches.
+5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 336 per-gloss fix rows in
+   `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches. Then runs the shared
+   `QC/glossing/apply_gloss_items.py` on `Glossing/ItemRegistry/NTUFormosanCorpus.tsv` (5,828 rows): single standard
+   glosses decided one at a time that are not typing slips. 4,776 rows make a genitive `POSS` where the
+   free translation shows the word to be a possessor and not an argument of a verb; 596 put
+   INCL / EXCL next to the person in Kanakanavu (`1PL.EXCL.GEN`); 440 gloss Sakizaya *nu* `POSS` and the
+   pronoun `1SG` / `2SG` / `1PL.INCL` in *nu maku*, *nu misu*, *nu mita*; 16 are four Kanakanavu kin
+   words (`father.1SG.POSS`). It also stops if any row no longer matches.
 6. Runs `pipeline/split_word_list.py` on `XML/Grammar`, which moves the records of
    each grammar's appendix 2 (ids `A2_…`: 895 Kanakanavu, 500 Sakizaya, 641 Seediq),
    a vocabulary list, out of `<Language>.xml` into `<Language>_wordlist.xml`. The new
