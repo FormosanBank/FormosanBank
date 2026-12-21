@@ -121,6 +121,16 @@ Maintainer, 2026-11-29: *"The builds should ALWAYS use the most recent FormosanB
 - It only **records** the commit it used, in `CodeAndDocs/provenance.json` (POL-052). It never pins, checks or enforces a commit: no `pinned_commit`, no "HEAD must equal …", no "refusing to build" on a commit, a dirty checkout or a dependency that changed during the run.
 - A pin or gate found in any script is **deleted**, never "re-pinned" to a newer commit. Never put a pin into a brief, a plan, an audit remediation or a template.
 
+## Never find-replace XML or scrapes (binding)
+
+Maintainer, 2026-12-21: *"We should NEVER EVER EVER do find-replace. Not here. Not elsewhere. Never. Nothing changes unless it changes through reproducible code."* And, the same day: *"no XML or scrapes are ever changed through find-replace. All edits must always be done through reproducible code. Where possible, it should use the tsv registers or shared tools."*
+
+- **No XML file and no scrape is ever changed by find-replace.** That covers the published XML under `Corpora/`, the XML and the scraped or OCR'd text in a dev repo, and every other file a build reads as its source text. Find-replace means any edit that is not the output of committed code: an editor's search-and-replace, `sed` / `perl -pi`, a one-off or throwaway script, a direct edit of the file, or copying differences in from a tool run on a temporary copy.
+- **Every change is made by changing what the committed code reads, then running that code**: the corpus's own build (`CodeAndDocs/generate_xml.sh`) or the shared pipeline tool, on the real files. Commit what that run writes. "I checked it equals what the tool would produce" is not a substitute.
+- **Where possible, the change is a row in a TSV table the build already reads, or a run of a shared tool**: the corpus's correction table (e.g. `Corpora/NTUFormosanCorpus/CodeAndDocs/gloss_fixes.tsv`, `Corpora/ePark/CodeAndDocs/corrections.tsv`), the conversion tables in `Glossing/ConversionTables/` and `Orthographies/ConversionTables/`, the tools under `QC/`. Write new corpus-specific build code only when no table or shared tool can make the change.
+- **If the build or tool cannot make the change, stop and say so**, and propose the fix to the build or tool (a shared tool needs the maintainer's approval, see below). Do not work around the gap with a script.
+- `capture_manual_edits.py` (see "Reproducible hand edits" above) preserves an edit a human has already made by hand. It is not a way to make an edit, and it does not turn a find-replace into reproducible code.
+
 ## Changes that need the maintainer's approval
 
 Binding for every Claude session and every agent it launches (maintainer ruling, 2026-10-16: "CHANGING A SHARED TOOL
