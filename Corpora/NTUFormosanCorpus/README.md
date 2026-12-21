@@ -255,8 +255,8 @@ shared tools because those read only `FORM.text` and would not see
 runs after the build rather than first, and before the standard gloss tier is
 written; it is a no-op, as there is no `CodeAndDocs/manual_edits.xml`. After the
 standard gloss tier is written, `pipeline/apply_gloss_fixes.py` applies
-[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 110 rows, the standard
-glosses of 48 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
+[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 298 rows, the standard
+glosses of 155 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
 glosses), each row quoting its ruling. They are typing slips whose fix is a
 Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那格 → 那個
 'that', Amis *ya*), 和/處所格 → 和/LOC (Kanakanavu *mataa*), 這個屬格 → GEN.這個
@@ -273,7 +273,7 @@ beside 1IPL.POSS (→ 1PL.INCL.POSS), *isu* 處格-2SG.所有格 (→ 2SG.POSS);
 `3.SG.GEN` (→ 3SG.GEN); Kanakanavu *=maku* `SG.GEN` (×2 → 1SG.GEN), *=musu* 2SG.屬格 beside 2SG.POSS and 2SG.屬於 beside
 2SG.GEN (both → 2SG.POSS), *=mia* 1SG.屬格.排除 beside 1PL.GEN.EXCL (→ 1PL.GEN.EXCL), and the one *tamna* glossed
 belong.to in English (→ POSS); and Seediq *=na* 3SG.領屬 (×2 → 3SG.GEN) and *=su* 2SG.主焦 beside 2SG.NOM (→ 2SG.NOM),
-Sakizaya *isu* 3SG.屬格 beside 2SG.GEN (→ 2SG.GEN), Saisiyat *nisia* 3PL.屬格 and 2SG.屬格 beside 3SG.GEN (→ 3SG.GEN); and Tsou *titi-si*, whose Chinese gloss is written `3SG屬格` without the period (→ 3SG.POSS, as the rule below gives its English gloss). Each row
+Sakizaya *isu* 3SG.屬格 beside 2SG.GEN (→ 2SG.GEN), Saisiyat *nisia* 3PL.屬格 and 2SG.屬格 beside 3SG.GEN (→ 3SG.GEN); and Tsou *titi-si*, whose Chinese gloss is written `3SG屬格` without the period (→ 3SG.POSS, as the rule below gives its English gloss). The largest group, 188 rows for 94 glosses in all ten languages, is one character: NTU's Chinese gloss has 主格 'nominative' where its English gloss of the same morpheme has actor voice (→ AV: *mi-*, *ma-*, *m-*, *<um>*), or 主焦 'actor voice' where the English has nominative (→ NOM: *ku*, *sua*, *ka*, pronouns), on morphemes that carry the other label in more than 95% of their uses. Each row
 names the element and the text it expects; if NTU's data no longer matches, the
 build stops. The 7 Tsou nominative markers (*'o* ×5, *i'o*, *na*) that NTU
 glosses NOM in English but 主焦 'actor focus' in Chinese get NOM from a rule in
@@ -331,7 +331,7 @@ repair chain.
    `Glossing/ConversionTables/NTUFormosanCorpus.tsv` and its `.rules.tsv`, which
    writes the standard gloss tier (`TRANSL kindOf="standard"`) beside NTU's own
    glosses.
-5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 110 per-gloss fix rows in
+5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 298 per-gloss fix rows in
    `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches.
 6. Runs `pipeline/split_word_list.py` on `XML/Grammar`, which moves the records of
    each grammar's appendix 2 (ids `A2_…`: 895 Kanakanavu, 500 Sakizaya, 641 Seediq),

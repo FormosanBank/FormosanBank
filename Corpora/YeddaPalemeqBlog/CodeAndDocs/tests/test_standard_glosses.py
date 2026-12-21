@@ -140,13 +140,16 @@ class PublishedFileTests(unittest.TestCase):
         self.assertEqual(len(self.rows), 150)
 
     def test_rows_follow_the_ruling(self):
-        """possessive -> POSS, GEN / genitive -> GEN, nima -> who.POSS; never both words in one gloss."""
+        """possessive -> POSS, GEN / genitive -> GEN, nima -> who.POSS, "of, belonging to, GEN" -> POSS; never both
+        words in one gloss."""
         for (form, gloss), row in self.rows.items():
             poss = "possessiv" in gloss.lower()
             self.assertFalse(poss and step.NAMES_CASE.sub("", gloss.lower().replace("possessiv", "")) != gloss.lower().replace("possessiv", ""),
                              f"{form}: gloss names both words")
             if step.letters(form) == "nima":
                 self.assertEqual(row["standard"], "who.POSS")
+            elif "belonging to, GEN" in gloss:      # card ydd-check-r7: "of, belonging to, GEN -> POSS"
+                self.assertEqual(row["standard"], "POSS")
             else:
                 self.assertTrue(row["standard"].endswith("POSS" if poss else "GEN"), (form, gloss, row["standard"]))
 

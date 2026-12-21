@@ -4,7 +4,7 @@ icon: arrows-split-up-and-left
 
 # Expanded double-duty glosses
 
-**Last updated: 2026-12-20.** This page is written by hand, **not** kept up to date
+**Last updated: 2026-12-21.** This page is written by hand, **not** kept up to date
 automatically; the counts below were measured between 2026-11-30 and that date and
 may be stale. (The
 site build does verify that every expansion rule in the conversion tables has an
@@ -158,6 +158,27 @@ carries it, 他 becomes `3.GEN`; 他的 and 她的, which the source itself writ
 | Kavalan | 他 on a word with the bound pronoun *na* → `3.GEN` | Kavalan-Chang-Reference-Grammar | **18** |
 | Kavalan | 他的 on a word with the bound pronoun *na* → `3.POSS` | Kavalan-Chang-Reference-Grammar | **10** |
 | Kavalan | 她的 on a word with the bound pronoun *na* → `3.POSS` | Kavalan-Chang-Reference-Grammar | **6** |
+
+### Possessive words and pronoun case → `1SG.POSS`, `3SG.POSS`, `who.POSS`, `1SG.GEN`, `2PL.NOM` …
+
+Some sources gloss a possessor with a word of the translation language (我的, his, whose) or with a label of their
+own, and some leave the case off a bound pronoun. Where the word carries the morpheme named, the standard tier writes
+the person and number with `POSS` (the source says possessive) or with the case the language's grammars give that
+form. Counted 2026-12-21, in morphemes.
+
+| Language | Rule | Corpus | Morphemes |
+| --- | --- | --- | --- |
+| Kavalan | 我的 on *ku* / *zaku* → `1SG.POSS`; 你的 on *su* → `2SG.POSS`; 我們的 on *niq* → `1PL.EXCL.POSS` | Kavalan-Chang-Reference-Grammar | **22**, **20**, **1** |
+| Kavalan | 我 on *-ku*, 你 on *-su*, 我們 on *-niq*, attached to a voice-coded word → `1SG.GEN`, `2SG.GEN`, `1PL.GEN` | Kavalan-Chang-Reference-Grammar | **24**, **12**, **2** |
+| Seediq | 我的 on *mu* / *naku* → `1SG.POSS`; 他的 / 它的 on *na* → `3SG.POSS`; 他們的 / 它們的 on *daha* → `3PL.POSS`; 誰的 on *nima* → `誰.POSS` | Seediq-Chang-Reference-Grammar | **21**, **3**, **2**, **4** |
+| Truku | 他的 on *niya* → `3SG.POSS` | Nowbucyang-Truku-Thesis | **1** |
+| Kanakanavu | =我的 on *maku* → `1SG.POSS` | Song-Kanakanavu-Grammar | **2** |
+| Kanakanavu | 我的 on *maku* → `1SG.POSS` | NTUFormosanCorpus | **2** |
+| Rukai | his / 他的 on *ini* → `3SG.POSS`; their / 他們的 on *lini* → `3PL.POSS` | NTUFormosanCorpus | **1**, **1** (each language) |
+| Seediq, Sakizaya, Saisiyat | whose on *nima*, *hiya'*, *nihia'* → `who.POSS`; 誰的 → `誰.POSS` | NTUFormosanCorpus | **3** English, **7** Chinese |
+| Kanakanavu | `POSS` on free *maku* → `1SG.POSS`; `POSS:3` on free *in* → `3.POSS`; `CLIT:3:AV` on free *in* → `3.AV` | Wild-Lehmann-Kanakanavu | **1**, **2**, **2** |
+| Kanakanavu | `CLIT:1PE:AV` on *kim* → `1PL.EXCL.NOM`; `CLIT:2PL:AV` on *kamu* → `2PL.NOM` | Wild-Lehmann-Kanakanavu | **3**, **1** |
+| Yami | my on *-ku* / *-u* → `1SG.POSS`; your on *-mu* / *-u* → `2SG.POSS`; his / her on *-na* / *-a* / *-ne* → `3SG.POSS`; their on *-da* / *-ta* → `3PL.POSS`; our on *-namen* / *-amen* → `1PL.POSS` | WakelinTexts | **15**, **5**, **41**, **15**, **2** |
 
 ## What is deliberately *not* expanded
 

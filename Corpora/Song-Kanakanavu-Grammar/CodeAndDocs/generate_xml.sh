@@ -81,6 +81,12 @@ fi
     --table "$FORMOSANBANK_PATH/Glossing/ConversionTables/Song-Kanakanavu-Grammar.tsv" \
     --rules "$FORMOSANBANK_PATH/Glossing/ConversionTables/Song-Kanakanavu-Grammar.rules.tsv" --write
 
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/Song-Kanakanavu-Grammar.tsv
+# (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+"$PYTHON" "$FORMOSANBANK_PATH/QC/glossing/apply_gloss_items.py" \
+    --path "$XML_PATH" \
+    --registry "$FORMOSANBANK_PATH/Glossing/ItemRegistry/Song-Kanakanavu-Grammar.tsv" --write
+
 # Per-run cleaner triage is reviewed during QC and is not canonical corpus data.
 rm -f "$XML_PATH/cleaner_warnings.csv"
 

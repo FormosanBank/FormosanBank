@@ -76,6 +76,9 @@ Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), with citation to the
   `終點-長濱-<UNCLEAR/>`, with the morphemes `sa` 終點, `kasaw` 長濱 and `an` `<UNCLEAR/>`.
 - **The letter `o`.** This corpus has three instances of the use of the letter `o`, which appears in the Kavalan
   word for 苗栗. It is not currently known to the maintainers how this should be pronounced.
+- **Case on bound pronouns.** Chang writes no case label on bound pronouns. He glosses them 我 / 你 / 他 on verbs
+  and 我的 / 你的 / 他的 on nouns; the standard gloss tier makes the first genitive (`1SG.GEN`) and the second
+  possessive (`1SG.POSS`).
 
 ## Reproduction and processing
 

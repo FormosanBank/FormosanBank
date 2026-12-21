@@ -55,8 +55,9 @@ OLD = {
 }
 KEPT = {   # (pattern, why) -- each must still occur in the standard tier
     "HundredPaiwanStories": [(atom("you"), "bare you (p4)")],
-    "WakelinTexts": [(atom("his", "my", "their"), "possessive (p5)"), (atom("her"), "her: object or possessive"),
-                     (atom("you"), "bare you (p4)")],
+    # his / my / their / her on the clitics became 3SG.POSS, 1SG.POSS … on 2026-12-21 (possessive-vs-genitive page,
+    # card tao-wak: "Convert all possessive pronouns in usual way (e.g., our -> 1PL.POSS)"); all 15 her were on those clitics
+    "WakelinTexts": [(atom("you"), "bare you (p4)")],
     "NTUFormosanCorpus": [(atom("HE", "ME", "US"), "self-glosses, not pronouns"), (atom("I"), "I glossing a morpheme i"),
                           (re.compile("其他"), "其他 'other'"), (re.compile("我的|他的"), "possessive (p5)")],
     "ILCAA-Kanakanavu-Texts": [(atom("I"), "I glossing a morpheme i")],

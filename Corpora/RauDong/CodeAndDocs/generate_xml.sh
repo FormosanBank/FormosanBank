@@ -122,4 +122,10 @@ step "5. standard gloss tier (POL-036, additive; after step 4, which expects one
     --table "$BANK/Glossing/ConversionTables/RauDong.tsv" \
     --rules "$BANK/Glossing/ConversionTables/RauDong.rules.tsv" --write
 
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/RauDong.tsv
+# (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+"$PY" "$BANK/QC/glossing/apply_gloss_items.py" \
+    --path "$XML" \
+    --registry "$BANK/Glossing/ItemRegistry/RauDong.tsv" --write
+
 step "Done. Cleaner warnings (not published, POL-033): $REPORTS"

@@ -7,3 +7,5 @@ x(CODE)	RULE7-PARENS	maintainer 2026-11-15 (unvoiced-verbs audit, unv_notation_r
 [()\[\]（）]	INVESTIGATE	maintainer rules-review 2026-11-11: parens/brackets shouldn't be in glosses; flag occurrences
 …	RESIDUE	anything unsegmentable is copied verbatim and listed in the residue report
 you.pl	ATOMS→2PL	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p4 note: "Otherwise approved."; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)
+our	WHOLE-GLOSS→1PL.POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 8, card ssf-all, note: ""standardize the possessive pronouns as normal (e.g., our -> 1PL.POSS). Ignore extraneous puncutation (e.g., `our.""`). / we/OBL -> 1PL.OBL / Please others as is."""; the one word glossed our in this corpus is mita, which is not split into morphemes, so a rule conditioned on its form cannot see it
+we/OBL	WHOLE-GLOSS→1PL.OBL	same ruling as our (card ssf-all): the one itan glossed we/OBL
