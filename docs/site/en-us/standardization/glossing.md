@@ -23,18 +23,18 @@ Do not read a bare `3` as singular in any other language.
 ## How much standardization changed the glosses
 
 {% hint style="info" %}
-**A snapshot, counted on 21 December 2026.** These numbers were counted once, from the FormosanBank data at commit `780faa36b`. They are not updated automatically: later changes to the corpora or to the conversion tables are not reflected here until the count is run again.
+**A snapshot, counted on 21 December 2026.** These numbers were counted once, from the FormosanBank data at commit `2d2786716`. They are not updated automatically: later changes to the corpora or to the conversion tables are not reflected here until the count is run again.
 {% endhint %}
 
 The standard gloss tier differs from the original glosses in different ways, and they matter differently for research. Renaming `AF` to `AV` loses nothing; merging two categories a source kept apart does. To show how much of each kind there is, we compared every original gloss with its standard gloss and sorted each difference into one of the kinds below.
 
 One change is one gloss code changed on one morpheme (or on a word that is not split into morphemes), in one gloss language. Corpora that gloss in both English and Chinese count each language separately. A code changed twice (for example by the conversion table and then by a correction) counts once per step.
 
-Altogether, **182,030** changes in **19** corpora.
+Altogether, **182,034** changes in **19** corpora.
 
 | Kind | What it means | Changes | Share |
 | --- | --- | ---: | ---: |
-| Standardization | The same category under the project's code: a different name, spelling or language for one category (`AF` → `AV`, 主事焦點 → `AV`, *he*/*she* → `3SG`), or a formatting change. | 161,909 | 88.9% |
+| Standardization | The same category under the project's code: a different name, spelling or language for one category (`AF` → `AV`, 主事焦點 → `AV`, *he*/*she* → `3SG`), or a formatting change. | 161,913 | 88.9% |
 | Collapsing | Two or more categories the source keeps apart become one standard code, so a distinction the source made is no longer visible in the standard tier (it is still in the original tier). | 10,219 | 5.6% |
 | Splitting | One source label becomes different standard codes depending on the word it is on. | 2,278 | 1.3% |
 | Elaboration | A code is added that the source did not write, for example the voice a morpheme also marks (see [Expanded double-duty glosses](double-duty-glosses.md)). | 4,561 | 2.5% |
@@ -130,7 +130,7 @@ The five most frequent source label → standard code changes of each kind (coun
 | [Huteson (2003) Rukai Survey](../the-bank-architecture/corpora/huteson-rukai-survey.md) | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 17 |
 | [Li (2014) Conjunction in Thao](../the-bank-architecture/corpora/li-conjunction-thao.md) | 65 | 0 | 0 | 0 | 0 | 0 | 0 | 65 |
 | [Lin (2015) Amis and Kavalan Interrogative Verbs](../the-bank-architecture/corpora/amis-kavalan-lin-interrogative-verbs.md) | 88 | 34 | 0 | 2 | 0 | 0 | 0 | 124 |
-| [NTU Corpus of Formosan Languages](../the-bank-architecture/corpora/NTUFormosanCorpus.md) | 118,112 | 9,396 | 440 | 2,331 | 1,335 | 1,357 | 43 | 133,014 |
+| [NTU Corpus of Formosan Languages](../the-bank-architecture/corpora/NTUFormosanCorpus.md) | 118,116 | 9,396 | 440 | 2,331 | 1,335 | 1,357 | 43 | 133,018 |
 | [Rau-Dong](../the-bank-architecture/corpora/RauDong.md) | 19,192 | 121 | 0 | 70 | 0 | 16 | 0 | 19,399 |
 | [Sung (2018) Kanakanavu Grammar](../the-bank-architecture/corpora/song-kanakanavu-grammar.md) | 2,648 | 172 | 34 | 115 | 0 | 0 | 5 | 2,974 |
 | [The Wakelin Texts](../the-bank-architecture/corpora/WakelinTexts.md) | 226 | 0 | 74 | 131 | 0 | 88 | 4 | 523 |
@@ -139,7 +139,7 @@ The five most frequent source label → standard code changes of each kind (coun
 | [Wild-Lehmann (2018) Kanakanavu Texts](../the-bank-architecture/corpora/wild-lehmann-kanakanavu.md) | 203 | 2 | 177 | 112 | 0 | 10 | 2 | 506 |
 | [Wu: Amis Pa-Verbs](../the-bank-architecture/corpora/wu-amis-pa-verbs.md) | 131 | 0 | 0 | 8 | 0 | 1 | 0 | 140 |
 | [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) | 303 | 0 | 0 | 0 | 0 | 54 | 0 | 357 |
-| **All** | **161,909** | **10,219** | **2,278** | **4,561** | **1,335** | **1,635** | **93** | **182,030** |
+| **All** | **161,913** | **10,219** | **2,278** | **4,561** | **1,335** | **1,635** | **93** | **182,034** |
 
 ### How typos were recognized
 
@@ -162,7 +162,7 @@ Changes made only to the layout of a gloss (moving it to the right morpheme, re-
 ## Genitive and possessive: how many glosses changed label
 
 {% hint style="info" %}
-**A snapshot, counted on 21 December 2026**, from the FormosanBank data at commit `780faa36b`. Not updated automatically.
+**A snapshot, counted on 21 December 2026**, from the FormosanBank data at commit `2d2786716`. Not updated automatically.
 {% endhint %}
 
 In many Formosan languages one form marks both the possessor of a noun and the actor of a non-actor-voice verb, and sources label it genitive in both uses. The standard tier writes `POSS` where a form is a possessor by the grammar of the language, by the source's own wording (*my*, 我的), or by the sentence's free translation, and keeps `GEN` otherwise. This section counts the glosses whose `GEN` / `POSS` label the standard tier changed after the conversion table had translated the source's label, whatever made the change. A gloss is one morpheme (or a word that is not split into morphemes) in one gloss language.
