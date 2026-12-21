@@ -17,8 +17,8 @@ The register was derived from the corpus as it was on main before the rulings (7
 not from the rebuilt XML, and is compared here with what the builds wrote. A rule that reaches a neighbour, or misses
 part of its card, changes a count and fails the test.
 
-For NTUFormosanCorpus the register holds the six languages the rulings touched (Tsou, Kanakanavu, Rukai, Sakizaya,
-Saisiyat, Seediq); a corpus is compared only in the text languages its register rows name.
+For NTUFormosanCorpus the register holds the eight languages the rulings touched (Tsou, Kanakanavu, Rukai, Sakizaya,
+Saisiyat, Seediq, Bunun, Kavalan); a corpus is compared only in the text languages its register rows name.
 """
 import collections
 import csv
@@ -32,7 +32,7 @@ REPO = Path(__file__).resolve().parents[2]
 REGISTER = Path(__file__).parent / "data" / "possessive_genitive_register.tsv"
 XL = "{http://www.w3.org/XML/1998/namespace}lang"
 FAMILY = re.compile(
-    r"GEN|POSS|(?<![A-Za-z])(NOM|OBL|ACC|LOC|DAT|NEU|ERG|AGT)(?![A-Za-z])|格|屬|所有|領屬|whose|\b(my|your|his|her|our|their|of|by|I|we\(inc\)|we\(exc\)|you\(s\)|you\(p\))\b"
+    r"GEN|POSS|CLIT|(?<![A-Za-z])(NOM|OBL|ACC|LOC|DAT|NEU|ERG|AGT)(?![A-Za-z])|格|屬|所有|領屬|whose|belong|\b(my|your|his|her|our|their|of|by|I|we\(inc\)|we\(exc\)|you\(s\)|you\(p\))\b"
     r"|[我你妳他她它們誰]的|^[=\-]?[我你他她它]$|^[=\-]?(我們|你們|他們|咱們)$|^[=\-]?[123](SG|PL)?(\.(INCL|EXCL))?$")
 
 

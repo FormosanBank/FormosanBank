@@ -340,6 +340,14 @@ the bottom with their ruling.
 
 ## Resolved
 
+- **Round 4 of the possessive-vs-genitive page** (maintainer 2026-12-21, page FVjo46TJp7rnCsJWpwkxYd; each note is quoted
+  in the rule's or fix row's basis; every change made by the corpus's own generate_xml.sh). Kanakanavu *tamna* → `POSS`
+  in NTU (130 words in Chinese, 1 in English), Song (59) and ILCAA (11): "all -> POSS", after checking that none of its
+  224 tokens carries voice or tense-aspect. Bunun possessive pronouns *inak, inaak, isaicia, inaicia, isu* glossed GEN →
+  POSS (11 words: "Replace GEN with POSS everywhere"). Wild-Lehmann free words: `POSS:3` → `3.POSS` (1), `CLIT:3:AV` →
+  `3.AV` (2). Sixteen per-gloss fixes in NTU (Bunun 4, Kavalan 4, Kanakanavu 8). Not applied, waiting on the maintainer:
+  the Yedda rules, Tsou POSS on non-auxiliary hosts, Chang's Kavalan 我 / 你 on voice-marked words, the Kanakanavu
+  `1PL.GEN.EXCL` order, NTU *my.father* (two answers disagree).
 - **NTU's build stopped at the per-gloss fix step** (found and fixed 2026-12-21; maintainer: "OK, do the NTU fix").
   Since ad8d81d75 (Sakizaya 受惠焦點 → OV) the word *sa-pa-kan* has a voice code, the rule that wrote `CAUS.AV` on its
   *pa-* no longer fires, and the tool writes `CAUS` itself; the four `gloss_fixes.tsv` rows that turned `CAUS.AV` into
