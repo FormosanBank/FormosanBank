@@ -24,9 +24,13 @@ the bottom with their ruling.
   produced 9 such words in NTU (21 rows of `Corpora/NTUFormosanCorpus/CodeAndDocs/gloss_fixes.tsv`: Tsou *'o* ×2, *to*,
   *i-he*, *mi-mu*, *mo-su*, Kanakanavu *=in* ×2, and the typing slip `1SG.GEN.`). Its cards flag 141 gloss types in which
   the two languages' standard glosses disagree, so more are likely. Revisit when the count grows.
-- **YeddaPalemeqBlog needs its own standardization mechanism** (maintainer 2026-12-21: "Yedda's blog is probably going to
-  require it's own standardization mechanism, not the shared one"). Its glosses are English prose on whole words
-  ("my, 1st person singular genitive (GEN)"), which the shared tool copies or leaves without a standard gloss.
+- **YeddaPalemeqBlog: standard glosses only for genitive and possessive words** (maintainer 2026-12-21: "Yedda's blog
+  is probably going to require it's own standardization mechanism, not the shared one"; "Now it should have them so we
+  can have gen & poss! These will be W-level. M-level glosses only for the gen/poss"). Done by the corpus's own step
+  `CodeAndDocs/scripts/add_standard_glosses.py` from `CodeAndDocs/standard_glosses.tsv` (150 gloss wordings; 301 words,
+  261 morphemes). Every other gloss of the blog is prose with no standard gloss. Left without one: *u-cevung-i* (the
+  author is not sure the u- is ku), *tjasevalitan* (unsplit compound), and the one *ni* glossed "a case marker for the
+  possessive …" (card ydd-ni: "others untouched").
 - **A rule cannot say "the host is an auxiliary"** (2026-12-21, possessive-vs-genitive page, round 6, card
   tsu-same-other-r3). The Tsou rule "*-si* / *-he* / *-mza* / *-mu* GEN → POSS except on an auxiliary or a voice-coded
   word" is written with the 11 auxiliary forms listed (o, i, la, te, nto, cu, nte, ta, tena, mi, n), each keeping GEN,
