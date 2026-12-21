@@ -60,23 +60,23 @@ Thao has voice labels but is not covered: its genitive is fused with the PV/LV s
 `--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank 7e52b3bc0 (2026-12-20); verbs: verb list.
+Trained on FormosanBank 8e7a6cb80 (2026-12-21); verbs: every word with a voice label (default).
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->
 | Language | Corpora (sentences with at least one training word) |
 |---|---|
-| Seediq | NTUFormosanCorpus 1,713, Seediq-Chang-Reference-Grammar 234, Naomi-Tsukida-Correlative-Clauses-Seediq 21 |
-| Truku | Truku-Lowking-Demonstratives 240, Nowbucyang-Truku-Thesis 136 |
+| Seediq | NTUFormosanCorpus 1,722, Seediq-Chang-Reference-Grammar 234, Naomi-Tsukida-Correlative-Clauses-Seediq 21 |
+| Truku | Truku-Lowking-Demonstratives 240, Nowbucyang-Truku-Thesis 138 |
 | Amis | NTUFormosanCorpus 595, Amis-Kavalan-Lin-Interrogative-Verbs 28, Amis-Pa-Verbs 27 |
-| Sakizaya | NTUFormosanCorpus 1,097, Sakizaya-Affixes 127 |
-| Kavalan | NTUFormosanCorpus 1,343, Kavalan-Chang-Reference-Grammar 240, Amis-Kavalan-Lin-Interrogative-Verbs 28 |
+| Sakizaya | NTUFormosanCorpus 1,100, Sakizaya-Affixes 127 |
+| Kavalan | NTUFormosanCorpus 1,344, Kavalan-Chang-Reference-Grammar 240, Amis-Kavalan-Lin-Interrogative-Verbs 28 |
 | Atayal | NTUFormosanCorpus 395 |
-| Kanakanavu | NTUFormosanCorpus 2,234, ILCAA-Kanakanavu-Texts 1,127, Song-Kanakanavu-Grammar 462, Wild-Lehmann-Kanakanavu 139 |
+| Kanakanavu | NTUFormosanCorpus 2,253, ILCAA-Kanakanavu-Texts 1,127, Song-Kanakanavu-Grammar 464, Wild-Lehmann-Kanakanavu 142 |
 | Tsou | NTUFormosanCorpus 853 |
-| Yami | RauDong 711 |
-| Paiwan | HundredPaiwanStories 2,075 |
-| Bunun | NTUFormosanCorpus 1,626 |
+| Yami | RauDong 713 |
+| Paiwan | HundredPaiwanStories 2,077 |
+| Bunun | NTUFormosanCorpus 1,634 |
 | Saisiyat | NTUFormosanCorpus 1,070 |
 <!-- nonav:training:end -->
 
@@ -85,13 +85,9 @@ Forms read as genitive by the 90% rule (Paiwan: `tja` and `nia`, as above):
 <!-- nonav:forms:start -->
 | Language | Forms read as genitive |
 |---|---|
-| Atayal | mamu, mu |
-| Kanakanavu | kee, maku, mia, mu, musu |
-| Kavalan | ku, na, numi, su, ta |
+| Kanakanavu | kee |
 | Paiwan | nia, tja |
-| Seediq | daha, mu, na |
-| Truku | mu, na |
-| Tsou | he, si |
+| Tsou | he |
 <!-- nonav:forms:end -->
 
 ## c) The tests chosen for each language, and how well they do
@@ -101,18 +97,18 @@ Voice-marked words = training words (AV + non-AV). Precision = non-AV words flag
 <!-- nonav:table:start -->
 | Language | Voice-marked words | Hard tests | Hard precision | Hard recall | Soft tests | Soft precision | Soft recall |
 |---|---|---|---|---|---|---|---|
-| Seediq | 4,505 (3,146 AV, 1,359 non-AV) | A + B | 97.5% | 37.7% | A + B + D | 96.7% | 40.8% |
-| Truku | 606 (455 AV, 151 non-AV) | A | 100.0% | 40.4% | A | 100.0% | 40.4% |
-| Amis | 1,116 (809 AV, 307 non-AV) | E + C | 96.9% | 60.9% | E + C | 96.9% | 60.9% |
-| Sakizaya | 1,826 (1,302 AV, 524 non-AV) | none | — | — | E + D + C | 90.9% | 39.9% |
-| Kavalan | 2,108 (1,290 AV, 818 non-AV) | A + D | 99.6% | 83.4% | A + D | 99.6% | 83.4% |
-| Atayal | 966 (539 AV, 427 non-AV) | B + A | 96.6% | 26.9% | B + A + D | 95.3% | 33.5% |
-| Kanakanavu | 6,429 (4,498 AV, 1,931 non-AV) | B + KE | 95.5% | 11.1% | B + KE + A | 94.5% | 30.4% |
-| Tsou | 2,379 (1,447 AV, 932 non-AV) | F + P1 | 96.3% | 39.4% | F + P1 + P2 | 95.7% | 45.3% |
-| Yami | 1,476 (763 AV, 713 non-AV) | B + E | 98.6% | 29.5% | B + E + C | 96.0% | 47.5% |
-| Paiwan | 3,473 (2,077 AV, 1,396 non-AV) | A + NB + D | 98.4% | 22.3% | A + NB + D | 98.4% | 22.3% |
-| Bunun | 2,856 (1,832 AV, 1,024 non-AV) | none | — | — | E + A | 85.7% | 14.1% |
-| Saisiyat | 2,192 (1,703 AV, 489 non-AV) | none | — | — | none | — | — |
+| Seediq | 4,517 (3,137 AV, 1,380 non-AV) | A + B | 97.4% | 35.3% | A + B + D | 96.5% | 38.4% |
+| Truku | 610 (455 AV, 155 non-AV) | A | 100.0% | 39.4% | A | 100.0% | 39.4% |
+| Amis | 1,117 (809 AV, 308 non-AV) | E + C | 96.9% | 61.0% | E + C | 96.9% | 61.0% |
+| Sakizaya | 1,826 (1,301 AV, 525 non-AV) | none | — | — | E + D + C | 90.1% | 38.3% |
+| Kavalan | 2,110 (1,292 AV, 818 non-AV) | A + D | 99.6% | 83.6% | A + D | 99.6% | 83.6% |
+| Atayal | 965 (538 AV, 427 non-AV) | B + A | 96.6% | 26.5% | B + A + D | 95.3% | 33.0% |
+| Kanakanavu | 6,471 (4,527 AV, 1,944 non-AV) | B + KE | 95.6% | 11.1% | B + KE + A | 95.2% | 29.5% |
+| Tsou | 2,383 (1,450 AV, 933 non-AV) | F + P1 | 96.1% | 39.9% | F + P1 + P2 | 95.7% | 45.6% |
+| Yami | 1,483 (768 AV, 715 non-AV) | B | 100.0% | 16.2% | B + E + C | 95.8% | 48.3% |
+| Paiwan | 3,485 (2,077 AV, 1,408 non-AV) | A + NB + D | 99.3% | 21.1% | A + NB + D + SP | 97.6% | 23.1% |
+| Bunun | 2,876 (1,835 AV, 1,041 non-AV) | none | — | — | E + A | 84.7% | 14.9% |
+| Saisiyat | 2,190 (1,700 AV, 490 non-AV) | none | — | — | none | — | — |
 <!-- nonav:table:end -->
 
 ### How the tests are chosen
