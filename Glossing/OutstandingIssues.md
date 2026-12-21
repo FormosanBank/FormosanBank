@@ -17,15 +17,16 @@ the bottom with their ruling.
   nominative, 1,700 possessive). Two corpora keep their source's case-first order: Wild-Lehmann-Kanakanavu, 116 standard
   glosses (`POSS.3` 47, `POSS.1SG` 14, `mother-POSS.3` 10, `spouse-POSS.3` 9, `child-POSS.3` 6, `POSS.1:SG` 4, …), and
   NTUFormosanCorpus, 16 (`OBL.3PL` 8, `GEN.3SG` 8). Not ruled: whether to flip them too.
-- **NTU's build stops at the per-gloss fix step; NTU XML not yet rebuilt for the 2026-12-20 rulings** (found 2026-12-21).
-  `Corpora/NTUFormosanCorpus/CodeAndDocs/generate_xml.sh` on main 7e52b3bc0 stops in `apply_gloss_fixes.py`: rows 39, 40,
-  43, 44 of `gloss_fixes.tsv` (Sakizaya 05_S_34_W5 and 08_S_4_W2, dated 2026-11-30) expect `CAUS.AV` in the Chinese
-  standard gloss, and the standardization tool now writes `CAUS` there, so nothing is written and the later steps run
-  on unfixed files. The rows for 06_S_32_W0 still match. Until the build runs again, NTU's XML is as on main: the rules
-  and the 21 `gloss_fixes.tsv` rows added on 2026-12-20 for the possessive-vs-genitive page (Tsou *-su* → `2SG.POSS`,
-  Kanakanavu *=maku* 我的 and *=in* 他的 → POSS, Rukai *ini* / *lini*, 誰的 / whose, the Tsou twin fixes) are in the
-  tables but not yet in the XML (53 morpheme and word glosses). The other six corpora of that work were rebuilt with
-  their own `generate_xml.sh` and match it byte for byte.
+- **Rulings that depend on the other language's gloss go through per-gloss fixes** (maintainer 2026-12-21: "if we end
+  up needing to look at the other language's gloss a lot, we should revisit adding that functionality to the
+  standardizer"). `apply_gloss_standard.py` converts each gloss language on its own, so a ruling of the form
+  "English X beside Chinese Y → Z" cannot be a rule. On 2026-12-20 the possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd)
+  produced 9 such words in NTU (21 rows of `Corpora/NTUFormosanCorpus/CodeAndDocs/gloss_fixes.tsv`: Tsou *'o* ×2, *to*,
+  *i-he*, *mi-mu*, *mo-su*, Kanakanavu *=in* ×2, and the typing slip `1SG.GEN.`). Its cards flag 141 gloss types in which
+  the two languages' standard glosses disagree, so more are likely. Revisit when the count grows.
+- **YeddaPalemeqBlog needs its own standardization mechanism** (maintainer 2026-12-21: "Yedda's blog is probably going to
+  require it's own standardization mechanism, not the shared one"). Its glosses are English prose on whole words
+  ("my, 1st person singular genitive (GEN)"), which the shared tool copies or leaves without a standard gloss.
 - **NTU Tsou *-ta*: English 3SG.NOM, Chinese 3SG.屬格** (2026-12-20, possessive-vs-genitive page FVjo46TJp7rnCsJWpwkxYd,
   round 3, card tsu-3vis-r3: "Nothing to change"; note: "Fixing the 3SG.GEN/3SG.NOM goes into the todo list for glossing
   standardization"). One token of the bound pronoun *-ta* on a word with no auxiliary or voice code has the standard
@@ -338,6 +339,15 @@ the bottom with their ruling.
   'this sweet potato (topic)' with *a icu* as two words, unglossed.
 
 ## Resolved
+
+- **NTU's build stopped at the per-gloss fix step** (found and fixed 2026-12-21; maintainer: "OK, do the NTU fix").
+  Since ad8d81d75 (Sakizaya 受惠焦點 → OV) the word *sa-pa-kan* has a voice code, the rule that wrote `CAUS.AV` on its
+  *pa-* no longer fires, and the tool writes `CAUS` itself; the four `gloss_fixes.tsv` rows that turned `CAUS.AV` into
+  `CAUS` (05_S_34_W5, 08_S_4_W2, word and morpheme) no longer matched and stopped the build. They are deleted; the two
+  rows for *sa-pa-cakay* (參考焦點, still unconverted for Sakizaya) stay. The full build then ran (65 fixes in 18
+  files). Besides the possessive-page rulings it brought in three earlier table rulings that had never reached glosses
+  holding an `<UNCLEAR/>` child or the Seediq grammar: Sakizaya `KA` → `#KA` (1 word), Bunun `Ca重疊` / `Ca` → `CaRED`
+  (1 word), Seediq 參考焦點 → `OV` with `PFV.PV` → `PFV` (2 words).
 
 - **Possessives that standardization had turned into GEN** (maintainer 2026-12-20, chat, on the possessive-vs-genitive
   audit page FVjo46TJp7rnCsJWpwkxYd: "fix those; they should be POSS not GEN"). One Hundred Paiwan Texts: the source's
