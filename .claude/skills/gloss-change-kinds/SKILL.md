@@ -43,7 +43,15 @@ have landed. Nothing triggers it automatically.
    python .claude/skills/gloss-change-kinds/scripts/summarize.py --fb <worktree> --out <output folder> --date <YYYY-MM-DD> \
        --page <worktree>/docs/site/en-us/standardization/glossing.md
    ```
-   This replaces the old section, or the first time inserts it before "## Related". `docs/` is not a shared
+   This replaces the old section, or the first time inserts it before "## Related". Then the second section,
+   "Genitive and possessive: how many glosses changed label" (maintainer, 2026-12-21: "add a new section to report
+   numbers for changes to GEN/POSS, whatever their mechanism"):
+   ```bash
+   python .claude/skills/gloss-change-kinds/scripts/gen_poss_section.py --fb <worktree> --out <output folder> --date <YYYY-MM-DD> \
+       --page <worktree>/docs/site/en-us/standardization/glossing.md
+   ```
+   It reads the same variants, NTU's `gloss_fixes.tsv` and `Glossing/ItemRegistry/*.tsv`, and writes
+   `gen-poss-section.md` and `gen_poss_changes.tsv` (one row per changed gloss). `docs/` is not a shared
    file: no approval trailer is needed for the page. Changes to this skill (`.claude/`) are shared: ask first.
 5. Hand the maintainer the push and PR commands. He pushes; `gh` does not run in the container.
 
@@ -56,6 +64,7 @@ have landed. Nothing triggers it automatically.
 | `scripts/examples.py --fb --out` | `rewrites.tsv` + XML | `page_data.json` (counts and one example sentence per distinct change, for review pages) |
 | `scripts/spot_check.py --fb --rewrites` | `rewrites.tsv` + XML | pass/fail per sampled row |
 | `scripts/summarize.py --fb --out --date [--page]` | `rewrites.tsv`, `notes.json` | `glossing-change-kinds.md`, and the page if `--page` |
+| `scripts/gen_poss_section.py --fb --out --date [--page]` | the variants, NTU `gloss_fixes.tsv`, `Glossing/ItemRegistry/*.tsv`, the XML of corpora with their own table | `gen-poss-section.md`, `gen_poss_changes.tsv`, and the page if `--page` |
 | `scripts/gloss_kinds_common.py` | | helpers shared by the above (stripping, running the tool, reading glosses) |
 
 **Unit:** one M gloss, or the W gloss of a word with no M, in one gloss language. **Change:** one gloss piece
