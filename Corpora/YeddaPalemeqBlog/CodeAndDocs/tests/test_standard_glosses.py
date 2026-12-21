@@ -128,7 +128,7 @@ class PublishedFileTests(unittest.TestCase):
                     written[el.tag] += 1
             if row is not None:
                 self.assertTrue(standards(w) or any(standards(m) for m in w.findall("M")), w.get("id"))
-        self.assertEqual(dict(written), {"W": 301, "M": 261})
+        self.assertEqual(dict(written), {"W": 302, "M": 261})
 
     def test_every_row_is_used(self):
         seen = set()
@@ -137,7 +137,7 @@ class PublishedFileTests(unittest.TestCase):
             if gloss is not None:
                 seen.add((step.original_form(w).lower(), "".join(gloss.itertext())))
         self.assertEqual([k for k in self.rows if k not in seen], [])
-        self.assertEqual(len(self.rows), 150)
+        self.assertEqual(len(self.rows), 151)
 
     def test_rows_follow_the_ruling(self):
         """possessive -> POSS, GEN / genitive -> GEN, nima -> who.POSS, "of, belonging to, GEN" -> POSS; never both
