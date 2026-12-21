@@ -60,7 +60,7 @@ Thao has voice labels but is not covered: its genitive is fused with the PV/LV s
 `--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank 780faa36b (2026-12-21); verbs: every word with a voice label (default).
+Trained on FormosanBank 44fcecd7a (2026-12-21); verbs: every word with a voice label (default).
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->
@@ -108,7 +108,7 @@ Voice-marked words = training words (AV + non-AV). Precision = non-AV words flag
 | Yami | 1,483 (768 AV, 715 non-AV) | B | 100.0% | 16.2% | B + E + C | 95.8% | 48.3% |
 | Paiwan | 3,485 (2,077 AV, 1,408 non-AV) | A + NB + D | 99.3% | 21.1% | A + NB + D + SP | 97.6% | 23.1% |
 | Bunun | 2,876 (1,835 AV, 1,041 non-AV) | none | — | — | E + A | 84.7% | 14.9% |
-| Saisiyat | 2,190 (1,700 AV, 490 non-AV) | none | — | — | none | — | — |
+| Saisiyat | 2,189 (1,699 AV, 490 non-AV) | none | — | — | none | — | — |
 <!-- nonav:table:end -->
 
 ### How the tests are chosen
