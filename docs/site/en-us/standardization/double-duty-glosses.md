@@ -145,6 +145,8 @@ both cases and stay as the source has them. Counted 2026-12-20.
 | Truku | 我 on a word with the bound pronoun *=ku* → `1SG.NOM` | Nowbucyang-Truku-Thesis | **41** |
 | Truku | 我 on a word with the bound pronoun *=mu* → `1SG.GEN` | Nowbucyang-Truku-Thesis | **32** |
 | Truku | 他 on a word with the bound pronoun *=na* → `3SG.GEN` | Nowbucyang-Truku-Thesis | **11** |
+| Truku | 主格 on the bound pronoun *=mu* (glossed 我.主格 once) → `GEN`, giving `1SG.GEN` | Truku-Lowking-Demonstratives | **1** |
+| Truku | 他 on the bound pronoun *=dha* (glossed 他.屬格 once) → `3PL`, giving `3PL.GEN` | Truku-Lowking-Demonstratives | **1** |
 
 ### The bound pronoun *na* (Kavalan) → `3.GEN`, `3.POSS`
 
