@@ -998,9 +998,9 @@
             <FORM kindOf="standard">mamarang-ta</FORM>
             <PHON kindOf="standard">mama[r|ɾ]aŋta</PHON>
             <TRANSL xml:lang="zho" kindOf="original">長者-1PL.屬格.包含</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">長者-1PL.GEN.INCL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">長者-1PL.INCL.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">elders-1PL.GEN.INCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">elders-1PL.GEN.INCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">elders-1PL.INCL.POSS</TRANSL>
             <M id="kkvNr_millet_Muu_S_10_W3M0">
                 <FORM kindOf="original">mamarang</FORM>
                 <PHON kindOf="original">mama[r|ɾ]aŋ</PHON>
@@ -1017,9 +1017,9 @@
                 <FORM kindOf="standard">ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1PL.屬格.包含</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1PL.GEN.INCL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1PL.GEN.INCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.GEN.INCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
         <W id="kkvNr_millet_Muu_S_10_W4">
@@ -1745,9 +1745,9 @@
             <FORM kindOf="standard">kisa-a=mamarang=mita</FORM>
             <PHON kindOf="standard">kisaamama[r|ɾ]aŋmita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">說-關係詞=長者=1PL.屬格.包含</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">說-REL=長者=1PL.GEN.INCL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">說-REL=長者=1PL.INCL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">say-REL=elders=1PL.GEN.INCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say-REL=elders=1PL.GEN.INCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">say-REL=elders=1PL.INCL.GEN</TRANSL>
             <M id="kkvNr_millet_Muu_S_20_W2M0">
                 <FORM kindOf="original">kisa</FORM>
                 <PHON kindOf="original">kisa</PHON>
@@ -1784,9 +1784,9 @@
                 <FORM kindOf="standard">=mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1PL.屬格.包含</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1PL.GEN.INCL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.GEN</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1PL.GEN.INCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.GEN.INCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
             </M>
         </W>
         <W id="kkvNr_millet_Muu_S_20_W3">
@@ -3109,18 +3109,18 @@
             <FORM kindOf="standard">iikim</FORM>
             <PHON kindOf="standard">iikim</PHON>
             <TRANSL xml:lang="zho" kindOf="original">1PL.主格.排除</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">1PL.NOM.EXCL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">1PL.EXCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">1PL.NOM.EXCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.NOM.EXCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.EXCL.NOM</TRANSL>
             <M id="kkvNr_millet_Muu_S_32_W6M0">
                 <FORM kindOf="original">iikim</FORM>
                 <PHON kindOf="original">iikim</PHON>
                 <FORM kindOf="standard">iikim</FORM>
                 <PHON kindOf="standard">iikim</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1PL.主格.排除</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1PL.NOM.EXCL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.EXCL.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1PL.NOM.EXCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.NOM.EXCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.EXCL.NOM</TRANSL>
             </M>
         </W>
         <W id="kkvNr_millet_Muu_S_32_W7">
@@ -3338,9 +3338,9 @@
             <FORM kindOf="standard">te=ci=kim</FORM>
             <PHON kindOf="standard">teʦikim</PHON>
             <TRANSL xml:lang="zho" kindOf="original">非實現=過去=1PL.主格.包含</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">IRR=PST=1PL.NOM.INCL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">IRR=PST=1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">IRR=PST=1PL.NOM.INCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IRR=PST=1PL.NOM.INCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">IRR=PST=1PL.INCL.NOM</TRANSL>
             <M id="kkvNr_millet_Muu_S_35_W4M0">
                 <FORM kindOf="original">te</FORM>
                 <PHON kindOf="original">te</PHON>
@@ -3367,9 +3367,9 @@
                 <FORM kindOf="standard">=kim</FORM>
                 <PHON kindOf="standard">kim</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1PL.主格.包含</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1PL.NOM.INCL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1PL.NOM.INCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.NOM.INCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.NOM</TRANSL>
             </M>
         </W>
         <W id="kkvNr_millet_Muu_S_35_W5">
@@ -3497,9 +3497,9 @@
             <FORM kindOf="standard">te=ci=kim</FORM>
             <PHON kindOf="standard">teʦikim</PHON>
             <TRANSL xml:lang="zho" kindOf="original">非實現=過去=1PL.主格.包含</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">IRR=PST=1PL.NOM.INCL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">IRR=PST=1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">IRR=PST=1PL.NOM.INCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IRR=PST=1PL.NOM.INCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">IRR=PST=1PL.INCL.NOM</TRANSL>
             <M id="kkvNr_millet_Muu_S_38_W4M0">
                 <FORM kindOf="original">te</FORM>
                 <PHON kindOf="original">te</PHON>
@@ -3526,9 +3526,9 @@
                 <FORM kindOf="standard">=kim</FORM>
                 <PHON kindOf="standard">kim</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1PL.主格.包含</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1PL.NOM.INCL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.NOM</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1PL.NOM.INCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.NOM.INCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.NOM</TRANSL>
             </M>
         </W>
         <W id="kkvNr_millet_Muu_S_38_W5">
@@ -3686,18 +3686,18 @@
             <FORM kindOf="standard">kimia</FORM>
             <PHON kindOf="standard">kimia</PHON>
             <TRANSL xml:lang="zho" kindOf="original">1PL.受格.排除</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">1PL.OBL.EXCL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">1PL.EXCL.OBL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">1PL.ACC.EXCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.OBL.EXCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.EXCL.OBL</TRANSL>
             <M id="kkvNr_millet_Muu_S_40_W5M0">
                 <FORM kindOf="original">kimia</FORM>
                 <PHON kindOf="original">kimia</PHON>
                 <FORM kindOf="standard">kimia</FORM>
                 <PHON kindOf="standard">kimia</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1PL.受格.排除</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1PL.OBL.EXCL</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.EXCL.OBL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1PL.ACC.EXCL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.OBL.EXCL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.EXCL.OBL</TRANSL>
             </M>
         </W>
     </S>
@@ -5933,9 +5933,9 @@
             <FORM kindOf="standard">tona-n-ta</FORM>
             <PHON kindOf="standard">tonanta</PHON>
             <TRANSL xml:lang="zho" kindOf="original">地方-處焦=1PL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">地方-LV=1PL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">地方-LV=1PL.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">place-LF=1PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">place-LV=1PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">place-LV=1PL.POSS</TRANSL>
             <M id="kkvNr_millet_Muu_S_68_W4M0">
                 <FORM kindOf="original">tona</FORM>
                 <PHON kindOf="original">tona</PHON>
@@ -5962,9 +5962,9 @@
                 <FORM kindOf="standard">ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1PL.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1PL.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.POSS</TRANSL>
             </M>
         </W>
         <W id="kkvNr_millet_Muu_S_68_W5">
@@ -16537,9 +16537,9 @@
             <FORM kindOf="standard">si-kaisisi=ta</FORM>
             <PHON kindOf="standard">sikaisisita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">工焦-祭祀=1IPL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">OV-祭祀=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">OV-祭祀=1PL.INCL.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">IV-worship=1IPL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">OV-worship=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV-worship=1PL.INCL.POSS</TRANSL>
             <M id="kkvNr_millet_Muu_S_206_W2M0">
                 <FORM kindOf="original">si</FORM>
                 <PHON kindOf="original">si</PHON>
@@ -16566,9 +16566,9 @@
                 <FORM kindOf="standard">=ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">1IPL.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">1PL.INCL.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">1IPL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
     </S>

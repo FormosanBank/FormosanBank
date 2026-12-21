@@ -329,6 +329,14 @@ POSS.MOD	ATOMS→MOD(POSSIBLE)	same ruling (law / lau / maka ×36)
 WOD.MOD	ATOMS→MOD(WANT)	same ruling (naw / nau ×8)
 WOU.MOD	ATOMS→MOD(WANT)	same ruling (=mua WOU.MOD.go ×1)
 想要.情態	ATOMS→MOD(WANT)	same ruling (naw / nau ×8, =mua 想要.情態.去 ×1)
+GEN@Tsou&honci	CONTEXT-CONVERT→GEN	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 9, card tsu-hosts-r6: chose ""Put back to GEN the words I name in the note""; note: ""Except the ones covered by your statement here: \""honci-mu “if-you”, maica-si “like.this”, nenu-si “what” and ne’e-si “there” look more like a clause’s subject clitic than a possessor\"""". Read as: these four words go back to GEN, the other twelve stay POSS"
+屬格@Tsou&honci	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&honci
+GEN@Tsou&maica	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&honci
+屬格@Tsou&maica	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&honci
+GEN@Tsou&nenu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&honci
+屬格@Tsou&nenu	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&honci
+GEN@Tsou&ne'e	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&honci
+屬格@Tsou&ne'e	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&honci
 GEN@Tsou&si&o	CONTEXT-CONVERT→GEN	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 6, card tsu-same-other-r3: chose ""Do what is suggested"", note: ""Do what is suggested EXCEPT when attached to words glossed with voice codes."" The suggestion: Tsou -si / -he / -mza / -mu glossed GEN on a word that is not an auxiliary and has no voice code (68 morphemes: 56 -si, 7 -he, 2 -mza, 3 -mu) → POSS; on an auxiliary they stay GEN. The standardizer has no ""host is an auxiliary"" condition, so the auxiliary hosts these four forms occur on are listed first and keep GEN (the first matching rule wins), then +bound&+novoice converts the rest"
 屬格@Tsou&si&o	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary o stays GEN
 GEN@Tsou&si&i	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -si on the auxiliary i stays GEN
@@ -425,3 +433,63 @@ GEN@Tsou&mu&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the aux
 屬格@Tsou&mu&n	CONTEXT-CONVERT→GEN	same ruling as GEN@Tsou&si&o: -mu on the auxiliary n stays GEN
 GEN@Tsou&mu&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -mu on a word that is not an auxiliary and has no voice code → POSS
 屬格@Tsou&mu&+bound&+novoice	CONTEXT-CONVERT→POSS	same ruling as GEN@Tsou&si&o: -mu on a word that is not an auxiliary and has no voice code → POSS
+GEN@Kanakanavu&maku	CONTEXT-CONVERT→GEN	guard for the possessor-only block below (same ruling): a context rule sees the whole word, so a word that also holds one of the clitics shared by both uses (left GEN on cards xnb-clitic-*) keeps every genitive as it is; the possessor-only forms on such words are rows of the item registry
+屬格@Kanakanavu&maku	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&musu	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&musu	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&kee	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&kee	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&mita	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&mita	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&mia	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&mia	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&mu	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&mu	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&ku	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&ku	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&kita	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&kita	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&kitana	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&kitana	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&iin	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&iin	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&e	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&e	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&kasu	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&kasu	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&eni	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&eni	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&kimia	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&kimia	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&muku	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&muku	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&kamu	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+屬格@Kanakanavu&kamu	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN@Kanakanavu&in&+bound	CONTEXT-CONVERT→POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 9, card xnb-psr-voice-r7: chose ""GEN → POSS on this card (67)""; card xnb-psr-other: chose ""GEN → POSS here (suggested)"". The possessor-only forms -in / -ini, -aku, -su, -ta, =nmu, =ni (and the spellings the corpora write: n, en, ee, nni, iini) glossed genitive on a word of two or more morphemes → POSS"
+屬格@Kanakanavu&in&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&ini&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&ini&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&ni&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&ni&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&aku&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&aku&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&su&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&su&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&ta&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&ta&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&n&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&n&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&en&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&en&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&ee&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&ee&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&nni&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&nni&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&iini&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&iini&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Kanakanavu&nmu&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+屬格@Kanakanavu&nmu&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN@Kanakanavu&in&+bound
+GEN@Seediq&naku	CONTEXT-CONVERT→POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 9, card sdq-free: chose ""Do what is suggested"". The suggestion: ""NTU’s two GEN on these forms → POSS"" (naku in tera=naku, and nisu; the free possessive pronouns of 宋麗梅’s 所有格 set)"
+屬格@Seediq&naku	CONTEXT-CONVERT→POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 9, card sdq-free: chose ""Do what is suggested"". The suggestion: ""NTU’s two GEN on these forms → POSS"" (naku in tera=naku, and nisu; the free possessive pronouns of 宋麗梅’s 所有格 set)"
+GEN@Seediq&nisu	CONTEXT-CONVERT→POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 9, card sdq-free: chose ""Do what is suggested"". The suggestion: ""NTU’s two GEN on these forms → POSS"" (naku in tera=naku, and nisu; the free possessive pronouns of 宋麗梅’s 所有格 set)"
+屬格@Seediq&nisu	CONTEXT-CONVERT→POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 9, card sdq-free: chose ""Do what is suggested"". The suggestion: ""NTU’s two GEN on these forms → POSS"" (naku in tera=naku, and nisu; the free possessive pronouns of 宋麗梅’s 所有格 set)"

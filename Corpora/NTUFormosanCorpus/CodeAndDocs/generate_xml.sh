@@ -53,6 +53,11 @@ step "Standard gloss tier (POL-036, additive): Glossing/ConversionTables/NTUForm
 step "Per-gloss fixes to the standard tier the tables cannot make (gloss_fixes.tsv)"
 "$PY" "$CODEDOCS/pipeline/apply_gloss_fixes.py" --xml "$CORPUS/XML" --table "$CODEDOCS/gloss_fixes.tsv"
 
+step "Per-item gloss registry, after every other gloss step (Glossing/ItemRegistry/NTUFormosanCorpus.tsv)"
+"$PY" "$BANK/QC/glossing/apply_gloss_items.py" \
+    --path "$CORPUS/XML" \
+    --registry "$BANK/Glossing/ItemRegistry/NTUFormosanCorpus.tsv" --write
+
 # Last, so the records are cut from the files as published: the gloss steps above
 # rewrite every file they change, and the word-list records have no glosses.
 step "Appendix 2 of each grammar is a word list: move it to <Lang>_wordlist.xml (split_word_list.py)"
