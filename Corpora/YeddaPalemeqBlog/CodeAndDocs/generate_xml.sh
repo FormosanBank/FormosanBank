@@ -47,6 +47,10 @@ mkdir -p "$REPORTS"
 # Stops if a row no longer matches a word.
 "$PY" "$HERE/scripts/add_standard_glosses.py" --corpora_path "$CORPUS_ROOT/XML" \
     --table "$HERE/standard_glosses.tsv"
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/YeddaPalemeqBlog.tsv
+# (genitive words the free translation shows to be possessors; stops if a row no longer matches)
+"$PY" "$FB/QC/glossing/apply_gloss_items.py" --path "$CORPUS_ROOT/XML" \
+    --registry "$FB/Glossing/ItemRegistry/YeddaPalemeqBlog.tsv" --write
 # Corpus-local, after 5: hashes and counts of the output, for validate.sh.
 "$PY" "$HERE/scripts/finalize_manifest.py" > "$REPORTS/manifest.log"
 

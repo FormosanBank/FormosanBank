@@ -113,6 +113,10 @@ class PublishedFileTests(unittest.TestCase):
         with TABLE.open(encoding="utf-8", newline="") as handle:
             cls.rows = {(r["form"], r["gloss"]): r for r in csv.DictReader(handle, delimiter="\t")}
         cls.root = ET.parse(XML).getroot()
+        # the per-item registry runs after the table: a genitive the free translation shows to be a possessor
+        registry = Path(__file__).resolve().parents[4] / "Glossing" / "ItemRegistry" / "YeddaPalemeqBlog.tsv"
+        with registry.open(encoding="utf-8", newline="") as handle:
+            cls.reglossed = {r["element"]: (r["find"], r["replace"]) for r in csv.DictReader(handle, delimiter="\t")}
 
     def test_every_standard_gloss_is_its_rows_and_no_other_exists(self):
         written = Counter()
@@ -123,7 +127,10 @@ class PublishedFileTests(unittest.TestCase):
             for el in [w] + w.findall("M"):
                 for standard in standards(el):
                     self.assertIsNotNone(row, f"{el.get('id')}: standard gloss {standard!r} with no table row")
-                    self.assertEqual(standard, row["standard"], el.get("id"))
+                    expected = row["standard"]
+                    if el.get("id") in self.reglossed:
+                        expected = expected.replace(*self.reglossed[el.get("id")])
+                    self.assertEqual(standard, expected, el.get("id"))
                     self.assertEqual(step.letters(step.original_form(el)), step.letters(row["morpheme"]), el.get("id"))
                     written[el.tag] += 1
             if row is not None:

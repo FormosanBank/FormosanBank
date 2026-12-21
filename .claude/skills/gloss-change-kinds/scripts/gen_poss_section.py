@@ -154,24 +154,7 @@ long_date = f'{int(a.date[8:10])} {months[int(a.date[5:7]) - 1]} {a.date[:4]}'
 CHANGES = ['GEN → POSS', 'POSS → GEN', 'POSS added', 'GEN added']
 other = sorted({r[5] for r in rows} - set(CHANGES))
 cols = CHANGES + other
-by_mech = collections.Counter((r[6], r[5]) for r in rows)
-by_lang = collections.Counter((r[1], r[5]) for r in rows)
-by_corpus = collections.Counter((r[0], r[5]) for r in rows)
 tot = collections.Counter(r[5] for r in rows)
-
-
-def table(first, keys, counter, label=lambda k: k):
-    out = [f'| {first} | ' + ' | '.join(cols) + ' | Total |', '| --- | ' + ' | '.join('---:' for _ in cols) + ' | ---: |']
-    for k in keys:
-        cells = [counter[(k, c)] for c in cols]
-        out.append(f'| {label(k)} | ' + ' | '.join(f'{n:,}' for n in cells) + f' | {sum(cells):,} |')
-    out.append('| **All** | ' + ' | '.join(f'**{tot[c]:,}**' for c in cols) + f' | **{len(rows):,}** |')
-    return out
-
-
-def order(counter):
-    keys = {k for k, _ in counter}
-    return sorted(keys, key=lambda k: -sum(counter[(k, c)] for c in cols))
 
 
 L = [SECTION_HEADING, '',
@@ -188,19 +171,15 @@ L = [SECTION_HEADING, '',
      f'Altogether **{len(rows):,}** glosses: **{tot["GEN → POSS"]:,}** went from `GEN` to `POSS` and '
      f'**{tot["POSS → GEN"]:,}** from `POSS` to `GEN`; **{tot["POSS added"]:,}** gained `POSS` and '
      f'**{tot["GEN added"]:,}** gained `GEN` where the source had a word or a bare person.', '',
-     '### By what made the change', '']
-L += table('Made by', order(by_mech), by_mech)
-L += ['', '### By language', '']
-L += table('Language', order(by_lang), by_lang)
-L += ['', '### By corpus', '']
-L += table('Corpus', order(by_corpus), by_corpus, corpus_link)
+     '| ' + ' | '.join(cols) + ' | Total |', '| ' + ' | '.join('---:' for _ in cols) + ' | ---: |',
+     '| ' + ' | '.join(f'{tot[c]:,}' for c in cols) + f' | {len(rows):,} |']
+# Maintainer, 2026-12-21: "For the new section "Genitive and possessive", it's fine to just have hte "all" row."
+# The breakdowns by mechanism, language and corpus are in <out>/gen_poss_changes.tsv.
 if own:
-    L += ['', '### Corpora with their own table', '',
-          'These glosses are prose in the source and get a standard gloss only for genitive and possessive words, '
-          'from a table kept with the corpus, so there is no earlier label to compare with.', '',
-          '| Corpus | Language | `POSS` written | `GEN` written |', '| --- | --- | ---: | ---: |']
-    for c, lg in sorted({(c, lg) for c, lg, _ in own}):
-        L.append(f'| {corpus_link(c)} | {lg} | {own[(c, lg, "POSS")]:,} | {own[(c, lg, "GEN")]:,} |')
+    L += ['', 'Not in these counts: ' + '; '.join(
+        f'{corpus_link(c)} ({lg}), whose source glosses are prose and whose own table wrote `POSS` on '
+        f'{own[(c, lg, "POSS")]:,} glosses and `GEN` on {own[(c, lg, "GEN")]:,}'
+        for c, lg in sorted({(c, lg) for c, lg, _ in own})) + '.']
 L += ['', 'The free-translation rows were judged sentence by sentence by a reader: is the genitive-marked word the '
       'possessor that the free translation names, and is it not an argument of a verb in that translation. Only '
       'verdicts the reader marked as confident were applied. The original tier keeps every source label.', '']
