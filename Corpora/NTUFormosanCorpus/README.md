@@ -181,6 +181,8 @@ The corpus is distributed under CC BY-NC 4.0, the value recorded in the `copyrig
 
 #### Minor notes
 
+* For Kavalan, NTU labels the undergoer voice `LF` (locative focus; 處焦 in the Chinese glosses): 611 morpheme glosses in each gloss language, nearly all on the suffix *-an*, and it never uses `PF` for Kavalan. Most other sources call this voice patient voice (Chang's Kavalan grammar writes `PF` for the same suffix), and the Kavalan grammars describe a two-voice system in which the old locative form *-an* now marks patient voice. For the sake of standardization the standard gloss tier writes `PV`; the original tier keeps NTU's `LF`. In the other languages NTU's `LF` is the locative voice and becomes `LV`.
+
 * Source is inconsistent about whether the Kanakanavu "tamna" should be glossed as a function word ("POSS") or as a lexical word ("belong.to/屬於"). Because "tamna" never takes voice or TAM, we standardized to "POSS".
 
 * NTU's Rukai glosses use a private four-way case vocabulary with no documentation: 附著主格/BN ('bound nominative'), 附著屬格/BG ('bound genitive'), 自由斜格/FO ('free oblique'), 自由主題格/FT ('free topic'). In the standard gloss tier these are mapped to the bank's case codes — BN and 附著主格 → NOM, BG and 附著屬格 → GEN, FO and 自由斜格 → OBL (maintainer ruling, 2026-11-17) — so the bound/free distinction is carried by the original tier only. FT/自由主題格 has no ruled mapping yet and is copied as is.

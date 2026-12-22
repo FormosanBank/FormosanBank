@@ -18,6 +18,11 @@ modified (POL-036, POL-062).
   ("other voice") for the cross-linguistically variable fourth voice
   (instrumental / benefactive / referential / reason), so comparison across
   languages does not depend on taking a stand on its characterization.
+- **Kavalan has two voices, `AV` and `PV`, in every corpus.** The NTU corpus labels the Kavalan undergoer voice `LF` /
+  處焦 (locative focus), where most other sources call it patient voice (Chang's Kavalan grammar: `PF`). The suffix is
+  the old locative form *-an*, which the Kavalan grammars say now marks patient voice. For the sake of standardization
+  both become `PV`; `LV` is not used for Kavalan. The rule is the `language_overrides` column of the `LF` / 處焦 /
+  處所焦點 rows in `ConversionTables/NTUFormosanCorpus.tsv`.
 - **Language-specific codes** default to the usage of the language's reference
   grammar, overridable in favor of cross-language consistency where feasible.
 - **`.` means "both"; `/` means "or".** A dot joins categories that all hold of
