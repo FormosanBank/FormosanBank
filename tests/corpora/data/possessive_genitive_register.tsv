@@ -186,7 +186,7 @@ ILCAA-Kanakanavu-Texts	xnb	mu	other	eng	2PL.GEN	2PL.GEN	1
 ILCAA-Kanakanavu-Texts	xnb	mu	other	eng	2PL.GEN	2PL.POSS	4	free-translation regloss, 2026-12-21 (item registry)
 ILCAA-Kanakanavu-Texts	xnb	mu	voice	eng	2PL.AGT	2PL.GEN	5	
 ILCAA-Kanakanavu-Texts	xnb	mu	voice	eng	2PL.GEN	2PL.GEN	1	
-ILCAA-Kanakanavu-Texts	xnb	mu	voice	eng	2PL.NOM	2PL.NOM	1	
+ILCAA-Kanakanavu-Texts	xnb	mu	voice	eng	2PL.NOM	2PL.AV	1	"actor voice / nominative card, row an26b9d01fa7 (chosen ""Fix"" 2026-12-21; applied 2026-12-22, item registry)"
 ILCAA-Kanakanavu-Texts	xnb	musu	other	eng	2SG.AGT	2SG.GEN	3	
 ILCAA-Kanakanavu-Texts	xnb	musu	other	eng	2SG.GEN	2SG.GEN	4	
 ILCAA-Kanakanavu-Texts	xnb	musu	other	eng	2SG.GEN	2SG.POSS	4	free-translation regloss, 2026-12-21 (item registry)
@@ -1393,24 +1393,24 @@ NTUFormosanCorpus	ckv	na	free	zho	屬格	POSS	23	free-translation regloss, 2026-
 NTUFormosanCorpus	ckv	na	other	eng	3.SG.GEN	3SG.GEN	1	ckv-mark, round 4 (gloss_fixes)
 NTUFormosanCorpus	ckv	na	other	eng	3PL.GEN	3PL.GEN	115	
 NTUFormosanCorpus	ckv	na	other	eng	3PL.GEN	3PL.POSS	21	free-translation regloss, 2026-12-21 (item registry)
-NTUFormosanCorpus	ckv	na	other	eng	3SG.GEN	3SG.GEN	372	
+NTUFormosanCorpus	ckv	na	other	eng	3SG.GEN	3SG.GEN	371	
 NTUFormosanCorpus	ckv	na	other	eng	3SG.GEN	3SG.POSS	142	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	ckv	na	other	eng	3SGGEN	3SG.POSS	1	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	ckv	na	other	eng	GEN	GEN	1	
 NTUFormosanCorpus	ckv	na	other	zho	3PL.屬格	3PL.GEN	114	
 NTUFormosanCorpus	ckv	na	other	zho	3PL.屬格	3PL.POSS	21	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	ckv	na	other	zho	3SG.GEN	3SG.POSS	1	free-translation regloss, 2026-12-21 (item registry)
-NTUFormosanCorpus	ckv	na	other	zho	3SG.屬格	3SG.GEN	372	
+NTUFormosanCorpus	ckv	na	other	zho	3SG.屬格	3SG.GEN	371	
 NTUFormosanCorpus	ckv	na	other	zho	3SG.屬格	3SG.POSS	142	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	ckv	na	other	zho	3SG屬格	3SG.GEN	1	
 NTUFormosanCorpus	ckv	na	other	zho	3複數.屬格	3PL.GEN	1	ckv-mark, round 4 (gloss_fixes)
 NTUFormosanCorpus	ckv	na	other	zho	屬格	GEN	1	
 NTUFormosanCorpus	ckv	na	voice	eng	3PL.GEN	3PL.GEN	94	
 NTUFormosanCorpus	ckv	na	voice	eng	3PL.NOM	3PL.GEN	1	ckv-mark, round 4 (gloss_fixes)
-NTUFormosanCorpus	ckv	na	voice	eng	3SG.GEN	3SG.GEN	285	
+NTUFormosanCorpus	ckv	na	voice	eng	3SG.GEN	3SG.GEN	286	r13-ckv-ni-self, round 12 (ni-saqay-an-na: -an AN -> PV.NMLZ, so its clitic is now on a voice-coded word; the clitic gloss is unchanged)
 NTUFormosanCorpus	ckv	na	voice	zho	3PL.GEN	3PL.GEN	1	
 NTUFormosanCorpus	ckv	na	voice	zho	3PL.屬格	3PL.GEN	95	
-NTUFormosanCorpus	ckv	na	voice	zho	3SG.屬格	3SG.GEN	284	
+NTUFormosanCorpus	ckv	na	voice	zho	3SG.屬格	3SG.GEN	285	r13-ckv-ni-self, round 12 (ni-saqay-an-na: -an AN -> PV.NMLZ, so its clitic is now on a voice-coded word; the clitic gloss is unchanged)
 NTUFormosanCorpus	ckv	ni	free	eng	GEN	GEN	52	
 NTUFormosanCorpus	ckv	ni	free	eng	GEN	POSS	1	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	ckv	ni	free	zho	屬格	GEN	52	
@@ -2201,9 +2201,9 @@ NTUFormosanCorpus	tay	a	free	zho	受格	ACC	1
 NTUFormosanCorpus	tay	a'	free	eng	NOM	NOM	2	
 NTUFormosanCorpus	tay	a'	free	zho	主格	NOM	2	
 NTUFormosanCorpus	tay	an	other	eng	LOC	LOC	1	
+NTUFormosanCorpus	tay	an	other	eng	LOC	LOC.NMLZ	1	r14-tay, round 12 (g<in>alg-an=mu: -an LOC -> LOC.NMLZ, <in> PFV.PV -> PFV)
+NTUFormosanCorpus	tay	an	other	zho	處所	LOC.NMLZ	1	r14-tay, round 12 (g<in>alg-an=mu: -an LOC -> LOC.NMLZ, <in> PFV.PV -> PFV)
 NTUFormosanCorpus	tay	an	other	zho	處格	LOC	1	
-NTUFormosanCorpus	tay	an	voice	eng	LOC	LOC	1	
-NTUFormosanCorpus	tay	an	voice	zho	處所	LOC	1	
 NTUFormosanCorpus	tay	cami	voice	eng	1PL.NOM	1PL.NOM	1	
 NTUFormosanCorpus	tay	cami	voice	zho	1PL.主格	1PL.NOM	1	
 NTUFormosanCorpus	tay	cku	free	eng	ACC	ACC	3	
@@ -2304,14 +2304,14 @@ NTUFormosanCorpus	tay	miyan	other	zho	1PL.屬格	1PL.GEN	3
 NTUFormosanCorpus	tay	miyan	other	zho	1PL.屬格	1PL.POSS	8	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	tay	miyan	voice	eng	1PL.GEN	1PL.GEN	18	
 NTUFormosanCorpus	tay	miyan	voice	zho	1PL.屬格	1PL.GEN	18	
-NTUFormosanCorpus	tay	mu	other	eng	1SG.GEN	1SG.GEN	19	
+NTUFormosanCorpus	tay	mu	other	eng	1SG.GEN	1SG.GEN	20	r14-tay, round 12 (g<in>alg-an=mu no longer carries a voice code; the clitic gloss is unchanged)
 NTUFormosanCorpus	tay	mu	other	eng	1SG.GEN	1SG.POSS	24	free-translation regloss, 2026-12-21 (item registry)
-NTUFormosanCorpus	tay	mu	other	zho	1SG.屬格	1SG.GEN	19	
+NTUFormosanCorpus	tay	mu	other	zho	1SG.屬格	1SG.GEN	20	r14-tay, round 12 (g<in>alg-an=mu no longer carries a voice code; the clitic gloss is unchanged)
 NTUFormosanCorpus	tay	mu	other	zho	1SG.屬格	1SG.POSS	24	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	tay	mu	voice	eng	1SG.ACC	1SG.ACC	1	
-NTUFormosanCorpus	tay	mu	voice	eng	1SG.GEN	1SG.GEN	19	
+NTUFormosanCorpus	tay	mu	voice	eng	1SG.GEN	1SG.GEN	18	
 NTUFormosanCorpus	tay	mu	voice	zho	1SG.受格	1SG.ACC	1	
-NTUFormosanCorpus	tay	mu	voice	zho	1SG.屬格	1SG.GEN	19	
+NTUFormosanCorpus	tay	mu	voice	zho	1SG.屬格	1SG.GEN	18	
 NTUFormosanCorpus	tay	na	free	eng	GEN	GEN	75	
 NTUFormosanCorpus	tay	na	free	eng	GEN	POSS	2	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	tay	na	free	zho	GEN	GEN	1	

@@ -48,6 +48,9 @@ SPLIT = re.compile(r"[-=.:+\s/\\()\[\]、,;<>⟨⟩~＋]+")
 VOICE_NONAV = {"PV", "LV", "OV", "UV", "UV1", "UV2", "NAF", "IV", "BV"}
 PRON_ZH = set("我你他她它") | {"我們", "你們", "他們", "咱們"}
 NMLZ = {"NMLZ", "NMZ", "名物化"}   # maintainer 2026-11-27: "all languages should lose anything with NMLZ"
+# Maintainer 2026-12-22 (possessive-vs-genitive page, card r14-ckv-ni-an): "Ruled: relativized verbs should be excluded
+# from the nominalizer and from the non-AV test (training and usage)." A word with a piece glossed as a relativizer.
+REL = {"REL", "關係詞", "關係化"}
 
 
 def comps(g):
@@ -128,9 +131,18 @@ def has_nmlz(w):
     return any(set(comps(g)) & NMLZ for _, g in units(w))
 
 
+def has_rel(w):
+    return any(set(comps(g)) & REL for _, g in units(w))
+
+
+def untested(w):
+    """Nominalised or relativised: never a training word and never classified (reported NA)."""
+    return has_nmlz(w) or has_rel(w)
+
+
 def gold(w):
-    """The glossers' voice for a word: AV, nonAV, mixed (both), or None (no voice label, or nominalised)."""
-    if has_nmlz(w):
+    """The glossers' voice for a word: AV, nonAV, mixed (both), or None (no voice label, nominalised or relativised)."""
+    if untested(w):
         return None
     if tiers_disagree(w):
         return None
@@ -469,6 +481,29 @@ def mask_a(ws, i, L):
     return out if changed else ws
 
 
+def mask_nmlz(ws, i, L):
+    """Maintainer 2026-12-22 (possessive-vs-genitive page, card r12-det-nmlz-gen, "Detector: ignore a genitive attached
+    to a word glossed NMLZ, in every dialect"): chose "Yes, every dialect". A genitive piece on a word glossed NMLZ,
+    and a genitive clitic written as a separate word right after it (Truku =mu), belongs to the nominalisation: no
+    test reads it. The verb being tested (word i) is never touched."""
+    out, changed = list(ws), False
+
+    def hide(w):
+        return _copy_with(w, [(f, re.sub(r"GEN|屬格|屬", "POSSR", g) if is_gen(g, L) else g) for f, g in units(w)])
+    for j, w in enumerate(ws):
+        if j == i or not has_nmlz(w):
+            continue
+        if any(is_gen(g, L) for _, g in units(w)):
+            out[j] = hide(w)
+            changed = True
+        k = j + 1
+        if k < len(ws) and k != i and (ws[k].get("form") or "").startswith("=") \
+                and any(is_gen(g, L) for _, g in units(ws[k])):
+            out[k] = hide(ws[k])
+            changed = True
+    return out if changed else ws
+
+
 def mask_b(ws, i, L):
     """Rule (b), used only inside test E' (card rule_b: "No, keep it only inside E′"): a genitive word right after a content
     word other than the verb loses its genitive reading; words next to the verb, and genitives carried by an auxiliary or
@@ -782,6 +817,7 @@ def test_KE(ws, i, L):
 
 def fire(ws0, i, L):
     """The set of tests that flag word i of sentence ws0 (already prepared) as non-AV."""
+    ws0 = mask_nmlz(ws0, i, L)
     if L in O_FILTER and rule_O(mask_a(ws0, i, L), i, L):
         return set()
     if L in SKIP_MA and _voice_form(ws0[i]) == "ma":
@@ -992,10 +1028,12 @@ def detect(rows, root, model):
         L = s["lang"]
         m = model["languages"].get(L)
         hard_t, soft_t = (m["hard"], m["soft"]) if m else ([], [])
-        f = fire(s["words"], i, L) if soft_t else set()
-        hard = int(bool(f & set(hard_t))) if hard_t else "NA"
-        soft = int(bool(f & set(soft_t))) if soft_t else "NA"
-        reason = ("language not covered" if not m else "no test for this language" if not soft_t
+        skip = untested(s["words"][i])   # nominalised or relativised: not classified (maintainer 2026-12-22)
+        f = fire(s["words"], i, L) if soft_t and not skip else set()
+        hard = int(bool(f & set(hard_t))) if hard_t and not skip else "NA"
+        soft = int(bool(f & set(soft_t))) if soft_t and not skip else "NA"
+        reason = ("language not covered" if not m else "nominalised or relativised word" if skip
+                  else "no test for this language" if not soft_t
                   else "no hard test for this language" if not hard_t else "")
         out.append(dict(r, language=names.get(L, L), glossed_voice=glossed_voice(s["words"][i]), hard=hard, soft=soft,
                         na_reason=reason, tests_fired="+".join(t for t in soft_t if t in f)))
