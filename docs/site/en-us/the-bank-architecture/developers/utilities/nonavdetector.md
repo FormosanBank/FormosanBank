@@ -60,7 +60,7 @@ Thao has voice labels but is not covered: its genitive is fused with the PV/LV s
 `--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank 7b123c4ba (2026-12-22); verbs: verb list.
+Trained on FormosanBank 4d9cda519 (2026-12-22); verbs: verb list.
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->
@@ -70,9 +70,9 @@ Trained on FormosanBank 7b123c4ba (2026-12-22); verbs: verb list.
 | Truku | Truku-Lowking-Demonstratives 240, Nowbucyang-Truku-Thesis 136 |
 | Amis | NTUFormosanCorpus 595, Amis-Kavalan-Lin-Interrogative-Verbs 28, Amis-Pa-Verbs 27 |
 | Sakizaya | NTUFormosanCorpus 1,097, Sakizaya-Affixes 127 |
-| Kavalan | NTUFormosanCorpus 1,321, Kavalan-Chang-Reference-Grammar 240, Amis-Kavalan-Lin-Interrogative-Verbs 27 |
+| Kavalan | NTUFormosanCorpus 1,341, Kavalan-Chang-Reference-Grammar 240, Amis-Kavalan-Lin-Interrogative-Verbs 28 |
 | Atayal | NTUFormosanCorpus 389 |
-| Kanakanavu | NTUFormosanCorpus 2,171, ILCAA-Kanakanavu-Texts 1,127, Song-Kanakanavu-Grammar 451, Wild-Lehmann-Kanakanavu 139 |
+| Kanakanavu | NTUFormosanCorpus 2,231, ILCAA-Kanakanavu-Texts 1,127, Song-Kanakanavu-Grammar 462, Wild-Lehmann-Kanakanavu 139 |
 | Tsou | NTUFormosanCorpus 853 |
 | Yami | RauDong 711 |
 | Paiwan | HundredPaiwanStories 2,075 |
@@ -101,9 +101,9 @@ Voice-marked words = training words (AV + non-AV). Precision = non-AV words flag
 | Truku | 606 (455 AV, 151 non-AV) | A | 100.0% | 40.4% | A | 100.0% | 40.4% |
 | Amis | 1,116 (809 AV, 307 non-AV) | E + C | 96.9% | 60.6% | E + C | 96.9% | 60.6% |
 | Sakizaya | 1,823 (1,299 AV, 524 non-AV) | none | — | — | E + D + C | 90.5% | 38.2% |
-| Kavalan | 2,063 (1,253 AV, 810 non-AV) | A + D | 99.6% | 83.6% | A + D | 99.6% | 83.6% |
+| Kavalan | 2,103 (1,290 AV, 813 non-AV) | A + D | 99.6% | 83.6% | A + D | 99.6% | 83.6% |
 | Atayal | 929 (538 AV, 391 non-AV) | B + A | 96.3% | 26.6% | B + A + D | 94.7% | 32.0% |
-| Kanakanavu | 6,255 (4,449 AV, 1,806 non-AV) | B | 96.4% | 4.4% | B + A + KE | 95.2% | 28.7% |
+| Kanakanavu | 6,413 (4,483 AV, 1,930 non-AV) | B + A + KE | 95.6% | 29.5% | B + A + KE | 95.6% | 29.5% |
 | Tsou | 2,379 (1,447 AV, 932 non-AV) | F + P1 | 96.3% | 39.4% | F + P1 + P2 | 95.9% | 45.2% |
 | Yami | 1,476 (763 AV, 713 non-AV) | B + E | 98.6% | 29.5% | B + E + C | 96.0% | 47.4% |
 | Paiwan | 3,473 (2,077 AV, 1,396 non-AV) | A + NB + D | 99.3% | 21.0% | A + NB + D + SP | 98.4% | 22.3% |

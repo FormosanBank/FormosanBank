@@ -48,8 +48,10 @@ SPLIT = re.compile(r"[-=.:+\s/\\()\[\]、,;<>⟨⟩~＋]+")
 VOICE_NONAV = {"PV", "LV", "OV", "UV", "UV1", "UV2", "NAF", "IV", "BV"}
 PRON_ZH = set("我你他她它") | {"我們", "你們", "他們", "咱們"}
 NMLZ = {"NMLZ", "NMZ", "名物化"}   # maintainer 2026-11-27: "all languages should lose anything with NMLZ"
-# Maintainer 2026-12-22 (possessive-vs-genitive page, card r14-ckv-ni-an): "Ruled: relativized verbs should be excluded
-# from the nominalizer and from the non-AV test (training and usage)." A word with a piece glossed as a relativizer.
+# A word with a piece glossed as a relativizer. These were excluded for part of 2026-12-22 (card r14-ckv-ni-an) and
+# put back the same day: maintainer, chat: "OK, I changed my mind about REL. Those stay in our analyses." The grammars
+# say relative clauses keep their voice (the head must be the subject of the relative clause's verb). has_rel() is kept
+# so that reports can count them.
 REL = {"REL", "關係詞", "關係化"}
 
 
@@ -136,12 +138,12 @@ def has_rel(w):
 
 
 def untested(w):
-    """Nominalised or relativised: never a training word and never classified (reported NA)."""
-    return has_nmlz(w) or has_rel(w)
+    """Nominalised: never a training word and never classified (reported NA). Relativised words are tested."""
+    return has_nmlz(w)
 
 
 def gold(w):
-    """The glossers' voice for a word: AV, nonAV, mixed (both), or None (no voice label, nominalised or relativised)."""
+    """The glossers' voice for a word: AV, nonAV, mixed (both), or None (no voice label, or nominalised)."""
     if untested(w):
         return None
     if tiers_disagree(w):
@@ -1028,11 +1030,11 @@ def detect(rows, root, model):
         L = s["lang"]
         m = model["languages"].get(L)
         hard_t, soft_t = (m["hard"], m["soft"]) if m else ([], [])
-        skip = untested(s["words"][i])   # nominalised or relativised: not classified (maintainer 2026-12-22)
+        skip = untested(s["words"][i])   # nominalised: not classified (maintainer 2026-11-27, 2026-12-22)
         f = fire(s["words"], i, L) if soft_t and not skip else set()
         hard = int(bool(f & set(hard_t))) if hard_t and not skip else "NA"
         soft = int(bool(f & set(soft_t))) if soft_t and not skip else "NA"
-        reason = ("language not covered" if not m else "nominalised or relativised word" if skip
+        reason = ("language not covered" if not m else "nominalised word" if skip
                   else "no test for this language" if not soft_t
                   else "no hard test for this language" if not hard_t else "")
         out.append(dict(r, language=names.get(L, L), glossed_voice=glossed_voice(s["words"][i]), hard=hard, soft=soft,

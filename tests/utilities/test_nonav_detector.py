@@ -156,11 +156,12 @@ def _wd(form, morphs, lang="Seediq"):
     return {"form": form, "gloss": None, "morphs": morphs, "lang": lang, "id": form}
 
 
-def test_relativised_and_nominalised_words_are_never_training_words():
+def test_nominalised_words_are_never_training_words_and_relativised_words_are():
     assert N.gold(_wd("ni-kun", [("ni", "PFV.PV"), ("kun", "eat")])) == "nonAV"
-    assert N.gold(_wd("ni-kun-a", [("ni", "PFV.PV"), ("kun", "eat"), ("a", "REL")])) is None
     assert N.gold(_wd("ni-kun-an", [("ni", "PFV.NMLZ"), ("kun", "eat"), ("an", "PV.NMLZ")])) is None
-    assert N.gold(_wd("m-kan=ay", [("m", "AV"), ("kan", "eat"), ("ay", "關係詞")])) is None
+    # maintainer 2026-12-22: "I changed my mind about REL. Those stay in our analyses."
+    assert N.gold(_wd("ni-kun-a", [("ni", "PFV.PV"), ("kun", "eat"), ("a", "REL")])) == "nonAV"
+    assert N.gold(_wd("m-kan=ay", [("m", "AV"), ("kan", "eat"), ("ay", "關係詞")])) == "AV"
 
 
 def test_genitive_on_a_nominalised_word_is_hidden_but_not_on_other_words():
@@ -183,7 +184,7 @@ def test_separate_clitic_after_a_nominalised_word_is_hidden():
     assert out[3]["morphs"] == [("na", "GEN")]                 # a case marker word after it is not a clitic: kept
 
 
-def test_detect_reports_na_for_a_relativised_or_nominalised_word(tmp_path):
+def test_detect_reports_na_for_a_nominalised_word_and_classifies_a_relativised_one(tmp_path):
     rel = _file(tmp_path, "Corpora/Toy/XML/Seediq/rel.xml", "trv", [
         ("R1", [("R1W1", "kita-an=na", "see-LV=3SG.GEN")]),
         ("R2", [("R2W1", "kita-an=na", "see-REL=3SG.GEN")]),
@@ -191,6 +192,6 @@ def test_detect_reports_na_for_a_relativised_or_nominalised_word(tmp_path):
     rows = [{"path": rel, "w_id": w} for w in ("R1W1", "R2W1", "R3W1")]
     out = {r["w_id"]: r for r in N.detect(rows, tmp_path, MODEL)}
     assert out["R1W1"]["hard"] == 1
-    for w in ("R2W1", "R3W1"):
-        assert out[w]["hard"] == "NA" and out[w]["soft"] == "NA"
-        assert out[w]["na_reason"] == "nominalised or relativised word"
+    assert out["R2W1"]["hard"] == 1 and out["R2W1"]["na_reason"] == ""       # relativised: classified like any verb
+    assert out["R3W1"]["hard"] == "NA" and out["R3W1"]["soft"] == "NA"
+    assert out["R3W1"]["na_reason"] == "nominalised word"
