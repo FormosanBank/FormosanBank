@@ -4,7 +4,7 @@ icon: arrows-split-up-and-left
 
 # Expanded double-duty glosses
 
-**Last updated: 2026-12-21.** This page is written by hand, **not** kept up to date
+**Last updated: 2026-12-22.** This page is written by hand, **not** kept up to date
 automatically; the counts below were measured between 2026-11-30 and that date and
 may be stale. (The
 site build does verify that every expansion rule in the conversion tables has an
@@ -52,13 +52,34 @@ voice-relevant morphology is the perfective is a patient-voice verb.
 | --- | --- | --- | --- | --- |
 | Kanakanavu | *ni-*, ⟨in⟩ | PFV, Prf, 完成(貌) | NTUFormosanCorpus (332), ILCAA-Kanakanavu-Texts (213), Song-Kanakanavu-Grammar (90) | **635** |
 | Paiwan | *in-*, ⟨in⟩ | perf | HundredPaiwanStories | **168**† |
-| Kavalan | *ni-*, ⟨n⟩, ⟨en⟩ | PFV, PFT, 完成 | NTUFormosanCorpus (124), Kavalan-Chang-Reference-Grammar (1), Amis-Kavalan-Lin-Interrogative-Verbs (1) | **126** |
+| Kavalan | *ni-*, ⟨n⟩, ⟨en⟩ | PFV, PFT, 完成 | NTUFormosanCorpus (49), Kavalan-Chang-Reference-Grammar (1), Amis-Kavalan-Lin-Interrogative-Verbs (1) | **51** |
 | Seediq | ⟨n⟩ | PFV, PERF, 完成(貌) | NTUFormosanCorpus (49), Seediq-Chang-Reference-Grammar (9) | **58** |
-| Atayal | ⟨in⟩ | PFV, 完成 | NTUFormosanCorpus | **20** |
+| Atayal | ⟨in⟩ | PFV, 完成 | NTUFormosanCorpus | **19** |
 
 Scope notes: in Paiwan, ⟨in⟩ inside the *sini-* complex or inside an *in-…-an*
 nominalization stays plain `PFV`. In Kavalan, the completive clitic *=ti* shares the
-source gloss and is **excluded** — it stays plain `PFV`.
+source gloss and is **excluded** — it stays plain `PFV`. From 2026-12-22 the perfective
+is expanded only when no other piece of the word has a voice, the nominalizer *-an*
+included: the 75 Kavalan *ni-…-an* words and one Atayal ⟨in⟩…*-an* word that used to be
+counted here are now in the next section.
+
+### Nominalizing circumfixes → `PFV.NMLZ` … `PV.NMLZ`, `LV.NMLZ`, `LOC.NMLZ`, `#SA.NMLZ`
+
+Where a perfective or other prefix and the suffix *-an* together form a nominalization
+or relative-clause structure, both halves are marked (maintainer, 2026-12-22). The voice
+written on the suffix is the one the grammar or the source gives that suffix.
+
+| Language | Shape | Source glosses → standard | Corpora | Words |
+| --- | --- | --- | --- | --- |
+| Kavalan | *ni-…-an*, ⟨n⟩…*-an*, ⟨en⟩…*-an* | PFV-…-NMZ (75), NI-…-LF / NI-…-AN (6) → `PFV.NMLZ-…-PV.NMLZ` | NTUFormosanCorpus | **81** |
+| Kavalan | *sa-duki-an*, *sa-luki-an* | SA-…-AN → `#SA.NMLZ-…-#SA.NMLZ` | NTUFormosanCorpus | **2** |
+| Atayal | *in-…-an*, ⟨in⟩…*-an* | PFV-…-LF → `PFV-…-LV.NMLZ` (36); -…-PF → `PV.NMLZ` (1); -…-LOC → `LOC.NMLZ` (1) | NTUFormosanCorpus | **38** |
+
+Kavalan: 謝富惠 (2018: 21, fn 11) calls this the “-an 結構”, long treated as
+nominalization, “不過其實際功能比較接近關係子句結構”; the perfective half is written
+`PFV.NMLZ` word by word in `Glossing/ItemRegistry/NTUFormosanCorpus.tsv`. Atayal: Huang
+(2024: 8) lists in-…-an, kin-…-an and ⟨(in)⟩…-an as nominalizing circumfixes; the
+perfective keeps its source gloss. Words with `NMLZ` are left out of the non-AV detector.
 
 ### Bare causatives → `CAUS.AV`
 
@@ -80,15 +101,17 @@ causative table below.
 
 | Language | Morphemes | Source glosses | Corpora | Words |
 | --- | --- | --- | --- | --- |
-| Kanakanavu | *pa-/po-/pu-* and the *ap-* family | CAU(S), 使役, 使動, 使 | NTUFormosanCorpus (116), ILCAA-Kanakanavu-Texts (62), Song-Kanakanavu-Grammar (22), Wild-Lehmann-Kanakanavu (9) | **209** |
-| Sakizaya | *pa-*, *pi-* | CAUS, 使役, 使動 | NTUFormosanCorpus (114), Sakizaya-Affixes (11) | **125** |
+| Kanakanavu | *pa-/po-/pu-* and the *ap-* family | CAU(S), 使役, 使動, 使 | NTUFormosanCorpus (109), ILCAA-Kanakanavu-Texts (61), Song-Kanakanavu-Grammar (22), Wild-Lehmann-Kanakanavu (9) | **201** |
+| Sakizaya | *pa-*, *pi-* | CAUS, 使役, 使動 | NTUFormosanCorpus (103), Sakizaya-Affixes (11) | **114** |
 | Amis | *pa-* | CAU(S), 使役 | NTUFormosanCorpus (82), Amis-Pa-Verbs (8) | **90** |
 | Saisiyat | *pa-*, *pak-* | CAUS, 使役 | NTUFormosanCorpus | **39** |
 | Atayal | *p(a)-* | CAUS, 使役, 致使 | NTUFormosanCorpus | **4** |
 
 Two deliberate exclusions: the six Sakizaya causatives in *-en* stay plain `CAUS`
 (the form is ambiguous between a patient-voice imperative and a causative suffix), as
-does the one Atayal *si-* causative token.
+does the one Atayal *si-* causative token. From 2026-12-22 a Kanakanavu causative in a
+word with the relative suffix *-a* (8 words) and a Sakizaya causative in a word with
+*-ay* `NMLZ` (11 words) also stay plain `CAUS`.
 
 ### Statives → `STAT.AV` / `STAT.PV`
 
