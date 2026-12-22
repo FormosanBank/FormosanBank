@@ -80,7 +80,9 @@ nominalization, which is left out of them.
 | Kavalan | *sa-duki-an*, *sa-luki-an* | SA-…-AN → `#SA.NMLZ-…-#SA.NMLZ` | NTUFormosanCorpus | **2** |
 | Atayal | *in-…-an*, ⟨in⟩…*-an* | PFV-…-LF → `PFV-…-LV.NMLZ` (36); -…-PF → `PV.NMLZ` (1); -…-LOC → `LOC.NMLZ` (1) | NTUFormosanCorpus | **38** |
 
-Kavalan: 謝富惠 (2018: 21, fn 11) calls this the “-an 結構”, long treated as
+Kavalan: 謝富惠 (2018: 141) gives *ni-…(-an)* and *sa-…(-an)* together as the second way of
+forming a relative clause and calls them the “-an 結構”. Her footnote 11 (p. 21), on the
+*sa-…-an* word *sa-tabu-an* ‘wrapping cloth’, says that structure was long treated as
 nominalization, “不過其實際功能比較接近關係子句結構” (but its actual function is closer to a
 relative clause); the perfective half is written `PFV.REL` word by word in
 `Glossing/ItemRegistry/NTUFormosanCorpus.tsv`. Atayal: Huang
