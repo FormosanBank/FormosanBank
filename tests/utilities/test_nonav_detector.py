@@ -195,3 +195,24 @@ def test_detect_reports_na_for_a_nominalised_word_and_classifies_a_relativised_o
     assert out["R2W1"]["hard"] == 1 and out["R2W1"]["na_reason"] == ""       # relativised: classified like any verb
     assert out["R3W1"]["hard"] == "NA" and out["R3W1"]["soft"] == "NA"
     assert out["R3W1"]["na_reason"] == "nominalised word"
+
+
+# ---- maintainer 2026-12-22: forms whose doer is genitive whatever the voice
+def test_yami_ka_forms_are_never_flagged():
+    ka = _wd("ka-kjit", [("ka", "VF"), ("kjit", "dry")], "tao")
+    plain = _wd("kan-en", [("kan", "eat"), ("en", "PV")], "tao")
+    assert N.genitive_is_no_evidence(ka, "tao") and not N.genitive_is_no_evidence(plain, "tao")
+    assert not N.genitive_is_no_evidence(_wd("ka-kan", [("ka", "KA"), ("kan", "eat")], "ami"), "ami")   # Yami only
+    ws = [ka, _wd("mo", [("mo", "2SG.GEN")], "tao")]
+    assert N.fire(ws, 0, "tao") == set()
+
+
+def test_amis_sakizaya_pi_forms_without_a_non_actor_voice_are_never_flagged():
+    for L in ("ami", "szy"):
+        assert N.genitive_is_no_evidence(_wd("pi-palo", [("pi", "PI"), ("palo", "hit")], L), L)
+        assert N.genitive_is_no_evidence(_wd("pi-tiik", [("pi", "AV.NFIN"), ("tiik", "hit")], L), L)
+        # pi- inside a non-actor form: the other affix carries the voice, so the word is tested as before
+        assert not N.genitive_is_no_evidence(_wd("sa-pi-letek", [("sa", "OV"), ("pi", "PI"), ("letek", "chop")], L), L)
+        assert not N.genitive_is_no_evidence(_wd("pi-nanum-an", [("pi", "LV"), ("nanum", "water"), ("an", "LV")], L), L)
+        assert not N.genitive_is_no_evidence(_wd("mi-palo", [("mi", "AV"), ("palo", "hit")], L), L)   # no pi-
+    assert not N.genitive_is_no_evidence(_wd("pi-palo", [("pi", "PI"), ("palo", "hit")], "ckv"), "ckv")   # other languages

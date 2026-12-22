@@ -50,7 +50,7 @@ voice-relevant morphology is the perfective is a patient-voice verb.
 
 | Language | Morphemes | Source glosses | Corpora | Words |
 | --- | --- | --- | --- | --- |
-| Kanakanavu | *ni-*, ⟨in⟩ | PFV, Prf, 完成(貌) | NTUFormosanCorpus (332), ILCAA-Kanakanavu-Texts (213), Song-Kanakanavu-Grammar (90) | **635** |
+| Kanakanavu | *ni-*, ⟨in⟩ | PFV, Prf, 完成(貌) | NTUFormosanCorpus (267), ILCAA-Kanakanavu-Texts (192), Song-Kanakanavu-Grammar (77) | **536** |
 | Paiwan | *in-*, ⟨in⟩ | perf | HundredPaiwanStories | **168**† |
 | Kavalan | *ni-*, ⟨n⟩, ⟨en⟩ | PFV, PFT, 完成 | NTUFormosanCorpus (49), Kavalan-Chang-Reference-Grammar (1), Amis-Kavalan-Lin-Interrogative-Verbs (1) | **51** |
 | Seediq | ⟨n⟩ | PFV, PERF, 完成(貌) | NTUFormosanCorpus (49), Seediq-Chang-Reference-Grammar (9) | **58** |
@@ -61,23 +61,29 @@ nominalization stays plain `PFV`. In Kavalan, the completive clitic *=ti* shares
 source gloss and is **excluded** — it stays plain `PFV`. From 2026-12-22 the perfective
 is expanded only when no other piece of the word has a voice, the nominalizer *-an*
 included: the 75 Kavalan *ni-…-an* words and one Atayal ⟨in⟩…*-an* word that used to be
-counted here are now in the next section.
+counted here are now in the next section. Also from 2026-12-22, a Kanakanavu
+perfective word that carries a nominative pronoun, or is the verb *ivatu* 'come', is an actor-voice clause by both
+grammars (宋麗梅 2018: 59, 68; Zeitoun 2024: 19, 21) and is written plain `PFV` with `(AV)` on the stem (99 words, per
+word in `Glossing/ItemRegistry/`): *ni-ivatu* is `PFV-come(AV)`.
 
-### Nominalizing circumfixes → `PFV.NMLZ` … `PV.NMLZ`, `LV.NMLZ`, `LOC.NMLZ`, `#SA.NMLZ`
+### Relative and nominalizing circumfixes → `PFV.REL` … `PV.REL`, `LV.NMLZ`, `PV.NMLZ`, `LOC.NMLZ`, `#SA.NMLZ`
 
 Where a perfective or other prefix and the suffix *-an* together form a nominalization
 or relative-clause structure, both halves are marked (maintainer, 2026-12-22). The voice
-written on the suffix is the one the grammar or the source gives that suffix.
+written on the suffix is the one the grammar or the source gives that suffix. `REL` marks
+a relative clause, which keeps its voice and stays in the voice analyses; `NMLZ` marks a
+nominalization, which is left out of them.
 
 | Language | Shape | Source glosses → standard | Corpora | Words |
 | --- | --- | --- | --- | --- |
-| Kavalan | *ni-…-an*, ⟨n⟩…*-an*, ⟨en⟩…*-an* | PFV-…-NMZ (75), NI-…-LF / NI-…-AN (6) → `PFV.NMLZ-…-PV.NMLZ` | NTUFormosanCorpus | **81** |
+| Kavalan | *ni-…-an*, ⟨n⟩…*-an*, ⟨en⟩…*-an* | PFV-…-NMZ (75), NI-…-LF / NI-…-AN (6) → `PFV.REL-…-PV.REL` | NTUFormosanCorpus | **81** |
 | Kavalan | *sa-duki-an*, *sa-luki-an* | SA-…-AN → `#SA.NMLZ-…-#SA.NMLZ` | NTUFormosanCorpus | **2** |
 | Atayal | *in-…-an*, ⟨in⟩…*-an* | PFV-…-LF → `PFV-…-LV.NMLZ` (36); -…-PF → `PV.NMLZ` (1); -…-LOC → `LOC.NMLZ` (1) | NTUFormosanCorpus | **38** |
 
 Kavalan: 謝富惠 (2018: 21, fn 11) calls this the “-an 結構”, long treated as
-nominalization, “不過其實際功能比較接近關係子句結構”; the perfective half is written
-`PFV.NMLZ` word by word in `Glossing/ItemRegistry/NTUFormosanCorpus.tsv`. Atayal: Huang
+nominalization, “不過其實際功能比較接近關係子句結構” (but its actual function is closer to a
+relative clause); the perfective half is written `PFV.REL` word by word in
+`Glossing/ItemRegistry/NTUFormosanCorpus.tsv`. Atayal: Huang
 (2024: 8) lists in-…-an, kin-…-an and ⟨(in)⟩…-an as nominalizing circumfixes; the
 perfective keeps its source gloss. Words with `NMLZ` are left out of the non-AV detector.
 

@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 3, Text 11, Paul Jen-kuei Li, printed pages 136-140, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0001">
         <FORM kindOf="original">masini-a tee=ku pu-ʔə-ʔəna pu-a-iisua cau tipari</FORM>
@@ -3535,14 +3535,14 @@
             <FORM kindOf="standard">ni-vatu</FORM>
             <PHON kindOf="standard">nivatu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-come</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-come</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-come(AV)</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0022_W003_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0022_W003_M02">
                 <FORM kindOf="original">vatu</FORM>
@@ -3550,7 +3550,7 @@
                 <FORM kindOf="standard">vatu</FORM>
                 <PHON kindOf="standard">vatu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come(AV)</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0022_W004">
@@ -3742,14 +3742,14 @@
             <FORM kindOf="standard">ni-ku-ca'ania=cu=kara=kasu</FORM>
             <PHON kindOf="standard">nikuʦaʔaniaʦuka[r|ɾ]akasu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-eat-lunch=COS=Q=2SG.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-eat-lunch=COS=Q=2SG.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-eat(AV)-lunch=COS=Q=2SG.NOM</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0023_W005_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0023_W005_M02">
                 <FORM kindOf="original">ku</FORM>
@@ -3757,7 +3757,7 @@
                 <FORM kindOf="standard">ku</FORM>
                 <PHON kindOf="standard">ku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0023_W005_M03">
                 <FORM kindOf="original">caʔania</FORM>

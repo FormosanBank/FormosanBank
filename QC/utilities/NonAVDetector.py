@@ -506,6 +506,31 @@ def mask_nmlz(ws, i, L):
     return out if changed else ws
 
 
+def _pieces(w):
+    return [re.sub(r"[-=<>~]", "", f or "").lower() for f, _ in (w.get("morphs") or [])]
+
+
+def genitive_is_no_evidence(w, L):
+    """Word forms whose doer is genitive whatever the voice, so a genitive says nothing about non-AV: never flagged.
+
+    Yami ka- forms. Maintainer 2026-12-22 (chat): "For Yami ka- forms, the non-AV test, the affix parser ... should
+    ignore what is marked genitive." The ka- paradigm puts its doer in the genitive for every voice (Rau 2024
+    pp. 16-17; 何德華、董瑪女 2018, table 16.2 p. 230).
+    Amis and Sakizaya pi- forms with no non-actor voice of their own. Maintainer 2026-12-22 (chat): "Assuming this is
+    reliably true for the pi- prefix in these languages, then the genitive argument for these should be taken by the
+    non-AV test as evidence of AV, not UV. If it is not reliably true, then we should simply skip the genitive tests
+    in the non-AV test for pi- forms in these languages." pi- alone is the non-finite form of actor-voice mi- (event
+    nominals such as "ko pi-palo no miso", with a genitive doer), but pi- also stands inside non-actor forms where
+    another affix carries the voice (sa-pi-, pi-...-an, pa-pi-...-en: 73 such words in the data), so the rule is
+    limited to pi- words that carry no non-actor voice label; those with one are tested as before."""
+    p = _pieces(w)
+    if L == "tao":
+        return len(p) > 1 and p[0] == "ka"
+    if L in ("ami", "szy"):
+        return len(p) > 1 and "pi" in p and voice(w) <= {"AV"}
+    return False
+
+
 def mask_b(ws, i, L):
     """Rule (b), used only inside test E' (card rule_b: "No, keep it only inside E′"): a genitive word right after a content
     word other than the verb loses its genitive reading; words next to the verb, and genitives carried by an auxiliary or
@@ -819,6 +844,8 @@ def test_KE(ws, i, L):
 
 def fire(ws0, i, L):
     """The set of tests that flag word i of sentence ws0 (already prepared) as non-AV."""
+    if genitive_is_no_evidence(ws0[i], L):
+        return set()
     ws0 = mask_nmlz(ws0, i, L)
     if L in O_FILTER and rule_O(mask_a(ws0, i, L), i, L):
         return set()
