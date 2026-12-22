@@ -29,3 +29,9 @@ SaiNr-frog1_bownay a tahes	*	eng	unwrap
 SaiNr-frog5__awi_ a basi_	*	eng	unwrap
 SaiNr-holiday_kalaeh a _oemaw	*	eng	unwrap
 SaiNr-holiday_kalaeh a _oemaw	*	zho	unwrap
+# Amis_Nr-pear_lungi sentences S_58 and S_122 (source records 69 and 130; the
+# record column is the number in the S id): NTU typed the filler "aaa" as both the
+# English and the Chinese translation; the story has no translation for these
+# two sentences anywhere (maintainer, 2026-12-22: "we should delete the translations").
+Amis_Nr-pear_lungi	58	*	drop_all
+Amis_Nr-pear_lungi	122	*	drop_all
