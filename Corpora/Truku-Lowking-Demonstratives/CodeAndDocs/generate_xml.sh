@@ -64,6 +64,12 @@ if [ -f XML/cleaner_warnings.csv ]; then mv XML/cleaner_warnings.csv "$LOG_DIR/c
     --table "$GLOSS_TABLES/Truku-Lowking-Demonstratives.tsv" \
     --rules "$GLOSS_TABLES/Truku-Lowking-Demonstratives.rules.tsv" --write
 
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/Truku-Lowking-Demonstratives.tsv
+# (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+"$PY" "$FB/QC/glossing/apply_gloss_items.py" \
+    --path XML \
+    --registry "$FB/Glossing/ItemRegistry/Truku-Lowking-Demonstratives.tsv" --write
+
 # Provenance (POL-052): the FormosanBank commit that produced these bytes.
 # Recorded, never checked. Rewritten only when the XML bytes changed or the file
 # has no commit, so a rerun on a clean checkout leaves `git status` empty.

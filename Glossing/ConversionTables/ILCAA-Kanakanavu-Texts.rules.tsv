@@ -11,9 +11,57 @@ that&=sua	CONTEXT-ADD→AV	maintainer 2026-11-15 (unvoiced-verbs audit, unv_same
 1.EXCL	ATOMS→1PL.EXCL	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p3b: chose "Periods: 1PL.INCL / 1PL.EXCL (Recommended)"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)
 PFV&ni&+novoice	CONTEXT-CONVERT→PFV.PV	"maintainer 2026-11-25 (double-duty B1): ""Count as PV. Standardize to PFV.PV."" Bare ni-/⟨in⟩ only; stacked on voiced words stays PFV. maintainer 2026-11-30 (N4d amendment): ""if another affix provides voice, the causal affix doesn't"" — +novoice approved 2026-11-30: ""Approved — add +novoice and run stage 2."""
 PFV&in&+novoice	CONTEXT-CONVERT→PFV.PV	"maintainer 2026-11-25 (double-duty B1): ""Count as PV. Standardize to PFV.PV."" Bare ni-/⟨in⟩ only; stacked on voiced words stays PFV. maintainer 2026-11-30 (N4d amendment): ""if another affix provides voice, the causal affix doesn't"" — +novoice approved 2026-11-30: ""Approved — add +novoice and run stage 2."""
+NMLZ&ni	CONTEXT-CONVERT→REL	"maintainer 2026-12-22, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), card r12-xnb-ni-a-nmlz (ILCAA ni- / causative with -a glossed NMLZ), note: ""These `a`s should -> REL, consistent with NTU and the corpora. Then apply what I chose for the REL card."" (there: ""Keep PFV.PV with -a REL; the 7 causatives back to plain CAUS""). The 13 words on the card: -a NMLZ in a word with ni- (12) or with causative pa- (1) becomes REL; the causative keeps plain CAUS (the pattern names the stem kaən so that it reaches only a-pa-kaən-a, the one causative on the card). Other -a NMLZ words (kaen-a) are not on the card and stay NMLZ."
+NMLZ&pa	CONTEXT-CONVERT→REL	"maintainer 2026-12-22, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), card r12-xnb-ni-a-nmlz (ILCAA ni- / causative with -a glossed NMLZ), note: ""These `a`s should -> REL, consistent with NTU and the corpora. Then apply what I chose for the REL card."" (there: ""Keep PFV.PV with -a REL; the 7 causatives back to plain CAUS""). The 13 words on the card: -a NMLZ in a word with ni- (12) or with causative pa- (1) becomes REL; the causative keeps plain CAUS (the pattern names the stem kaən so that it reaches only a-pa-kaən-a, the one causative on the card). Other -a NMLZ words (kaen-a) are not on the card and stay NMLZ."
+NMLZ&a$	CONTEXT-CONVERT→REL	"maintainer 2026-12-22, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), card r14-ilcaa-a-rest: chose ""-a → REL on all of them except the ta-…-a place nouns and the two -an words (suggested)"". Every remaining -a glossed NMLZ (28 words; the ILCAA texts have no ta-…-a place noun); the two -an words (kaen-an) have no morpheme a and stay NMLZ."
+CAUS&pa&kaən&a$	CONTEXT-CONVERT→CAUS	"maintainer 2026-12-22, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), card r12-xnb-ni-a-nmlz (ILCAA ni- / causative with -a glossed NMLZ), note: ""These `a`s should -> REL, consistent with NTU and the corpora. Then apply what I chose for the REL card."" (there: ""Keep PFV.PV with -a REL; the 7 causatives back to plain CAUS""). The 13 words on the card: -a NMLZ in a word with ni- (12) or with causative pa- (1) becomes REL; the causative keeps plain CAUS (the pattern names the stem kaən so that it reaches only a-pa-kaən-a, the one causative on the card). Other -a NMLZ words (kaen-a) are not on the card and stay NMLZ."
 CAUS&pa&+novoice	CONTEXT-CONVERT→CAUS.AV	"maintainer 2026-11-30 (double-duty N4a): ""For the ap-family tokens, CAUS->CAUS.AV in gloss standardization. Then will credit as AV automatically."" maintainer 2026-11-30 (N4d amendment): ""if another affix provides voice, the causal affix doesn't"" — +novoice approved 2026-11-30: ""Approved — add +novoice and run stage 2."""
 CAUS&paa&+novoice	CONTEXT-CONVERT→CAUS.AV	"maintainer 2026-11-30 (double-duty N4a): ""For the ap-family tokens, CAUS->CAUS.AV in gloss standardization. Then will credit as AV automatically."" maintainer 2026-11-30 (N4d amendment): ""if another affix provides voice, the causal affix doesn't"" — +novoice approved 2026-11-30: ""Approved — add +novoice and run stage 2."""
 CAUS&p&+novoice	CONTEXT-CONVERT→CAUS.AV	"maintainer 2026-11-30 (double-duty N4a): ""For the ap-family tokens, CAUS->CAUS.AV in gloss standardization. Then will credit as AV automatically."" maintainer 2026-11-30 (N4d amendment): ""if another affix provides voice, the causal affix doesn't"" — +novoice approved 2026-11-30: ""Approved — add +novoice and run stage 2."""
 STA&ma&+novoice	CONTEXT-CONVERT→STAT.AV	"maintainer 2026-11-26 (double-duty B9r): ""`ma-`/STAT in ILCAA -> STAT.AV"" (Li-May item 11). maintainer 2026-11-30 (N4d amendment): ""if another affix provides voice, the causal affix doesn't"" — +novoice approved 2026-11-30: ""Approved — add +novoice and run stage 2."""
 become&ara	CONTEXT-CONVERT→COS	"maintainer 2026-12-13 (chat, relayed by the Lemmatization session with his words): ""Affixes, circumfixes, and infixes that are glossed as ""become"" can be standardized to COS. But we should avoid turning headwords into COS."" Applied here to Kanakanavu ara- only, the case he was ruling on; other forms and languages await his choice"
 belong.to	ATOMS→POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 4, card xnb-tamna: chose ""Do what is suggested""; note: ""But first confirm that 'tamna' is marked for voice or TAM less than 1% of the time. If not, resurface. Otherwise, all -> POSS."" Checked: 224 tokens in four corpora, every one a word on its own with no affix and no voice or tense-aspect gloss (0%). In this corpus belong.to occurs only as the gloss of tamna (11 of 11)."
+GEN&maku$	CONTEXT-CONVERT→GEN	guard for the possessor-only block below (same ruling): a context rule sees the whole word, so a word that also holds one of the clitics shared by both uses (left GEN on cards xnb-clitic-*) keeps every genitive as it is; the possessor-only forms on such words are rows of the item registry
+AGT&maku$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&kiai$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&kiai$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&naku$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&naku$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&mita$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&mita$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&musu$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&musu$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&mu$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&mu$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&mia$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&mia$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&kia$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&kia$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&kasu$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&kasu$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&kian$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+AGT&kian$	CONTEXT-CONVERT→GEN	guard, same ruling as the first line of this block
+GEN&in&+bound	CONTEXT-CONVERT→POSS	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 9, card xnb-psr-voice-r7: chose ""GEN → POSS on this card (67)""; card xnb-psr-other: chose ""GEN → POSS here (suggested)"". The possessor-only forms -in / -ini, -aku, -su, -ta, =nmu, =ni (and the spellings the corpora write: n, en, ee, nni, iini) glossed genitive on a word of two or more morphemes → POSS"
+AGT&in&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&ini&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&ini&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&ni&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&ni&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&aku&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&aku&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&su&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&su&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&ta&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&ta&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&n&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&n&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&en&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&en&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&ee&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&ee&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&nni&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&nni&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&iini&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&iini&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+GEN&nmu&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound
+AGT&nmu&+bound	CONTEXT-CONVERT→POSS	same ruling as GEN&in&+bound

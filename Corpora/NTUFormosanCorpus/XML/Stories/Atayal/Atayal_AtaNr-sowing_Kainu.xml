@@ -702,9 +702,9 @@
             <FORM kindOf="standard">pa-ka-avagan</FORM>
             <PHON kindOf="standard">pakaa*aɣan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">使役-KA-夏天</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CAUS.AV-KA-夏天</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CAUS.AV-STAT-夏天</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">CAU-KA-summer</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">CAUS.AV-KA-summer</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CAUS.AV-STAT-summer</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_8_W5M0">
                 <FORM kindOf="original">pa</FORM>
                 <PHON kindOf="original">pa</PHON>
@@ -721,9 +721,9 @@
                 <FORM kindOf="standard">ka</FORM>
                 <PHON kindOf="standard">ka</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">KA</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">KA</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">STAT</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">KA</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">KA</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">STAT</TRANSL>
             </M>
             <M id="AtaNr-sowing_Kainu_S_8_W5M2">
                 <FORM kindOf="original">avagan</FORM>
@@ -2537,9 +2537,9 @@
             <FORM kindOf="standard">k&lt;in&gt;hiw-an</FORM>
             <PHON kindOf="standard">kinħiwan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;挖-處焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;挖-LV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;挖-LV.NMLZ</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;dig-PF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;dig-PV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;dig-PV.NMLZ</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_23_W20M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -2566,9 +2566,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PV.NMLZ</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_23_W21">
@@ -3584,9 +3584,9 @@
             <FORM kindOf="standard">luvuq=nia'</FORM>
             <PHON kindOf="standard">lu*uqniaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">嫩芽=3SG.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">嫩芽=3SG.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">嫩芽=3SG.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">sprout=3SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">sprout=3SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">sprout=3SG.POSS</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_33_W12M0">
                 <FORM kindOf="original">luvuq</FORM>
                 <PHON kindOf="original">luvuq</PHON>
@@ -3603,9 +3603,9 @@
                 <FORM kindOf="standard">=nia'</FORM>
                 <PHON kindOf="standard">niaʔ</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">3SG.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">3SG.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">3SG.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">3SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">3SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">3SG.POSS</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_33_W13">
@@ -3694,9 +3694,9 @@
             <FORM kindOf="standard">t&lt;in&gt;uvux-an</FORM>
             <PHON kindOf="standard">tinu*uxan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;播種-處焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV.NMLZ</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;sow-LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;sow-LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;sow-LV.NMLZ</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_33_W17M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -3723,9 +3723,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_33_W18">
@@ -4153,9 +4153,9 @@
             <FORM kindOf="standard">p&lt;in&gt;tuwaw-an</FORM>
             <PHON kindOf="standard">pintuwawan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;耕作-處焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;耕作-LV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;耕作-LV.NMLZ</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;farm-LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;farm-LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;farm-LV.NMLZ</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_37_W18M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -4182,9 +4182,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_37_W19">
@@ -4193,18 +4193,18 @@
             <FORM kindOf="standard">nha'</FORM>
             <PHON kindOf="standard">nħaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">3PL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">3PL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">3PL.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">3PL.POSS</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_37_W19M0">
                 <FORM kindOf="original">nha'</FORM>
                 <PHON kindOf="original">nħaʔ</PHON>
                 <FORM kindOf="standard">nha'</FORM>
                 <PHON kindOf="standard">nħaʔ</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">3PL.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">3PL.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">3PL.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">3PL.POSS</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_37_W20">
@@ -4951,9 +4951,9 @@
             <FORM kindOf="standard">t&lt;in&gt;vux-an</FORM>
             <PHON kindOf="standard">tin*uxan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;播種-處焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV.NMLZ</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;sow-LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;sow-LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;sow-LV.NMLZ</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_47_W15M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -4980,9 +4980,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_47_W16">
@@ -5051,9 +5051,9 @@
             <FORM kindOf="standard">vuay=nia'</FORM>
             <PHON kindOf="standard">*uajniaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">果實=3SG.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">果實=3SG.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">果實=3SG.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">fruit=3SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">fruit=3SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">fruit=3SG.POSS</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_47_W19M0">
                 <FORM kindOf="original">vuay</FORM>
                 <PHON kindOf="original">vuaj</PHON>
@@ -5070,9 +5070,9 @@
                 <FORM kindOf="standard">=nia'</FORM>
                 <PHON kindOf="standard">niaʔ</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">3SG.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">3SG.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">3SG.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">3SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">3SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">3SG.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -6053,9 +6053,9 @@
             <FORM kindOf="standard">t&lt;in&gt;vux-an</FORM>
             <PHON kindOf="standard">tin*uxan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;播種-處焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV.NMLZ</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;sow-LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;sow-LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;sow-LV.NMLZ</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_60_W3M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -6082,9 +6082,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_60_W4">
@@ -6812,9 +6812,9 @@
             <FORM kindOf="standard">t&lt;in&gt;ux-an=ta'</FORM>
             <PHON kindOf="standard">tinuxantaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;播種-處焦=1IPL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV.NMLZ=1PL.INCL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;sow-LF=1IPL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;sow-LV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;sow-LV.NMLZ=1PL.INCL.GEN</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_64_W3M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -6841,9 +6841,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
             <M id="AtaNr-sowing_Kainu_S_64_W3M2">
                 <FORM kindOf="original">=ta'</FORM>
@@ -9834,9 +9834,9 @@
             <FORM kindOf="standard">slaq=nha'</FORM>
             <PHON kindOf="standard">[s|ɕ]laqnħaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">田=3PL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">田=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">田=3PL.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">field=3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">field=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">field=3PL.POSS</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_87_W17M0">
                 <FORM kindOf="original">slaq</FORM>
                 <PHON kindOf="original">slaq</PHON>
@@ -9853,9 +9853,9 @@
                 <FORM kindOf="standard">=nha'</FORM>
                 <PHON kindOf="standard">nħaʔ</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">3PL.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">3PL.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">3PL.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">3PL.POSS</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_87_W18">
@@ -10432,9 +10432,9 @@
             <FORM kindOf="standard">gelu-gelu=nha'</FORM>
             <PHON kindOf="standard">ɣeluɣelunħaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">重疊-親戚=3PL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">RED-親戚=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">RED-親戚=3PL.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">RED-relative=3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">RED-relative=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED-relative=3PL.POSS</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_94_W13M0">
                 <FORM kindOf="original">gelu</FORM>
                 <PHON kindOf="original">ɣelu</PHON>
@@ -10461,9 +10461,9 @@
                 <FORM kindOf="standard">=nha'</FORM>
                 <PHON kindOf="standard">nħaʔ</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">3PL.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">3PL.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">3PL.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">3PL.POSS</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_94_W14">
@@ -11410,9 +11410,9 @@
             <FORM kindOf="standard">p&lt;in&gt;kal-an</FORM>
             <PHON kindOf="standard">pinkalan</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;說-處交</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;說-LV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;說-LV.NMLZ</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;talk-LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;talk-LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;talk-LV.NMLZ</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_100_W26M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -11439,9 +11439,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處交</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_100_W27">
@@ -13670,9 +13670,9 @@
             <FORM kindOf="standard">p&lt;in&gt;tuwaw-an=ta'</FORM>
             <PHON kindOf="standard">pintuwawantaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;耕作-處焦=1IPL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;耕作-LV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;耕作-LV.NMLZ=1PL.INCL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;farm-LF=1IPL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;farm-LV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;farm-LV.NMLZ=1PL.INCL.GEN</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_124_W15M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -13699,9 +13699,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
             <M id="AtaNr-sowing_Kainu_S_124_W15M2">
                 <FORM kindOf="original">=ta'</FORM>
@@ -15106,9 +15106,9 @@
             <FORM kindOf="standard">p&lt;in&gt;tuwaw-an=ta'</FORM>
             <PHON kindOf="standard">pintuwawantaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">耕作&lt;完成&gt;耕作-處焦=1IPL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">耕作&lt;PFV&gt;耕作-LV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">耕作&lt;PFV&gt;耕作-LV.NMLZ=1PL.INCL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">farm&lt;PFV&gt;farm-LF=1IPL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">farm&lt;PFV&gt;farm-LV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">farm&lt;PFV&gt;farm-LV.NMLZ=1PL.INCL.GEN</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_143_W4M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -15135,9 +15135,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
             <M id="AtaNr-sowing_Kainu_S_143_W4M2">
                 <FORM kindOf="original">=ta'</FORM>
@@ -15325,9 +15325,9 @@
             <FORM kindOf="standard">k&lt;in&gt;aniq-an=nha'</FORM>
             <PHON kindOf="standard">kinaniqannħaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">吃&lt;完成&gt;吃-處焦=3PL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">吃&lt;PFV&gt;吃-LV=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃&lt;PFV&gt;吃-LV.NMLZ=3PL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">eat&lt;PFV&gt;eat-LF=3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat&lt;PFV&gt;eat-LV=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat&lt;PFV&gt;eat-LV.NMLZ=3PL.GEN</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_146_W2M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -15354,9 +15354,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
             <M id="AtaNr-sowing_Kainu_S_146_W2M2">
                 <FORM kindOf="original">=nha'</FORM>
@@ -16432,9 +16432,9 @@
             <FORM kindOf="standard">mamayah=nha'</FORM>
             <PHON kindOf="standard">mamajaħnħaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">旱地=3PL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">旱地=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">旱地=3PL.POSS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">dry.land=3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">dry.land=3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">dry.land=3PL.POSS</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_153_W14M0">
                 <FORM kindOf="original">mamayah</FORM>
                 <PHON kindOf="original">mamajaħ</PHON>
@@ -16451,9 +16451,9 @@
                 <FORM kindOf="standard">=nha'</FORM>
                 <PHON kindOf="standard">nħaʔ</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">3PL.屬格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">3PL.GEN</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">3PL.POSS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">3PL.POSS</TRANSL>
             </M>
         </W>
         <W id="AtaNr-sowing_Kainu_S_153_W15">
@@ -18018,9 +18018,9 @@
             <FORM kindOf="standard">p&lt;in&gt;tuwaw-an=ta'</FORM>
             <PHON kindOf="standard">pintuwawantaʔ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;播種-處焦=1PL.屬格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV=1PL.GEN</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;播種-LV.NMLZ=1PL.GEN</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;farm-LF=1IPL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;farm-LV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;farm-LV.NMLZ=1PL.INCL.GEN</TRANSL>
             <M id="AtaNr-sowing_Kainu_S_165_W24M0_0">
                 <FORM kindOf="original">-in-</FORM>
                 <PHON kindOf="original">in</PHON>
@@ -18047,9 +18047,9 @@
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV.NMLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LV.NMLZ</TRANSL>
             </M>
             <M id="AtaNr-sowing_Kainu_S_165_W24M2">
                 <FORM kindOf="original">=ta'</FORM>

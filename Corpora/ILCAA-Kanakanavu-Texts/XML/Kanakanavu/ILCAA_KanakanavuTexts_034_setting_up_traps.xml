@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 4, Text 12, Shigeru Tsuchida, printed pages 201-207, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0001">
         <FORM kindOf="original">tia=ku pu-a-iisua sua tia=pi=kia tanam r&lt;um&gt;a-riŋai miana.</FORM>
@@ -307,7 +307,7 @@
             <FORM kindOf="standard">na=kana'ua=maku</FORM>
             <PHON kindOf="standard">nakanaʔuamaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">late=brother=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">late=brother=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">late=brother=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0002_W007_M01">
                 <FORM kindOf="original">na</FORM>
                 <PHON kindOf="original">na</PHON>
@@ -330,7 +330,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0002_W008">
@@ -2285,7 +2285,7 @@
             <FORM kindOf="standard">na=kana'ua=maku</FORM>
             <PHON kindOf="standard">nakanaʔuamaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">late=brother=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">late=brother=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">late=brother=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0015_W003_M01">
                 <FORM kindOf="original">na</FORM>
                 <PHON kindOf="original">na</PHON>
@@ -2308,7 +2308,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0015_W004">
@@ -3897,14 +3897,14 @@
             <FORM kindOf="standard">ni-a-ru-aim=ku</FORM>
             <PHON kindOf="standard">nia[r|ɾ]uaimku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-A-RU-forget=1SG.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-A-RU-forget=1SG.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-A-RU-forget(AV)=1SG.NOM</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0027_W002_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0027_W002_M02">
                 <FORM kindOf="original">a</FORM>
@@ -3928,7 +3928,7 @@
                 <FORM kindOf="standard">aim</FORM>
                 <PHON kindOf="standard">aim</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">forget</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">forget</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">forget(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0027_W002_M05">
                 <FORM kindOf="original">=ku</FORM>
@@ -4415,7 +4415,7 @@
             <FORM kindOf="standard">paisi=maku</FORM>
             <PHON kindOf="standard">paisimaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">thigh=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">thigh=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">thigh=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0029_W009_M01">
                 <FORM kindOf="original">paisi</FORM>
                 <PHON kindOf="original">paiʂi</PHON>
@@ -4430,7 +4430,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -4502,7 +4502,7 @@
             <FORM kindOf="standard">'uvung-in</FORM>
             <PHON kindOf="standard">ʔuvuŋin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">trap.hole-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">trap.hole-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">trap.hole-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0030_W003_M01">
                 <FORM kindOf="original">ʔuvuŋ</FORM>
                 <PHON kindOf="original">ʔuvuŋ</PHON>
@@ -4517,7 +4517,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0030_W004">
@@ -4708,7 +4708,7 @@
             <FORM kindOf="standard">'aicur=aku</FORM>
             <PHON kindOf="standard">ʔaiʦu[r|ɾ]aku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">testicle=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">testicle=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">testicle=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0032_W004_M01">
                 <FORM kindOf="original">ʔaicur</FORM>
                 <PHON kindOf="original">ʔaiʦur</PHON>
@@ -4723,7 +4723,7 @@
                 <FORM kindOf="standard">=aku</FORM>
                 <PHON kindOf="standard">aku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -5574,7 +5574,7 @@
             <FORM kindOf="standard">mari-vecekai-ni</FORM>
             <PHON kindOf="standard">ma[r|ɾ]iveʦekaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">AV.ARI-middle-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV.ARI-middle-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV.ARI-middle-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0038_W006_M01">
                 <FORM kindOf="original">mari</FORM>
                 <PHON kindOf="original">mari</PHON>
@@ -5597,7 +5597,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0038_W007">
@@ -6297,7 +6297,7 @@
             <FORM kindOf="standard">'aicuru=mu</FORM>
             <PHON kindOf="standard">ʔaiʦu[r|ɾ]umu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">testicle=2PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">testicle=2PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">testicle=2PL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_034_SETTING_UP_TRAPS_S0043_W008_M01">
                 <FORM kindOf="original">ʔaicuru</FORM>
                 <PHON kindOf="original">ʔaiʦuru</PHON>
@@ -6312,7 +6312,7 @@
                 <FORM kindOf="standard">=mu</FORM>
                 <PHON kindOf="standard">mu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">2PL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">2PL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">2PL.POSS</TRANSL>
             </M>
         </W>
     </S>

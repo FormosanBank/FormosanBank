@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 4, Text 6, Shigeru Tsuchida, printed pages 161-167, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0001">
         <FORM kindOf="original" notes="Source parenthetical expanded under POL-026/POL-027; exact source and decision are in source_notation_audit.csv.">iiku makasi-ini ia, tee=pa=ku pu-a-iisua sua karianumai kisa-ən=ta.</FORM>
@@ -28,7 +28,7 @@
             <FORM kindOf="standard">makasi-ini</FORM>
             <PHON kindOf="standard">makasiini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">now-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">now-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">now-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0001_W002_M01">
                 <FORM kindOf="original">makasi</FORM>
                 <PHON kindOf="original">makaʂi</PHON>
@@ -43,7 +43,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0001_W003">
@@ -164,7 +164,7 @@
             <FORM kindOf="standard">kisa-en=ta</FORM>
             <PHON kindOf="standard">kisaenta</PHON>
             <TRANSL xml:lang="eng" kindOf="original">say-UV=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say-PV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">say-PV=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0001_W008_M01">
                 <FORM kindOf="original">kisa</FORM>
                 <PHON kindOf="original">kisa</PHON>
@@ -187,7 +187,7 @@
                 <FORM kindOf="standard">=ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -235,7 +235,7 @@
             <FORM kindOf="standard">makasi-ini</FORM>
             <PHON kindOf="standard">makasiini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">now-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">now-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">now-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0001-opt_W003_M01">
                 <FORM kindOf="original">makasi</FORM>
                 <PHON kindOf="original">makaʂi</PHON>
@@ -250,7 +250,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0001-opt_W004">
@@ -371,7 +371,7 @@
             <FORM kindOf="standard">kisa-en=ta</FORM>
             <PHON kindOf="standard">kisaenta</PHON>
             <TRANSL xml:lang="eng" kindOf="original">say-UV=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say-PV=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">say-PV=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0001-opt_W009_M01">
                 <FORM kindOf="original">kisa</FORM>
                 <PHON kindOf="original">kisa</PHON>
@@ -394,7 +394,7 @@
                 <FORM kindOf="standard">=ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -1190,7 +1190,7 @@
             <FORM kindOf="standard">makasi-ini</FORM>
             <PHON kindOf="standard">makasiini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">now-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">now-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">now-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0006_W002_M01">
                 <FORM kindOf="original">makasi</FORM>
                 <PHON kindOf="original">makaʂi</PHON>
@@ -1205,7 +1205,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0006_W003">
@@ -2692,7 +2692,7 @@
             <FORM kindOf="standard">canaa-ini</FORM>
             <PHON kindOf="standard">ʦanaaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">field-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">field-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">field-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0016_W002_M01">
                 <FORM kindOf="original">canaa</FORM>
                 <PHON kindOf="original">ʦanaa</PHON>
@@ -2707,7 +2707,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0016_W003">
@@ -2716,7 +2716,7 @@
             <FORM kindOf="standard">tu-'una'-iini</FORM>
             <PHON kindOf="standard">tuʔunaʔiini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">LOC-place-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC-place-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC-place-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0016_W003_M01">
                 <FORM kindOf="original">tu</FORM>
                 <PHON kindOf="original">tu</PHON>
@@ -2739,7 +2739,7 @@
                 <FORM kindOf="standard">iini</FORM>
                 <PHON kindOf="standard">iini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0016_W004">
@@ -3654,7 +3654,7 @@
             <FORM kindOf="standard">tuu-tasi'ar-ini</FORM>
             <PHON kindOf="standard">tuutasiʔa[r|ɾ]ini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">time-morning-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">time-morning-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">time-morning-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0022_W007_M01">
                 <FORM kindOf="original">tuu</FORM>
                 <PHON kindOf="original">tuu</PHON>
@@ -3677,7 +3677,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -4154,7 +4154,7 @@
             <FORM kindOf="standard">tina'an-in</FORM>
             <PHON kindOf="standard">tinaʔanin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">body-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">body-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">body-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0026_W004_M01">
                 <FORM kindOf="original">tinaʔan</FORM>
                 <PHON kindOf="original">tinaʔan</PHON>
@@ -4169,7 +4169,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0026_W005">
@@ -4250,7 +4250,7 @@
             <FORM kindOf="standard">tina'an-in</FORM>
             <PHON kindOf="standard">tinaʔanin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">body-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">body-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">body-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0026_W007_M01">
                 <FORM kindOf="original">tinaʔan</FORM>
                 <PHON kindOf="original">tinaʔan</PHON>
@@ -4265,7 +4265,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0026_W008">
@@ -4321,7 +4321,7 @@
             <FORM kindOf="standard">tina'an-in</FORM>
             <PHON kindOf="standard">tinaʔanin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">body-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">body-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">body-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0027_W002_M01">
                 <FORM kindOf="original">tinaʔan</FORM>
                 <PHON kindOf="original">tinaʔan</PHON>
@@ -4336,7 +4336,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0027_W003">
@@ -4401,7 +4401,7 @@
             <FORM kindOf="standard">rapat-ini</FORM>
             <PHON kindOf="standard">[r|ɾ]apatini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">skin-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">skin-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">skin-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0027_W006_M01">
                 <FORM kindOf="original">lapat</FORM>
                 <PHON kindOf="original">ɾapat</PHON>
@@ -4416,7 +4416,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0027_W007">
@@ -4512,7 +4512,7 @@
             <FORM kindOf="standard">tee-ini</FORM>
             <PHON kindOf="standard">teeini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">FUT-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0028_W002_M01">
                 <FORM kindOf="original">tee</FORM>
                 <PHON kindOf="original">tee</PHON>
@@ -4527,7 +4527,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0028_W003">
@@ -4672,7 +4672,7 @@
             <FORM kindOf="standard">ramuc-ini</FORM>
             <PHON kindOf="standard">[r|ɾ]amuʦini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">hand-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">hand-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">hand-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0028_W010_M01">
                 <FORM kindOf="original">ramuc</FORM>
                 <PHON kindOf="original">ramuʦ</PHON>
@@ -4687,7 +4687,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -6367,7 +6367,7 @@
             <FORM kindOf="standard">ta-skar-a-ini</FORM>
             <PHON kindOf="standard">taska[r|ɾ]aini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">LOC-inside-LOC-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC-inside-LOC-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC-inside-LOC-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0036_W013_M01">
                 <FORM kindOf="original">ta</FORM>
                 <PHON kindOf="original">ta</PHON>
@@ -6398,7 +6398,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -6517,7 +6517,7 @@
             <FORM kindOf="standard">kaa-mang-mang-te'ai-ini=naku</FORM>
             <PHON kindOf="standard">kaamaŋmaŋteʔaiininaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">make-RED-MANG-shorten-3.GEN=1SG.AGT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">make-RED-MANG-shorten-3.GEN=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">make-RED-MANG-shorten-3.POSS=1SG.GEN</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0038_W001_M01">
                 <FORM kindOf="original">kaa</FORM>
                 <PHON kindOf="original">kaa</PHON>
@@ -6556,7 +6556,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0038_W001_M06">
                 <FORM kindOf="original">=naku</FORM>
@@ -6781,7 +6781,7 @@
             <FORM kindOf="standard">ciausoo=maku</FORM>
             <PHON kindOf="standard">ʦiausoomaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">professor=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">professor=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">professor=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0038_W011_M01">
                 <FORM kindOf="original">ciausoo</FORM>
                 <PHON kindOf="original">tʂiausoo</PHON>
@@ -6796,7 +6796,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0038_W012">
@@ -7562,7 +7562,7 @@
             <FORM kindOf="standard">mang-te'ai-in=naku=kan</FORM>
             <PHON kindOf="standard">maŋteʔaiinnakukan</PHON>
             <TRANSL xml:lang="eng" kindOf="original">MANG-shorten-3.GEN=1SG.GEN=said</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">MANG-shorten-3.GEN=1SG.GEN=said</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">MANG-shorten-3.POSS=1SG.GEN=said</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0041_W002_M01">
                 <FORM kindOf="original">maŋ</FORM>
                 <PHON kindOf="original">maŋ</PHON>
@@ -7585,7 +7585,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0041_W002_M04">
                 <FORM kindOf="original">=naku</FORM>
@@ -7682,7 +7682,7 @@
             <FORM kindOf="standard">man-te'ai-in=naku</FORM>
             <PHON kindOf="standard">manteʔaiinnaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">MAN-shorten-3.AGT=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">MAN-shorten-3.GEN=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">MAN-shorten-3.POSS=1SG.GEN</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0041_W007_M01">
                 <FORM kindOf="original">man</FORM>
                 <PHON kindOf="original">man</PHON>
@@ -7705,7 +7705,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.AGT</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_028_PANGOLIN_II_S0041_W007_M04">
                 <FORM kindOf="original">=naku</FORM>

@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 4, Text 20, Shigeru Tsuchida, printed pages 234-239, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0001">
         <FORM kindOf="original">tee=ku pu-a-iisua sua t&lt;in&gt;uturu=cu=maku chiausou=maku.</FORM>
@@ -124,7 +124,7 @@
             <FORM kindOf="standard">chiausou=maku</FORM>
             <PHON kindOf="standard">ʦhiausoumaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">professor=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">professor=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">professor=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0001_W005_M01">
                 <FORM kindOf="original">chiausou</FORM>
                 <PHON kindOf="original">ʦhiausou</PHON>
@@ -139,7 +139,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -648,7 +648,7 @@
             <FORM kindOf="standard">vanai-ni</FORM>
             <PHON kindOf="standard">vanaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">reason-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">reason-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">reason-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0005_W002_M01">
                 <FORM kindOf="original">vanai</FORM>
                 <PHON kindOf="original">vanai</PHON>
@@ -663,7 +663,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0005_W003">
@@ -1133,7 +1133,7 @@
             <FORM kindOf="standard">vanai-n</FORM>
             <PHON kindOf="standard">vanain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">reason-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">reason-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">reason-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0008_W002_M01">
                 <FORM kindOf="original">vanai</FORM>
                 <PHON kindOf="original">vanai</PHON>
@@ -1148,7 +1148,7 @@
                 <FORM kindOf="standard">n</FORM>
                 <PHON kindOf="standard">n</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0008_W003">
@@ -1276,7 +1276,7 @@
             <FORM kindOf="standard">tuncu-nni</FORM>
             <PHON kindOf="standard">tunʦunni</PHON>
             <TRANSL xml:lang="eng" kindOf="original">fish.poison-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">fish.poison-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">fish.poison-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0009_W002_M01">
                 <FORM kindOf="original">tuncu</FORM>
                 <PHON kindOf="original">tunʦu</PHON>
@@ -1291,7 +1291,7 @@
                 <FORM kindOf="standard">nni</FORM>
                 <PHON kindOf="standard">nni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0009_W003">
@@ -1643,7 +1643,7 @@
             <FORM kindOf="standard">a-pa-taa-nganai-ni</FORM>
             <PHON kindOf="standard">apataaŋanaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">IRR-CAUS-HUM-name-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IRR-CAUS.AV-HUM-name-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">IRR-CAUS.AV-HUM-name-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0010_W008_M01">
                 <FORM kindOf="original">a</FORM>
                 <PHON kindOf="original">a</PHON>
@@ -1682,7 +1682,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0010_W009">
@@ -1818,7 +1818,7 @@
             <FORM kindOf="standard">nganai-n</FORM>
             <PHON kindOf="standard">ŋanain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">name-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">name-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">name-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0011_W006_M01">
                 <FORM kindOf="original">ŋanai</FORM>
                 <PHON kindOf="original">ŋanai</PHON>
@@ -1833,7 +1833,7 @@
                 <FORM kindOf="standard">n</FORM>
                 <PHON kindOf="standard">n</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0011_W007">
@@ -1905,7 +1905,7 @@
             <FORM kindOf="standard">a-pa-taa-nganai-n</FORM>
             <PHON kindOf="standard">apataaŋanain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">IRR-CAUS-HUM-name-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">IRR-CAUS.AV-HUM-name-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">IRR-CAUS.AV-HUM-name-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0012_W002_M01">
                 <FORM kindOf="original">a</FORM>
                 <PHON kindOf="original">a</PHON>
@@ -1944,7 +1944,7 @@
                 <FORM kindOf="standard">n</FORM>
                 <PHON kindOf="standard">n</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0012_W003">
@@ -2064,7 +2064,7 @@
             <FORM kindOf="standard">sa-sepat-ini</FORM>
             <PHON kindOf="standard">sasepatini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">RED-four-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">RED-four-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED-four-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0013_W002_M01">
                 <FORM kindOf="original">sa</FORM>
                 <PHON kindOf="original">sa</PHON>
@@ -2087,7 +2087,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0013_W003">
@@ -2144,14 +2144,14 @@
             <FORM kindOf="standard">ni-maka-pusa-n=ku</FORM>
             <PHON kindOf="standard">nimakapusanku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-times-two-ORD=1SG.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-times-two-ORD=1SG.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-times(AV)-two-ORD=1SG.NOM</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0013_W006_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0013_W006_M02">
                 <FORM kindOf="original">maka</FORM>
@@ -2159,7 +2159,7 @@
                 <FORM kindOf="standard">maka</FORM>
                 <PHON kindOf="standard">maka</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">times</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">times</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">times(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0013_W006_M03">
                 <FORM kindOf="original">pusa</FORM>
@@ -2454,7 +2454,7 @@
             <FORM kindOf="standard">mu-sikar-a-ini</FORM>
             <PHON kindOf="standard">musika[r|ɾ]aini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">AV.go-inside-LOC-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">go(AV)-inside-LOC-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">go(AV)-inside-LOC-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0015_W006_M01">
                 <FORM kindOf="original">mu</FORM>
                 <PHON kindOf="original">mu</PHON>
@@ -2485,7 +2485,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0015_W007">
@@ -3424,14 +3424,14 @@
             <FORM kindOf="standard">t&lt;in&gt;mana=cu=kamu</FORM>
             <PHON kindOf="standard">tinmanaʦukamu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">hear&lt;PFV&gt;=COS=2PL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">hear&lt;PFV.PV&gt;=COS=2PL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">hear(AV)&lt;PFV&gt;=COS=2PL.NOM</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0021_W003_M01">
                 <FORM kindOf="original">t-mana</FORM>
                 <PHON kindOf="original">tmana</PHON>
                 <FORM kindOf="standard">t-mana</FORM>
                 <PHON kindOf="standard">tmana</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">hear</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">hear</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">hear(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0021_W003_M02">
                 <FORM kindOf="original">-in-</FORM>
@@ -3439,7 +3439,7 @@
                 <FORM kindOf="standard">-in-</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV.PV&gt;</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0021_W003_M03">
                 <FORM kindOf="original">=cu</FORM>
@@ -4863,7 +4863,7 @@
             <FORM kindOf="standard">nganai-n</FORM>
             <PHON kindOf="standard">ŋanain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">name-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">name-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">name-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0030_W005_M01">
                 <FORM kindOf="original">ŋanai</FORM>
                 <PHON kindOf="original">ŋanai</PHON>
@@ -4878,7 +4878,7 @@
                 <FORM kindOf="standard">n</FORM>
                 <PHON kindOf="standard">n</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -5140,7 +5140,7 @@
             <FORM kindOf="standard">vanai-n</FORM>
             <PHON kindOf="standard">vanain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">reason-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">reason-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">reason-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0033_W001_M01">
                 <FORM kindOf="original">vanai</FORM>
                 <PHON kindOf="original">vanai</PHON>
@@ -5155,7 +5155,7 @@
                 <FORM kindOf="standard">n</FORM>
                 <PHON kindOf="standard">n</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_042_A_DANGEROUS_NARROW_STREAM_WITH_WHITE_STONES_S0033_W002">

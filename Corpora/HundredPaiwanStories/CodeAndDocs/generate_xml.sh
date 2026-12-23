@@ -288,6 +288,13 @@ done
         --path XML \
         --table "$BANK/Glossing/ConversionTables/HundredPaiwanStories.tsv" \
         --rules "$BANK/Glossing/ConversionTables/HundredPaiwanStories.rules.tsv" --write
+
+    # Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/HundredPaiwanStories.tsv
+    # (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+    # At this step the files sit directly in XML/ (they move to XML/Paiwan/ later), so the registry names them without the folder.
+    "$PYTHON_BIN" "$BANK/QC/glossing/apply_gloss_items.py" \
+        --path XML \
+        --registry "$BANK/Glossing/ItemRegistry/HundredPaiwanStories.tsv" --write
 )
 
 "$PYTHON_BIN" - "$BUILD_ROOT/reports" <<'PY'

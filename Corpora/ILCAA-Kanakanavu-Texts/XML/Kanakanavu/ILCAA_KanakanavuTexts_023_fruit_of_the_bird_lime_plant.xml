@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 4, Text 1, Shigeru Tsuchida, printed pages 141-145, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001">
         <FORM kindOf="original">taavalaʔ-a maamia si tee=ku pu-a-iisua si-pu-ʔucipi=kani ʔənnaŋ si ni-i-vatu sua chiausou=maku iisi. sense=maku ni-ara-anai ara-caini, tokio ma-kaasi sian.</FORM>
@@ -196,14 +196,14 @@
             <FORM kindOf="standard">ni-i-vatu</FORM>
             <PHON kindOf="standard">niivatu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-I-come</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-I-come</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-I-come(AV)</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W009_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W009_M02">
                 <FORM kindOf="original">i</FORM>
@@ -219,7 +219,7 @@
                 <FORM kindOf="standard">vatu</FORM>
                 <PHON kindOf="standard">vatu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come(AV)</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W010">
@@ -244,7 +244,7 @@
             <FORM kindOf="standard">chiausou=maku</FORM>
             <PHON kindOf="standard">ʦhiausoumaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">professor=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">professor=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">professor=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W011_M01">
                 <FORM kindOf="original">chiausou</FORM>
                 <PHON kindOf="original">ʦhiausou</PHON>
@@ -259,7 +259,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W012">
@@ -284,7 +284,7 @@
             <FORM kindOf="standard">sense=maku</FORM>
             <PHON kindOf="standard">sensemaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">teacher=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">teacher=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">teacher=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W013_M01">
                 <FORM kindOf="original">sense</FORM>
                 <PHON kindOf="original">sense</PHON>
@@ -299,7 +299,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W014">
@@ -308,14 +308,14 @@
             <FORM kindOf="standard">ni-ara-anai</FORM>
             <PHON kindOf="standard">nia[r|ɾ]aanai</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-come-from</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-come-from</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-come(AV)-from</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W014_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W014_M02">
                 <FORM kindOf="original">ara</FORM>
@@ -323,7 +323,7 @@
                 <FORM kindOf="standard">ara</FORM>
                 <PHON kindOf="standard">a[r|ɾ]a</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0001_W014_M03">
                 <FORM kindOf="original">anai</FORM>
@@ -491,7 +491,7 @@
             <FORM kindOf="standard">kaari=mita</FORM>
             <PHON kindOf="standard">kaa[r|ɾ]imita</PHON>
             <TRANSL xml:lang="eng" kindOf="original">word=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">word=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">word=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0002_W004_M01">
                 <FORM kindOf="original">kaari</FORM>
                 <PHON kindOf="original">kaari</PHON>
@@ -506,7 +506,7 @@
                 <FORM kindOf="standard">=mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0002_W005">
@@ -586,14 +586,14 @@
             <FORM kindOf="standard">ni-i-vatu</FORM>
             <PHON kindOf="standard">niivatu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-I-come</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-I-come</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-I-come(AV)</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0003_W003_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0003_W003_M02">
                 <FORM kindOf="original">i</FORM>
@@ -609,7 +609,7 @@
                 <FORM kindOf="standard">vatu</FORM>
                 <PHON kindOf="standard">vatu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come(AV)</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0003_W004">
@@ -1660,7 +1660,7 @@
             <FORM kindOf="standard">pu-'ucip-in=cu</FORM>
             <PHON kindOf="standard">puʔuʦipinʦu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">do-cook-3.GEN=COS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">do-cook-3.GEN=COS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">do-cook-3.POSS=COS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0009_W004_M01">
                 <FORM kindOf="original">pu</FORM>
                 <PHON kindOf="original">pu</PHON>
@@ -1683,7 +1683,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0009_W004_M04">
                 <FORM kindOf="original">=cu</FORM>
@@ -2973,7 +2973,7 @@
             <FORM kindOf="standard">canum-ini</FORM>
             <PHON kindOf="standard">ʦanumini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">water-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">water-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">water-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0016_W002_M01">
                 <FORM kindOf="original">canum</FORM>
                 <PHON kindOf="original">ʦanum</PHON>
@@ -2988,7 +2988,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0016_W003">
@@ -3515,7 +3515,7 @@
             <FORM kindOf="standard">rapati-ini</FORM>
             <PHON kindOf="standard">[r|ɾ]apatiini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">shell-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">shell-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">shell-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0018_W002_M01">
                 <FORM kindOf="original">lapati</FORM>
                 <PHON kindOf="original">ɾapati</PHON>
@@ -3530,7 +3530,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0018_W003">
@@ -4822,7 +4822,7 @@
             <FORM kindOf="standard">ise'-en-ni</FORM>
             <PHON kindOf="standard">iseʔenni</PHON>
             <TRANSL xml:lang="eng" kindOf="original">release-UV-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">release-PV-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">release-PV-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_023_FRUIT_OF_THE_BIRD_LIME_PLANT_S0023_W011_M01">
                 <FORM kindOf="original">isəʔ</FORM>
                 <PHON kindOf="original">isəʔ</PHON>
@@ -4845,7 +4845,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>

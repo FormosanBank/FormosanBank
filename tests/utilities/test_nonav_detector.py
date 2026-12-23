@@ -149,3 +149,70 @@ def test_retrain_still_stops_on_a_word_missing_from_its_file(root):
     with pytest.raises(SystemExit) as e:
         N.train(root, _rows((SEEDIQ, "S1W1"), (rel, "G9W9")))
     assert "1 listed word(s) not found" in str(e.value) and "G9W9" in str(e.value)
+
+
+# ---- maintainer 2026-12-22: nominalised and relativised words; genitives that belong to a nominalisation
+def _wd(form, morphs, lang="Seediq"):
+    return {"form": form, "gloss": None, "morphs": morphs, "lang": lang, "id": form}
+
+
+def test_nominalised_words_are_never_training_words_and_relativised_words_are():
+    assert N.gold(_wd("ni-kun", [("ni", "PFV.PV"), ("kun", "eat")])) == "nonAV"
+    assert N.gold(_wd("ni-kun-an", [("ni", "PFV.NMLZ"), ("kun", "eat"), ("an", "PV.NMLZ")])) is None
+    # maintainer 2026-12-22: "I changed my mind about REL. Those stay in our analyses."
+    assert N.gold(_wd("ni-kun-a", [("ni", "PFV.PV"), ("kun", "eat"), ("a", "REL")])) == "nonAV"
+    assert N.gold(_wd("m-kan=ay", [("m", "AV"), ("kan", "eat"), ("ay", "關係詞")])) == "AV"
+
+
+def test_genitive_on_a_nominalised_word_is_hidden_but_not_on_other_words():
+    ws = [_wd("kita-an", [("kita", "see"), ("an", "LV")]),
+          _wd("qan-an-ku", [("qan", "eat"), ("an", "NMLZ"), ("ku", "1SG.GEN")]),
+          _wd("laqi=na", [("laqi", "child"), ("na", "3SG.GEN")])]
+    out = N.mask_nmlz(ws, 0, "Seediq")
+    assert out[1]["morphs"][2] == ("ku", "1SG.POSSR")          # on the nominalised word: hidden
+    assert out[2]["morphs"][1] == ("na", "3SG.GEN")            # on an ordinary noun: this rule leaves it
+    assert N.mask_nmlz(ws, 1, "Seediq")[1]["morphs"][2] == ("ku", "1SG.GEN")   # the word being tested is never touched
+
+
+def test_separate_clitic_after_a_nominalised_word_is_hidden():
+    ws = [_wd("matas", [("matas", "write(AV)")], "Truku"),
+          _wd("rnisuh", [("r", ""), ("n", "<NMLZ>"), ("isuh", "brush")], "Truku"),
+          _wd("=mu", [("=mu", "1SG.GEN")], "Truku"),
+          _wd("na", [("na", "GEN")], "Truku")]
+    out = N.mask_nmlz(ws, 0, "Truku")
+    assert out[2]["morphs"] == [("=mu", "1SG.POSSR")]
+    assert out[3]["morphs"] == [("na", "GEN")]                 # a case marker word after it is not a clitic: kept
+
+
+def test_detect_reports_na_for_a_nominalised_word_and_classifies_a_relativised_one(tmp_path):
+    rel = _file(tmp_path, "Corpora/Toy/XML/Seediq/rel.xml", "trv", [
+        ("R1", [("R1W1", "kita-an=na", "see-LV=3SG.GEN")]),
+        ("R2", [("R2W1", "kita-an=na", "see-REL=3SG.GEN")]),
+        ("R3", [("R3W1", "kita-an=na", "see-NMLZ=3SG.GEN")])])
+    rows = [{"path": rel, "w_id": w} for w in ("R1W1", "R2W1", "R3W1")]
+    out = {r["w_id"]: r for r in N.detect(rows, tmp_path, MODEL)}
+    assert out["R1W1"]["hard"] == 1
+    assert out["R2W1"]["hard"] == 1 and out["R2W1"]["na_reason"] == ""       # relativised: classified like any verb
+    assert out["R3W1"]["hard"] == "NA" and out["R3W1"]["soft"] == "NA"
+    assert out["R3W1"]["na_reason"] == "nominalised word"
+
+
+# ---- maintainer 2026-12-22: forms whose doer is genitive whatever the voice
+def test_yami_ka_forms_are_never_flagged():
+    ka = _wd("ka-kjit", [("ka", "VF"), ("kjit", "dry")], "tao")
+    plain = _wd("kan-en", [("kan", "eat"), ("en", "PV")], "tao")
+    assert N.genitive_is_no_evidence(ka, "tao") and not N.genitive_is_no_evidence(plain, "tao")
+    assert not N.genitive_is_no_evidence(_wd("ka-kan", [("ka", "KA"), ("kan", "eat")], "ami"), "ami")   # Yami only
+    ws = [ka, _wd("mo", [("mo", "2SG.GEN")], "tao")]
+    assert N.fire(ws, 0, "tao") == set()
+
+
+def test_amis_sakizaya_pi_forms_without_a_non_actor_voice_are_never_flagged():
+    for L in ("ami", "szy"):
+        assert N.genitive_is_no_evidence(_wd("pi-palo", [("pi", "PI"), ("palo", "hit")], L), L)
+        assert N.genitive_is_no_evidence(_wd("pi-tiik", [("pi", "AV.NFIN"), ("tiik", "hit")], L), L)
+        # pi- inside a non-actor form: the other affix carries the voice, so the word is tested as before
+        assert not N.genitive_is_no_evidence(_wd("sa-pi-letek", [("sa", "OV"), ("pi", "PI"), ("letek", "chop")], L), L)
+        assert not N.genitive_is_no_evidence(_wd("pi-nanum-an", [("pi", "LV"), ("nanum", "water"), ("an", "LV")], L), L)
+        assert not N.genitive_is_no_evidence(_wd("mi-palo", [("mi", "AV"), ("palo", "hit")], L), L)   # no pi-
+    assert not N.genitive_is_no_evidence(_wd("pi-palo", [("pi", "PI"), ("palo", "hit")], "ckv"), "ckv")   # other languages

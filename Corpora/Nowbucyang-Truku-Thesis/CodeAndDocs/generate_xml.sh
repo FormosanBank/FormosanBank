@@ -34,6 +34,12 @@ cp "$STAGE/CodeAndDocs/manual_edits.md" "$HERE/manual_edits.md"
     --table "$FB/Glossing/ConversionTables/Nowbucyang-Truku-Thesis.tsv" \
     --rules "$FB/Glossing/ConversionTables/Nowbucyang-Truku-Thesis.rules.tsv" --write
 
+# Per-item gloss registry, after every other gloss step: Glossing/ItemRegistry/Nowbucyang-Truku-Thesis.tsv
+# (single standard glosses no table row or rule can decide; stops if a row no longer matches)
+"$PY" "$FB/QC/glossing/apply_gloss_items.py" \
+    --path "$BUILD" \
+    --registry "$FB/Glossing/ItemRegistry/Nowbucyang-Truku-Thesis.tsv" --write
+
 cp "$STAGE/CodeAndDocs/data/processed/"*.csv "$REPORTS/"
 cp "$STAGE/CodeAndDocs/data/processed/"*.txt "$REPORTS/"
 find "$BUILD" -name '*warnings.csv' -exec mv {} "$REPORTS/" \;

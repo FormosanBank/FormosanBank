@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 3, Text 11, Paul Jen-kuei Li, printed pages 136-140, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0001">
         <FORM kindOf="original">masini-a tee=ku pu-ʔə-ʔəna pu-a-iisua cau tipari</FORM>
@@ -441,7 +441,7 @@
             <FORM kindOf="standard">tu-'una-in</FORM>
             <PHON kindOf="standard">tuʔunain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">LOC-live-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC-live-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC-live-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0004_W003_M01">
                 <FORM kindOf="original">tu</FORM>
                 <PHON kindOf="original">tu</PHON>
@@ -464,7 +464,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0004_W004">
@@ -584,7 +584,7 @@
             <FORM kindOf="standard">tu-'una-in</FORM>
             <PHON kindOf="standard">tuʔunain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">LOC-live-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC-live-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC-live-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0005_W005_M01">
                 <FORM kindOf="original">tu</FORM>
                 <PHON kindOf="original">tu</PHON>
@@ -607,7 +607,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0005_W006">
@@ -2652,7 +2652,7 @@
             <FORM kindOf="standard">ramuc-ini</FORM>
             <PHON kindOf="standard">[r|ɾ]amuʦini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">hand-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">hand-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">hand-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0017_W002_M01">
                 <FORM kindOf="original">ramuc</FORM>
                 <PHON kindOf="original">ramuʦ</PHON>
@@ -2667,7 +2667,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0017_W003">
@@ -3535,14 +3535,14 @@
             <FORM kindOf="standard">ni-vatu</FORM>
             <PHON kindOf="standard">nivatu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-come</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-come</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-come(AV)</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0022_W003_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0022_W003_M02">
                 <FORM kindOf="original">vatu</FORM>
@@ -3550,7 +3550,7 @@
                 <FORM kindOf="standard">vatu</FORM>
                 <PHON kindOf="standard">vatu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come(AV)</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0022_W004">
@@ -3662,7 +3662,7 @@
             <FORM kindOf="standard">pa-kari-ini</FORM>
             <PHON kindOf="standard">paka[r|ɾ]iini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">say-word-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say-word-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">say-word-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0023_W001_M01">
                 <FORM kindOf="original">pa</FORM>
                 <PHON kindOf="original">pa</PHON>
@@ -3685,7 +3685,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0023_W002">
@@ -3742,14 +3742,14 @@
             <FORM kindOf="standard">ni-ku-ca'ania=cu=kara=kasu</FORM>
             <PHON kindOf="standard">nikuʦaʔaniaʦuka[r|ɾ]akasu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-eat-lunch=COS=Q=2SG.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-eat-lunch=COS=Q=2SG.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-eat(AV)-lunch=COS=Q=2SG.NOM</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0023_W005_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0023_W005_M02">
                 <FORM kindOf="original">ku</FORM>
@@ -3757,7 +3757,7 @@
                 <FORM kindOf="standard">ku</FORM>
                 <PHON kindOf="standard">ku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0023_W005_M03">
                 <FORM kindOf="original">caʔania</FORM>
@@ -4322,7 +4322,7 @@
             <FORM kindOf="standard">kaen-a</FORM>
             <PHON kindOf="standard">kaena</PHON>
             <TRANSL xml:lang="eng" kindOf="original">eat-NMLZ</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat-NMLZ</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat-REL</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0027_W004_M01">
                 <FORM kindOf="original">kaən</FORM>
                 <PHON kindOf="original">kaən</PHON>
@@ -4337,7 +4337,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NMLZ</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">NMLZ</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">REL</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0027_W005">
@@ -4545,7 +4545,7 @@
             <FORM kindOf="standard">ta-tupuru-a-in</FORM>
             <PHON kindOf="standard">tatupu[r|ɾ]uain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">LOC-sit-LV-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC-sit-LV-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC-sit-LV-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0028_W003_M01">
                 <FORM kindOf="original">ta</FORM>
                 <PHON kindOf="original">ta</PHON>
@@ -4576,7 +4576,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -4990,7 +4990,7 @@
             <FORM kindOf="standard">kaen-a</FORM>
             <PHON kindOf="standard">kaena</PHON>
             <TRANSL xml:lang="eng" kindOf="original">eat-NMLZ</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat-NMLZ</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat-REL</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0031_W007_M01">
                 <FORM kindOf="original">kaən</FORM>
                 <PHON kindOf="original">kaən</PHON>
@@ -5005,7 +5005,7 @@
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">NMLZ</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">NMLZ</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">REL</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_022_THE_GIANT_S0031_W008">

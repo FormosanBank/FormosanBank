@@ -25,7 +25,10 @@ class CorrectTextGlossesTests(unittest.TestCase):
             for word in ET.parse(path).getroot().iter("W"):
                 if word.find('TRANSL[@kindOf="standard"]') is not None:
                     found[word.get("id")] = [(t.get("kindOf"), t.text) for t in word.findall("TRANSL")]
-        self.assertEqual(found, EXPECTED)
+        # the possessive words of text_possessive_glosses.tsv carry a standard gloss too (their own test:
+        # test_text_possessive_glosses.py); every other standard gloss must be one of the three corrections
+        possessive = {i for i, glosses in found.items() if glosses[1][1].endswith("POSS")}
+        self.assertEqual({i: g for i, g in found.items() if i not in possessive}, EXPECTED)
 
     def test_refuses_a_word_already_corrected(self):
         with tempfile.TemporaryDirectory() as tmp:

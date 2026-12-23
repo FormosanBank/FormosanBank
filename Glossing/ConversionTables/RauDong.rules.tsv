@@ -6,8 +6,6 @@ pattern	replacement	description
 x(CODE)	RULE7-PARENS	maintainer 2026-11-15 (unvoiced-verbs audit, unv_notation_r4 "Rule 7 (see(AV)), with an exception to the 2026-11-11 parentheses ruling…"; unv_tool_r5 "Yes, as described"): a parenthesis attached to a gloss and holding only codes (die(AV), 打（AF）) is a Leipzig Rule 7 category — converted, not residue
 [()\[\]（）]	INVESTIGATE	maintainer rules-review 2026-11-11: parens/brackets shouldn't be in glosses; flag occurrences
 …	RESIDUE	anything unsegmentable is copied verbatim and listed in the residue report
-end&=kavos-an	CONTEXT-ADD→LV	maintainer 2026-11-15 (unvoiced-verbs audit, unv_same_stem_r3): "Only when the stem is voice-glossed at least 3 times AND at least twice as often as it is not voice-glossed."
-be_at&=yan-an	CONTEXT-ADD→LV	maintainer 2026-11-15 (unvoiced-verbs audit, unv_same_stem_r3): "Only when the stem is voice-glossed at least 3 times AND at least twice as often as it is not voice-glossed."
 1.S	ATOMS→1SG	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p2: chose "Apply"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)
 1.P	ATOMS→1PL	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p2: chose "Apply"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)
 2.S	ATOMS→2SG	maintainer 2026-11-27, pronoun glosses page (NSfDfqWnj1j6R3vhD2ei3x), card p2: chose "Apply"; "I prefer 2SG and 2PL to you.SG and you.PL. Same for 1SG and 1PL and 3SG and 3PL." (chat)
@@ -36,3 +34,15 @@ SV&ma&bsoy	CONTEXT-CONVERT→STAT.AV	"maintainer 2026-11-29 (double-duty page B8
 靜態&ma&bsoy	CONTEXT-CONVERT→STAT.AV	"maintainer 2026-11-29 (double-duty page B8, round 14): ""Ruled: STAT, the grammar's 主事焦點.靜態 roots -> STAT.AV / Ruled: Leave the rest as is."" — roots teneng/rahet/lahet/gza/viay/cimoy/bsoy on ma- hosts; &ma keeps a- hosts out"
 地名(烘柴架）	WHOLE-GLOSS→烘柴架(PN)	maintainer 2026-12-16, infix-gloss page round 4, card 3 (Jiminapala, text 20 sentence 9): "Write it word(CODE): 烘柴架(PN), heating_rack(PN)"
 PLN(heating_rack)	WHOLE-GLOSS→heating_rack(PN)	maintainer 2026-12-16, infix-gloss page round 4, card 3 (Jiminapala, text 20 sentence 9): "Write it word(CODE): 烘柴架(PN), heating_rack(PN)"
+1.P.GEN.INCL	ATOMS→1PL.INCL.GEN	"maintainer 2026-12-21, possessive-vs-genitive page (FVjo46TJp7rnCsJWpwkxYd), round 9, card raudong-order-r8: chose ""Reorder INCL and EXCL on every form of the corpus (suggested)""; his round 8 note on card tao-rd: ""1PL.NOM.INCL -> 1PL.INCL.NOM / 1PL.GEN.INCL -> 1PL.INCL.GEN"""
+1.P.GEN.EXCL	ATOMS→1PL.EXCL.GEN	same ruling as 1.P.GEN.INCL
+1.P.NOM.INCL	ATOMS→1PL.INCL.NOM	same ruling as 1.P.GEN.INCL
+1.P.NOM.EXCL	ATOMS→1PL.EXCL.NOM	same ruling as 1.P.GEN.INCL
+1.P.LOC.INCL	ATOMS→1PL.INCL.LOC	same ruling as 1.P.GEN.INCL
+1.P.LOC.EXCL	ATOMS→1PL.EXCL.LOC	same ruling as 1.P.GEN.INCL
+我們.屬格.含	ATOMS→1PL.INCL.GEN	same ruling as 1.P.GEN.INCL
+我們.屬格.除	ATOMS→1PL.EXCL.GEN	same ruling as 1.P.GEN.INCL
+我們.主格.含	ATOMS→1PL.INCL.NOM	same ruling as 1.P.GEN.INCL
+我們.主格.除	ATOMS→1PL.EXCL.NOM	same ruling as 1.P.GEN.INCL
+我們.處格.含	ATOMS→1PL.INCL.LOC	same ruling as 1.P.GEN.INCL
+我們.處格.除	ATOMS→1PL.EXCL.LOC	same ruling as 1.P.GEN.INCL

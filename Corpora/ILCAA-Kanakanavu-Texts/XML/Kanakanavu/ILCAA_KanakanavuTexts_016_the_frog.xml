@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 3, Text 5, Paul Jen-kuei Li, printed pages 109-110, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0001">
         <FORM kindOf="original">ʔuuna=kani miana ma-maruraŋ mata-cuvu-cuvuŋu kara-paʔici.</FORM>
@@ -211,7 +211,7 @@
             <FORM kindOf="standard">mia-ranau-ini</FORM>
             <PHON kindOf="standard">mia[r|ɾ]anauini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">DUR-after.a.while-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">DUR-after.a.while-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">DUR-after.a.while-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0002_W004_M01">
                 <FORM kindOf="original">mia</FORM>
                 <PHON kindOf="original">mia</PHON>
@@ -234,7 +234,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0002_W005">
@@ -616,7 +616,7 @@
             <FORM kindOf="standard">vuuku=mu</FORM>
             <PHON kindOf="standard">vuukumu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">cloth=2PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">cloth=2PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">cloth=2PL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0005_W003_M01">
                 <FORM kindOf="original">vuuku</FORM>
                 <PHON kindOf="original">vuuku</PHON>
@@ -631,7 +631,7 @@
                 <FORM kindOf="standard">=mu</FORM>
                 <PHON kindOf="standard">mu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">2PL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">2PL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">2PL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0005_W004">
@@ -927,7 +927,7 @@
             <FORM kindOf="standard">tanasa-an=mia</FORM>
             <PHON kindOf="standard">tanasaanmia</PHON>
             <TRANSL xml:lang="eng" kindOf="original">house-LOC=1EXCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">house-LOC=1PL.EXCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">house-LOC=1PL.EXCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0006_W009_M01">
                 <FORM kindOf="original">tanasa</FORM>
                 <PHON kindOf="original">tanasa</PHON>
@@ -950,7 +950,7 @@
                 <FORM kindOf="standard">=mia</FORM>
                 <PHON kindOf="standard">mia</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1EXCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.EXCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.EXCL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0006_W010">
@@ -1602,7 +1602,7 @@
             <FORM kindOf="standard">vuuku-ini</FORM>
             <PHON kindOf="standard">vuukuini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">cloth-3PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">cloth-3PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">cloth-3PL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0011_W003_M01">
                 <FORM kindOf="original">vuuku</FORM>
                 <PHON kindOf="original">vuuku</PHON>
@@ -1617,7 +1617,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3PL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3PL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3PL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0011_W004">
@@ -1856,7 +1856,7 @@
             <FORM kindOf="standard">navungu=mu</FORM>
             <PHON kindOf="standard">navuŋumu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">head=2PL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">head=2PL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">head=2PL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_016_THE_FROG_S0013_W003_M01">
                 <FORM kindOf="original">navuŋu</FORM>
                 <PHON kindOf="original">navuŋu</PHON>
@@ -1871,7 +1871,7 @@
                 <FORM kindOf="standard">=mu</FORM>
                 <PHON kindOf="standard">mu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">2PL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">2PL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">2PL.POSS</TRANSL>
             </M>
         </W>
     </S>

@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 4, Text 9, Shigeru Tsuchida, printed pages 183-191, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0001">
         <FORM kindOf="original">ʔuuna=kani caau miana.</FORM>
@@ -235,7 +235,7 @@
             <FORM kindOf="standard">saruanai-ni=kani</FORM>
             <PHON kindOf="standard">sa[r|ɾ]uanainikani</PHON>
             <TRANSL xml:lang="eng" kindOf="original">man-3.GEN=said</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">man-3.GEN=said</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">man-3.POSS=said</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0002_W009_M01">
                 <FORM kindOf="original">saruanai</FORM>
                 <PHON kindOf="original">saruanai</PHON>
@@ -250,7 +250,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0002_W009_M03">
                 <FORM kindOf="original">=kani</FORM>
@@ -402,7 +402,7 @@
             <FORM kindOf="standard">'ucang-ini</FORM>
             <PHON kindOf="standard">ʔuʦaŋini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">spouse-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0003_W002_M01">
                 <FORM kindOf="original">ʔucaŋ</FORM>
                 <PHON kindOf="original">ʔuʦaŋ</PHON>
@@ -417,7 +417,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0003_W003">
@@ -808,7 +808,7 @@
             <FORM kindOf="standard">tee=kasu-ini</FORM>
             <PHON kindOf="standard">teekasuini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">FUT=2SG.NOM-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT=2SG.NOM-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT=2SG.NOM-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005_W010_M01">
                 <FORM kindOf="original">tee</FORM>
                 <PHON kindOf="original">tee</PHON>
@@ -831,7 +831,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005_W011">
@@ -944,7 +944,7 @@
             <FORM kindOf="standard">maanu=mita</FORM>
             <PHON kindOf="standard">maanumita</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005_W015_M01">
                 <FORM kindOf="original">maanu</FORM>
                 <PHON kindOf="original">maanu</PHON>
@@ -959,7 +959,7 @@
                 <FORM kindOf="standard">=mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005_W016">
@@ -1112,7 +1112,7 @@
             <FORM kindOf="standard">'ucang-ini</FORM>
             <PHON kindOf="standard">ʔuʦaŋini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">spouse-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005_W021_M01">
                 <FORM kindOf="original">ʔucaŋ</FORM>
                 <PHON kindOf="original">ʔuʦaŋ</PHON>
@@ -1127,7 +1127,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -1343,7 +1343,7 @@
             <FORM kindOf="standard">tee=kasu-ini</FORM>
             <PHON kindOf="standard">teekasuini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">FUT=2SG.NOM-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT=2SG.NOM-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT=2SG.NOM-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005-opt_W011_M01">
                 <FORM kindOf="original">tee</FORM>
                 <PHON kindOf="original">tee</PHON>
@@ -1366,7 +1366,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005-opt_W012">
@@ -1479,7 +1479,7 @@
             <FORM kindOf="standard">maanu=mita</FORM>
             <PHON kindOf="standard">maanumita</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005-opt_W016_M01">
                 <FORM kindOf="original">maanu</FORM>
                 <PHON kindOf="original">maanu</PHON>
@@ -1494,7 +1494,7 @@
                 <FORM kindOf="standard">=mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005-opt_W017">
@@ -1647,7 +1647,7 @@
             <FORM kindOf="standard">'ucang-ini</FORM>
             <PHON kindOf="standard">ʔuʦaŋini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">spouse-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0005-opt_W022_M01">
                 <FORM kindOf="original">ʔucaŋ</FORM>
                 <PHON kindOf="original">ʔuʦaŋ</PHON>
@@ -1662,7 +1662,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -1718,7 +1718,7 @@
             <FORM kindOf="standard">'ucang-in</FORM>
             <PHON kindOf="standard">ʔuʦaŋin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">spouse-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0006_W003_M01">
                 <FORM kindOf="original">ʔucaŋ</FORM>
                 <PHON kindOf="original">ʔuʦaŋ</PHON>
@@ -1733,7 +1733,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -1917,7 +1917,7 @@
             <FORM kindOf="standard">'ucang-ini</FORM>
             <PHON kindOf="standard">ʔuʦaŋini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">spouse-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0007_W008_M01">
                 <FORM kindOf="original">ʔucaŋ</FORM>
                 <PHON kindOf="original">ʔuʦaŋ</PHON>
@@ -1932,7 +1932,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0007_W009">
@@ -2028,7 +2028,7 @@
             <FORM kindOf="standard">'uma-'uma-ini</FORM>
             <PHON kindOf="standard">ʔumaʔumaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">RED-field-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">RED-field-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED-field-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0008_W002_M01">
                 <FORM kindOf="original">ʔuma</FORM>
                 <PHON kindOf="original">ʔuma</PHON>
@@ -2051,7 +2051,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0008_W003">
@@ -2124,7 +2124,7 @@
             <FORM kindOf="standard">taru'an-ini</FORM>
             <PHON kindOf="standard">ta[r|ɾ]uʔanini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">hut-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">hut-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">hut-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0008_W005_M01">
                 <FORM kindOf="original">taruʔan</FORM>
                 <PHON kindOf="original">taruʔan</PHON>
@@ -2139,7 +2139,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -2187,7 +2187,7 @@
             <FORM kindOf="standard">cepeng-ini</FORM>
             <PHON kindOf="standard">ʦepeŋini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mind-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mind-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mind-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0009_W003_M01">
                 <FORM kindOf="original">cəpəŋ</FORM>
                 <PHON kindOf="original">ʦəpəŋ</PHON>
@@ -2202,7 +2202,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0009_W004">
@@ -2457,7 +2457,7 @@
             <FORM kindOf="standard">manu-in</FORM>
             <PHON kindOf="standard">manuin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0011_W003_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -2472,7 +2472,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -2731,7 +2731,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0013_W007_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -2746,7 +2746,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -2890,7 +2890,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0014_W006_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -2905,7 +2905,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0014_W007">
@@ -3096,7 +3096,7 @@
             <FORM kindOf="standard">kauru-ni</FORM>
             <PHON kindOf="standard">kau[r|ɾ]uni</PHON>
             <TRANSL xml:lang="eng" kindOf="original">dig-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">dig-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">dig-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0016_W005_M01">
                 <FORM kindOf="original">kauru</FORM>
                 <PHON kindOf="original">kauru</PHON>
@@ -3111,7 +3111,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0016_W006">
@@ -3183,7 +3183,7 @@
             <FORM kindOf="standard">kauru-ni</FORM>
             <PHON kindOf="standard">kau[r|ɾ]uni</PHON>
             <TRANSL xml:lang="eng" kindOf="original">dig-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">dig-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">dig-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0017_W001_M01">
                 <FORM kindOf="original">kauru</FORM>
                 <PHON kindOf="original">kauru</PHON>
@@ -3198,7 +3198,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0017_W002">
@@ -3374,7 +3374,7 @@
             <FORM kindOf="standard">manu-in</FORM>
             <PHON kindOf="standard">manuin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0018_W005_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -3389,7 +3389,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -3493,7 +3493,7 @@
             <FORM kindOf="standard">manu-ini</FORM>
             <PHON kindOf="standard">manuini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0019_W003_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -3508,7 +3508,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0019_W004">
@@ -3628,7 +3628,7 @@
             <FORM kindOf="standard">manu-ini</FORM>
             <PHON kindOf="standard">manuini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0019-opt_W003_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -3643,7 +3643,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0019-opt_W004">
@@ -3771,7 +3771,7 @@
             <FORM kindOf="standard">taru'an-ini</FORM>
             <PHON kindOf="standard">ta[r|ɾ]uʔanini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">hut-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">hut-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">hut-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0020_W004_M01">
                 <FORM kindOf="original">taruʔan</FORM>
                 <PHON kindOf="original">taruʔan</PHON>
@@ -3786,7 +3786,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0020_W005">
@@ -3882,7 +3882,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021_W002_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -3897,7 +3897,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021_W003">
@@ -3906,7 +3906,7 @@
             <FORM kindOf="standard">ni-m-i-kai-naanu=kusa-in</FORM>
             <PHON kindOf="standard">nimikainaanukusain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-AV-I-do-how=Q-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV-AV-I-do-how=Q-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-AV-I-do-how=Q-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021_W003_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
@@ -3961,7 +3961,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021_W004">
@@ -3970,7 +3970,7 @@
             <FORM kindOf="standard">manu=maku</FORM>
             <PHON kindOf="standard">manumaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021_W004_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -3985,7 +3985,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021_W005">
@@ -4138,7 +4138,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021_W011_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -4153,7 +4153,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -4201,7 +4201,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021-opt_W002_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -4216,7 +4216,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021-opt_W003">
@@ -4225,7 +4225,7 @@
             <FORM kindOf="standard">ni-m-i-kai-naanu=kusa-in</FORM>
             <PHON kindOf="standard">nimikainaanukusain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-AV-I-do-how=Q-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV-AV-I-do-how=Q-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-AV-I-do-how=Q-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021-opt_W003_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
@@ -4280,7 +4280,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021-opt_W004">
@@ -4289,7 +4289,7 @@
             <FORM kindOf="standard">manu=maku</FORM>
             <PHON kindOf="standard">manumaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021-opt_W004_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -4304,7 +4304,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021-opt_W005">
@@ -4481,7 +4481,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0021-opt_W012_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -4496,7 +4496,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -4544,7 +4544,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0022_W002_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -4559,7 +4559,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0022_W003">
@@ -4719,7 +4719,7 @@
             <FORM kindOf="standard">manu-ini</FORM>
             <PHON kindOf="standard">manuini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0023_W003_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -4734,7 +4734,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0023_W004">
@@ -4799,7 +4799,7 @@
             <FORM kindOf="standard">cina-in</FORM>
             <PHON kindOf="standard">ʦinain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0023_W006_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -4814,7 +4814,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0023_W007">
@@ -4886,7 +4886,7 @@
             <FORM kindOf="standard">manu-ini</FORM>
             <PHON kindOf="standard">manuini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0023-opt_W003_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -4901,7 +4901,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0023-opt_W004">
@@ -4966,7 +4966,7 @@
             <FORM kindOf="standard">cina-in</FORM>
             <PHON kindOf="standard">ʦinain</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0023-opt_W006_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -4981,7 +4981,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0023-opt_W007">
@@ -5109,7 +5109,7 @@
             <FORM kindOf="standard">manu=maku</FORM>
             <PHON kindOf="standard">manumaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0024_W004_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -5124,7 +5124,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0024_W005">
@@ -5331,7 +5331,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0026_W003_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -5346,7 +5346,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0026_W004">
@@ -5411,7 +5411,7 @@
             <FORM kindOf="standard">nguai-ni</FORM>
             <PHON kindOf="standard">ŋuaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">that.one-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that.one-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">that.one-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0026_W007_M01">
                 <FORM kindOf="original">ŋuai</FORM>
                 <PHON kindOf="original">ŋuai</PHON>
@@ -5426,7 +5426,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0026_W008">
@@ -5499,7 +5499,7 @@
             <FORM kindOf="standard">na=manu-in</FORM>
             <PHON kindOf="standard">namanuin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">late=child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">late=child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">late=child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0026_W011_M01">
                 <FORM kindOf="original">na</FORM>
                 <PHON kindOf="original">na</PHON>
@@ -5522,7 +5522,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -5754,7 +5754,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0027_W010_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -5769,7 +5769,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -5945,7 +5945,7 @@
             <FORM kindOf="standard">manu-ini</FORM>
             <PHON kindOf="standard">manuini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0028_W008_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -5960,7 +5960,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -6032,7 +6032,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0029_W003_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -6047,7 +6047,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0029_W004">
@@ -6516,7 +6516,7 @@
             <FORM kindOf="standard">manu-in</FORM>
             <PHON kindOf="standard">manuin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0032_W002_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -6531,7 +6531,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0032_W003">
@@ -6874,7 +6874,7 @@
             <FORM kindOf="standard">paasi-in=kani</FORM>
             <PHON kindOf="standard">paasiinkani</PHON>
             <TRANSL xml:lang="eng" kindOf="original">talk-3.GEN=said</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">talk-3.GEN=said</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">talk-3.POSS=said</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0034_W005_M01">
                 <FORM kindOf="original">paasi</FORM>
                 <PHON kindOf="original">paaʂi</PHON>
@@ -6889,7 +6889,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0034_W005_M03">
                 <FORM kindOf="original">=kani</FORM>
@@ -6945,7 +6945,7 @@
             <FORM kindOf="standard">vanai=su</FORM>
             <PHON kindOf="standard">vanaisu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">reason=2SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">reason=2SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">reason=2SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0035_W002_M01">
                 <FORM kindOf="original">vanai</FORM>
                 <PHON kindOf="original">vanai</PHON>
@@ -6960,7 +6960,7 @@
                 <FORM kindOf="standard">=su</FORM>
                 <PHON kindOf="standard">su</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">2SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">2SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">2SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0035_W003">
@@ -7121,7 +7121,7 @@
             <FORM kindOf="standard">'ucang-in</FORM>
             <PHON kindOf="standard">ʔuʦaŋin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">spouse-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0035_W009_M01">
                 <FORM kindOf="original">ʔucaŋ</FORM>
                 <PHON kindOf="original">ʔuʦaŋ</PHON>
@@ -7136,7 +7136,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -7224,7 +7224,7 @@
             <FORM kindOf="standard">'ucang-in</FORM>
             <PHON kindOf="standard">ʔuʦaŋin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">spouse-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0036_W004_M01">
                 <FORM kindOf="original">ʔucaŋ</FORM>
                 <PHON kindOf="original">ʔuʦaŋ</PHON>
@@ -7239,7 +7239,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -7837,7 +7837,7 @@
             <FORM kindOf="standard">vanai-ni</FORM>
             <PHON kindOf="standard">vanaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">reason-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">reason-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">reason-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0038_W003_M01">
                 <FORM kindOf="original">vanai</FORM>
                 <PHON kindOf="original">vanai</PHON>
@@ -7852,7 +7852,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0038_W004">
@@ -7917,7 +7917,7 @@
             <FORM kindOf="standard">manu-in</FORM>
             <PHON kindOf="standard">manuin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0038_W007_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -7932,7 +7932,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -7988,7 +7988,7 @@
             <FORM kindOf="standard">'ucang-ini</FORM>
             <PHON kindOf="standard">ʔuʦaŋini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">spouse-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">spouse-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0039_W003_M01">
                 <FORM kindOf="original">ʔucaŋ</FORM>
                 <PHON kindOf="original">ʔuʦaŋ</PHON>
@@ -8003,7 +8003,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0039_W004">
@@ -8060,7 +8060,7 @@
             <FORM kindOf="standard">manu=mita</FORM>
             <PHON kindOf="standard">manumita</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0039_W006_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -8075,7 +8075,7 @@
                 <FORM kindOf="standard">=mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0039_W007">
@@ -9243,7 +9243,7 @@
             <FORM kindOf="standard">ta-skaar-a-ini</FORM>
             <PHON kindOf="standard">taskaa[r|ɾ]aini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">LOC-inside-LOC-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC-inside-LOC-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC-inside-LOC-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0048_W010_M01">
                 <FORM kindOf="original">ta</FORM>
                 <PHON kindOf="original">ta</PHON>
@@ -9274,7 +9274,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0048_W011">
@@ -9782,7 +9782,7 @@
             <FORM kindOf="standard">cepeng-in</FORM>
             <PHON kindOf="standard">ʦepeŋin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">think-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">think-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">think-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0053_W002_M01">
                 <FORM kindOf="original">cəpəŋ</FORM>
                 <PHON kindOf="original">ʦəpəŋ</PHON>
@@ -9797,7 +9797,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0053_W003">
@@ -10450,7 +10450,7 @@
             <FORM kindOf="standard">cina-ini</FORM>
             <PHON kindOf="standard">ʦinaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mother-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mother-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mother-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0057_W003_M01">
                 <FORM kindOf="original">cina</FORM>
                 <PHON kindOf="original">tʂina</PHON>
@@ -10465,7 +10465,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0057_W004">
@@ -10521,7 +10521,7 @@
             <FORM kindOf="standard">manu=maku</FORM>
             <PHON kindOf="standard">manumaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">child=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">child=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">child=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0058_W002_M01">
                 <FORM kindOf="original">manu</FORM>
                 <PHON kindOf="original">manu</PHON>
@@ -10536,7 +10536,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_031_A_RECKLESS_MOTHER_S0058_W003">

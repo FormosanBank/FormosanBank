@@ -181,6 +181,8 @@ The corpus is distributed under CC BY-NC 4.0, the value recorded in the `copyrig
 
 #### Minor notes
 
+* For Kavalan, NTU labels the undergoer voice `LF` (locative focus; 處焦 in the Chinese glosses): 611 morpheme glosses in each gloss language, nearly all on the suffix *-an*, and it never uses `PF` for Kavalan. Most other sources call this voice patient voice (Chang's Kavalan grammar writes `PF` for the same suffix), and the Kavalan grammars describe a two-voice system in which the old locative form *-an* now marks patient voice. For the sake of standardization the standard gloss tier writes `PV`; the original tier keeps NTU's `LF`. In the other languages NTU's `LF` is the locative voice and becomes `LV`.
+
 * Source is inconsistent about whether the Kanakanavu "tamna" should be glossed as a function word ("POSS") or as a lexical word ("belong.to/屬於"). Because "tamna" never takes voice or TAM, we standardized to "POSS".
 
 * NTU's Rukai glosses use a private four-way case vocabulary with no documentation: 附著主格/BN ('bound nominative'), 附著屬格/BG ('bound genitive'), 自由斜格/FO ('free oblique'), 自由主題格/FT ('free topic'). In the standard gloss tier these are mapped to the bank's case codes — BN and 附著主格 → NOM, BG and 附著屬格 → GEN, FO and 自由斜格 → OBL (maintainer ruling, 2026-11-17) — so the bound/free distinction is carried by the original tier only. FT/自由主題格 has no ruled mapping yet and is copied as is.
@@ -255,8 +257,8 @@ shared tools because those read only `FORM.text` and would not see
 runs after the build rather than first, and before the standard gloss tier is
 written; it is a no-op, as there is no `CodeAndDocs/manual_edits.xml`. After the
 standard gloss tier is written, `pipeline/apply_gloss_fixes.py` applies
-[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 298 rows, the standard
-glosses of 155 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
+[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 346 rows, the standard
+glosses of 178 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
 glosses), each row quoting its ruling. They are typing slips whose fix is a
 Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那格 → 那個
 'that', Amis *ya*), 和/處所格 → 和/LOC (Kanakanavu *mataa*), 這個屬格 → GEN.這個
@@ -331,8 +333,14 @@ repair chain.
    `Glossing/ConversionTables/NTUFormosanCorpus.tsv` and its `.rules.tsv`, which
    writes the standard gloss tier (`TRANSL kindOf="standard"`) beside NTU's own
    glosses.
-5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 298 per-gloss fix rows in
-   `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches.
+5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 346 per-gloss fix rows in
+   `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches. Then runs the shared
+   `QC/glossing/apply_gloss_items.py` on `Glossing/ItemRegistry/NTUFormosanCorpus.tsv` (5,828 rows): single standard
+   glosses decided one at a time that are not typing slips. 4,776 rows make a genitive `POSS` where the
+   free translation shows the word to be a possessor and not an argument of a verb; 596 put
+   INCL / EXCL next to the person in Kanakanavu (`1PL.EXCL.GEN`); 440 gloss Sakizaya *nu* `POSS` and the
+   pronoun `1SG` / `2SG` / `1PL.INCL` in *nu maku*, *nu misu*, *nu mita*; 16 are four Kanakanavu kin
+   words (`father.1SG.POSS`). It also stops if any row no longer matches.
 6. Runs `pipeline/split_word_list.py` on `XML/Grammar`, which moves the records of
    each grammar's appendix 2 (ids `A2_…`: 895 Kanakanavu, 500 Sakizaya, 641 Seediq),
    a vocabulary list, out of `<Language>.xml` into `<Language>_wordlist.xml`. The new

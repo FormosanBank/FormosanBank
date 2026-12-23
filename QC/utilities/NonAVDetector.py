@@ -48,6 +48,11 @@ SPLIT = re.compile(r"[-=.:+\s/\\()\[\]、,;<>⟨⟩~＋]+")
 VOICE_NONAV = {"PV", "LV", "OV", "UV", "UV1", "UV2", "NAF", "IV", "BV"}
 PRON_ZH = set("我你他她它") | {"我們", "你們", "他們", "咱們"}
 NMLZ = {"NMLZ", "NMZ", "名物化"}   # maintainer 2026-11-27: "all languages should lose anything with NMLZ"
+# A word with a piece glossed as a relativizer. These were excluded for part of 2026-12-22 (card r14-ckv-ni-an) and
+# put back the same day: maintainer, chat: "OK, I changed my mind about REL. Those stay in our analyses." The grammars
+# say relative clauses keep their voice (the head must be the subject of the relative clause's verb). has_rel() is kept
+# so that reports can count them.
+REL = {"REL", "關係詞", "關係化"}
 
 
 def comps(g):
@@ -128,9 +133,18 @@ def has_nmlz(w):
     return any(set(comps(g)) & NMLZ for _, g in units(w))
 
 
+def has_rel(w):
+    return any(set(comps(g)) & REL for _, g in units(w))
+
+
+def untested(w):
+    """Nominalised: never a training word and never classified (reported NA). Relativised words are tested."""
+    return has_nmlz(w)
+
+
 def gold(w):
     """The glossers' voice for a word: AV, nonAV, mixed (both), or None (no voice label, or nominalised)."""
-    if has_nmlz(w):
+    if untested(w):
         return None
     if tiers_disagree(w):
         return None
@@ -469,6 +483,54 @@ def mask_a(ws, i, L):
     return out if changed else ws
 
 
+def mask_nmlz(ws, i, L):
+    """Maintainer 2026-12-22 (possessive-vs-genitive page, card r12-det-nmlz-gen, "Detector: ignore a genitive attached
+    to a word glossed NMLZ, in every dialect"): chose "Yes, every dialect". A genitive piece on a word glossed NMLZ,
+    and a genitive clitic written as a separate word right after it (Truku =mu), belongs to the nominalisation: no
+    test reads it. The verb being tested (word i) is never touched."""
+    out, changed = list(ws), False
+
+    def hide(w):
+        return _copy_with(w, [(f, re.sub(r"GEN|屬格|屬", "POSSR", g) if is_gen(g, L) else g) for f, g in units(w)])
+    for j, w in enumerate(ws):
+        if j == i or not has_nmlz(w):
+            continue
+        if any(is_gen(g, L) for _, g in units(w)):
+            out[j] = hide(w)
+            changed = True
+        k = j + 1
+        if k < len(ws) and k != i and (ws[k].get("form") or "").startswith("=") \
+                and any(is_gen(g, L) for _, g in units(ws[k])):
+            out[k] = hide(ws[k])
+            changed = True
+    return out if changed else ws
+
+
+def _pieces(w):
+    return [re.sub(r"[-=<>~]", "", f or "").lower() for f, _ in (w.get("morphs") or [])]
+
+
+def genitive_is_no_evidence(w, L):
+    """Word forms whose doer is genitive whatever the voice, so a genitive says nothing about non-AV: never flagged.
+
+    Yami ka- forms. Maintainer 2026-12-22 (chat): "For Yami ka- forms, the non-AV test, the affix parser ... should
+    ignore what is marked genitive." The ka- paradigm puts its doer in the genitive for every voice (Rau 2024
+    pp. 16-17; 何德華、董瑪女 2018, table 16.2 p. 230).
+    Amis and Sakizaya pi- forms with no non-actor voice of their own. Maintainer 2026-12-22 (chat): "Assuming this is
+    reliably true for the pi- prefix in these languages, then the genitive argument for these should be taken by the
+    non-AV test as evidence of AV, not UV. If it is not reliably true, then we should simply skip the genitive tests
+    in the non-AV test for pi- forms in these languages." pi- alone is the non-finite form of actor-voice mi- (event
+    nominals such as "ko pi-palo no miso", with a genitive doer), but pi- also stands inside non-actor forms where
+    another affix carries the voice (sa-pi-, pi-...-an, pa-pi-...-en: 73 such words in the data), so the rule is
+    limited to pi- words that carry no non-actor voice label; those with one are tested as before."""
+    p = _pieces(w)
+    if L == "tao":
+        return len(p) > 1 and p[0] == "ka"
+    if L in ("ami", "szy"):
+        return len(p) > 1 and "pi" in p and voice(w) <= {"AV"}
+    return False
+
+
 def mask_b(ws, i, L):
     """Rule (b), used only inside test E' (card rule_b: "No, keep it only inside E′"): a genitive word right after a content
     word other than the verb loses its genitive reading; words next to the verb, and genitives carried by an auxiliary or
@@ -782,6 +844,9 @@ def test_KE(ws, i, L):
 
 def fire(ws0, i, L):
     """The set of tests that flag word i of sentence ws0 (already prepared) as non-AV."""
+    if genitive_is_no_evidence(ws0[i], L):
+        return set()
+    ws0 = mask_nmlz(ws0, i, L)
     if L in O_FILTER and rule_O(mask_a(ws0, i, L), i, L):
         return set()
     if L in SKIP_MA and _voice_form(ws0[i]) == "ma":
@@ -992,10 +1057,12 @@ def detect(rows, root, model):
         L = s["lang"]
         m = model["languages"].get(L)
         hard_t, soft_t = (m["hard"], m["soft"]) if m else ([], [])
-        f = fire(s["words"], i, L) if soft_t else set()
-        hard = int(bool(f & set(hard_t))) if hard_t else "NA"
-        soft = int(bool(f & set(soft_t))) if soft_t else "NA"
-        reason = ("language not covered" if not m else "no test for this language" if not soft_t
+        skip = untested(s["words"][i])   # nominalised: not classified (maintainer 2026-11-27, 2026-12-22)
+        f = fire(s["words"], i, L) if soft_t and not skip else set()
+        hard = int(bool(f & set(hard_t))) if hard_t and not skip else "NA"
+        soft = int(bool(f & set(soft_t))) if soft_t and not skip else "NA"
+        reason = ("language not covered" if not m else "nominalised word" if skip
+                  else "no test for this language" if not soft_t
                   else "no hard test for this language" if not hard_t else "")
         out.append(dict(r, language=names.get(L, L), glossed_voice=glossed_voice(s["words"][i]), hard=hard, soft=soft,
                         na_reason=reason, tests_fired="+".join(t for t in soft_t if t in f)))

@@ -280,6 +280,11 @@ def canonical_build(
     # riqazan that is glossed as "(when)" should be reglossed as "was-seen".").
     run([str(python), str(ROOT / "CodeAndDocs" / "correct_text_glosses.py"),
          "--path", str(output_dir)])
+    # Standard glosses for the texts' possessive words, from text_possessive_glosses.tsv (maintainer, 2026-12-21,
+    # possessive-vs-genitive page, card blust-r8: "Give Blust's texts a table for these possessive words, as for
+    # Yedda").
+    run([str(python), str(ROOT / "CodeAndDocs" / "add_text_possessive_glosses.py"),
+         "--path", str(output_dir)])
     for warning in (
         xml_root / "cleaner_warnings.csv",
         xml_root / "standardize_warnings.csv",

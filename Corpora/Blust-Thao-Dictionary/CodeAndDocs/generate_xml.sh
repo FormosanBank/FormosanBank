@@ -39,6 +39,9 @@
 #   8. correct_text_glosses.py           corpus-local; standard-tier glosses
 #                                         for izahay "was-seen" (x2) and
 #                                         riqazan "(when)" in text 2
+#   9. add_text_possessive_glosses.py    corpus-local; standard glosses for
+#                                         the texts' possessive words, from
+#                                         text_possessive_glosses.tsv
 #
 # Build only: no validator runs here. See CodeAndDocs/validate.sh.
 #

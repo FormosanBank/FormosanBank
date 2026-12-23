@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 4, Text 17, Shigeru Tsuchida, printed pages 221-224, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0001">
         <FORM kindOf="original">iiku ia, Muʔu.</FORM>
@@ -497,7 +497,7 @@
             <FORM kindOf="standard">makasi-in</FORM>
             <PHON kindOf="standard">makasiin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">now-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">now-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">now-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0004_W003_M01">
                 <FORM kindOf="original">makasi</FORM>
                 <PHON kindOf="original">makaʂi</PHON>
@@ -512,7 +512,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0004_W004">
@@ -553,7 +553,7 @@
             <FORM kindOf="standard">vanai=ta</FORM>
             <PHON kindOf="standard">vanaita</PHON>
             <TRANSL xml:lang="eng" kindOf="original">reason=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">reason=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">reason=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0004_W006_M01">
                 <FORM kindOf="original">vanai</FORM>
                 <PHON kindOf="original">vanai</PHON>
@@ -568,7 +568,7 @@
                 <FORM kindOf="standard">=ta</FORM>
                 <PHON kindOf="standard">ta</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0004_W007">
@@ -784,7 +784,7 @@
             <FORM kindOf="standard">'enai=mita</FORM>
             <PHON kindOf="standard">ʔenaimita</PHON>
             <TRANSL xml:lang="eng" kindOf="original">land=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">land=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">land=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0005_W006_M01">
                 <FORM kindOf="original">ʔənai</FORM>
                 <PHON kindOf="original">ʔənai</PHON>
@@ -799,7 +799,7 @@
                 <FORM kindOf="standard">=mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0005_W007">
@@ -847,7 +847,7 @@
             <FORM kindOf="standard">vanai-ni</FORM>
             <PHON kindOf="standard">vanaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">reason-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">reason-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">reason-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0006_W002_M01">
                 <FORM kindOf="original">vanai</FORM>
                 <PHON kindOf="original">vanai</PHON>
@@ -862,7 +862,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0006_W003">
@@ -2183,7 +2183,7 @@
             <FORM kindOf="standard">'enai=mita</FORM>
             <PHON kindOf="standard">ʔenaimita</PHON>
             <TRANSL xml:lang="eng" kindOf="original">land=1INCL.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">land=1PL.INCL.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">land=1PL.INCL.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0014_W005_M01">
                 <FORM kindOf="original">ʔənai</FORM>
                 <PHON kindOf="original">ʔənai</PHON>
@@ -2198,7 +2198,7 @@
                 <FORM kindOf="standard">=mita</FORM>
                 <PHON kindOf="standard">mita</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1INCL.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1PL.INCL.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0014_W006">
@@ -2907,7 +2907,7 @@
             <FORM kindOf="standard">vanai-ni</FORM>
             <PHON kindOf="standard">vanaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">reason-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">reason-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">reason-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0018_W002_M01">
                 <FORM kindOf="original">vanai</FORM>
                 <PHON kindOf="original">vanai</PHON>
@@ -2922,7 +2922,7 @@
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0018_W003">
@@ -2931,7 +2931,7 @@
             <FORM kindOf="standard">kaisiisi-in</FORM>
             <PHON kindOf="standard">kaisiisiin</PHON>
             <TRANSL xml:lang="eng" kindOf="original">celebrate-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">celebrate-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">celebrate-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0018_W003_M01">
                 <FORM kindOf="original">kaisiisi</FORM>
                 <PHON kindOf="original">kaiʂiiʂi</PHON>
@@ -2946,7 +2946,7 @@
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0018_W004">
@@ -3781,7 +3781,7 @@
             <FORM kindOf="standard">kari=maku</FORM>
             <PHON kindOf="standard">ka[r|ɾ]imaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">word=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">word=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">word=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0024_W002_M01">
                 <FORM kindOf="original">kari</FORM>
                 <PHON kindOf="original">kari</PHON>
@@ -3796,7 +3796,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_039_THE_STORY_OF_LAND_BOUNDARIES_II_S0024_W003">

@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEXT id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY" xml:lang="xnb" dialect="Kanakanavu" citation="Asai, E., Mei, K., Li, P. J.-k., &amp; Tsuchida, S. (2026). Kanakanavu texts (P. J.-k. Li, Ed.). Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies." BibTeX_citation="@book{AsaiMeiLiTsuchida2026KanakanavuTexts,author={Erin Asai and Kuang Mei and Paul Jen-kuei Li and Shigeru Tsuchida},editor={Paul Jen-kuei Li},title={Kanakanavu Texts},year={2026},publisher={Research Institute for Languages and Cultures of Asia and Africa, Tokyo University of Foreign Studies},isbn={978-4-86337-602-1},note={With the assistance of Yi-Chun Chen, Hsiu-min Huang, and Amy Ming-luan Chen. Licensed under CC BY 4.0}}" copyright="CC BY 4.0" source="Kanakanavu Texts (2026), Part 4, Text 18, Shigeru Tsuchida, printed pages 225-227, source PDF B602_KanakanavuText.pdf">
     <S id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0001">
         <FORM kindOf="original">tee=ku pu-a-iisua sua makai cəpəŋ miana.</FORM>
@@ -758,7 +758,7 @@
             <FORM kindOf="standard">miciko=maku</FORM>
             <PHON kindOf="standard">miʦikomaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">person.name=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">person.name=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">person.name=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0007_W004_M01">
                 <FORM kindOf="original">miciko</FORM>
                 <PHON kindOf="original">mitʂiko</PHON>
@@ -773,7 +773,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0007_W005">
@@ -886,14 +886,14 @@
             <FORM kindOf="standard">ni-ara-anai</FORM>
             <PHON kindOf="standard">nia[r|ɾ]aanai</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-come-from</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-come-from</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-come(AV)-from</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0007_W009_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0007_W009_M02">
                 <FORM kindOf="original">ara</FORM>
@@ -901,7 +901,7 @@
                 <FORM kindOf="standard">ara</FORM>
                 <PHON kindOf="standard">a[r|ɾ]a</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0007_W009_M03">
                 <FORM kindOf="original">anai</FORM>
@@ -965,7 +965,7 @@
             <FORM kindOf="standard">cucuma-ini</FORM>
             <PHON kindOf="standard">ʦuʦumaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">other.people-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">other.people-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">other.people-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0008_W002_M01">
                 <FORM kindOf="original">cucuma</FORM>
                 <PHON kindOf="original">ʦuʦuma</PHON>
@@ -980,7 +980,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0008_W003">
@@ -1231,14 +1231,14 @@
             <FORM kindOf="standard">ni-i-vatu=cu</FORM>
             <PHON kindOf="standard">niivatuʦu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-I-come=COS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-I-come=COS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV-I-come(AV)=COS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0010_W005_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
                 <FORM kindOf="standard">ni</FORM>
                 <PHON kindOf="standard">ni</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">PFV.PV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0010_W005_M02">
                 <FORM kindOf="original">i</FORM>
@@ -1254,7 +1254,7 @@
                 <FORM kindOf="standard">vatu</FORM>
                 <PHON kindOf="standard">vatu</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">come</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">come</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">come(AV)</TRANSL>
             </M>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0010_W005_M04">
                 <FORM kindOf="original">=cu</FORM>
@@ -1405,7 +1405,7 @@
             <FORM kindOf="standard">ni-'una-ini</FORM>
             <PHON kindOf="standard">niʔunaini</PHON>
             <TRANSL xml:lang="eng" kindOf="original">PFV-exist-3.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-exist-3.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-exist-3.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0012_W003_M01">
                 <FORM kindOf="original">ni</FORM>
                 <PHON kindOf="original">ni</PHON>
@@ -1428,7 +1428,7 @@
                 <FORM kindOf="standard">ini</FORM>
                 <PHON kindOf="standard">ini</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">3.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">3.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">3.POSS</TRANSL>
             </M>
         </W>
         <W id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0012_W004">
@@ -2120,7 +2120,7 @@
             <FORM kindOf="standard">cepeng=aku</FORM>
             <PHON kindOf="standard">ʦepeŋaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">mind=1SG.AGT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">mind=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">mind=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0017_W003_M01">
                 <FORM kindOf="original">cəpəŋ</FORM>
                 <PHON kindOf="original">ʦəpəŋ</PHON>
@@ -2135,7 +2135,7 @@
                 <FORM kindOf="standard">=aku</FORM>
                 <PHON kindOf="standard">aku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.AGT</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
     </S>
@@ -2659,7 +2659,7 @@
             <FORM kindOf="standard">miciko=maku</FORM>
             <PHON kindOf="standard">miʦikomaku</PHON>
             <TRANSL xml:lang="eng" kindOf="original">person.name=1SG.GEN</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">person.name=1SG.GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">person.name=1SG.POSS</TRANSL>
             <M id="ILCAA_KANAKANAVU_TEXTS_040_A_GHOST_STORY_S0022_W004_M01">
                 <FORM kindOf="original">miciko</FORM>
                 <PHON kindOf="original">mitʂiko</PHON>
@@ -2674,7 +2674,7 @@
                 <FORM kindOf="standard">=maku</FORM>
                 <PHON kindOf="standard">maku</PHON>
                 <TRANSL xml:lang="eng" kindOf="original">1SG.GEN</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="standard">1SG.GEN</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="standard">1SG.POSS</TRANSL>
             </M>
         </W>
     </S>
