@@ -14,9 +14,9 @@
             <FORM kindOf="standard">sanu=pa=iku</FORM>
             <PHON kindOf="standard">sanupaiku</PHON>
             <TRANSL xml:lang="zho" kindOf="original">說=未來=1SG.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">說=FUT=1SG.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">說=FUT.AV=1SG.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">say=FUT=1SG.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say=FUT=1SG.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">say=FUT.AV=1SG.NOM</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_1_W0M0">
                 <FORM kindOf="original">sanu</FORM>
                 <PHON kindOf="original">sanu</PHON>
@@ -33,9 +33,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_1_W0M2">
                 <FORM kindOf="original">=iku</FORM>
@@ -2155,9 +2155,9 @@
             <FORM kindOf="standard">Ru-pun=pa=ti</FORM>
             <PHON kindOf="standard">ʁupunpati</PHON>
             <TRANSL xml:lang="zho" kindOf="original">未來-完工=未來=完成</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">FUT-完工=FUT=PFV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">FUT-完工=FUT.AV=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">FUT-finish=FUT=PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT-finish=FUT=PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT-finish=FUT.AV=PFV</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_14_W3M0">
                 <FORM kindOf="original">Ru</FORM>
                 <PHON kindOf="original">ʁu</PHON>
@@ -2184,9 +2184,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_14_W3M3">
                 <FORM kindOf="original">=ti</FORM>
@@ -5781,18 +5781,18 @@
             <FORM kindOf="standard">sa-isi=pa=ita=ti</FORM>
             <PHON kindOf="standard">saisipaitati</PHON>
             <TRANSL xml:lang="zho" kindOf="original">SA-糯米酒=未來=1IPL.主格=完成</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">SA-糯米酒=FUT=1PL.INCL.NOM=PFV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">做.VBLZ-糯米酒=FUT.AV=1PL.INCL.NOM=PFV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">SA-wine.made.from.glutinous.rice=FUT=1IPL.NOM=PFV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">SA-wine.made.from.glutinous.rice=FUT=1PL.INCL.NOM=PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">make.VBLZ-wine.made.from.glutinous.rice=FUT.AV=1PL.INCL.NOM=PFV</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_44_W5M0">
                 <FORM kindOf="original">sa</FORM>
                 <PHON kindOf="original">sa</PHON>
                 <FORM kindOf="standard">sa</FORM>
                 <PHON kindOf="standard">sa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">SA</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">SA</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">做.VBLZ</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">SA</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">SA</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">make.VBLZ</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_44_W5M1">
                 <FORM kindOf="original">isi</FORM>
@@ -5810,9 +5810,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_44_W5M3">
                 <FORM kindOf="original">=ita</FORM>
@@ -6726,9 +6726,9 @@
             <FORM kindOf="standard">palilin=pa=ita</FORM>
             <PHON kindOf="standard">paɾiɾinpaita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">祭祖=未來=1IPL.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">祭祖=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">祭祖=FUT.AV=1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">worship=FUT=1IPL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">worship=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">worship=FUT.AV=1PL.INCL.NOM</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_53_W0M0">
                 <FORM kindOf="original">palilin</FORM>
                 <PHON kindOf="original">paɾiɾin</PHON>
@@ -6745,9 +6745,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_53_W0M2">
                 <FORM kindOf="original">=ita</FORM>
@@ -7772,9 +7772,9 @@
             <FORM kindOf="standard">qatiw=pa=ita</FORM>
             <PHON kindOf="standard">qatiwpaita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">去=未來=1IPL.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">去=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">去=FUT.AV=1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">go=FUT=1IPL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">go=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">go=FUT.AV=1PL.INCL.NOM</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_60_W1M0">
                 <FORM kindOf="original">qatiw</FORM>
                 <PHON kindOf="original">qatiw</PHON>
@@ -7791,9 +7791,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_60_W1M2">
                 <FORM kindOf="original">=ita</FORM>
@@ -8007,9 +8007,9 @@
             <FORM kindOf="standard">qatiw=pa=ita</FORM>
             <PHON kindOf="standard">qatiwpaita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">去=未來=1IPL.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">去=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">去=FUT.AV=1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">go=FUT=1IPL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">go=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">go=FUT.AV=1PL.INCL.NOM</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_61_W3M0">
                 <FORM kindOf="original">qatiw</FORM>
                 <PHON kindOf="original">qatiw</PHON>
@@ -8026,9 +8026,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_61_W3M2">
                 <FORM kindOf="original">=ita</FORM>
@@ -8107,9 +8107,9 @@
             <FORM kindOf="standard">pazing=pa=ita</FORM>
             <PHON kindOf="standard">pa[z|r]iŋpaita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">射魚=未來=1IPL.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">射魚=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">射魚=FUT.AV=1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">shoot.fish=FUT=1IPL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">shoot.fish=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">shoot.fish=FUT.AV=1PL.INCL.NOM</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_61_W7M0">
                 <FORM kindOf="original">pazing</FORM>
                 <PHON kindOf="original">paziŋ</PHON>
@@ -8126,9 +8126,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_61_W7M2">
                 <FORM kindOf="original">=ita</FORM>
@@ -10178,9 +10178,9 @@
             <FORM kindOf="standard">qatiw=pa=ita</FORM>
             <PHON kindOf="standard">qatiwpaita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">去=未來=1IPL.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">去=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">去=FUT.AV=1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">go=FUT=1IPL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">go=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">go=FUT.AV=1PL.INCL.NOM</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_78_W4M0">
                 <FORM kindOf="original">qatiw</FORM>
                 <PHON kindOf="original">qatiw</PHON>
@@ -10197,9 +10197,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_78_W4M2">
                 <FORM kindOf="original">=ita</FORM>
@@ -10427,9 +10427,9 @@
             <FORM kindOf="standard">sianguzus=pa=ita</FORM>
             <PHON kindOf="standard">siaŋu[z|r]uspaita</PHON>
             <TRANSL xml:lang="zho" kindOf="original">撿海邊的食物=未來=1IPL.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">撿海邊的食物=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">撿海邊的食物=FUT.AV=1PL.INCL.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">pick.food.at.seaside=FUT=1IPL.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">pick.food.at.seaside=FUT=1PL.INCL.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">pick.food.at.seaside=FUT.AV=1PL.INCL.NOM</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_81_W1M0">
                 <FORM kindOf="original">sianguzus</FORM>
                 <PHON kindOf="original">siaŋuzus</PHON>
@@ -10446,9 +10446,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_81_W1M2">
                 <FORM kindOf="original">=ita</FORM>
@@ -12301,9 +12301,9 @@
             <FORM kindOf="standard">sanu=pa=iku</FORM>
             <PHON kindOf="standard">sanupaiku</PHON>
             <TRANSL xml:lang="zho" kindOf="original">講說=未來=1SG.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">講說=FUT=1SG.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">講說=FUT.AV=1SG.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">talk=FUT=1SG.NOM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">talk=FUT=1SG.NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">talk=FUT.AV=1SG.NOM</TRANSL>
             <M id="KavNr-ancestor_ngengi_S_99_W5M0">
                 <FORM kindOf="original">sanu</FORM>
                 <PHON kindOf="original">sanu</PHON>
@@ -12320,9 +12320,9 @@
                 <FORM kindOf="standard">=pa</FORM>
                 <PHON kindOf="standard">pa</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT.AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">FUT</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FUT</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUT.AV</TRANSL>
             </M>
             <M id="KavNr-ancestor_ngengi_S_99_W5M2">
                 <FORM kindOf="original">=iku</FORM>
