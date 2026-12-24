@@ -1063,6 +1063,7 @@ NTUFormosanCorpus	bnn	sai	other	zho	3S	3SG	8
 NTUFormosanCorpus	bnn	sai	other	zho	3SG	3SG	14	
 NTUFormosanCorpus	bnn	sai	other	zho	LOC	LOC	1	
 NTUFormosanCorpus	bnn	sai	other	zho	處格	LOC	54	
+NTUFormosanCorpus	bnn	sai	other	zho	處焦	LOC	1	"maintainer 2026-12-24, Case or Voice Label: Decisions page, card grp-bunun-loc-9, note: ""And fix the one twin that doesn't have LOC to LOC."""
 NTUFormosanCorpus	bnn	saia	free	eng	3PL.NOM	3PL.NOM	1	
 NTUFormosanCorpus	bnn	saia	free	eng	3S=DIST.NOM	3SG=DIST.NOM	1	
 NTUFormosanCorpus	bnn	saia	free	eng	3SG.NOM	3SG.NOM	288	
@@ -2203,10 +2204,10 @@ NTUFormosanCorpus	tay	a	free	zho	主格	NOM	26
 NTUFormosanCorpus	tay	a	free	zho	受格	ACC	1	
 NTUFormosanCorpus	tay	a'	free	eng	NOM	NOM	2	
 NTUFormosanCorpus	tay	a'	free	zho	主格	NOM	2	
-NTUFormosanCorpus	tay	an	other	eng	LOC	LOC	1	
+NTUFormosanCorpus	tay	an	other	eng	LOC	LV	1	"maintainer 2026-12-24, Case or Voice Label: Decisions page, card look-sayukan (sayuk-an: -an LOC -> LV in both tiers)"
 NTUFormosanCorpus	tay	an	other	eng	LOC	LOC.NMLZ	1	r14-tay, round 12 (g<in>alg-an=mu: -an LOC -> LOC.NMLZ, <in> PFV.PV -> PFV)
 NTUFormosanCorpus	tay	an	other	zho	處所	LOC.NMLZ	1	r14-tay, round 12 (g<in>alg-an=mu: -an LOC -> LOC.NMLZ, <in> PFV.PV -> PFV)
-NTUFormosanCorpus	tay	an	other	zho	處格	LOC	1	
+NTUFormosanCorpus	tay	an	other	zho	處格	LV	1	"maintainer 2026-12-24, Case or Voice Label: Decisions page, card look-sayukan (sayuk-an: -an LOC -> LV in both tiers)"
 NTUFormosanCorpus	tay	cami	voice	eng	1PL.NOM	1PL.NOM	1	
 NTUFormosanCorpus	tay	cami	voice	zho	1PL.主格	1PL.NOM	1	
 NTUFormosanCorpus	tay	cku	free	eng	ACC	ACC	3	
@@ -3935,8 +3936,6 @@ NTUFormosanCorpus	xsy	ay	free	zho	處格	LOC	6
 NTUFormosanCorpus	xsy	babih	free	eng	LOC	LOC	1	
 NTUFormosanCorpus	xsy	babih	free	zho	處格	LOC	1	
 NTUFormosanCorpus	xsy	baki'	free	zho	呼格	VOC	1	
-NTUFormosanCorpus	xsy	binsi'	free	eng	ACC	ACC	1	
-NTUFormosanCorpus	xsy	binsi'	free	zho	受格	ACC	1	
 NTUFormosanCorpus	xsy	en	other	zho	受格	PV	2	"maintainer 2026-12-23, chat: ""Yes, fix the two kita'-en"" (Saisiyat -en glossed 受格 in Chinese, PF in English; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	hay	free	eng	LOC	LOC	1	
 NTUFormosanCorpus	xsy	hay	free	zho	處格	LOC	1	
@@ -3972,16 +3971,14 @@ NTUFormosanCorpus	xsy	insiya'a	free	zho	3SG.所有格	3SG.POSS	1
 NTUFormosanCorpus	xsy	iso'on	free	eng	2SG.ACC	2SG.ACC	1	
 NTUFormosanCorpus	xsy	iso'on	free	zho	2SG.受格	2SG.ACC	1	
 NTUFormosanCorpus	xsy	iyahimi	free	zho	主格.安靜	安靜(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
-NTUFormosanCorpus	xsy	ka	free	eng	ACC	ACC	334	
-NTUFormosanCorpus	xsy	ka	free	eng	AF.get	NOM.get	1	actor voice / nominative card, round 10 (gloss_fixes)
+NTUFormosanCorpus	xsy	ka	free	eng	ACC	ACC	335	
 NTUFormosanCorpus	xsy	ka	free	eng	DAT	DAT	1	
 NTUFormosanCorpus	xsy	ka	free	eng	GEN	GEN	1	
 NTUFormosanCorpus	xsy	ka	free	eng	NOM	NOM	333	
 NTUFormosanCorpus	xsy	ka	free	zho	主格	NOM	333	
 NTUFormosanCorpus	xsy	ka	free	zho	主焦	NOM	2	actor voice / nominative card, round 8 (gloss_fixes)
-NTUFormosanCorpus	xsy	ka	free	zho	主焦.拿	NOM.拿	1	actor voice / nominative card, round 10 (gloss_fixes)
 NTUFormosanCorpus	xsy	ka	free	zho	予格	DAT	1	
-NTUFormosanCorpus	xsy	ka	free	zho	受格	ACC	331	
+NTUFormosanCorpus	xsy	ka	free	zho	受格	ACC	332	
 NTUFormosanCorpus	xsy	ka	free	zho	受焦	ACC	2	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	ka	free	zho	屬格	GEN	1	
 NTUFormosanCorpus	xsy	kala	free	eng	LOC	LOC	5	

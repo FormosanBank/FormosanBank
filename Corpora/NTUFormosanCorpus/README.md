@@ -257,8 +257,8 @@ shared tools because those read only `FORM.text` and would not see
 runs after the build rather than first, and before the standard gloss tier is
 written; it is a no-op, as there is no `CodeAndDocs/manual_edits.xml`. After the
 standard gloss tier is written, `pipeline/apply_gloss_fixes.py` applies
-[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 413 rows, the standard
-glosses of 212 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
+[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 415 rows, the standard
+glosses of 213 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
 glosses), each row quoting its ruling. They are typing slips whose fix is a
 Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那格 → 那個
 'that', Amis *ya*), 和/處所格 → 和/LOC (Kanakanavu *mataa*), 這個屬格 → GEN.這個
@@ -333,7 +333,7 @@ repair chain.
    `Glossing/ConversionTables/NTUFormosanCorpus.tsv` and its `.rules.tsv`, which
    writes the standard gloss tier (`TRANSL kindOf="standard"`) beside NTU's own
    glosses.
-5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 413 per-gloss fix rows in
+5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 415 per-gloss fix rows in
    `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches. Then runs the shared
    `QC/glossing/apply_gloss_items.py` on `Glossing/ItemRegistry/NTUFormosanCorpus.tsv` (5,828 rows): single standard
    glosses decided one at a time that are not typing slips. 4,776 rows make a genitive `POSS` where the
@@ -423,6 +423,14 @@ standardization starts from it. NTU's source glosses Tsou `i-si`
 (`None-1_S_169`) `AʉX.NAF-3SG.GEN`, with the Tsou letter `ʉ` typed for `U` (its
 Chinese gloss is `助動詞.非主焦-3SG.屬格`, auxiliary); the build writes
 `AUX.NAF-3SG.GEN`, and `AUX.NAF` on its first morpheme `i`.
+The same table corrects a boundary sign in four Bunun words where NTU joins a
+morpheme differently from every other token of it: the voice suffixes of
+`isnava=an` and `kalin-kusbai=un` are written with a hyphen (`isnava-an`,
+`kalin-kusbai-un`), and the oblique clitic of `sadu-s` and `m-au-s` with `=`
+(`sadu=s`, `m-au=s`); each word's glosses take the same sign. In Saisiyat
+`SaiNr-flood_waon a boong_S_137` NTU's glosses of `mari' ka binsi'` sit one
+word to the right behind an extra first gloss (`no.way`); the build moves them
+one word left (`mari'` `AF-get`, `ka` `ACC`) and leaves `binsi'` unglossed.
 
 **Phase B, repairs.** Grammar runs, in this order:
 

@@ -92477,7 +92477,7 @@
             <FORM kindOf="standard">sai-a</FORM>
             <PHON kindOf="standard">saia</PHON>
             <TRANSL xml:lang="zho" kindOf="original">處焦-遠距.主格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">LV-DIST.NOM</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">LOC-DIST.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">LOC-DIST.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">LOC-DIST.NOM</TRANSL>
             <M id="39_S_16_W0M0">
@@ -92486,7 +92486,7 @@
                 <FORM kindOf="standard">sai</FORM>
                 <PHON kindOf="standard">sai</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LOC</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LOC</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">LOC</TRANSL>
             </M>
@@ -156525,14 +156525,14 @@
             </M>
         </W>
         <W id="63_S_103_W2">
-            <FORM kindOf="original">isnava=an</FORM>
+            <FORM kindOf="original">isnava-an</FORM>
             <PHON kindOf="original">isnavaan</PHON>
-            <FORM kindOf="standard">isnava=an</FORM>
+            <FORM kindOf="standard">isnava-an</FORM>
             <PHON kindOf="standard">isnavaan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">教=處焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">教=LV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">teach=LF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">teach=LV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">教-處焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">教-LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">teach-LF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">teach-LV</TRANSL>
             <M id="63_S_103_W2M0">
                 <FORM kindOf="original">isnava</FORM>
                 <PHON kindOf="original">isnava</PHON>
@@ -156544,9 +156544,9 @@
             <TRANSL xml:lang="eng" kindOf="standard">teach</TRANSL>
             </M>
             <M id="63_S_103_W2M1">
-                <FORM kindOf="original">=an</FORM>
+                <FORM kindOf="original">an</FORM>
                 <PHON kindOf="original">an</PHON>
-                <FORM kindOf="standard">=an</FORM>
+                <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
@@ -192535,14 +192535,14 @@
             </M>
         </W>
         <W id="63_S_813_W7">
-            <FORM kindOf="original">sadu-s</FORM>
+            <FORM kindOf="original">sadu=s</FORM>
             <PHON kindOf="original">sadus</PHON>
-            <FORM kindOf="standard">sadu-s</FORM>
+            <FORM kindOf="standard">sadu=s</FORM>
             <PHON kindOf="standard">sadus</PHON>
             <TRANSL xml:lang="zho" kindOf="original">看=斜格</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">看=OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">look-OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">look-OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">look=OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">look=OBL</TRANSL>
             <M id="63_S_813_W7M0">
                 <FORM kindOf="original">sadu</FORM>
                 <PHON kindOf="original">sadu</PHON>
@@ -192554,9 +192554,9 @@
             <TRANSL xml:lang="eng" kindOf="standard">look</TRANSL>
             </M>
             <M id="63_S_813_W7M1">
-                <FORM kindOf="original">s</FORM>
+                <FORM kindOf="original">=s</FORM>
                 <PHON kindOf="original">s</PHON>
-                <FORM kindOf="standard">s</FORM>
+                <FORM kindOf="standard">=s</FORM>
                 <PHON kindOf="standard">s</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">斜格</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">OBL</TRANSL>
@@ -194849,14 +194849,14 @@
             </M>
         </W>
         <W id="63_S_845_W3">
-            <FORM kindOf="original">m-au-s</FORM>
+            <FORM kindOf="original">m-au=s</FORM>
             <PHON kindOf="original">maus</PHON>
-            <FORM kindOf="standard">m-au-s</FORM>
+            <FORM kindOf="standard">m-au=s</FORM>
             <PHON kindOf="standard">maus</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦-吃-斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV-吃-OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF-eat-OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV-eat-OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-吃=斜格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-吃=OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-eat=OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-eat=OBL</TRANSL>
             <M id="63_S_845_W3M0">
                 <FORM kindOf="original">m</FORM>
                 <PHON kindOf="original">m</PHON>
@@ -194878,9 +194878,9 @@
             <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
             </M>
             <M id="63_S_845_W3M2">
-                <FORM kindOf="original">s</FORM>
+                <FORM kindOf="original">=s</FORM>
                 <PHON kindOf="original">s</PHON>
-                <FORM kindOf="standard">s</FORM>
+                <FORM kindOf="standard">=s</FORM>
                 <PHON kindOf="standard">s</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">斜格</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">OBL</TRANSL>
