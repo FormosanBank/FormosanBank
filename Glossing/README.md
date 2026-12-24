@@ -114,7 +114,8 @@ as they are".
   still flagged.
 - Bare forms the sources leave without a voice gloss get one only by an explicit rule,
   `<gloss>&=<stem>  CONTEXT-ADD→<VOICE>` in the corpus's rules file: on a word whose form (lower case, `=` clitics
-  removed) is `<stem>` and which carries no voice code at all, the morpheme glossed `<gloss>` gets `(<VOICE>)`.
+  removed) is `<stem>` and which carries no voice code at all, the morpheme glossed `<gloss>` gets `(<VOICE>)`,
+  and so does that morpheme's piece of the word-level standard gloss (`see=PFV` → `see(AV)=PFV`).
   The rules come from the audit's rulings: HundredPaiwanStories bare aya/vaik ("Add them as AV (780 words)");
   NTU Bunun bare tupa/ta'aza/huud ("Those plus huud (74)"); and, in six corpora, stems voice-glossed elsewhere
   ("Only when the stem is voice-glossed at least 3 times AND at least twice as often as it is not

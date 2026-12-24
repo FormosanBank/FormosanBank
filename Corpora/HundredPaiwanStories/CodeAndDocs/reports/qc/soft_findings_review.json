@@ -38,14 +38,20 @@
       "M.TRANSL.original": 3790,
       "M.TRANSL.standard": 1560,
       "S.TRANSL.unspecified": 346,
-      "W.TRANSL.original": 3790
+      "W.TRANSL.original": 3790,
+      "W.TRANSL.standard": 1560
     }
   },
   "hard_findings": 1,
   "accepted_hard_findings": {
     "G001": "078S4W19: the source supplies no gloss for the final -i, so the morpheme is published unglossed rather than with an invented gloss. The W FORM and W TRANSL skeletons differ by that one unit. Accepted and documented; see the corpus README."
   },
-  "reviewed_rules_below_reviewed_count": {},
+  "reviewed_rules_below_reviewed_count": {
+    "V122": {
+      "reported": 7926,
+      "reviewed": 9486
+    }
+  },
   "unreviewed_findings": {
     "G014": {
       "validator": "scrape",

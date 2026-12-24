@@ -48,7 +48,8 @@ lexical gloss; the 3,684 on affixes/auxiliaries stay as they are"):
     pending PR").
   * ``<gloss>&=<stem>  CONTEXT-ADD→<V>`` rules add a voice the source leaves unglossed: on a word whose
     form (lower case, = clitics removed) is <stem> and which carries no voice code at all, the morpheme
-    whose original gloss is exactly <gloss> gets ``(<V>)`` in every standard tier.
+    whose original gloss is exactly <gloss> gets ``(<V>)`` in every standard tier, and so does that morpheme's
+    piece of the word-level standard gloss (``see=PFV`` -> ``see(AV)=PFV``; maintainer, 2026-12-24).
 A rules file may declare ``<a.b>  ATOMS→<X>`` (maintainer 2026-11-27, pronoun glosses page round 2, card t1: "Yes,
 add it, tests first"): wherever the atoms a, b (more than one, written joined by periods) stand next to each other
 joined by periods inside a gloss piece, they become the single label X, which is not converted again (RauDong
@@ -150,6 +151,26 @@ def bracket_infixes(text: str, infix_glosses) -> str:
 
 def add_voice(text: str, voice: str) -> str:
     return text if text.endswith(")") else f"{text}({voice})"
+
+
+def add_voice_to_word(text: str, adds) -> str:
+    """The word-level side of CONTEXT-ADD: ``adds`` is one (index, standard gloss, voice) per morpheme the rule
+    gave a voice. The morpheme's piece of the word gloss (between ``-`` and ``=``) gets the same ``(voice)``:
+    ``see=PFV`` -> ``see(AV)=PFV``. The piece is the one at the morpheme's own position when the word gloss has
+    one piece per morpheme, else the only piece that reads exactly as the morpheme's gloss; a word gloss in which
+    neither identifies the piece is left as it is."""
+    parts = re.split(r"([-=])", text)
+    pieces = parts[0::2]
+    for index, n_morphs, gloss, voice in adds:
+        if len(pieces) == n_morphs and pieces[index] == gloss:
+            at = index
+        elif pieces.count(gloss) == 1:
+            at = pieces.index(gloss)
+        else:
+            continue
+        pieces[at] = add_voice(gloss, voice)
+    parts[0::2] = pieces
+    return "".join(parts)
 
 
 def language_of(root: ET.Element) -> str:
@@ -679,6 +700,14 @@ def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
                         v = rules.add_rules.get((stem, "".join(t.itertext()).strip()))
                         if v and t.get("kindOf") != "standard":
                             to_add[id(m)] = v
+        word_adds: dict[str, list] = {}
+        for i, m in enumerate(morphs):
+            if id(m) in to_add:
+                for t in m.findall("TRANSL"):
+                    text = "".join(t.itertext()).strip()
+                    if t.get("kindOf") != "standard" and t.get(XMLLANG) in GLOSS_LANGS and text and not len(t):
+                        word_adds.setdefault(t.get(XMLLANG), []).append(
+                            (i, len(morphs), convert_gloss(text, table, rules, language, context)[0], to_add[id(m)]))
         infixes: dict[str, list[str]] = {}
         if rules.infix_gloss_brackets:
             # glosses of the word's infix morphemes (original FORM -X-, POL-014), per gloss language
@@ -696,7 +725,8 @@ def process_file(path: pathlib.Path, table: Table, rules: Rules, write: bool,
             changed |= _process_element(parent, table, rules, write, stats,
                                         residue, language, context, redo=redo,
                                         voice_to_add=to_add.get(id(parent)),
-                                        infixes=infixes if parent is word else None)
+                                        infixes=infixes if parent is word else None,
+                                        word_adds=word_adds if parent is word else None)
             if rules.twin_voice and parent is not word:
                 changed |= _twin_voice(parent, rules, language, before, stats)
     if write and changed:
@@ -729,7 +759,7 @@ def _twin_voice(m, rules, language, before, stats) -> bool:
 
 def _process_element(parent, table, rules, write, stats, residue, language,
                  context, redo: bool = False, voice_to_add: str | None = None,
-                 infixes: dict | None = None) -> bool:
+                 infixes: dict | None = None, word_adds: dict | None = None) -> bool:
     changed = False
     existing_standard = {(t.get(XMLLANG), t.get("ver"))
                          for t in parent.findall("TRANSL")
@@ -771,6 +801,8 @@ def _process_element(parent, table, rules, write, stats, residue, language,
             if voice_to_add and not res:
                 new_text = add_voice(new_text, voice_to_add)
                 stats["voice_added"] += 1
+            if word_adds and word_adds.get(lang) and not res:
+                new_text = add_voice_to_word(new_text, word_adds[lang])
             cur = (std.text or "").strip()
             if cur != old.strip():
                 stats["handmade_standard_kept"] += 1
@@ -814,6 +846,11 @@ def _process_element(parent, table, rules, write, stats, residue, language,
         if voice_to_add and not any_res and len(converted_segments) == 1:
             converted_segments = [("text", add_voice(converted_segments[0][1], voice_to_add))]
             stats["voice_added"] += 1
+        if word_adds and word_adds.get(lang) and not any_res and len(converted_segments) == 1:
+            with_voice = add_voice_to_word(converted_segments[0][1], word_adds[lang])
+            if with_voice != converted_segments[0][1]:
+                converted_segments = [("text", with_voice)]
+                stats["voice_added_to_word"] += 1
         new = ET.Element("TRANSL")
         new.set(XMLLANG, lang)
         new.set("kindOf", "standard")

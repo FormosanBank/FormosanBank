@@ -38,7 +38,9 @@ EXPECTED_COUNTS = {
     # 2026-12-10: 102 fewer since scripts/apply_translation_brackets.py takes 52
     # reviewed brackets out of the English (106 paren characters removed, 4 put
     # back in two ver="alt" translations: 050S43 "insulted(?)", 076S28 "(children)").
-    "V122": 7926,
+    # 2026-12-24: 1,560 more since the added voice is written on the word-level
+    # standard gloss as well (780 words x 2 parentheses; see EXPECTED_V122_TIERS).
+    "V122": 9486,
     "G001": 1,
     "G002": 1,
     "G010": 153,
@@ -63,13 +65,16 @@ ACCEPTED_GAP_MORPHEME = "M=078S4W19M0c"
 # (go<perf>-(place)-nom -> go<PFV>-PN-NMLZ, (name)-(name) -> PN-PN; PERF/NMLZ page card hps_pieces),
 # so 6 fewer parentheses on the word standard tier. Since 2026-12-12 the possessive pronouns are
 # person-number + POSS (your(s) -> 2SG.POSS, our(inc) -> 1PL.INCL.POSS; HPS bound-pronoun page
-# WCePgX2z1LgZfq84wZh9d6), so 564 fewer parentheses on each standard tier (282 words x 2): none are
-# left on the word standard tier.
+# WCePgX2z1LgZfq84wZh9d6), so 564 fewer parentheses on each standard tier (282 words x 2): none were
+# left on the word standard tier. Since 2026-12-24 the voice the tool adds to a bare verb is written on
+# the word-level standard gloss as well as on the morpheme (say -> say(AV) at both levels; "Case or
+# Voice Label: Decisions" page, card wm-av), so the word standard tier has the morpheme tier's 1,560.
 EXPECTED_V122_TIERS = {
     "M.TRANSL.original": 3790,
     "M.TRANSL.standard": 1560,
     "S.TRANSL.unspecified": 346,  # 448 before the 52 reviewed brackets left the English (2026-12-10)
     "W.TRANSL.original": 3790,
+    "W.TRANSL.standard": 1560,
 }
 INFIX_FORM = re.compile(r"^-[^-]+-$")
 INTERNAL_DASH = re.compile(r"(?<=[^-])-(?=[^-])")
