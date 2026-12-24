@@ -748,7 +748,7 @@ NTUFormosanCorpus	bnn	a	other	eng	VIS.NOM	VIS.NOM	1
 NTUFormosanCorpus	bnn	a	other	zho	DIST.NOM	DIST.NOM	4	
 NTUFormosanCorpus	bnn	a	other	zho	主格	NOM	7	
 NTUFormosanCorpus	bnn	a	other	zho	可見.主格	VIS.NOM	1	
-NTUFormosanCorpus	bnn	a	other	zho	處格	LOC	1	
+NTUFormosanCorpus	bnn	a	other	zho	處格	LV	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	bnn	a	other	zho	遠距.主格	DIST.NOM	858	
 NTUFormosanCorpus	bnn	a	voice	eng	DIST.NOM	DIST.NOM	69	
 NTUFormosanCorpus	bnn	a	voice	eng	NOM.DIST	NOM.DIST	1	
@@ -1138,6 +1138,7 @@ NTUFormosanCorpus	bnn	sain	voice	eng	LOC.MED	LOC.MED	1
 NTUFormosanCorpus	bnn	sain	voice	eng	LOC.PROX	LOC.PROX	11	
 NTUFormosanCorpus	bnn	sain	voice	zho	處格.中距	LOC.中距	1	
 NTUFormosanCorpus	bnn	sain	voice	zho	處格.近距	LOC.PROX	10	
+NTUFormosanCorpus	bnn	sain	voice	zho	處焦.近距	LOC.PROX	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	bnn	saitaan	free	eng	3SG.GEN	3SG.GEN	1	
 NTUFormosanCorpus	bnn	saitaan	free	zho	3SG.屬格	3SG.GEN	1	
 NTUFormosanCorpus	bnn	saitan	free	eng	3SG.OBL	3SG.OBL	1	
@@ -1152,6 +1153,7 @@ NTUFormosanCorpus	bnn	sia	free	zho	LOC	LOC	1
 NTUFormosanCorpus	bnn	sia	free	zho	家=遠距.斜格	家=DIST.OBL	1	
 NTUFormosanCorpus	bnn	sia	free	zho	處所	LOC	1	
 NTUFormosanCorpus	bnn	sia	free	zho	處格	LOC	283	
+NTUFormosanCorpus	bnn	sia	free	zho	處焦	LOC	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	bnn	sia	other	eng	3SG	3SG	1	
 NTUFormosanCorpus	bnn	sia	other	eng	LOC	LOC	217	
 NTUFormosanCorpus	bnn	sia	other	eng	處格	LOC	1	
@@ -1868,8 +1870,8 @@ NTUFormosanCorpus	szy	aku	free	zho	我.屬格	1SG.POSS	13	free-translation reglo
 NTUFormosanCorpus	szy	amin	free	zho	所有	所有	1	
 NTUFormosanCorpus	szy	an	other	eng	OBL	OBL	2	
 NTUFormosanCorpus	szy	an	other	zho	斜格	OBL	29	
-NTUFormosanCorpus	szy	an	other	zho	處格	LOC	2	
-NTUFormosanCorpus	szy	an	voice	zho	處格	LOC	2	
+NTUFormosanCorpus	szy	an	other	zho	處格	LV	2	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
+NTUFormosanCorpus	szy	an	voice	zho	處格	LV	2	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	szy	aw	other	zho	呼格	VOC	6	
 NTUFormosanCorpus	szy	bikbik	voice	eng	get.rid.of	get.rid.of	1	
 NTUFormosanCorpus	szy	ca	free	zho	主格.人名標記.複數	NOM.PN.複數	1	
@@ -2223,6 +2225,7 @@ NTUFormosanCorpus	tay	i	free	eng	LOC	LOC	63
 NTUFormosanCorpus	tay	i	free	eng	NOM	NOM	8	
 NTUFormosanCorpus	tay	i	free	zho	主格	NOM	8	
 NTUFormosanCorpus	tay	i	free	zho	處格	LOC	62	
+NTUFormosanCorpus	tay	i	free	zho	處焦	LOC	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	tay	i	other	eng	I	I	3	
 NTUFormosanCorpus	tay	i	other	zho	I	I	3	
 NTUFormosanCorpus	tay	ima	free	eng	3SG	3SG	1	
@@ -2280,7 +2283,7 @@ NTUFormosanCorpus	tay	mamu	free	eng	2PL.GEN	2PL.GEN	1
 NTUFormosanCorpus	tay	mamu	free	zho	2PL.屬格	2PL.GEN	1	
 NTUFormosanCorpus	tay	mamu	other	eng	2PL.GEN	2PL.POSS	1	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	tay	mamu	other	zho	2PL.屬格	2PL.POSS	1	free-translation regloss, 2026-12-21 (item registry)
-NTUFormosanCorpus	tay	mapatisal	free	zho	互相.主格.說話	RECP.NOM.說話	1	
+NTUFormosanCorpus	tay	mapatisal	free	zho	互相.主格.說話	RECP.說話(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	tay	miam	other	eng	1PL.GEN	1PL.GEN	1	
 NTUFormosanCorpus	tay	miam	other	zho	1PL.屬格	1PL.GEN	1	
 NTUFormosanCorpus	tay	miam	voice	eng	1PL.GEN	1PL.GEN	1	
@@ -2503,7 +2506,7 @@ NTUFormosanCorpus	tay	tamalung	free	eng	GEN	GEN	1
 NTUFormosanCorpus	tay	tamalung	free	zho	屬格	GEN	1	
 NTUFormosanCorpus	tay	ulaqi'	free	eng	LOC	LOC	1	
 NTUFormosanCorpus	tay	ulaqi'	free	zho	處格	LOC	1	
-NTUFormosanCorpus	tay	un	other	zho	受格	ACC	1	
+NTUFormosanCorpus	tay	un	other	zho	受格	PV	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	tay	un	voice	zho	3PL.屬格	3PL.GEN	2	
 NTUFormosanCorpus	tay	vaq	voice	eng	arrive.by.coming.downward	arrive.by.coming.downward	1	
 NTUFormosanCorpus	tay	wo	free	eng	I	I	1	
@@ -2514,7 +2517,7 @@ NTUFormosanCorpus	tay	yaku	free	zho	主格	NOM	1
 NTUFormosanCorpus	trv		free	eng	NOM	NOM	1	
 NTUFormosanCorpus	trv		free	zho	NOM	NOM	1	
 NTUFormosanCorpus	trv	aku	other	zho	我	1SG	1	
-NTUFormosanCorpus	trv	an	other	zho	處格	LOC	2	
+NTUFormosanCorpus	trv	an	other	zho	處格	LV	2	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	trv	ane	free	eng	husband.of.a.group.of.sister	husband.of.a.group.of.sister	1	
 NTUFormosanCorpus	trv	berah	free	eng	in.front.of	in.front.of	1	
 NTUFormosanCorpus	trv	bukui	free	eng	back=3SG.GEN	back=3SG.POSS	1	free-translation regloss, 2026-12-21 (item registry)
@@ -2549,6 +2552,7 @@ NTUFormosanCorpus	trv	deheya	free	eng	NOM	NOM	1
 NTUFormosanCorpus	trv	deheya	free	zho	3PL	3PL	24	
 NTUFormosanCorpus	trv	deheya	free	zho	3PL.NOM	3PL.NOM	1	
 NTUFormosanCorpus	trv	deheya	free	zho	3PL.主格	3PL.NOM	3	
+NTUFormosanCorpus	trv	deheya	free	zho	3PL.主焦	3PL.NOM	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	trv	deheya	free	zho	主格	NOM	1	
 NTUFormosanCorpus	trv	dheya	free	eng	3PL	3PL	7	
 NTUFormosanCorpus	trv	dheya	free	eng	3PL.NOM	3PL.NOM	5	
@@ -3170,7 +3174,7 @@ NTUFormosanCorpus	tsu	zo.lu.shang.lai.a	free	eng	came.here.by.walking	came.here.
 NTUFormosanCorpus	tsu	zoepzeni	free	zho	舉得高高的.與格	舉得高高的(OV)	1	
 NTUFormosanCorpus	xnb	'akua	free	eng	1SG.OBL	1SG.OBL	3	
 NTUFormosanCorpus	xnb	'akua	free	zho	1SG.斜格	1SG.OBL	3	
-NTUFormosanCorpus	xnb	'apaa'ura	free	zho	使役.切.主格	CAUS.切.NOM	1	
+NTUFormosanCorpus	xnb	'apaa'ura	free	zho	使役.切.主格	CAUS.切(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	'e	free	eng	LOC	LOC	1	
 NTUFormosanCorpus	xnb	'e	free	zho	處所	LOC	1	
 NTUFormosanCorpus	xnb	'ecikia	free	eng	I.just	I.just	2	
@@ -3342,7 +3346,7 @@ NTUFormosanCorpus	xnb	in	other	zho	3SG.所有格	3SG.POSS	7
 NTUFormosanCorpus	xnb	in	other	zho	他.屬於	3SG.屬於	1	
 NTUFormosanCorpus	xnb	in	other	zho	他.屬格	3SG.POSS	35	xnb-psr-voice-r7 / xnb-psr-other, round 9
 NTUFormosanCorpus	xnb	in	other	zho	他的	3SG.POSS	2	的 card, round 1, row Kanakanavu in 3SG.GEN / 他的 (gloss_fixes)
-NTUFormosanCorpus	xnb	in	other	zho	受格	OBL	1	
+NTUFormosanCorpus	xnb	in	other	zho	受格	PV	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	in	other	zho	它.屬格	它.POSS	1	xnb-psr-voice-r7 / xnb-psr-other, round 9
 NTUFormosanCorpus	xnb	in	voice	eng	3SG.GEN	3SG.POSS	2	xnb-psr-voice-r7 / xnb-psr-other, round 9
 NTUFormosanCorpus	xnb	in	voice	eng	3SG.POSS	3SG.POSS	2	
@@ -3497,6 +3501,7 @@ NTUFormosanCorpus	xnb	kimia	free	eng	1PL.OBL.EXCL	1PL.EXCL.OBL	10	xnb-clitic-oth
 NTUFormosanCorpus	xnb	kimia	free	eng	1PL.OBL.EXL	1PL.OBL.EXL	1	
 NTUFormosanCorpus	xnb	kimia	free	zho	1PL.OBL.排除	1PL.EXCL.OBL	1	xnb-clitic-other-r7, round 9 (item registry)
 NTUFormosanCorpus	xnb	kimia	free	zho	1PL.受格.排除	1PL.EXCL.OBL	1	xnb-clitic-other-r7, round 9 (item registry)
+NTUFormosanCorpus	xnb	kimia	free	zho	1PL.受焦	1PL.OBL	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	kimia	free	zho	1PL.屬格.排除	1PL.EXCL.GEN	1	xnb-clitic-other-r7, round 9 (item registry)
 NTUFormosanCorpus	xnb	kimia	free	zho	1PL.斜格.排除	1PL.EXCL.OBL	10	xnb-clitic-other-r7, round 9 (item registry)
 NTUFormosanCorpus	xnb	kimia	free	zho	我們.斜格.排除式	1PL.EXCL.OBL	1	xnb-clitic-other-r7, round 9 (item registry)
@@ -3606,7 +3611,7 @@ NTUFormosanCorpus	xnb	kua	voice	zho	1SG.斜格	1SG.OBL	3
 NTUFormosanCorpus	xnb	m	other	zho	主格	AV	2	actor voice / nominative card, round 8 (gloss_fixes)
 NTUFormosanCorpus	xnb	ma	other	zho	主格	AV	2	actor voice / nominative card, round 8 (gloss_fixes)
 NTUFormosanCorpus	xnb	macakuarʉ	free	eng	much/a.little.piece.of	much/a.little.piece.of	2	
-NTUFormosanCorpus	xnb	macangcangarʉ	free	zho	開心.主格	開心.NOM	1	
+NTUFormosanCorpus	xnb	macangcangarʉ	free	zho	開心.主格	開心(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	maku	free	eng	1SG.NOM	1SG.NOM	1	
 NTUFormosanCorpus	xnb	maku	free	zho	1SG.主格	1SG.NOM	1	
 NTUFormosanCorpus	xnb	maku	other	eng	1SG.GEN	1SG.GEN	101	r12-xnb-ni-a-rel, round 12 (host word CAUS.AV -> CAUS: attachment class voice -> other; the gloss itself is unchanged)
@@ -3675,7 +3680,7 @@ NTUFormosanCorpus	xnb	mia	voice	zho	1PL.屬格	1PL.GEN	1
 NTUFormosanCorpus	xnb	mia	voice	zho	1PL.屬格.排除	1PL.EXCL.GEN	3	xnb-clitic-other-r7, round 9 (item registry)
 NTUFormosanCorpus	xnb	mia	voice	zho	1SG.屬格.排除	1PL.EXCL.GEN	1	xnb-clitic-other-r7, round 9 (item registry)
 NTUFormosanCorpus	xnb	mia	voice	zho	我們.排除.屬格	1PL.EXCL.GEN	3	
-NTUFormosanCorpus	xnb	misen	free	zho	為什麼.主格	為什麼.NOM	1	
+NTUFormosanCorpus	xnb	misen	free	zho	為什麼.主格	為什麼(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	mita	free	eng	1IPL.GEN	1PL.INCL.POSS	1	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	xnb	mita	free	zho	1IPL.GEN	1PL.INCL.POSS	1	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	xnb	mita	other	eng	1EPL.GEN	1PL.EXCL.GEN	2	
@@ -3729,7 +3734,7 @@ NTUFormosanCorpus	xnb	mu	voice	zho	你們	2PL	1
 NTUFormosanCorpus	xnb	mu	voice	zho	你們.屬格	2PL.GEN	1	
 NTUFormosanCorpus	xnb	muku	other	eng	1SG.GEN	1SG.GEN	1	
 NTUFormosanCorpus	xnb	muku	other	zho	1SG.屬格	1SG.GEN	1	
-NTUFormosanCorpus	xnb	mumʉkʉ	free	zho	烤.主格	烤.NOM	1	
+NTUFormosanCorpus	xnb	mumʉkʉ	free	zho	烤.主格	烤(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	musu	other	eng	2SG.GEN	2SG.GEN	27	r12-xnb-ni-a-rel, round 12 (host word CAUS.AV -> CAUS: attachment class voice -> other; the gloss itself is unchanged)
 NTUFormosanCorpus	xnb	musu	other	eng	2SG.GEN	2SG.POSS	12	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	xnb	musu	other	eng	2SG.POSS	2SG.POSS	6	
@@ -3756,6 +3761,7 @@ NTUFormosanCorpus	xnb	na	free	zho	處所	LOC	145
 NTUFormosanCorpus	xnb	na	free	zho	處所格	LOC	60	
 NTUFormosanCorpus	xnb	na	free	zho	處所格/主格	LOC/NOM	1	
 NTUFormosanCorpus	xnb	na	free	zho	處格	LOC	195	
+NTUFormosanCorpus	xnb	na	free	zho	處焦	LOC	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	na	other	eng	LOC	LOC	2	
 NTUFormosanCorpus	xnb	na	other	zho	處格	LOC	2	
 NTUFormosanCorpus	xnb	nan	voice	zho	2SG.主格	2SG.NOM	1	
@@ -3810,7 +3816,7 @@ NTUFormosanCorpus	xnb	nʉmʉra	free	eng	place.of.trees	place.of.trees	3
 NTUFormosanCorpus	xnb	nʉmʉra	free	eng	the.place.of.tree	the.place.of.tree	1	
 NTUFormosanCorpus	xnb	oo	other	zho	呼格	VOC	1	
 NTUFormosanCorpus	xnb	pani	free	eng	NOM	NOM	1	
-NTUFormosanCorpus	xnb	pinaarupu	free	zho	釣.主格	釣.NOM	1	
+NTUFormosanCorpus	xnb	pinaarupu	free	zho	釣.主格	釣(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	po	other	zho	主格	NOM	1	
 NTUFormosanCorpus	xnb	po'ocipi	free	zho	煮.主格	煮(AV)	1	av-format-r8, round 9 (gloss_fixes)
 NTUFormosanCorpus	xnb	ramang	free	eng	track.left.by.animals	track.left.by.animals	2	
@@ -3870,10 +3876,10 @@ NTUFormosanCorpus	xnb	ti'ing	other	eng	a.little.piece.of	a.little.piece.of	1
 NTUFormosanCorpus	xnb	ti'ing	voice	eng	a.little.piece.of	a.little.piece.of	1	
 NTUFormosanCorpus	xnb	ti'ing	voice	eng	a.small.piece.of	a.small.piece.of	1	
 NTUFormosanCorpus	xnb	ti'ing	voice	eng	a.small.piece.of＝1SG.NOM	a.small.piece.of＝1SG.NOM	1	
-NTUFormosanCorpus	xnb	tikirim	other	zho	尋找.主格	尋找.NOM	1	
+NTUFormosanCorpus	xnb	tikirim	other	zho	尋找.主格	尋找(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	tisikaren	free	eng	inside.3SG.GEN	inside.3SG.GEN	2	
 NTUFormosanCorpus	xnb	tisikaren	free	zho	裡面.3SG.屬格	裡面.3SG.GEN	2	
-NTUFormosanCorpus	xnb	tiuma	other	zho	接.主格	接.NOM	1	
+NTUFormosanCorpus	xnb	tiuma	other	zho	接.主格	接(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xnb	to	other	eng	LOC	LOC	3	
 NTUFormosanCorpus	xnb	um	other	zho	<主格>	<AV>	4	actor voice / nominative card, round 8 (gloss_fixes)
 NTUFormosanCorpus	xnb	umʉʉn	other	eng	LOC	LOC	1	
@@ -3965,7 +3971,7 @@ NTUFormosanCorpus	xsy	insiya'a	free	zho	3SG.屬格	3SG.POSS	1	free-translation r
 NTUFormosanCorpus	xsy	insiya'a	free	zho	3SG.所有格	3SG.POSS	1	
 NTUFormosanCorpus	xsy	iso'on	free	eng	2SG.ACC	2SG.ACC	1	
 NTUFormosanCorpus	xsy	iso'on	free	zho	2SG.受格	2SG.ACC	1	
-NTUFormosanCorpus	xsy	iyahimi	free	zho	主格.安靜	NOM.安靜	1	
+NTUFormosanCorpus	xsy	iyahimi	free	zho	主格.安靜	安靜(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	ka	free	eng	ACC	ACC	334	
 NTUFormosanCorpus	xsy	ka	free	eng	AF.get	NOM.get	1	actor voice / nominative card, round 10 (gloss_fixes)
 NTUFormosanCorpus	xsy	ka	free	eng	DAT	DAT	1	
@@ -3976,6 +3982,7 @@ NTUFormosanCorpus	xsy	ka	free	zho	主焦	NOM	2	actor voice / nominative card, ro
 NTUFormosanCorpus	xsy	ka	free	zho	主焦.拿	NOM.拿	1	actor voice / nominative card, round 10 (gloss_fixes)
 NTUFormosanCorpus	xsy	ka	free	zho	予格	DAT	1	
 NTUFormosanCorpus	xsy	ka	free	zho	受格	ACC	331	
+NTUFormosanCorpus	xsy	ka	free	zho	受焦	ACC	2	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	ka	free	zho	屬格	GEN	1	
 NTUFormosanCorpus	xsy	kala	free	eng	LOC	LOC	5	
 NTUFormosanCorpus	xsy	kala	free	zho	處格	LOC	4	
@@ -3990,10 +3997,10 @@ NTUFormosanCorpus	xsy	kanyami	free	eng	1EPL.LOC	1PL.EXCL.LOC	1
 NTUFormosanCorpus	xsy	kanyami	free	zho	1EPL.處格	1PL.EXCL.LOC	1	
 NTUFormosanCorpus	xsy	kinae'hae'an	free	eng	piece.by.piece	piece.by.piece	1	
 NTUFormosanCorpus	xsy	kisnaray	free	eng	by	by	1	
-NTUFormosanCorpus	xsy	kosa	free	zho	<主格>說	<NOM>說(AV)	1	
+NTUFormosanCorpus	xsy	kosa	free	zho	<主格>說	<AV>說	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	la	free	eng	3SGNOM	3SG.NOM	1	
 NTUFormosanCorpus	xsy	la	free	zho	3SG.主格	3SG.NOM	1	
-NTUFormosanCorpus	xsy	la'oz	free	zho	主格.夠	NOM.夠	1	
+NTUFormosanCorpus	xsy	la'oz	free	zho	主格.夠	夠(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	lasia	free	eng	3PL.NOM	3PL.NOM	92	
 NTUFormosanCorpus	xsy	lasia	free	zho	3PL.NOM	3PL.NOM	3	
 NTUFormosanCorpus	xsy	lasia	free	zho	3PL.主格	3PL.NOM	87	
@@ -4001,7 +4008,7 @@ NTUFormosanCorpus	xsy	lasia	free	zho	3PL.主焦	3PL.NOM	1	actor voice / nominati
 NTUFormosanCorpus	xsy	lasia	free	zho	3PL主格	3PL.NOM	1	
 NTUFormosanCorpus	xsy	lasia	other	eng	3PL.NOM	3PL.NOM	1	
 NTUFormosanCorpus	xsy	lasia	other	zho	3PL.主格	3PL.NOM	1	
-NTUFormosanCorpus	xsy	ma	other	zho	主格	NOM	1	
+NTUFormosanCorpus	xsy	ma	other	zho	主格	AV	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	ma'	free	eng	1SG.NOM	1SG.NOM	1	
 NTUFormosanCorpus	xsy	ma'	free	zho	1SG.主格	1SG.NOM	1	
 NTUFormosanCorpus	xsy	ma'an	free	eng	1SG.GEN	1SG.GEN	23	
@@ -4017,12 +4024,12 @@ NTUFormosanCorpus	xsy	may	free	eng	move.by.AF	move.by(AV)	1
 NTUFormosanCorpus	xsy	may'isaa	free	eng	pass.by.there	pass.by.there	1	
 NTUFormosanCorpus	xsy	mini'	free	eng	LOC	LOC	1	
 NTUFormosanCorpus	xsy	mini'	free	zho	處格	LOC	1	
-NTUFormosanCorpus	xsy	minsa'la'	free	zho	主格.先	NOM.先	1	
+NTUFormosanCorpus	xsy	minsa'la'	free	zho	主格.先	先(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	mita'	free	eng	1IPL.GEN	1PL.INCL.GEN	24	
 NTUFormosanCorpus	xsy	mita'	free	eng	1IPL.GEN	1PL.INCL.POSS	1	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	xsy	mita'	free	zho	1IPL.屬格	1PL.INCL.GEN	24	
 NTUFormosanCorpus	xsy	mita'	free	zho	1IPL.屬格	1PL.INCL.POSS	1	free-translation regloss, 2026-12-21 (item registry)
-NTUFormosanCorpus	xsy	mo	other	zho	主格	NOM	1	
+NTUFormosanCorpus	xsy	mo	other	zho	主格	AV	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	moyo	free	eng	2PL.NOM	2PL.NOM	10	
 NTUFormosanCorpus	xsy	moyo	free	zho	2PL.主格	2PL.NOM	10	
 NTUFormosanCorpus	xsy	nasia	free	eng	3PL.GEN	3PL.GEN	7	
@@ -4085,11 +4092,12 @@ NTUFormosanCorpus	xsy	raam	free	zho	主格.知道	知道(AV)	1	av-format-r8, rou
 NTUFormosanCorpus	xsy	rangi'	free	zho	呼格	VOC	3	
 NTUFormosanCorpus	xsy	ray	free	eng	LOC	LOC	340	
 NTUFormosanCorpus	xsy	ray	free	zho	處格	LOC	334	
+NTUFormosanCorpus	xsy	ray	free	zho	處焦	LOC	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	rima'	free	zho	去.主格	去(AV)	1	av-format-r8, round 9 (gloss_fixes)
 NTUFormosanCorpus	xsy	saboeh	free	zho	所有	所有	4	
 NTUFormosanCorpus	xsy	sahae'	free	zho	主格.掉	掉(AV)	1	av-format-r8, round 9 (gloss_fixes)
 NTUFormosanCorpus	xsy	sahpiih	free	eng	AF.pass.by	pass.by(AV)	1	
-NTUFormosanCorpus	xsy	sawa'	free	zho	主格.笑	NOM.笑	1	
+NTUFormosanCorpus	xsy	sawa'	free	zho	主格.笑	笑(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	say	other	eng	LOC	LOC	1	
 NTUFormosanCorpus	xsy	say	other	zho	處格	LOC	1	
 NTUFormosanCorpus	xsy	sia	free	eng	3SG.GEN	3SG.GEN	1	
@@ -4115,6 +4123,7 @@ NTUFormosanCorpus	xsy	yami	free	zho	1EPL.主格	1PL.EXCL.NOM	11
 NTUFormosanCorpus	xsy	yami	free	zho	1IPL.主格	1PL.INCL.NOM	1	
 NTUFormosanCorpus	xsy	yami'	free	eng	1EPL.NOM	1PL.EXCL.NOM	2	
 NTUFormosanCorpus	xsy	yami'	free	zho	1EPL.主格	1PL.EXCL.NOM	1	
+NTUFormosanCorpus	xsy	yami'	free	zho	1EPL.主焦	1PL.EXCL.NOM	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	yao	free	eng	1SG.NOM	1SG.NOM	28	
 NTUFormosanCorpus	xsy	yao	free	zho	1SG.NOM	1SG.NOM	2	
 NTUFormosanCorpus	xsy	yao	free	zho	1SG.主格	1SG.NOM	25	
