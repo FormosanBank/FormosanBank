@@ -1,7 +1,7 @@
 {
  "trained_on": {
-  "formosanbank_commit": "a85d26e26",
-  "date": "2026-12-22",
+  "formosanbank_commit": "0659b950d",
+  "date": "2026-12-24",
   "verbs": "verb list"
  },
  "genitive_forms": {
@@ -244,9 +244,9 @@
   {
    "lang": "xnb",
    "form": "mu",
-   "case_labelled": 25,
+   "case_labelled": 27,
    "gen": 18,
-   "share": 0.72,
+   "share": 0.6666666666666666,
    "qualifies": false
   },
   {
@@ -261,7 +261,7 @@
  "languages": {
   "Seediq": {
    "N": [
-    3136,
+    3135,
     1357
    ],
    "single": {
@@ -1065,7 +1065,7 @@
   },
   "ckv": {
    "N": [
-    1290,
+    1346,
     818
    ],
    "single": {
@@ -1099,7 +1099,7 @@
     ],
     "W2": [
      702,
-     128
+     130
     ],
     "W1x": [
      618,
@@ -1107,7 +1107,7 @@
     ],
     "W2x": [
      627,
-     109
+     111
     ],
     "P1": [
      22,
@@ -1119,19 +1119,19 @@
     ],
     "PC": [
      30,
-     38
+     40
     ],
     "PA": [
      99,
-     148
+     150
     ],
     "SP": [
      315,
-     31
+     33
     ],
     "SA": [
      728,
-     284
+     295
     ],
     "Ep": [
      74,
@@ -1216,7 +1216,7 @@
       [
        "SP",
        42,
-       31
+       33
       ],
       [
        "W1x",
@@ -1227,10 +1227,10 @@
     },
     {
      "stop": true,
-     "best": "SA",
-     "tp": 44,
-     "fp": 281,
-     "prec": 0.13538461538461538
+     "best": "PA",
+     "tp": 23,
+     "fp": 149,
+     "prec": 0.13372093023255813
     }
    ],
    "hard": [
@@ -1251,15 +1251,15 @@
    ],
    "name": "Kavalan",
    "corpora": {
-    "NTUFormosanCorpus": 1343,
-    "Kavalan-Chang-Reference-Grammar": 240,
+    "NTUFormosanCorpus": 1382,
+    "Kavalan-Chang-Reference-Grammar": 242,
     "Amis-Kavalan-Lin-Interrogative-Verbs": 28
    }
   },
   "tay": {
    "N": [
     538,
-    391
+    390
    ],
    "single": {
     "A": [
@@ -1479,7 +1479,7 @@
   "xnb": {
    "N": [
     4580,
-    1834
+    1832
    ],
    "single": {
     "A": [
@@ -2427,7 +2427,7 @@
   "bnn": {
    "N": [
     1830,
-    1024
+    1023
    ],
    "single": {
     "A": [
@@ -2491,7 +2491,7 @@
      101
     ],
     "SA": [
-     691,
+     690,
      1098
     ],
     "Ep": [
@@ -2613,8 +2613,8 @@
   },
   "xsy": {
    "N": [
-    1691,
-    489
+    1690,
+    486
    ],
    "single": {
     "A": [
