@@ -16,7 +16,9 @@ Morpheme tier (maintainer ruling 2026-09-09, re-affirmed 2026-09-28)
     Judged per word. A word's morphemes are unreconcilable when it is segmented
     but has a different number of form-bearing Ms from the pieces its form
     implies, when an M has no form (a shell left by a gloss with more pieces
-    than the form), or when only some of its Ms are glossed. Such a word gets
+    than the form), when only some of its Ms are glossed, or when a gloss
+    marks an infix ('<主焦>吃') and the form has none ("si'ael"; added
+    2026-12-25). Such a word gets
     one M per piece of its own FORM, with no glosses: the segmentation is real
     data, but no confirmed morphosyntactic glossing exists for it. A segmented
     word with no Ms at all gets the same. A form of one piece gets no M --
@@ -120,6 +122,16 @@ def unreconcilable(w) -> str | None:
     formed = [m for m in ms if form_text(m).strip()]
     if len(formed) != len(ms):
         return "an M with no form"
+    # The source gloss marks an infix ('<主焦>吃') on a word written without one
+    # ("si'ael"): the gloss claims a morpheme the form does not show, so the
+    # glosses cannot be matched to pieces (maintainer 2026-12-25, page "Case or
+    # Voice Label: Decisions", card "Should the NTU build treat 'bracket in the
+    # gloss, none in the word' as a mismatch?": "Add the test now").
+    if "<" not in w_form and any(
+            re.search(r"<[^<>/]+>", "".join(t.itertext()))
+            and re.sub(r"<[^<>]*>", "", "".join(t.itertext())).strip()
+            for t in w.findall("TRANSL")):
+        return "a gloss has an infix bracket and the form has none"
     if MARKERS.search(w_form) and len(formed) != (
             morpheme_count(w_form) + split_hosts(w_form, [form_text(m) for m in formed])):
         return "M count differs from the form's segmentation"

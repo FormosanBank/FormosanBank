@@ -257,7 +257,7 @@ shared tools because those read only `FORM.text` and would not see
 runs after the build rather than first, and before the standard gloss tier is
 written; it is a no-op, as there is no `CodeAndDocs/manual_edits.xml`. After the
 standard gloss tier is written, `pipeline/apply_gloss_fixes.py` applies
-[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 415 rows, the standard
+[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 414 rows, the standard
 glosses of 213 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
 glosses), each row quoting its ruling. They are typing slips whose fix is a
 Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那格 → 那個
@@ -504,7 +504,9 @@ in more detail (with counts from the earlier build).
 5. `pipeline/apply_prune_and_mirror.py`: withdraws a word tier that does not
    account for its sentence (ruling 2026-09-08) and rebuilds, unglossed, the
    morphemes of a word that cannot be reconciled with its form and gloss (ruling
-   2026-09-09). Skipped at the `pre-cleanup` checkpoint.
+   2026-09-09). A word whose gloss marks an infix (`<主焦>吃`) while its form
+   shows none (`si'ael`) counts as one that cannot be reconciled (620 words, 597
+   of them Saisiyat). Skipped at the `pre-cleanup` checkpoint.
 6. `scripts/mark_original_glosses.py` (adds `kindOf="original"` to word and
    morpheme glosses, POL-036; attributes only; a failure does not stop the build).
 7. `pipeline/align_ids.py` (renames `-opt1` to `-opt` so ids match those already
