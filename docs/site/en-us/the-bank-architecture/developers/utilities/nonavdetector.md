@@ -60,7 +60,7 @@ Thao has voice labels but is not covered: its genitive is fused with the PV/LV s
 `--retrain --verbs` skips a listed word that is in its file but not in the training data (its sentence has no standard-tier gloss) and prints how many it skipped, per file; for the lists above that is 367 words from the Yedda Palemeq blog. A listed word that is not in its file at all stops the run.
 
 <!-- nonav:meta:start -->
-Trained on FormosanBank a85d26e26 (2026-12-22); verbs: verb list.
+Trained on FormosanBank 0659b950d (2026-12-24); verbs: verb list.
 <!-- nonav:meta:end -->
 
 <!-- nonav:training:start -->
@@ -70,7 +70,7 @@ Trained on FormosanBank a85d26e26 (2026-12-22); verbs: verb list.
 | Truku | Truku-Lowking-Demonstratives 240, Nowbucyang-Truku-Thesis 136 |
 | Amis | NTUFormosanCorpus 597, Amis-Kavalan-Lin-Interrogative-Verbs 28, Amis-Pa-Verbs 27 |
 | Sakizaya | NTUFormosanCorpus 1,093, Sakizaya-Affixes 127 |
-| Kavalan | NTUFormosanCorpus 1,343, Kavalan-Chang-Reference-Grammar 240, Amis-Kavalan-Lin-Interrogative-Verbs 28 |
+| Kavalan | NTUFormosanCorpus 1,382, Kavalan-Chang-Reference-Grammar 242, Amis-Kavalan-Lin-Interrogative-Verbs 28 |
 | Atayal | NTUFormosanCorpus 389 |
 | Kanakanavu | NTUFormosanCorpus 2,231, ILCAA-Kanakanavu-Texts 1,127, Song-Kanakanavu-Grammar 462, Wild-Lehmann-Kanakanavu 139 |
 | Tsou | NTUFormosanCorpus 851 |
@@ -97,18 +97,18 @@ Voice-marked words = training words (AV + non-AV). Precision = non-AV words flag
 <!-- nonav:table:start -->
 | Language | Voice-marked words | Hard tests | Hard precision | Hard recall | Soft tests | Soft precision | Soft recall |
 |---|---|---|---|---|---|---|---|
-| Seediq | 4,493 (3,136 AV, 1,357 non-AV) | A + B | 97.4% | 35.6% | A + B + D | 96.5% | 38.7% |
+| Seediq | 4,492 (3,135 AV, 1,357 non-AV) | A + B | 97.4% | 35.6% | A + B + D | 96.5% | 38.7% |
 | Truku | 606 (455 AV, 151 non-AV) | A | 100.0% | 40.4% | A | 100.0% | 40.4% |
 | Amis | 1,119 (807 AV, 312 non-AV) | E + C | 96.9% | 60.6% | E + C | 96.9% | 60.6% |
 | Sakizaya | 1,812 (1,284 AV, 528 non-AV) | E | 97.0% | 18.2% | E + D + C | 93.2% | 38.8% |
-| Kavalan | 2,108 (1,290 AV, 818 non-AV) | A + D | 99.6% | 83.6% | A + D | 99.6% | 83.6% |
-| Atayal | 929 (538 AV, 391 non-AV) | B + A | 96.3% | 26.6% | B + A + D | 94.7% | 32.0% |
-| Kanakanavu | 6,414 (4,580 AV, 1,834 non-AV) | B + A + KE | 95.6% | 31.0% | B + A + KE | 95.6% | 31.0% |
+| Kavalan | 2,164 (1,346 AV, 818 non-AV) | A + D | 99.6% | 83.6% | A + D | 99.6% | 83.6% |
+| Atayal | 928 (538 AV, 390 non-AV) | B + A | 96.3% | 26.7% | B + A + D | 94.7% | 32.1% |
+| Kanakanavu | 6,412 (4,580 AV, 1,832 non-AV) | B + A + KE | 95.6% | 31.1% | B + A + KE | 95.6% | 31.1% |
 | Tsou | 2,374 (1,447 AV, 927 non-AV) | F + P1 | 96.3% | 39.6% | F + P1 + P2 | 95.9% | 45.4% |
 | Yami | 1,476 (763 AV, 713 non-AV) | B + E | 98.6% | 29.5% | B + E + C + W1x | 92.8% | 57.6% |
 | Paiwan | 3,473 (2,077 AV, 1,396 non-AV) | A + NB + D | 99.3% | 21.0% | A + NB + D + SP | 98.4% | 22.3% |
-| Bunun | 2,854 (1,830 AV, 1,024 non-AV) | none | — | — | E + A | 85.7% | 14.1% |
-| Saisiyat | 2,180 (1,691 AV, 489 non-AV) | none | — | — | none | — | — |
+| Bunun | 2,853 (1,830 AV, 1,023 non-AV) | none | — | — | E + A | 85.7% | 14.1% |
+| Saisiyat | 2,176 (1,690 AV, 486 non-AV) | none | — | — | none | — | — |
 <!-- nonav:table:end -->
 
 ### How the tests are chosen
