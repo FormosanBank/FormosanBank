@@ -43,8 +43,9 @@ ALTERNATES = {
 
 # A word gloss the maintainer ruled to write differently from the source's print:
 # (word id, the source's gloss) -> the published gloss. "1S.TOP" under a-kakə is
-# written "1S-TOP" (2026-12-25: "Fix this to 1S-TOP.").
-RULED_GLOSSES = {("S_tona_009_W_001", "1S.TOP"): "1S-TOP"}
+# published as "UNK-1S.NOM" (2026-12-25: "Since "kakə" is clearly "1S.NOM", then
+# "a-kaka" is just "UNK-1S.NOM".").
+RULED_GLOSSES = {("S_tona_009_W_001", "1S.TOP"): "UNK-1S.NOM"}
 
 
 def audit() -> list[str]:
