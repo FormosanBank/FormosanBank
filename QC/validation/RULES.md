@@ -133,7 +133,7 @@ the validator names on its `Details:` line, never to the terminal.
 
 | Rule | Mnemonic | Severity | Scope | Checks |
 | --- | --- | --- | --- | --- |
-| G001 | `marker_skeleton_parity` | HARD | file | the notation of a W FORM must match that of its W TRANSL. |
+| G001 | `marker_skeleton_parity` | HARD | file | the notation of a W FORM must match that of its W TRANSL (also run by validate_glosses.py). |
 | G002 | `M_count_matches_gloss_units` | SOFT | file | the number of M children should match the number of gloss units in the W TRANSL. |
 | G003 | `internal_dash_in_M_FORM` | SOFT | file | an M FORM with an internal '-' has un-split segmentation. |
 | G004 | `infix_root_reconstructed` | HARD | file | a W FORM containing '<X>' must have an M spelling its root. |

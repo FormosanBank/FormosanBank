@@ -45,6 +45,7 @@ from lxml import etree
 from QC.validation._finding import Finding
 from QC.validation._report import report_findings
 from QC.validation.rules import gloss as gloss_rules
+from QC.validation.rules import gloss_scrape as scrape_rules
 from QC.validation.validate_xml import (
     discover_all_corpora_canonical_xml,
     discover_corpus_canonical_xml,
@@ -53,6 +54,13 @@ from QC.validation.validate_xml import (
 
 
 _XML_LANG_ATTR = "{http://www.w3.org/XML/1998/namespace}lang"
+
+
+# Rules of the scrape audit that this validator runs as well. G001 (the signs
+# - = ~ < > of a word must match those of its gloss) was added on the
+# maintainer's decision of 2026-12-25 (page "Case or Voice Label: Decisions",
+# card "G001 in the gloss validator": "Add it as HARD as it stands").
+SCRAPE_RULES_ALSO_RUN = [scrape_rules.g001_marker_skeleton_parity]
 
 
 def _process_file(xml_file: Path, debug: bool) -> list[Finding]:
@@ -65,6 +73,8 @@ def _process_file(xml_file: Path, debug: bool) -> list[Finding]:
 
     findings: list[Finding] = []
     for rule in gloss_rules.RULES:
+        findings.extend(rule(tree, xml_file, None))
+    for rule in SCRAPE_RULES_ALSO_RUN:
         findings.extend(rule(tree, xml_file, None))
 
     if debug:

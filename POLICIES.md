@@ -1478,7 +1478,7 @@ Four constraints, and they are the entry:
   `(rule, file, location)`.
 - **No wildcards.** Exact `(rule_id, file, location)` only.
 - **Only judgement rules may be waived** — `WAIVABLE_RULES` in
-  `QC/validation/_waivers.py`, today `{V129, V145, V172}`. A structural finding (schema,
+  `QC/validation/_waivers.py`, today `{G001, V129, V145, V172}`. A structural finding (schema,
   ids, tier relationships) states a fact about the XML that is fixable by
   definition, so a waiver there is always the wrong tool. Adding an id to
   that set is a policy decision made in its own pull request.
@@ -1488,7 +1488,11 @@ Four constraints, and they are the entry:
   hyphen can be the source's spelling or a syllable divider; it was made
   waivable inside the pull request that adds it (maintainer, 2026-12-12,
   asked whether to do it there or in a separate pull request: *"Inside the
-  V172 PR"*).
+  V172 PR"*). G001 (the signs `- = ~ < >` of a word must match those of
+  its gloss) is waivable because a source may gloss a segmented word in prose
+  that carries no signs; it was made waivable when the gloss validator began
+  to run it (maintainer, 2026-12-25: *"For Yedda's blog, they are all
+  waived."*).
 
 `python QC/validation/waivers.py propose --csv <findings.csv>` appends the
 mechanical half (rule, file, location) as `TODO` rows for a human to justify;

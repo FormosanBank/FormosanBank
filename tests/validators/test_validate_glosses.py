@@ -1506,6 +1506,51 @@ def test_V153_infix_gloss_counts_as_its_own_morpheme(tmp_path):
     assert "V153" not in proc.stdout + proc.stderr
 
 
+# A word written with no boundary sign is still checked when its gloss marks an infix
+# (maintainer 2026-12-25, page "Case or Voice Label: Decisions", card "Validator rule V153:
+# your question, and the same choice again": "Change V153 as described").
+def test_V153_unsigned_form_with_infix_gloss_is_flagged(tmp_path):
+    """"si'ael" is one piece; '<主焦>吃' claims two."""
+    body = ('<S id="S1"><FORM kindOf="original">si\'ael</FORM>'
+            + _w("W1", "si'ael", {"zho": "&lt;主焦&gt;吃", "eng": "eat"}) + "</S>")
+    proc = _run_validate_glosses(_write_xml(tmp_path, "a.xml", body).parent)
+    assert "V153" in proc.stdout + proc.stderr
+
+
+def test_V153_unsigned_form_with_plain_gloss_is_still_skipped(tmp_path):
+    """No sign in the form and no infix bracket in a gloss: not checked, as before."""
+    body = ('<S id="S1"><FORM kindOf="original">mavang</FORM>'
+            + _w("W1", "mavang", {"eng": "to-board"}) + "</S>")
+    proc = _run_validate_glosses(_write_xml(tmp_path, "a.xml", body).parent)
+    assert "V153" not in proc.stdout + proc.stderr
+
+
+def test_V153_unsigned_form_whose_gloss_is_only_a_bracket_is_skipped(tmp_path):
+    """'<FIL>' alone is a label in brackets, not an infix on a stem."""
+    body = ('<S id="S1"><FORM kindOf="original">a</FORM>'
+            + _w("W1", "a", {"eng": "&lt;FIL&gt;"}) + "</S>")
+    proc = _run_validate_glosses(_write_xml(tmp_path, "a.xml", body).parent)
+    assert "V153" not in proc.stdout + proc.stderr
+
+
+# G001, a rule of the scrape audit, is run by validate_glosses too and is HARD there
+# (maintainer 2026-12-25, page "Case or Voice Label: Decisions", card "G001 in the gloss
+# validator": "Add it as HARD as it stands").
+def test_G001_runs_in_validate_glosses_and_fails_the_run(tmp_path):
+    body = ('<S id="S1"><FORM kindOf="original">S-m-huda</FORM>'
+            + _w("W1", "S-m-huda", {"zho": "s-&lt;AF&gt;-雪"}) + "</S>")
+    proc = _run_validate_glosses(_write_xml(tmp_path, "a.xml", body).parent)
+    assert "G001" in proc.stdout + proc.stderr
+    assert proc.returncode == 1
+
+
+def test_G001_silent_when_word_and_gloss_signs_match(tmp_path):
+    body = ('<S id="S1"><FORM kindOf="original">t&lt;um&gt;a-tang</FORM>'
+            + _w("W1", "t&lt;um&gt;a-tang", {"zho": "重疊&lt;主事焦點&gt;-哭"}) + "</S>")
+    proc = _run_validate_glosses(_write_xml(tmp_path, "a.xml", body).parent)
+    assert "G001" not in proc.stdout + proc.stderr
+
+
 def test_V154_a_run_of_english_in_the_mandarin_slot_is_flagged(tmp_path):
     """A shifted gloss column shows up as several neighbouring words all
     carrying the wrong script -- that agreement is the evidence."""

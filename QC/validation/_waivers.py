@@ -77,9 +77,15 @@ TODO_REASON = "TODO"
 #: Sato-Pazeh-Songs). The maintainer chose to waive both, inside the PR that
 #: adds the rule.
 #:
+#: G001 (the signs of a word must match those of its gloss) was added on
+#: 2026-12-25, when the gloss validator began to run it. A source may gloss a
+#: segmented word in prose, which carries no signs to match; the maintainer
+#: waived the first such corpus with the rule (YeddaPalemeqBlog: "For Yedda's
+#: blog, they are all waived.").
+#:
 #: Adding an id here is a policy decision, not a convenience. Do it in a PR
 #: that says which rule and why.
-WAIVABLE_RULES = frozenset({"V129", "V145", "V172"})
+WAIVABLE_RULES = frozenset({"G001", "V129", "V145", "V172"})
 
 
 class WaiverError(ValueError):

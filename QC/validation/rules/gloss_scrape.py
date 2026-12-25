@@ -6,10 +6,12 @@ Rule module for `audit_gloss_scrape.py`. Same signature contract as
     rule(tree: etree._ElementTree, path: Path, index: CorpusIndex | None) -> list[Finding]
 
 These rules audit a *freshly scraped* gloss paper, before the QC pipeline
-runs. They are deliberately NOT registered in `validate_glosses.py` or CI:
-some encode assumptions specific to scrape output, and several are
-informational. Severity here ranks triage priority for a human reader; the
-audit entry point exits 0 regardless.
+runs. Except G001, they are deliberately NOT registered in
+`validate_glosses.py` or CI: some encode assumptions specific to scrape
+output, and several are informational. Severity here ranks triage priority for
+a human reader; the audit entry point exits 0 regardless. G001 is also run by
+`validate_glosses.py` (its `SCRAPE_RULES_ALSO_RUN`, since 2026-12-25), where
+it is HARD and fails the run.
 
 Rules:
 - G001 HARD: marker skeleton of W FORM must match that of W TRANSL.
@@ -216,7 +218,7 @@ def g001_marker_skeleton_parity(
     path: Path,
     index=None,
 ) -> list[Finding]:
-    """G001 HARD: the notation of a W FORM must match that of its W TRANSL.
+    """G001 HARD: the notation of a W FORM must match that of its W TRANSL (also run by validate_glosses.py).
 
     Structural mismatch only: '~' is normalised to '-' before comparison, so
     a mere reduplication-vs-hyphen slip falls to G007 instead. A difference
