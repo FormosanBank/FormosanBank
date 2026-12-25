@@ -1537,11 +1537,22 @@ def test_V153_unsigned_form_whose_gloss_is_only_a_bracket_is_skipped(tmp_path):
 # (maintainer 2026-12-25, page "Case or Voice Label: Decisions", card "G001 in the gloss
 # validator": "Add it as HARD as it stands").
 def test_G001_runs_in_validate_glosses_and_fails_the_run(tmp_path):
+    ms = "".join(f'<M id="W1M{i}"><FORM kindOf="original">{f}</FORM><TRANSL xml:lang="zho">{g}</TRANSL></M>'
+                 for i, (f, g) in enumerate([("S", "s"), ("m", "AF"), ("huda", "雪")]))
+    word = _w("W1", "S-m-huda", {"zho": "s-&lt;AF&gt;-雪"}).replace("</W>", ms + "</W>")
+    body = '<S id="S1"><FORM kindOf="original">S-m-huda</FORM>' + word + "</S>"
+    proc = _run_validate_glosses(_write_xml(tmp_path, "a.xml", body).parent)
+    assert "G001" in proc.stdout + proc.stderr
+    assert proc.returncode == 1
+
+
+def test_G001_does_not_fail_the_run_when_no_morpheme_is_glossed(tmp_path):
+    """SOFT then (maintainer 2026-12-25: "raise a SOFT warning rather than HARD")."""
     body = ('<S id="S1"><FORM kindOf="original">S-m-huda</FORM>'
             + _w("W1", "S-m-huda", {"zho": "s-&lt;AF&gt;-雪"}) + "</S>")
     proc = _run_validate_glosses(_write_xml(tmp_path, "a.xml", body).parent)
     assert "G001" in proc.stdout + proc.stderr
-    assert proc.returncode == 1
+    assert proc.returncode == 0
 
 
 def test_G001_silent_when_word_and_gloss_signs_match(tmp_path):

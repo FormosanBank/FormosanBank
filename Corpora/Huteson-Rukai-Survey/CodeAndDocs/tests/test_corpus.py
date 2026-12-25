@@ -94,7 +94,7 @@ class CorpusRegressionTests(unittest.TestCase):
         self.assertEqual(s.findtext("FORM[@kindOf='original']"), "akakə ka wakanə na bələbələ.")
         w = s.find("W")
         self.assertEqual(w.findtext("FORM[@kindOf='original']"), "a-kakə")
-        self.assertEqual(w.findtext("TRANSL"), "1S.TOP")
+        self.assertEqual(w.findtext("TRANSL"), "1S-TOP")
         self.assertEqual([m.findtext("FORM[@kindOf='original']") for m in w.findall("M")], ["a", "kakə"])
         self.assertFalse(w.findall("M/TRANSL"))
 

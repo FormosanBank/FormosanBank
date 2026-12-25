@@ -14,7 +14,7 @@ a human reader; the audit entry point exits 0 regardless. G001 is also run by
 it is HARD and fails the run.
 
 Rules:
-- G001 HARD: marker skeleton of W FORM must match that of W TRANSL.
+- G001 HARD: marker skeleton of W FORM must match that of W TRANSL (SOFT when no morpheme of the word is glossed).
 - G002 SOFT: M-count vs. gloss-unit count implied by the W TRANSL.
 - G003 SOFT: internal '-' in an M FORM, except a POL-014 infix gap root.
 - G004 HARD: infix root reconstruction — '<X>' in a W FORM implies a root M.
@@ -225,6 +225,11 @@ def g001_marker_skeleton_parity(
     that survives that normalisation means the two tiers disagree about how
     many morphemes there are, or where the infix sits — a genuine alignment
     failure that invalidates the M tier beneath it.
+
+    HARD when a morpheme of the word carries a gloss. SOFT when none does (no
+    M elements, or Ms without glosses): there is then no morpheme gloss for the
+    mismatch to invalidate (maintainer, 2026-12-25: "Delete the morpheme gloss
+    and raise a SOFT warning rather than HARD.").
     """
     findings: list[Finding] = []
     for w in tree.iter("W"):
@@ -236,13 +241,15 @@ def g001_marker_skeleton_parity(
         ts = marker_skeleton(_gloss_notation_text(transl))
         if fs.replace("~", "-") == ts.replace("~", "-"):
             continue
+        glossed_m = any(gloss_text(t) for m in w.findall("M") for t in m.findall("TRANSL"))
         findings.append(Finding(
             rule_id="G001",
-            severity=Severity.HARD,
+            severity=Severity.HARD if glossed_m else Severity.SOFT,
             message=(
                 f"W FORM {form!r} has notation {fs!r} but its TRANSL "
                 f"{transl!r} has notation {ts!r}; the text and gloss tiers "
                 "disagree about the morpheme segmentation"
+                + ("" if glossed_m else " (no morpheme of the word carries a gloss)")
             ),
             path=path,
             location=_loc(w),

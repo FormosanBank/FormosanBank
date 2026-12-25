@@ -141,7 +141,30 @@ def test_g001_fires_on_structural_marker_mismatch():
     # W FORM 'paliding' (no markers) vs TRANSL 'car-OBL' (one '-').
     findings = _run(gloss_scrape.g001_marker_skeleton_parity, BROKEN_XML)
     assert [f.location for f in findings] == ["S=b1 W=b1w2"]
+    # No morpheme of 'paliding' carries a gloss, so nothing is misaligned beneath it: SOFT
+    # (maintainer 2026-12-25, "Case or Voice Label: Decisions" page, card "A finding that cannot
+    # be fixed: what should clear it?": "Delete the morpheme gloss and raise a SOFT warning
+    # rather than HARD.").
+    assert findings[0].severity is Severity.SOFT
+
+
+def test_g001_is_hard_when_a_morpheme_carries_a_gloss():
+    xml = BROKEN_XML.replace(
+        '<TRANSL kindOf="original" xml:lang="eng">car-OBL</TRANSL>',
+        '<TRANSL kindOf="original" xml:lang="eng">car-OBL</TRANSL>'
+        '<M id="b1w2m0"><FORM kindOf="original">paliding</FORM><TRANSL xml:lang="eng">car</TRANSL></M>')
+    findings = _run(gloss_scrape.g001_marker_skeleton_parity, xml)
+    assert [f.location for f in findings] == ["S=b1 W=b1w2"]
     assert findings[0].severity is Severity.HARD
+
+
+def test_g001_is_soft_when_the_morphemes_have_no_gloss():
+    xml = BROKEN_XML.replace(
+        '<TRANSL kindOf="original" xml:lang="eng">car-OBL</TRANSL>',
+        '<TRANSL kindOf="original" xml:lang="eng">car-OBL</TRANSL>'
+        '<M id="b1w2m0"><FORM kindOf="original">paliding</FORM></M>')
+    findings = _run(gloss_scrape.g001_marker_skeleton_parity, xml)
+    assert findings[0].severity is Severity.SOFT
 
 
 def test_g007_fires_on_marker_type_only_mismatch():

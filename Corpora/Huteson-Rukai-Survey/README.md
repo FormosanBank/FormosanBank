@@ -239,8 +239,9 @@ What it decides and writes, per example:
   in a parsed sentence every word gets M elements, split on `-`, each paired
   with the matching piece of the word's gloss. Tona 9's `a-kakə` gets two M with
   no gloss, because the source gloss `1S.TOP` is one fused label. Tona 9
-  retains printed `a-kakə` and the combined word gloss `1S.TOP`; no meanings are
-  invented for its two individual morphemes.
+  retains printed `a-kakə`; its word gloss is written `1S-TOP`, with the word's
+  own hyphen, where the source prints `1S.TOP`. No meanings are invented for
+  its two individual morphemes.
 * Free translations: four sentences (Maga 4 and 6, Tona 3 and 5) get their
   expanded alternatives instead of the shorthand, the second with `ver="alt"`.
   Four translation shorthands become same-sentence alternatives, and every gloss

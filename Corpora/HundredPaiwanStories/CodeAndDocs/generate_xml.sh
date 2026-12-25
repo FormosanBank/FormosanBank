@@ -272,7 +272,11 @@ done
     "$PYTHON_BIN" "$BANK/QC/validation/validate_text.py" by_path \
         --path XML \
         --csv reports/qc/text.csv
-    "$PYTHON_BIN" "$BANK/QC/validation/validate_glosses.py" by_path \
+    # --no-exit-on-hard: since 2026-12-25 validate_glosses runs G001 too, and it
+    # fires once on 078S4W19 (waived in qc_waivers.tsv for the published XML/,
+    # which this temporary build folder is not). review_qc_findings.py below is
+    # the gate for this run.
+    "$PYTHON_BIN" "$BANK/QC/validation/validate_glosses.py" --no-exit-on-hard by_path \
         --path XML \
         --csv reports/qc/gloss.csv
     # No --exit-on-hard: G001 fires once, by design, on the unglossed -i in
