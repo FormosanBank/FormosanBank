@@ -221,7 +221,7 @@ NULL_SENTENCE_NOTE = ("The ∅- is not printed in the thesis sentence (PDF page 
 CLITIC_MERGES = HERE / "data" / "manual" / "clitic_merges.tsv"
 
 
-def gloss_clitic_words(ids):
+def merge_clitic_glosses(ids):
     with CLITIC_MERGES.open(newline="", encoding="utf-8") as stream:
         rows = list(csv.DictReader(stream, delimiter="\t"))
     _expect(rows, "clitic_merges.tsv is empty")
@@ -235,16 +235,19 @@ def gloss_clitic_words(ids):
         _expect(_gloss_text(host) == row["host_gloss"] and _gloss_text(clitic) == row["clitic_gloss"],
                 f"{label}: glosses changed")
         _expect(row["merged_gloss"] == f"{row['host_gloss']}-{row['clitic_gloss']}", f"{label}: bad table row")
-        _expect(len(clitic.findall("M")) == 1, f"{label}: clitic W should have one M")
-        _mark_clitic_word(clitic)
-
-
-def _mark_clitic_word(clitic):
-    """The clitic's word gloss takes the = its FORM has; its one M keeps the bare gloss."""
-    _expect(_original(clitic).text.startswith("="), f"{clitic.get('id')}: FORM does not start with =")
-    gloss = clitic.find("TRANSL")
-    _expect(gloss is not None and gloss.text and not gloss.text.startswith("="), f"{clitic.get('id')}: gloss not as expected")
-    gloss.text = "=" + gloss.text
+        _expect(set(clitic.attrib) == {"id"} and {c.tag for c in clitic} <= {"FORM", "PHON", "TRANSL", "M"},
+                f"{label}: clitic W carries more than FORM/PHON/TRANSL/M")
+        clitic_ms = clitic.findall("M")
+        _expect(len(clitic_ms) == 1, f"{label}: clitic W should have one M")
+        _original(host).text = row["merged_form"]
+        _strip_derived(host)
+        # The clitic's piece is joined with =, the sign its FORM has (maintainer, 2026-12-26: "Let's write clitics in
+        # the glosses of the the headword. And let's write the clitic in the FORM of the headword with a space. This
+        # preserves the original's spelling, but treats the headword-clitic bigram as a single W."); the thesis
+        # prints a hyphen there (clitic_merges.tsv keeps the printed token in merged_gloss).
+        host.find("TRANSL").text = f"{row['host_gloss']}={row['clitic_gloss']}"
+        host.findall("M")[-1].addnext(clitic_ms[0])
+        host.getparent().remove(clitic)
 
 
 # Ruling 9 -- [nb-other-starred-alt-translation] (8c), PDF page 130, prints
@@ -286,9 +289,9 @@ def move_alt_translations_to_notes(ids):
 INFIX_CLITIC_MERGES = [
     # (host W, clitic W, host FORM before, new W FORM, W gloss before, new W gloss,
     #  [(M id, FORM before, FORM after, gloss)], M id removed)
-    ("C03_E012AW1", "C03_E012AW2", "S-n-rus", "S<n>rus =mu", "擦-n", "擦-n-我",
+    ("C03_E012AW1", "C03_E012AW2", "S-n-rus", "S<n>rus =mu", "擦-n", "擦-n=我",
      [("C03_E012AW1M1", "S", "S-rus", "擦"), ("C03_E012AW1M2", "n", "-n-", "n")], ("C03_E012AW1M3", "rus")),
-    ("C04_E003BW1", "C04_E003BW2", "B-n-arig", "B<n>arig =ku", "買-n", "買-n-我",
+    ("C04_E003BW1", "C04_E003BW2", "B-n-arig", "B<n>arig =ku", "買-n", "買-n=我",
      [("C04_E003BW1M1", "B", "B-arig", "買"), ("C04_E003BW1M2", "n", "-n-", "n")], ("C04_E003BW1M3", "arig")),
 ]
 # - Mgay =ku (C01_E011D, C01_E011D2): "A" -- W `Mgay =ku` glossed AF-給=我
@@ -300,7 +303,20 @@ UNCLEAR_HOST_CLITIC_MERGES = [
 ]
 
 
-def repair_held_clitic_hosts(ids):
+def _merge_clitic_word(host, clitic, new_form, new_gloss):
+    clitic_ms = clitic.findall("M")
+    _expect(len(clitic_ms) == 1 and _gloss_text(clitic) == "我" and _gloss_text(clitic_ms[0]) == "我",
+            f"{clitic.get('id')}: expected one clitic M glossed 我")
+    _expect(set(clitic.attrib) == {"id"} and {c.tag for c in clitic} <= {"FORM", "PHON", "TRANSL", "M"},
+            f"{clitic.get('id')}: clitic W carries more than FORM/PHON/TRANSL/M")
+    _original(host).text = new_form
+    _strip_derived(host)
+    host.find("TRANSL").text = new_gloss
+    host.findall("M")[-1].addnext(clitic_ms[0])
+    host.getparent().remove(clitic)
+
+
+def merge_held_clitics(ids):
     for host_id, clitic_id, before, form, gloss_before, gloss, m_changes, (gone_id, gone_form) in INFIX_CLITIC_MERGES:
         host, clitic = _get(ids, host_id, "W"), _get(ids, clitic_id, "W")
         _expect(host.getnext() is clitic, f"{host_id}/{clitic_id}: not adjacent")
@@ -315,9 +331,7 @@ def repair_held_clitic_hosts(ids):
             _strip_derived(m)
             m.append(_new_gloss(m_gloss))
         host.remove(ms[2])
-        _original(host).text = form.rsplit(" ", 1)[0]
-        _strip_derived(host)
-        _mark_clitic_word(clitic)
+        _merge_clitic_word(host, clitic, form, gloss)
     for host_id, clitic_id, form, gloss_before, gloss, m_id in UNCLEAR_HOST_CLITIC_MERGES:
         host, clitic = _get(ids, host_id, "W"), _get(ids, clitic_id, "W")
         _expect(host.getnext() is clitic, f"{host_id}/{clitic_id}: not adjacent")
@@ -327,7 +341,7 @@ def repair_held_clitic_hosts(ids):
                 f"{host_id}: not Mgay with one M glossed {gloss_before}")
         ms[0].remove(ms[0].find("TRANSL"))
         ms[0].append(_new_gloss(unclear=True))
-        _mark_clitic_word(clitic)
+        _merge_clitic_word(host, clitic, form, gloss)
 
 
 # Decision page "Case or Voice Label: Decisions", 2026-12-26, card "Pattern 3:
@@ -341,7 +355,7 @@ def repair_held_clitic_hosts(ids):
 BRACKETS_OFF = [
     # (W id, W FORM, W gloss before, W gloss after)
     ("C01_E014BW1", "S-m-huda", "s-<AF>-雪", "s-AF-雪"),
-    ("C03_E016CW1", "S-m-halus", "s-<AF>-口水", "s-AF-口水"),
+    ("C03_E016CW1", "S-m-halus =ku", "s-<AF>-口水=我", "s-AF-口水=我"),
     ("C03_E023BW2", "t-m-qrngul", "t-<AF>-煙", "t-AF-煙"),
     ("C03_E025BW2", "t-m-bowyak", "t-<AF>-山豬", "t-AF-山豬"),
     ("C03_E026BW3", "t-m-kacing", "t-<AF>-牛", "t-AF-牛"),
@@ -357,21 +371,9 @@ def take_brackets_off_hyphenated_pieces(ids):
         word = _get(ids, word_id, "W")
         _expect(_original(word).text == form, f"{word_id}: FORM is not {form}")
         _expect(_gloss_text(word) == before, f"{word_id}: W gloss is not {before}")
-        _expect(form.replace(" =", "-").count("-") == after.count("-") and "<" not in form,
+        _expect(form.replace(" =", "-").count("-") == after.replace("=", "-").count("-") and "<" not in form,
                 f"{word_id}: word and gloss do not have the same number of pieces")
         word.find("TRANSL").text = after
-
-
-# The clitics that were never in a pair above (their printed gloss token is
-# their own): the same = on the word gloss.
-def gloss_remaining_clitic_words(ids):
-    done = []
-    for word in list(ids.values()):
-        if word.tag == "W" and (_original(word).text or "").startswith("=") and not _gloss_text(word).startswith("="):
-            _expect(len(word.findall("M")) == 1, f"{word.get('id')}: clitic W should have one M")
-            _mark_clitic_word(word)
-            done.append(f"{word.get('id')[len(P):]} {_original(word).text} {_gloss_text(word)}")
-    _expect(len(done) == 5, f"expected 5 clitic words outside the pair tables, found {done}")
 
 
 # data/manual/gloss_sign_corrections.tsv: a - or = in a printed word gloss corrected to the sign the word has
@@ -392,8 +394,8 @@ def correct_gloss_signs(ids):
 
 
 STEPS = [merge_joint_glosses, add_thesis_glosses, gloss_morphemes_unclear, split_null_morpheme,
-         gloss_clitic_words, move_alt_translations_to_notes, repair_held_clitic_hosts,
-         take_brackets_off_hyphenated_pieces, gloss_remaining_clitic_words, correct_gloss_signs]
+         merge_clitic_glosses, move_alt_translations_to_notes, merge_held_clitics,
+         take_brackets_off_hyphenated_pieces, correct_gloss_signs]
 
 
 def main():

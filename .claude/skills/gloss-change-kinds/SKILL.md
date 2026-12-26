@@ -128,7 +128,8 @@ comparing each corpus's build history and correction files. They are reused as t
   `pipeline/gloss_cell_decisions.tsv` (every row after line 163 is made again each run), every
   `Corpora/*/CodeAndDocs/**/gloss_sign_corrections.tsv` (columns `element_id tier language printed published basis`;
   maintainer 2026-12-26: "Will our typo counter be able to read these tables in the corpora builds? Because we need
-  that."), and the sign corrections in Chang's Kavalan decision tables. A new sign correction in any corpus goes in
+  that."), the sign corrections in Chang's Kavalan decision tables, and Nowbucyang's `clitic_merges.tsv` (the printed
+  gloss token joins the clitic with a hyphen; the build writes `=`). A new sign correction in any corpus goes in
   such a table, read by that corpus's build, so the count finds it.
 - **Refresh a corpus's TSV** when its original tier was rebuilt or hand-corrected since the TSV was made. A
   newly ported glossed corpus has no TSV, so its step 0 is empty. Say so in the report rather than leaving it

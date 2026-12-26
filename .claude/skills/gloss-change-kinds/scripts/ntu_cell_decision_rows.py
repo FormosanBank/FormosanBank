@@ -86,6 +86,13 @@ for t in sorted((a.fb / 'Corpora').glob('*/CodeAndDocs/**/gloss_sign_corrections
     for r in csv.DictReader(open(t, encoding='utf-8'), delimiter='\t'):
         others[corpus].append([corpus, '', r['element_id'], 'word' if r['tier'] == 'word' else r['language'], r['printed'],
                                r['published'], 'sign', f"{t.relative_to(a.fb / 'Corpora' / corpus)} ({r['element_id']})"])
+# Nowbucyang: the thesis prints host and clitic under one gloss token joined with a hyphen (AF-吃-我); the build
+# joins the clitic's piece with = (data/manual/clitic_merges.tsv: merged_gloss is the printed token).
+NB = a.fb / 'Corpora/Nowbucyang-Truku-Thesis/CodeAndDocs/data/manual/clitic_merges.tsv'
+if NB.exists():
+    for r in csv.DictReader(open(NB, encoding='utf-8'), delimiter='\t'):
+        others['Nowbucyang-Truku-Thesis'].append(['Nowbucyang-Truku-Thesis', '', r['host_w_id'], 'zho', r['merged_gloss'],
+                                                  f"{r['host_gloss']}={r['clitic_gloss']}", 'sign', f"data/manual/clitic_merges.tsv ({r['host_w_id']})"])
 KAV = a.fb / 'Corpora/Kavalan-Chang-Reference-Grammar/CodeAndDocs'
 if KAV.exists():
     corr = {(r['unit_id'], r['field']): r for r in csv.DictReader(open(KAV / 'review_corrections.tsv', encoding='utf-8'), delimiter='\t')}

@@ -71,7 +71,7 @@ profile gives `g` and `l` different sound values in standard PHON.
 
 #### Glosses, word division and translations
 
-Some source glosses do not align with individual written morphemes; the word gloss is kept and no finer analysis is invented. The author's inconsistent infix gloss notation is preserved. The thesis writes a pronoun clitic as a token of its own with `=` (`M-kan =ku`) and usually prints one gloss token for host and clitic (AF-吃-我). Here the clitic is its own word, as the thesis writes it: its gloss is the last piece of the printed token with `=` in front (`=ku`, =我), and the host keeps the rest (`M-kan`, AF-吃).
+Some source glosses do not align with individual written morphemes; the word gloss is kept and no finer analysis is invented. The author's inconsistent infix gloss notation is preserved. The thesis writes a pronoun clitic as a token of its own with `=` (`M-kan =ku`) and usually prints one gloss token for host and clitic, joined with a hyphen (AF-吃-我). Host and clitic are one word here, written as the thesis writes them (`M-kan =ku`), and the clitic's piece of the gloss is joined with `=` (AF-吃=我). Four glosses of words the thesis writes with the clitic attached (`biyi=su`) take `=` the same way (`data/manual/gloss_sign_corrections.tsv`).
 
 #### Scope
 
@@ -170,14 +170,11 @@ There is no `validate.sh` for this corpus.
 4. **`apply_gloss_rulings.py`** (corpus script) applies the 2026-10-18 gloss
    rulings in this order: `niya na` as one
    W; the C01_E011E thesis glosses; `<UNCLEAR/>` on the M of the five words;
-   the `∅-skiya` null M and sentence note; the 95 host + clitic pairs of
-   `clitic_merges.tsv`, whose clitic stays a word of its own with `=` on its
-   gloss (`M-kan`, AF-吃; `=ku`, =我); the three parenthetical translations
-   moved to notes; the hosts of the four held-back host + clitic pairs
-   (`S<n>rus`, `B<n>arig`, `Mgay` twice); the brackets taken off nine word
+   the `∅-skiya` null M and sentence note; the 95 host + clitic merges from
+   `clitic_merges.tsv`; the three parenthetical translations moved to notes;
+   the three held-back host + clitic words; the brackets taken off nine word
    glosses whose word has the piece between hyphens (`S-m-huda`, printed gloss
-   `s-<AF>-雪`, here `s-AF-雪`); `=` on the gloss of the clitic words that
-   were never in a pair. Each step first checks that the XML
+   `s-<AF>-雪`, here `s-AF-雪`). Each step first checks that the XML
    is in the state the ruling was made against and stops with an error
    otherwise. It removes the standard FORM and PHON of every element it
    changes, so the next steps regenerate them.
