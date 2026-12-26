@@ -499,7 +499,7 @@ def mask_nmlz(ws, i, L):
             out[j] = hide(w)
             changed = True
         k = j + 1
-        if k < len(ws) and k != i and (ws[k].get("form") or "").startswith("=") \
+        if k < len(ws) and k != i and clitic_side(ws[k]) == "before" \
                 and any(is_gen(g, L) for _, g in units(ws[k])):
             out[k] = hide(ws[k])
             changed = True
@@ -643,13 +643,72 @@ def standalone_pron(w, L):
     return len(u) == 1 and is_person(u[0][1]) and not is_verb(w, "label")
 
 
+# Maintainer 2026-12-26: "for clitics, we treat them as attached to their headword even if they are spelled as distinct.
+# The `=` in either the FORM or the gloss should tell us that it is a clitic and what it is attached to (which side the
+# = is on tells us attachment direction)." Same day, on the card listing the places that count clitic words as words
+# (among them "The non-AV detector's word windows"), he chose "Apply the same rule in all of them, with tests", with the
+# note: "In all these cases, adjust for the fact that the clitic may be in the same W as the headword or may be in an
+# adjacent W." A word whose form or gloss both begins and ends with `=`: "that's just an error that should be
+# addressed", so it is read as an ordinary word, not as a clitic.
+def clitic_side(w):
+    """'before' if the word is a clitic of the word before it (its form or its gloss begins with '='), 'after' if of
+    the word after it (ends with '='), None if it is not a clitic word. Not a clitic: '=' at both ends of the form or
+    of the gloss, and a form and a gloss that point in opposite directions (the direction cannot be read)."""
+    f, g = (w.get("form") or "").strip(), (w.get("gloss") or "").strip()
+    begins, ends = [x.startswith("=") for x in (f, g)], [x.endswith("=") for x in (f, g)]
+    if any(begins) == any(ends):   # no '=' at either end, or '=' at both ends
+        return None
+    return "before" if any(begins) else "after"
+
+
 def clitic_tail(ws, i):
-    """Enclitics written as their own words (form starts with '=') right after word i."""
+    """Enclitics written as their own words (clitic_side 'before') right after word i."""
     out, j = [], i + 1
-    while j < len(ws) and (ws[j]["form"] or "").startswith("="):
+    while j < len(ws) and clitic_side(ws[j]) == "before":
         out.append(ws[j])
         j += 1
     return out
+
+
+def _own_units(w):
+    """A word's morphemes as (form, gloss); the word itself when it has none, or none of them is glossed."""
+    return list(w["morphs"]) if any(g for _, g in w["morphs"]) else [(w["form"], w["gloss"])]
+
+
+def attach_clitics(ws, i):
+    """(words, index of word i) with every clitic word folded into its host as extra morphemes, in the order written,
+    so that every test reads a clitic written as its own W exactly as it reads one inside the host's W: the clitic
+    takes no place in a word window and is never "the next word" or "the word before". The host is the nearest word
+    that is not a clitic word, across clitic words pointing the same way; a clitic word with no such host (first or
+    last in the sentence, or facing a clitic word that points the other way) stays a word. Word i, the word being
+    tested, is never folded into another word. The same list is returned when the sentence has no clitic word."""
+    side = [clitic_side(w) for w in ws]
+    side[i] = None
+    host = {}
+    for j, s in enumerate(side):
+        if s:
+            step = -1 if s == "before" else 1
+            k = j + step
+            while 0 <= k < len(ws) and side[k] == s:
+                k += step
+            if 0 <= k < len(ws) and side[k] is None:
+                host[j] = k
+    if not host:
+        return ws, i
+    out, new_i = [], i
+    for j, w in enumerate(ws):
+        if j in host:
+            continue
+        mine = sorted(k for k, h in host.items() if h == j)
+        if mine:
+            x = dict(w)
+            x["morphs"] = ([m for k in mine if k < j for m in _own_units(ws[k])] + _own_units(w)
+                           + [m for k in mine if k > j for m in _own_units(ws[k])])
+            w = x
+        if j == i:
+            new_i = len(out)
+        out.append(w)
+    return out, new_i
 
 
 def rule_A(ws, i, L):
@@ -846,10 +905,13 @@ def fire(ws0, i, L):
     """The set of tests that flag word i of sentence ws0 (already prepared) as non-AV."""
     if genitive_is_no_evidence(ws0[i], L):
         return set()
+    if L in SKIP_MA and _voice_form(ws0[i]) == "ma":
+        return set()
+    # Clitic words are part of their host from here on (maintainer 2026-12-26, quoted at clitic_side). The two checks
+    # above are about the verb's own affixes and read the word as written.
+    ws0, i = attach_clitics(ws0, i)
     ws0 = mask_nmlz(ws0, i, L)
     if L in O_FILTER and rule_O(mask_a(ws0, i, L), i, L):
-        return set()
-    if L in SKIP_MA and _voice_form(ws0[i]) == "ma":
         return set()
     nv = sum(is_verb(w, "voice_not_aux") for w in ws0)
     ws = mask_a(ws0, i, L)
