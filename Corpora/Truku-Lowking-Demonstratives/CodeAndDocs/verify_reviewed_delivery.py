@@ -3,7 +3,8 @@
 
 The expected XML is the reviewed ledgers built by build_xml.py with the
 student's review and the maintainer's adjudication applied (apply_review.py,
-stage "review"). Only the original tiers are compared: FORM original/alternate
+stage "review"), then the sign corrections of gloss_sign_corrections.tsv
+(apply_sign_corrections.py). Only the original tiers are compared: FORM original/alternate
 and the TRANSL elements that are not the standard gloss tier.
 """
 
@@ -14,6 +15,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import apply_review
+import apply_sign_corrections
 import build_xml
 
 
@@ -125,6 +127,8 @@ def build_expected_xml(path: Path) -> None:
         build_xml.XML_PATH = old_xml_path
     root = ET.parse(path).getroot()
     apply_review.apply_review_to_root(root)
+    # ~ written - in the listed words and glosses (CodeAndDocs/gloss_sign_corrections.tsv)
+    apply_sign_corrections.apply_rows(root, apply_sign_corrections.read_rows(apply_sign_corrections.TABLE))
     apply_review.serialize(root, path)
 
 

@@ -62,7 +62,9 @@ output.
 ## Word and morpheme tiers
 
 Natural sentence tokens become `<W>` elements. W original FORM contains the
-source segmented word, retaining `-`, `=`, `~`, and `<infix>` notation.
+source segmented word, retaining `-`, `=` and `<infix>` notation; reduplication,
+which the source marks with `~`, is written with `-`
+(`CodeAndDocs/gloss_sign_corrections.tsv`).
 Aligned source morphemes produce `<M>` children; no M is emitted when the
 source does not support a one-morpheme/one-gloss mapping.
 

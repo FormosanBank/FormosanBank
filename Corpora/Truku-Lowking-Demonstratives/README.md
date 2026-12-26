@@ -115,6 +115,14 @@ and `CodeAndDocs/tests/test_source_accounting.py` skip without the PDF.
      boundary hyphen (`-去` is written `去`) nor the reduplication `~`
      (`~野橘子` is written `野橘子`); word glosses and `=` clitic marks are
      unchanged.
+   - Reduplication is written with a hyphen. The dissertation writes `~` after
+     the reduplicated piece in the word and in its gloss (`em-b~braw`
+     主事焦點-重疊~海浪); the 33 such words have `-` in both (`em-b-braw`
+     主事焦點-重疊-海浪). `CodeAndDocs/apply_sign_corrections.py` makes the
+     change after `apply_review.py`, from the rows of
+     `CodeAndDocs/gloss_sign_corrections.tsv` (one for each word and each gloss,
+     with the text before and after and the maintainer's ruling); a row that
+     does not match stops the build.
 2. **`CodeAndDocs/apply_review.py`** applies, to the original tiers only:
    - `CodeAndDocs/review/review_adjudication.tsv`, one row per record-specific
      change (450 rows): first the student proofreader's corrections that change
