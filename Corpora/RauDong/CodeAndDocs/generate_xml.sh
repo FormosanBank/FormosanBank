@@ -22,7 +22,9 @@
 #                        angle brackets in the word FORM (k<om>an, POL-014);
 #                        glosses of words whose om is a prefix lose the
 #                        brackets (om-lavi 主焦-哭). Every change is a row of
-#                        infix_notation.tsv. Runs first so that the shared
+#                        gloss_sign_corrections.tsv (words) or
+#                        infix_notation.tsv (morphemes: -om- and k-an for
+#                        the snapshot's om and k:an). Runs first so that the shared
 #                        steps below build on the corrected original.
 #   1. clean_xml         original-tier canonicalization (typographic quotes,
 #                        dashes, tildes, null glyphs, XML entities)
@@ -107,7 +109,7 @@ step "0. Restore XML/ from pre-correction snapshot"
 rm -rf "$XML"
 cp -r "$SNAPSHOT" "$XML"
 
-step "0b. apply_infix_notation (table: infix_notation.tsv)"
+step "0b. apply_infix_notation (tables: gloss_sign_corrections.tsv, infix_notation.tsv)"
 "$PY" "$CODEDOCS/apply_infix_notation.py" --corpora_path "$XML"
 
 step "1. clean_xml"
