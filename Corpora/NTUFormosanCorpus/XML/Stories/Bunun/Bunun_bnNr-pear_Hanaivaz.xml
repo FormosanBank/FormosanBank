@@ -501,27 +501,59 @@
             <PHON kindOf="original">tu</PHON>
             <FORM kindOf="standard">tu</FORM>
             <PHON kindOf="standard">tu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">致使&lt;重疊&gt;種植</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">RES&lt;RED&gt;種植</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">RES&lt;RED&gt;to.plant</TRANSL>
-        <TRANSL xml:lang="eng" kindOf="standard">RES&lt;RED&gt;to.plant</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">連繫詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">LNK</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">LNK</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LNK</TRANSL>
+            <M id="bnNr-pear_Hanaivaz_S_4_W9M0">
+                <FORM kindOf="original">tu</FORM>
+                <PHON kindOf="original">tu</PHON>
+                <FORM kindOf="standard">tu</FORM>
+                <PHON kindOf="standard">tu</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">連繫詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LNK</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">LNK</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LNK</TRANSL>
+            </M>
         </W>
         <W id="bnNr-pear_Hanaivaz_S_4_W10">
-            <FORM kindOf="original">sin&lt;su&gt;suaz</FORM>
+            <FORM kindOf="original" notes="source wrote sin&lt;su&gt;suaz. 'RES&lt;RED&gt;to.plant / 致使&lt;重疊&gt;種植'; re-parsed as sin-su-suaz. - the medial bracket is treated as a typo (a morpheme that occurs between two other morphemes is not an infix in the normal sense)">sin-su-suaz</FORM>
             <PHON kindOf="original">sinsusuað</PHON>
-            <FORM kindOf="standard">sin&lt;su&gt;suaz</FORM>
+            <FORM kindOf="standard">sin-su-suaz</FORM>
             <PHON kindOf="standard">ɕinsusuað</PHON>
-            <M id="bnNr-pear_Hanaivaz_S_4_W10M0_0">
-                <FORM kindOf="original">-su-</FORM>
-                <PHON kindOf="original">su</PHON>
-                <FORM kindOf="standard">-su-</FORM>
-                <PHON kindOf="standard">su</PHON>
+            <TRANSL xml:lang="zho" kindOf="original">致使-重疊-種植</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">RES-RED-種植</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">RES-RED-to.plant</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RES-RED-to.plant</TRANSL>
+            <M id="bnNr-pear_Hanaivaz_S_4_W10M0">
+                <FORM kindOf="original">sin</FORM>
+                <PHON kindOf="original">sin</PHON>
+                <FORM kindOf="standard">sin</FORM>
+                <PHON kindOf="standard">ɕin</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">致使</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RES</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RES</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RES</TRANSL>
             </M>
-            <M id="bnNr-pear_Hanaivaz_S_4_W10M0_1">
-                <FORM kindOf="original">sin-suaz</FORM>
-                <PHON kindOf="original">sinsuað</PHON>
-                <FORM kindOf="standard">sin-suaz</FORM>
-                <PHON kindOf="standard">ɕinsuað</PHON>
+            <M id="bnNr-pear_Hanaivaz_S_4_W10M1">
+                <FORM kindOf="original">su</FORM>
+                <PHON kindOf="original">su</PHON>
+                <FORM kindOf="standard">su</FORM>
+                <PHON kindOf="standard">su</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
+            </M>
+            <M id="bnNr-pear_Hanaivaz_S_4_W10M2">
+                <FORM kindOf="original">suaz</FORM>
+                <PHON kindOf="original">suað</PHON>
+                <FORM kindOf="standard">suaz</FORM>
+                <PHON kindOf="standard">suað</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">種植</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">種植</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">to.plant</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">to.plant</TRANSL>
             </M>
         </W>
     </S>
