@@ -7,6 +7,8 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
+import pytest
+
 
 CODE = Path(__file__).resolve().parents[1]
 ROOT = CODE.parent
@@ -117,6 +119,31 @@ def test_reviewed_infixes_have_reconstructable_morphemes():
         "-en-",
         "=ku",
     ]
+
+
+def test_gloss_sign_corrections_bracket_the_infix_label_in_the_word_gloss():
+    corrections = build_xml.read_gloss_sign_corrections()
+    assert len(corrections) == 9
+    assert corrections["tsukida2014_seediq_S009W2"] == ("AV-talk", "<AV>talk")
+    assert corrections["tsukida2014_seediq_S020W1"] == ("AV-PRF-meet=1SG.NOM", "<AV><PRF>meet=1SG.NOM")
+    _, _, tree = corpus_model()
+    for word_id, (_, published) in corrections.items():
+        word = tree.getroot().find(f".//W[@id='{word_id}']")
+        assert [t.text for t in word.findall("TRANSL")] == [published]
+    word = tree.getroot().find(".//W[@id='tsukida2014_seediq_S009W2']")
+    assert [m.findtext("TRANSL") for m in word.findall("M")] == ["talk", "AV"]
+
+
+def test_gloss_sign_correction_stops_when_the_printed_gloss_differs_or_the_word_is_missing(monkeypatch):
+    records = build_xml.included_records(build_xml.read_tsv())
+    monkeypatch.setattr(build_xml, "read_gloss_sign_corrections",
+                        lambda: {"tsukida2014_seediq_S009W2": ("AV-speak", "<AV>speak")})
+    with pytest.raises(ValueError, match="expected the gloss 'AV-speak', found 'AV-talk'"):
+        build_xml.build_tree(records)
+    monkeypatch.setattr(build_xml, "read_gloss_sign_corrections",
+                        lambda: {"tsukida2014_seediq_S009W99": ("AV-talk", "<AV>talk")})
+    with pytest.raises(ValueError, match="not in the corpus"):
+        build_xml.build_tree(build_xml.included_records(build_xml.read_tsv()))
 
 
 def test_build_writes_no_standard_gloss():
@@ -263,8 +290,9 @@ def test_approved_source_infix_findings_have_exact_scope():
     from QC.validation.rules.gloss_scrape import g001_marker_skeleton_parity
 
     findings = g001_marker_skeleton_parity(etree.parse(str(build_xml.XML_PATH)), build_xml.XML_PATH)
-    expected = [("006", 3), ("009", 2), ("011", 6), ("018", 5), ("019", 4),
-                ("020", 1), ("021", 1), ("024", 2), ("026", 1), ("026", 7), ("029", 1)]
+    # The nine words in gloss_sign_corrections.tsv have the infix's label in brackets and are no longer
+    # found; the two CV.PRF words keep the printed hyphen.
+    expected = [("006", 3), ("011", 6)]
     assert [(f.rule_id, f.location, f.count) for f in findings] == [
         ("G001", f"S=tsukida2014_seediq_S{n} W=tsukida2014_seediq_S{n}W{w}", 1)
         for n, w in expected

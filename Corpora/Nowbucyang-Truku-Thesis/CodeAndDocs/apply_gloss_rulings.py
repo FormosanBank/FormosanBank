@@ -415,6 +415,33 @@ def write_infix_words(ids):
         word.find("TRANSL").text = gloss_after
 
 
+# Same page, 2026-12-26, card "Pattern 6: the word has infix brackets; the gloss writes the infix's label
+# between hyphens (13 words)", whose suggested solution read "Write the gloss with the brackets, in the
+# word's order", answered "Are these infixes with these glosses attested in the grammars? If so, then write
+# do as suggested." The order is the one quoted above INFIX_WORDS ("put before rather than after"): the n
+# stands after the first letter, so its gloss stands before the root's. Attested in the Truku grammar
+# (太魯閣語語法概論): PDF p. 27 "< > 表示中綴，例如主事焦點 <em>、完成貌 <en>"; Table 3.2 (PDF p. 64)
+# "<en> 表過去 ... m<en>iyah (mniyah) <n>來 來過"; PDF p. 84, b<en>arig-an glossed "<完成貌>買-處所焦點".
+# The words and their morphemes were written as infixes by merge_held_clitics (INFIX_CLITIC_MERGES); only
+# the word gloss changes here. The morpheme glosses (擦 / n / 我) are not changed.
+INFIX_GLOSS_BRACKETS = [
+    # (W id, W FORM, [M FORMs], W gloss before, W gloss after)
+    ("C03_E012AW1", "S<n>rus =mu", ["S-rus", "-n-", "=mu"], "擦-n=我", "<n>擦=我"),
+    ("C04_E003BW1", "B<n>arig =ku", ["B-arig", "-n-", "=ku"], "買-n=我", "<n>買=我"),
+]
+
+
+def bracket_infix_glosses(ids):
+    for word_id, form, m_forms, before, after in INFIX_GLOSS_BRACKETS:
+        word = _get(ids, word_id, "W")
+        _expect(_original(word).text == form, f"{word_id}: FORM is not {form}")
+        _expect([_original(m).text for m in word.findall("M")] == m_forms, f"{word_id}: Ms are not {m_forms}")
+        _expect(_gloss_text(word) == before, f"{word_id}: W gloss is not {before}")
+        _expect(sorted(filter(None, re.split("[-=<>]", before))) == sorted(filter(None, re.split("[-=<>]", after))),
+                f"{word_id}: the two glosses do not have the same pieces")
+        word.find("TRANSL").text = after
+
+
 # data/manual/gloss_sign_corrections.tsv: a - or = in a printed word gloss corrected to the sign the word has
 # (maintainer's decisions, quoted in the table's basis column). One row per word gloss: printed -> published.
 SIGN_CORRECTIONS = HERE / "data" / "manual" / "gloss_sign_corrections.tsv"
@@ -434,7 +461,7 @@ def correct_gloss_signs(ids):
 
 STEPS = [merge_joint_glosses, add_thesis_glosses, gloss_morphemes_unclear, split_null_morpheme,
          merge_clitic_glosses, move_alt_translations_to_notes, merge_held_clitics,
-         take_brackets_off_hyphenated_pieces, write_infix_words, correct_gloss_signs]
+         take_brackets_off_hyphenated_pieces, write_infix_words, bracket_infix_glosses, correct_gloss_signs]
 
 
 def main():
