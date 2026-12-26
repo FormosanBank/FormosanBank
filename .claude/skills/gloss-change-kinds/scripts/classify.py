@@ -447,7 +447,7 @@ if ORIG and ORIG.exists():
                 # counted as such in our documentation on gloss standardization." A `-` / `=` corrected to the sign the
                 # language's reference grammar writes (category `sign`) is a typo, one per gloss cell, although the
                 # pieces of the gloss are the same.
-                is_sign = cat == 'sign' and r['corpus'] in BORN_DIGITAL
+                is_sign = cat == 'sign'   # 2026-12-26, card r9-typo-scanned: "Count the 3 glosses as typo corrections" (book corpora too)
                 if is_sign:
                     pass
                 elif is_move:

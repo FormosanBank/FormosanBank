@@ -84,7 +84,9 @@ First match wins, in this order (`classify.py`, the step-1 and step-2 loops):
    A `-` / `=` corrected in the original tier to the sign the reference grammar writes (`category` = `sign` in
    the repair list) is a C5 typo, one per gloss cell, although its pieces are unchanged ("Make sure the -/=
    rewrites are handled the way we normally handle typos and are counted as such in our documentation on gloss
-   standardization.", 2026-12-26). Other separator-only differences stay uncounted.
+   standardization.", 2026-12-26), in any corpus, born digital or not (2026-12-26, he chose "Count the 3 glosses as
+   typo corrections" for Song's and Chang's). A `-` / `=` corrected in the word itself counts once, as `word`, when
+   no gloss of that word was corrected. Other separator-only differences stay uncounted.
 2. **Reanalysis**: the ruled list `REANALYSIS` (NTU Bunun 狀態→DUR; Kanakanavu REC/重現/再現→MULT; Kavalan
    LF/處焦/處所焦點→PV; he chose the option "Keep as run: NTU reanalysis, Kavalan-Chang standardization").
 3. **Elaboration**: a piece added ("if we added .AV, then it's by definition an elaboration"). Except `POSS`
@@ -121,8 +123,13 @@ comparing each corpus's build history and correction files. They are reused as t
   ones that change the glosses. So for things born digital, we'll count ILCAA, Nowbucyang, Truku-Lowking,
   Naomi-Tsukida, Amis-Kavalan-Lin, Blust, NTU, RauDong, Wild-Lehmann, Yedda, HundredPaiwanStories, and
   Wakelin."). Adding a corpus to that list needs his ruling.
-- **NTU's gloss-cell decisions** are added by `scripts/ntu_cell_decision_rows.py --fb <worktree> --write`: one row
-  per row of `pipeline/gloss_cell_decisions.tsv` the list does not cite yet. Run it before the count.
+- **Corrections recorded in the corpora's own build tables** are added by
+  `scripts/ntu_cell_decision_rows.py --fb <worktree> --write`. Run it before the count. It reads NTU's
+  `pipeline/gloss_cell_decisions.tsv` (every row after line 163 is made again each run), every
+  `Corpora/*/CodeAndDocs/**/gloss_sign_corrections.tsv` (columns `element_id tier language printed published basis`;
+  maintainer 2026-12-26: "Will our typo counter be able to read these tables in the corpora builds? Because we need
+  that."), and the sign corrections in Chang's Kavalan decision tables. A new sign correction in any corpus goes in
+  such a table, read by that corpus's build, so the count finds it.
 - **Refresh a corpus's TSV** when its original tier was rebuilt or hand-corrected since the TSV was made. A
   newly ported glossed corpus has no TSV, so its step 0 is empty. Say so in the report rather than leaving it
   silent, and ask whether to build one (same columns; `before` = the source as extracted, `after` = published,

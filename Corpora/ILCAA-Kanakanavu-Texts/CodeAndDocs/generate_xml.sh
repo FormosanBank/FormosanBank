@@ -35,6 +35,8 @@ STAGE="$(mktemp -d "$CODEDOCS/.build-XXXXXX")"
 trap 'rm -rf "$STAGE"' EXIT
 "$PY" "$CODEDOCS/scripts/pipeline.py" --workspace "$STAGE"
 XML_STAGE="$STAGE/build/xml_drafts"
+# gloss_sign_corrections.tsv: a - / = the source prints in a word against its own gloss (maintainer's decisions)
+"$PY" "$CODEDOCS/scripts/apply_sign_corrections.py" --xml_dir "$XML_STAGE"
 "$PY" "$BANK/QC/cleaning/clean_xml.py" --corpora_path "$XML_STAGE"
 for xml in "$XML_STAGE/Kanakanavu/"*.xml; do
     # --segmented-without-m-tier: the lexical records print morpheme hyphens but have no M tier

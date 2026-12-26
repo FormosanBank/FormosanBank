@@ -11,6 +11,7 @@ cannot be silently overwritten. Published W and M ids are kept (POL-037).
 
 import argparse
 import csv
+import re
 from pathlib import Path
 
 from lxml import etree
@@ -373,9 +374,26 @@ def gloss_remaining_clitic_words(ids):
     _expect(len(done) == 5, f"expected 5 clitic words outside the pair tables, found {done}")
 
 
+# data/manual/gloss_sign_corrections.tsv: a - or = in a printed word gloss corrected to the sign the word has
+# (maintainer's decisions, quoted in the table's basis column). One row per word gloss: printed -> published.
+SIGN_CORRECTIONS = HERE / "data" / "manual" / "gloss_sign_corrections.tsv"
+
+
+def correct_gloss_signs(ids):
+    with SIGN_CORRECTIONS.open(newline="", encoding="utf-8") as stream:
+        rows = list(csv.DictReader(stream, delimiter="\t"))
+    for row in rows:
+        word = ids.get(row["element_id"])
+        _expect(word is not None and word.tag == "W" and row["tier"] == "gloss", f"{row['element_id']}: no such word gloss")
+        _expect(_gloss_text(word) == row["printed"], f"{row['element_id']}: gloss is not {row['printed']}")
+        _expect(re.sub("[-=]", "", row["printed"]) == re.sub("[-=]", "", row["published"]),
+                f"{row['element_id']}: the correction changes more than a sign")
+        word.find("TRANSL").text = row["published"]
+
+
 STEPS = [merge_joint_glosses, add_thesis_glosses, gloss_morphemes_unclear, split_null_morpheme,
          gloss_clitic_words, move_alt_translations_to_notes, repair_held_clitic_hosts,
-         take_brackets_off_hyphenated_pieces, gloss_remaining_clitic_words]
+         take_brackets_off_hyphenated_pieces, gloss_remaining_clitic_words, correct_gloss_signs]
 
 
 def main():

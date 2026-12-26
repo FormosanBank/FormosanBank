@@ -84,7 +84,7 @@ and non-commercial use are required; see the FormosanBank
   (perfective), `非實現` (irrealis), `重疊` (reduplication), `主格` (nominative),
   `狀態改變` (change of state) — not Leipzig abbreviations.
 - **Everything is in Mandarin; there is no English.** All 10,090 translations and glosses are `xml:lang="zho"`. Morpheme glosses use the book's own Chinese category labels — `主事焦點` (actor focus), `受事焦點` (patient focus), `完成貌` (perfective), `非實現` (irrealis), `重疊` (reduplication) — rather than Leipzig abbreviations.
-- **Two glosses have `=` where the book prints a hyphen.** The book glosses `ni-kʉnʉ=cu=maku` 完成貌.受事焦點-吃-狀態改變=我.屬格 (example 6-18b, PDF p. 102) and `'ace=cu` 去-狀態改變 (PDF p. 229), with a hyphen before the change-of-state clitic the word writes with `=`; elsewhere it prints 走=狀態改變 for the same word (PDF p. 171). Both glosses are published with `=` (`GLOSS_SIGN_CORRECTIONS` in `scripts/extract_interlinear.py`).
+- **Two glosses have `=` where the book prints a hyphen.** The book glosses `ni-kʉnʉ=cu=maku` 完成貌.受事焦點-吃-狀態改變=我.屬格 (example 6-18b, PDF p. 102) and `'ace=cu` 去-狀態改變 (PDF p. 229), with a hyphen before the change-of-state clitic the word writes with `=`; elsewhere it prints 走=狀態改變 for the same word (PDF p. 171). Both glosses are published with `=` (`CodeAndDocs/gloss_sign_corrections.tsv`, read by `scripts/extract_interlinear.py`).
 - **Latin script inside a translation or gloss is not only proper names.**
   389 `TRANSL` elements contain Latin letters (135 sentence translations, 123
   `W` glosses, 131 `M` glosses). Most are proper names the book prints in the

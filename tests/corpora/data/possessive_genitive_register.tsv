@@ -977,8 +977,7 @@ NTUFormosanCorpus	bnn	mas	free	zho	受格	OBL	18
 NTUFormosanCorpus	bnn	mas	free	zho	屬格	GEN	10	
 NTUFormosanCorpus	bnn	mas	free	zho	斜格	OBL	530	
 NTUFormosanCorpus	bnn	mas	other	eng	OBL	OBL	6	
-NTUFormosanCorpus	bnn	mas	other	zho	斜格	OBL	5	
-NTUFormosanCorpus	bnn	mas	other	zho	斜格處格	OBL	1	
+NTUFormosanCorpus	bnn	mas	other	zho	斜格	OBL	6	"maintainer 2026-12-26, Case or Voice Label: Decisions page, round 9, cards r9-talum-rest (""Write them as proposed"") and r9-minsala-gloss (minsa'la' written m-insa'la', glossed 主焦-先)"
 NTUFormosanCorpus	bnn	masa	free	eng	what=DIST.NOM	what=DIST.NOM	1	
 NTUFormosanCorpus	bnn	masu	free	eng	2SG.ACC	2SG.OBL	2	
 NTUFormosanCorpus	bnn	masu	free	eng	2SG.GEN	2SG.GEN	1	
@@ -1163,9 +1162,8 @@ NTUFormosanCorpus	bnn	sia	free	zho	處焦	LOC	1	"maintainer 2026-12-23, chat: ""
 NTUFormosanCorpus	bnn	sia	other	eng	3SG	3SG	1	
 NTUFormosanCorpus	bnn	sia	other	eng	LOC	LOC	217	
 NTUFormosanCorpus	bnn	sia	other	eng	處格	LOC	1	
-NTUFormosanCorpus	bnn	sia	other	zho		LOC	2	
 NTUFormosanCorpus	bnn	sia	other	zho	3SG	3SG	1	
-NTUFormosanCorpus	bnn	sia	other	zho	處格	LOC	213	
+NTUFormosanCorpus	bnn	sia	other	zho	處格	LOC	215	"maintainer 2026-12-26, Case or Voice Label: Decisions page, round 9, cards r9-talum-rest (""Write them as proposed"") and r9-minsala-gloss (minsa'la' written m-insa'la', glossed 主焦-先)"
 NTUFormosanCorpus	bnn	sia	voice	eng	LOC	LOC	10	
 NTUFormosanCorpus	bnn	sia	voice	zho	處格	LOC	9	
 NTUFormosanCorpus	bnn	siacia	free	eng	3SG.GEN	3SG.GEN	1	
@@ -1250,7 +1248,6 @@ NTUFormosanCorpus	bnn	tu	free	zho	3SG	3SG	1
 NTUFormosanCorpus	bnn	tu	free	zho	受格	ACC	1	
 NTUFormosanCorpus	bnn	tu	free	zho	所有格	POSS	1	
 NTUFormosanCorpus	bnn	tu	free	zho	處格	LOC	1	
-NTUFormosanCorpus	bnn	tu	other	zho	補語詞處格	COMP	1	
 NTUFormosanCorpus	bnn	tuh	other	eng	head.of.stem	head.of.stem	5	
 NTUFormosanCorpus	bnn	un	other	zho	受格	PV	7	
 NTUFormosanCorpus	bnn	uszang	voice	eng	side.by.side	side.by.side	2	
@@ -4015,7 +4012,6 @@ NTUFormosanCorpus	xsy	may	free	eng	move.by.AF	move.by(AV)	1
 NTUFormosanCorpus	xsy	may'isaa	free	eng	pass.by.there	pass.by.there	1	
 NTUFormosanCorpus	xsy	mini'	free	eng	LOC	LOC	1	
 NTUFormosanCorpus	xsy	mini'	free	zho	處格	LOC	1	
-NTUFormosanCorpus	xsy	minsa'la'	free	zho	主格.先	先(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
 NTUFormosanCorpus	xsy	mita'	free	eng	1IPL.GEN	1PL.INCL.GEN	24	
 NTUFormosanCorpus	xsy	mita'	free	eng	1IPL.GEN	1PL.INCL.POSS	1	free-translation regloss, 2026-12-21 (item registry)
 NTUFormosanCorpus	xsy	mita'	free	zho	1IPL.屬格	1PL.INCL.GEN	24	

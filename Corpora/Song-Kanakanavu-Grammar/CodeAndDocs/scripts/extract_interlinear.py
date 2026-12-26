@@ -729,34 +729,34 @@ def add_morphemes(word: dict[str, str]) -> dict[str, object]:
     return result
 
 
-# The book prints a hyphen before the change-of-state clitic in these two
-# glosses and = in the word above them; the same word is printed with = in
-# its gloss elsewhere ('ace=cu, 走=狀態改變, PDF page 171). Maintainer,
-# 2026-12-26 ("Case or Voice Label: Decisions" page, round 8, card r8-song):
-# chose "Add the small table to that build and write = in both".
-# Each tuple is (word index, expected source form, gloss as printed, gloss
-# as published).
-GLOSS_SIGN_CORRECTIONS: dict[str, tuple[tuple[int, str, str, str], ...]] = {
-    "song-2018-kanakanavu-S0124": (
-        (0, "ni-kʉnʉ=cu=maku", "完成貌.受事焦點-吃-狀態改變=我.屬格", "完成貌.受事焦點-吃=狀態改變=我.屬格"),
-    ),
-    "song-2018-kanakanavu-S0532": (
-        (0, "’ace=cu", "去-狀態改變", "去=狀態改變"),
-    ),
-}
+# gloss_sign_corrections.tsv: a - or = the book prints in a gloss against the sign the word above it has
+# (the maintainer's decisions, quoted in the table's basis column). One row per word gloss, named by the
+# published W id: printed -> published, the two differing only in - / =.
+def _load_sign_corrections() -> dict[str, tuple[tuple[int, str, str], ...]]:
+    out: dict[str, list[tuple[int, str, str]]] = {}
+    with (ROOT / "gloss_sign_corrections.tsv").open(encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle, delimiter="\t"):
+            sentence_id, word = row["element_id"].rsplit("-W", 1)
+            if row["tier"] != "gloss" or re.sub("[-=]", "", row["printed"]) != re.sub("[-=]", "", row["published"]):
+                raise ValueError(f"gloss_sign_corrections.tsv: bad row for {row['element_id']}")
+            out.setdefault(sentence_id, []).append((int(word) - 1, row["printed"], row["published"]))
+    return {key: tuple(value) for key, value in out.items()}
+
+
+GLOSS_SIGN_CORRECTIONS = _load_sign_corrections()
 
 
 def apply_gloss_overrides(
     sentence_id: str, words: list[dict[str, object]]
 ) -> list[dict[str, object]]:
-    for word_index, expected_form, printed, gloss in GLOSS_SIGN_CORRECTIONS.get(sentence_id, ()):
+    for word_index, printed, gloss in GLOSS_SIGN_CORRECTIONS.get(sentence_id, ()):
         word = words[word_index] if word_index < len(words) else {}
-        if word.get("form") != expected_form or word.get("gloss") != printed:
+        if word.get("gloss") != printed:
             raise ValueError(
-                f"Gloss sign correction for {sentence_id} expected {expected_form!r} "
-                f"glossed {printed!r}, found {word.get('form')!r} glossed {word.get('gloss')!r}"
+                f"Gloss sign correction for {sentence_id} word {word_index + 1} expected the gloss "
+                f"{printed!r}, found {word.get('gloss')!r}"
             )
-        words[word_index] = add_morphemes({"form": expected_form, "gloss": gloss})
+        words[word_index] = add_morphemes({"form": str(word["form"]), "gloss": gloss})
     for word_index, expected_form, gloss in GLOSS_OVERRIDES.get(sentence_id, ()):
         if word_index >= len(words):
             raise ValueError(
