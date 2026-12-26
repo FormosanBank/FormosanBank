@@ -363,6 +363,10 @@ BRACKETS_OFF = [
     ("C03_E028BW1", "T-m-bqlit", "t-<AF>-膝蓋", "t-AF-膝蓋"),
     ("C03_E029BW3", "t-m-sinaw", "t-<AF>-酒", "t-AF-酒"),
     ("C03_E026CW1", "T-m-kacing", "t-<AF>-牛", "t-AF-牛"),
+    # Same page, 2026-12-26, card "Pattern 5d: Truku g-m-elug, K-m-elug; gloss g-<AF>路", answered
+    # "Brackets off the gloss": the gloss also gains the hyphen the word has after m.
+    ("C03_E006BW3", "g-m-elug", "g-<AF>路", "g-AF-路"),
+    ("C03_E006CW1", "K-m-elug =ku", "k-<AF>路=我", "k-AF-路=我"),
 ]
 
 
@@ -374,6 +378,41 @@ def take_brackets_off_hyphenated_pieces(ids):
         _expect(form.replace(" =", "-").count("-") == after.replace("=", "-").count("-") and "<" not in form,
                 f"{word_id}: word and gloss do not have the same number of pieces")
         word.find("TRANSL").text = after
+
+
+# Same page, 2026-12-26, card "Pattern 5e: Truku t-m-jiyal; gloss t-捕抓<AF>", answered "Infix reading:
+# word t<m>jiyal, gloss 捕抓<AF>", with the note "But I think we generally put the infix first, right?" and,
+# in the chat the same day, "Go ahead and follow the order from Leipzig. Though when the infix is exactly in
+# the middle, put before rather than after." The m stands after the first letter of tjiyal, so its gloss
+# stands before the root's: <AF>捕抓. As in the q-m-pah-an repair, the root keeps M1's id, the infix keeps
+# M2's, and old M3 (the rest of the root) is removed.
+INFIX_WORDS = [
+    # (W id, FORM before, FORM after, gloss before, gloss after,
+    #  [(M id, FORM before, FORM after, gloss before, gloss after)], (M id removed, its FORM, its gloss))
+    ("C03_E025CW2", "t-m-jiyal", "t<m>jiyal", "t-捕抓<AF>", "<AF>捕抓",
+     [("C03_E025CW2M1", "t", "t-jiyal", "t", "捕抓"), ("C03_E025CW2M2", "m", "-m-", "AF", "AF")],
+     ("C03_E025CW2M3", "jiyal", "捕抓")),
+]
+
+
+def write_infix_words(ids):
+    for word_id, before, after, gloss_before, gloss_after, m_changes, (gone_id, gone_form, gone_gloss) in INFIX_WORDS:
+        word = _get(ids, word_id, "W")
+        _expect(_original(word).text == before and _gloss_text(word) == gloss_before,
+                f"{word_id}: not {before} / {gloss_before}")
+        ms = word.findall("M")
+        _expect([m.get("id") for m in ms] == [P + m_changes[0][0], P + m_changes[1][0], P + gone_id]
+                and [_original(m).text for m in ms] == [m_changes[0][1], m_changes[1][1], gone_form]
+                and [_gloss_text(m) for m in ms] == [m_changes[0][3], m_changes[1][3], gone_gloss],
+                f"{word_id}: Ms not as expected")
+        for m, (_, _, new_form, _, new_gloss) in zip(ms, m_changes):
+            _original(m).text = new_form
+            _strip_derived(m)
+            m.find("TRANSL").text = new_gloss
+        word.remove(ms[2])
+        _original(word).text = after
+        _strip_derived(word)
+        word.find("TRANSL").text = gloss_after
 
 
 # data/manual/gloss_sign_corrections.tsv: a - or = in a printed word gloss corrected to the sign the word has
@@ -395,7 +434,7 @@ def correct_gloss_signs(ids):
 
 STEPS = [merge_joint_glosses, add_thesis_glosses, gloss_morphemes_unclear, split_null_morpheme,
          merge_clitic_glosses, move_alt_translations_to_notes, merge_held_clitics,
-         take_brackets_off_hyphenated_pieces, correct_gloss_signs]
+         take_brackets_off_hyphenated_pieces, write_infix_words, correct_gloss_signs]
 
 
 def main():
