@@ -729,9 +729,34 @@ def add_morphemes(word: dict[str, str]) -> dict[str, object]:
     return result
 
 
+# The book prints a hyphen before the change-of-state clitic in these two
+# glosses and = in the word above them; the same word is printed with = in
+# its gloss elsewhere ('ace=cu, 走=狀態改變, PDF page 171). Maintainer,
+# 2026-12-26 ("Case or Voice Label: Decisions" page, round 8, card r8-song):
+# chose "Add the small table to that build and write = in both".
+# Each tuple is (word index, expected source form, gloss as printed, gloss
+# as published).
+GLOSS_SIGN_CORRECTIONS: dict[str, tuple[tuple[int, str, str, str], ...]] = {
+    "song-2018-kanakanavu-S0124": (
+        (0, "ni-kʉnʉ=cu=maku", "完成貌.受事焦點-吃-狀態改變=我.屬格", "完成貌.受事焦點-吃=狀態改變=我.屬格"),
+    ),
+    "song-2018-kanakanavu-S0532": (
+        (0, "’ace=cu", "去-狀態改變", "去=狀態改變"),
+    ),
+}
+
+
 def apply_gloss_overrides(
     sentence_id: str, words: list[dict[str, object]]
 ) -> list[dict[str, object]]:
+    for word_index, expected_form, printed, gloss in GLOSS_SIGN_CORRECTIONS.get(sentence_id, ()):
+        word = words[word_index] if word_index < len(words) else {}
+        if word.get("form") != expected_form or word.get("gloss") != printed:
+            raise ValueError(
+                f"Gloss sign correction for {sentence_id} expected {expected_form!r} "
+                f"glossed {printed!r}, found {word.get('form')!r} glossed {word.get('gloss')!r}"
+            )
+        words[word_index] = add_morphemes({"form": expected_form, "gloss": gloss})
     for word_index, expected_form, gloss in GLOSS_OVERRIDES.get(sentence_id, ()):
         if word_index >= len(words):
             raise ValueError(

@@ -7,7 +7,8 @@ Reads Corpora/NTUFormosanCorpus/CodeAndDocs/pipeline/gloss_cell_decisions.tsv an
 data/original-tier/NTUFormosanCorpus.tsv. Every row of the table that changes a gloss cell (column 1 or 2)
 and whose line number no row of the list cites yet becomes one row of the list: before = the cell as NTU
 has it, after = the cell as built. Rows that change the word itself (column 0) are not glosses and are
-left out. category is `sign` when the two cells differ only in `-` / `=`, otherwise `repair`.
+left out. category is `sign` when the two cells differ only in `-`, `=` and the period (a period comes in
+only where NTU typed `---` for it: 孩子--遠距---主格 -> 孩子=遠距.主格), otherwise `repair`.
 Without --write it only prints what it would add.
 """
 import argparse, collections, csv, json, pathlib, re
@@ -53,7 +54,7 @@ def word(source_file, record_id, row, by_record):
     return ''
 
 
-signless = lambda s: re.sub(r'[-=]', '', s)
+signless = lambda s: re.sub(r'[-=.]', '', s)
 by_rec = collections.defaultdict(list)
 for t in table:
     by_rec[(t[1], t[2])].append(t)

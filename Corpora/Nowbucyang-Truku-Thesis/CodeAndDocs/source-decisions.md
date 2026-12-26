@@ -131,8 +131,13 @@ without replacing the earlier readings or adding duplicate sentences.
 ## Gloss rulings of 2026-10-18
 
 `apply_gloss_rulings.py` applies the maintainer's rulings from the Nowbucyang
-Gloss Review page, quoting each: `niya na` and 95 host + clitic pairs
-(`clitic_merges.tsv`) become one W each (POL-060); C01_E011E takes the
+Gloss Review page, quoting each: `niya na` becomes one W (POL-060); the 95 host + clitic pairs of
+`clitic_merges.tsv` were one W each until 2026-12-26, when the maintainer
+chose "Own word: undo the merges, clitic word glossed =我" on the "Case or
+Voice Label: Decisions" page (round 8), after his note "If the FORM treats
+the clitic as a stand-alone word, the gloss should, too. It should still
+have the `=` to show direction, but the M should go on the W that contains
+the FORM for the clitic, not on the W that contains the headword."; C01_E011E takes the
 thesis gloss line; unmatched M pieces of five words are `<UNCLEAR/>`;
 `skiya` becomes `∅-skiya` with a null M; three parenthetical readings move
 from `ver="alt"` translations to translation notes. It supersedes, for
