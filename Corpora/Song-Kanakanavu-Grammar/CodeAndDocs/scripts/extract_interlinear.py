@@ -731,13 +731,14 @@ def add_morphemes(word: dict[str, str]) -> dict[str, object]:
 
 # gloss_sign_corrections.tsv: a - or = the book prints in a gloss against the sign the word above it has
 # (the maintainer's decisions, quoted in the table's basis column). One row per word gloss, named by the
-# published W id: printed -> published, the two differing only in - / =.
+# published W id: printed -> published, the two differing only in - / = or in a period the book prints
+# between two glosses where the word above has a hyphen (主事焦點.去 over m-ukusa).
 def _load_sign_corrections() -> dict[str, tuple[tuple[int, str, str], ...]]:
     out: dict[str, list[tuple[int, str, str]]] = {}
     with (ROOT / "gloss_sign_corrections.tsv").open(encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle, delimiter="\t"):
             sentence_id, word = row["element_id"].rsplit("-W", 1)
-            if row["tier"] != "gloss" or re.sub("[-=]", "", row["printed"]) != re.sub("[-=]", "", row["published"]):
+            if row["tier"] != "gloss" or re.sub("[-=.]", "", row["printed"]) != re.sub("[-=.]", "", row["published"]):
                 raise ValueError(f"gloss_sign_corrections.tsv: bad row for {row['element_id']}")
             out.setdefault(sentence_id, []).append((int(word) - 1, row["printed"], row["published"]))
     return {key: tuple(value) for key, value in out.items()}
