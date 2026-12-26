@@ -17,6 +17,13 @@
 #
 #
 #   0. restore XML/ from the pre-correction snapshot
+#   0b. apply_infix_notation.py (this corpus's own step): the words the book
+#                        prints as k-om-an over the gloss <主焦>吃 get the
+#                        angle brackets in the word FORM (k<om>an, POL-014);
+#                        glosses of words whose om is a prefix lose the
+#                        brackets (om-lavi 主焦-哭). Every change is a row of
+#                        infix_notation.tsv. Runs first so that the shared
+#                        steps below build on the corrected original.
 #   1. clean_xml         original-tier canonicalization (typographic quotes,
 #                        dashes, tildes, null glyphs, XML entities)
 #   2. standardize       --remove_accents: rebuild the standard tier as a copy
@@ -99,6 +106,9 @@ step() { printf '\n=== %s ===\n' "$*"; }
 step "0. Restore XML/ from pre-correction snapshot"
 rm -rf "$XML"
 cp -r "$SNAPSHOT" "$XML"
+
+step "0b. apply_infix_notation (table: infix_notation.tsv)"
+"$PY" "$CODEDOCS/apply_infix_notation.py" --corpora_path "$XML"
 
 step "1. clean_xml"
 "$PY" "$BANK/QC/cleaning/clean_xml.py" --corpora_path "$XML" --warnings_dir "$REPORTS"

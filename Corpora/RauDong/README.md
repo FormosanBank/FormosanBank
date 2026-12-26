@@ -62,13 +62,14 @@ prohibited without prior written permission.
 
 ## Notes and caveats
 
-- **Infixes are written with hyphens, not angle brackets.** The word tier
-  writes `k-om-an`, `s-in-avat`, `ni-t-om-agtag`; the morpheme tier splits
-  them into the infix and the root with `:` at the infixation point. This
-  differs from the FormosanBank convention (`k<om>an` at word level, `-` at
-  the infixation point) and is the reason 60 words report a mismatch between
-  their hyphen count and their morpheme count. Converting the notation is a
-  linguistic task that has not been done.
+- **Infixes.** The book prints an infixed word with hyphens over a gloss
+  with angle brackets (`k-om-an`, `<主焦>吃`). Here 48 such words carry the
+  angle brackets in the word FORM, as elsewhere in FormosanBank (`k<om>an`,
+  `ni-s<om>let`, `s<in>avat`); the sentence line keeps the book's hyphens.
+  The morpheme tier splits an infixed word into the infix and the root, with
+  `:` at the infixation point of the root. 17 words whose gloss has angle
+  brackets keep the book's hyphens in the word (for example `ni-k-om-an`,
+  `m-in-apo`, `am-ian`), and their hyphen count does not match their gloss.
 - **9 words have a single `UNK` morpheme child** instead of an analysis, so
   their morpheme tier does not reconstruct the word: `ngomon-an`, `ngomon`,
   `mapa-sila-siláp-i`, `veza-no-dehdeh`, `vozovóza`,
@@ -79,12 +80,17 @@ prohibited without prior written permission.
 - **`-`** marks morpheme boundaries in the `original` tier at all three
   levels, and in the `standard` tier at word and morpheme level.
 - **`:`** marks the point of infixation inside an infixed root at morpheme
-  level. `k-om-an` 'eat (AF)' is two morphemes: `om` (AF) and `k:an` (eat).
+  level. `k<om>an` 'eat (AF)' is two morphemes: `om` (AF) and `k:an` (eat).
+- **`<` `>`** mark an infix in a word FORM (`k<om>an`). The rows that write
+  them are in `CodeAndDocs/infix_notation.tsv`.
 
 - Six word glosses differ from the source in their brackets: the source
   writes `om-avang` with the gloss `<主焦>-載`, brackets around a piece that
   stands between hyphens in the word. The gloss here is `主焦-載` (four words;
-  the rows are in `CodeAndDocs/restored_word_glosses.tsv`).
+  the rows are in `CodeAndDocs/restored_word_glosses.tsv`). The glosses of
+  16 more words whose `om` or `ni-om` is a prefix lose the brackets in the
+  same way (`om-lavi` `<主焦>哭` is `主焦-哭`; `ni-om-inara` `過去<主焦>模仿` is
+  `過去-主焦-模仿`); their rows are in `CodeAndDocs/infix_notation.tsv`.
 - **`UNK`** appears as a morpheme FORM and gloss in 9 places where the source
   gives no morpheme analysis for the word.
 - A handful of sentences contain Chinese words code-switched into the Yami
@@ -188,6 +194,10 @@ The steps it runs, in order:
 **Standard gloss tier** (final step): `QC/glossing/apply_gloss_standard.py` adds `TRANSL kindOf="standard"` glosses beside every original gloss (POL-036 — the original tier is never changed), converting each gloss code according to this corpus's standardization list, [Glossing/ConversionTables/RauDong.tsv](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/ConversionTables/RauDong.tsv) (segmentation conventions in [RauDong.rules.tsv](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/ConversionTables/RauDong.rules.tsv)). Codes without a ruled mapping are copied verbatim, so the standard tier is always complete; the project-wide approach, vocabulary and per-language gloss dictionaries are documented in [Glossing/README.md](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/README.md).
 # 0. restore XML/ from the snapshot
 rm -rf XML && cp -r CodeAndDocs/pre_correction_snapshot/XML XML
+
+# 0b. infixed words written with angle brackets, prefix glosses without them,
+#     as listed in CodeAndDocs/infix_notation.tsv
+python CodeAndDocs/apply_infix_notation.py --corpora_path XML
 
 # 1. canonicalize typography in the original tier
 python <bank>/QC/cleaning/clean_xml.py --corpora_path XML
