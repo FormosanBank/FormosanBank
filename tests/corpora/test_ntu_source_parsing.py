@@ -161,7 +161,7 @@ def test_withdrawn_ids_are_listed_and_absent():
     lines = [ln for ln in (CODEDOCS / "withdrawn_ids.tsv").read_text(encoding="utf-8").splitlines()
              if ln and not ln.startswith("#")]
     rows = list(csv.DictReader(lines, delimiter="\t"))
-    assert len(rows) == 34 and all(r["reason"] and r["ruling"] for r in rows)
+    assert len(rows) == 220 and all(r["reason"] and r["ruling"] for r in rows)
     present = {e.get("id") for f in NTU_XML.rglob("*.xml") for e in ET.parse(f).getroot().iter()
                if e.tag in ("W", "M")}
     assert [r["withdrawn_id"] for r in rows if r["withdrawn_id"] in present] == []
