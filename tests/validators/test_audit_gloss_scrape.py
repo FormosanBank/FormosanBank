@@ -167,6 +167,36 @@ def test_g001_is_soft_when_the_morphemes_have_no_gloss():
     assert findings[0].severity is Severity.SOFT
 
 
+def _one_word(form, gloss):
+    return f"""<TEXT><S id="s"><W id="w">
+        <FORM kindOf="original">{form}</FORM>
+        <TRANSL kindOf="original" xml:lang="zho">{gloss}</TRANSL>
+        <M id="m"><FORM kindOf="original">x</FORM><TRANSL xml:lang="zho">y</TRANSL></M>
+    </W></S></TEXT>"""
+
+
+@pytest.mark.parametrize("form", ["=nami", "mi-", "-an", "ai=", "=dha."])
+def test_g001_ignores_the_edge_sign_of_a_one_piece_word(form):
+    # A word that is one piece written with the sign that attaches it, glossed as one piece:
+    # one unit on each side (maintainer 2026-12-26, "Case or Voice Label: Decisions" page, card
+    # "Pattern 2: a one-piece word written with its edge sign", option "Change G001 to ignore an
+    # edge sign on a one-piece word"; and 2026-12-25: "these can be ignored. Same number of
+    # unites in both.").
+    assert _run(gloss_scrape.g001_marker_skeleton_parity, _one_word(form, "我們")) == []
+
+
+@pytest.mark.parametrize("form,gloss", [
+    ("sapah=mu", "家"),        # the sign is inside the word: two pieces against one
+    ("=nami", "我們-主格"),     # the gloss has two pieces
+    ("=na-", "他"),            # two signs
+    ("m<n>", "他"),            # an infix bracket is not an edge sign
+])
+def test_g001_still_fires_when_the_sign_is_not_a_lone_edge_sign(form, gloss):
+    findings = _run(gloss_scrape.g001_marker_skeleton_parity,
+                    _one_word(form.replace("<", "&lt;").replace(">", "&gt;"), gloss))
+    assert [f.rule_id for f in findings] == ["G001"]
+
+
 def test_g007_fires_on_marker_type_only_mismatch():
     # FORM 'Pa~pa<mi>kat-en' ('~<>-') vs TRANSL 'CAU-<IMP>walk-UV' ('-<>-').
     findings = _run(gloss_scrape.g007_marker_type_mismatch, BROKEN_XML)

@@ -339,8 +339,41 @@ def merge_held_clitics(ids):
         _merge_clitic_word(host, clitic, form, gloss)
 
 
+# Decision page "Case or Voice Label: Decisions", 2026-12-26, card "Pattern 3:
+# the gloss puts brackets around a piece that already stands between hyphens",
+# answered "Do as suggested". The maintainer's rule (2026-12-25): "For a true
+# infix, the gloss shoudl have 1 fewer segments than the word. [...] Here,
+# though, the gloss has the same number of segments as the example word, so
+# neither should have infix notation." The thesis prints these glosses with
+# brackets around AF although the word has m between hyphens; the word gloss
+# loses the brackets. The morpheme glosses (s / AF / 雪) are not changed.
+BRACKETS_OFF = [
+    # (W id, W FORM, W gloss before, W gloss after)
+    ("C01_E014BW1", "S-m-huda", "s-<AF>-雪", "s-AF-雪"),
+    ("C03_E016CW1", "S-m-halus =ku", "s-<AF>-口水-我", "s-AF-口水-我"),
+    ("C03_E023BW2", "t-m-qrngul", "t-<AF>-煙", "t-AF-煙"),
+    ("C03_E025BW2", "t-m-bowyak", "t-<AF>-山豬", "t-AF-山豬"),
+    ("C03_E026BW3", "t-m-kacing", "t-<AF>-牛", "t-AF-牛"),
+    ("C03_E027CW3", "t-m-pucing", "t-<AF>-番刀", "t-AF-番刀"),
+    ("C03_E028BW1", "T-m-bqlit", "t-<AF>-膝蓋", "t-AF-膝蓋"),
+    ("C03_E029BW3", "t-m-sinaw", "t-<AF>-酒", "t-AF-酒"),
+    ("C03_E026CW1", "T-m-kacing", "t-<AF>-牛", "t-AF-牛"),
+]
+
+
+def take_brackets_off_hyphenated_pieces(ids):
+    for word_id, form, before, after in BRACKETS_OFF:
+        word = _get(ids, word_id, "W")
+        _expect(_original(word).text == form, f"{word_id}: FORM is not {form}")
+        _expect(_gloss_text(word) == before, f"{word_id}: W gloss is not {before}")
+        _expect(form.replace(" =", "-").count("-") == after.count("-") and "<" not in form,
+                f"{word_id}: word and gloss do not have the same number of pieces")
+        word.find("TRANSL").text = after
+
+
 STEPS = [merge_joint_glosses, add_thesis_glosses, gloss_morphemes_unclear, split_null_morpheme,
-         merge_clitic_glosses, move_alt_translations_to_notes, merge_held_clitics]
+         merge_clitic_glosses, move_alt_translations_to_notes, merge_held_clitics,
+         take_brackets_off_hyphenated_pieces]
 
 
 def main():

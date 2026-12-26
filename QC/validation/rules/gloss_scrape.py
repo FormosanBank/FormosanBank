@@ -88,6 +88,20 @@ def marker_skeleton(text: str | None) -> str:
     return "".join(ch for ch in text if ch in MARKERS)
 
 
+def _lone_edge_sign(form: str) -> bool:
+    """True when ``form`` is one piece written with the sign that attaches it.
+
+    '=nami', 'mi-', '-an', 'ai=', '=dha.': a single '-' or '=' with no letter
+    or digit on one side of it. Such a word and a one-piece gloss describe one
+    unit each, so the sign is not a segmentation difference.
+    """
+    if marker_skeleton(form) not in ("-", "="):
+        return False
+    i = max(form.find("-"), form.find("="))
+    return (not any(ch.isalnum() for ch in form[:i])
+            or not any(ch.isalnum() for ch in form[i + 1:]))
+
+
 def _gloss_notation_text(text: str) -> str:
     """Remove CJK object-placeholder tildes before parsing gloss notation.
 
@@ -226,6 +240,10 @@ def g001_marker_skeleton_parity(
     many morphemes there are, or where the infix sits — a genuine alignment
     failure that invalidates the M tier beneath it.
 
+    Not compared: the sign at the edge of a one-piece word ('=nami', 'mi-')
+    whose gloss is one piece (maintainer, 2026-12-25: "these can be ignored.
+    Same number of unites in both.").
+
     HARD when a morpheme of the word carries a gloss. SOFT when none does (no
     M elements, or Ms without glosses): there is then no morpheme gloss for the
     mismatch to invalidate (maintainer, 2026-12-25: "Delete the morpheme gloss
@@ -241,6 +259,8 @@ def g001_marker_skeleton_parity(
         ts = marker_skeleton(_gloss_notation_text(transl))
         if fs.replace("~", "-") == ts.replace("~", "-"):
             continue
+        if not ts and _lone_edge_sign(form):
+            continue  # one piece on each side; the sign only says how the piece attaches
         glossed_m = any(gloss_text(t) for m in w.findall("M") for t in m.findall("TRANSL"))
         findings.append(Finding(
             rule_id="G001",

@@ -172,7 +172,9 @@ There is no `validate.sh` for this corpus.
    W; the C01_E011E thesis glosses; `<UNCLEAR/>` on the M of the five words;
    the `∅-skiya` null M and sentence note; the 95 host + clitic merges from
    `clitic_merges.tsv`; the three parenthetical translations moved to notes;
-   the three held-back host + clitic words. Each step first checks that the XML
+   the three held-back host + clitic words; the brackets taken off nine word
+   glosses whose word has the piece between hyphens (`S-m-huda`, printed gloss
+   `s-<AF>-雪`, here `s-AF-雪`). Each step first checks that the XML
    is in the state the ruling was made against and stops with an error
    otherwise. It removes the standard FORM and PHON of every element it
    changes, so the next steps regenerate them.

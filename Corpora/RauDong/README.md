@@ -81,6 +81,10 @@ prohibited without prior written permission.
 - **`:`** marks the point of infixation inside an infixed root at morpheme
   level. `k-om-an` 'eat (AF)' is two morphemes: `om` (AF) and `k:an` (eat).
 
+- Six word glosses differ from the source in their brackets: the source
+  writes `om-avang` with the gloss `<主焦>-載`, brackets around a piece that
+  stands between hyphens in the word. The gloss here is `主焦-載` (four words;
+  the rows are in `CodeAndDocs/restored_word_glosses.tsv`).
 - **`UNK`** appears as a morpheme FORM and gloss in 9 places where the source
   gives no morpheme analysis for the word.
 - A handful of sentences contain Chinese words code-switched into the Yami
@@ -197,6 +201,9 @@ python <bank>/QC/utilities/add_phonology.py --orthography Ortho94 --corpora_path
 
 # 4. unknown glosses -> <UNCLEAR/>, unknown sentence translation omitted
 python CodeAndDocs/apply_unclear_glosses.py --corpora_path XML
+
+# 4b. word glosses rewritten as listed in CodeAndDocs/restored_word_glosses.tsv
+python CodeAndDocs/restore_word_glosses.py --corpora_path XML
 ```
 
 **Step 0** deletes `XML/` and copies the snapshot in its place, so every run
