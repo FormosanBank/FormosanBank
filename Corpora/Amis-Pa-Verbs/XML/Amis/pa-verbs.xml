@@ -2499,19 +2499,27 @@
             </M>
         </W>
         <W id="s33cw1">
-            <FORM kindOf="original">ni</FORM>
+            <FORM kindOf="original">n-i</FORM>
             <PHON kindOf="original">ni</PHON>
-            <FORM kindOf="standard">ni</FORM>
+            <FORM kindOf="standard">n-i</FORM>
             <PHON kindOf="standard">ni</PHON>
             <TRANSL xml:lang="eng" kindOf="original">GEN-NCM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">GEN-PN</TRANSL>
-            <M id="s33cw1m0">
-                <FORM kindOf="original">ni</FORM>
-                <PHON kindOf="original">ni</PHON>
-                <FORM kindOf="standard">ni</FORM>
-                <PHON kindOf="standard">ni</PHON>
-                <TRANSL xml:lang="eng" kindOf="original">GEN-NCM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">GEN-PN</TRANSL>
+            <M id="s33cw1m_a">
+                <FORM kindOf="original">n</FORM>
+                <PHON kindOf="original">n</PHON>
+                <FORM kindOf="standard">n</FORM>
+                <PHON kindOf="standard">n</PHON>
+                <TRANSL xml:lang="eng" kindOf="original">GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">GEN</TRANSL>
+            </M>
+            <M id="s33cw1m_b">
+                <FORM kindOf="original">i</FORM>
+                <PHON kindOf="original">i</PHON>
+                <FORM kindOf="standard">i</FORM>
+                <PHON kindOf="standard">i</PHON>
+                <TRANSL xml:lang="eng" kindOf="original">NCM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PN</TRANSL>
             </M>
         </W>
         <W id="s33cw2">
@@ -2531,19 +2539,27 @@
             </M>
         </W>
         <W id="s33cw3">
-            <FORM kindOf="original">ku</FORM>
+            <FORM kindOf="original">k-u</FORM>
             <PHON kindOf="original">ku</PHON>
-            <FORM kindOf="standard">ko</FORM>
+            <FORM kindOf="standard">k-o</FORM>
             <PHON kindOf="standard">k[o|u]</PHON>
             <TRANSL xml:lang="eng" kindOf="original">NOM-NCM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">NOM-PN</TRANSL>
-            <M id="s33cw3m0">
-                <FORM kindOf="original">ku</FORM>
-                <PHON kindOf="original">ku</PHON>
-                <FORM kindOf="standard">ko</FORM>
-                <PHON kindOf="standard">k[o|u]</PHON>
-                <TRANSL xml:lang="eng" kindOf="original">NOM-NCM</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">NOM-PN</TRANSL>
+            <M id="s33cw3m_a">
+                <FORM kindOf="original">k</FORM>
+                <PHON kindOf="original">k</PHON>
+                <FORM kindOf="standard">k</FORM>
+                <PHON kindOf="standard">k</PHON>
+                <TRANSL xml:lang="eng" kindOf="original">NOM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">NOM</TRANSL>
+            </M>
+            <M id="s33cw3m_b">
+                <FORM kindOf="original">u</FORM>
+                <PHON kindOf="original">u</PHON>
+                <FORM kindOf="standard">o</FORM>
+                <PHON kindOf="standard">[o|u]</PHON>
+                <TRANSL xml:lang="eng" kindOf="original">NCM</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PN</TRANSL>
             </M>
         </W>
         <W id="s33cw4">

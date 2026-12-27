@@ -9,7 +9,7 @@
 #
 # Order: build_xml.py (ledgers -> original tiers), apply_review.py (the
 # student's corrections, the record-specific rulings and the corpus-wide rules),
-# apply_sign_corrections.py (gloss_sign_corrections.tsv), then the shared tools: apply_manual_edits, clean_xml, standardize,
+# apply_sign_corrections.py (gloss_sign_corrections.tsv), apply_clitic_merges.py (clitic_merges.tsv), then the shared tools: apply_manual_edits, clean_xml, standardize,
 # add_phonology, apply_gloss_standard.
 #
 # FormosanBank is never pinned (maintainer: "We only record what was used to
@@ -54,6 +54,11 @@ before_sha="$( [ -f "$XML_FILE" ] && sha256sum "$XML_FILE" | cut -d' ' -f1 || tr
 #     shared tools, which make the standard tiers from them; stops if a row does
 #     not match.
 "$PY" "$HERE/apply_sign_corrections.py"
+# 2c. A host word and the clitic after it as one W, kept as two written words
+#     (`hici-un =ta`), for the pairs listed in CodeAndDocs/clitic_merges.tsv (each
+#     row with the maintainer's ruling): the clitic's M moves into the host W, the
+#     clitic's W is removed. Stops if a row does not match.
+"$PY" "$HERE/apply_clitic_merges.py"
 
 # 3-6. The shared tools.
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path XML

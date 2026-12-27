@@ -4,7 +4,7 @@
 
 ## Preserved review and repairs
 
-Madeline Boese's full-document review on 2026-08-07 corrected person/car scope in 20c/20d, added the `i/PREP` variant of 36a and excluded the questionable 38a-prime/38c-prime examples. Preserve those six decisions and the exact source `ni/GEN-NCM`, `ku/NOM-NCM`, `Pa-fli/give` pairs. Their three G001 findings are source-inherent and guarded by exact ID/count fixtures. PDF extraction also flags theory paragraphs as missing examples; its region counts are not a coverage verdict.
+Madeline Boese's full-document review on 2026-08-07 corrected person/car scope in 20c/20d, added the `i/PREP` variant of 36a and excluded the questionable 38a-prime/38c-prime examples. Preserve those six decisions and the exact source `Pa-fli/give` pair. Its G001 finding is source-inherent and guarded by an exact ID/count fixture. Example 33c prints `ni` and `ku` unsegmented under `GEN-NCM` and `NOM-NCM`; the corpus writes them `n-i` and `k-u` (the `decision` cell of row `s33c` in `source_examples.tsv` quotes the ruling), and `morpheme_ids.tsv` gives their morphemes new ids. PDF extraction also flags theory paragraphs as missing examples; its region counts are not a coverage verdict.
 
 The September source review corrects July's reading of page 8 example 32c: `*(i)` means that `i` is obligatory (POL-017), so `i/PREP` is restored. New W `s32cwi` precedes the unchanged `s32cw4` and `s32cw5`; the printed `payau` remains. All 22 printed sentence endings are restored on S, including the two expanded readings; the seven unpunctuated source examples remain so. Sentence punctuation is not part of lexical W/M segmentation.
 

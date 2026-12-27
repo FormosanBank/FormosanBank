@@ -4,7 +4,8 @@
 The expected XML is the reviewed ledgers built by build_xml.py with the
 student's review and the maintainer's adjudication applied (apply_review.py,
 stage "review"), then the sign corrections of gloss_sign_corrections.tsv
-(apply_sign_corrections.py). Only the original tiers are compared: FORM original/alternate
+(apply_sign_corrections.py) and the host + clitic pairs of clitic_merges.tsv
+(apply_clitic_merges.py). Only the original tiers are compared: FORM original/alternate
 and the TRANSL elements that are not the standard gloss tier.
 """
 
@@ -15,6 +16,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import apply_review
+import apply_clitic_merges
 import apply_sign_corrections
 import build_xml
 
@@ -129,6 +131,8 @@ def build_expected_xml(path: Path) -> None:
     apply_review.apply_review_to_root(root)
     # ~ written - in the listed words and glosses (CodeAndDocs/gloss_sign_corrections.tsv)
     apply_sign_corrections.apply_rows(root, apply_sign_corrections.read_rows(apply_sign_corrections.TABLE))
+    # host + clitic written as one W for the listed pairs (CodeAndDocs/clitic_merges.tsv)
+    apply_clitic_merges.apply_rows(root, apply_clitic_merges.read_rows(apply_clitic_merges.TABLE))
     apply_review.serialize(root, path)
 
 

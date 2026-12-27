@@ -527,6 +527,46 @@ def apply_print_corrections(root, name, corrections):
     return applied
 
 
+def load_gloss_corrections(path):
+    """Rows of gloss_corrections.tsv: file, id, expect, gloss, alt_gloss, basis."""
+    import csv
+    with open(path, encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh, delimiter="\t"))
+
+
+def apply_gloss_corrections(root, name, rows):
+    """Replace the gloss of the W (or M) named in gloss_corrections.tsv.
+
+    `expect` is the node's whole snapshot gloss (its first TRANSL); the build
+    stops if the snapshot differs or the node already has an alternative
+    gloss. `gloss` replaces it. A non-empty `alt_gloss` is added after it as
+    TRANSL[@ver="alt"], the way the snapshot records a second reading on a
+    morpheme (POL-025). Each row's `basis` quotes the maintainer's answer.
+    """
+    nodes = {n.get("id"): n for n in root.iter() if n.get("id")}
+    applied = 0
+    for row in rows:
+        if row["file"] != name:
+            continue
+        node = nodes.get(row["id"])
+        if node is None:
+            raise SystemExit(f"{name} {row['id']}: gloss correction names no node")
+        translations = node.findall("TRANSL")
+        found = [(t.text or "") for t in translations]
+        if found != [row["expect"]]:
+            raise SystemExit(f"{name} {row['id']}: snapshot glosses are {found!r}, "
+                             f"gloss correction expects {[row['expect']]!r}")
+        first = translations[0]
+        first.text = row["gloss"]
+        if row["alt_gloss"]:
+            alt = ET.Element("TRANSL", {ENG: first.get(ENG), "ver": "alt"})
+            alt.text = row["alt_gloss"]
+            alt.tail = first.tail
+            node.insert(list(node).index(first) + 1, alt)
+        applied += 1
+    return applied
+
+
 def apply_header_corrections(root, name, corrections):
     """Fix TEXT attributes the way apply_print_corrections fixes nodes."""
     for entry in corrections:
@@ -542,6 +582,8 @@ def main() -> int:
     ap.add_argument("--snapshot", default=str(CODE_ROOT / "pre_correction_snapshot"))
     ap.add_argument("--print-corrections",
                     default=str(CODE_ROOT / "print_corrections.json"))
+    ap.add_argument("--gloss-corrections",
+                    default=str(CODE_ROOT / "gloss_corrections.tsv"))
     ap.add_argument("--decisions", default=str(CODE_ROOT / "alternative_decisions.json"))
     ap.add_argument("--xml-dir", default=str(CODE_ROOT.parent / "XML"))
     ap.add_argument("--gloss-report", default=None,
@@ -558,6 +600,8 @@ def main() -> int:
         Path(args.print_corrections).read_text(encoding="utf-8"))
     corrections = correction_data["corrections"]
     header_corrections = correction_data["header_corrections"]
+    gloss_corrections = load_gloss_corrections(args.gloss_corrections)
+    gloss_corrected = 0
     snapshot = Path(args.snapshot)
     out_root = Path(args.xml_dir)
     total = {"S": 0, "variant": 0, "split": 0, "keep_primary": 0, "corrected": 0}
@@ -571,6 +615,7 @@ def main() -> int:
             raise SystemExit(f"{src}: snapshot must carry no derived tiers")
         apply_header_corrections(root, name, header_corrections)
         total["corrected"] += apply_print_corrections(root, name, corrections)
+        gloss_corrected += apply_gloss_corrections(root, name, gloss_corrections)
         decisions = by_sentence.get(name, {})
         rebuilt = []
         for sentence in root.findall("S"):
@@ -625,6 +670,10 @@ def main() -> int:
                         print(f"  !! {path.name} {m.get('id')}: {mf!r} "
                               f"is not in its word {readings}")
                         leftover += 1
+    if gloss_corrected != len(gloss_corrections):
+        raise SystemExit(f"{len(gloss_corrections)} rows in gloss_corrections.tsv "
+                         f"but {gloss_corrected} applied")
+    print(f"  gloss corrections (gloss_corrections.tsv): {gloss_corrected}")
     narrated = sum(len(v) for v in narration_report.values())
     print(f"  narration suffix -em/-m glossed {NARRATION_GLOSS} on {narrated} W")
     if args.gloss_report:

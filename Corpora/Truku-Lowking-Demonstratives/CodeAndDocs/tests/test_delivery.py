@@ -94,8 +94,10 @@ class ReviewApplicationTests(unittest.TestCase):
             apply_review.inner(word.find("FORM[@kindOf='original']"))
             for word in self.by_id["ex147_turn01"].findall("W")
         ]
-        self.assertEqual(len(words), 66)
-        self.assertEqual(words[61:64], ["wowkanpawcen", "aji", "kla"])
+        # 65 W: hici-un and the clitic after it are one W (clitic_merges.tsv).
+        self.assertEqual(len(words), 65)
+        self.assertEqual(words[43], "hici-un =ta")
+        self.assertEqual(words[60:63], ["wowkanpawcen", "aji", "kla"])
 
     def test_structural_rulings(self) -> None:
         for removed in ("table3_11_dga", "ex032_schema", "ex176_schema", "ex153_turn03", "appendix_s0125"):

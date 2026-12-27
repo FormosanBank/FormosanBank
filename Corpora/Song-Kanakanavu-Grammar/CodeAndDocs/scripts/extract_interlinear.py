@@ -45,6 +45,7 @@ TOKEN_JOIN_OVERRIDES = {
 # cells. These source-backed corrections cover the ambiguous cases that
 # cannot be recovered from x positions or the dictionary lexicon alone.
 # Each tuple is (word index, expected source form, corrected gloss).
+# Two of the S0636 tuples are of another kind: the maintainer's decision (see the entry's comment).
 GLOSS_OVERRIDES: dict[str, tuple[tuple[int, str, str], ...]] = {
     "song-2018-kanakanavu-S0017": (
         (0, "’akuni", "否定詞.祈使"),
@@ -132,9 +133,18 @@ GLOSS_OVERRIDES: dict[str, tuple[tuple[int, str, str], ...]] = {
         (0, "te=pa=kani", "非實現=還=據說"),
         (1, "pui’i", "回去"),
     ),
+    # Reader page 248, narrative example 53. Word 0 is a merged cell. Words 1 and 4 are the
+    # maintainer's decision: both end in -ʉn and the book's glosses (揹（用揹簍，支撐點在頭部）=狀態改變
+    # and 使動-跟隨在後) have no piece for it. Maintainer,
+    # "Case or Voice Label: Decisions" page (VQRVNXzE3WHuRpWTNMTamv), round 14, card
+    # r14-song-un-suffix-no-label "Song Kanakanavu grammar: the suffix `-ʉn` has no label in the
+    # gloss (2 words)": option chosen "Something else (note)"; his note: "As suggested for
+    # song-2018-kanakanavu-S0636-W005. For a'unu-ʉn=cu -> 揹-受事焦點=狀態改變" (the suggestion for
+    # W005: Chinese: `使動-跟隨在後-受事焦點`).
     "song-2018-kanakanavu-S0636": (
         (0, "makásua=cu", "那樣=狀態改變"),
-        (1, "a’unu-ʉn=cu", "揹（用揹簍，支撐點在頭部）=狀態改變"),
+        (1, "a’unu-ʉn=cu", "揹-受事焦點=狀態改變"),
+        (4, "pa-arivivini-ʉn", "使動-跟隨在後-受事焦點"),
     ),
     "song-2018-kanakanavu-S0642": (
         (5, "u-peni", "量詞.非人-多少"),
@@ -190,7 +200,7 @@ ANALYSIS_OVERRIDES: dict[str, tuple[tuple[str, str], ...]] = {
     ),
 }
 
-# The printed form and gloss lines on these five page images do not align
+# The printed form and gloss lines on these four page images do not align
 # one-to-one. POL-001 and POL-036 require both source tiers to remain intact,
 # while POL-023 requires every W in a parsed sentence to carry an M analysis.
 # Keep the directly visible form segmentation and leave an M gloss absent when
@@ -242,20 +252,6 @@ MORPHEME_OVERRIDES: dict[
                 ("ka", "處在-"),
                 ("cangcangarʉ", "重疊-快樂-"),
                 ("a", "關係詞"),
-            ),
-        ),
-    ),
-    # Reader page 248, narrative example 53. The printed -ʉn has no
-    # independently aligned gloss.
-    "song-2018-kanakanavu-S0636": (
-        (
-            4,
-            "pa-arivivini-ʉn",
-            "使動-跟隨在後",
-            (
-                ("pa", "使動-"),
-                ("arivivini", "跟隨在後"),
-                ("ʉn", None),
             ),
         ),
     ),
@@ -733,14 +729,16 @@ def add_morphemes(word: dict[str, str]) -> dict[str, object]:
 # (the maintainer's decisions, quoted in the table's basis column). One row per word gloss, named by the
 # published W id: printed -> published, the two differing only in - / = or in a period the book prints
 # between two glosses where the word above has a hyphen (主事焦點.去 over m-ukusa).
-def _load_sign_corrections() -> dict[str, tuple[tuple[int, str, str], ...]]:
-    out: dict[str, list[tuple[int, str, str]]] = {}
+# A row with tier "form" writes the sign in the word instead: a word the book prints in one piece over a
+# gloss it cuts with a hyphen (naParumaci over 已故-人名) is published cut like the gloss (na-Parumaci).
+def _load_sign_corrections() -> dict[str, tuple[tuple[int, str, str, str], ...]]:
+    out: dict[str, list[tuple[int, str, str, str]]] = {}
     with (ROOT / "gloss_sign_corrections.tsv").open(encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle, delimiter="\t"):
             sentence_id, word = row["element_id"].rsplit("-W", 1)
-            if row["tier"] != "gloss" or re.sub("[-=.]", "", row["printed"]) != re.sub("[-=.]", "", row["published"]):
+            if row["tier"] not in {"gloss", "form"} or re.sub("[-=.]", "", row["printed"]) != re.sub("[-=.]", "", row["published"]):
                 raise ValueError(f"gloss_sign_corrections.tsv: bad row for {row['element_id']}")
-            out.setdefault(sentence_id, []).append((int(word) - 1, row["printed"], row["published"]))
+            out.setdefault(sentence_id, []).append((int(word) - 1, row["tier"], row["printed"], row["published"]))
     return {key: tuple(value) for key, value in out.items()}
 
 
@@ -750,14 +748,16 @@ GLOSS_SIGN_CORRECTIONS = _load_sign_corrections()
 def apply_gloss_overrides(
     sentence_id: str, words: list[dict[str, object]]
 ) -> list[dict[str, object]]:
-    for word_index, printed, gloss in GLOSS_SIGN_CORRECTIONS.get(sentence_id, ()):
+    for word_index, tier, printed, published in GLOSS_SIGN_CORRECTIONS.get(sentence_id, ()):
         word = words[word_index] if word_index < len(words) else {}
-        if word.get("gloss") != printed:
+        if word.get(tier) != printed:
             raise ValueError(
-                f"Gloss sign correction for {sentence_id} word {word_index + 1} expected the gloss "
-                f"{printed!r}, found {word.get('gloss')!r}"
+                f"Sign correction for {sentence_id} word {word_index + 1} expected the {tier} "
+                f"{printed!r}, found {word.get(tier)!r}"
             )
-        words[word_index] = add_morphemes({"form": str(word["form"]), "gloss": gloss})
+        words[word_index] = add_morphemes(
+            {"form": str(word["form"]), "gloss": str(word["gloss"]), tier: published}
+        )
     for word_index, expected_form, gloss in GLOSS_OVERRIDES.get(sentence_id, ()):
         if word_index >= len(words):
             raise ValueError(

@@ -151,6 +151,24 @@ def test_printed_pa_fli_boundary_has_no_invented_morpheme_gloss() -> None:
     assert all(m.find("TRANSL") is None for m in morphs)
 
 
+def test_33c_ni_and_ku_are_written_n_i_and_k_u_with_new_morpheme_ids() -> None:
+    """The page prints `ni` and `ku` unsegmented in 33c; the corpus writes
+    `n-i` and `k-u` (source_examples.tsv, row s33c, quotes the ruling). The
+    whole-word M ids s33cw1m0 and s33cw3m0 are retired, not reused."""
+    root = build_root()
+    for wid, form, gloss, parts in (
+        ("s33cw1", "n-i", "GEN-NCM", [("n", "GEN"), ("i", "NCM")]),
+        ("s33cw3", "k-u", "NOM-NCM", [("k", "NOM"), ("u", "NCM")]),
+    ):
+        word = root.find(f"S[@id='s33c']/W[@id='{wid}']")
+        assert word.findtext("FORM") == form
+        assert word.findtext("TRANSL") == gloss
+        morphs = word.findall("M")
+        assert [(m.findtext("FORM"), m.findtext("TRANSL")) for m in morphs] == parts
+        assert [m.get("id") for m in morphs] == [f"{wid}m_a", f"{wid}m_b"]
+    assert root.findtext("S[@id='s33c']/FORM") == "Mapacaliw ni kacaw ku paysu i singsi."
+
+
 def test_source_gloss_typo_is_left_to_the_shared_gloss_step() -> None:
     """build_xml.py writes only the source gloss; the standard one (PV-CAUS-give)
     comes from Glossing/ConversionTables/Amis-Pa-Verbs.tsv in generate_xml.sh."""
@@ -243,8 +261,6 @@ def test_source_reviewed_gloss_mismatches_have_exact_scope() -> None:
     root = build_root()
     expected = [
         ("s32a", "s32aw0", "Pa-fli", "give"),
-        ("s33c", "s33cw1", "ni", "GEN-NCM"),
-        ("s33c", "s33cw3", "ku", "NOM-NCM"),
     ]
     for sid, wid, form, gloss in expected:
         w = root.find(f"S[@id='{sid}']/W[@id='{wid}']")
