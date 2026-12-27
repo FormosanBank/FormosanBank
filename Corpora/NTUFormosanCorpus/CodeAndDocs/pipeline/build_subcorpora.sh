@@ -93,6 +93,12 @@ finish_tiers() {     # $1 = work dir, $2 = subcorpus name (for report file names
   TAIL=40 run "drop_speaker_label_words" "$PIPE/drop_speaker_label_words.py" --xml_dir "$W" \
       --source_dir "$CODEDOCS" --report "$CORPUS/logs/speaker_label_words_${SUB}.tsv"
   TAIL=40 cleanup "prune non-conforming W/M"   "$PIPE/apply_prune_and_mirror.py" --xml_dir "$W"
+  # A clitic the source wrote as a word of its own, joined to its host (decision page,
+  # 2026-12-26; clitic_word_joins.tsv). After the prune, so no other id moves (POL-037).
+  TAIL=40 run "join_clitic_words" "$PIPE/join_clitic_words.py" --xml_dir "$W"
+  # Words whose gloss is one meaning for the whole word: their morphemes carry no gloss
+  # (decision page, 2026-12-26; morpheme_glosses_removed.tsv). The M ids stay.
+  TAIL=40 run "remove_morpheme_glosses" "$PIPE/remove_morpheme_glosses.py" --xml_dir "$W"
   run_opt "mark_original_glosses"   "$SCR/mark_original_glosses.py" --xml-dir "$W"
   run "align_ids"                  "$PIPE/align_ids.py" --xml_dir "$W"
   step "standard tier + PHON (Ortho94)"

@@ -592,8 +592,8 @@
             <PHON kindOf="original">numaɣaʔ</PHON>
             <FORM kindOf="standard">n&lt;um&gt;aga'</FORM>
             <PHON kindOf="standard">numaɣaʔ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">準備</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">準備</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;準備</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;準備</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;prepare</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;prepare</TRANSL>
             <M id="AtaNr-dailylife1_Iwan_S_8_W4M0_0">
@@ -601,6 +601,8 @@
                 <PHON kindOf="original">um</PHON>
                 <FORM kindOf="standard">-um-</FORM>
                 <PHON kindOf="standard">um</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;</TRANSL>
             </M>
@@ -3499,27 +3501,39 @@
             <PHON kindOf="original">saqsaqaqasan</PHON>
             <FORM kindOf="standard">saq-saqaqas-an</FORM>
             <PHON kindOf="standard">[s|ɕ]aq[s|ɕ]aqaqa[s|ɕ]an</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">FS</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">FS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">FS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">FS</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">Ca重疊-開心-處焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">CaRED-開心-LV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">Ca-happy-LOC</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CaRED-happy-LOC</TRANSL>
             <M id="AtaNr-dailylife1_Iwan_S_51_W0M0">
                 <FORM kindOf="original">saq</FORM>
                 <PHON kindOf="original">saq</PHON>
                 <FORM kindOf="standard">saq</FORM>
                 <PHON kindOf="standard">[s|ɕ]aq</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">Ca重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">CaRED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">Ca</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CaRED</TRANSL>
             </M>
             <M id="AtaNr-dailylife1_Iwan_S_51_W0M1">
                 <FORM kindOf="original">saqaqas</FORM>
                 <PHON kindOf="original">saqaqas</PHON>
                 <FORM kindOf="standard">saqaqas</FORM>
                 <PHON kindOf="standard">[s|ɕ]aqaqa[s|ɕ]</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">開心</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">開心</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">happy</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">happy</TRANSL>
             </M>
             <M id="AtaNr-dailylife1_Iwan_S_51_W0M2">
                 <FORM kindOf="original">an</FORM>
                 <PHON kindOf="original">an</PHON>
                 <FORM kindOf="standard">an</FORM>
                 <PHON kindOf="standard">an</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">處焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">LOC</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC</TRANSL>
             </M>
         </W>
         <W id="AtaNr-dailylife1_Iwan_S_51_W1">
@@ -3527,10 +3541,20 @@
             <PHON kindOf="original">ɣi</PHON>
             <FORM kindOf="standard">gi</FORM>
             <PHON kindOf="standard">ɣi</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">Ca重疊-開心-處焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">CaRED-開心-LV</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">Ca-happy-LOC</TRANSL>
-        <TRANSL xml:lang="eng" kindOf="standard">CaRED-happy-LOC</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">FS</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">FS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">FS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FS</TRANSL>
+            <M id="AtaNr-dailylife1_Iwan_S_51_W1M0">
+                <FORM kindOf="original">gi</FORM>
+                <PHON kindOf="original">ɣi</PHON>
+                <FORM kindOf="standard">gi</FORM>
+                <PHON kindOf="standard">ɣi</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">FS</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FS</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">FS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FS</TRANSL>
+            </M>
         </W>
         <W id="AtaNr-dailylife1_Iwan_S_51_W2">
             <FORM kindOf="original">gi</FORM>

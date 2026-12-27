@@ -5365,8 +5365,8 @@
             <PHON kindOf="original">tu</PHON>
             <FORM kindOf="standard">tu</FORM>
             <PHON kindOf="standard">tu</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">連繫詞詞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">連繫詞詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">連繫詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">LNK</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">LNK</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">LNK</TRANSL>
             <M id="bnNr-frog_Samingaz_S_39_W7M0">
@@ -5374,8 +5374,8 @@
                 <PHON kindOf="original">tu</PHON>
                 <FORM kindOf="standard">tu</FORM>
                 <PHON kindOf="standard">tu</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">連繫詞詞</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">連繫詞詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">連繫詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LNK</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LNK</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">LNK</TRANSL>
             </M>
@@ -5385,27 +5385,49 @@
             <PHON kindOf="original">sia</PHON>
             <FORM kindOf="standard">sia</FORM>
             <PHON kindOf="standard">ɕia</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">家=遠距.斜格</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">家=DIST.OBL</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">house=DIST.OBL</TRANSL>
-        <TRANSL xml:lang="eng" kindOf="standard">house=DIST.OBL</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">處格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">LOC</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">LOC</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC</TRANSL>
+            <M id="bnNr-frog_Samingaz_S_39_W8M0">
+                <FORM kindOf="original">sia</FORM>
+                <PHON kindOf="original">sia</PHON>
+                <FORM kindOf="standard">sia</FORM>
+                <PHON kindOf="standard">ɕia</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">處格</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LOC</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">LOC</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC</TRANSL>
+            </M>
         </W>
         <W id="bnNr-frog_Samingaz_S_39_W9">
             <FORM kindOf="original">lumah=cia</FORM>
             <PHON kindOf="original">[l|ɬ]uma[x|χ]ʨia</PHON>
             <FORM kindOf="standard">lumah=cia</FORM>
             <PHON kindOf="standard">[l|ɬ]uma[x|χ]ʨia</PHON>
+            <TRANSL xml:lang="zho" kindOf="original">家=遠距.斜格</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">家=DIST.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">house=DIST.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">house=DIST.OBL</TRANSL>
             <M id="bnNr-frog_Samingaz_S_39_W9M0">
                 <FORM kindOf="original">lumah</FORM>
                 <PHON kindOf="original">[l|ɬ]uma[x|χ]</PHON>
                 <FORM kindOf="standard">lumah</FORM>
                 <PHON kindOf="standard">[l|ɬ]uma[x|χ]</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">家</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">家</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">house</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">house</TRANSL>
             </M>
             <M id="bnNr-frog_Samingaz_S_39_W9M1">
                 <FORM kindOf="original">=cia</FORM>
                 <PHON kindOf="original">ʨia</PHON>
                 <FORM kindOf="standard">=cia</FORM>
                 <PHON kindOf="standard">ʨia</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">遠距.斜格</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">DIST.OBL</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">DIST.OBL</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">DIST.OBL</TRANSL>
             </M>
         </W>
     </S>

@@ -1528,8 +1528,8 @@
             <PHON kindOf="original">taunasian</PHON>
             <FORM kindOf="standard">tau-na-sian</FORM>
             <PHON kindOf="standard">taunaɕian</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">到-處格-中距</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">到-LOC-中距</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">博-到-處格.中距</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">博-到-LOC.中距</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">get-to-LOC.MED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">get-to-LOC.MED</TRANSL>
             <M id="bnNr-lazy-daughter_Hanaivaz_S_9_W6M0">
@@ -1537,8 +1537,8 @@
                 <PHON kindOf="original">tau</PHON>
                 <FORM kindOf="standard">tau</FORM>
                 <PHON kindOf="standard">tau</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">到</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">到</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">博</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">博</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">get</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">get</TRANSL>
             </M>
@@ -1547,8 +1547,8 @@
                 <PHON kindOf="original">na</PHON>
                 <FORM kindOf="standard">na</FORM>
                 <PHON kindOf="standard">na</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">處格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LOC</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">到</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">到</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">to</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">to</TRANSL>
             </M>
@@ -1557,8 +1557,8 @@
                 <PHON kindOf="original">sian</PHON>
                 <FORM kindOf="standard">sian</FORM>
                 <PHON kindOf="standard">ɕian</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">中距</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">中距</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">處格.中距</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LOC.中距</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">LOC.MED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">LOC.MED</TRANSL>
             </M>
@@ -6859,8 +6859,8 @@
             <PHON kindOf="original">napitiunin</PHON>
             <FORM kindOf="standard">na=pit'i-un=in</FORM>
             <PHON kindOf="standard">napitʔiunin</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">非實現=煮=改變狀態</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">IRR=煮=COS</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">非實現=煮-受焦=改變狀態</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">IRR=煮-PV=COS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">IRR=cook-PF=COS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">IRR=cook-PV=COS</TRANSL>
             <M id="bnNr-lazy-daughter_Hanaivaz_S_29_W16M0">
@@ -6888,8 +6888,8 @@
                 <PHON kindOf="original">un</PHON>
                 <FORM kindOf="standard">un</FORM>
                 <PHON kindOf="standard">un</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">改變狀態</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">COS</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">受焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
             </M>
@@ -6898,6 +6898,8 @@
                 <PHON kindOf="original">in</PHON>
                 <FORM kindOf="standard">=in</FORM>
                 <PHON kindOf="standard">in</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">改變狀態</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">COS</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">COS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">COS</TRANSL>
             </M>
@@ -8825,25 +8827,43 @@
             </M>
         </W>
         <W id="bnNr-lazy-daughter_Hanaivaz_S_41_W5">
-            <FORM kindOf="original">sin-pastala</FORM>
+            <FORM kindOf="original">s-in-pastala</FORM>
             <PHON kindOf="original">sinpasta[l|ɬ]a</PHON>
-            <FORM kindOf="standard">sin-pastala</FORM>
+            <FORM kindOf="standard">s-in-pastala</FORM>
             <PHON kindOf="standard">ɕinpasta[l|ɬ]a</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">工焦&lt;完成貌&gt;叫</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">OV&lt;PFV&gt;叫</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">IF&lt;PFV&gt;order</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">OV&lt;PFV&gt;order</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">工焦-完成貌-叫</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">OV-PFV-叫</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">IF-PFV-order</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV-PFV-order</TRANSL>
             <M id="bnNr-lazy-daughter_Hanaivaz_S_41_W5M0">
-                <FORM kindOf="original">sin</FORM>
-                <PHON kindOf="original">sin</PHON>
-                <FORM kindOf="standard">sin</FORM>
-                <PHON kindOf="standard">ɕin</PHON>
+                <FORM kindOf="original">s</FORM>
+                <PHON kindOf="original">s</PHON>
+                <FORM kindOf="standard">s</FORM>
+                <PHON kindOf="standard">s</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">工焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">OV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">IF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV</TRANSL>
             </M>
             <M id="bnNr-lazy-daughter_Hanaivaz_S_41_W5M1">
+                <FORM kindOf="original">in</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">in</FORM>
+                <PHON kindOf="standard">in</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="bnNr-lazy-daughter_Hanaivaz_S_41_W5M2">
                 <FORM kindOf="original">pastala</FORM>
                 <PHON kindOf="original">pasta[l|ɬ]a</PHON>
                 <FORM kindOf="standard">pastala</FORM>
                 <PHON kindOf="standard">pasta[l|ɬ]a</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">叫</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">叫</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">order</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">order</TRANSL>
             </M>
         </W>
         <W id="bnNr-lazy-daughter_Hanaivaz_S_41_W6">
@@ -17544,9 +17564,9 @@
                 <FORM kindOf="standard">=a</FORM>
                 <PHON kindOf="standard">a</PHON>
             </M>
-            <TRANSL xml:lang="eng" notes="gloss borrowed: 'maz=a' is glossed this way in 195 of its 207 other occurrences in this language; the source gloss was displaced (gloss-shift repair)" kindOf="original">what=DIST.NOM</TRANSL>
+            <TRANSL xml:lang="eng" notes="gloss borrowed: 'maz=a' is glossed this way in 196 of its 208 other occurrences in this language; the source gloss was displaced (gloss-shift repair)" kindOf="original">what=DIST.NOM</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">what=DIST.NOM</TRANSL>
-            <TRANSL xml:lang="zho" notes="gloss borrowed: 'maz=a' is glossed this way in 205 of its 207 other occurrences in this language; the source gloss was displaced (gloss-shift repair)" kindOf="original">什麼=遠距.主格</TRANSL>
+            <TRANSL xml:lang="zho" notes="gloss borrowed: 'maz=a' is glossed this way in 206 of its 208 other occurrences in this language; the source gloss was displaced (gloss-shift repair)" kindOf="original">什麼=遠距.主格</TRANSL>
         <TRANSL xml:lang="zho" kindOf="standard">什麼=DIST.NOM</TRANSL>
         </W>
         <W id="bnNr-lazy-daughter_Hanaivaz_S_108_W6">
@@ -22020,25 +22040,43 @@
             </M>
         </W>
         <W id="bnNr-lazy-daughter_Hanaivaz_S_151_W4">
-            <FORM kindOf="original">sin-saiv</FORM>
+            <FORM kindOf="original">s-in-saiv</FORM>
             <PHON kindOf="original">sinsaiv</PHON>
-            <FORM kindOf="standard">sin-saiv</FORM>
+            <FORM kindOf="standard">s-in-saiv</FORM>
             <PHON kindOf="standard">ɕinsaiv</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">工焦&lt;完成貌&gt;給</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">OV&lt;PFV&gt;給</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">IF&lt;PFV&gt;give</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">OV&lt;PFV&gt;give</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">工焦-完成貌-給</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">OV-PFV-給</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">IF-PFV-give</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV-PFV-give</TRANSL>
             <M id="bnNr-lazy-daughter_Hanaivaz_S_151_W4M0">
-                <FORM kindOf="original">sin</FORM>
-                <PHON kindOf="original">sin</PHON>
-                <FORM kindOf="standard">sin</FORM>
-                <PHON kindOf="standard">ɕin</PHON>
+                <FORM kindOf="original">s</FORM>
+                <PHON kindOf="original">s</PHON>
+                <FORM kindOf="standard">s</FORM>
+                <PHON kindOf="standard">s</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">工焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">OV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">IF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV</TRANSL>
             </M>
             <M id="bnNr-lazy-daughter_Hanaivaz_S_151_W4M1">
+                <FORM kindOf="original">in</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">in</FORM>
+                <PHON kindOf="standard">in</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="bnNr-lazy-daughter_Hanaivaz_S_151_W4M2">
                 <FORM kindOf="original">saiv</FORM>
                 <PHON kindOf="original">saiv</PHON>
                 <FORM kindOf="standard">saiv</FORM>
                 <PHON kindOf="standard">saiv</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">給</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">給</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">give</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">give</TRANSL>
             </M>
         </W>
         <W id="bnNr-lazy-daughter_Hanaivaz_S_151_W5">
@@ -22922,25 +22960,43 @@
             </M>
         </W>
         <W id="bnNr-lazy-daughter_Hanaivaz_S_158_W6">
-            <FORM kindOf="original">sin-tahis</FORM>
+            <FORM kindOf="original">s-in-tahis</FORM>
             <PHON kindOf="original">sinta[x|χ]is</PHON>
-            <FORM kindOf="standard">sin-tahis</FORM>
+            <FORM kindOf="standard">s-in-tahis</FORM>
             <PHON kindOf="standard">ɕinta[x|χ]is</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">工焦&lt;完成貌&gt;縫</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">OV&lt;PFV&gt;縫</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">IF&lt;PFV&gt;sew</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">OV&lt;PFV&gt;sew</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">工焦-完成貌-縫</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">OV-PFV-縫</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">IF-PFV-sew</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV-PFV-sew</TRANSL>
             <M id="bnNr-lazy-daughter_Hanaivaz_S_158_W6M0">
-                <FORM kindOf="original">sin</FORM>
-                <PHON kindOf="original">sin</PHON>
-                <FORM kindOf="standard">sin</FORM>
-                <PHON kindOf="standard">ɕin</PHON>
+                <FORM kindOf="original">s</FORM>
+                <PHON kindOf="original">s</PHON>
+                <FORM kindOf="standard">s</FORM>
+                <PHON kindOf="standard">s</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">工焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">OV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">IF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">OV</TRANSL>
             </M>
             <M id="bnNr-lazy-daughter_Hanaivaz_S_158_W6M1">
+                <FORM kindOf="original">in</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">in</FORM>
+                <PHON kindOf="standard">in</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">完成貌</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">PFV</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">PFV</TRANSL>
+            </M>
+            <M id="bnNr-lazy-daughter_Hanaivaz_S_158_W6M2">
                 <FORM kindOf="original">tahis</FORM>
                 <PHON kindOf="original">ta[x|χ]is</PHON>
                 <FORM kindOf="standard">tahis</FORM>
                 <PHON kindOf="standard">ta[x|χ]is</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">縫</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">縫</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">sew</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">sew</TRANSL>
             </M>
         </W>
         <W id="bnNr-lazy-daughter_Hanaivaz_S_158_W7">
