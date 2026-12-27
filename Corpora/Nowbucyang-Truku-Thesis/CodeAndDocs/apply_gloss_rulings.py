@@ -134,18 +134,16 @@ def add_thesis_glosses(ids):
 
 
 # Ruling 4 -- infix words printed with four morphemes [nb-inf-C01_E021D,
-# nb-inf-C01_E023E, nb-inf-C01_E024B, nb-inf-C02_E004A]. Maintainer chose
-# "C: <UNCLEAR/>" and "Four Ms, none glossed." The W keeps the gloss the
-# thesis prints. (C01_E023E's printed token 砍-LF-我 also covers the clitic
-# =mu; see ruling 8.)
+# nb-inf-C01_E023E, nb-inf-C01_E024B, nb-inf-C02_E004A]: S-n-lu-an,
+# T-n-tak-an, H-n-puy-an, h-n-qil-an. The maintainer's 2026-10-18 answer
+# ("C: <UNCLEAR/>" and "Four Ms, none glossed.") was replaced on 2026-12-26
+# by his answer "Bracket the infix in all four, as the grammar does"; the
+# four words are no longer in this list and are written by write_infix_words
+# (N_INFIX_WORDS below).
 # Ruling 5 -- [nb-whole-C02_E004B] n-hda-an 完成. Maintainer: "<UNCLEAR/> on
 # each morpheme" and "Three Ms, none glossed."
 UNCLEAR_MORPHEMES = {
     # W id: W gloss as printed (left unchanged)
-    "C01_E021DW1": "製作-n-LF",  # S-n-lu-an
-    "C01_E023EW1": "砍-LF",  # T-n-tak-an
-    "C01_E024BW1": "煮-LF",  # H-n-puy-an
-    "C02_E004AW4": "死-n-LF",  # h-n-qil-an
     "C02_E004BW3": "完成",  # n-hda-an
 }
 
@@ -155,8 +153,8 @@ def gloss_morphemes_unclear(ids):
         word = _get(ids, word_id, "W")
         _expect(_gloss_text(word) == word_gloss, f"{word_id}: W gloss is not {word_gloss}")
         ms = word.findall("M")
-        _expect(len(ms) in (3, 4) and not any(_glosses(m) for m in ms),
-                f"{word_id}: expected three or four unglossed M")
+        _expect(len(ms) == 3 and not any(_glosses(m) for m in ms),
+                f"{word_id}: expected three unglossed M")
         for m in ms:
             m.append(_new_gloss(unclear=True))
 
@@ -395,6 +393,34 @@ INFIX_WORDS = [
 ]
 
 
+# Decision page "Case or Voice Label: Decisions" (VQRVNXzE3WHuRpWTNMTamv), round 14, 2026-12-26, card
+# r14-truku-n-between-hyphens "Truku thesis: n printed between hyphens before the root and `-an`
+# (`S-n-lu-an` / `製作-n-LF`) (4 words)", answered "Bracket the infix in all four, as the grammar does"
+# (no note). The word and word gloss are the card's proposed texts, e.g. "word `S<n>lu-an`; Chinese
+# `製作<n>-LF`"; for T-n-tak-an and H-n-puy-an the card says the gloss "adds the label `<n>`, which the
+# thesis does not print here". The card: "Morphemes would become the infix `-n-` and the root, as for the
+# thesis's other bracketed words; that replaces the earlier \"Four Ms, none glossed\"." As in the
+# q-m-pah-an repair, the root keeps M1's id, the infix keeps M2's, old M3 (the rest of the root) is
+# removed, M4 stays the suffix, and a clitic's M is not touched. The four Ms arrive here unglossed.
+N_INFIX_WORDS = [
+    # (W id, FORM before, FORM after, gloss before, gloss after,
+    #  [(M id, FORM before, FORM after, gloss)] for the root and the infix, (M id removed, its FORM),
+    #  (suffix M id, its FORM, its gloss), [M ids that follow, unchanged])
+    ("C01_E021DW1", "S-n-lu-an", "S<n>lu-an", "製作-n-LF", "製作<n>-LF",
+     [("C01_E021DW1M1", "S", "S-lu", "製作"), ("C01_E021DW1M2", "n", "-n-", "n")],
+     ("C01_E021DW1M3", "lu"), ("C01_E021DW1M4", "an", "LF"), []),
+    ("C01_E023EW1", "T-n-tak-an =mu", "T<n>tak-an =mu", "砍-LF=我", "砍<n>-LF=我",
+     [("C01_E023EW1M1", "T", "T-tak", "砍"), ("C01_E023EW1M2", "n", "-n-", "n")],
+     ("C01_E023EW1M3", "tak"), ("C01_E023EW1M4", "an", "LF"), ["C01_E023EW2M1"]),
+    ("C01_E024BW1", "H-n-puy-an", "H<n>puy-an", "煮-LF", "煮<n>-LF",
+     [("C01_E024BW1M1", "H", "H-puy", "煮"), ("C01_E024BW1M2", "n", "-n-", "n")],
+     ("C01_E024BW1M3", "puy"), ("C01_E024BW1M4", "an", "LF"), []),
+    ("C02_E004AW4", "h-n-qil-an", "h<n>qil-an", "死-n-LF", "死<n>-LF",
+     [("C02_E004AW4M1", "h", "h-qil", "死"), ("C02_E004AW4M2", "n", "-n-", "n")],
+     ("C02_E004AW4M3", "qil"), ("C02_E004AW4M4", "an", "LF"), []),
+]
+
+
 def write_infix_words(ids):
     for word_id, before, after, gloss_before, gloss_after, m_changes, (gone_id, gone_form, gone_gloss) in INFIX_WORDS:
         word = _get(ids, word_id, "W")
@@ -409,6 +435,24 @@ def write_infix_words(ids):
             _original(m).text = new_form
             _strip_derived(m)
             m.find("TRANSL").text = new_gloss
+        word.remove(ms[2])
+        _original(word).text = after
+        _strip_derived(word)
+        word.find("TRANSL").text = gloss_after
+    for word_id, before, after, gloss_before, gloss_after, m_changes, gone, suffix, rest in N_INFIX_WORDS:
+        word = _get(ids, word_id, "W")
+        _expect(_original(word).text == before and _gloss_text(word) == gloss_before,
+                f"{word_id}: not {before} / {gloss_before}")
+        ms = word.findall("M")
+        _expect([m.get("id") for m in ms]
+                == [P + i for i in (m_changes[0][0], m_changes[1][0], gone[0], suffix[0], *rest)]
+                and [_original(m).text for m in ms[:4]] == [m_changes[0][1], m_changes[1][1], gone[1], suffix[1]]
+                and not any(_glosses(m) for m in ms[:4]), f"{word_id}: Ms not as expected")
+        for m, (_, _, new_form, m_gloss) in zip(ms, m_changes):
+            _original(m).text = new_form
+            _strip_derived(m)
+            m.append(_new_gloss(m_gloss))
+        ms[3].append(_new_gloss(suffix[2]))
         word.remove(ms[2])
         _original(word).text = after
         _strip_derived(word)

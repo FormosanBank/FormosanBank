@@ -197,6 +197,34 @@ def _load_slash_scope() -> dict[tuple[str, str], tuple[str, str, str]]:
 SLASH_SCOPE = _load_slash_scope()
 
 
+# A word the book prints with an infix between hyphens after a prefix
+# (muku-q-um-uyox 快要-下雨-AF), which infix_layout does not read as infixed
+# because the word does not begin with the root's first letter. Per record, so
+# data (infix_words.tsv): the W FORM and W gloss to publish; the morphemes
+# follow from them (morpheme_pairs). The sentence FORM keeps the book's
+# hyphens. A stale row stops the build.
+INFIX_WORDS_TSV = ROOT / "CodeAndDocs" / "infix_words.tsv"
+
+
+def _load_infix_words() -> dict[tuple[str, str], tuple[str, str, str]]:
+    with INFIX_WORDS_TSV.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE))
+    out = {(row["printed_word"], row["printed_gloss"]): (row["record_id"], row["word"], row["gloss"])
+           for row in rows}
+    if len(out) != len(rows):
+        raise RuntimeError("infix_words.tsv: a printed word and gloss is listed twice")
+    for (printed_word, printed_gloss), (_, word, gloss) in out.items():
+        if (re.sub("[<>-]", "", word) != printed_word.replace("-", "")
+                or sorted(filter(None, re.split("[<>-]", gloss))) != sorted(printed_gloss.split("-"))
+                or len(word.split("-")) != len(gloss.split("-"))):
+            raise RuntimeError(f"infix_words.tsv: {word} / {gloss} changes more than the infix notation "
+                               f"of {printed_word} / {printed_gloss}")
+    return out
+
+
+INFIX_WORDS = _load_infix_words()
+
+
 def load_review_corrections() -> dict[str, dict[str, tuple[str, str]]]:
     """Reviewed corrections: record id -> field -> (was, now).
 
@@ -387,6 +415,11 @@ def source_records(rows: list[dict[str, str]]) -> list[SourceRecord]:
     if set(READING_GLOSSES) - _APPLIED_READING_GLOSSES:
         raise RuntimeError("reading_glosses.tsv rows match no printed word: "
                            f"{sorted(set(READING_GLOSSES) - _APPLIED_READING_GLOSSES)}")
+    for (printed_word, printed_gloss), (record_id, _, _) in INFIX_WORDS.items():
+        holders = [record.record_id for record in records if (printed_word, printed_gloss) in record.pairs]
+        if holders != [record_id]:
+            raise RuntimeError(f"infix_words.tsv: {printed_word} / {printed_gloss} should be in {record_id} "
+                               f"only, found in {holders}")
     unused = set(WORD_VARIANTS) - {record.record_id for record in records}
     unused |= {
         f"{record.record_id}:{printed}"
@@ -925,6 +958,12 @@ def infix_layout(word: str, gloss: str) -> tuple[list[str], list[int], int] | No
 
 
 def morpheme_pairs(word: str, gloss: str) -> list[tuple[str, str]]:
+    if (word, gloss) in INFIX_WORDS:
+        # Each hyphen piece of the published word with its gloss piece; a
+        # piece with an infix gives the root and the infix, as below.
+        _, new_word, new_gloss = INFIX_WORDS[(word, gloss)]
+        return [pair for piece, piece_gloss in zip(new_word.split("-"), new_gloss.split("-"), strict=True)
+                for pair in morpheme_pairs(piece, piece_gloss)]
     bare_word = word.strip(MORPHEME_PUNCTUATION)
     # A pronoun written as an infix (gloss_units): root with a hyphen at the
     # infixation point, then the infix (POL-014): ani<ku>naq -> ani-naq, -ku-.
@@ -963,6 +1002,8 @@ def word_form_for_xml(word: str, gloss: str) -> str:
     Only the word FORM changes. The sentence FORM keeps the book's hyphens, and
     the morphemes keep the root-with-hyphen shape POL-014 asks for at M level.
     """
+    if (word, gloss) in INFIX_WORDS:
+        return INFIX_WORDS[(word, gloss)][1]
     layout = infix_layout(word, gloss)
     if not layout:
         return word
@@ -983,6 +1024,8 @@ def word_gloss_for_xml(word: str, gloss: str) -> str:
     hyphen-separated part -- sees the same shape in both. Other words keep the
     book's gloss as printed.
     """
+    if (word, gloss) in INFIX_WORDS:
+        return INFIX_WORDS[(word, gloss)][2]
     layout = infix_layout(word, gloss)
     if not layout:
         return gloss

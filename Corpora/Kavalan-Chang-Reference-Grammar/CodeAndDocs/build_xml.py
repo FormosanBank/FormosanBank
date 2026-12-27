@@ -26,7 +26,8 @@ OUT_XML = ROOT / "XML" / "Kavalan" / "chang-2000-kavalan-reference-grammar.xml"
 # files"). Each row names its example or word and carries the ruling it applies, in the maintainer's words, or says
 # that none exists. A row that changes nothing stops the build (see build_tree).
 DECISIONS = {kind: ROOT / "CodeAndDocs" / f"decisions_{kind}.tsv"
-             for kind in ("word_glosses", "morphemes", "spellings", "clitics", "notes", "song_lines")}
+             for kind in ("word_glosses", "morphemes", "spellings", "clitics", "notes", "song_lines",
+                         "circumfix_glosses")}
 
 
 def read_decisions(kind: str, actions: frozenset[str] | None = None) -> list[dict[str, str]]:
@@ -148,9 +149,23 @@ BOOK_NOTES = {unit: row["note"] for unit, row in _notes("book_note").items()}
 # (round-6 decision page, 2026-11-08: "sa 終點 · kasaw 長濱 · an <UNCLEAR/>").
 CIRCUMFIX_WORDS = _word_keys("circumfix")
 CIRCUMFIX_PREFIXES = frozenset({"ta"})
+# A ruled circumfix word whose word gloss labels both halves of the frame, as the book does in its other ta-...-an
+# words (decisions_circumfix_glosses.tsv; decision page "Case or Voice Label: Decisions", round 14, 2026-12-26:
+# "Add the second 處所格"): 處所格-苗栗 is published 處所格-苗栗-處所格. Keyed (unit, word number) -> (the gloss the
+# build has without the row, the gloss published). The morphemes are not changed: one ta-an 處所格.
+_CIRCUMFIX_GLOSS_ROWS = read_decisions("circumfix_glosses")
+CIRCUMFIX_GLOSSES = dict(zip(
+    _unique("circumfix_glosses", [(row["unit_id"], int(row["word"])) for row in _CIRCUMFIX_GLOSS_ROWS]),
+    [(row["printed"], row["published"]) for row in _CIRCUMFIX_GLOSS_ROWS]))
+for _key, (_printed, _published) in CIRCUMFIX_GLOSSES.items():
+    _pieces = _printed.split("-")
+    if _key not in CIRCUMFIX_WORDS or _published != "-".join(_pieces[:2] + _pieces[:1] + _pieces[2:]):
+        raise ValueError(f"decisions_circumfix_glosses.tsv: {_key} is not a circumfix word, or {_published} is "
+                         f"not {_printed} with its first label repeated after the root's")
 UNGLOSSED_LAST_PIECE = _word_keys("unglossed_last_piece")
 # A ruled circumfix word's gloss drops the empty slot the book prints under -an, the frame's second half:
-# ta=paw-an-su's 處所格-家--你 is published 處所格-家-你 (round-6 decision page, 2026-11-08: "處所格-家-你").
+# ta=paw-an-su's 處所格-家--你 becomes 處所格-家-你 (round-6 decision page, 2026-11-08: "處所格-家-你"), to which
+# CIRCUMFIX_GLOSSES then adds the second label.
 # Words written as the maintainer ruled, in every printing of the example (keyed by sentence): ta=paw-an-su as
 # ta-paw-an-su (round 6, on V066: "Write the word with a hyphen: ta-paw-an-su"), and quni=pa=isu as quni-pa=isu
 # (round 6: "use her version, but segment as quni-pa=isu (matching the gloss)").
@@ -205,7 +220,9 @@ WORD_GLOSS_OVERRIDES = dict(zip(_unique("word_glosses", [row["unit_id"] for row 
                                 [tuple(json.loads(row["glosses"])) for row in _GLOSS_ROWS]))
 
 # A word's morphemes written out (decisions_morphemes.tsv, action "morphemes"): the two locative pronouns of p. 96,
-# split as p. 80 glosses ti-maisu-an; the two t-ayta words.
+# split as p. 80 glosses ti-maisu-an; the two t-ayta words. A morpheme given with an empty gloss is published
+# without a gloss (no TRANSL): the two locative pronouns' morphemes (decision page "Case or Voice Label: Decisions",
+# round 14, 2026-12-26: "Delete all 18 morpheme glosses (14 morphemes, 6 words), English included").
 _word_keys("morphemes")   # each word listed once
 MORPHEME_OVERRIDES = {(row["unit_id"], int(row["word"])): tuple(tuple(part) for part in json.loads(row["morphemes"]))
                       for row in _MORPHEME_ROWS if row["action"] == "morphemes"}
@@ -1093,6 +1110,13 @@ def add_word_tier(
             primary_morphemes = split_morphemes(unit, word_index, form_word, gloss_word)
             word_gloss = (circumfix_word_gloss(gloss_word) if (unit.unit_id, word_index) in CIRCUMFIX_WORDS
                           else gloss_word)
+            if (unit.unit_id, word_index) in CIRCUMFIX_GLOSSES:
+                printed_gloss, published_gloss = CIRCUMFIX_GLOSSES[(unit.unit_id, word_index)]
+                if word_gloss != printed_gloss:
+                    raise ValueError(f"decisions_circumfix_glosses.tsv: {unit.unit_id} word {word_index} is glossed "
+                                     f"{word_gloss!r}, not {printed_gloss!r}")
+                word_gloss = published_gloss
+                _USED.setdefault("circumfix_glosses", set()).add((unit.unit_id, word_index))
             rendered_gloss = canonical_word_gloss(word_gloss, primary_morphemes)
         word_translation = None
         if rendered_gloss:
@@ -1141,6 +1165,8 @@ def add_word_tier(
         ):
             morph = ET.SubElement(word, "M", {"id": f"{word_id}M{morph_index}"})
             add_form(morph, "original", written_forms[morph_index - 1])
+            if gloss_part == "" and (unit.unit_id, word_index) in MORPHEME_OVERRIDES:
+                continue   # a morpheme written out without a gloss (decisions_morphemes.tsv)
             morph_translation = add_translation(morph, gloss_part)
             alternate_morph_glosses: list[tuple[str, bool]] = []
             for alternate_unit in source_units:
@@ -1441,6 +1467,7 @@ def build_tree(
         # Rows for examples this build loads (an example added after review is not in the transcription alone).
         "word_glosses": set(WORD_GLOSS_OVERRIDES) & {unit.unit_id for unit in source_units},
         "morphemes": {key for key in MORPHEME_OVERRIDES if key[0] in {unit.unit_id for unit in source_units}},
+        "circumfix_glosses": set(CIRCUMFIX_GLOSSES),
     }
     # A gloss or morpheme row must name an example that exists, in the transcription or among the added examples.
     known = set()

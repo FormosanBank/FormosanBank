@@ -169,14 +169,18 @@ There is no `validate.sh` for this corpus.
    copied back to `CodeAndDocs/manual_edits.md`.
 4. **`apply_gloss_rulings.py`** (corpus script) applies the 2026-10-18 gloss
    rulings in this order: `niya na` as one
-   W; the C01_E011E thesis glosses; `<UNCLEAR/>` on the M of the five words;
+   W; the C01_E011E thesis glosses; `<UNCLEAR/>` on the three M of `n-hda-an`;
    the `∅-skiya` null M and sentence note; the 95 host + clitic merges from
    `clitic_merges.tsv`; the three parenthetical translations moved to notes;
    the three held-back host + clitic words; the brackets taken off nine word
    glosses whose word has the piece between hyphens (`S-m-huda`, printed gloss
    `s-<AF>-雪`, here `s-AF-雪`); the infix's label in angle brackets, before
    the root's gloss, in two word glosses (`S<n>rus =mu`, printed gloss
-   `擦-n-我`, here `<n>擦=我`). Each step first checks that the XML
+   `擦-n-我`, here `<n>擦=我`); and four words the thesis prints with `n`
+   between hyphens written with infix brackets (`S-n-lu-an`, printed gloss
+   `製作-n-LF`, here `S<n>lu-an` `製作<n>-LF` with the M `S-lu`, `-n-`, `an`;
+   `T<n>tak-an =mu` and `H<n>puy-an` gain a `<n>` the thesis does not print
+   in their gloss). Each step first checks that the XML
    is in the state the ruling was made against and stops with an error
    otherwise. It removes the standard FORM and PHON of every element it
    changes, so the next steps regenerate them.

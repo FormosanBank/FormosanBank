@@ -272,7 +272,7 @@ Then, in order:
      `word_variants.tsv` (5 rows, `da/di` in R181–R185; a variant whose hyphens,
      `=` or angle brackets differ from its base stops the build),
      `reading_glosses.tsv` (1 row, R193), `slash_scope.tsv` (1 row, R070),
-     `shared_gloss_pairs.tsv` (11 pairs), `review_corrections.tsv` (60 rows for 47
+     `infix_words.tsv` (1 row, R155), `shared_gloss_pairs.tsv` (11 pairs), `review_corrections.tsv` (60 rows for 47
      records) and `review_xml_notes.tsv` (48 notes).
    - For each included record, in inventory order: overlays the review corrections
      (see "Review round trip" below); removes `[]［］【】` from the Seediq and the
@@ -307,7 +307,10 @@ Then, in order:
      word of a `shared_gloss_pairs.tsv` pair joins the two words into one W (a pronoun
      printed between them becomes an infix, `ani<ku>naq` 雖然<我>), and any other `∅`
      becomes `?`. The W FORM writes a root-and-infix word with angle brackets
-     (`b<n>eebu`, gloss `打<完成貌>`). M are built by `morpheme_pairs()`: punctuation
+     (`b<n>eebu`, gloss `打<完成貌>`); a word listed in `infix_words.tsv` (1 row,
+     R155: `muku-q-um-uyox` 快要-下雨-AF) takes the W FORM and gloss given there
+     (`muku-q<um>uyox`, 快要-下雨<AF>) and its M from them (`muku`, `q-uyox`, `-um-`).
+     M are built by `morpheme_pairs()`: punctuation
      is stripped; a root-and-infix word gives the root written with a hyphen
      (`b-eebu`) plus the infix (`-n-`); otherwise hyphen pieces pair with gloss pieces
      when the counts match, one extra gloss piece joins the first M, and anything else

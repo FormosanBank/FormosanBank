@@ -115,7 +115,8 @@ changes; run twice on a clean checkout, it leaves `git status` empty. `validate.
   each one published as a sentence.
 - `decisions_*.tsv`: the other record-level decisions, one file per kind, each row with the example or word it
   applies to and the ruling it applies (or that none exists): `word_glosses` (gloss lines that line up with the
-  words), `morphemes` (morphemes written out, circumfixes, words without morphemes), `spellings` (two respellings and
+  words), `morphemes` (morphemes written out, circumfixes, words without morphemes), `circumfix_glosses` (three circumfix
+  words whose gloss labels both halves), `spellings` (two respellings and
   which printing two sentences take their words from), `clitics` (clitics written before their word), `notes` (notes
   added, replaced or dropped) and `song_lines` (song lines that keep a comma). A row that changes nothing stops the
   build.
@@ -132,8 +133,9 @@ What it writes, by convention:
 - **Infixes.** The sentence line and the word FORM write an infix in angle brackets (`p<um>ukun`), where the book
   prints `p-um-ukun`. Its morphemes are the root, written with a hyphen where the infix goes, and the infix
   (`p-ukun` 打, `-um-` AF); its word gloss is `打<AF>`.
-- **The locative frame `ta-...-an`.** Where the book glosses it once (`處所格-苗栗-`), it is one morpheme, `ta-an`;
-  where the book glosses both halves, two (`ta`, `an`).
+- **The locative frame `ta-...-an`.** Where the book glosses it once (`處所格-苗栗-`), it is one morpheme, `ta-an`,
+  and the word gloss labels both halves (`處所格-苗栗-處所格`), as the book does in its other `ta-…-an` words; where
+  the book glosses both halves, two (`ta`, `an`).
 - **Clitics** keep their `=` in the morphemes, on the clitic's own side: `pun` · `=ita`, and, for a clitic before
   its word, `qa=` · `patay`.
 - **Morphemes carry no punctuation**; words and sentences keep theirs.
@@ -141,8 +143,8 @@ What it writes, by convention:
   morphemes. A word or morpheme the book leaves unglossed in a glossed sentence is glossed `<UNCLEAR/>`; the three
   sentences the book does not gloss at all have no word glosses (POL-061). A word whose printed gloss does not divide
   the way the word does (`ti-buya` 人名) has no morphemes, except the two locative pronouns of p. 96, `ti-maiku-an`
-  and `ta-maiku` (glossed `我（處所）`), which are split as the book glosses `ti-maisu-an` on p. 80 (`ti` 類別詞,
-  `maiku` 我, `an` 處所格).
+  and `ta-maiku` (glossed `我（處所）`), which are split as the book splits `ti-maisu-an` on p. 80 (`ti`, `maiku`,
+  `an`; `ta`, `maiku`); their morphemes have no glosses.
 - **Alternatives.** A one-word alternative the book prints with a slash under one gloss (`ya/a`) is a second FORM
   on that word, `ver="alt"`, with no pronunciation of its own. Any other alternative is a sentence of its own with
   its own words: a second reading takes its example's id plus `-opt`; a separate example the book prints beside

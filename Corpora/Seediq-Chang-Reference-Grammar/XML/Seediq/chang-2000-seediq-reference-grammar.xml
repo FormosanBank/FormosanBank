@@ -11817,17 +11817,31 @@
             </M>
         </W>
         <W id="R155W02">
-            <FORM kindOf="original">muku-q-um-uyox</FORM>
-            <FORM kindOf="standard">muku-q-um-uyox</FORM>
+            <FORM kindOf="original">muku-q&lt;um&gt;uyox</FORM>
+            <FORM kindOf="standard">muku-q&lt;um&gt;uyox</FORM>
             <PHON kindOf="standard">mukuqumujox</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">快要-下雨-AF</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">快要-下雨-AV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">快要-下雨&lt;AF&gt;</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">快要-下雨&lt;AV&gt;</TRANSL>
             <M id="R155W02M01">
-                <FORM kindOf="original">muku-q-um-uyox</FORM>
-                <FORM kindOf="standard">muku-q-um-uyox</FORM>
-                <PHON kindOf="standard">mukuqumujox</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">快要-下雨-AF</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">快要-下雨-AV</TRANSL>
+                <FORM kindOf="original">muku</FORM>
+                <FORM kindOf="standard">muku</FORM>
+                <PHON kindOf="standard">muku</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">快要</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">快要</TRANSL>
+            </M>
+            <M id="R155W02M02">
+                <FORM kindOf="original">q-uyox</FORM>
+                <FORM kindOf="standard">q-uyox</FORM>
+                <PHON kindOf="standard">qujox</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">下雨</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">下雨</TRANSL>
+            </M>
+            <M id="R155W02M03">
+                <FORM kindOf="original">-um-</FORM>
+                <FORM kindOf="standard">-um-</FORM>
+                <PHON kindOf="standard">um</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">AF</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
             </M>
         </W>
     </S>
