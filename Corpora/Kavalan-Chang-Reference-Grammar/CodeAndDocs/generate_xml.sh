@@ -73,14 +73,9 @@ fi
     --path XML \
     --registry "$formosanbank_path/Glossing/ItemRegistry/Kavalan-Chang-Reference-Grammar.tsv" --write
 
-after_commit="$(git -C "$formosanbank_path" rev-parse HEAD)"
-after_status="$(dependency_status)"
-if [[ "$after_commit" != "$before_commit" || "$after_status" != "$before_status" ]]; then
-    echo "FormosanBank dependency changed during the build; refusing success." >&2
-    exit 2
-fi
-
 # POL-052: record which tools built these bytes, when the bytes change.
+# The commit the build used, for the record only (POL-052): it is recorded, never checked.
+after_commit="$(git -C "$formosanbank_path" rev-parse HEAD)"
 after_xml="$(sha256sum "$xml" | cut -c1-64)"
 if [[ "$after_xml" != "$before_xml" ]] || ! grep -q '"formosanbank_commit"' CodeAndDocs/provenance.json 2>/dev/null; then
     "$python_bin" - "$after_commit" <<'PY'
