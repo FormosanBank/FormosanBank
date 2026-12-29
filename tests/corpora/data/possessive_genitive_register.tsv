@@ -1184,15 +1184,15 @@ NTUFormosanCorpus	bnn	sian	free	zho	3複數.主格.中距.主格	3複數.NOM.中
 NTUFormosanCorpus	bnn	sian	free	zho	中距.處格	中距.LOC	2	
 NTUFormosanCorpus	bnn	sian	free	zho	處格.中距	LOC.中距	3	
 NTUFormosanCorpus	bnn	sian	free	zho	這.中距.主格	這.中距.NOM	1	
-NTUFormosanCorpus	bnn	sian	other	eng	LOC.MED	LOC.MED	31	
+NTUFormosanCorpus	bnn	sian	other	eng	LOC.MED	LOC.MED	32	"maintainer 2026-12-29, Case or Voice Label: Decisions page, round 15, card r15-two-left (""Only tauna-sian=in"": English arrive-LOC.MED=COS, Chinese 到達-處格.中距=改變狀態)"
 NTUFormosanCorpus	bnn	sian	other	eng	LOC.PROX	LOC.PROX	5	
 NTUFormosanCorpus	bnn	sian	other	eng	this.MED.NOM	this.MED.NOM	3	
-NTUFormosanCorpus	bnn	sian	other	zho	處格.中距	LOC.中距	30	maintainer 2026-12-26, Case or Voice Label: Decisions page, round 14, the NTU answers of that round (cards r14-exact-three, r14-isiadaan, r14-bukui, r14-stray-sign-at-gloss-edge, r14-ntu-chinese-gloss-short, r14-chinese-gloss-belongs-to-neighbour, r14-chinese-gloss-one-meaning-voice-affix, r14-rukai-clitic-gloss-run-together, r14-stray-sign-on-word, r3-small-50, r3-small-77, r3-small-81), and the Bunun file-63 duplicate step, which now keeps the other file’s copy of five sentences
+NTUFormosanCorpus	bnn	sian	other	zho	處格.中距	LOC.中距	31	"maintainer 2026-12-26, Case or Voice Label: Decisions page, round 14, the NTU answers of that round (cards r14-exact-three, r14-isiadaan, r14-bukui, r14-stray-sign-at-gloss-edge, r14-ntu-chinese-gloss-short, r14-chinese-gloss-belongs-to-neighbour, r14-chinese-gloss-one-meaning-voice-affix, r14-rukai-clitic-gloss-run-together, r14-stray-sign-on-word, r3-small-50, r3-small-77, r3-small-81), and the Bunun file-63 duplicate step, which now keeps the other file’s copy of five sentences; maintainer 2026-12-29, Case or Voice Label: Decisions page, round 15, card r15-two-left (""Only tauna-sian=in"": English arrive-LOC.MED=COS, Chinese 到達-處格.中距=改變狀態)"
 NTUFormosanCorpus	bnn	sian	other	zho	處格.近距	LOC.PROX	5	maintainer 2026-12-26, Case or Voice Label: Decisions page, round 14, the NTU answers of that round (cards r14-exact-three, r14-isiadaan, r14-bukui, r14-stray-sign-at-gloss-edge, r14-ntu-chinese-gloss-short, r14-chinese-gloss-belongs-to-neighbour, r14-chinese-gloss-one-meaning-voice-affix, r14-rukai-clitic-gloss-run-together, r14-stray-sign-on-word, r3-small-50, r3-small-77, r3-small-81), and the Bunun file-63 duplicate step, which now keeps the other file’s copy of five sentences
 NTUFormosanCorpus	bnn	sian	other	zho	處隔.中距	LOC.中距	1	
 NTUFormosanCorpus	bnn	sian	other	zho	這.中距.主格	這.中距.NOM	3	
 NTUFormosanCorpus	bnn	sian	voice	eng	LOC.MED	LOC.MED	4	
-NTUFormosanCorpus	bnn	sian	voice	eng	this.MED.NOM	this.MED.NOM	1	
+NTUFormosanCorpus	bnn	sian	voice	eng	this.MED.NOM	this.MED.NOM	0	"maintainer 2026-12-29, Case or Voice Label: Decisions page, round 15, card r15-two-left (""Only tauna-sian=in"": English arrive-LOC.MED=COS, Chinese 到達-處格.中距=改變狀態)"
 NTUFormosanCorpus	bnn	sian	voice	zho	處格.中距	LOC.中距	4	
 NTUFormosanCorpus	bnn	sikaupa	free	zho	主焦.所有	AV.所有	1	
 NTUFormosanCorpus	bnn	sikaupa	free	zho	所有	所有	1	
@@ -3983,7 +3983,7 @@ NTUFormosanCorpus	xsy	kanyami	free	eng	1EPL.LOC	1PL.EXCL.LOC	1
 NTUFormosanCorpus	xsy	kanyami	free	zho	1EPL.處格	1PL.EXCL.LOC	1	
 NTUFormosanCorpus	xsy	kinae'hae'an	free	eng	piece.by.piece	piece.by.piece	1	
 NTUFormosanCorpus	xsy	kisnaray	free	eng	by	by	1	
-NTUFormosanCorpus	xsy	kosa	free	zho	<主格>說	<AV>說	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
+NTUFormosanCorpus	xsy	kosa	free	zho	<主格>說	<AV>說	0	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv); maintainer 2026-12-29, Case or Voice Label: Decisions page, round 15, card r15-sai-two (""koSa: 說.主焦; leave kas-patabir"")"
 NTUFormosanCorpus	xsy	la	free	eng	3SGNOM	3SG.NOM	1	
 NTUFormosanCorpus	xsy	la	free	zho	3SG.主格	3SG.NOM	1	
 NTUFormosanCorpus	xsy	la'oz	free	zho	主格.夠	夠(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
@@ -4083,8 +4083,8 @@ NTUFormosanCorpus	xsy	saboeh	free	zho	所有	所有	4
 NTUFormosanCorpus	xsy	sahae'	free	zho	主格.掉	掉(AV)	1	av-format-r8, round 9 (gloss_fixes)
 NTUFormosanCorpus	xsy	sahpiih	free	eng	AF.pass.by	pass.by(AV)	1	
 NTUFormosanCorpus	xsy	sawa'	free	zho	主格.笑	笑(AV)	1	"maintainer 2026-12-23, chat: ""Please convert all cases where the grammar and English twin agree and the counts are <5.1% (instead of <3%)."" (Chinese case label where only voice fits, or the reverse; gloss_fixes.tsv)"
-NTUFormosanCorpus	xsy	say	other	eng	LOC	LOC	1	
-NTUFormosanCorpus	xsy	say	other	zho	處格	LOC	1	
+NTUFormosanCorpus	xsy	say	other	eng	LOC	LOC	0	"maintainer 2026-12-29, Case or Voice Label: Decisions page, round 15, card r14-sai-say-walo (""Gloss it `from` | `來自` (the grammar's word)"")"
+NTUFormosanCorpus	xsy	say	other	zho	處格	LOC	0	"maintainer 2026-12-29, Case or Voice Label: Decisions page, round 15, card r14-sai-say-walo (""Gloss it `from` | `來自` (the grammar's word)"")"
 NTUFormosanCorpus	xsy	sia	free	eng	3SG.GEN	3SG.GEN	1	
 NTUFormosanCorpus	xsy	sia	free	eng	3SG.NOM	3SG.NOM	57	
 NTUFormosanCorpus	xsy	sia	free	zho	3SG.NOM	3SG.NOM	1	
@@ -4119,6 +4119,6 @@ NTUFormosanCorpus	bnn	i	other	eng	POSS	POSS	1	"maintainer 2026-12-26, Case or Vo
 NTUFormosanCorpus	bnn	i	other	zho	所有格	POSS	1	"maintainer 2026-12-26, Case or Voice Label: Decisions page, round 13, card r3-grp-bunun-loc-18 (""i-saicia -> 所有格-他 The 17 i- ""be at"" tokens to be.at Leave i-tu as glossed in source (LOC-LNK)"")"
 NTUFormosanCorpus	bnn	saicia	other	eng	3SG	3SG	1	"maintainer 2026-12-26, Case or Voice Label: Decisions page, round 13, card r3-grp-bunun-loc-18 (""i-saicia -> 所有格-他"")"
 NTUFormosanCorpus	bnn	saicia	other	zho	他	3SG	1	"maintainer 2026-12-26, Case or Voice Label: Decisions page, round 13, card r3-grp-bunun-loc-18 (""i-saicia -> 所有格-他"")"
-NTUFormosanCorpus	tay	an	other	eng	LOC	LOC	1	maintainer 2026-12-26, Case or Voice Label: Decisions page, round 14, the NTU answers of that round (cards r14-exact-three, r14-isiadaan, r14-bukui, r14-stray-sign-at-gloss-edge, r14-ntu-chinese-gloss-short, r14-chinese-gloss-belongs-to-neighbour, r14-chinese-gloss-one-meaning-voice-affix, r14-rukai-clitic-gloss-run-together, r14-stray-sign-on-word, r3-small-50, r3-small-77, r3-small-81), and the Bunun file-63 duplicate step, which now keeps the other file’s copy of five sentences
+NTUFormosanCorpus	tay	an	other	eng	LOC	LOC	0	"maintainer 2026-12-26, Case or Voice Label: Decisions page, round 14, the NTU answers of that round (cards r14-exact-three, r14-isiadaan, r14-bukui, r14-stray-sign-at-gloss-edge, r14-ntu-chinese-gloss-short, r14-chinese-gloss-belongs-to-neighbour, r14-chinese-gloss-one-meaning-voice-affix, r14-rukai-clitic-gloss-run-together, r14-stray-sign-on-word, r3-small-50, r3-small-77, r3-small-81), and the Bunun file-63 duplicate step, which now keeps the other file’s copy of five sentences; maintainer 2026-12-29, Case or Voice Label: Decisions page, round 15, card r15-atayal-an (""English LOC → LF, as the 113"")"
 NTUFormosanCorpus	trv	bukui=na	free	eng	back=3SG.GEN	back=3SG.POSS	1	maintainer 2026-12-26, Case or Voice Label: Decisions page, round 14, the NTU answers of that round (cards r14-exact-three, r14-isiadaan, r14-bukui, r14-stray-sign-at-gloss-edge, r14-ntu-chinese-gloss-short, r14-chinese-gloss-belongs-to-neighbour, r14-chinese-gloss-one-meaning-voice-affix, r14-rukai-clitic-gloss-run-together, r14-stray-sign-on-word, r3-small-50, r3-small-77, r3-small-81), and the Bunun file-63 duplicate step, which now keeps the other file’s copy of five sentences
 NTUFormosanCorpus	trv	bukui=na	free	zho	後面=3SG.屬格	後面=3SG.POSS	1	maintainer 2026-12-26, Case or Voice Label: Decisions page, round 14, the NTU answers of that round (cards r14-exact-three, r14-isiadaan, r14-bukui, r14-stray-sign-at-gloss-edge, r14-ntu-chinese-gloss-short, r14-chinese-gloss-belongs-to-neighbour, r14-chinese-gloss-one-meaning-voice-affix, r14-rukai-clitic-gloss-run-together, r14-stray-sign-on-word, r3-small-50, r3-small-77, r3-small-81), and the Bunun file-63 duplicate step, which now keeps the other file’s copy of five sentences

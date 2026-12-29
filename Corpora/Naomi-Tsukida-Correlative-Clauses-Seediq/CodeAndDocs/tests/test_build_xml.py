@@ -104,7 +104,7 @@ def test_reviewed_infixes_have_reconstructable_morphemes():
         "=na",
     ]
     # the build writes only the source gloss; the standard gloss comes from the shared gloss tool
-    assert [translation.text for translation in word.findall("TRANSL")] == ["CV.PRF-buy=3SG.GEN"]
+    assert [translation.text for translation in word.findall("TRANSL")] == ["<CV.PRF>buy=3SG.GEN"]
     assert [item.get("kindOf") for item in word.findall("TRANSL")] == [None]
     assert all(gloss.get("ver") is None for gloss in word.findall("TRANSL"))
     assert word.findtext("FORM[@kindOf='original']") == "b<en>arig=na"  # POL-014
@@ -123,7 +123,7 @@ def test_reviewed_infixes_have_reconstructable_morphemes():
 
 def test_gloss_sign_corrections_bracket_the_infix_label_in_the_word_gloss():
     corrections = build_xml.read_gloss_sign_corrections()
-    assert len(corrections) == 9
+    assert len(corrections) == 11
     assert corrections["tsukida2014_seediq_S009W2"] == ("AV-talk", "<AV>talk")
     assert corrections["tsukida2014_seediq_S020W1"] == ("AV-PRF-meet=1SG.NOM", "<AV><PRF>meet=1SG.NOM")
     _, _, tree = corpus_model()
@@ -290,9 +290,8 @@ def test_approved_source_infix_findings_have_exact_scope():
     from QC.validation.rules.gloss_scrape import g001_marker_skeleton_parity
 
     findings = g001_marker_skeleton_parity(etree.parse(str(build_xml.XML_PATH)), build_xml.XML_PATH)
-    # The nine words in gloss_sign_corrections.tsv have the infix's label in brackets and are no longer
-    # found; the two CV.PRF words keep the printed hyphen.
-    expected = [("006", 3), ("011", 6)]
+    # All 11 words in gloss_sign_corrections.tsv have the infix's label in brackets: none is found.
+    expected = []
     assert [(f.rule_id, f.location, f.count) for f in findings] == [
         ("G001", f"S=tsukida2014_seediq_S{n} W=tsukida2014_seediq_S{n}W{w}", 1)
         for n, w in expected
