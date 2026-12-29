@@ -71,7 +71,8 @@ numbered, so no other id moves) and
 `apply_prune_and_mirror.py` (see "Word and morpheme tiers" below),
 `join_clitic_words.py` (a clitic the source wrote as a word of its own is joined
 to its host, `pan =a`; the pairs are rows of `clitic_word_joins.tsv`; the
-clitic's W id is withdrawn and no other id moves),
+clitic's W id is withdrawn and no other id moves; a row with sign `-` joins a
+word NTU typed in two cells, `ta` + `-qanas-an`, in the sentence FORM too),
 `remove_morpheme_glosses.py` (the words listed in `morpheme_glosses_removed.tsv`
 keep their word gloss and lose their morpheme glosses),
 `mark_original_glosses.py`, `align_ids.py` (keep ids stable against the

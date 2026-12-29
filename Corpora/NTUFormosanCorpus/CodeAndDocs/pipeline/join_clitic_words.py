@@ -22,6 +22,12 @@ writing nothing, when a row's words are missing, are not neighbours in that orde
 or do not hold the forms the table expects. Idempotent: a pair already joined is
 skipped.
 
+A row whose `sign` is '-' joins a piece of one word that the source typed in two
+cells ('ta' and '-qanas-an', one word ta-qanas-an with one gloss LOC-basket-LOC):
+the glosses are joined with '-', the morphemes keep their forms, and the two words
+are written as one in the sentence FORM as well ('ta qanasan' -> 'taqanasan'). A
+row's `note`, if any, is written in the joined word's FORM notes.
+
     python join_clitic_words.py --xml_dir <dir> [--table <tsv>]
 """
 from __future__ import annotations
@@ -39,7 +45,8 @@ from drop_punctuation_words import remove_keep_layout  # noqa: E402
 
 XL = "{http://www.w3.org/XML/1998/namespace}lang"
 PUNCT = ".,?!;:"
-COLUMNS = ["host_w_id", "clitic_w_id", "host_form", "clitic_form", "joined_form", "reviewer", "rationale"]
+COLUMNS = ["host_w_id", "clitic_w_id", "host_form", "clitic_form", "joined_form", "sign", "note", "reviewer", "rationale"]
+SIGNS = "-=<>~"
 
 
 def text(el) -> str:
@@ -51,11 +58,14 @@ def join(host, clitic, row, counts) -> None:
         if len(form):
             raise ValueError(f"{row['host_w_id']}: FORM has child elements")
         form.text = row["joined_form"]
+        if row["note"]:
+            form.set("notes", " ".join(x for x in (form.get("notes"), row["note"]) if x))
+    sign = row["sign"]
     cg = {t.get(XL): text(t) for t in clitic.findall("TRANSL")}
     for t in host.findall("TRANSL"):
         add = cg.get(t.get(XL), "")
         if add and not len(t):
-            t.text = text(t) + (add if add.startswith("=") else "=" + add)
+            t.text = text(t) + (add if add.startswith(sign) else sign + add)
     n = len(host.findall("M"))
     for m in clitic.findall("M"):
         if not n:           # the host has no morphemes of its own: none are made up for it
@@ -63,13 +73,23 @@ def join(host, clitic, row, counts) -> None:
         m.set("id", f"{row['host_w_id']}M{n}")
         n += 1
         for form in m.findall("FORM"):
-            if form.text and not form.text.startswith("="):
+            if sign == "=" and form.text and not form.text.startswith("="):
                 form.text = "=" + form.text
         for t in m.findall("TRANSL"):
             if t.text and t.text.startswith("="):
                 t.text = t.text[1:]
         host.append(m)
         counts["M moved into the host"] += 1
+    if sign == "-":         # one word in the sentence text too
+        strip = str.maketrans("", "", SIGNS)
+        two = row["host_form"].translate(strip) + " " + row["clitic_form"].translate(strip)
+        s_el = host.getparent()
+        hits = [f for f in s_el.findall("FORM") if (f.text or "").count(two) == 1]
+        if len(hits) != len(s_el.findall("FORM")) or not hits:
+            raise ValueError(f"{row['host_w_id']}: {two!r} is not in the sentence FORM exactly once")
+        for f in hits:
+            f.text = f.text.replace(two, two.replace(" ", ""))
+        counts["sentence FORM rewritten"] += 1
     remove_keep_layout(clitic)
     counts["W joined"] += 1
 
@@ -84,6 +104,9 @@ def main(argv=None) -> int:
         if reader.fieldnames != COLUMNS:
             raise SystemExit(f"{args.table.name}: header must be {COLUMNS}")
         rows = {r["clitic_w_id"]: r for r in reader}
+    bad = [r["clitic_w_id"] for r in rows.values() if r["sign"] not in ("=", "-")]
+    if bad:
+        raise SystemExit(f"{args.table.name}: sign must be = or -: {bad}")
     hosts = {r["host_w_id"]: r for r in rows.values()}
     counts, pending, seen = Counter(), [], set()
     for path in sorted(args.xml_dir.rglob("*.xml")):
