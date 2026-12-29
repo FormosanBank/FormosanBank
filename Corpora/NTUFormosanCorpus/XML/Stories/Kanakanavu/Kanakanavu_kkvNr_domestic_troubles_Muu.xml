@@ -5815,9 +5815,9 @@
             <FORM kindOf="standard">mari-vina'ʉ</FORM>
             <PHON kindOf="standard">ma[r|ɾ]ivinaʔɨ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">拿-小米</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">拿-小米</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">拿-小米(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">take-millet</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">take-millet</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">take-millet(AV)</TRANSL>
             <M id="kkvNr_domestic_troubles_Muu_S_84_W6M0">
                 <FORM kindOf="original">mari</FORM>
                 <PHON kindOf="original">ma[r|ɾ]i</PHON>
@@ -7636,23 +7636,43 @@
             </M>
         </W>
         <W id="kkvNr_domestic_troubles_Muu_S_112_W6">
-            <FORM kindOf="original">cumacʉ'ʉra</FORM>
+            <FORM kindOf="original">c&lt;um&gt;a-cʉ'ʉra</FORM>
             <PHON kindOf="original">ʦumaʦɨʔɨ[r|ɾ]a</PHON>
-            <FORM kindOf="standard">cumacʉ'ʉra</FORM>
+            <FORM kindOf="standard">c&lt;um&gt;a-cʉ'ʉra</FORM>
             <PHON kindOf="standard">ʦumaʦɨʔɨ[r|ɾ]a</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;AV&gt;看</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;看</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">&lt;AV&gt;see</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;see</TRANSL>
-            <M id="kkvNr_domestic_troubles_Muu_S_112_W6M0">
-                <FORM kindOf="original">cumacʉ'ʉra</FORM>
-                <PHON kindOf="original">ʦumaʦɨʔɨ[r|ɾ]a</PHON>
-                <FORM kindOf="standard">cumacʉ'ʉra</FORM>
-                <PHON kindOf="standard">ʦumaʦɨʔɨ[r|ɾ]a</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;AV&gt;看</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;看</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;AV&gt;see</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;see</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;Ca重疊-看</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;CaRED-看</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">&lt;AV&gt;Ca-see</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;CaRED-see</TRANSL>
+            <M id="kkvNr_domestic_troubles_Muu_S_112_W6M0_0">
+                <FORM kindOf="original">-um-</FORM>
+                <PHON kindOf="original">um</PHON>
+                <FORM kindOf="standard">-um-</FORM>
+                <PHON kindOf="standard">um</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">&lt;AV&gt;</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;</TRANSL>
+            </M>
+            <M id="kkvNr_domestic_troubles_Muu_S_112_W6M0_1">
+                <FORM kindOf="original">c-a</FORM>
+                <PHON kindOf="original">ʦa</PHON>
+                <FORM kindOf="standard">c-a</FORM>
+                <PHON kindOf="standard">ʦa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">Ca重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">CaRED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">Ca</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">CaRED</TRANSL>
+            </M>
+            <M id="kkvNr_domestic_troubles_Muu_S_112_W6M1">
+                <FORM kindOf="original">cʉ'ʉra</FORM>
+                <PHON kindOf="original">ʦɨʔɨ[r|ɾ]a</PHON>
+                <FORM kindOf="standard">cʉ'ʉra</FORM>
+                <PHON kindOf="standard">ʦɨʔɨ[r|ɾ]a</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">看</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">看</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">see</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">see</TRANSL>
             </M>
         </W>
         <W id="kkvNr_domestic_troubles_Muu_S_112_W7">
@@ -11211,9 +11231,9 @@
             <FORM kindOf="standard">matarava</FORM>
             <PHON kindOf="standard">mata[r|ɾ]ava</PHON>
             <TRANSL xml:lang="zho" kindOf="original">到</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">到</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">到(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">until</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">until</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">until(AV)</TRANSL>
             <M id="kkvNr_domestic_troubles_Muu_S_180_W1M0">
                 <FORM kindOf="original">matarava</FORM>
                 <PHON kindOf="original">mata[r|ɾ]ava</PHON>

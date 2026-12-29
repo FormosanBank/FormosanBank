@@ -5894,9 +5894,9 @@
             <FORM kindOf="standard">maica</FORM>
             <PHON kindOf="standard">maiʦa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">像這樣</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">像這樣</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">像這樣(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">like.this</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">like.this</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">like.this(AV)</TRANSL>
             <M id="TsouConv-informants_S_74_W0M0">
                 <FORM kindOf="original">maica</FORM>
                 <PHON kindOf="original">maiʦa</PHON>
@@ -6034,9 +6034,9 @@
             <FORM kindOf="standard">mais'a</FORM>
             <PHON kindOf="standard">maisʔa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">像這樣</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">像這樣</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">像這樣(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">like.this</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">like.this</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">like.this(AV)</TRANSL>
             <M id="TsouConv-informants_S_74_W7M0">
                 <FORM kindOf="original">mais'a</FORM>
                 <PHON kindOf="original">maisʔa</PHON>
@@ -8603,31 +8603,33 @@
             </M>
         </W>
         <W id="TsouConv-informants_S_95_W15">
-            <FORM kindOf="original">tuo-co-cosi</FORM>
+            <FORM kindOf="original">tuo&lt;co&gt;cosi</FORM>
             <PHON kindOf="original">tuoʦoʦosi</PHON>
-            <FORM kindOf="standard">tuo-co-cosi</FORM>
+            <FORM kindOf="standard">tuo&lt;co&gt;cosi</FORM>
             <PHON kindOf="standard">tuoʦoʦosi</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;問.處焦</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;RED&gt;問(LV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;ask.LF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;ask(LV)</TRANSL>
-            <M id="TsouConv-informants_S_95_W15M0">
-                <FORM kindOf="original">tuo</FORM>
-                <PHON kindOf="original">tuo</PHON>
-                <FORM kindOf="standard">tuo</FORM>
-                <PHON kindOf="standard">tuo</PHON>
-            </M>
-            <M id="TsouConv-informants_S_95_W15M1">
-                <FORM kindOf="original">co</FORM>
+            <M id="TsouConv-informants_S_95_W15M0_0">
+                <FORM kindOf="original">-co-</FORM>
                 <PHON kindOf="original">ʦo</PHON>
-                <FORM kindOf="standard">co</FORM>
+                <FORM kindOf="standard">-co-</FORM>
                 <PHON kindOf="standard">ʦo</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">&lt;RED&gt;</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
             </M>
-            <M id="TsouConv-informants_S_95_W15M2">
-                <FORM kindOf="original">cosi</FORM>
-                <PHON kindOf="original">ʦosi</PHON>
-                <FORM kindOf="standard">cosi</FORM>
-                <PHON kindOf="standard">ʦosi</PHON>
+            <M id="TsouConv-informants_S_95_W15M0_1">
+                <FORM kindOf="original">tuo-cosi</FORM>
+                <PHON kindOf="original">tuoʦosi</PHON>
+                <FORM kindOf="standard">tuo-cosi</FORM>
+                <PHON kindOf="standard">tuoʦosi</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">問.處焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">問(LV)</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">ask.LF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">ask(LV)</TRANSL>
             </M>
         </W>
         <W id="TsouConv-informants_S_95_W16">
@@ -15628,7 +15630,7 @@
             <FORM kindOf="standard">teopʉngi</FORM>
             <PHON kindOf="standard">teopɨŋi</PHON>
             <TRANSL xml:lang="zho" kindOf="original">完成.處焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">PFV.LV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">完成.LV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">finish.LF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">finish(LV)</TRANSL>
             <M id="TsouConv-informants_S_169_W23M0">
@@ -15637,7 +15639,7 @@
                 <FORM kindOf="standard">teopʉngi</FORM>
                 <PHON kindOf="standard">teopɨŋi</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">完成.處焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">PFV.LV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">完成.LV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">finish.LF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">finish(LV)</TRANSL>
             </M>
@@ -22363,9 +22365,9 @@
             <FORM kindOf="standard">mais'a</FORM>
             <PHON kindOf="standard">maisʔa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">像這樣</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">像這樣</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">像這樣(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">like.this</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">like.this</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">like.this(AV)</TRANSL>
             <M id="TsouConv-informants_S_241_W11M0">
                 <FORM kindOf="original">mais'a</FORM>
                 <PHON kindOf="original">maisʔa</PHON>
@@ -25943,9 +25945,9 @@
             <FORM kindOf="standard">maica</FORM>
             <PHON kindOf="standard">maiʦa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">像這樣</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">像這樣</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">像這樣(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">like.this</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">like.this</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">like.this(AV)</TRANSL>
             <M id="TsouConv-informants_S_283_W16M0">
                 <FORM kindOf="original">maica</FORM>
                 <PHON kindOf="original">maiʦa</PHON>

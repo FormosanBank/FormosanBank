@@ -15,14 +15,18 @@ Findings per validator, by severity (all rules, reviewed or not):
 
 - XML: no findings
 - Text: 7,992 SOFT
-- Gloss: 44 SOFT
+- Gloss: 1 HARD, 44 SOFT
 - Gloss scrape: 1 HARD, 1 SOFT, 158 WARN
 
 Reviewed rules:
 
 - Text: 7,926 V122 soft findings
 - Gloss: 0 V061 soft findings, 1 V064 soft finding
-- Gloss scrape: 1 accepted G001 hard finding, 1 G002 soft finding, 0 G003 soft findings (1,370 infix-root gap forms, all exempt under POL-014), 153 G010 warnings
+- Gloss scrape: 2 accepted G001 hard finding, 1 G002 soft finding, 0 G003 soft findings (1,370 infix-root gap forms, all exempt under POL-014), 153 G010 warnings
+
+Reviewed rules now reporting fewer findings than were reviewed (the validator reports less; the XML checks still hold):
+
+- V122: 7,926 reported, 9,486 reviewed
 
 ## Reviewed soft findings
 

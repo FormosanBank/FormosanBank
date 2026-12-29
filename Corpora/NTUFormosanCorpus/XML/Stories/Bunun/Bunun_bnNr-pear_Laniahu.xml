@@ -3482,9 +3482,9 @@
             <FORM kindOf="standard">tupa</FORM>
             <PHON kindOf="standard">tupa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">曰</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">曰</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">曰(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">say</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">say(AV)</TRANSL>
             <M id="bnNr-pear_Laniahu_S_43_W7M0">
                 <FORM kindOf="original">tupa</FORM>
                 <PHON kindOf="original">tupa</PHON>
@@ -5571,18 +5571,12 @@
                 <PHON kindOf="original">in</PHON>
                 <FORM kindOf="standard">-in-</FORM>
                 <PHON kindOf="standard">in</PHON>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;</TRANSL>
             </M>
             <M id="bnNr-pear_Laniahu_S_71_W9M0_1">
                 <FORM kindOf="original">s-</FORM>
                 <PHON kindOf="original">s</PHON>
                 <FORM kindOf="standard">s-</FORM>
                 <PHON kindOf="standard">s</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">致使</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">RES</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">IF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">OV</TRANSL>
             </M>
         </W>
         <W id="bnNr-pear_Laniahu_S_71_W10">
@@ -8512,29 +8506,29 @@
             <PHON kindOf="original">isiadaan</PHON>
             <FORM kindOf="standard">i-sia-daan</FORM>
             <PHON kindOf="standard">iɕiadaan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">處格-在-路</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">LOC-在-路</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">LOC-be.at-road</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC-be.at-road</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">在-處格-路</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">在-LOC-路</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">be.at-LOC-road</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">be.at-LOC-road</TRANSL>
             <M id="bnNr-pear_Laniahu_S_103_W11M0">
                 <FORM kindOf="original">i</FORM>
                 <PHON kindOf="original">i</PHON>
                 <FORM kindOf="standard">i</FORM>
                 <PHON kindOf="standard">i</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">處格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LOC</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">LOC</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">在</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">在</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">be.at</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">be.at</TRANSL>
             </M>
             <M id="bnNr-pear_Laniahu_S_103_W11M1">
                 <FORM kindOf="original">sia</FORM>
                 <PHON kindOf="original">sia</PHON>
                 <FORM kindOf="standard">sia</FORM>
                 <PHON kindOf="standard">ɕia</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">在</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">在</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">be.at</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">be.at</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">處格</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">LOC</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">LOC</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">LOC</TRANSL>
             </M>
             <M id="bnNr-pear_Laniahu_S_103_W11M2">
                 <FORM kindOf="original">daan</FORM>
@@ -12062,9 +12056,9 @@
             <FORM kindOf="standard">tupa</FORM>
             <PHON kindOf="standard">tupa</PHON>
             <TRANSL xml:lang="zho" kindOf="original">說</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">說</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">說(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">say</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">say</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">say(AV)</TRANSL>
             <M id="bnNr-pear_Laniahu_S_138_W2M0">
                 <FORM kindOf="original">tupa</FORM>
                 <PHON kindOf="original">tupa</PHON>
@@ -12856,8 +12850,8 @@
             <PHON kindOf="original">minindaŋað</PHON>
             <FORM kindOf="standard">m-&lt;in&gt;indangaz</FORM>
             <PHON kindOf="standard">minindaŋað</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦-幫忙</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV-幫忙</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-&lt;完成貌&gt;幫忙</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-&lt;PFV&gt;幫忙</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">AF-&lt;PFV&gt;help</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">AV-&lt;PFV&gt;help</TRANSL>
             <M id="bnNr-pear_Laniahu_S_144_W0M0">
@@ -12875,6 +12869,8 @@
                 <PHON kindOf="original">in</PHON>
                 <FORM kindOf="standard">-in-</FORM>
                 <PHON kindOf="standard">in</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">&lt;PFV&gt;</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;PFV&gt;</TRANSL>
             </M>

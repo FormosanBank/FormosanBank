@@ -443,7 +443,14 @@ if ORIG and ORIG.exists():
                            or 'p2_source_repairs.xml' in ev or '[gloss realignment' in ev
                            or ('gloss_cell_decisions.tsv' in ev and rk(r)[1] and
                                ((af and af in rb[rk(r)] and af != bf) or (not af and bf and bf in ra[rk(r)]))))
-                if is_move:
+                # maintainer 2026-12-26: "Make sure the -/= rewrites are handled the way we normally handle typos and are
+                # counted as such in our documentation on gloss standardization." A `-` / `=` corrected to the sign the
+                # language's reference grammar writes (category `sign`) is a typo, one per gloss cell, although the
+                # pieces of the gloss are the same.
+                is_sign = cat == 'sign'   # 2026-12-26, card r9-typo-scanned: "Count the 3 glosses as typo corrections" (book corpora too)
+                if is_sign:
+                    pass
+                elif is_move:
                     skip = 'alignment: a gloss moved to another cell or element, or words/morphemes re-cut'
                 elif cat == 'placeholder':
                     skip = 'notation: ? or blank written <UNCLEAR/>'
@@ -463,6 +470,8 @@ if ORIG and ORIG.exists():
                     kind, why = 'elaboration', 'original tier: ' + next(w for k, w in ADDED if k in ev)
                 elif cat == 'resegmentation':
                     kind, why = 'unplaced', 'original tier resegmentation (card 9 did not cover it)'
+                elif is_sign:
+                    kind, why = 'typo', 'C5 original tier: - or = corrected to the sign the reference grammar writes for the piece'
                 elif any(k in ev for k, _ in FILLS):
                     kind, why = 'typo', 'C5 original tier: ' + next(w for k, w in FILLS if k in ev)
                 else:

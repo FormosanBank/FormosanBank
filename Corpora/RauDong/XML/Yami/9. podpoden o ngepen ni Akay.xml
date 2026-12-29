@@ -584,18 +584,18 @@
             </M>
         </W>
         <W id="3_3">
-            <FORM kindOf="original">k-om-an</FORM>
+            <FORM kindOf="original">k&lt;om&gt;an</FORM>
             <PHON kindOf="original">k[o|u]man</PHON>
-            <FORM kindOf="standard">k-om-an</FORM>
+            <FORM kindOf="standard">k&lt;om&gt;an</FORM>
             <PHON kindOf="standard">k[o|u]man</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃飯</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃飯</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;eat</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;eat</TRANSL>
             <M id="3_3_1">
-                <FORM kindOf="original">om</FORM>
+                <FORM kindOf="original">-om-</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
-                <FORM kindOf="standard">om</FORM>
+                <FORM kindOf="standard">-om-</FORM>
                 <PHON kindOf="standard">[o|u]m</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
@@ -603,9 +603,9 @@
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="3_3_2">
-                <FORM kindOf="original">k:an</FORM>
+                <FORM kindOf="original">k-an</FORM>
                 <PHON kindOf="original">kan</PHON>
-                <FORM kindOf="standard">k:an</FORM>
+                <FORM kindOf="standard">k-an</FORM>
                 <PHON kindOf="standard">kan</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">吃飯</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">吃飯</TRANSL>
@@ -2224,10 +2224,10 @@
             <PHON kindOf="original">[o|u]mlaŋlaŋaj</PHON>
             <FORM kindOf="standard">om-lang-langay</FORM>
             <PHON kindOf="standard">[o|u]mlaŋlaŋaj</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;疊-往上</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;RED-往上</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;RED-move_upwards</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;RED-move_upwards</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-疊-往上</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-RED-往上</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-RED-move_upwards</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-RED-move_upwards</TRANSL>
             <M id="10_6_1">
                 <FORM kindOf="original">om</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
@@ -3718,18 +3718,18 @@
             </M>
         </W>
         <W id="16_2">
-            <FORM kindOf="original">k-om-oan</FORM>
+            <FORM kindOf="original">k&lt;om&gt;oan</FORM>
             <PHON kindOf="original">k[o|u]m[o|u]an</PHON>
-            <FORM kindOf="standard">k-om-oan</FORM>
+            <FORM kindOf="standard">k&lt;om&gt;oan</FORM>
             <PHON kindOf="standard">k[o|u]m[o|u]an</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;這樣</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;這樣</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;this_way</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;this_way</TRANSL>
             <M id="16_2_1">
-                <FORM kindOf="original">om</FORM>
+                <FORM kindOf="original">-om-</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
-                <FORM kindOf="standard">om</FORM>
+                <FORM kindOf="standard">-om-</FORM>
                 <PHON kindOf="standard">[o|u]m</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
@@ -3737,9 +3737,9 @@
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="16_2_2">
-                <FORM kindOf="original">k:oan</FORM>
+                <FORM kindOf="original">k-oan</FORM>
                 <PHON kindOf="original">k[o|u]an</PHON>
-                <FORM kindOf="standard">k:oan</FORM>
+                <FORM kindOf="standard">k-oan</FORM>
                 <PHON kindOf="standard">k[o|u]an</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">這樣</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">這樣</TRANSL>
@@ -4605,20 +4605,12 @@
                 <PHON kindOf="original">[o|u]m[o|u]</PHON>
                 <FORM kindOf="standard">omo</FORM>
                 <PHON kindOf="standard">[o|u]m[o|u]</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="19_1_2">
                 <FORM kindOf="original">k:an</FORM>
                 <PHON kindOf="original">kan</PHON>
                 <FORM kindOf="standard">k:an</FORM>
                 <PHON kindOf="standard">kan</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">這樣</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">這樣</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">this_way</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">this_way</TRANSL>
             </M>
         </W>
         <W id="19_2">

@@ -65,7 +65,8 @@ class QCFindingReviewTests(unittest.TestCase):
         # One HARD finding is accepted by design: G001 on 078S4W19, whose
         # final -i the source leaves unglossed. review() pins it to that exact
         # location, so any other hard finding fails before reaching here.
-        self.assertEqual(summary["hard_findings"], 1)
+        # One finding (G001 on 078S4W19), reported by validate_glosses and by the scrape audit.
+        self.assertEqual(summary["hard_findings"], 2)
         self.assertEqual(list(summary["accepted_hard_findings"]), ["G001"])
         self.assertIn("078S4W19", summary["accepted_hard_findings"]["G001"])
         self.assertTrue(summary["ready_to_port"])

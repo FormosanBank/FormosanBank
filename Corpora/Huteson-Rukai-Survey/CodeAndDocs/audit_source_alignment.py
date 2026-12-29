@@ -41,6 +41,13 @@ ALTERNATES = {
 }
 
 
+# A word gloss the maintainer ruled to write differently from the source's print:
+# (word id, the source's gloss) -> the published gloss. "1S.TOP" under a-kakə is
+# published as "UNK-1S.NOM" (2026-12-25: "Since "kakə" is clearly "1S.NOM", then
+# "a-kaka" is just "UNK-1S.NOM".").
+RULED_GLOSSES = {("S_tona_009_W_001", "1S.TOP"): "UNK-1S.NOM"}
+
+
 def audit() -> list[str]:
     errors = []
     with REVIEW.open(newline="", encoding="utf-8") as handle:
@@ -82,6 +89,7 @@ def audit() -> list[str]:
                     errors.append(f"{w.get('id')}: blank source column carries an unmarked gloss")
                 continue
             expected = next(remaining, None)
+            expected = RULED_GLOSSES.get((w.get("id"), expected), expected)
             if (original.text if original is not None else None) != expected:
                 errors.append(f"{w.get('id')}: source gloss column differs")
         if next(remaining, None) is not None:

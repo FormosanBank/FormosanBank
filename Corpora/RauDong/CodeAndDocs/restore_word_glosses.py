@@ -9,6 +9,14 @@ word gloss is rebuilt from the word's own morpheme glosses, keeping their
 commas and parentheses exactly as delivered. Maintainer, 2026-12-16, on the
 infix-gloss page: "Restore all 33 as they are".
 
+The same table also takes the brackets off six word glosses whose word is
+written with the piece between hyphens (``om-avang`` glossed ``<主焦>-載``
+becomes ``主焦-載``). Maintainer, 2026-12-25, on the "Case or Voice Label:
+Decisions" page: "For a true infix, the gloss shoudl have 1 fewer segments
+than the word. [...] Here, though, the gloss has the same number of segments
+as the example word, so neither should have infix notation."; card "Pattern
+3", 2026-12-26, answered "Do as suggested".
+
 Every change is a row of ``restored_word_glosses.tsv`` next to this script
 (POL-038: the table is the record, nothing is hand-edited): TEXT/@id, the W
 id, the TRANSL's xml:lang, the text the snapshot gives that TRANSL, and the

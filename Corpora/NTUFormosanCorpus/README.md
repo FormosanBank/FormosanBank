@@ -257,8 +257,8 @@ shared tools because those read only `FORM.text` and would not see
 runs after the build rather than first, and before the standard gloss tier is
 written; it is a no-op, as there is no `CodeAndDocs/manual_edits.xml`. After the
 standard gloss tier is written, `pipeline/apply_gloss_fixes.py` applies
-[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 413 rows, the standard
-glosses of 212 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
+[`CodeAndDocs/gloss_fixes.tsv`](CodeAndDocs/gloss_fixes.tsv): 406 rows, the standard
+glosses of 210 words (a word and each of its morphemes take a row per gloss language) that the conversion tables cannot produce (the original tier keeps NTU's
 glosses), each row quoting its ruling. They are typing slips whose fix is a
 Chinese word (這格 → 這個 'this', Kanakanavu *isi*, Rukai *kay* ×2; 那格 → 那個
 'that', Amis *ya*), 和/處所格 → 和/LOC (Kanakanavu *mataa*), 這個屬格 → GEN.這個
@@ -333,7 +333,7 @@ repair chain.
    `Glossing/ConversionTables/NTUFormosanCorpus.tsv` and its `.rules.tsv`, which
    writes the standard gloss tier (`TRANSL kindOf="standard"`) beside NTU's own
    glosses.
-5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 413 per-gloss fix rows in
+5. Runs `pipeline/apply_gloss_fixes.py`, which applies the 406 per-gloss fix rows in
    `CodeAndDocs/gloss_fixes.tsv` (see above) and stops if any no longer matches. Then runs the shared
    `QC/glossing/apply_gloss_items.py` on `Glossing/ItemRegistry/NTUFormosanCorpus.tsv` (5,828 rows): single standard
    glosses decided one at a time that are not typing slips. 4,776 rows make a genitive `POSS` where the
@@ -423,6 +423,14 @@ standardization starts from it. NTU's source glosses Tsou `i-si`
 (`None-1_S_169`) `AʉX.NAF-3SG.GEN`, with the Tsou letter `ʉ` typed for `U` (its
 Chinese gloss is `助動詞.非主焦-3SG.屬格`, auxiliary); the build writes
 `AUX.NAF-3SG.GEN`, and `AUX.NAF` on its first morpheme `i`.
+The same table corrects a boundary sign in four Bunun words where NTU joins a
+morpheme differently from every other token of it: the voice suffixes of
+`isnava=an` and `kalin-kusbai=un` are written with a hyphen (`isnava-an`,
+`kalin-kusbai-un`), and the oblique clitic of `sadu-s` and `m-au-s` with `=`
+(`sadu=s`, `m-au=s`); each word's glosses take the same sign. In Saisiyat
+`SaiNr-flood_waon a boong_S_137` NTU's glosses of `mari' ka binsi'` sit one
+word to the right behind an extra first gloss (`no.way`); the build moves them
+one word left (`mari'` `AF-get`, `ka` `ACC`) and leaves `binsi'` unglossed.
 
 **Phase B, repairs.** Grammar runs, in this order:
 
@@ -496,7 +504,9 @@ in more detail (with counts from the earlier build).
 5. `pipeline/apply_prune_and_mirror.py`: withdraws a word tier that does not
    account for its sentence (ruling 2026-09-08) and rebuilds, unglossed, the
    morphemes of a word that cannot be reconciled with its form and gloss (ruling
-   2026-09-09). Skipped at the `pre-cleanup` checkpoint.
+   2026-09-09). A word whose gloss marks an infix (`<主焦>吃`) while its form
+   shows none (`si'ael`) counts as one that cannot be reconciled (620 words, 597
+   of them Saisiyat). Skipped at the `pre-cleanup` checkpoint.
 6. `scripts/mark_original_glosses.py` (adds `kindOf="original"` to word and
    morpheme glosses, POL-036; attributes only; a failure does not stop the build).
 7. `pipeline/align_ids.py` (renames `-opt1` to `-opt` so ids match those already
@@ -575,6 +585,8 @@ What these two steps decide, case by case:
   - *A gloss label in a word's form*: Kanakanavu Sentences `3_S_456`, where NTU typed `AV.` (the gloss) into the form column, `AV.kara-peen=kasu`. The record has no sentence text, and its gloss columns hold glosses, not a form, so nothing shows a form-for-gloss swap; the label is replaced by `<UNCLEAR/>` in the word, morpheme and sentence FORMs and PHONs (`<UNCLEAR/>kara-peen=kasu`; ruling 2026-10-18: "If it is just for that word, then the FORM should carry <UNCLEAR/>").
   - *A morpheme the transcriber could not write*: in five Rukai words NTU wrote `?` for it; the `?` is `<UNCLEAR/>` in their word and morpheme FORMs and, where it appears, the sentence FORM (`alupu-?=ini` → `alupu-<UNCLEAR/>=ini`, `?la-lasu` → `<UNCLEAR/>la-lasu`; ruling 2026-10-18: "Yes: <UNCLEAR/> for the ? piece"). Their glosses are unchanged. Three more Rukai words written the same way, `pa-pacay-?` and `palrayngi=?` (twice), were not part of that ruling and keep their `?`.
   - *Unknown glosses*: a word or morpheme gloss that is only `?`, `??` or `???` is `<UNCLEAR/>` (421 word glosses, 542 morpheme glosses), keeping its attributes. A `?` that is one piece of a longer word gloss is `<UNCLEAR/>` too (POL-061): `banana-??` → `banana-<UNCLEAR/>`, `?<PFV>` → `<UNCLEAR/><PFV>`; 127 glosses, 130 pieces. A `?` attached to a gloss NTU did give marks its doubt about that gloss: the `?` is removed and the gloss gets `notes="uncertain"` (POL-021; maintainer, 2026-11-11), for 9 distinct glosses: `他?` → `他`, `帥?` → `帥`, `MED.OBL?` / `中距.斜格?` → `MED.OBL` / `中距.斜格`, `可?.中距` → `可.中距`, `taniara?` → `taniara`. `一.?量詞` → `一.<UNCLEAR/>量詞` (maintainer: "treat as unclear"). `什?` on Seediq `maanu` (`sdqNr-frog_lubi 2020s_S_62_W7`) was `什麼` with its second character lost (the same word's English gloss is `what`) and is corrected to `什麼` (`pipeline/gloss_cell_decisions.tsv`; maintainer, 2026-11-12: "Fix maanu."). Still as written: the five Rukai words' `?P` glosses (ruling 2026-10-18) and `這是鹿角嗎?`, a question.
+  - *Saisiyat `<完成>` on a word written without an infix*: in 156 Chinese gloss cells of the Saisiyat stories NTU writes the perfective label in infix brackets on a word that has no infix in its written form (`talek`, `<完成>煮`). The bracket is read as a label joined by a period: `完成.煮`, standard `PFV.煮` (`pipeline/gloss_cell_decisions.tsv`). The English cells, which carry no perfective label, are unchanged.
+  - *`-` or `=` where word and gloss disagreed*: in 56 cells (53 words; Bunun, Sakizaya, Kanakanavu, Seediq, Rukai, Kavalan) NTU joins a piece with `-` on one line and `=` on the other (`mahtu=in`, `能夠-改變狀態`). The sign is the one the language's reference grammar uses for that piece (`能夠=改變狀態`); three of the cells are the word itself (`ma=tapul` → `ma-tapul`, `kamadha-li` → `kamadha=li`). In one more Bunun story (`bnNr-frog_Talum`) five Chinese cells are typed with `--` for `=` and `---` for the period (`孩子--遠距---主格`); they are read as the English cell and 13 other rows of the file write them (`孩子=遠距.主格`). And one Chinese cell that glosses the suffix of `islunghu-an` as a determiner (休息=中距.主格, English `rest-LF`) is 休息-處焦, as the word's seven other tokens are glossed. The rows are in `pipeline/gloss_cell_decisions.tsv`.
   - *Unknown sentence translations*: **removed**, 6 translations in 4 sentences that were only `?` (4, e.g. the English of `kkvNr-fishing_Muu_S_65`) or `XXX` (2, both translations of `sdqCon-dialog2_ciwas_tiwas 2021s_S_339`).
   - Word counts: `<UNCLEAR/>` is not a word, so the corpus's word count (`QC/corpus_counts.py`) falls by the 609 untranscribed words, from 146,531 to 145,922. A tool that reads only the text before a FORM's first child element would undercount further (142,615), dropping every word after the first `<UNCLEAR/>` of a sentence.
 

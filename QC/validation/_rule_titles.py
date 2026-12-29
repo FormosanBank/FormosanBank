@@ -19,6 +19,8 @@ from QC.validation.rules import gloss, hard, soft, swadesh, text, warn
 # validators, e.g. XSD/parse failures).
 _MANUAL_TITLES: dict[str, str] = {
     "V000": "schema_validation",
+    # G001 lives in rules/gloss_scrape.py (named g001_...); validate_glosses runs it too.
+    "G001": "marker_skeleton_parity",
 }
 
 _NAME_RE = re.compile(r"^v(\d+)_(.+)$")

@@ -264,7 +264,11 @@ TONA = Corpus(
         Example(
             9,
             "a-kakə ka wakanə na bələbələ.",
-            "1S.TOP TOP eat banana",
+            # The source prints "1S.TOP" under a-kakə (p. 43). Published as UNK-1S.NOM (maintainer,
+            # 2026-12-25: "Since "kakə" is clearly "1S.NOM", then "a-kaka" is just "UNK-1S.NOM".
+            # That way we retain the correct gloss of "kakə" but say we don't know how "a-" should
+            # be glossed."). kakə is 1S.NOM in Tona 1, 10 and 15.
+            "UNK-1S.NOM TOP eat banana",
             "As for me, I ate a banana.",
             41,
             43,
@@ -382,9 +386,6 @@ def add_word_tiers(sentence: ET.Element, corpus: Corpus, example: Example) -> No
         forms = word_form.split("-")
         if word_gloss is None:
             glosses = [None] * len(forms)
-        elif (corpus.key, example.number, word_index) == ("tona", 9, 1):
-            # Page 43 gives one fused W gloss, not separate meanings for a and kakə.
-            glosses = [None, None]
         else:
             glosses = word_gloss.split("-")
         if len(forms) != len(glosses):

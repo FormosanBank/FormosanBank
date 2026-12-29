@@ -936,7 +936,8 @@ def _morphemes_implied(form: str) -> int:
 # A '~' between two CJK characters is an open-argument placeholder in Chinese teaching glosses ('把~抓住' "catch ~"),
 # not reduplication (the same exception as gloss_scrape._gloss_notation_text).
 _CJK_PLACEHOLDER_TILDE = re.compile(r"(?<=[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff])~(?=[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff])")
-# V153 checks a word whose form carries a segmentation marker ('~' since 2026-11-27).
+# V153 checks a word whose form carries a segmentation marker ('~' since 2026-11-27),
+# or whose gloss marks an infix on a stem (2026-12-25).
 _V153_GATE = r"[-=<~]"
 
 
@@ -947,6 +948,12 @@ _V153_GATE = r"[-=<~]"
 # if they were "將要-動詞化-<主事焦點>刷" and "完成貌-<主事焦點>留""). Only as an alternative:
 # other corpora write text<infix>text for one stem ('主事焦點<完成貌>吃' for m<n>ekan).
 _UNWRITTEN_INFIX_BOUNDARY = re.compile(r"(?<=[^\s\-=~<>])(?=<[^>/]+>[^\s\-=~<>])")
+
+
+def _infix_on_a_stem(gloss: str) -> bool:
+    """True when a gloss has an angle-bracket infix and something besides brackets."""
+    gloss = gloss or ""
+    return bool(_INFIX_GLOSS.search(gloss)) and bool(_INFIX_GLOSS.sub("", gloss).strip())
 
 
 def _gloss_piece_readings(gloss: str) -> set:
@@ -1000,6 +1007,11 @@ def v153_gloss_pieces_match_morphemes(
     side but not '<AV>' on the gloss side, which makes every infixed word look
     broken.
 
+    A word written with no boundary sign is checked too when a gloss marks an
+    infix on a stem ("si'ael" against '<主焦>吃': one piece against two;
+    maintainer 2026-12-25). A gloss that is nothing but a bracket ('<FIL>') is
+    a label, not an infix, and does not bring an unsigned word in.
+
     Aggregated per file. SOFT: some sources legitimately gloss a portmanteau as
     one unit.
     """
@@ -1007,7 +1019,8 @@ def v153_gloss_pieces_match_morphemes(
     example = ""
     for w in tree.iter("W"):
         form = _pref_form_text(w)
-        if not re.search(_V153_GATE, form):
+        if not re.search(_V153_GATE, form) and not any(
+                _infix_on_a_stem(gloss_text(t)) for t in w.findall("TRANSL")):
             continue
         n = _morphemes_implied(form)
         for t in w.findall("TRANSL"):

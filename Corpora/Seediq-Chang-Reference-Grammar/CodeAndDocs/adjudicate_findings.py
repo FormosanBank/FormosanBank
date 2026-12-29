@@ -32,7 +32,7 @@ REASONS = {
         "The source's own gloss does not decompose the form the way the form's "
         "hyphens do, and no morpheme gloss was invented to make the counts "
         "agree. Two shapes: the source segments a word but glosses it whole "
-        "(ku-naqah '壞', ku-tilux '熱', lamu-na, muku-q-um-uyox), and the source "
+        "(ku-naqah '壞', ku-tilux '熱', lamu-na), and the source "
         "prints a word unhyphenated while glossing it segmented (maha-ku, "
         "musa-ku, mpuuyas-ku). The second is the author's own inconsistency, not "
         "a transcription slip: printed p. 144 has m-aha-ku at 23b and maha-ku at "

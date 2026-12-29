@@ -551,26 +551,18 @@
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">就這樣</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">就這樣</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_10_W0M1">
                 <FORM kindOf="original">ka</FORM>
                 <PHON kindOf="original">ka</PHON>
                 <FORM kindOf="standard">ka</FORM>
                 <PHON kindOf="standard">ka</PHON>
-                <TRANSL xml:lang="eng" kindOf="original">do</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">do</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_10_W0M2">
                 <FORM kindOf="original">sua</FORM>
                 <PHON kindOf="original">sua</PHON>
                 <FORM kindOf="standard">sua</FORM>
                 <PHON kindOf="standard">sua</PHON>
-                <TRANSL xml:lang="eng" kindOf="original">that</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">that</TRANSL>
             </M>
         </W>
         <W id="kkvNr_farming_Muu_S_10_W1">
@@ -2485,8 +2477,8 @@
             <PHON kindOf="original">mamanɨŋ</PHON>
             <FORM kindOf="standard">ma-manʉng</FORM>
             <PHON kindOf="standard">mamanɨŋ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">好</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">好</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">重疊-好</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">RED-好</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">RED-good</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED-good</TRANSL>
             <M id="kkvNr_farming_Muu_S_48_W0M0">
@@ -2494,8 +2486,8 @@
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">好</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">好</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
@@ -2504,6 +2496,8 @@
                 <PHON kindOf="original">manɨŋ</PHON>
                 <FORM kindOf="standard">manʉng</FORM>
                 <PHON kindOf="standard">manɨŋ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">好</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">好</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">good</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">good</TRANSL>
             </M>
@@ -3109,9 +3103,9 @@
             <FORM kindOf="standard">ivatu=ci</FORM>
             <PHON kindOf="standard">ivatuʦi</PHON>
             <TRANSL xml:lang="zho" kindOf="original">來=COS</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">來=COS</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">來(AV)=COS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">come=COS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">come=COS</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">come(AV)=COS</TRANSL>
             <M id="kkvNr_farming_Muu_S_54_W3M0">
                 <FORM kindOf="original">ivatu</FORM>
                 <PHON kindOf="original">ivatu</PHON>
@@ -3138,33 +3132,49 @@
             <PHON kindOf="original">mama[r|ɾ]u[r|ɾ]aŋ</PHON>
             <FORM kindOf="standard">ma-ma-ru-rang</FORM>
             <PHON kindOf="standard">mama[r|ɾ]u[r|ɾ]aŋ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;-長輩</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;RED&gt;-長輩</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;-elders</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;-elders</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">MA-重疊-重疊-長輩</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">MA-RED-RED-長輩</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">MA-RED-RED-elders</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">MA-RED-RED-elders</TRANSL>
             <M id="kkvNr_farming_Muu_S_54_W4M0">
                 <FORM kindOf="original">ma</FORM>
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">MA</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">MA</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">MA</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">MA</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_54_W4M1">
                 <FORM kindOf="original">ma</FORM>
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_54_W4M2">
                 <FORM kindOf="original">ru</FORM>
                 <PHON kindOf="original">[r|ɾ]u</PHON>
                 <FORM kindOf="standard">ru</FORM>
                 <PHON kindOf="standard">[r|ɾ]u</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_54_W4M3">
                 <FORM kindOf="original">rang</FORM>
                 <PHON kindOf="original">[r|ɾ]aŋ</PHON>
                 <FORM kindOf="standard">rang</FORM>
                 <PHON kindOf="standard">[r|ɾ]aŋ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">長輩</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">長輩</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">elders</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">elders</TRANSL>
             </M>
         </W>
         <W id="kkvNr_farming_Muu_S_54_W5">
@@ -5237,10 +5247,10 @@
             <PHON kindOf="original">kumaka[r|ɾ]e</PHON>
             <FORM kindOf="standard">k&lt;um&gt;akare</FORM>
             <PHON kindOf="standard">kumaka[r|ɾ]e</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;-種植</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;-種植</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;-plant</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;-plant</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;種植</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;種植</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;plant</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;plant</TRANSL>
             <M id="kkvNr_farming_Muu_S_91_W3M0_0">
                 <FORM kindOf="original">-um-</FORM>
                 <PHON kindOf="original">um</PHON>
@@ -6428,33 +6438,49 @@
             <PHON kindOf="original">mama[r|ɾ]u[r|ɾ]aŋ</PHON>
             <FORM kindOf="standard">ma-ma-ru-rang</FORM>
             <PHON kindOf="standard">mama[r|ɾ]u[r|ɾ]aŋ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">重疊-老人家</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">RED-老人家</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;-elders</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;-elders</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">MA-重疊-重疊-老人家</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">MA-RED-RED-老人家</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">MA-RED-RED-elders</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">MA-RED-RED-elders</TRANSL>
             <M id="kkvNr_farming_Muu_S_107_W3M0">
                 <FORM kindOf="original">ma</FORM>
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">MA</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">MA</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">MA</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">MA</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_107_W3M1">
                 <FORM kindOf="original">ma</FORM>
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_107_W3M2">
                 <FORM kindOf="original">ru</FORM>
                 <PHON kindOf="original">[r|ɾ]u</PHON>
                 <FORM kindOf="standard">ru</FORM>
                 <PHON kindOf="standard">[r|ɾ]u</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_107_W3M3">
                 <FORM kindOf="original">rang</FORM>
                 <PHON kindOf="original">[r|ɾ]aŋ</PHON>
                 <FORM kindOf="standard">rang</FORM>
                 <PHON kindOf="standard">[r|ɾ]aŋ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">老人家</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">老人家</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">elders</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">elders</TRANSL>
             </M>
         </W>
         <W id="kkvNr_farming_Muu_S_107_W4">
@@ -6771,8 +6797,8 @@
             <PHON kindOf="original">umi[r|ɾ]iki</PHON>
             <FORM kindOf="standard">um-iriki</FORM>
             <PHON kindOf="standard">umi[r|ɾ]iki</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦.擁抱</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">擁抱(AV)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-擁抱</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-擁抱</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">AF-hug</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">AV-hug</TRANSL>
             <M id="kkvNr_farming_Muu_S_109_W3M0">
@@ -6780,8 +6806,8 @@
                 <PHON kindOf="original">um</PHON>
                 <FORM kindOf="standard">um</FORM>
                 <PHON kindOf="standard">um</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦.擁抱</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">擁抱(AV)</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
@@ -6790,6 +6816,8 @@
                 <PHON kindOf="original">i[r|ɾ]iki</PHON>
                 <FORM kindOf="standard">iriki</FORM>
                 <PHON kindOf="standard">i[r|ɾ]iki</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">擁抱</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">擁抱</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">hug</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">hug</TRANSL>
             </M>
@@ -6933,8 +6961,8 @@
             <PHON kindOf="original">tava[r|ɾ]ɨʔɨn</PHON>
             <FORM kindOf="standard">tavarʉ'-ʉn</FORM>
             <PHON kindOf="standard">tava[r|ɾ]ɨʔɨn</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">知道</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">知道</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">知道-受焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">知道-PV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">know-PF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">know-PV</TRANSL>
             <M id="kkvNr_farming_Muu_S_109_W10M0">
@@ -6952,6 +6980,8 @@
                 <PHON kindOf="original">ɨn</PHON>
                 <FORM kindOf="standard">ʉn</FORM>
                 <PHON kindOf="standard">ɨn</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">受焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
             </M>
@@ -7010,8 +7040,8 @@
             <PHON kindOf="original">nia[r|ɾ]ɨ[r|ɾ]a</PHON>
             <FORM kindOf="standard">ni-arʉr-a</FORM>
             <PHON kindOf="standard">nia[r|ɾ]ɨ[r|ɾ]a</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">完成-鋸</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">PFV.PV-鋸</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">完成-鋸-關係詞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV.PV-鋸-REL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">PFV-saw-REL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PFV.PV-saw-REL</TRANSL>
             <M id="kkvNr_farming_Muu_S_111_W2M0">
@@ -7039,6 +7069,8 @@
                 <PHON kindOf="original">a</PHON>
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">關係詞</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">REL</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">REL</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">REL</TRANSL>
             </M>
@@ -7227,8 +7259,8 @@
             <PHON kindOf="original">moʦa</PHON>
             <FORM kindOf="standard">mo-ca</FORM>
             <PHON kindOf="standard">moʦa</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">過去</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">PST</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-去</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-去</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">AF-go</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">AV-go</TRANSL>
             <M id="kkvNr_farming_Muu_S_114_W0M0">
@@ -7236,8 +7268,8 @@
                 <PHON kindOf="original">mo</PHON>
                 <FORM kindOf="standard">mo</FORM>
                 <PHON kindOf="standard">mo</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">過去</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">PST</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
@@ -7246,6 +7278,8 @@
                 <PHON kindOf="original">ʦa</PHON>
                 <FORM kindOf="standard">ca</FORM>
                 <PHON kindOf="standard">ʦa</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">去</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">去</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">go</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">go</TRANSL>
             </M>
@@ -7526,7 +7560,7 @@
             <FORM kindOf="standard">turupang=ci</FORM>
             <PHON kindOf="standard">tu[r|ɾ]upaŋʦi</PHON>
             <TRANSL xml:lang="zho" kindOf="original">完成=COS</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">PFV=COS</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">完成=COS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">Finish=COS</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">Finish=COS</TRANSL>
             <M id="kkvNr_farming_Muu_S_114_W12M0">
@@ -7535,7 +7569,7 @@
                 <FORM kindOf="standard">turupang</FORM>
                 <PHON kindOf="standard">tu[r|ɾ]upaŋ</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">完成</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">PFV</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">完成</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">Finish</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">Finish</TRANSL>
             </M>
@@ -8682,9 +8716,9 @@
             <FORM kindOf="standard">po'ocipi</FORM>
             <PHON kindOf="standard">poʔoʦipi</PHON>
             <TRANSL xml:lang="zho" kindOf="original">煮</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">煮</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">煮(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">cook</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">cook</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">cook(AV)</TRANSL>
             <M id="kkvNr_farming_Muu_S_138_W1M0">
                 <FORM kindOf="original">po'ocipi</FORM>
                 <PHON kindOf="original">poʔoʦipi</PHON>
@@ -8855,10 +8889,10 @@
             <PHON kindOf="original">mama[r|ɾ]u[r|ɾ]aŋ</PHON>
             <FORM kindOf="standard">ma-ma-ru-rang</FORM>
             <PHON kindOf="standard">mama[r|ɾ]u[r|ɾ]aŋ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">MA-&lt;重疊&gt;-&lt;重疊&gt;-老人家</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">MA-&lt;RED&gt;-&lt;RED&gt;-老人家</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">MA-&lt;RED&gt;-&lt;RED&gt;-elders</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">MA-&lt;RED&gt;-&lt;RED&gt;-elders</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">MA-重疊-重疊-老人家</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">MA-RED-RED-老人家</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">MA-RED-RED-elders</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">MA-RED-RED-elders</TRANSL>
             <M id="kkvNr_farming_Muu_S_142_W2M0">
                 <FORM kindOf="original">ma</FORM>
                 <PHON kindOf="original">ma</PHON>
@@ -8874,20 +8908,20 @@
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">ma</FORM>
                 <PHON kindOf="standard">ma</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;RED&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_142_W2M2">
                 <FORM kindOf="original">ru</FORM>
                 <PHON kindOf="original">[r|ɾ]u</PHON>
                 <FORM kindOf="standard">ru</FORM>
                 <PHON kindOf="standard">[r|ɾ]u</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;重疊&gt;</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;RED&gt;</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">&lt;RED&gt;</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">&lt;RED&gt;</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">重疊</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">RED</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">RED</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">RED</TRANSL>
             </M>
             <M id="kkvNr_farming_Muu_S_142_W2M3">
                 <FORM kindOf="original">rang</FORM>

@@ -13,6 +13,7 @@ ami	.	U+002E	punctuation	delete	punctuation: full stop
 ami	<	U+003C	marker	keep	marker: infix bracket
 ami	=	U+003D	marker	keep	marker: clitic boundary
 ami	>	U+003E	marker	keep	marker: infix bracket
+bnn	 	U+0020	marker	keep	marker: the space between a host and a clitic that the source wrote as a word of its own (pan =a; pipeline/clitic_word_joins.tsv, decision page 2026-12-26: "use our system for writing headword + clitic as two words, in order to preserve the source's spelling as two words")
 bnn	"	U+0022	punctuation	delete	punctuation: quotation mark
 bnn	'	U+0027	letter	keep	letter: glottal stop in this language's Ortho94 and Ortho113 tables (Orthographies/Ortho94, Ortho113)
 bnn	,	U+002C	punctuation	delete	punctuation: comma
@@ -91,5 +92,7 @@ xsy	'	U+0027	letter	keep	letter: glottal stop in this language's Ortho94 and Ort
 xsy	,	U+002C	punctuation	delete	punctuation: comma
 xsy	-	U+002D	marker	keep	marker: affix boundary
 xsy	.	U+002E	punctuation	delete	punctuation: full stop
+xsy	<	U+003C	marker	keep	marker: infix bracket
 xsy	=	U+003D	marker	keep	marker: clitic boundary
+xsy	>	U+003E	marker	keep	marker: infix bracket
 xsy	~	U+007E	marker	keep	marker: reduplication boundary

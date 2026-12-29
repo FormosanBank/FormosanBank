@@ -551,7 +551,7 @@ class ChangLedgerAndBuildTests(unittest.TestCase):
         self.assertEqual([f for f, _ in morphemes("S-p049l-e001W1")], ["ta", "bakung", "an", "=ti", "=iku"])
         # Trailing hyphens: none is left on a published gloss; one that is not redundant would stay.
         self.assertEqual([t for t in self.root.iter("TRANSL") if (gloss(t) or "").endswith("-")], [])
-        self.assertEqual(gloss(self.root.find(".//W[@id='S-p101r-e006W2']/TRANSL")), "處所格-苗栗")
+        self.assertEqual(gloss(self.root.find(".//W[@id='S-p101r-e006W2']/TRANSL")), "處所格-苗栗-處所格")
         self.assertEqual(build_xml.without_redundant_trailing_hyphen("x", 1, "pukun-an", "打-PF-"), "打-PF")
         self.assertEqual(build_xml.without_redundant_trailing_hyphen("x", 1, "ta-bakung-an", "處所格-豐濱-"),
                          "處所格-豐濱-")
@@ -628,14 +628,17 @@ class ChangLedgerAndBuildTests(unittest.TestCase):
         for wid in ("S-p101r-e004W2", "S-p102r-e005W3"):
             self.assertEqual(morphemes(wid), [("sa", "終點"), ("kasaw", "長濱"), ("an", "<UNCLEAR/>")])
             self.assertEqual(gloss(word(wid).find("TRANSL")), "終點-長濱-<UNCLEAR/>")
-        # The two locative pronouns, split as p. 80 glosses ti-maisu-an; word glosses as printed.
-        self.assertEqual(morphemes("S-p058l-e003W3"), [("ti", "類別詞"), ("maiku", "我"), ("an", "處所格")])
-        self.assertEqual(morphemes("S-p058l-e004W3"), [("ta", "處所格"), ("maiku", "我")])
+        # The two locative pronouns, split as p. 80 glosses ti-maisu-an, their morphemes without glosses; word
+        # glosses as printed.
+        self.assertEqual([(m.findtext("FORM"), m.find("TRANSL")) for m in word("S-p058l-e003W3").findall("M")],
+                         [("ti", None), ("maiku", None), ("an", None)])
+        self.assertEqual([(m.findtext("FORM"), m.find("TRANSL")) for m in word("S-p058l-e004W3").findall("M")],
+                         [("ta", None), ("maiku", None)])
         self.assertEqual(gloss(word("S-p058l-e004W3").find("TRANSL")), "我（處所）")
-        # ta-paw-an-su, written with a hyphen in word and sentence, glossed 處所格-家-你.
+        # ta-paw-an-su, written with a hyphen in word and sentence, glossed 處所格-家-處所格-你.
         self.assertEqual(word("S-p100r-e002W2").findtext("FORM"), "ta-paw-an-su")
         self.assertEqual(self.root.findtext("S[@id='S-p100r-e002']/FORM"), "sasaqay=pa=iku ta-paw-an-su anuqaRabi,")
-        self.assertEqual(gloss(word("S-p100r-e002W2").find("TRANSL")), "處所格-家-你")
+        self.assertEqual(gloss(word("S-p100r-e002W2").find("TRANSL")), "處所格-家-處所格-你")
         # Unglossed words keep one <UNCLEAR/> morpheme, except paqenanum.
         self.assertEqual(morphemes("S-p050l-e001W2"), [])
         self.assertEqual(morphemes("S-p054l-e001W4"), [("a", "<UNCLEAR/>")])

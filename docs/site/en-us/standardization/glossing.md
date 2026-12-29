@@ -48,24 +48,24 @@ How these are counted below: the Kavalan locative-focus, Bunun and Kanakanavu ro
 ## How much standardization changed the glosses
 
 {% hint style="info" %}
-**A snapshot, counted on 22 December 2026.** These numbers were counted once, from the FormosanBank data at commit `55f6bd93a`. They are not updated automatically: later changes to the corpora or to the conversion tables are not reflected here until the count is run again.
+**A snapshot, counted on 29 December 2026.** These numbers were counted once, from the FormosanBank data at commit `41c9f3053`. They are not updated automatically: later changes to the corpora or to the conversion tables are not reflected here until the count is run again.
 {% endhint %}
 
 The standard gloss tier differs from the original glosses in different ways, and they matter differently for research. Renaming `AF` to `AV` loses nothing; merging two categories a source kept apart does. To show how much of each kind there is, we compared every original gloss with its standard gloss and sorted each difference into one of the kinds below.
 
 One change is one gloss code changed on one morpheme (or on a word that is not split into morphemes), in one gloss language. Corpora that gloss in both English and Chinese count each language separately. A code changed twice (for example by the conversion table and then by a correction) counts once per step.
 
-Altogether, **182,584** changes in **19** corpora.
+Altogether, **184,160** changes in **19** corpora.
 
 | Kind | What it means | Changes | Share |
 | --- | --- | ---: | ---: |
-| Standardization | The same category under the project's code: a different name, spelling or language for one category (`AF` → `AV`, 主事焦點 → `AV`, *he*/*she* → `3SG`), or a formatting change. | 162,389 | 88.9% |
-| Collapsing | Two or more categories the source keeps apart become one standard code, so a distinction the source made is no longer visible in the standard tier (it is still in the original tier). | 10,219 | 5.6% |
-| Splitting | One source label becomes different standard codes depending on the word it is on. | 2,428 | 1.3% |
-| Elaboration | A code is added that the source did not write, for example the voice a morpheme also marks (see [Expanded double-duty glosses](double-duty-glosses.md)). | 4,443 | 2.4% |
-| Reanalysis | The category itself is re-identified, on an explicit ruling (for example Kavalan 處所焦點 → `PV`). | 1,335 | 0.7% |
-| Typo correction | The source gloss was a slip and the standard tier corrects it (how slips are recognized is listed below). | 1,636 | 0.9% |
-| Not classified | A change none of the tests could sort. | 134 | 0.1% |
+| Standardization | The same category under the project's code: a different name, spelling or language for one category (`AF` → `AV`, 主事焦點 → `AV`, *he*/*she* → `3SG`), or a formatting change. | 162,628 | 88.3% |
+| Collapsing | Two or more categories the source keeps apart become one standard code, so a distinction the source made is no longer visible in the standard tier (it is still in the original tier). | 10,236 | 5.6% |
+| Splitting | One source label becomes different standard codes depending on the word it is on. | 2,435 | 1.3% |
+| Elaboration | A code is added that the source did not write, for example the voice a morpheme also marks (see [Expanded double-duty glosses](double-duty-glosses.md)). | 4,765 | 2.6% |
+| Reanalysis | The category itself is re-identified, on an explicit ruling (for example Kavalan 處所焦點 → `PV`). | 1,336 | 0.7% |
+| Typo correction | The source gloss was a slip and the standard tier corrects it (how slips are recognized is listed below). | 2,624 | 1.4% |
+| Not classified | A change none of the tests could sort. | 136 | 0.1% |
 
 ### Most frequent changes of each kind
 
@@ -75,8 +75,8 @@ The five most frequent source label → standard code changes of each kind (coun
 
 | Language | Gloss language | Source | Standard | Changes |
 | --- | --- | --- | --- | ---: |
-| Kanakanavu | Chinese | 主格 | NOM | 2,518 |
-| Seediq | English | AF | AV | 2,465 |
+| Kanakanavu | Chinese | 主格 | NOM | 2,519 |
+| Seediq | English | AF | AV | 2,462 |
 | Seediq | Chinese | 主焦 | AV | 2,460 |
 | Kavalan | Chinese | 屬格 | GEN | 2,194 |
 | Tsou | Chinese | 主焦 | AV | 2,178 |
@@ -87,9 +87,9 @@ The five most frequent source label → standard code changes of each kind (coun
 | --- | --- | --- | --- | ---: |
 | Rukai | Chinese | 斜格 | OBL | 1,166 |
 | Sakizaya | Chinese | 完成貌 | PFV | 501 |
-| Rukai | English | BN | NOM | 491 |
+| Rukai | English | BN | NOM | 490 |
 | Rukai | English | BG | GEN | 424 |
-| Rukai | English | 1S | 1SG | 419 |
+| Rukai | Chinese | 附著屬格 | GEN | 418 |
 
 **Splitting**
 
@@ -106,10 +106,10 @@ The five most frequent source label → standard code changes of each kind (coun
 | Language | Gloss language | Source gloss | Standard gloss | Changes |
 | --- | --- | --- | --- | ---: |
 | Paiwan | English | say | say(AV) | 540 |
-| Kanakanavu | English | PFV | PFV.PV | 314 |
+| Kanakanavu | English | PFV | PFV.PV | 317 |
 | Paiwan | English | leave | leave(AV) | 240 |
 | Paiwan | English | perf | PFV.PV | 168 |
-| Kanakanavu | Chinese | 完成 | PFV.PV | 142 |
+| Kanakanavu | Chinese | 完成 | PFV.PV | 145 |
 
 **Reanalysis**
 
@@ -117,7 +117,7 @@ The five most frequent source label → standard code changes of each kind (coun
 | --- | --- | --- | --- | ---: |
 | Kavalan | Chinese | 處焦 | PV | 612 |
 | Kavalan | English | LF | PV | 612 |
-| Bunun | Chinese | 狀態 | DUR | 45 |
+| Bunun | Chinese | 狀態 | DUR | 46 |
 | Kanakanavu | English | REC | MULT | 34 |
 | Kanakanavu | Chinese | 重現 | MULT | 32 |
 
@@ -125,11 +125,11 @@ The five most frequent source label → standard code changes of each kind (coun
 
 | Language | Gloss language | Source | Standard | Changes |
 | --- | --- | --- | --- | ---: |
+| Saisiyat | Chinese | <主焦>看 | 看 | 68 |
 | Bunun | English | ACC | OBL | 51 |
 | Bunun | Chinese | 受格 | OBL | 50 |
+| Saisiyat | Chinese | <主焦>叫 | 叫 | 44 |
 | Kavalan | Chinese | M | BC | 38 |
-| Kavalan | English | M | BC | 38 |
-| Yami | English | UNAN | unan | 37 |
 
 **Not classified**
 
@@ -145,26 +145,26 @@ The five most frequent source label → standard code changes of each kind (coun
 
 | Corpus | Standardization | Collapsing | Splitting | Elaboration | Reanalysis | Typo correction | Not classified | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [100 Paiwan Texts](../the-bank-architecture/corpora/HundredPaiwanTexts.md) | 13,961 | 264 | 1,053 | 1,140 | 0 | 0 | 1 | 16,419 |
-| [Akiw (2012) Sakizaya Affixes](../the-bank-architecture/corpora/sakizaya-affixes.md) | 980 | 0 | 0 | 11 | 0 | 0 | 0 | 991 |
-| [Asai et al. (2026) Kanakanavu Texts](../the-bank-architecture/corpora/ilcaa-kanakanavu-texts.md) | 925 | 165 | 470 | 363 | 0 | 15 | 77 | 2,015 |
+| [100 Paiwan Texts](../the-bank-architecture/corpora/HundredPaiwanTexts.md) | 13,960 | 264 | 1,053 | 1,140 | 0 | 0 | 1 | 16,418 |
+| [Akiw (2012) Sakizaya Affixes](../the-bank-architecture/corpora/sakizaya-affixes.md) | 994 | 0 | 0 | 10 | 0 | 0 | 0 | 1,004 |
+| [Asai et al. (2026) Kanakanavu Texts](../the-bank-architecture/corpora/ilcaa-kanakanavu-texts.md) | 929 | 165 | 470 | 363 | 0 | 16 | 77 | 2,020 |
 | [Blust (2003) Thao Dictionary](../the-bank-architecture/corpora/blust-thao-dictionary.md) | 69 | 0 | 0 | 5 | 0 | 86 | 0 | 160 |
-| [Chang (2000) Kavalan Reference Grammar](../the-bank-architecture/corpora/kavalan-chang-reference-grammar.md) | 1,197 | 0 | 26 | 125 | 0 | 0 | 0 | 1,348 |
+| [Chang (2000) Kavalan Reference Grammar](../the-bank-architecture/corpora/kavalan-chang-reference-grammar.md) | 1,210 | 0 | 26 | 125 | 0 | 2 | 0 | 1,363 |
 | [Chang (2000) Seediq Reference Grammar](../the-bank-architecture/corpora/seediq-chang-reference-grammar.md) | 874 | 0 | 4 | 39 | 0 | 0 | 0 | 917 |
-| [Hsu (2019) Truku Demonstratives](../the-bank-architecture/corpora/truku-lowking-demonstratives.md) | 2,393 | 65 | 0 | 0 | 0 | 8 | 2 | 2,468 |
-| [Huteson (2003) Rukai Survey](../the-bank-architecture/corpora/huteson-rukai-survey.md) | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 17 |
+| [Hsu (2019) Truku Demonstratives](../the-bank-architecture/corpora/truku-lowking-demonstratives.md) | 2,401 | 65 | 0 | 0 | 0 | 74 | 2 | 2,542 |
+| [Huteson (2003) Rukai Survey](../the-bank-architecture/corpora/huteson-rukai-survey.md) | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 16 |
 | [Li (2014) Conjunction in Thao](../the-bank-architecture/corpora/li-conjunction-thao.md) | 65 | 0 | 0 | 0 | 0 | 0 | 0 | 65 |
-| [Lin (2015) Amis and Kavalan Interrogative Verbs](../the-bank-architecture/corpora/amis-kavalan-lin-interrogative-verbs.md) | 88 | 34 | 0 | 2 | 0 | 0 | 0 | 124 |
-| [NTU Corpus of Formosan Languages](../the-bank-architecture/corpora/NTUFormosanCorpus.md) | 118,452 | 9,396 | 590 | 2,248 | 1,335 | 1,358 | 43 | 133,422 |
-| [Rau-Dong](../the-bank-architecture/corpora/RauDong.md) | 19,192 | 121 | 0 | 70 | 0 | 16 | 0 | 19,399 |
-| [Sung (2018) Kanakanavu Grammar](../the-bank-architecture/corpora/song-kanakanavu-grammar.md) | 2,742 | 172 | 34 | 102 | 0 | 0 | 5 | 3,055 |
+| [Lin (2015) Amis and Kavalan Interrogative Verbs](../the-bank-architecture/corpora/amis-kavalan-lin-interrogative-verbs.md) | 92 | 34 | 0 | 1 | 0 | 0 | 0 | 127 |
+| [NTU Corpus of Formosan Languages](../the-bank-architecture/corpora/NTUFormosanCorpus.md) | 118,617 | 9,413 | 597 | 2,577 | 1,336 | 2,017 | 45 | 134,602 |
+| [Rau-Dong](../the-bank-architecture/corpora/RauDong.md) | 19,216 | 121 | 0 | 66 | 0 | 149 | 0 | 19,552 |
+| [Sung (2018) Kanakanavu Grammar](../the-bank-architecture/corpora/song-kanakanavu-grammar.md) | 2,747 | 172 | 34 | 101 | 0 | 17 | 5 | 3,076 |
 | [The Wakelin Texts](../the-bank-architecture/corpora/WakelinTexts.md) | 226 | 0 | 74 | 131 | 0 | 88 | 4 | 523 |
-| [Truku Word Formation (Hsu Thesis)](../the-bank-architecture/corpora/nowbucyang-truku-thesis.md) | 537 | 0 | 0 | 87 | 0 | 0 | 0 | 624 |
-| [Tsukida (2014) Seediq Correlative Clauses](../the-bank-architecture/corpora/naomi-tsukida-correlative-clauses-seediq.md) | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 34 |
+| [Truku Word Formation (Hsu Thesis)](../the-bank-architecture/corpora/nowbucyang-truku-thesis.md) | 541 | 0 | 0 | 87 | 0 | 99 | 0 | 727 |
+| [Tsukida (2014) Seediq Correlative Clauses](../the-bank-architecture/corpora/naomi-tsukida-correlative-clauses-seediq.md) | 34 | 0 | 0 | 0 | 0 | 11 | 0 | 45 |
 | [Wild-Lehmann (2018) Kanakanavu Texts](../the-bank-architecture/corpora/wild-lehmann-kanakanavu.md) | 203 | 2 | 177 | 112 | 0 | 10 | 2 | 506 |
 | [Wu: Amis Pa-Verbs](../the-bank-architecture/corpora/wu-amis-pa-verbs.md) | 131 | 0 | 0 | 8 | 0 | 1 | 0 | 140 |
 | [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) | 303 | 0 | 0 | 0 | 0 | 54 | 0 | 357 |
-| **All** | **162,389** | **10,219** | **2,428** | **4,443** | **1,335** | **1,636** | **134** | **182,584** |
+| **All** | **162,628** | **10,236** | **2,435** | **4,765** | **1,336** | **2,624** | **136** | **184,160** |
 
 ### How typos were recognized
 
@@ -173,11 +173,11 @@ A change counts as a typo correction if it meets any of these conditions (tested
 | Condition | Changes |
 | --- | ---: |
 | The conversion table records the label as a misspelling of a code (`NMLLZ` → `NMLZ`, 煮格 → 主格). | 28 |
-| The label is rare for this morpheme (at most 10% of its other uses, with 5 or more uses) while the new code is common (over 30%), and the gloss in the other gloss language for the same morpheme disagrees with it and already has the new code. | 533 |
+| The label is rare for this morpheme (at most 10% of its other uses, with 5 or more uses) while the new code is common (over 30%), and the gloss in the other gloss language for the same morpheme disagrees with it and already has the new code. | 556 |
 | The same rarity test, with no gloss in the other language to compare, and the two labels are spelled alike (they differ only in capitals, or share all but a few letters). | 9 |
-| The source left the code out where this morpheme has it at least 90% of the time elsewhere. | 37 |
-| A correction recorded in the corpus's correction file, or a change ruled to be a typo. | 135 |
-| The source file itself had a slip that was repaired in the original tier (only counted for corpora whose source is a digital text, where a difference cannot be a scanning error). | 894 |
+| The source left the code out where this morpheme has it at least 90% of the time elsewhere. | 36 |
+| A correction recorded in the corpus's correction file, or a change ruled to be a typo. | 131 |
+| The source file itself had a slip that was repaired in the original tier (only counted for corpora whose source is a digital text, where a difference cannot be a scanning error). This includes a `-` or `=` corrected to the sign the language's reference grammar writes for that piece, in a gloss or in the word above it, counted once per gloss (in any corpus). | 1,864 |
 
 ### Not counted
 
@@ -187,18 +187,18 @@ Changes made only to the layout of a gloss (moving it to the right morpheme, re-
 ## Genitive and possessive: how many glosses changed label
 
 {% hint style="info" %}
-**A snapshot, counted on 22 December 2026**, from the FormosanBank data at commit `55f6bd93a`. Not updated automatically.
+**A snapshot, counted on 29 December 2026**, from the FormosanBank data at commit `41c9f3053`. Not updated automatically.
 {% endhint %}
 
 In many Formosan languages one form marks both the possessor of a noun and the actor of a non-actor-voice verb, and sources label it genitive in both uses. The standard tier writes `POSS` where a form is a possessor by the grammar of the language, by the source's own wording (*my*, 我的), or by the sentence's free translation, and keeps `GEN` otherwise. This section counts the glosses whose `GEN` / `POSS` label the standard tier changed after the conversion table had translated the source's label, whatever made the change. A gloss is one morpheme (or a word that is not split into morphemes) in one gloss language.
 
-Altogether **5,922** glosses: **4,034** went from `GEN` to `POSS` and **1** from `POSS` to `GEN`; **1,152** gained `POSS` and **617** gained `GEN` where the source had a word or a bare person.
+Altogether **5,900** glosses: **4,013** went from `GEN` to `POSS` and **1** from `POSS` to `GEN`; **1,152** gained `POSS` and **616** gained `GEN` where the source had a word or a bare person.
 
 | GEN → POSS | POSS → GEN | POSS added | GEN added | GEN removed | POSS removed | Total |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 4,034 | 1 | 1,152 | 617 | 8 | 110 | 5,922 |
+| 4,013 | 1 | 1,152 | 616 | 8 | 110 | 5,900 |
 
-Not in these counts: [Blust (2003) Thao Dictionary](../the-bank-architecture/corpora/blust-thao-dictionary.md) (Thao), whose source glosses are prose and whose own table wrote `POSS` on 15 glosses and `GEN` on 0; [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) (Paiwan), whose source glosses are prose and whose own table wrote `POSS` on 144 glosses and `GEN` on 169.
+Not in these counts: [Blust (2003) Thao Dictionary](../the-bank-architecture/corpora/blust-thao-dictionary.md) (Thao), whose source glosses are prose and whose own table wrote `POSS` on 15 glosses and `GEN` on 0; [Yedda Palemeq Blog](../the-bank-architecture/corpora/YeddaPalemeqBlog.md) (Paiwan), whose source glosses are prose and whose own table wrote `POSS` on 151 glosses and `GEN` on 162.
 
 The free-translation rows were judged sentence by sentence by a reader: is the genitive-marked word the possessor that the free translation names, and is it not an argument of a verb in that translation. Only verdicts the reader marked as confident were applied. The original tier keeps every source label.
 

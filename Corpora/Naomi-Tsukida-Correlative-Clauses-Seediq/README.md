@@ -96,7 +96,12 @@ only when every step has succeeded.
    `reviewed_morpheme_alignments.tsv` (the morphemes of the 11 words with an
    infix). It removes the square brackets around relative clauses in examples
    18, 19 and the second 27, in the Seediq and in 19's translation; writes
-   infixes in angle brackets on the word tier (`b<en>arig=na`); and makes each
+   infixes in angle brackets on the word tier (`b<en>arig=na`); writes the
+   infix's label in angle brackets, before the root's gloss, in the 11 word
+   glosses listed in `CodeAndDocs/gloss_sign_corrections.tsv` (the chapter
+   prints `AV-talk` for r-em-eŋaw, here `<AV>talk`; the morpheme glosses are
+   as printed), stopping if a listed word is missing or does not have the
+   printed gloss; and makes each
    slash alternative in a translation (`s/he`, `a/the`) its own translation,
    the second with `ver="alt"`, from `raw_data/translation_alternatives.tsv`.
    It also writes the coverage ledgers in `CodeAndDocs/intermediate/`.
@@ -125,4 +130,4 @@ source PDF (SHA-256
 `fab9b60ce52e47530805204c1d5beed02e52e63972e8315d9a1996c8e79248f1`) is not
 needed to rebuild.
 
-**Standard gloss tier** (final step): `QC/glossing/apply_gloss_standard.py` adds `TRANSL kindOf="standard"` glosses beside every original gloss (POL-036 — the original tier is never changed), converting each gloss code according to this corpus's standardization list, [Glossing/ConversionTables/Naomi-Tsukida-Correlative-Clauses-Seediq.tsv](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/ConversionTables/Naomi-Tsukida-Correlative-Clauses-Seediq.tsv) (segmentation conventions in [Naomi-Tsukida-Correlative-Clauses-Seediq.rules.tsv](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/ConversionTables/Naomi-Tsukida-Correlative-Clauses-Seediq.rules.tsv)). For the 11 words with an infix, the rules file's `INFIX-GLOSS-BRACKETS` puts the infix's gloss in angle brackets (LGR Rule 9): the source's `AV-talk` for r-em-eŋaw becomes `<AV>talk`. Codes without a ruled mapping are copied verbatim, so the standard tier is always complete; the project-wide approach, vocabulary and per-language gloss dictionaries are documented in [Glossing/README.md](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/README.md).
+**Standard gloss tier** (final step): `QC/glossing/apply_gloss_standard.py` adds `TRANSL kindOf="standard"` glosses beside every original gloss (POL-036 — this step never changes the original tier), converting each gloss code according to this corpus's standardization list, [Glossing/ConversionTables/Naomi-Tsukida-Correlative-Clauses-Seediq.tsv](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/ConversionTables/Naomi-Tsukida-Correlative-Clauses-Seediq.tsv) (segmentation conventions in [Naomi-Tsukida-Correlative-Clauses-Seediq.rules.tsv](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/ConversionTables/Naomi-Tsukida-Correlative-Clauses-Seediq.rules.tsv)). All 11 words with an infix already have the infix's gloss in angle brackets in the original gloss (step 1), and the standard gloss keeps the brackets. Codes without a ruled mapping are copied verbatim, so the standard tier is always complete; the project-wide approach, vocabulary and per-language gloss dictionaries are documented in [Glossing/README.md](https://github.com/FormosanBank/FormosanBank/blob/main/Glossing/README.md).

@@ -237,10 +237,10 @@ What it decides and writes, per example:
   gloss is not copied to any morpheme (Tona 14 has no M).
 * A sentence counts as parsed when any of its words contains a hyphen;
   in a parsed sentence every word gets M elements, split on `-`, each paired
-  with the matching piece of the word's gloss. Tona 9's `a-kakə` gets two M with
-  no gloss, because the source gloss `1S.TOP` is one fused label. Tona 9
-  retains printed `a-kakə` and the combined word gloss `1S.TOP`; no meanings are
-  invented for its two individual morphemes.
+  with the matching piece of the word's gloss. Tona 9's `a-kakə`, under which
+  the source prints the one fused label `1S.TOP`, is glossed `UNK-1S.NOM`:
+  `kakə` is `1S.NOM` wherever it stands alone (Tona 1, 10, 15), and `a-` is
+  marked as not known.
 * Free translations: four sentences (Maga 4 and 6, Tona 3 and 5) get their
   expanded alternatives instead of the shorthand, the second with `ver="alt"`.
   Four translation shorthands become same-sentence alternatives, and every gloss

@@ -20,6 +20,7 @@ PAGE_INVENTORY = ROOT / "intermediate" / "page_inventory.csv"
 CANDIDATE_LEDGER = ROOT / "intermediate" / "candidate_ledger.csv"
 DICTIONARY_LEDGER = ROOT / "intermediate" / "dictionary_ledger.csv"
 INTERLINEAR_LEDGER = ROOT / "intermediate" / "interlinear_ledger.jsonl"
+MORPHEME_IDS = ROOT / "morpheme_ids.tsv"
 SOURCE_PDF = ROOT / "raw_data" / "source.pdf"
 OFFICIAL_TEXT = ROOT / "raw_data" / "official_text.jsonl"
 OUTPUT_DIR = ROOT.parent / "XML" / "Kanakanavu"
@@ -32,7 +33,7 @@ EXPECTED_FILE_SHA256 = {
     CANDIDATE_LEDGER: "5e0f917f87cefbec6e7acf3768d159be7ccce413efec6a03504966b750c38e89",
     LEDGER: "92ba3601407427cf827076e90286891724235c6e71281499de4f4610159f771b",
     DICTIONARY_LEDGER: "9799290ae5ce0ee415d47fa5949d53e3b1c552a4e4ae20df65a8f23cb1ed64fb",
-    INTERLINEAR_LEDGER: "3f0e3b9b3578a27b315817ac898a337a6093e21410ed094892bfcbbd94226f7f",
+    INTERLINEAR_LEDGER: "0bb7d190af42156939f7757872415374d3e554eec96b729d329e2cd1e50d799f",
     ROOT / "intermediate" / "standard_surface_decisions.tsv": (
         "1e30387a07b771b8e758b567de3345accd144642a7b201fe5c7a53089359c1ca"
     ),
@@ -74,7 +75,7 @@ def _canonical_apostrophes(text: str) -> str:
     return text.translate(_APOSTROPHE_MAP)
 EXPECTED_ANALYSES = 650
 EXPECTED_WORDS = 3477
-EXPECTED_MORPHEMES = 5052
+EXPECTED_MORPHEMES = 5062
 XML_PATH = "XML/Kanakanavu/Song_2018_Kanakanavu_Grammar.xml"
 
 CITATION = (
@@ -177,10 +178,32 @@ def make_root(identifier: str, source: str) -> ET.Element:
     )
 
 
+def read_morpheme_ids() -> dict[tuple[str, int], tuple[str, str]]:
+    """morpheme_ids.tsv: M ids for words whose morphemes changed after publication.
+
+    An M id is otherwise its position in the word (-M01, -M02, ...). When a
+    published morpheme is cut in two, position numbering would hand its id, or
+    a later morpheme's id, to a different morpheme. The table names the id of
+    each morpheme of such a word (word_id, 1-based position, id): the parts of
+    the cut morpheme take new ids (-M01a, -M01b), the id in `replaces` is
+    retired, and an unchanged morpheme keeps the id it was published with.
+    The build stops if the morpheme at that position is not the one the row names.
+    """
+    ids: dict[tuple[str, int], tuple[str, str]] = {}
+    with MORPHEME_IDS.open(encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle, delimiter="\t"):
+            key = (row["word_id"], int(row["position"]))
+            if key in ids or not row["id"].startswith(row["word_id"] + "-M"):
+                raise ValueError(f"morpheme_ids.tsv: bad row for {row['id']}")
+            ids[key] = (row["id"], row["morpheme"])
+    return ids
+
+
 def add_analysis(
     sentence: ET.Element,
     sentence_id: str,
     analysis: dict[str, object],
+    morpheme_ids: dict[tuple[str, int], tuple[str, str]],
 ) -> None:
     for word_index, word in enumerate(analysis["words"], start=1):
         word_id = f"{sentence_id}-W{word_index:03d}"
@@ -194,11 +217,16 @@ def add_analysis(
             {"{http://www.w3.org/XML/1998/namespace}lang": "zho"},
         ).text = str(word["gloss"])
         for morph_index, morph in enumerate(word.get("morphemes", []), start=1):
-            morph_element = ET.SubElement(
-                word_element,
-                "M",
-                {"id": f"{word_id}-M{morph_index:02d}"},
+            morph_id, expected_morph = morpheme_ids.pop(
+                (word_id, morph_index),
+                (f"{word_id}-M{morph_index:02d}", str(morph["form"])),
             )
+            if expected_morph != str(morph["form"]):
+                raise ValueError(
+                    f"morpheme_ids.tsv: {morph_id} expects {expected_morph!r}, "
+                    f"found {morph['form']!r}"
+                )
+            morph_element = ET.SubElement(word_element, "M", {"id": morph_id})
             ET.SubElement(
                 morph_element,
                 "FORM",
@@ -220,6 +248,7 @@ def write_xml(root: ET.Element, output: Path) -> None:
 
 def build_grammar(included: list[dict[str, str]]) -> None:
     analyses = read_jsonl(INTERLINEAR_LEDGER)
+    morpheme_ids = read_morpheme_ids()
     analysis_by_id = {str(analysis["s_id"]): analysis for analysis in analyses}
     word_count = sum(len(analysis["words"]) for analysis in analyses)
     morph_count = sum(
@@ -299,7 +328,10 @@ def build_grammar(included: list[dict[str, str]]) -> None:
                 sentence,
                 row["final_s_id"],
                 analysis_by_id[row["final_s_id"]],
+                morpheme_ids,
             )
+    if morpheme_ids:
+        raise ValueError(f"morpheme_ids.tsv rows name no morpheme: {sorted(morpheme_ids)}")
     if corrected_dashes != len(BREAK_DASH_IDS):
         raise ValueError(
             f"Expected {len(BREAK_DASH_IDS)} break-dash corrections; "

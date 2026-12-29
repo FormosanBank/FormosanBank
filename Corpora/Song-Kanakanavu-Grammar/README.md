@@ -35,7 +35,7 @@ pp. 193-206), cross-checked against the duplicate Chinese-sorted Appendix 2B
 | File (under `XML/Kanakanavu/`) | `Song_2018_Kanakanavu_Grammar.xml` | `Song_2018_Kanakanavu_Grammar_Dictionary.xml` |
 | `S` elements | 699 sentences | 870 entries |
 | Interlinear analyses | 650 (with `W`/`M`) | — |
-| Words / morphemes | 3,477 `W` / 5,048 `M` | — |
+| Words / morphemes | 3,477 `W` / 5,062 `M` | — |
 
 There is no audio.
 
@@ -84,6 +84,8 @@ and non-commercial use are required; see the FormosanBank
   (perfective), `非實現` (irrealis), `重疊` (reduplication), `主格` (nominative),
   `狀態改變` (change of state) — not Leipzig abbreviations.
 - **Everything is in Mandarin; there is no English.** All 10,090 translations and glosses are `xml:lang="zho"`. Morpheme glosses use the book's own Chinese category labels — `主事焦點` (actor focus), `受事焦點` (patient focus), `完成貌` (perfective), `非實現` (irrealis), `重疊` (reduplication) — rather than Leipzig abbreviations.
+- **Two glosses have `=` where the book prints a hyphen.** The book glosses `ni-kʉnʉ=cu=maku` 完成貌.受事焦點-吃-狀態改變=我.屬格 (example 6-18b, PDF p. 102) and `'ace=cu` 去-狀態改變 (PDF p. 229), with a hyphen before the change-of-state clitic the word writes with `=`; elsewhere it prints 走=狀態改變 for the same word (PDF p. 171). Both glosses are published with `=` (`CodeAndDocs/gloss_sign_corrections.tsv`, read by `scripts/extract_interlinear.py`).
+- **Eight words are cut where the book prints them in one piece, and two glosses name a suffix the book's gloss leaves out.** Where the book prints a word in one piece over a gloss it cuts with a hyphen, the word is published cut like the gloss: `ka-'umó'uma` 做-田 (S0055), `tan-taniara=kasu` 重疊-日子=你.主格 (S0137), `ta-pining-a` TA.表地方-外面-關係詞 (S0150), `tamia'a-a` 販賣-關係詞 (S0293, S0294) and `na-Parumaci` 已故-人名 (S0542, S0561, S0564); the sentence line is unchanged. Three glosses have a hyphen where the book prints a period over a hyphen in the word (S0065 完成貌-主事焦點-帶, S0226 主事焦點-開心=是非疑問詞=你.主格, S0598 完成貌-拴=他.屬格). These rows are in `CodeAndDocs/gloss_sign_corrections.tsv`. In S0636 the glosses of `a'unu-ʉn=cu` and `pa-arivivini-ʉn` are published as 揹-受事焦點=狀態改變 and 使動-跟隨在後-受事焦點; the book has 揹（用揹簍，支撐點在頭部）=狀態改變 and 使動-跟隨在後, with no piece for `-ʉn` (`GLOSS_OVERRIDES` in `scripts/extract_interlinear.py`). An `M` id is its position in the word, except for the words listed in `CodeAndDocs/morpheme_ids.tsv`: where a published morpheme was cut, its parts have the ids `-M01a`, `-M01b` (`-M01c`) and `-M01` is no longer used.
 - **Latin script inside a translation or gloss is not only proper names.**
   389 `TRANSL` elements contain Latin letters (135 sentence translations, 123
   `W` glosses, 131 `M` glosses). Most are proper names the book prints in the
@@ -234,7 +236,7 @@ commit differs from the one in `provenance.json`.
 
 3. **Recover interlinear analyses** — `extract_interlinear.py` aligns each
    reviewed sentence's printed word and gloss lines into `W`/`M` analyses (650
-   analyses; 3,477 `W`; 5,048 `M`), using position-based alignment plus
+   analyses; 3,477 `W`; 5,062 `M`), using position-based alignment plus
    source-checked overrides for cells the text layer merged →
    `interlinear_ledger.jsonl`. W forms keep the source's `-`, `=`, and `<…>`
    notation. Under POL-014, an infixed root keeps a gap hyphen and the infix is
@@ -244,7 +246,7 @@ commit differs from the one in `provenance.json`.
    merged two adjacent printed gloss cells), `TOKEN_JOIN_OVERRIDES` (one form the
    text layer split), `ANALYSIS_OVERRIDES` (three sentences whose layout cannot
    be recovered without inventing a word boundary) and
-   `MORPHEME_OVERRIDES` (five page images whose printed form and gloss lines do
+   `MORPHEME_OVERRIDES` (four page images whose printed form and gloss lines do
    not align one-to-one, preserving partial source glossing without inventing
    missing M glosses). Only the `MORPHEME_OVERRIDES` entries cite their reader
    page in the code. All are applied to the **original** tier at extraction,

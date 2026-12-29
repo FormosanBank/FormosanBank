@@ -212,19 +212,19 @@
             <PHON kindOf="original">[s|θ]ajwaloʔ</PHON>
             <FORM kindOf="standard">say-walo'</FORM>
             <PHON kindOf="standard">[s|θ]ajwaloʔ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">處格-東河</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">LOC-東河</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">LOC-東河</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC-東河</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">來自-東河</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">來自-東河</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">from-東河</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">from-東河</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_3_W2M0">
                 <FORM kindOf="original">say</FORM>
                 <PHON kindOf="original">[s|θ]aj</PHON>
                 <FORM kindOf="standard">say</FORM>
                 <PHON kindOf="standard">[s|θ]aj</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">處格</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">LOC</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">LOC</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">LOC</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">來自</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">來自</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">from</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">from</TRANSL>
             </M>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_3_W2M1">
                 <FORM kindOf="original">walo'</FORM>
@@ -636,23 +636,33 @@
             </M>
         </W>
         <W id="SaiNr-holiday_kalaeh a _oemaw_S_8_W2">
-            <FORM kindOf="original">minsa'la'</FORM>
+            <FORM kindOf="original">m-insa'la'</FORM>
             <PHON kindOf="original">min[s|θ]aʔlaʔ</PHON>
-            <FORM kindOf="standard">minsa'la'</FORM>
+            <FORM kindOf="standard">m-insa'la'</FORM>
             <PHON kindOf="standard">min[s|θ]aʔlaʔ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦.先</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">先(AV)</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF.ahead</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">ahead(AV)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-先</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-先</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-ahead</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-ahead</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_8_W2M0">
-                <FORM kindOf="original">minsa'la'</FORM>
-                <PHON kindOf="original">min[s|θ]aʔlaʔ</PHON>
-                <FORM kindOf="standard">minsa'la'</FORM>
-                <PHON kindOf="standard">min[s|θ]aʔlaʔ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦.先</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">先(AV)</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AF.ahead</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">ahead(AV)</TRANSL>
+                <FORM kindOf="original">m</FORM>
+                <PHON kindOf="original">m</PHON>
+                <FORM kindOf="standard">m</FORM>
+                <PHON kindOf="standard">m</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
+            </M>
+            <M id="SaiNr-holiday_kalaeh a _oemaw_S_8_W2M1">
+                <FORM kindOf="original">insa'la'</FORM>
+                <PHON kindOf="original">in[s|θ]aʔlaʔ</PHON>
+                <FORM kindOf="standard">insa'la'</FORM>
+                <PHON kindOf="standard">in[s|θ]aʔlaʔ</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">先</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">先</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">ahead</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">ahead</TRANSL>
             </M>
         </W>
         <W id="SaiNr-holiday_kalaeh a _oemaw_S_8_W3">
@@ -1512,8 +1522,8 @@
             <PHON kindOf="original">talβœwahan</PHON>
             <FORM kindOf="standard">talboewah-an</FORM>
             <PHON kindOf="standard">talβœwahan</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;砍草-名物化</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;砍草-NMLZ</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">完成.砍草-名物化</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV.砍草-NMLZ</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">weed-NMZ</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">weed-NMLZ</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_18_W10M0">
@@ -1521,8 +1531,8 @@
                 <PHON kindOf="original">talβœwah</PHON>
                 <FORM kindOf="standard">talboewah</FORM>
                 <PHON kindOf="standard">talβœwah</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;砍草</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;砍草</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">完成.砍草</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV.砍草</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">weed</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">weed</TRANSL>
             </M>
@@ -2846,8 +2856,8 @@
             <PHON kindOf="original">ʔamət</PHON>
             <FORM kindOf="standard">'amet</FORM>
             <PHON kindOf="standard">ʔamət</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;結束</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;結束</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">結束</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">結束</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">finish</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">finish</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_39_W7M0">
@@ -2855,8 +2865,8 @@
                 <PHON kindOf="original">ʔamət</PHON>
                 <FORM kindOf="standard">'amet</FORM>
                 <PHON kindOf="standard">ʔamət</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;結束</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;結束</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">結束</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">結束</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">finish</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">finish</TRANSL>
             </M>
@@ -3045,8 +3055,8 @@
             <PHON kindOf="original">raʔœ</PHON>
             <FORM kindOf="standard">ra'oe</FORM>
             <PHON kindOf="standard">raʔœ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;喝</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;喝</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">喝</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">喝</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">drink</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">drink</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_42_W5M0">
@@ -3054,8 +3064,8 @@
                 <PHON kindOf="original">raʔœ</PHON>
                 <FORM kindOf="standard">ra'oe</FORM>
                 <PHON kindOf="standard">raʔœ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;喝</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;喝</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">喝</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">喝</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">drink</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">drink</TRANSL>
             </M>
@@ -3584,8 +3594,8 @@
             <PHON kindOf="original">raʔœ</PHON>
             <FORM kindOf="standard">ra'oe</FORM>
             <PHON kindOf="standard">raʔœ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;喝</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;喝</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">喝</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">喝</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">drink</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">drink</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_51_W2M0">
@@ -3593,8 +3603,8 @@
                 <PHON kindOf="original">raʔœ</PHON>
                 <FORM kindOf="standard">ra'oe</FORM>
                 <PHON kindOf="standard">raʔœ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;喝</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;喝</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">喝</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">喝</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">drink</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">drink</TRANSL>
             </M>
@@ -3819,8 +3829,8 @@
             <PHON kindOf="original">takaʔinoʔon</PHON>
             <FORM kindOf="standard">taka'ino'-on</FORM>
             <PHON kindOf="standard">takaʔinoʔon</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">怎麼樣.受焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">怎麼樣(PV)</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">怎麼樣-受焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">怎麼樣-PV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">what.to.do-PF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">what.to.do-PV</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_53_W8M0">
@@ -3828,8 +3838,8 @@
                 <PHON kindOf="original">takaʔinoʔ</PHON>
                 <FORM kindOf="standard">taka'ino'</FORM>
                 <PHON kindOf="standard">takaʔinoʔ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">怎麼樣.受焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">怎麼樣(PV)</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">怎麼樣</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">怎麼樣</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">what.to.do</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">what.to.do</TRANSL>
             </M>
@@ -3838,6 +3848,8 @@
                 <PHON kindOf="original">on</PHON>
                 <FORM kindOf="standard">on</FORM>
                 <PHON kindOf="standard">on</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">受焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PV</TRANSL>
             </M>
@@ -4262,9 +4274,9 @@
             <FORM kindOf="standard">'akoy</FORM>
             <PHON kindOf="standard">ʔakoj</PHON>
             <TRANSL xml:lang="zho" kindOf="original">多</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">多</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">多(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">many</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">many</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">many(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_62_W6M0">
                 <FORM kindOf="original">'akoy</FORM>
                 <PHON kindOf="original">ʔakoj</PHON>
@@ -5937,9 +5949,9 @@
             <FORM kindOf="standard">baiw</FORM>
             <PHON kindOf="standard">βaiw</PHON>
             <TRANSL xml:lang="zho" kindOf="original">買</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">買</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">買(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">buy</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">buy</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">buy(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_92_W13M0">
                 <FORM kindOf="original">baiw</FORM>
                 <PHON kindOf="original">βaiw</PHON>
@@ -8999,8 +9011,8 @@
             <PHON kindOf="original">talək</PHON>
             <FORM kindOf="standard">talek</FORM>
             <PHON kindOf="standard">talək</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;煮</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;煮</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">煮</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">煮</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">cook</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">cook</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_150_W4M0">
@@ -9008,8 +9020,8 @@
                 <PHON kindOf="original">talək</PHON>
                 <FORM kindOf="standard">talek</FORM>
                 <PHON kindOf="standard">talək</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;煮</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;煮</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">煮</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">煮</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">cook</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">cook</TRANSL>
             </M>
@@ -9197,20 +9209,12 @@
                 <PHON kindOf="original">ka[s|θ]</PHON>
                 <FORM kindOf="standard">kas</FORM>
                 <PHON kindOf="standard">ka[s|θ]</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">KAS</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">KAS</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">KAS</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">KAS</TRANSL>
             </M>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_153_W1M1">
                 <FORM kindOf="original">patabir</FORM>
                 <PHON kindOf="original">pataβir</PHON>
                 <FORM kindOf="standard">patabir</FORM>
                 <PHON kindOf="standard">pataβir</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成貌&gt;祭拜</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;祭拜</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">offer</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">offer</TRANSL>
             </M>
         </W>
         <W id="SaiNr-holiday_kalaeh a _oemaw_S_153_W2">
@@ -9755,8 +9759,8 @@
             <PHON kindOf="original">koʃa</PHON>
             <FORM kindOf="standard">koSa</FORM>
             <PHON kindOf="standard">koʃa</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;說</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;說</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">說.主焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">說(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">say</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">say</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_159_W5M0">
@@ -9764,8 +9768,8 @@
                 <PHON kindOf="original">koʃa</PHON>
                 <FORM kindOf="standard">koSa</FORM>
                 <PHON kindOf="standard">koʃa</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;說</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;說</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">說.主焦</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">說(AV)</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">say</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">say</TRANSL>
             </M>
@@ -10765,8 +10769,8 @@
             <PHON kindOf="original">paʔapolon</PHON>
             <FORM kindOf="standard">pa'apol-on</FORM>
             <PHON kindOf="standard">paʔapolon</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;分-受焦</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;分-PV</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">完成.分-受焦</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV.分-PV</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">distribute-PF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">distribute-PV</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_171_W9M0">
@@ -10774,8 +10778,8 @@
                 <PHON kindOf="original">paʔapol</PHON>
                 <FORM kindOf="standard">pa'apol</FORM>
                 <PHON kindOf="standard">paʔapol</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;分</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;分</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">完成.分</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV.分</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">distribute</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">distribute</TRANSL>
             </M>
@@ -13104,8 +13108,8 @@
             <PHON kindOf="original">kitaʔ</PHON>
             <FORM kindOf="standard">kita'</FORM>
             <PHON kindOf="standard">kitaʔ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;決定</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;決定</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">完成.決定</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV.決定</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">depends</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">depends</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_189_W11M0">
@@ -13113,8 +13117,8 @@
                 <PHON kindOf="original">kitaʔ</PHON>
                 <FORM kindOf="standard">kita'</FORM>
                 <PHON kindOf="standard">kitaʔ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;完成&gt;決定</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;PFV&gt;決定</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">完成.決定</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV.決定</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">depends</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">depends</TRANSL>
             </M>
@@ -13548,8 +13552,8 @@
             <PHON kindOf="original">k[s|θ]iʔæl</PHON>
             <FORM kindOf="standard">ksi'ael</FORM>
             <PHON kindOf="standard">k[s|θ]iʔæl</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃午餐</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃午餐</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">吃午餐</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃午餐</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">have.lunch</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">have.lunch</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_194_W11M0">
@@ -13557,8 +13561,8 @@
                 <PHON kindOf="original">k[s|θ]iʔæl</PHON>
                 <FORM kindOf="standard">ksi'ael</FORM>
                 <PHON kindOf="standard">k[s|θ]iʔæl</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃午餐</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃午餐</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">吃午餐</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">吃午餐</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">have.lunch</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">have.lunch</TRANSL>
             </M>
@@ -13995,19 +13999,19 @@
             <PHON kindOf="original">[s|θ]iʔæl</PHON>
             <FORM kindOf="standard">si'ael</FORM>
             <PHON kindOf="standard">[s|θ]iʔæl</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_203_W4M0">
                 <FORM kindOf="original">si'ael</FORM>
                 <PHON kindOf="original">[s|θ]iʔæl</PHON>
                 <FORM kindOf="standard">si'ael</FORM>
                 <PHON kindOf="standard">[s|θ]iʔæl</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">吃(AV)</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             </M>
         </W>
         <W id="SaiNr-holiday_kalaeh a _oemaw_S_203_W5">
@@ -14452,19 +14456,19 @@
             <PHON kindOf="original">[s|θ]iʔæl</PHON>
             <FORM kindOf="standard">si'ael</FORM>
             <PHON kindOf="standard">[s|θ]iʔæl</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_212_W3M0">
                 <FORM kindOf="original">si'ael</FORM>
                 <PHON kindOf="original">[s|θ]iʔæl</PHON>
                 <FORM kindOf="standard">si'ael</FORM>
                 <PHON kindOf="standard">[s|θ]iʔæl</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">吃(AV)</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             </M>
         </W>
         <W id="SaiNr-holiday_kalaeh a _oemaw_S_212_W4">
@@ -14661,8 +14665,8 @@
             <PHON kindOf="original">a[s|θ]iʔæl</PHON>
             <FORM kindOf="standard">a-si'ael</FORM>
             <PHON kindOf="standard">a[s|θ]iʔæl</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">未來&lt;主焦&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">FUT&lt;AV&gt;吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">未來-吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">FUT-吃</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">FUTeat</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">FUTeat</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_214_W2M0">
@@ -14670,12 +14674,18 @@
                 <PHON kindOf="original">a</PHON>
                 <FORM kindOf="standard">a</FORM>
                 <PHON kindOf="standard">a</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">未來</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">FUT</TRANSL>
+                <TRANSL xml:lang="eng" kindOf="original">FUTeat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">FUTeat</TRANSL>
             </M>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_214_W2M1">
                 <FORM kindOf="original">si'ael</FORM>
                 <PHON kindOf="original">[s|θ]iʔæl</PHON>
                 <FORM kindOf="standard">si'ael</FORM>
                 <PHON kindOf="standard">[s|θ]iʔæl</PHON>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃</TRANSL>
             </M>
         </W>
         <W id="SaiNr-holiday_kalaeh a _oemaw_S_214_W3">
@@ -15566,9 +15576,9 @@
             <FORM kindOf="standard">'aewhaey</FORM>
             <PHON kindOf="standard">ʔæwhæj</PHON>
             <TRANSL xml:lang="zho" kindOf="original">壞</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">壞</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">壞(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">bad</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">bad</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">bad(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_230_W2M0">
                 <FORM kindOf="original">'aewhaey</FORM>
                 <PHON kindOf="original">ʔæwhæj</PHON>
@@ -16272,8 +16282,8 @@
             <PHON kindOf="original">hiwaʔ</PHON>
             <FORM kindOf="standard">hiwa'</FORM>
             <PHON kindOf="standard">hiwaʔ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;切</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;切</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">切</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">切</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">cut</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">cut</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_235_W15M0">
@@ -16281,8 +16291,8 @@
                 <PHON kindOf="original">hiwaʔ</PHON>
                 <FORM kindOf="standard">hiwa'</FORM>
                 <PHON kindOf="standard">hiwaʔ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;切</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;切</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">切</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">切</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">cut</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">cut</TRANSL>
             </M>
@@ -17569,19 +17579,19 @@
             <PHON kindOf="original">[s|θ]iʔæl</PHON>
             <FORM kindOf="standard">si'ael</FORM>
             <PHON kindOf="standard">[s|θ]iʔæl</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;&lt;完成&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;&lt;PFV&gt;吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">完成.吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">PFV.吃(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_252_W15M0">
                 <FORM kindOf="original">si'ael</FORM>
                 <PHON kindOf="original">[s|θ]iʔæl</PHON>
                 <FORM kindOf="standard">si'ael</FORM>
                 <PHON kindOf="standard">[s|θ]iʔæl</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;&lt;完成&gt;吃</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;&lt;PFV&gt;吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">完成.吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">PFV.吃(AV)</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             </M>
         </W>
         <W id="SaiNr-holiday_kalaeh a _oemaw_S_252_W16">
@@ -17609,8 +17619,8 @@
             <PHON kindOf="original">[s|θ]ilʔamət</PHON>
             <FORM kindOf="standard">sil'-amet</FORM>
             <PHON kindOf="standard">[s|θ]ilʔamət</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃-完</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃-完</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">吃-完</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃-完</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">eat-finish</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">eat-finish</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_252_W17M0">
@@ -17618,8 +17628,8 @@
                 <PHON kindOf="original">[s|θ]ilʔ</PHON>
                 <FORM kindOf="standard">sil'</FORM>
                 <PHON kindOf="standard">[s|θ]ilʔ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">吃</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
             </M>
@@ -18975,19 +18985,19 @@
             <PHON kindOf="original">[s|θ]iʔæl</PHON>
             <FORM kindOf="standard">si'ael</FORM>
             <PHON kindOf="standard">[s|θ]iʔæl</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">吃(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_267_W2M0">
                 <FORM kindOf="original">si'ael</FORM>
                 <PHON kindOf="original">[s|θ]iʔæl</PHON>
                 <FORM kindOf="standard">si'ael</FORM>
                 <PHON kindOf="standard">[s|θ]iʔæl</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;吃</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">吃</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">吃(AV)</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">eat</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">eat(AV)</TRANSL>
             </M>
         </W>
         <W id="SaiNr-holiday_kalaeh a _oemaw_S_267_W3">
@@ -19513,9 +19523,9 @@
             <FORM kindOf="standard">kayzaeh</FORM>
             <PHON kindOf="standard">kaj[z|ð]æh</PHON>
             <TRANSL xml:lang="zho" kindOf="original">好</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">好</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">好(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">good</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">good</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">good(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_271_W2M0">
                 <FORM kindOf="original">kayzaeh</FORM>
                 <PHON kindOf="original">kaj[z|ð]æh</PHON>
@@ -19553,9 +19563,9 @@
             <FORM kindOf="standard">'akoy</FORM>
             <PHON kindOf="standard">ʔakoj</PHON>
             <TRANSL xml:lang="zho" kindOf="original">多</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">多</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">多(AV)</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">many</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">many</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">many(AV)</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_271_W4M0">
                 <FORM kindOf="original">'akoy</FORM>
                 <PHON kindOf="original">ʔakoj</PHON>
@@ -19721,8 +19731,8 @@
             <PHON kindOf="original">ræʔœ</PHON>
             <FORM kindOf="standard">rae'oe</FORM>
             <PHON kindOf="standard">ræʔœ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;喝</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;喝</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">喝</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">喝</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">drink</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">drink</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_273_W4M0">
@@ -19730,8 +19740,8 @@
                 <PHON kindOf="original">ræʔœ</PHON>
                 <FORM kindOf="standard">rae'oe</FORM>
                 <PHON kindOf="standard">ræʔœ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;喝</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;喝</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">喝</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">喝</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">drink</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">drink</TRANSL>
             </M>
@@ -19870,8 +19880,8 @@
             <PHON kindOf="original">rœmæʔœ</PHON>
             <FORM kindOf="standard">roemae'oe</FORM>
             <PHON kindOf="standard">rœmæʔœ</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;喝</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;喝</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">喝</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">喝</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">drink</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">drink</TRANSL>
             <M id="SaiNr-holiday_kalaeh a _oemaw_S_276_W4M0">
@@ -19879,8 +19889,8 @@
                 <PHON kindOf="original">rœmæʔœ</PHON>
                 <FORM kindOf="standard">roemae'oe</FORM>
                 <PHON kindOf="standard">rœmæʔœ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;喝</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;喝</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="original">喝</TRANSL>
+                <TRANSL xml:lang="zho" kindOf="standard">喝</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">drink</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">drink</TRANSL>
             </M>

@@ -6,13 +6,15 @@ Rule module for `audit_gloss_scrape.py`. Same signature contract as
     rule(tree: etree._ElementTree, path: Path, index: CorpusIndex | None) -> list[Finding]
 
 These rules audit a *freshly scraped* gloss paper, before the QC pipeline
-runs. They are deliberately NOT registered in `validate_glosses.py` or CI:
-some encode assumptions specific to scrape output, and several are
-informational. Severity here ranks triage priority for a human reader; the
-audit entry point exits 0 regardless.
+runs. Except G001, they are deliberately NOT registered in
+`validate_glosses.py` or CI: some encode assumptions specific to scrape
+output, and several are informational. Severity here ranks triage priority for
+a human reader; the audit entry point exits 0 regardless. G001 is also run by
+`validate_glosses.py` (its `SCRAPE_RULES_ALSO_RUN`, since 2026-12-25), where
+it is HARD and fails the run.
 
 Rules:
-- G001 HARD: marker skeleton of W FORM must match that of W TRANSL.
+- G001 HARD: marker skeleton of W FORM must match that of W TRANSL (SOFT when no morpheme of the word is glossed).
 - G002 SOFT: M-count vs. gloss-unit count implied by the W TRANSL.
 - G003 SOFT: internal '-' in an M FORM, except a POL-014 infix gap root.
 - G004 HARD: infix root reconstruction — '<X>' in a W FORM implies a root M.
@@ -84,6 +86,20 @@ def marker_skeleton(text: str | None) -> str:
     if not text:
         return ""
     return "".join(ch for ch in text if ch in MARKERS)
+
+
+def _lone_edge_sign(form: str) -> bool:
+    """True when ``form`` is one piece written with the sign that attaches it.
+
+    '=nami', 'mi-', '-an', 'ai=', '=dha.': a single '-' or '=' with no letter
+    or digit on one side of it. Such a word and a one-piece gloss describe one
+    unit each, so the sign is not a segmentation difference.
+    """
+    if marker_skeleton(form) not in ("-", "="):
+        return False
+    i = max(form.find("-"), form.find("="))
+    return (not any(ch.isalnum() for ch in form[:i])
+            or not any(ch.isalnum() for ch in form[i + 1:]))
 
 
 def _gloss_notation_text(text: str) -> str:
@@ -216,13 +232,22 @@ def g001_marker_skeleton_parity(
     path: Path,
     index=None,
 ) -> list[Finding]:
-    """G001 HARD: the notation of a W FORM must match that of its W TRANSL.
+    """G001 HARD: the notation of a W FORM must match that of its W TRANSL (also run by validate_glosses.py).
 
     Structural mismatch only: '~' is normalised to '-' before comparison, so
     a mere reduplication-vs-hyphen slip falls to G007 instead. A difference
     that survives that normalisation means the two tiers disagree about how
     many morphemes there are, or where the infix sits — a genuine alignment
     failure that invalidates the M tier beneath it.
+
+    Not compared: the sign at the edge of a one-piece word ('=nami', 'mi-')
+    whose gloss is one piece (maintainer, 2026-12-25: "these can be ignored.
+    Same number of unites in both.").
+
+    HARD when a morpheme of the word carries a gloss. SOFT when none does (no
+    M elements, or Ms without glosses): there is then no morpheme gloss for the
+    mismatch to invalidate (maintainer, 2026-12-25: "Delete the morpheme gloss
+    and raise a SOFT warning rather than HARD.").
     """
     findings: list[Finding] = []
     for w in tree.iter("W"):
@@ -234,13 +259,17 @@ def g001_marker_skeleton_parity(
         ts = marker_skeleton(_gloss_notation_text(transl))
         if fs.replace("~", "-") == ts.replace("~", "-"):
             continue
+        if not ts and _lone_edge_sign(form):
+            continue  # one piece on each side; the sign only says how the piece attaches
+        glossed_m = any(gloss_text(t) for m in w.findall("M") for t in m.findall("TRANSL"))
         findings.append(Finding(
             rule_id="G001",
-            severity=Severity.HARD,
+            severity=Severity.HARD if glossed_m else Severity.SOFT,
             message=(
                 f"W FORM {form!r} has notation {fs!r} but its TRANSL "
                 f"{transl!r} has notation {ts!r}; the text and gloss tiers "
                 "disagree about the morpheme segmentation"
+                + ("" if glossed_m else " (no morpheme of the word carries a gloss)")
             ),
             path=path,
             location=_loc(w),

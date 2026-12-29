@@ -381,7 +381,7 @@ def _w(wid, form, *glosses, standard=None):
     return f'<W id="{wid}"><FORM kindOf="original">{form}</FORM>{ms}</W>'
 
 
-def make_r7_corpus(tmp_path, words):
+def make_r7_corpus(tmp_path, words, extra_rules=()):
     d = tmp_path / "XML"
     d.mkdir(parents=True, exist_ok=True)
     (d / "a.xml").write_text(
@@ -390,7 +390,8 @@ def make_r7_corpus(tmp_path, words):
     t, r = tmp_path / "table.tsv", tmp_path / "rules.tsv"
     for path, head, rows in ((t, ["source_code", "count", "status", "standard", "basis", "notes",
                                   "language_overrides"], R7_TABLE),
-                             (r, ["pattern", "replacement", "description"], R7_RULES)):
+                             (r, ["pattern", "replacement", "description"],
+                              list(R7_RULES) + [list(x) + [""] for x in extra_rules])):
         with open(path, "w", newline="", encoding="utf-8") as h:
             w = csv.writer(h, delimiter="\t", lineterminator="\n")
             w.writerow(head)
@@ -440,6 +441,66 @@ def test_context_add_gives_voice_only_to_the_bare_word(tmp_path):
     root = ET.parse(d / "a.xml").getroot()
     originals = [tr.text for tr in root.iter("TRANSL") if tr.get("kindOf") == "original"]
     assert originals == ["say", "say", "AF", "say"]          # POL-036: originals untouched
+
+
+def _ww(wid, form, wgloss, pieces):
+    """A word with its own word-level gloss and one M per (form, gloss) piece."""
+    ms = "".join(f'<M id="{wid}m{i}"><FORM kindOf="original">{f}</FORM>'
+                 f'<TRANSL xml:lang="eng" kindOf="original">{g}</TRANSL></M>' for i, (f, g) in enumerate(pieces, 1))
+    return (f'<W id="{wid}"><FORM kindOf="original">{form}</FORM>'
+            f'<TRANSL xml:lang="eng" kindOf="original">{wgloss}</TRANSL>{ms}</W>')
+
+
+def test_context_add_writes_the_voice_on_the_word_gloss_too(tmp_path):
+    # maintainer 2026-12-24, "Case or Voice Label: Decisions" page, card wm-av ("Cause 1: the bare-verb rule writes
+    # (AV) on the morpheme gloss only"): chose "Also write (AV) on the word-level gloss (a change to a shared tool)".
+    d, t, r = make_r7_corpus(tmp_path, [
+        _ww("w1", "aya", "say", [("aya", "say")]),                        # one morpheme: word and morpheme alike
+        _ww("w2", "aya=anga", "say=COS", [("aya", "say"), ("=anga", "COS")]),   # the stem's piece of the word gloss
+        _ww("w3", "aya", "say", [("aya", "say"), ("", "AF")]),            # already voiced: neither level changes
+        _ww("w4", "aya=aya", "say=say", [("aya", "say"), ("=aya", "say")]),     # two pieces alike: each morpheme's own
+    ])
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    root = ET.parse(d / "a.xml").getroot()
+    words = {w.get("id"): [tr.text for tr in w.findall("TRANSL") if tr.get("kindOf") == "standard"]
+             for w in root.iter("W")}
+    assert words == {"w1": ["say(AV)"], "w2": ["say(AV)=COS"], "w3": ["say"], "w4": ["say(AV)=say(AV)"]}
+    assert m_standards(d)["w4m1"] == m_standards(d)["w4m2"] == ["say(AV)"]
+    assert m_standards(d)["w1m1"] == ["say(AV)"] and m_standards(d)["w2m1"] == ["say(AV)"]
+    originals = [tr.text for w in root.iter("W") for tr in w.findall("TRANSL") if tr.get("kindOf") == "original"]
+    assert originals == ["say", "say=COS", "say", "say=say"]              # POL-036: originals untouched
+
+
+def test_context_add_finds_a_word_whose_morphemes_carry_no_gloss(tmp_path):
+    # maintainer 2026-12-25, "Case or Voice Label: Decisions" page, card "28 Saisiyat words lost “(AV)” on their
+    # word-level standard gloss": chose "Make the rule also find a word that has no morpheme elements (a change to
+    # the shared tool apply_gloss_standard.py)". The rule's gloss is then looked for among the pieces of the word's
+    # own gloss, and the other gloss languages get the voice on the piece at the same position.
+    def word(wid, form, eng, zho, ms=""):
+        return (f'<W id="{wid}"><FORM kindOf="original">{form}</FORM>'
+                f'<TRANSL xml:lang="eng" kindOf="original">{eng}</TRANSL>'
+                f'<TRANSL xml:lang="zho" kindOf="original">{zho}</TRANSL>{ms}</W>')
+    bare = '<M id="{0}m{1}"><FORM kindOf="original">{2}</FORM></M>'
+    d, t, r = make_r7_corpus(tmp_path, [
+        word("w1", "aya", "say", "&lt;x&gt;說"),                              # no morpheme elements
+        word("w2", "ay-aya", "RED-say", "&lt;x&gt;重疊-說",                    # morphemes without glosses
+             bare.format("w2", 1, "ay") + bare.format("w2", 2, "aya")),
+        word("w3", "aya", "AF.say", "說"),                                    # already voiced: untouched
+        word("w4", "vaik", "say", "說"),                                      # other stem: untouched
+        word("w5", "aya", "say-say", "說-說"),                                # two pieces alike: left alone
+    ], extra_rules=[("say&=ay-aya", "CONTEXT-ADD→AV")])
+    p = run(d, t, r)
+    assert p.returncode == 0, p.stderr
+    root = ET.parse(d / "a.xml").getroot()
+    words = {w.get("id"): {tr.get("{http://www.w3.org/XML/1998/namespace}lang"): tr.text
+                           for tr in w.findall("TRANSL") if tr.get("kindOf") == "standard"}
+             for w in root.iter("W")}
+    assert words["w1"] == {"eng": "say(AV)", "zho": "<x>說(AV)"}
+    assert words["w2"] == {"eng": "RED-say(AV)", "zho": "<x>重疊-說(AV)"}
+    assert words["w3"] == {"eng": "say(AV)", "zho": "說"}     # the source's own AF, converted; nothing added to 說
+    assert words["w4"] == {"eng": "say", "zho": "說"}
+    assert words["w5"] == {"eng": "say-say", "zho": "說-說"}
 
 
 def test_redo_changed_replaces_tool_made_and_keeps_hand_made_standards(tmp_path):

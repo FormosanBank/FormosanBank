@@ -45,7 +45,9 @@ TYPO_CONDITIONS = [
     ('C3', 'The source left the code out where this morpheme has it at least 90% of the time elsewhere.'),
     ('C4', 'A correction recorded in the corpus\'s correction file, or a change ruled to be a typo.'),
     ('C5', 'The source file itself had a slip that was repaired in the original tier (only counted for corpora '
-           'whose source is a digital text, where a difference cannot be a scanning error).'),
+           'whose source is a digital text, where a difference cannot be a scanning error). This includes a `-` or `=` '
+           'corrected to the sign the language\'s reference grammar writes for that piece, in a gloss or in the word above '
+           'it, counted once per gloss (in any corpus).'),
 ]
 
 rows = list(csv.DictReader(open(a.out / 'rewrites.tsv', encoding='utf-8'), delimiter='\t'))

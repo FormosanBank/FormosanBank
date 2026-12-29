@@ -63,7 +63,7 @@ def test_interlinear_counts_and_positioned_text_boundaries() -> None:
 
     assert len(analyses) == 650
     assert len(words) == 3_477
-    assert sum(len(word.get("morphemes", [])) for word in words) == 5_052
+    assert sum(len(word.get("morphemes", [])) for word in words) == 5_062
 
     assert word_pairs(
         analyses, "song-2018-kanakanavu-S0029"
@@ -109,13 +109,31 @@ def test_embedded_quote_form_is_split_into_source_words() -> None:
 
 
 def test_dot_separated_source_glosses_still_build_morphemes() -> None:
+    # The gloss as the book prints it under S0226 word 1 (a period where the
+    # word has a hyphen) still splits into aligned morphemes.
+    printed = extract_interlinear.add_morphemes(
+        {
+            "form": "ma-cangcangarʉ=kara=kasu",
+            "gloss": "主事焦點.開心=是非疑問詞=你.主格",
+        }
+    )
+    assert [
+        (morpheme["form"], morpheme["gloss"]) for morpheme in printed["morphemes"]
+    ] == [
+        ("ma", "主事焦點."),
+        ("cangcangarʉ", "開心"),
+        ("=kara", "=是非疑問詞"),
+        ("=kasu", "=你.主格"),
+    ]
+    # The published ledger has the hyphen (gloss_sign_corrections.tsv).
     analyses = analyses_by_id()
     words = analyses["song-2018-kanakanavu-S0226"]["words"]  # type: ignore[index]
+    assert words[0]["gloss"] == "主事焦點-開心=是非疑問詞=你.主格"
     assert [
         (morpheme["form"], morpheme["gloss"])
         for morpheme in words[0]["morphemes"]
     ] == [
-        ("ma", "主事焦點."),
+        ("ma", "主事焦點-"),
         ("cangcangarʉ", "開心"),
         ("=kara", "=是非疑問詞"),
         ("=kasu", "=你.主格"),
@@ -179,11 +197,6 @@ def test_page_image_morpheme_overrides_are_exact_and_fail_closed() -> None:
             {"form": "ka", "gloss": "處在-"},
             {"form": "cangcangarʉ", "gloss": "重疊-快樂-"},
             {"form": "a", "gloss": "關係詞"},
-        ],
-        ("song-2018-kanakanavu-S0636", 4): [
-            {"form": "pa", "gloss": "使動-"},
-            {"form": "arivivini", "gloss": "跟隨在後"},
-            {"form": "ʉn", "gloss": None},
         ],
         ("song-2018-kanakanavu-S0678", 5): [
             {"form": "t-a", "gloss": None},
@@ -371,7 +384,7 @@ def test_generated_xml_respects_shared_segmentation_policy() -> None:
     morphemes = tree.findall(".//M")
 
     assert len(words) == 3_477
-    assert len(morphemes) == 5_052
+    assert len(morphemes) == 5_062
     assert any(
         "=" in (form.text or "")
         for word in words

@@ -241,30 +241,18 @@
                 <PHON kindOf="original">in</PHON>
                 <FORM kindOf="standard">in</FORM>
                 <PHON kindOf="standard">in</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="1_11_2">
                 <FORM kindOf="original">m:a</FORM>
                 <PHON kindOf="original">ma</PHON>
                 <FORM kindOf="standard">m:a</FORM>
                 <PHON kindOf="standard">ma</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">過去</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">PST</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">PA</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">PST/PFV</TRANSL>
             </M>
             <M id="1_11_3">
                 <FORM kindOf="original">podpod</FORM>
                 <PHON kindOf="original">p[o|u]ɖp[o|u]ɖ</PHON>
                 <FORM kindOf="standard">podpod</FORM>
                 <PHON kindOf="standard">p[o|u]ɖp[o|u]ɖ</PHON>
-                <TRANSL xml:lang="zho" kindOf="original">掉落</TRANSL>
-                <TRANSL xml:lang="zho" kindOf="standard">掉落</TRANSL>
-                <TRANSL xml:lang="eng" kindOf="original">drop</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">drop</TRANSL>
             </M>
         </W>
         <W id="1_12">
@@ -5596,18 +5584,18 @@
         <TRANSL xml:lang="zho">他們到了山裡，就採姑婆芋葉；他採到葉子後就擱在原採葉處，他採到第二片葉子時也擱在原採葉處</TRANSL>
         <TRANSL xml:lang="eng">When they got into the deep forest, they started to pick wild taro leaves, and each time he would leave it in the same place, and he did the same thing over and over.</TRANSL>
         <W id="17_1">
-            <FORM kindOf="original">s-om-ivoz</FORM>
+            <FORM kindOf="original">s&lt;om&gt;ivoz</FORM>
             <PHON kindOf="original">ʂ[o|u]miv[o|u]ʐ</PHON>
-            <FORM kindOf="standard">s-om-ivoz</FORM>
+            <FORM kindOf="standard">s&lt;om&gt;ivoz</FORM>
             <PHON kindOf="standard">ʂ[o|u]mif[o|u]r</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;潛入</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;潛入</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;slip_into</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;slip_into</TRANSL>
             <M id="17_1_1">
-                <FORM kindOf="original">om</FORM>
+                <FORM kindOf="original">-om-</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
-                <FORM kindOf="standard">om</FORM>
+                <FORM kindOf="standard">-om-</FORM>
                 <PHON kindOf="standard">[o|u]m</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
@@ -5615,10 +5603,10 @@
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="17_1_2">
-                <FORM kindOf="original">s:ivoz</FORM>
+                <FORM kindOf="original">s-ivoz</FORM>
                 <PHON kindOf="original">ʂiv[o|u]ʐ</PHON>
-                <FORM kindOf="standard">s:ivoz</FORM>
-                <PHON kindOf="standard">ʂif[o|u]r</PHON>
+                <FORM kindOf="standard">s-ivoz</FORM>
+                <PHON kindOf="standard">ɕif[o|u]r</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">潛入</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">潛入</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">slip_into</TRANSL>
@@ -8204,39 +8192,39 @@
             </M>
         </W>
         <W id="23_9">
-            <FORM kindOf="original">mi-s-in-aoli</FORM>
+            <FORM kindOf="original">mi-s&lt;in&gt;aoli</FORM>
             <PHON kindOf="original">miʂina[o|u]li</PHON>
-            <FORM kindOf="standard">mi-s-in-aoli</FORM>
+            <FORM kindOf="standard">mi-s&lt;in&gt;aoli</FORM>
             <PHON kindOf="standard">miɕina[o|u]li</PHON>
-            <TRANSL xml:lang="zho" kindOf="original">主焦&lt;過去&gt;返回</TRANSL>
-            <TRANSL xml:lang="zho" kindOf="standard">AV&lt;PST&gt;返回</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="original">AF&lt;PA&gt;return</TRANSL>
-            <TRANSL xml:lang="eng" kindOf="standard">AV&lt;PST/PFV&gt;return</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="original">主焦-&lt;過去&gt;返回</TRANSL>
+            <TRANSL xml:lang="zho" kindOf="standard">AV-&lt;PST&gt;返回</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">AF-&lt;PA&gt;return</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">AV-&lt;PST/PFV&gt;return</TRANSL>
             <M id="23_9_1">
-                <FORM kindOf="original">s</FORM>
-                <PHON kindOf="original">ʂ</PHON>
-                <FORM kindOf="standard">s</FORM>
-                <PHON kindOf="standard">ʂ</PHON>
+                <FORM kindOf="original">mi</FORM>
+                <PHON kindOf="original">mi</PHON>
+                <FORM kindOf="standard">mi</FORM>
+                <PHON kindOf="standard">mi</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">AF</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="23_9_2">
-                <FORM kindOf="original">mi:in</FORM>
-                <PHON kindOf="original">miin</PHON>
-                <FORM kindOf="standard">mi:in</FORM>
-                <PHON kindOf="standard">miin</PHON>
+                <FORM kindOf="original">-in-</FORM>
+                <PHON kindOf="original">in</PHON>
+                <FORM kindOf="standard">-in-</FORM>
+                <PHON kindOf="standard">in</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">過去</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">PST</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">PA</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">PST/PFV</TRANSL>
             </M>
             <M id="23_9_3">
-                <FORM kindOf="original">aoli</FORM>
-                <PHON kindOf="original">a[o|u]li</PHON>
-                <FORM kindOf="standard">aoli</FORM>
-                <PHON kindOf="standard">a[o|u]li</PHON>
+                <FORM kindOf="original">s-aoli</FORM>
+                <PHON kindOf="original">ʂa[o|u]li</PHON>
+                <FORM kindOf="standard">s-aoli</FORM>
+                <PHON kindOf="standard">ʂa[o|u]li</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">返回</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">返回</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">return</TRANSL>
@@ -13158,18 +13146,18 @@
             </M>
         </W>
         <W id="36_10">
-            <FORM kindOf="original">s-om-ibo</FORM>
+            <FORM kindOf="original">s&lt;om&gt;ibo</FORM>
             <PHON kindOf="original">ʂ[o|u]mib[o|u]</PHON>
-            <FORM kindOf="standard">s-om-ibo</FORM>
+            <FORM kindOf="standard">s&lt;om&gt;ibo</FORM>
             <PHON kindOf="standard">ʂ[o|u]mib[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;上山</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;上山</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;go_to_the_mountains</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;go_to_the_mountains</TRANSL>
             <M id="36_10_1">
-                <FORM kindOf="original">om</FORM>
+                <FORM kindOf="original">-om-</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
-                <FORM kindOf="standard">om</FORM>
+                <FORM kindOf="standard">-om-</FORM>
                 <PHON kindOf="standard">[o|u]m</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
@@ -13177,10 +13165,10 @@
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="36_10_2">
-                <FORM kindOf="original">s:ibo</FORM>
+                <FORM kindOf="original">s-ibo</FORM>
                 <PHON kindOf="original">ʂib[o|u]</PHON>
-                <FORM kindOf="standard">s:ibo</FORM>
-                <PHON kindOf="standard">ʂib[o|u]</PHON>
+                <FORM kindOf="standard">s-ibo</FORM>
+                <PHON kindOf="standard">ɕib[o|u]</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">上山</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">上山</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">go_to_the_mountains</TRANSL>
@@ -14570,18 +14558,18 @@
             </M>
         </W>
         <W id="40_11">
-            <FORM kindOf="original">s-om-ibo</FORM>
+            <FORM kindOf="original">s&lt;om&gt;ibo</FORM>
             <PHON kindOf="original">ʂ[o|u]mib[o|u]</PHON>
-            <FORM kindOf="standard">s-om-ibo</FORM>
+            <FORM kindOf="standard">s&lt;om&gt;ibo</FORM>
             <PHON kindOf="standard">ʂ[o|u]mib[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;上山</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;上山</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;go_to_the_mountains</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;go_to_the_mountains</TRANSL>
             <M id="40_11_1">
-                <FORM kindOf="original">om</FORM>
+                <FORM kindOf="original">-om-</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
-                <FORM kindOf="standard">om</FORM>
+                <FORM kindOf="standard">-om-</FORM>
                 <PHON kindOf="standard">[o|u]m</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
@@ -14589,10 +14577,10 @@
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="40_11_2">
-                <FORM kindOf="original">s:ibo</FORM>
+                <FORM kindOf="original">s-ibo</FORM>
                 <PHON kindOf="original">ʂib[o|u]</PHON>
-                <FORM kindOf="standard">s:ibo</FORM>
-                <PHON kindOf="standard">ʂib[o|u]</PHON>
+                <FORM kindOf="standard">s-ibo</FORM>
+                <PHON kindOf="standard">ɕib[o|u]</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">上山</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">上山</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">go_to_the_mountains</TRANSL>
@@ -14838,18 +14826,18 @@
             </M>
         </W>
         <W id="41_9">
-            <FORM kindOf="original">s-om-ibo</FORM>
+            <FORM kindOf="original">s&lt;om&gt;ibo</FORM>
             <PHON kindOf="original">ʂ[o|u]mib[o|u]</PHON>
-            <FORM kindOf="standard">s-om-ibo</FORM>
+            <FORM kindOf="standard">s&lt;om&gt;ibo</FORM>
             <PHON kindOf="standard">ʂ[o|u]mib[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;上山</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;上山</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;go_to_the_mountains</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;go_to_the_mountains</TRANSL>
             <M id="41_9_1">
-                <FORM kindOf="original">om</FORM>
+                <FORM kindOf="original">-om-</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
-                <FORM kindOf="standard">om</FORM>
+                <FORM kindOf="standard">-om-</FORM>
                 <PHON kindOf="standard">[o|u]m</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
@@ -14857,10 +14845,10 @@
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="41_9_2">
-                <FORM kindOf="original">s:ibo</FORM>
+                <FORM kindOf="original">s-ibo</FORM>
                 <PHON kindOf="original">ʂib[o|u]</PHON>
-                <FORM kindOf="standard">s:ibo</FORM>
-                <PHON kindOf="standard">ʂib[o|u]</PHON>
+                <FORM kindOf="standard">s-ibo</FORM>
+                <PHON kindOf="standard">ɕib[o|u]</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">上山</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">上山</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">go_to_the_mountains</TRANSL>
@@ -18068,18 +18056,18 @@
         <TRANSL xml:lang="zho">＂他們造好了船以後，就會舉行落成禮儀式；然後殺豬，邀請親朋好友共享，反正 ，怎麼說呢</TRANSL>
         <TRANSL xml:lang="eng">After they finish the boat, they will have a ceremony to celebrate its completion. They will kill pigs, ask their friends and family over, and I don't know how to describe it.</TRANSL>
         <W id="51_1">
-            <FORM kindOf="original">k-om-avos</FORM>
+            <FORM kindOf="original">k&lt;om&gt;avos</FORM>
             <PHON kindOf="original">k[o|u]mav[o|u]ʂ</PHON>
-            <FORM kindOf="standard">k-om-avos</FORM>
+            <FORM kindOf="standard">k&lt;om&gt;avos</FORM>
             <PHON kindOf="standard">k[o|u]maf[o|u]ʂ</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;結束</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;結束</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;end</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;end</TRANSL>
             <M id="51_1_1">
-                <FORM kindOf="original">om</FORM>
+                <FORM kindOf="original">-om-</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
-                <FORM kindOf="standard">om</FORM>
+                <FORM kindOf="standard">-om-</FORM>
                 <PHON kindOf="standard">[o|u]m</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
@@ -18087,9 +18075,9 @@
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="51_1_2">
-                <FORM kindOf="original">k:avos</FORM>
+                <FORM kindOf="original">k-avos</FORM>
                 <PHON kindOf="original">kav[o|u]ʂ</PHON>
-                <FORM kindOf="standard">k:avos</FORM>
+                <FORM kindOf="standard">k-avos</FORM>
                 <PHON kindOf="standard">kaf[o|u]ʂ</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">結束</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">結束</TRANSL>
@@ -24516,18 +24504,18 @@
             </M>
         </W>
         <W id="67_8">
-            <FORM kindOf="original">s-om-ibo</FORM>
+            <FORM kindOf="original">s&lt;om&gt;ibo</FORM>
             <PHON kindOf="original">ʂ[o|u]mib[o|u]</PHON>
-            <FORM kindOf="standard">s-om-ibo</FORM>
+            <FORM kindOf="standard">s&lt;om&gt;ibo</FORM>
             <PHON kindOf="standard">ʂ[o|u]mib[o|u]</PHON>
             <TRANSL xml:lang="zho" kindOf="original">&lt;主焦&gt;上山</TRANSL>
             <TRANSL xml:lang="zho" kindOf="standard">&lt;AV&gt;上山</TRANSL>
             <TRANSL xml:lang="eng" kindOf="original">&lt;AF&gt;go_to_the_mountains</TRANSL>
             <TRANSL xml:lang="eng" kindOf="standard">&lt;AV&gt;go_to_the_mountains</TRANSL>
             <M id="67_8_1">
-                <FORM kindOf="original">om</FORM>
+                <FORM kindOf="original">-om-</FORM>
                 <PHON kindOf="original">[o|u]m</PHON>
-                <FORM kindOf="standard">om</FORM>
+                <FORM kindOf="standard">-om-</FORM>
                 <PHON kindOf="standard">[o|u]m</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">主焦</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">AV</TRANSL>
@@ -24535,10 +24523,10 @@
             <TRANSL xml:lang="eng" kindOf="standard">AV</TRANSL>
             </M>
             <M id="67_8_2">
-                <FORM kindOf="original">s:ibo</FORM>
+                <FORM kindOf="original">s-ibo</FORM>
                 <PHON kindOf="original">ʂib[o|u]</PHON>
-                <FORM kindOf="standard">s:ibo</FORM>
-                <PHON kindOf="standard">ʂib[o|u]</PHON>
+                <FORM kindOf="standard">s-ibo</FORM>
+                <PHON kindOf="standard">ɕib[o|u]</PHON>
                 <TRANSL xml:lang="zho" kindOf="original">上山</TRANSL>
                 <TRANSL xml:lang="zho" kindOf="standard">上山</TRANSL>
                 <TRANSL xml:lang="eng" kindOf="original">go_to_the_mountains</TRANSL>

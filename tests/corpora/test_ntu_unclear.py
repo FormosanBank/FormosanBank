@@ -582,10 +582,11 @@ def test_rukai_question_pieces_are_unclear(texts):
 
 def test_small_cases_ruled_2026_10_18(sentences):
     """NTU Word Forms page, "Yes, all as proposed": ##sbsawan -> sbsawan; umah.- -> umah-,
-    ma-hini.- -> ma-hini-."""
+    ma-hini.- -> ma-hini- (since 2026-12-26 ma-hini: "Case or Voice Label: Decisions" page, round 14, card
+    r14-stray-sign-on-word, "Remove the edge sign from the word")."""
     want = {"sdqNr-childhood_micang 2020s_S_12_W17": "sbsawan",
             "skzyNr-sapat_Panay_S_15_W10": "umah-",
-            "skzyNr-sapat_Panay_S_44_W14": "ma-hini-"}
+            "skzyNr-sapat_Panay_S_44_W14": "ma-hini"}
     found = {w.get("id"): [_inner(f) for f in w.findall("FORM")] for s in sentences
              for w in s.findall("W") if w.get("id") in want}
     assert found == {k: [v, v] for k, v in want.items()}

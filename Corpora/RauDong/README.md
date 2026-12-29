@@ -62,13 +62,15 @@ prohibited without prior written permission.
 
 ## Notes and caveats
 
-- **Infixes are written with hyphens, not angle brackets.** The word tier
-  writes `k-om-an`, `s-in-avat`, `ni-t-om-agtag`; the morpheme tier splits
-  them into the infix and the root with `:` at the infixation point. This
-  differs from the FormosanBank convention (`k<om>an` at word level, `-` at
-  the infixation point) and is the reason 60 words report a mismatch between
-  their hyphen count and their morpheme count. Converting the notation is a
-  linguistic task that has not been done.
+- **Infixes.** The book prints an infixed word with hyphens over a gloss
+  with angle brackets (`k-om-an`, `<主焦>吃`). Here 55 such words carry the
+  angle brackets in the word FORM, as elsewhere in FormosanBank (`k<om>an`,
+  `ni-s<om>let`, `s<in>avat`); the sentence line keeps the book's hyphens.
+  The morpheme tier splits an infixed word into the infix and the root
+  (`-om-` and `k-an`). 9 words whose gloss has angle brackets keep the book's
+  hyphens in the word (`om-zaong`, `s-om-yak`, `mi-zo-z-óm-iak`,
+  `soma-s-om-ágpian`, `m-in-apo`, `m-in-a-podpod`, `am-ian` ×2, `k-omo-an`),
+  and their hyphen count does not match their gloss.
 - **9 words have a single `UNK` morpheme child** instead of an analysis, so
   their morpheme tier does not reconstruct the word: `ngomon-an`, `ngomon`,
   `mapa-sila-siláp-i`, `veza-no-dehdeh`, `vozovóza`,
@@ -78,9 +80,23 @@ prohibited without prior written permission.
 
 - **`-`** marks morpheme boundaries in the `original` tier at all three
   levels, and in the `standard` tier at word and morpheme level.
-- **`:`** marks the point of infixation inside an infixed root at morpheme
-  level. `k-om-an` 'eat (AF)' is two morphemes: `om` (AF) and `k:an` (eat).
+- **`<` `>`** mark an infix in a word FORM (`k<om>an`). At morpheme level
+  the infix is written between hyphens and the root has a hyphen at the point
+  of infixation: `k<om>an` 'eat (AF)' is two morphemes, `-om-` (AF) and
+  `k-an` (eat). The word rows are in `CodeAndDocs/gloss_sign_corrections.tsv`,
+  the morpheme rows in `CodeAndDocs/infix_notation.tsv`.
+- **`:`** stands at that point in five words whose analysis is left as the
+  source data has it (`k-omo-an`, `m-in-a-podpod`, `s-om-yak`,
+  `mi-zo-z-óm-iak`, `soma-s-om-ágpian`). The first two have no morpheme
+  glosses: their morphemes and the word gloss do not agree.
 
+- Six word glosses differ from the source in their brackets: the source
+  writes `om-avang` with the gloss `<主焦>-載`, brackets around a piece that
+  stands between hyphens in the word. The gloss here is `主焦-載` (four words;
+  the rows are in `CodeAndDocs/restored_word_glosses.tsv`). The glosses of
+  17 more words whose `om` or `ni-om` is a prefix lose the brackets in the
+  same way (`om-lavi` `<主焦>哭` is `主焦-哭`; `ni-om-inara` `過去<主焦>模仿` is
+  `過去-主焦-模仿`); their rows are in `CodeAndDocs/gloss_sign_corrections.tsv`.
 - **`UNK`** appears as a morpheme FORM and gloss in 9 places where the source
   gives no morpheme analysis for the word.
 - A handful of sentences contain Chinese words code-switched into the Yami
@@ -185,6 +201,11 @@ The steps it runs, in order:
 # 0. restore XML/ from the snapshot
 rm -rf XML && cp -r CodeAndDocs/pre_correction_snapshot/XML XML
 
+# 0b. infixed words written with angle brackets, prefix glosses without them,
+#     as listed in CodeAndDocs/gloss_sign_corrections.tsv (words) and
+#     CodeAndDocs/infix_notation.tsv (morphemes)
+python CodeAndDocs/apply_infix_notation.py --corpora_path XML
+
 # 1. canonicalize typography in the original tier
 python <bank>/QC/cleaning/clean_xml.py --corpora_path XML
 
@@ -197,6 +218,9 @@ python <bank>/QC/utilities/add_phonology.py --orthography Ortho94 --corpora_path
 
 # 4. unknown glosses -> <UNCLEAR/>, unknown sentence translation omitted
 python CodeAndDocs/apply_unclear_glosses.py --corpora_path XML
+
+# 4b. word glosses rewritten as listed in CodeAndDocs/restored_word_glosses.tsv
+python CodeAndDocs/restore_word_glosses.py --corpora_path XML
 ```
 
 **Step 0** deletes `XML/` and copies the snapshot in its place, so every run

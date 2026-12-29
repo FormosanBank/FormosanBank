@@ -69,6 +69,12 @@ with its token in the sentence FORM; ruling 2026-10-18), `drop_speaker_label_wor
 (a multi-speaker label such as `Y,M:` likewise; it runs after the words are
 numbered, so no other id moves) and
 `apply_prune_and_mirror.py` (see "Word and morpheme tiers" below),
+`join_clitic_words.py` (a clitic the source wrote as a word of its own is joined
+to its host, `pan =a`; the pairs are rows of `clitic_word_joins.tsv`; the
+clitic's W id is withdrawn and no other id moves; a row with sign `-` joins a
+word NTU typed in two cells, `ta` + `-qanas-an`, in the sentence FORM too),
+`remove_morpheme_glosses.py` (the words listed in `morpheme_glosses_removed.tsv`
+keep their word gloss and lose their morpheme glosses),
 `mark_original_glosses.py`, `align_ids.py` (keep ids stable against the
 published corpus, per POL-037), then `run_standard_and_phon.sh`, which
 builds the standard tier and both PHON tiers against **Ortho94** — the

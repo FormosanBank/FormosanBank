@@ -16,6 +16,7 @@ INPUT = CODE / "raw_data" / "reviewed_examples.tsv"
 MORPHEME_INPUT = CODE / "raw_data" / "reviewed_morpheme_alignments.tsv"
 VARIANT_INPUT = CODE / "raw_data" / "reviewed_variants.tsv"
 TRANSLATION_ALTERNATIVES = CODE / "raw_data" / "translation_alternatives.tsv"
+GLOSS_SIGN_CORRECTIONS = CODE / "gloss_sign_corrections.tsv"
 XML_NAME = "tsukida_2014_correlative_clauses_in_seediq.xml"
 XML_PATH = ROOT / "XML" / "Seediq" / XML_NAME
 # Records whose printed sentence (and, for 19a/19b, translation) brackets a relative
@@ -125,6 +126,31 @@ def read_translation_alternatives(
         if len(readings) < 2 or row["source_translation"] in table:
             raise ValueError(f"Bad translation-alternatives row: {row['source_translation']!r}")
         table[row["source_translation"]] = readings
+    return table
+
+
+def read_gloss_sign_corrections(
+    path: Path = GLOSS_SIGN_CORRECTIONS,
+) -> dict[str, tuple[str, str]]:
+    """Word glosses whose infix label the chapter prints between hyphens, and what is published.
+
+    One row per word gloss, named by the published W id: printed -> published, the two
+    differing only in hyphens and angle brackets (AV-talk -> <AV>talk). The maintainer's
+    decision and the grammar passage are quoted in each row's basis column.
+    """
+    table: dict[str, tuple[str, str]] = {}
+    for row in read_tsv(path):
+        bare = [re.sub(r"[-<>]", "", row[key]) for key in ("printed", "published")]
+        if (
+            row["tier"] != "gloss"
+            or row["language"] != "eng"
+            or row["element_id"] in table
+            or row["printed"] == row["published"]
+            or bare[0] != bare[1]
+            or not row["basis"]
+        ):
+            raise ValueError(f"gloss_sign_corrections.tsv: bad row for {row['element_id']}")
+        table[row["element_id"]] = (row["printed"], row["published"])
     return table
 
 
@@ -306,6 +332,8 @@ def add_word_structure(
     sentence: ET.Element,
     record: dict[str, str],
     reviewed: dict[tuple[str, int], dict[str, object]],
+    sign_corrections: dict[str, tuple[str, str]],
+    used_corrections: set[str],
 ) -> str:
     aligned_words, alignment_note = word_alignment(record)
     if not aligned_words:
@@ -317,9 +345,19 @@ def add_word_structure(
         form_element = ET.SubElement(word_element, "FORM", {"kindOf": "original"})
         morphemes = morpheme_alignment(record, word_index, word, gloss, reviewed)
         form_element.text = infix_brackets(word, [form for form, _ in morphemes])
-        # The word's standard gloss (infix glosses in angle brackets, LGR Rule 9) is written by the shared
-        # QC/glossing/apply_gloss_standard.py (INFIX-GLOSS-BRACKETS in the corpus's rules file), not here.
-        ET.SubElement(word_element, "TRANSL", {"xml:lang": "eng"}).text = gloss
+        # gloss_sign_corrections.tsv: the word gloss is published with the infix's label in angle
+        # brackets; the morpheme glosses are not changed. The word's standard gloss is written by the
+        # shared QC/glossing/apply_gloss_standard.py, not here.
+        word_gloss = gloss
+        if word_element.get("id") in sign_corrections:
+            printed, word_gloss = sign_corrections[word_element.get("id")]
+            if gloss != printed:
+                raise ValueError(
+                    f"Gloss sign correction for {word_element.get('id')} expected the gloss "
+                    f"{printed!r}, found {gloss!r}"
+                )
+            used_corrections.add(word_element.get("id"))
+        ET.SubElement(word_element, "TRANSL", {"xml:lang": "eng"}).text = word_gloss
         for morpheme_index, (form_part, gloss_part) in enumerate(
             morphemes, start=1
         ):
@@ -341,6 +379,8 @@ def build_tree(records: list[dict[str, str]]) -> ET.ElementTree:
     reviewed_morphemes = read_morpheme_alignments()
     alternatives = read_translation_alternatives()
     used_alternatives: set[str] = set()
+    sign_corrections = read_gloss_sign_corrections()
+    used_corrections: set[str] = set()
     bracketed = {r["id"] for r in records if "[" in r["original"] or "]" in r["original"]}
     if bracketed != BRACKETED_FORMS:
         raise ValueError(f"Bracketed records changed: {sorted(bracketed ^ BRACKETED_FORMS)}")
@@ -392,7 +432,7 @@ def build_tree(records: list[dict[str, str]]) -> ET.ElementTree:
                 sentence, "TRANSL", {"xml:lang": "eng", "ver": "alt"}
             ).text = record["translation_alt"]
         record["word_structure"] = add_word_structure(
-            sentence, record, reviewed_morphemes
+            sentence, record, reviewed_morphemes, sign_corrections, used_corrections
         )
     used_alignments = {
         (record["id"], word_index)
@@ -404,6 +444,11 @@ def build_tree(records: list[dict[str, str]]) -> ET.ElementTree:
     }
     if used_alignments != set(reviewed_morphemes):
         raise ValueError("Reviewed morpheme alignment table has unused rows")
+    if used_corrections != set(sign_corrections):
+        raise ValueError(
+            "gloss_sign_corrections.tsv names words that are not in the corpus: "
+            f"{sorted(set(sign_corrections) - used_corrections)}"
+        )
     if used_alternatives != set(alternatives):
         raise ValueError("Translation-alternatives table has unused rows")
     ET.indent(root, space="    ")

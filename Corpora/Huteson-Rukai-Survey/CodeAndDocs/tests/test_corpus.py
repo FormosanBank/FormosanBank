@@ -89,14 +89,14 @@ class CorpusRegressionTests(unittest.TestCase):
         self.assertEqual([w.get("id") for w in marked], ["S_tona_014_W_002"])
         self.assertIn("inferred", marked[0].find("TRANSL").get("notes"))
 
-    def test_tona_nine_preserves_boundary_without_guessing_morpheme_meanings(self):
+    def test_tona_nine_glosses_kake_and_marks_a_as_unknown(self):
         s = self.sentences["S_tona_009"]
         self.assertEqual(s.findtext("FORM[@kindOf='original']"), "akakə ka wakanə na bələbələ.")
         w = s.find("W")
         self.assertEqual(w.findtext("FORM[@kindOf='original']"), "a-kakə")
-        self.assertEqual(w.findtext("TRANSL"), "1S.TOP")
+        self.assertEqual(w.findtext("TRANSL"), "UNK-1S.NOM")
+        self.assertEqual([m.findtext("TRANSL") for m in w.findall("M")], ["UNK", "1S.NOM"])
         self.assertEqual([m.findtext("FORM[@kindOf='original']") for m in w.findall("M")], ["a", "kakə"])
-        self.assertFalse(w.findall("M/TRANSL"))
 
     def test_tona_four_follows_the_two_column_gloss(self):
         """The page 42 gloss line has two columns, very and fat, so the source

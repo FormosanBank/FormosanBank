@@ -216,3 +216,146 @@ def test_amis_sakizaya_pi_forms_without_a_non_actor_voice_are_never_flagged():
         assert not N.genitive_is_no_evidence(_wd("pi-nanum-an", [("pi", "LV"), ("nanum", "water"), ("an", "LV")], L), L)
         assert not N.genitive_is_no_evidence(_wd("mi-palo", [("mi", "AV"), ("palo", "hit")], L), L)   # no pi-
     assert not N.genitive_is_no_evidence(_wd("pi-palo", [("pi", "PI"), ("palo", "hit")], "ckv"), "ckv")   # other languages
+
+
+# ---- maintainer 2026-12-26: "for clitics, we treat them as attached to their headword even if they are spelled as
+# distinct. The `=` in either the FORM or the gloss should tell us that it is a clitic and what it is attached to (which
+# side the = is on tells us attachment direction)." / "In all these cases, adjust for the fact that the clitic may be in
+# the same W as the headword or may be in an adjacent W." / '=' at both ends: "that's just an error that should be
+# addressed" (so: an ordinary word).
+def _ws(*words, lang="tay"):
+    return [{"id": f"W{k}", "form": f, "gloss": g, "morphs": [], "lang": lang, "_v": None, "tiers": [(g, "")]}
+            for k, (f, g) in enumerate(words)]
+
+
+VERB = ("kita-un", "see-PV")
+# what stands between the verb and the words a test looks for -> is it part of the verb?
+AFTER_VERB = {
+    "clitic inside the verb's W": ([("kita-un=ku", "see-PV=1SG.NOM")], True),
+    "clitic word, = on the form": ([VERB, ("=ku", "1SG.NOM")], True),
+    "clitic word, = on the form and the gloss": ([VERB, ("=ku", "=1SG.NOM")], True),
+    "clitic word, = only on the gloss": ([VERB, ("ku", "=1SG.NOM")], True),
+    "two clitic words": ([VERB, ("=cu", "=COS"), ("ku", "=1SG.NOM")], True),
+    "= at both ends of the form": ([VERB, ("=ku=", "1SG.NOM")], False),
+    "= at both ends of the gloss": ([VERB, ("ku", "=1SG.NOM=")], False),
+    "form and gloss point opposite ways": ([VERB, ("=ku", "1SG.NOM=")], False),
+    "ordinary word": ([VERB, ("ku", "1SG.NOM")], False),
+}
+
+
+@pytest.mark.parametrize("case", AFTER_VERB)
+def test_next_word_tests_and_windows_step_over_enclitic_words(case):
+    start, attached = AFTER_VERB[case]
+    # C: a genitive pronoun is the next word
+    assert ("C" in N.fire(_ws(*start, ("nya'", "3SG.GEN")), 0, "tay")) is attached
+    # D, E, W1: a genitive case marker is the next word / within 1 word; then a nominative
+    f = N.fire(_ws(*start, ("na", "GEN"), ("laqi", "child"), ("qu", "NOM"), ("tali", "Tali")), 0, "tay")
+    assert [t in f for t in ("D", "E", "W1", "W1x")] == [attached] * 4
+    assert "W2" in f                                    # two words away at most, either way
+    # W2: the genitive is two words after the verb
+    f = N.fire(_ws(*start, ("laqi", "child"), ("na", "GEN")), 0, "tay")
+    assert ("W2" in f, "W2x" in f, "W1" in f) == (attached, attached, False)
+
+
+def test_without_any_word_in_between_the_tests_fire_as_before():
+    assert {"C", "W1"} <= N.fire(_ws(VERB, ("nya'", "3SG.GEN")), 0, "tay")
+    assert {"D", "E", "W1"} <= N.fire(_ws(VERB, ("na", "GEN"), ("laqi", "child"), ("qu", "NOM"), ("tali", "Tali")), 0, "tay")
+
+
+BEFORE_VERB = {
+    "proclitic inside the verb's W": ([("ana=kita-un", "even=see-PV")], True),
+    "proclitic word, = on the form": ([("ana=", "even"), VERB], True),
+    "proclitic word, = only on the gloss": ([("ana", "even="), VERB], True),
+    "= at both ends of the form": ([("=ana=", "even"), VERB], False),
+    "ordinary word": ([("ana", "even"), VERB], False),
+}
+
+
+@pytest.mark.parametrize("case", BEFORE_VERB)
+def test_previous_word_tests_step_over_proclitic_words(case):
+    end, attached = BEFORE_VERB[case]
+    ws = _ws(("na", "GEN"), *end)
+    f = N.fire(ws, len(ws) - 1, "tay")
+    assert ("P1" in f, "W1" in f) == (attached, attached)
+    assert {"P2", "W2", "PA"} <= f
+
+
+@pytest.mark.parametrize("pron, attached", [(("ku=", "1SG.GEN"), True), (("ku", "1SG.GEN="), True),
+                                            (("=ku=", "1SG.GEN"), False), (("ku", "1SG.GEN"), False)])
+def test_a_proclitic_word_on_the_following_noun_is_not_the_next_word(pron, attached):
+    """A genitive pronoun written as a proclitic of the noun after the verb is part of that noun: test C ("the next
+    word is a genitive pronoun") reads the noun, as it does for ku=laqi in one W; the window still sees the genitive."""
+    f = N.fire(_ws(VERB, pron, ("laqi", "child")), 0, "tay")
+    assert ("C" in f) is (not attached) and "W1" in f
+    one_w = dict(_ws(("ku=laqi", None))[0], morphs=[("ku=", "1SG.GEN"), ("laqi", "child")])   # the same in one W
+    assert "C" not in N.fire(_ws(VERB) + [one_w], 0, "tay")
+
+
+@pytest.mark.parametrize("clitic, on_the_verb", [(("=mu", "1SG.GEN"), True), (("mu", "=1SG.GEN"), True),
+                                                 (("=mu=", "1SG.GEN"), False), (("mu", "1SG.GEN"), False)])
+def test_genitive_enclitic_word_is_read_on_the_verb_not_as_the_next_word(clitic, on_the_verb):
+    f = N.fire(_ws(VERB, clitic), 0, "tay")
+    assert ("A" in f, "C" in f) == (on_the_verb, not on_the_verb)
+    assert "A" in N.fire(_ws(("kita-un=mu", "see-PV=1SG.GEN")), 0, "tay")
+
+
+@pytest.mark.parametrize("case", AFTER_VERB)
+def test_truku_oblique_window_does_not_count_clitic_words(case):
+    """Truku: an oblique pronoun within 3 words after the verb. Three ordinary words fill the window; a clitic word
+    among them (here: on the verb) takes no place."""
+    start, attached = AFTER_VERB[case]
+    ws = _ws(*start, ("ka", "NOM"), ("laqi", "child"), ("knan", "1SG.OBL"), lang="Truku")
+    ws2, i = N.attach_clitics(ws, 0)
+    assert bool(N.rule_O(ws2, i, "Truku")) is (attached or len(start) == 1)
+    far = _ws(*start, ("ka", "NOM"), ("laqi", "child"), ("bubu", "mother"), ("knan", "1SG.OBL"), lang="Truku")
+    far2, i = N.attach_clitics(far, 0)
+    assert N.rule_O(far2, i, "Truku") == []
+
+
+def test_clitic_side():
+    side = lambda f, g: N.clitic_side({"form": f, "gloss": g})   # noqa: E731
+    assert [side("=ku", "1SG.NOM"), side("ku", "=1SG.NOM"), side("=ku", None), side("=nami.", "=1PL.GEN")] == ["before"] * 4
+    assert [side("na=", "IRR"), side("na", "IRR="), side("na=", None)] == ["after"] * 3
+    assert [side("ku", "1SG.NOM"), side("laqi=na", "child=3SG.GEN"), side(None, None)] == [None] * 3
+    assert [side("=ku=", "1SG.NOM"), side("ku", "=1SG.NOM="), side("=", "x"), side("=ku", "1SG.NOM=")] == [None] * 4
+
+
+def test_attach_clitics_folds_clitic_words_into_their_host():
+    ws = _ws(("na=", "IRR="), ("m-usa", "AV-go"), ("=cu", "=COS"), ("=ku", "=1SG.NOM"), ("laqi", "child"))
+    out, i = N.attach_clitics(ws, 4)
+    assert [w["form"] for w in out] == ["m-usa", "laqi"] and i == 1
+    assert out[0]["morphs"] == [("na=", "IRR="), ("m-usa", "AV-go"), ("=cu", "=COS"), ("=ku", "=1SG.NOM")]
+    assert out[1] is ws[4]
+    assert N.clitic_tail(ws, 1) == ws[2:4] and N.clitic_tail(ws, 0) == []
+    # the word being tested is never folded into another word; a clitic word after it is still its clitic
+    out, i = N.attach_clitics(ws, 2)
+    assert [w["form"] for w in out] == ["m-usa", "=cu", "laqi"] and i == 1
+    assert out[1]["morphs"] == [("=cu", "=COS"), ("=ku", "=1SG.NOM")]
+    # no host: an enclitic word first in the sentence, a proclitic word last, stay words
+    lone = _ws(("=ku", "=1SG.NOM"), ("m-usa", "AV-go"), ("na=", "IRR="))
+    assert N.attach_clitics(lone, 1) == (lone, 1)
+    # no clitic word: the very same list comes back
+    plain = _ws(VERB, ("na", "GEN"), ("laqi", "child"))
+    assert N.attach_clitics(plain, 0)[0] is plain
+
+
+def test_attach_clitics_keeps_the_hosts_own_morphemes():
+    host = {"id": "W0", "form": "m-kan", "gloss": "AV-eat", "morphs": [("m", "AV"), ("kan", "eat")], "lang": "Truku", "_v": None}
+    out, _ = N.attach_clitics([host, _ws(("=ku", "=1SG.NOM"))[0]], 0)
+    assert out[0]["morphs"] == [("m", "AV"), ("kan", "eat"), ("=ku", "=1SG.NOM")] and host["morphs"] == [("m", "AV"), ("kan", "eat")]
+
+
+def test_gloss_only_clitic_after_a_nominalised_word_is_hidden():
+    ws = [_wd("matas", [("matas", "write(AV)")], "Truku"),
+          _wd("rnisuh", [("r", ""), ("n", "<NMLZ>"), ("isuh", "brush")], "Truku"),
+          dict(_wd("mu", [("mu", "1SG.GEN")], "Truku"), gloss="=1SG.GEN")]
+    assert N.mask_nmlz(ws, 0, "Truku")[2]["morphs"] == [("mu", "1SG.POSSR")]
+
+
+def test_detect_reads_a_case_marker_after_a_clitic_word(tmp_path):
+    rel = _file(tmp_path, "Corpora/Toy/XML/Seediq/clitic.xml", "trv", [
+        ("S1", [("S1W1", "kita-an", "see-LV"), ("S1W2", "=ku", "=1SG.NOM"), ("S1W3", "na", "GEN"), ("S1W4", "laqi", "child")]),
+        ("S2", [("S2W1", "kita-an", "see-LV"), ("S2W2", "ku", "1SG.NOM"), ("S2W3", "na", "GEN"), ("S2W4", "laqi", "child")]),
+        ("S3", [("S3W1", "kita-an", "see-LV"), ("S3W2", "=na", "=3SG.GEN"), ("S3W3", "laqi", "child")])])
+    out = N.detect(_rows((rel, "S1W1"), (rel, "S2W1"), (rel, "S3W1")), tmp_path, MODEL)
+    assert [r["tests_fired"] for r in out] == ["D", "", "A"]
