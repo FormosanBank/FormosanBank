@@ -101,6 +101,10 @@ finish_tiers() {     # $1 = work dir, $2 = subcorpus name (for report file names
   TAIL=40 run "remove_morpheme_glosses" "$PIPE/remove_morpheme_glosses.py" --xml_dir "$W"
   run_opt "mark_original_glosses"   "$SCR/mark_original_glosses.py" --xml-dir "$W"
   run "align_ids"                  "$PIPE/align_ids.py" --xml_dir "$W"
+  # Words whose cut differs from NTU's: the parse register (POLICIES.md, "Changing how a word is cut into
+  # morphemes"). It changes the original tier, so it runs here, once the ids are final and before the standard tier.
+  TAIL=40 run "parse register" "$BANK/QC/glossing/apply_parse_register.py" --path "$W" \
+      --registry "$BANK/Glossing/ParseRegister/NTUFormosanCorpus.tsv" --prefix "$SUB/" --write
   step "standard tier + PHON (Ortho94)"
   "$PIPE/run_standard_and_phon.sh" "$W" "$CTABLES" 2>&1 | tail -4
 }

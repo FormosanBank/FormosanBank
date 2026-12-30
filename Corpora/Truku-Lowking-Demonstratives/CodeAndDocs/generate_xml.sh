@@ -62,6 +62,10 @@ before_sha="$( [ -f "$XML_FILE" ] && sha256sum "$XML_FILE" | cut -d' ' -f1 || tr
 
 # 3-6. The shared tools.
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path XML
+# Words whose cut differs from the source: the parse register (POLICIES.md, "Changing how a word is cut into
+# morphemes"). It changes the original tier, so it runs before the cleaner and standardization.
+"$PY" "$FB/QC/glossing/apply_parse_register.py" --path XML \
+    --registry "$FB/Glossing/ParseRegister/Truku-Lowking-Demonstratives.tsv" --write
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path XML
 if [ -f XML/cleaner_warnings.csv ]; then mv XML/cleaner_warnings.csv "$LOG_DIR/cleaner_warnings.csv"; fi
 "$PY" "$FB/QC/utilities/standardize.py" \

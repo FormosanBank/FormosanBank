@@ -66892,6 +66892,12 @@
             <FORM kindOf="standard">nu</FORM>
             <PHON kindOf="standard">nu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">if or when (in future)</TRANSL>
+            <M id="S171_1W1M1">
+                <FORM kindOf="original">nu</FORM>
+                <PHON kindOf="original">nu</PHON>
+                <FORM kindOf="standard">nu</FORM>
+                <PHON kindOf="standard">nu</PHON>
+            </M>
         </W>
         <W id="S171_1W2">
             <FORM kindOf="original">marekasuqelam</FORM>
@@ -66899,6 +66905,12 @@
             <FORM kindOf="standard">marekasuqelam</FORM>
             <PHON kindOf="standard">maRəkasuqəɣam</PHON>
             <TRANSL xml:lang="eng" kindOf="original">the root is qelam 'to hate, to dislike', bound; the most common form is suqelam. mare- is a prefix that indicates a mutual condition or reciprocity; marecekelj or maresaladj means husband and wife with cekelj or saladj meaning spouse. ka- is a prefix used as pro forma with negative construction. together, mare-ka-suqelam means to hate each other.</TRANSL>
+            <M id="S171_1W2M1">
+                <FORM kindOf="original">marekasuqelam</FORM>
+                <PHON kindOf="original">maRəkasuqəɣam</PHON>
+                <FORM kindOf="standard">marekasuqelam</FORM>
+                <PHON kindOf="standard">maRəkasuqəɣam</PHON>
+            </M>
         </W>
         <W id="S171_1W3">
             <FORM kindOf="original">a</FORM>
@@ -66906,6 +66918,12 @@
             <FORM kindOf="standard">a</FORM>
             <PHON kindOf="standard">a</PHON>
             <TRANSL xml:lang="eng" kindOf="original">ligature</TRANSL>
+            <M id="S171_1W3M1">
+                <FORM kindOf="original">a</FORM>
+                <PHON kindOf="original">a</PHON>
+                <FORM kindOf="standard">a</FORM>
+                <PHON kindOf="standard">a</PHON>
+            </M>
         </W>
         <W id="S171_1W4">
             <FORM kindOf="original">paqulid</FORM>
@@ -66913,13 +66931,33 @@
             <FORM kindOf="standard">paqulid</FORM>
             <PHON kindOf="standard">paquɣid</PHON>
             <TRANSL xml:lang="eng" kindOf="original">the root is -qulid 'true, truthful, sincere'. [pa-qulid] means really.</TRANSL>
+            <M id="S171_1W4M1">
+                <FORM kindOf="original">paqulid</FORM>
+                <PHON kindOf="original">paquɣid</PHON>
+                <FORM kindOf="standard">paqulid</FORM>
+                <PHON kindOf="standard">paquɣid</PHON>
+            </M>
         </W>
         <W id="S171_1W5">
-            <FORM kindOf="original">kemuda</FORM>
+            <FORM kindOf="original" notes="source writes this word kemuda; eng the root is -kuda 'rule, work, result, what happens'. [k-em-uda] means how, actor voice (AV).">k&lt;em&gt;uda</FORM>
             <PHON kindOf="original">kəmuda</PHON>
-            <FORM kindOf="standard">kemuda</FORM>
+            <FORM kindOf="standard">k&lt;em&gt;uda</FORM>
             <PHON kindOf="standard">kəmuda</PHON>
-            <TRANSL xml:lang="eng" kindOf="original">the root is -kuda 'rule, work, result, what happens'. [k-em-uda] means how, actor voice (AV).</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">&lt;AV&gt;result</TRANSL>
+            <M id="S171_1W5M1">
+                <FORM kindOf="original">-em-</FORM>
+                <PHON kindOf="original">əm</PHON>
+                <FORM kindOf="standard">-em-</FORM>
+                <PHON kindOf="standard">əm</PHON>
+                <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
+            </M>
+            <M id="S171_1W5M2">
+                <FORM kindOf="original">kuda</FORM>
+                <PHON kindOf="original">kuda</PHON>
+                <FORM kindOf="standard">kuda</FORM>
+                <PHON kindOf="standard">kuda</PHON>
+                <TRANSL xml:lang="eng" kindOf="original">result</TRANSL>
+            </M>
         </W>
         <W id="S171_1W6">
             <FORM kindOf="original">a</FORM>
@@ -66927,6 +66965,12 @@
             <FORM kindOf="standard">a</FORM>
             <PHON kindOf="standard">a</PHON>
             <TRANSL xml:lang="eng" kindOf="original">ligature</TRANSL>
+            <M id="S171_1W6M1">
+                <FORM kindOf="original">a</FORM>
+                <PHON kindOf="original">a</PHON>
+                <FORM kindOf="standard">a</FORM>
+                <PHON kindOf="standard">a</PHON>
+            </M>
         </W>
         <W id="S171_1W7">
             <FORM kindOf="original">maljaljungu</FORM>
@@ -66934,6 +66978,12 @@
             <FORM kindOf="standard">maljaljungu</FORM>
             <PHON kindOf="standard">maʎaʎuŋu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">compund (malja + ljungu 'beside'), to get along. malja is another prefix that indicates reciprocity (each other) when used with another word; therefore, maljaljungu to be beside each other, to get along.</TRANSL>
+            <M id="S171_1W7M1">
+                <FORM kindOf="original">maljaljungu</FORM>
+                <PHON kindOf="original">maʎaʎuŋu</PHON>
+                <FORM kindOf="standard">maljaljungu</FORM>
+                <PHON kindOf="standard">maʎaʎuŋu</PHON>
+            </M>
         </W>
     </S>
     <S id="S170_1" audio_url="https://www.youtube.com/embed/a546UkQRtrw?feature=player_embedded" source="https://yeddapalemeq.blogspot.com/2020/08/paiwan-every-day-170-anema-kudakudain.html">
@@ -67790,6 +67840,12 @@
             <FORM kindOf="standard">gacel</FORM>
             <PHON kindOf="standard">gaʦəɣ</PHON>
             <TRANSL xml:lang="eng" kindOf="original">to itch</TRANSL>
+            <M id="S157_1W1M1">
+                <FORM kindOf="original">gacel</FORM>
+                <PHON kindOf="original">gaʦəɣ</PHON>
+                <FORM kindOf="standard">gacel</FORM>
+                <PHON kindOf="standard">gaʦəɣ</PHON>
+            </M>
         </W>
         <W id="S157_1W2">
             <FORM kindOf="original">a</FORM>
@@ -67797,6 +67853,12 @@
             <FORM kindOf="standard">a</FORM>
             <PHON kindOf="standard">a</PHON>
             <TRANSL xml:lang="eng" kindOf="original">case marker for the nominative subject</TRANSL>
+            <M id="S157_1W2M1">
+                <FORM kindOf="original">a</FORM>
+                <PHON kindOf="original">a</PHON>
+                <FORM kindOf="standard">a</FORM>
+                <PHON kindOf="standard">a</PHON>
+            </M>
         </W>
         <W id="S157_1W3">
             <FORM kindOf="original">kinacavacavan</FORM>
@@ -67804,6 +67866,12 @@
             <FORM kindOf="standard">kinacavacavan</FORM>
             <PHON kindOf="standard">kinaʦavaʦavan</PHON>
             <TRANSL xml:lang="eng" kindOf="original">the root is "cavacavan" (body). [kina-cavacavan] also means body.</TRANSL>
+            <M id="S157_1W3M1">
+                <FORM kindOf="original">kinacavacavan</FORM>
+                <PHON kindOf="original">kinaʦavaʦavan</PHON>
+                <FORM kindOf="standard">kinacavacavan</FORM>
+                <PHON kindOf="standard">kinaʦavaʦavan</PHON>
+            </M>
         </W>
         <W id="S157_1W4">
             <FORM kindOf="original">nimadju</FORM>
@@ -67811,7 +67879,14 @@
             <FORM kindOf="standard">nimadju</FORM>
             <PHON kindOf="standard">nimaɉu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">his or her, genitive personal pronoun</TRANSL>
-        <TRANSL xml:lang="eng" kindOf="standard">GEN</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="standard">GEN</TRANSL>
+            <M id="S157_1W4M1">
+                <FORM kindOf="original">nimadju</FORM>
+                <PHON kindOf="original">nimaɉu</PHON>
+                <FORM kindOf="standard">nimadju</FORM>
+                <PHON kindOf="standard">nimaɉu</PHON>
+            <TRANSL xml:lang="eng" kindOf="standard">GEN</TRANSL>
+            </M>
         </W>
         <W id="S157_1W5">
             <FORM kindOf="original">nu</FORM>
@@ -67819,13 +67894,33 @@
             <FORM kindOf="standard">nu</FORM>
             <PHON kindOf="standard">nu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">if, when</TRANSL>
+            <M id="S157_1W5M1">
+                <FORM kindOf="original">nu</FORM>
+                <PHON kindOf="original">nu</PHON>
+                <FORM kindOf="standard">nu</FORM>
+                <PHON kindOf="standard">nu</PHON>
+            </M>
         </W>
         <W id="S157_1W6">
-            <FORM kindOf="original">keman</FORM>
+            <FORM kindOf="original" notes="source writes this word keman; eng the root is &quot;kan&quot; (eat). [k-em-an] means eat, AV (actor voice).">k&lt;em&gt;an</FORM>
             <PHON kindOf="original">kəman</PHON>
-            <FORM kindOf="standard">keman</FORM>
+            <FORM kindOf="standard">k&lt;em&gt;an</FORM>
             <PHON kindOf="standard">kəman</PHON>
-            <TRANSL xml:lang="eng" kindOf="original">the root is "kan" (eat). [k-em-an] means eat, AV (actor voice).</TRANSL>
+            <TRANSL xml:lang="eng" kindOf="original">&lt;AV&gt;eat</TRANSL>
+            <M id="S157_1W6M1">
+                <FORM kindOf="original">-em-</FORM>
+                <PHON kindOf="original">əm</PHON>
+                <FORM kindOf="standard">-em-</FORM>
+                <PHON kindOf="standard">əm</PHON>
+                <TRANSL xml:lang="eng" kindOf="original">AV</TRANSL>
+            </M>
+            <M id="S157_1W6M2">
+                <FORM kindOf="original">kan</FORM>
+                <PHON kindOf="original">kan</PHON>
+                <FORM kindOf="standard">kan</FORM>
+                <PHON kindOf="standard">kan</PHON>
+                <TRANSL xml:lang="eng" kindOf="original">eat</TRANSL>
+            </M>
         </W>
         <W id="S157_1W7">
             <FORM kindOf="original">timadju</FORM>
@@ -67833,6 +67928,12 @@
             <FORM kindOf="standard">timadju</FORM>
             <PHON kindOf="standard">timaɉu</PHON>
             <TRANSL xml:lang="eng" kindOf="original">he or she, neutral personal pronoun</TRANSL>
+            <M id="S157_1W7M1">
+                <FORM kindOf="original">timadju</FORM>
+                <PHON kindOf="original">timaɉu</PHON>
+                <FORM kindOf="standard">timadju</FORM>
+                <PHON kindOf="standard">timaɉu</PHON>
+            </M>
         </W>
         <W id="S157_1W8">
             <FORM kindOf="original">tua</FORM>
@@ -67840,6 +67941,12 @@
             <FORM kindOf="standard">tua</FORM>
             <PHON kindOf="standard">tua</PHON>
             <TRANSL xml:lang="eng" kindOf="original">oblique case marker for a specific common pronoun</TRANSL>
+            <M id="S157_1W8M1">
+                <FORM kindOf="original">tua</FORM>
+                <PHON kindOf="original">tua</PHON>
+                <FORM kindOf="standard">tua</FORM>
+                <PHON kindOf="standard">tua</PHON>
+            </M>
         </W>
         <W id="S157_1W9">
             <FORM kindOf="original">quzang</FORM>
@@ -67847,6 +67954,12 @@
             <FORM kindOf="standard">quzang</FORM>
             <PHON kindOf="standard">quzaŋ</PHON>
             <TRANSL xml:lang="eng" kindOf="original">shrimp, shrimps</TRANSL>
+            <M id="S157_1W9M1">
+                <FORM kindOf="original">quzang</FORM>
+                <PHON kindOf="original">quzaŋ</PHON>
+                <FORM kindOf="standard">quzang</FORM>
+                <PHON kindOf="standard">quzaŋ</PHON>
+            </M>
         </W>
     </S>
     <S id="S156_1" audio_url="https://www.youtube.com/embed/7AQrUpsEBu4?feature=player_embedded" source="https://yeddapalemeq.blogspot.com/2020/08/paiwan-every-day-156-pangac.html">
