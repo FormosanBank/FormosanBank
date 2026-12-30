@@ -61,6 +61,8 @@ before_sha="$( [ -f "$XML_FILE" ] && sha256sum "$XML_FILE" | cut -d' ' -f1 || tr
 "$PY" "$HERE/apply_clitic_merges.py"
 
 # 3-6. The shared tools.
+# Commas off the end of word and morpheme FORMs (maintainer, 2026-12-30: "Definitely get rid of the commas.").
+"$PY" "$FB/QC/cleaning/strip_word_punctuation.py" --corpora_path XML --chars ","
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path XML
 # Words whose cut differs from the source: the parse register (POLICIES.md, "Changing how a word is cut into
 # morphemes"). It changes the original tier, so it runs before the cleaner and standardization.
