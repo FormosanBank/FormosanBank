@@ -134,6 +134,13 @@ as they are".
   *nu* + *maku / misu / mita*); `fused-kin-term` (NTU Kanakanavu *coomaku* “my father”); `possessor-only-form` (nine
   ILCAA words a context rule cannot reach). Only the per-word reading of a `free-translation` row is not
   re-derivable from the repository: the readers' verdict is quoted in its `basis`.
+- **Parse register** (POL-070; maintainer 2026-12-30: "This should be through a separate register"). `ParseRegister/<Corpus>.tsv`
+  lists the words whose cut into morphemes differs from the source's, one row per word: `file · element ·
+  form_expected · form · gloss_expected_eng · gloss_eng · gloss_expected_zho · gloss_zho · basis`.
+  `QC/glossing/apply_parse_register.py --path <XML> --registry <tsv> --write` applies it in the corpus's build
+  before standardization: it changes the original tier (the word, its glosses, its morphemes), records the source's
+  spelling in the FORM's `notes`, and stops, writing nothing, if any row no longer matches. It is an interim
+  arrangement: the layout cannot yet let the standard tier differ from the original in how a word is cut.
 - `QC/glossing/apply_gloss_standard.py --redo-changed` re-derives existing standard glosses under these rules,
   replacing one only if it is exactly what the tool produced before (hand-made standards are left alone).
 

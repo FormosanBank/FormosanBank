@@ -23,6 +23,10 @@ BUILD="$STAGE/CodeAndDocs/XML"
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path "$BUILD" --manual_file "$STAGE/CodeAndDocs/manual_edits.xml"
 cp "$STAGE/CodeAndDocs/manual_edits.md" "$HERE/manual_edits.md"
 "$PY" "$HERE/apply_gloss_rulings.py" --xml "$BUILD/Truku/Hsu_Lowking_Truku_WordFormation_2008.xml"
+# Words whose cut differs from the source: the parse register (POLICIES.md, "Changing how a word is cut into
+# morphemes"). It changes the original tier, so it runs before the cleaner and standardization.
+"$PY" "$FB/QC/glossing/apply_parse_register.py" --path "$BUILD" \
+    --registry "$FB/Glossing/ParseRegister/Nowbucyang-Truku-Thesis.tsv" --write
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$BUILD" --warnings_dir "$REPORTS"
 "$PY" "$FB/QC/utilities/standardize.py" --corpora_path "$BUILD" --tsv_path "$FB/Orthographies/ConversionTables/Seediq_94_113.tsv"
 "$PY" "$HERE/replay_reviewed_merges.py" --formosanbank "$FB" --xml "$BUILD/Truku/Hsu_Lowking_Truku_WordFormation_2008.xml"

@@ -883,6 +883,48 @@ once as `<set>:<key>` with a known set and a label) and SOFT **V176**
 (`swadesh_translations_agree`, an item none of whose translations reaches
 80%). V176 compares items across the whole bank.
 
+### POL-070 · RULED · 2026-12-30 · changing how a word is cut into morphemes
+**When FormosanBank should carry a word cut into morphemes differently from how
+the source writes it (uncut where the same word is cut elsewhere, or cut in a
+different place), the change is made by a row in the corpus's parse register
+and by nothing else**: not by a table of source cells, a gloss-fix table or a
+hand edit.
+
+- The register is one tab-separated file per corpus,
+  `Glossing/ParseRegister/<Corpus>.tsv`. The shared tool
+  `QC/glossing/apply_parse_register.py` applies it as a step of the corpus's
+  build, before standardization. A row changes the original tier: the word's
+  FORM, the word's glosses and its morphemes. The standard tier follows through
+  the usual tools.
+- Each row gives the file, the word's id, the word and glosses it expects to
+  find, the word and glosses it writes, and its basis (the maintainer's words,
+  or the counts of the cut twin). The build stops if a row no longer matches
+  what it expects.
+- The source's uncut spelling is recorded in the word's FORM `notes`.
+- **This is an interim arrangement.** The layout cannot yet let the standard
+  tier differ from the original in how a word is cut; see the GitHub issue
+  "The standard tier cannot differ from the original tier in how a word is cut
+  into morphemes".
+
+Maintainer, 2026-12-30: *"for now we're going to have to edit the original tier
+and then let it percolate through standardization. This should be through a
+separate register. This mechanism needs to be documented with a policy (the
+policy to use this special register when changing the parse itself). However,
+this is a short-term solution. I want a github issue describing this problem,
+and noting that we want to be able to preserve the original source as much as
+possible (other than typos) and our current layout doesn't allow the
+standardized form to drift too much from the original form."* The wording above
+is the draft he approved the same day (decision page, card "The policy
+wording": *"Use this wording"*; the register's place: *"Glossing/ParseRegister/
+&lt;Corpus&gt;.tsv and QC/glossing/apply_parse_register.py"*).
+
+For an uncut word whose cut twin is found by search, the test he set
+(2026-12-30): *"the cut form must be at least 3 tokens and at least 5x more
+common than the uncut form"*, counting only cut tokens whose gloss matches the
+uncut word's, with the meanings judged and not matched by spelling; where the
+cut twins are cut in different places under the same gloss, *"simply use the
+more common split"*.
+
 ---
 
 ## 4. Process

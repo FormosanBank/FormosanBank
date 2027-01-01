@@ -44,6 +44,8 @@ before_xml="$(sha256sum "$xml" 2>/dev/null | cut -c1-64 || true)"
 
 # 3-5. The shared tools, in POL-047's canonical order (maintainer, audit round 1, 2026-11-09: clean_xml "in its
 #      canonical place").
+# Commas off the end of word and morpheme FORMs (maintainer, 2026-12-30: "Definitely get rid of the commas.").
+"$python_bin" "$formosanbank_path/QC/cleaning/strip_word_punctuation.py" --corpora_path XML --chars ","
 "$python_bin" "$formosanbank_path/QC/cleaning/clean_xml.py" \
     --corpora_path XML --warnings_dir "$temp_root"
 if [[ -f "$temp_root/cleaner_warnings.csv" ]]; then

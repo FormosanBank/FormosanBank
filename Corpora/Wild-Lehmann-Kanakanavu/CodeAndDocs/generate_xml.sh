@@ -30,6 +30,10 @@ mkdir -p "$STAGE/XML"
 
 # 2. Recorded hand edits (POL-030). No-op when manual_edits.xml is absent.
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path "$STAGE/XML" --manual_file "$HERE/manual_edits.xml"
+# Words whose cut differs from the source: the parse register (POLICIES.md, "Changing how a word is cut into
+# morphemes"). It changes the original tier, so it runs before the cleaner and standardization.
+"$PY" "$FB/QC/glossing/apply_parse_register.py" --path "$STAGE/XML" \
+    --registry "$FB/Glossing/ParseRegister/Wild-Lehmann-Kanakanavu.tsv" --write
 
 # 3. The shared cleaner (dashes, quotes, null glyphs, entities — POL-010/011/012).
 #    Its per-run report (POL-033) goes to $REPORTS_DIR when set (a QC run wants

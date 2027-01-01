@@ -25,6 +25,10 @@ mkdir -p "$REPORTS"
 # 2. Recorded hand edits (CodeAndDocs/manual_edits.xml), re-applied before any cleaning.
 "$PY" "$FB/QC/cleaning/apply_manual_edits.py" --corpora_path "$CORPUS_ROOT/XML" \
     --manual_file "$HERE/manual_edits.xml"
+# Words whose cut differs from the source: the parse register (POLICIES.md, "Changing how a word is cut into
+# morphemes"). It changes the original tier, so it runs before the cleaner and standardization.
+"$PY" "$FB/QC/glossing/apply_parse_register.py" --path "$CORPUS_ROOT/XML" \
+    --registry "$FB/Glossing/ParseRegister/YeddaPalemeqBlog.tsv" --write
 # 3. Shared cleaner; its warnings go outside the published tree.
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$CORPUS_ROOT/XML" \
     --warnings_dir "$REPORTS"
