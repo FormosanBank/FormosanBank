@@ -34,6 +34,8 @@ mkdir -p "$STAGE/XML"
 # morphemes"). It changes the original tier, so it runs before the cleaner and standardization.
 "$PY" "$FB/QC/glossing/apply_parse_register.py" --path "$STAGE/XML" \
     --registry "$FB/Glossing/ParseRegister/Wild-Lehmann-Kanakanavu.tsv" --write
+# The sentence's closing period off the last word's gloss (the shared word-punctuation step).
+"$PY" "$FB/QC/cleaning/strip_word_punctuation.py" --corpora_path "$STAGE/XML" --sentence-final "."
 
 # 3. The shared cleaner (dashes, quotes, null glyphs, entities — POL-010/011/012).
 #    Its per-run report (POL-033) goes to $REPORTS_DIR when set (a QC run wants

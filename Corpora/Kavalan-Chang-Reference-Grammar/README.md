@@ -151,6 +151,9 @@ What it writes, by convention:
   it takes its printed label (`S-p059l-e002-b`, `S-p047l-e005-ia`). One alternative the book marks unacceptable
   (`*iku`) is left out.
 
+**1b. `QC/cleaning/strip_word_punctuation.py --chars ","`** takes a final comma off word and morpheme FORMs; the
+sentence FORM keeps its punctuation.
+
 **2. `clean_xml.py`** (FormosanBank's shared cleaner) normalizes characters and punctuation on the original tier. On
 this corpus it changes nothing today; it runs so that a change to the shared cleaner reaches the corpus.
 

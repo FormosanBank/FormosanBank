@@ -55,6 +55,9 @@ fi
   --corpora_path "$XML_PATH"
 
 # 6. Canonical Unicode / entity / punctuation normalization.
+# Words whose cut differs from the book's: the parse register (POLICIES.md, "Changing how a word is cut into morphemes").
+"$PYTHON" "$FORMOSANBANK_PATH/QC/glossing/apply_parse_register.py" --path "$XML_PATH" \
+  --registry "$FORMOSANBANK_PATH/Glossing/ParseRegister/Song-Kanakanavu-Grammar.tsv" --write
 "$PYTHON" "$FORMOSANBANK_PATH/QC/cleaning/clean_xml.py" --corpora_path "$XML_PATH"
 
 # 7. The source inventory is Ortho113. It uses ʉ and r, has no l, and its own

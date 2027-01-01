@@ -386,6 +386,9 @@ folder, in this order:
      the label as printed goes in `TRANSL/@notes` (`[PF1s/c]` → `PF.1s.c`).
      The label is the example's own where Blust prints one after the example
      (six on p. 376), otherwise its sense's. No other W, and no M, has a gloss.
+   Before the shared steps, **`QC/cleaning/strip_word_punctuation.py --corpora_path <tmp>/XML --sentence-final "."`**
+   takes the sentence's closing period off the last word of each text sentence and off that word's gloss
+   (Blust's word line prints it there: `kawi` 'wood.'). The sentence FORM keeps it.
 3. **`QC/cleaning/apply_manual_edits.py --corpora_path <tmp>/XML --manual_file
    CodeAndDocs/manual_edits.xml`.** Re-applies the hand edits recorded there
    (by `QC/utilities/capture_manual_edits.py`), all word glosses in the texts:

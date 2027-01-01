@@ -127,6 +127,10 @@ only, a rebuild always runs the current tools).
    (citation, licence, the extension of the videos' extracted audio) and from each
    page (title, URL, recorder, date, speaker).
 2. **`apply_manual_edits.py`**: no `manual_edits.xml` exists, so nothing happens.
+   Then two shared steps on the original tier: the parse register (`Glossing/ParseRegister/Wild-Lehmann-Kanakanavu.tsv`, applied by `QC/glossing/apply_parse_register.py`; POLICIES.md, "Changing how a word is cut into morphemes") re-cuts the
+   words it lists (the FORM's `notes` keeps what the source wrote), and
+   `QC/cleaning/strip_word_punctuation.py --sentence-final "."` takes the sentence's closing period off the last
+   word's gloss.
 3. **`clean_xml.py`**: the shared cleaner (typographic apostrophes and dashes to ASCII).
 4. **`standardize.py --remove_accents`**: the standard tier is the original, which
    is already written in Ortho113, without the segmentation marks: the sentence's

@@ -130,6 +130,13 @@ strip_word_punctuation() {   # $1 = work dir, $2 = subcorpus name (for the repor
       --report "$CORPUS/logs/word_punctuation_${2}.tsv"
 }
 
+# Ellipses out of word and morpheme FORMs and glosses, and the sentence's closing period off the last
+# word's glosses (maintainer, 2027-01-01; the shared QC/cleaning/strip_word_punctuation.py).
+strip_gloss_punctuation() {   # $1 = work dir
+  TAIL=40 run "ellipses and sentence-final periods" "$BANK/QC/cleaning/strip_word_punctuation.py" \
+      --corpora_path "$1" --ellipses --sentence-final "."
+}
+
 # A clean-up step: skipped at the pre-cleanup checkpoint (see the header).
 cleanup() {
   if [[ "$CHECKPOINT" == pre-cleanup ]]; then step "$1 (skipped: pre-cleanup checkpoint)"; return 0; fi
@@ -166,6 +173,7 @@ build_grammar() {
   finish_tiers "$W" Grammar
   mark_unclear "$W" Grammar
   strip_word_punctuation "$W" Grammar
+  strip_gloss_punctuation "$W"
   install_into "$W" Grammar
 }
 
@@ -211,6 +219,7 @@ build_flat() {       # $1 = sentences|stories
   fi
   mark_unclear "$W" "$out"
   strip_word_punctuation "$W" "$out"
+  strip_gloss_punctuation "$W"
   if [[ "$kind" == stories ]]; then
     # Mandarin speech split into a record of its own is its own Chinese translation
     # (translate_mandarin_speech.py).

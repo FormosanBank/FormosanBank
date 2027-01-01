@@ -206,6 +206,9 @@ rm -rf XML && cp -r CodeAndDocs/pre_correction_snapshot/XML XML
 #     CodeAndDocs/infix_notation.tsv (morphemes)
 python CodeAndDocs/apply_infix_notation.py --corpora_path XML
 
+# 0c. ellipses out of word and morpheme FORMs and glosses (Uh.. -> Uh)
+python <bank>/QC/cleaning/strip_word_punctuation.py --corpora_path XML --ellipses
+
 # 1. canonicalize typography in the original tier
 python <bank>/QC/cleaning/clean_xml.py --corpora_path XML
 

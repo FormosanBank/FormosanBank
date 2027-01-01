@@ -250,7 +250,9 @@ shared steps run inside it, per subcorpus, rather than in `generate_xml.sh`:
 `pipeline/run_standard_and_phon.sh`), so their relative order is the canonical
 one. Corpus-local steps run after `add_phonology.py`: for Sentences
 `split_two_renderings.py` and `dedupe_bunun63.py`, then for every subcorpus
-`mark_unclear.py` and `strip_word_punctuation.py` (and, last, `translate_mandarin_speech.py`
+`mark_unclear.py`, `strip_word_punctuation.py` and the shared `QC/cleaning/strip_word_punctuation.py --ellipses
+--sentence-final "."` (ellipses out of word and morpheme glosses; the sentence's closing period off its last
+word's glosses) (and, last, `translate_mandarin_speech.py``mark_unclear.py` and `strip_word_punctuation.py` (and, last, `translate_mandarin_speech.py`
 for Stories), which must come after the
 shared tools because those read only `FORM.text` and would not see
 `<UNCLEAR/>` (see the pipeline README). `QC/cleaning/apply_manual_edits.py`
