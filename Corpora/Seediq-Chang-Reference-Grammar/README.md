@@ -334,6 +334,10 @@ Then, in order:
    shared cleaner, on every FORM in the two files except standard-tier ones. Any
    warnings go to `CodeAndDocs/cleaner_warnings.csv`, which a run with none removes
    (none is committed).
+   Then **`QC/cleaning/strip_word_punctuation.py --corpora_path XML --chars "," --sentence-final "."`**: word FORMs
+   lose a final comma and, on the last word of a sentence that ends with a period, that period. It runs after the
+   cleaner because the cleaner turns the book's full-width punctuation into these characters. The sentence FORM
+   keeps its punctuation.
 5. **`QC/utilities/standardize.py --remove_accents --hard-remove-segmentation --corpora_path XML`**.
    Copies every original FORM (S, W and M, `ver="alt"` variants included) to a
    standard FORM, with no letter conversion. It deletes accents the Seediq reference

@@ -305,6 +305,9 @@ commit differs from the one in `provenance.json`.
    warns loudly if a record has become a no-op.
    Flags: `--corpora_path XML/`.
 
+   Then the parse register (`Glossing/ParseRegister/Song-Kanakanavu-Grammar.tsv`, applied by `QC/glossing/apply_parse_register.py`; POLICIES.md, "Changing how a word is cut into morphemes") re-cuts the words it
+   lists, on the original tier; the FORM's `notes` keeps what the book printed.
+
 6. **Clean** — `clean_xml.py` (FormosanBank) does canonical Unicode / HTML-entity
    / punctuation normalization.
    Flags: `--corpora_path XML/`. Its per-run report, `XML/cleaner_warnings.csv`,

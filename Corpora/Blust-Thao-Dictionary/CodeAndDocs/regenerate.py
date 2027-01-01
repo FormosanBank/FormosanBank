@@ -208,6 +208,11 @@ def canonical_build(
             str(output_dir),
         ]
     )
+    # The sentence's closing period off the last word's FORM and gloss (the texts'
+    # word lines carry it: kawi 'wood.'). Before the shared steps, so both tiers
+    # are made from the cleaned word.
+    run([str(python), str(formosanbank / "QC" / "cleaning" / "strip_word_punctuation.py"),
+         "--corpora_path", str(xml_root), "--sentence-final", "."])
     shared_pipeline(formosanbank, python, temporary, xml_root)
     # The records made for roots that have no entry of their own (POL-065)
     # have been cleaned, standardized and given PHON with everything else.

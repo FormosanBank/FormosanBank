@@ -155,6 +155,9 @@ and `CodeAndDocs/tests/test_source_accounting.py` skip without the PDF.
      translation, alternate and the word line divide the same way (records with
      a `keep_one_s` row stay whole); capitalisation and punctuation run again
      on the new sentences.
-3. The shared FormosanBank tools: `apply_manual_edits.py` (no manual edits),
+3. The shared FormosanBank tools: `QC/cleaning/strip_word_punctuation.py --chars "," --ellipses --sentence-final "."`
+   (word and morpheme FORMs lose a final comma, every ellipsis, and, on the last word of a sentence that ends
+   with a period, that period; the sentence FORM keeps its punctuation), `apply_manual_edits.py` (no manual edits),
+   the parse register (`Glossing/ParseRegister/Truku-Lowking-Demonstratives.tsv`, applied by `QC/glossing/apply_parse_register.py`; POLICIES.md, "Changing how a word is cut into morphemes"),
    `clean_xml.py`, `standardize.py` (`Seediq_94_113.tsv`, Truku column),
    `add_phonology.py` (Ortho94, Truku), then `apply_gloss_standard.py`.

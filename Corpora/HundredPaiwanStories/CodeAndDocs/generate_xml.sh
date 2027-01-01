@@ -121,6 +121,15 @@ if [[ "$CORRECTIONS" != "$EXPECTED_CORRECTIONS" ]]; then
     exit 1
 fi
 
+# Words whose cut differs from the source's word line: the parse register (POLICIES.md,
+# "Changing how a word is cut into morphemes"). Then the sentence's closing period off
+# the last word and its last morpheme (the shared word-punctuation step). Both change
+# the original tier, so they run before standardization.
+"$PYTHON_BIN" "$BANK/QC/glossing/apply_parse_register.py" --path "$BUILD_ROOT/XML" \
+    --registry "$BANK/Glossing/ParseRegister/HundredPaiwanStories.tsv" --prefix "Paiwan/" --write
+"$PYTHON_BIN" "$BANK/QC/cleaning/strip_word_punctuation.py" \
+    --corpora_path "$BUILD_ROOT/XML" --sentence-final "."
+
 # Ferrell's "?" is the glottal letter only directly before a letter (plus the
 # one reviewed exception in data/question_mark_glottals.tsv); every other "?"
 # is a question mark. standardize.py and add_phonology.py read every "?" as the

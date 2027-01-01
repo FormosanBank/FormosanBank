@@ -1,10 +1,10 @@
 {
   "_note": "POL-052. The FormosanBank commit whose tools built the published XML under XML/. Provenance only: the build does not read this file and is not pinned to this commit -- the pipeline runs against whatever FormosanBank checkout it is pointed at, per POL-047. Rewrite this on every rebuild.",
-  "formosanbank_commit": "b91252d97851aa2e01a5f960fee7d6e323676dfb",
-  "built": "2026-12-30",
+  "formosanbank_commit": "0b7c966c98efe27a2e7e850fa2c0c531538886bd",
+  "built": "2027-01-01",
   "xml_sha256": {
-    "chang-2000-seediq-long-texts.xml": "a847cc4959282b0623ade548f2e66cf749cd5aa35c54b2499d2ab617f44b57dc",
-    "chang-2000-seediq-reference-grammar.xml": "ff7aa96ff176e5de3385e6135c334cce4546ad0b8aba69770885dee32517fdbf"
+    "chang-2000-seediq-long-texts.xml": "3cc14ce7432cdea82e7bf0aa4f10e38d84a4601137212c87b27114a3d97661b4",
+    "chang-2000-seediq-reference-grammar.xml": "777082486d6cb25b4f33847e89dbbb2df9b01f4c9a342bf423255e5a4950c104"
   },
   "supersedes_commit": "3a3c47c220520113f747e6a2d441494000e13c4b"
 }

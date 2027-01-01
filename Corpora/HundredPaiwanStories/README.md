@@ -319,6 +319,12 @@ The reviewed decisions, source files, source checksums, authority pins, generato
    records it in the original `FORM`'s `notes`. The build stops unless it
    prints `reviewed_corrections=11` and `corrected_originals=11`. See "How
    sentence-level corrections are recorded" below.
+   Two shared steps follow, both on the original tier before standardization:
+   the parse register (`Glossing/ParseRegister/HundredPaiwanStories.tsv`, applied by `QC/glossing/apply_parse_register.py`; POLICIES.md, "Changing how a word is cut into morphemes") re-cuts four words whose infix the
+   source's word line writes in front of the whole stem (`<em>kuda` is `k<em>uda`; the
+   FORM's `notes` keeps what the source wrote), and
+   `QC/cleaning/strip_word_punctuation.py --sentence-final "."` takes the sentence's
+   closing period off its last word and that word's last morpheme.
 8. **`fix_ferrell.py mask --corpora-path XML`** tells the source's question
    marks from its glottal letter. In Ferrell's orthography `?` is both:
    directly before a letter it is the glottal letter (`sa?a`, `?aming`; in this

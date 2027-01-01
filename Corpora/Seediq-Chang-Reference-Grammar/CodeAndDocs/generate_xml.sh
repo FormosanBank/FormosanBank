@@ -42,7 +42,7 @@ mkdir -p "$MPLCONFIGDIR"
 "$python_bin" "$formosanbank_path/QC/cleaning/clean_xml.py" \
     --corpora_path XML --warnings_dir CodeAndDocs
 # Commas off the end of word and morpheme FORMs (maintainer, 2026-12-30: "Definitely get rid of the commas.").
-"$python_bin" "$formosanbank_path/QC/cleaning/strip_word_punctuation.py" --corpora_path XML --chars ","
+"$python_bin" "$formosanbank_path/QC/cleaning/strip_word_punctuation.py" --corpora_path XML --chars "," --sentence-final "."
 "$python_bin" "$formosanbank_path/QC/utilities/standardize.py" \
     --remove_accents --hard-remove-segmentation --corpora_path XML
 "$python_bin" "$formosanbank_path/QC/utilities/add_phonology.py" \

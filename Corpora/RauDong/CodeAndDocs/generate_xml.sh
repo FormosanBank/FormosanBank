@@ -112,6 +112,9 @@ cp -r "$SNAPSHOT" "$XML"
 step "0b. apply_infix_notation (tables: gloss_sign_corrections.tsv, infix_notation.tsv)"
 "$PY" "$CODEDOCS/apply_infix_notation.py" --corpora_path "$XML"
 
+step "0c. ellipses out of word and morpheme FORMs and glosses (shared word-punctuation step)"
+"$PY" "$BANK/QC/cleaning/strip_word_punctuation.py" --corpora_path "$XML" --ellipses
+
 step "1. clean_xml"
 "$PY" "$BANK/QC/cleaning/clean_xml.py" --corpora_path "$XML" --warnings_dir "$REPORTS"
 

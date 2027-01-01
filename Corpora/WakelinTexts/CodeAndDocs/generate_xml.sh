@@ -94,6 +94,9 @@ rm -rf "$XML"
   --xml-dir "$XML" \
   --gloss-report "$CODEDOCS/gloss_alignment_review.tsv"
 
+step "1b. the sentence's closing period off the last word (shared word-punctuation step)"
+"$PY" "$BANK/QC/cleaning/strip_word_punctuation.py" --corpora_path "$XML" --sentence-final "."
+
 step "2. clean_xml"
 "$PY" "$BANK/QC/cleaning/clean_xml.py" --corpora_path "$XML"
 
