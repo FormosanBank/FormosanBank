@@ -373,6 +373,12 @@ them:
 2. **Manual edits:** none. `generate_xml.sh` calls
    `QC/cleaning/apply_manual_edits.py`, which finds no
    `CodeAndDocs/manual_edits.xml` and does nothing.
+   Then the parse register (`Glossing/ParseRegister/YeddaPalemeqBlog.tsv`,
+   applied by `QC/glossing/apply_parse_register.py`; POLICIES.md, "Changing how
+   a word is cut into morphemes") re-cuts two words that the source writes
+   whole where it cuts the same word elsewhere: `keman` as `k<em>an` and
+   `kemuda` as `k<em>uda`. Each keeps the source's spelling in a note on its
+   FORM. It changes the original tier, so it runs before the cleaner.
 3. **`QC/cleaning/clean_xml.py --corpora_path XML --warnings_dir
    $BUILD_LOG_DIR`**, the shared cleaner. It replaces non-breaking spaces,
    normalizes `TRANSL` language codes `en`/`zh` to `eng`/`zho`, normalizes the

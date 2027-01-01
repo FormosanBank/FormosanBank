@@ -184,6 +184,13 @@ There is no `validate.sh` for this corpus.
    is in the state the ruling was made against and stops with an error
    otherwise. It removes the standard FORM and PHON of every element it
    changes, so the next steps regenerate them.
+   Then the parse register
+   (`Glossing/ParseRegister/Nowbucyang-Truku-Thesis.tsv`, applied by
+   `QC/glossing/apply_parse_register.py`; POLICIES.md, "Changing how a word is
+   cut into morphemes") re-cuts one word that the source writes whole where it
+   cuts the same word elsewhere: `Nnima` as `N-nima`. The word keeps the
+   source's spelling in a note on its FORM. It changes the original tier, so
+   it runs before the cleaner.
 5. **`QC/cleaning/clean_xml.py --warnings_dir <reports>`** (shared) cleans the
    text. No Truku attestation dictionary is available, so its quote-glottal
    correction does not change anything.
