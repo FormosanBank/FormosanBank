@@ -5,6 +5,7 @@
 #
 #   1. generate_xml.py                 transcription tables -> original-tier XML
 #                                      (W tier for every record, M tier from Ferrell's marks)
+#      QC/glossing/apply_parse_register.py   the words Glossing/ParseRegister/Ferrell-Paiwan-Dictionary.tsv re-cuts
 #   2. QC/cleaning/clean_xml.py        (report kept out of XML/, POL-033)
 #   3. QC/utilities/standardize.py     --tsv_path Paiwan_Ferrell_113.tsv --segmented-without-m-tier
 #                                      (also derives standard_root from original_root, POL-065)
@@ -35,6 +36,10 @@ REPORTS="${REPORTS_DIR:-$STAGE/reports}"
 mkdir -p "$REPORTS"
 
 "$PY" "$HERE/generate_xml.py" --out "$STAGE/XML/Paiwan"
+# Words whose cut differs from the source's: the parse register (POLICIES.md, "Changing how a word is cut into
+# morphemes"). It changes the original tier, so it runs before the cleaner and the standard tier.
+"$PY" "$FB/QC/glossing/apply_parse_register.py" --path "$STAGE/XML" \
+    --registry "$FB/Glossing/ParseRegister/Ferrell-Paiwan-Dictionary.tsv" --write
 "$PY" "$FB/QC/cleaning/clean_xml.py" --corpora_path "$STAGE/XML" --warnings_dir "$REPORTS"
 "$PY" "$FB/QC/utilities/standardize.py" --corpora_path "$STAGE/XML" \
     --tsv_path "$TABLE" --segmented-without-m-tier

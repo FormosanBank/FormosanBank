@@ -55,6 +55,7 @@ Tiers read: `FORM` (distinguishing `kindOf="original"` vs `kindOf="standard"`) a
 | `V138` | Superscript-digit footnote (`¹²³…`) in FORM or TRANSL. |
 | `V139` | Bracketed-digit footnote (`[1]`) in FORM or TRANSL. |
 | `V141` | The child `W` FORMs of an `S` should reconstruct (spell) the `S` original FORM — flags likely word-tier misalignment. |
+| `V178` | Each `W` original FORM, read straight through (cut marks, punctuation and null glyphs dropped), should occur in its `S` original FORM. Where `V141` compares all the letters as an unordered bag, this looks at each word, in order: it flags pieces written in another order, an underlying form on the word line, a `RED` placeholder, and typing differences. |
 
 Files consumed: per-language orthography tables under `Orthographies/**/<Lang>.tsv` (so `V116` can exempt legitimate orthographic letters). Produces: one findings CSV plus the terminal summary.
 
