@@ -314,6 +314,12 @@ stops if a row no longer matches.
 
    It writes `rejected.tsv` (every source line with no record of its own, and
    why: 1,321) and `build_report.json`.
+
+   Then the parse register (`Glossing/ParseRegister/Ferrell-Paiwan-Dictionary.tsv`, applied by
+   `QC/glossing/apply_parse_register.py`; POLICIES.md, "Changing how a word is cut into morphemes") re-cuts the
+   one word it lists: the sketch's `<m>-adjuq` is written `m-adjuq`, a prefix, as the record's own form `madjuq`
+   has it. The word FORM's `notes` keeps what the source wrote. It changes the original tier, so it runs before
+   the cleaner.
 2. **`QC/cleaning/clean_xml.py`**: the shared cleaning. Its report is kept out
    of `XML/`.
 3. **`QC/utilities/standardize.py --tsv_path Orthographies/ConversionTables/Paiwan_Ferrell_113.tsv --segmented-without-m-tier`**:

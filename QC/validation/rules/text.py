@@ -46,10 +46,13 @@ Rule ID assignments (B9.4):
        V143 TR23 TRANSL language/script mismatch, rate-based (SOFT)
        V146 TR24 malformed [x|y] variant group in PHON (SOFT)
        V147 TR25 legacy x~y variant notation in PHON (SOFT)
+  2027-01-02:
+       V178 each W FORM, read straight through, occurs in its S FORM (SOFT)
 """
 import csv
 import functools
 import re
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -1772,6 +1775,71 @@ def v141_W_reconstructs_S(
     return findings
 
 
+# V178 SOFT — each word, read straight through, occurs in its sentence.
+#
+# Maintainer, 2027-01-02: "Please write a validator for the word-by-word check and then a github issue to
+# investigate the warnings." V141 compares the letters of all the words with the letters of the sentence as an
+# unordered bag, so it cannot see a word whose pieces are in a different order from the sentence's word
+# (`<em>kuda` beside `kemuda`) and it never looks at one word. This rule looks at each word.
+
+_V178_NULLS = frozenset("∅øØ")
+
+
+def _v178_letters(text: str | None) -> str:
+    """The casefolded letters of ``text`` in order: cut marks, punctuation, spaces and null glyphs dropped."""
+    return "".join(ch.casefold() for ch in text or ""
+                   if unicodedata.category(ch).startswith("L") and ch not in _V178_NULLS)
+
+
+def v178_W_occurs_in_S(
+    tree: etree._ElementTree,
+    path: Path,
+    index: CorpusIndex | None,
+) -> list[Finding]:
+    """V178 SOFT: each W FORM, read straight through, should occur in the S FORM.
+
+    Original tier. The letters of a direct W child's FORM (cut marks ``- = ~ < >``, punctuation and null glyphs
+    dropped, case ignored) must occur, in that order and without a gap, in the letters of the S FORM with its
+    spaces dropped. One finding per word that does not. It fires on a word line that writes something other
+    than the sentence's word: pieces in another order (an infix or a reduplication written in front), an
+    underlying form where the sentence has the pronounced one (``kesa-un`` beside ``kesun``), a ``RED``
+    placeholder, or a typing difference. Skips an S or W with no original FORM and a W with no letters.
+    """
+    findings: list[Finding] = []
+    for s in tree.iter("S"):
+        ws = [child for child in s if child.tag == "W"]
+        if not ws:
+            continue
+        s_form = find_base_form(s, "original")
+        if s_form is None:
+            continue
+        s_letters = _v178_letters(whole_form_text(s_form))
+        if not s_letters:
+            continue
+        s_id = s.get("id")
+        for w in ws:
+            w_form = find_base_form(w, "original")
+            if w_form is None:
+                continue
+            w_text = whole_form_text(w_form)
+            w_letters = _v178_letters(w_text)
+            if not w_letters or w_letters in s_letters:
+                continue
+            w_id = w.get("id")
+            findings.append(Finding(
+                rule_id="V178",
+                severity=Severity.SOFT,
+                message=(
+                    f"W id={w_id!r}: the word {w_text.strip()!r}, read straight through, does not occur in "
+                    f"its sentence. S FORM={whole_form_text(s_form)!r}"
+                ),
+                path=path,
+                location=f"W={w_id}" if w_id else (f"S={s_id}" if s_id else "S"),
+                count=1,
+            ))
+    return findings
+
+
 # TR22 V142 SOFT — UNgrammaticality/marginality visible only informally.
 #
 # POL-016 (ruled 2026-08-10): ungrammatical (*) and marginal (?) examples
@@ -2139,5 +2207,7 @@ RULES: list = [
     v158_fused_terminal_punctuation,
     # V159: 2026-10-17 skills-review round 3 (D10): detection only, cleaner untouched
     v159_null_glyph_glued_to_word,
+    # V178: each word occurs in its sentence (word-by-word sibling of V141; maintainer 2027-01-02)
+    v178_W_occurs_in_S,
 ]
 CROSS_FILE_RULES: list = []

@@ -59,7 +59,7 @@ segmented word whose gloss does not split the same way keeps its W and W
 gloss and gets no M (counted in the build report). A word NR does not
 segment gets one M (FORM = the word, gloss = the W gloss) when its gloss is
 one piece: no hyphen, no <infix>, no bracketed capital label such as (AV),
-and not unknown (empty, ?, ??, ???). Maintainer, round 3: "For unsegmented
+and not unknown (empty, ?, ??, ???, ..., ....). Maintainer, round 3: "For unsegmented
 words with a gloss that is a single morpheme, they get that gloss. The
 remaining 57 remain open for now." A cell holding several words
 (`makasuen ia`) gets no M. Infixes follow POL-014: the root is one M with `-` at the
@@ -67,7 +67,8 @@ infixation point, followed by the infix as `-um-`; the infix gloss keeps the
 source's brackets (`<AV>`), as in ILCAA-Kanakanavu-Texts.
 
 Glosses (POL-021/POL-061 as amended 2026-10-17): a GE cell that is empty,
-`?`, `??` or `???` becomes <UNCLEAR/>; inside a hyphen-split gloss, a piece
+`?`, `??`, `???`, `...` or `....` becomes <UNCLEAR/> (the dots: maintainer, 2027-01-02, "Replace the gloss with the
+unknown-gloss marker (<UNCLEAR/>)"); inside a hyphen-split gloss, a piece
 that is exactly one of those becomes <UNCLEAR/>. Any other `?` is the
 source's mark of uncertainty about a gloss it did give: it is removed from the
 gloss and the TRANSL gets notes="uncertain" (`COND(?)` -> `COND`; `go?` -> `go`).
@@ -111,7 +112,7 @@ from lxml import etree
 HERE = Path(__file__).resolve().parent
 XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 SITE = "https://kanakanavu.info/language-documentation/"
-UNKNOWN_GLOSS = {"", "?", "??", "???"}
+UNKNOWN_GLOSS = {"", "?", "??", "???", "...", "...."}
 # Glosses not emitted at all (no TRANSL, no M); see the docstring.
 GLOSS_DROPPED = {"go-?/certain (TB)??"}
 INFIX = re.compile(r"<([^<>]*)>")

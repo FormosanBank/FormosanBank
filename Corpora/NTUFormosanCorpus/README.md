@@ -304,7 +304,10 @@ subcorpus from JSON to XML in four phases — a per-subcorpus **builder**
 of **repairs** (`QC/cleaning/clean_xml.py` plus the scripts in
 `CodeAndDocs/scripts/` and some in `CodeAndDocs/pipeline/`), **tier construction** (alternate-reading
 resolution, word/morpheme-tier rules (see the pipeline README's "Word and morpheme
-tiers"), id alignment per POL-037, then the standard
+tiers"), id alignment per POL-037, the parse register
+(`Glossing/ParseRegister/NTUFormosanCorpus.tsv`, applied by `QC/glossing/apply_parse_register.py`; POLICIES.md,
+"Changing how a word is cut into morphemes": it re-cuts the words it lists in the original tier and keeps what NTU
+wrote in the word FORM's `notes`), then the standard
 and PHON tiers against Ortho94), and **markers** (`mark_unclear.py`, then
 `strip_word_punctuation.py`), followed by `translate_mandarin_speech.py` (Stories).
 The grammar's appendix-2 word list is split off at the very end of

@@ -91,6 +91,7 @@ TOKEN_MAP = {
     'MpijiaoM': 'pijiao',
     'L2這是鹿角嗎?': '這是鹿角嗎?',
     'JgekiJ': 'geki',
+    'JgekiJ.': 'geki.',
     'LMJnazua': 'nazua',
     'HIGHPITCHtaytaanna': 'taytaanna',
     'naniHIGHPITCH': 'nani',

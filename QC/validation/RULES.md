@@ -107,6 +107,7 @@ the validator names on its `Details:` line, never to the terminal.
 | V147 | `phon_legacy_tilde_variant` | SOFT | file | legacy x~y variant notation in a PHON. |
 | V158 | `fused_terminal_punctuation` | SOFT | file | '!' or '?' glued to the following word, or a space before '!'/'?', in S-standard FORM. |
 | V159 | `null_glyph_glued_to_word` | SOFT | file | a null-morpheme glyph (∅ anywhere, or ø/Ø at a word edge) touching a letter in the S-standard FORM. |
+| V178 | `W_occurs_in_S` | SOFT | file | each W FORM, read straight through, should occur in the S FORM. |
 
 ## `validate_glosses.py` — word/morpheme glossing
 
@@ -157,4 +158,4 @@ the validator names on its `Details:` line, never to the terminal.
 | V175 | `swadesh_registry_valid` | HARD | corpus | the registry lists each swadesh_id once, as `<set>:<key>`, with its set in swadesh_sets.tsv (POL-069). |
 | V176 | `swadesh_translations_agree` | SOFT | corpus | in at least one language, an item's translation overlaps at least 80% with that language's most common translation among the items sharing its swadesh_id (POL-069). |
 
-117 rules.
+118 rules.

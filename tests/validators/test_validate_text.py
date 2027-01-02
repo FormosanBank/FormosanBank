@@ -3152,3 +3152,53 @@ def test_V122_still_flags_parens_in_a_dictionary_FORM(tmp_path):
     )
     _write_xml(tmp_path, xml)
     assert _has_text_finding(_run_validate_text(tmp_path), ("v122",))
+
+
+# ---------------------------------------------------------------------------
+# V178: each W FORM, read straight through, occurs in the S FORM (SOFT)
+# ---------------------------------------------------------------------------
+
+def _v178_findings(body: str):
+    tree = etree.parse(BytesIO(_V141_TEMPLATE.format(body=body).encode("utf-8")))
+    return text_rules.v178_W_occurs_in_S(tree, Path("test.xml"), None)
+
+
+def _v178_s(sentence: str, *words: str) -> str:
+    ws = "".join(f'<W id="S1_W{n}"><FORM kindOf="original">{w}</FORM></W>' for n, w in enumerate(words))
+    return f'<S id="S1"><FORM kindOf="original">{sentence}</FORM>{ws}</S>'
+
+
+def test_V178_cut_words_that_spell_the_sentence_no_finding():
+    """Cut marks, an infix in place, a clitic, a null glyph, case and punctuation do not count."""
+    assert _v178_findings(_v178_s("Kemuda ti kaka, mavan.", "k&lt;em&gt;uda", "ti", "kaka=∅", "ma-van")) == []
+
+
+def test_V178_infix_written_in_front_emits_SOFT():
+    """<em>kuda has the letters of kemuda in another order: V141 cannot see it, this rule does."""
+    findings = _v178_findings(_v178_s("kemuda ti kaka", "&lt;em&gt;kuda", "ti", "kaka"))
+    assert len(findings) == 1, findings
+    assert findings[0].rule_id == "V178"
+    assert findings[0].severity == Severity.SOFT
+    assert findings[0].location == "W=S1_W0"
+    assert "<em>kuda" in findings[0].message
+
+
+def test_V178_underlying_form_on_the_word_line_emits_SOFT():
+    findings = _v178_findings(_v178_s("kesun daha", "kesa-un=daha"))
+    assert [f.location for f in findings] == ["W=S1_W0"]
+
+
+def test_V178_word_over_two_sentence_words_no_finding():
+    """A word with a clitic that the sentence writes apart: spaces in the sentence are dropped."""
+    assert _v178_findings(_v178_s("napa na ka laqi", "n-apa=na", "ka", "laqi")) == []
+
+
+def test_V178_uses_original_tier_only():
+    body = ('<S id="S1"><FORM kindOf="original">kemuda</FORM><FORM kindOf="standard">xxx</FORM>'
+            '<W id="S1_W0"><FORM kindOf="original">k&lt;em&gt;uda</FORM><FORM kindOf="standard">zzz</FORM></W></S>')
+    assert _v178_findings(body) == []
+
+
+def test_V178_S_without_W_and_W_without_letters_skipped():
+    assert _v178_findings('<S id="S1"><FORM kindOf="original">kemuda</FORM></S>') == []
+    assert _v178_findings(_v178_s("kemuda", "...", "kemuda")) == []
